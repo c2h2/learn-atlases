@@ -135,6 +135,14 @@ def check(path):
             for r in cm.get("protocols", []) or []:
                 if not isinstance(r, dict) or not r.get("label") or not r.get("dose"): E("community.protocols entries need label and dose")
             if cm.get("updated") and not DATE.match(str(cm["updated"])): E("community.updated must be YYYY[-MM]")
+            for blk, need in (("results", ("period", "median")), ("injection_sites", ("site", "share"))):
+                b = cm.get(blk)
+                if b is None: continue
+                if not isinstance(b, dict) or not isinstance(b.get("rows"), list) or not b["rows"]:
+                    E(f"community.{blk} must be an object with a non-empty rows list"); continue
+                for r in b["rows"]:
+                    if not isinstance(r, dict) or any(r.get(k) in (None, "") for k in need): E(f"community.{blk} rows need {' and '.join(need)}")
+                if blk == "injection_sites" and not all(isinstance(r.get("share"), (int, float)) for r in b["rows"]): E("community.injection_sites shares must be numbers (percent)")
     return errs, warns
 
 if __name__ == "__main__":

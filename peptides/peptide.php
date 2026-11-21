@@ -527,6 +527,25 @@ if (!empty($seq['cyclic'])) $chainBits[] = t('cyclic');
         <tbody><?php foreach ($cm['protocols'] as $r): ?><tr><td><b><?= h($r['label'] ?? '') ?></b></td><td><?= h($r['dose'] ?? '') ?></td><td><?= h($r['frequency'] ?? '') ?></td><td><?= h($r['duration'] ?? '') ?></td></tr><?php endforeach; ?></tbody>
       </table></div>
     <?php endif; ?>
+    <?php if (!empty($cm['results']['rows'])): $rs = $cm['results']; ?>
+      <h3 class="sub" style="margin:24px 0 6px"><?= h(t('Weight change users report')) ?></h3>
+      <?php if (!empty($rs['basis'])): ?><p class="small muted" style="margin:0 0 10px;max-width:90ch"><?= h($rs['basis']) ?></p><?php endif; ?>
+      <div class="table-scroll"><table class="data-table" style="max-width:1000px;min-width:620px">
+        <thead><tr><th style="width:150px"><?= h(t('Time on drug')) ?></th><th><?= h(t('Median reported loss')) ?></th><th><?= h(t('Middle half of reports')) ?></th><th style="width:90px"><?= h(t('Posts')) ?></th></tr></thead>
+        <tbody><?php foreach ($rs['rows'] as $r): ?><tr><td><b><?= h($r['period'] ?? '') ?></b></td><td><?= h($r['median'] ?? '') ?></td><td><?= h($r['range'] ?? '') ?></td><td class="num"><?= h((string)($r['n'] ?? '')) ?></td></tr><?php endforeach; ?></tbody>
+      </table></div>
+      <?php if (!empty($rs['note'])): ?><p class="small muted" style="margin:8px 0 0;max-width:90ch"><?= h($rs['note']) ?></p><?php endif; ?>
+    <?php endif; ?>
+    <?php if (!empty($cm['injection_sites']['rows'])): $is = $cm['injection_sites']; $isMax = max(array_map(fn($r) => (float)($r['share'] ?? 0), $is['rows'])) ?: 1; ?>
+      <h3 class="sub" style="margin:24px 0 6px"><?= h(t('Where users say they inject')) ?></h3>
+      <?php if (!empty($is['basis'])): ?><p class="small muted" style="margin:0 0 10px;max-width:90ch"><?= h($is['basis']) ?></p><?php endif; ?>
+      <div class="cm-bars">
+        <?php foreach ($is['rows'] as $r): $sh = (float)($r['share'] ?? 0); ?>
+          <div class="cm-bar"><span class="cm-l"><b><?= h($r['site'] ?? '') ?></b><?php if (!empty($r['note'])): ?><span class="small muted"><?= h($r['note']) ?></span><?php endif; ?></span><span class="cm-t"><i style="width:<?= round($sh / $isMax * 100, 1) ?>%"></i></span><span class="cm-v"><?= h(rtrim(rtrim(number_format($sh, 1), '0'), '.')) ?>%</span></div>
+        <?php endforeach; ?>
+      </div>
+      <?php if (!empty($is['note'])): ?><p class="small muted" style="margin:8px 0 0;max-width:90ch"><?= h($is['note']) ?></p><?php endif; ?>
+    <?php endif; ?>
     <div class="grid-2" style="margin-top:24px">
       <div>
         <h3 class="sub" style="margin:0 0 6px"><?= h(t('Effects users describe')) ?></h3>

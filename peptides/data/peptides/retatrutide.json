@@ -154,7 +154,8 @@
     "reported_effects": [
       "Fast, strong appetite suppression, often within the first week even at 0.5-2 mg",
       "Faster weight loss than on tirzepatide by many switchers' accounts, including people who had stalled",
-      "Some post better liver enzymes, triglycerides and blood sugar on bloodwork; energy is reported as both better and worse than on tirzepatide"
+      "Some post better liver enzymes, triglycerides and blood sugar on bloodwork; energy is reported as both better and worse than on tirzepatide",
+      "In 488 detailed r/Retatrutide posts from 2026, the most-mentioned effects were appetite suppression (14% of posts) and the end of 'food noise' (10%); about 9% discussed a plateau or stall"
     ],
     "reported_side_effects": [
       "Nausea, constipation, 'sulfur burps' and reflux as with other GLP-1 drugs, more with fast titration",
@@ -162,10 +163,73 @@
       "Dysesthesia: tingling, burning or sunburn-like skin sensitivity, a distinctive complaint that also appeared in trials",
       "Fatigue, poor sleep and flattened motivation at higher doses; lower alcohol tolerance",
       "Hair thinning around months 3-4",
+      "Share of those 488 posts naming each complaint: nausea 8%, fatigue 6%, raised heart rate 3%, constipation 3%, skin tingling 2.5% (how often it is mentioned, not how often it happens)",
       "Persistent doubt about product identity and dose; the FDA has warned about retatrutide sold 'for research purposes'"
     ],
-    "sources": "r/Retatrutide, r/RetatrutideGBP, r/Peptides and r/Biohackers threads, 2024-2026; self-reports, unverified; product identity and purity unknown",
-    "updated": "2026-10"
+    "results": {
+      "basis": "Titles of 91 r/Retatrutide progress posts from February to November 2026 that state both time on drug and weight lost (duplicates removed); percentages come from the 20 of them that give start and current weight. Almost all of these users inject grey-market 'research' retatrutide.",
+      "rows": [
+        {
+          "period": "1 month",
+          "median": "5.9 kg (13 lb)",
+          "range": "3.9–7.0 kg",
+          "n": 18
+        },
+        {
+          "period": "2 months",
+          "median": "9.1 kg (20 lb)",
+          "range": "6.8–15.4 kg",
+          "n": 16
+        },
+        {
+          "period": "3 months",
+          "median": "13.6 kg (30 lb)",
+          "range": "12.0–16.3 kg",
+          "n": 19
+        },
+        {
+          "period": "4–6 months",
+          "median": "19.0 kg (42 lb); about 16% of body weight in the 7 posts with both weights",
+          "range": "13.9–23.0 kg",
+          "n": 24
+        },
+        {
+          "period": "7–12 months",
+          "median": "31.8 kg (70 lb); about 25% of body weight in the 6 posts with both weights",
+          "range": "22.5–35.8 kg",
+          "n": 14
+        }
+      ],
+      "note": "The median pace is about 1 kg (2.2 lb) a week across the 86 posts covering four weeks or more, roughly in line with the phase 2 12 mg arm (−17.5% at 24 weeks, −24.2% at 48 weeks). Treat it as an upper bound: people who lose well are likelier to post, many also diet, train or add other drugs, and neither the product nor the dose can be checked."
+    },
+    "injection_sites": {
+      "basis": "Comments in 40 r/Retatrutide threads about injecting or injection sites (2,307 comments, mostly 2026); 90 users named where they inject, and one user can name several sites. Many of these threads were started by people with injection-site reactions, which pushes up the less common sites.",
+      "rows": [
+        {
+          "site": "Abdomen",
+          "share": 78,
+          "note": "usually around the navel"
+        },
+        {
+          "site": "Thigh",
+          "share": 30,
+          "note": "front or outer thigh"
+        },
+        {
+          "site": "Glute or flank",
+          "share": 27,
+          "note": "upper buttock, love handles"
+        },
+        {
+          "site": "Upper arm",
+          "share": 10,
+          "note": "back of the arm"
+        }
+      ],
+      "note": "The labels of the approved weekly injections semaglutide and tirzepatide list the abdomen, thigh and upper arm. A common thread tip is to move from the belly to the flanks, glutes or thighs after red, itchy welts; claims that one site absorbs faster or causes fewer side effects are untested."
+    },
+    "sources": "r/Retatrutide, r/RetatrutideGBP, r/Peptides and r/Biohackers threads, 2024-2026; self-reports, unverified; product identity and purity unknown; counts made from the Arctic Shift Reddit archive in November 2026",
+    "updated": "2026-11"
   },
   "related": ["tirzepatide", "semaglutide", "survodutide", "mazdutide", "glucagon", "liraglutide", "exenatide", "cagrilintide"],
   "references": [

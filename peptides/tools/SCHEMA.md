@@ -184,7 +184,22 @@ self-administer outside medical care (or use off-label at home).
   ],
   "reported_effects": ["what users say they notice, with how consistent the reports are"],
   "reported_side_effects": ["complaints users report"],
+  "results": {
+    "basis": "how the numbers were collected: which posts, how many, what period",
+    "rows": [{"period": "3 months", "median": "13.6 kg (30 lb)", "range": "12.0-16.3 kg", "n": 19}],
+    "note": "biases and caveats (self-selection, stacks, unknown product)"
+  },
+  "injection_sites": {
+    "basis": "how the tally was made",
+    "rows": [{"site": "Abdomen", "share": 62.5, "note": "around the navel, rotated"}],
+    "note": "caveats"
+  },
   "sources": "r/Peptides, r/... threads 2023-2026; self-reports, unverified, product purity unknown",
   "updated": "2026-10"
 }
 ```
+
+`results` and `injection_sites` are optional and only for peptides with enough posts to
+count. Each needs a `basis` saying exactly what was counted (subreddit, number of posts or
+comments, dates); `share` is a percentage of the counted mentions. Medians and ranges are of
+self-reports only and must never be presented as expected outcomes.

@@ -39,7 +39,9 @@ SPEC = {
     "market": {"note": str, "figures": [{"label": str, "value": str, "source": str}]},
     "community": {"summary": str, "sources": str,
                   "protocols": [{"label": str, "dose": str, "frequency": str, "duration": str}],
-                  "reported_effects": [str], "reported_side_effects": [str]},
+                  "reported_effects": [str], "reported_side_effects": [str],
+                  "results": {"basis": str, "note": str, "rows": [{"period": str, "median": str, "range": str}]},
+                  "injection_sites": {"basis": str, "note": str, "rows": [{"site": str, "note": str}]}},
 }
 # fields that may legitimately stay in Latin script (names, codes, short technical labels)
 MAY_STAY = {"name", "short", "value", "source", "dose"}

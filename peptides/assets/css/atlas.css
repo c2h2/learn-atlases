@@ -509,3 +509,12 @@ svg.wheel { width: 100%; max-width: 330px; display: block; margin: 0 auto; }
 :lang(zh) i, :lang(zh) em { font-style: normal; }
 .reg-alt, .alt-name { font-weight: 500; color: var(--ink-3); font-size: 0.8125rem; font-stretch: 100%; margin-left: 6px; }
 .hero .alt-name { display: block; margin: 10px 0 0; font-size: 1.05rem; font-weight: 600; font-stretch: 112%; letter-spacing: 0; }
+
+/* community: injection-site bars */
+.cm-bars { display: grid; gap: 8px; max-width: 760px; }
+.cm-bar { display: grid; grid-template-columns: minmax(150px, 220px) 1fr 56px; align-items: center; gap: 12px; }
+.cm-l { display: flex; flex-direction: column; line-height: 1.25; }
+.cm-t { height: 12px; border-radius: 6px; background: var(--rule); overflow: hidden; }
+.cm-t i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+.cm-v { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+@media (max-width: 560px) { .cm-bar { grid-template-columns: 1fr 48px; } .cm-t { grid-column: 1 / -1; grid-row: 2; } }
