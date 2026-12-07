@@ -7,12 +7,29 @@
   "order": 230,
   "tagline": "Drug targets and binding, pharmacokinetics, hits and leads, structure–activity relationships, structure-based design, case studies, biologics and drug development",
   "summary": "Medicinal chemistry applies chemistry to the discovery and design of medicines. This course explains drug targets and how drugs bind to them, how the body absorbs, distributes and clears drugs, how leads are found and optimised through structure–activity relationships and structure-based design, and follows case studies, newer modalities such as peptides and antibodies, and the path from candidate to approved medicine. It is for education only, not medical advice.",
-  "overview": [],
+  "overview": [
+    "Medicinal chemistry is the application of chemistry to the discovery, design and development of medicines. Its subject is a molecule that must do several incompatible things at once: bind one macromolecule among tens of thousands tightly enough to change what it does, survive the acid of the stomach and the oxidising enzymes of the liver, cross membranes, stay in the body long enough to act and not so long as to accumulate, and be manufacturable by the tonne at reasonable cost. Almost every property is in tension with another — affinity is bought most cheaply with lipophilic bulk, and lipophilic bulk is what ruins solubility, selectivity and clearance — so the subject is less a collection of facts than a discipline of trade-offs made quantitatively.",
+    "The course runs in the order a project does. The first three chapters build the quantitative core: the kinds of macromolecule drugs bind and how occupancy relates to concentration; the intermolecular forces, thermodynamics and kinetics of binding, with agonists, antagonists and dose–response; and absorption, distribution, metabolism and excretion, with $\\log D$, drug-likeness and the cytochrome P450 enzymes. The next three are about optimisation: how hits are found by screening, natural products and fragments and triaged honestly; how structure–activity relationships, bioisosteres and Hansch analysis turn a hit into a lead; and how protein structures, docking and free-energy calculations let the next compound be chosen rather than guessed. The last three look outward: four classes of medicine told as design histories, the modalities beyond small molecules, and the path from candidate to approved product.",
+    "Everything is done with numbers. A factor of ten in $K_\\mathrm{d}$ is $5.71\\ \\mathrm{kJ\\,mol^{-1}}$ at $298\\ \\mathrm{K}$, a buried methylene is worth $2$–$3\\ \\mathrm{kJ\\,mol^{-1}}$, a hydrogen bond in water rarely more than $5$, and a tenfold selectivity ratio is only $5.7$ — which is why selectivity must be designed and why scoring functions accurate to one order of magnitude cannot rank close analogues. The same discipline applies to $\\mathrm{IC_{50}}$ values that depend on the substrate concentration used, to ligand efficiencies that inherit every assay artefact behind them, and to safety margins that change fivefold when protein binding is taken into account. Learn to convert between $K_\\mathrm{d}$, $\\mathrm{p}K_\\mathrm{d}$ and free energy without thinking, and most of the subject's reasoning becomes available.",
+    "The prerequisites are the mechanism, functional-group and stereochemistry chapters of Organic Chemistry I and II and the protein structure, enzyme kinetics and metabolism chapters of Biochemistry; the free energies and equilibria are those of General Chemistry II and the thermodynamics course. The course is for education only and is not medical advice: drugs, doses and diseases appear to illustrate chemistry, no value in these chapters is a dose or a treatment instruction, and clinical decisions belong to clinicians following current guidelines. Safety and legal constraints are observed throughout: syntheses are described only as named strategies, and no preparative procedure for any controlled or hazardous substance appears."
+  ],
   "prerequisites": [
     "organic-2",
     "biochemistry"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Classify drug targets by family and mechanism, and calculate fractional occupancy, selectivity ratios and their free-energy equivalents from dissociation constants.",
+    "Convert between $K_\\mathrm{d}$, $\\mathrm{IC_{50}}$, $K_\\mathrm{I}$ and binding free energy, applying the Cheng–Prusoff relation and stating the assay conditions under which each comparison is valid.",
+    "Account for binding affinity in terms of hydrogen bonding, electrostatics, dispersion, the hydrophobic effect and the entropy of the ligand, and interpret calorimetric and kinetic measurements of binding.",
+    "Predict how ionisation and lipophilicity control partitioning, calculate $\\log D$ from $\\log P$ and $\\mathrm{p}K_\\mathrm{a}$, and apply drug-likeness rules as the empirical guides they are.",
+    "Calculate clearance, volume of distribution, half-life and accumulation from plasma concentration data, and predict hepatic clearance from in vitro intrinsic clearance with the well-stirred model.",
+    "Evaluate a screening campaign quantitatively using $Z'$, hit rates, false-positive arithmetic and ligand efficiency, and judge whether a fragment growth or linking step earned its atoms.",
+    "Derive and apply Hammett and Hansch relationships, propose bioisosteric replacements with reasons, and recognise the limits of additivity in structure–activity data.",
+    "Read a protein structure critically — resolution, $R_\\mathrm{free}$, B factors, waters and protonation states — and explain what docking, scoring and free-energy perturbation can and cannot predict.",
+    "Explain the design logic of the β-lactam antibiotics, ACE inhibitors, statins and kinase inhibitors, including mechanism-based inactivation, prodrugs, transition-state mimicry and conformational selectivity.",
+    "Choose a modality for a given target among small molecules, peptides, antibodies, oligonucleotides and degraders, and justify the choice from the target's location, interface and turnover.",
+    "Interpret a development package: exposure margins and allometric scaling, impurity limits from a threshold of toxicological concern, adiabatic temperature rise and process mass intensity, and the power calculation behind a clinical trial."
+  ],
   "chapters": [
     {
       "slug": "drug-targets",
@@ -88,7 +105,166 @@
       ]
     }
   ],
-  "history": [],
-  "references": [],
-  "next": []
+  "history": [
+    {
+      "year": 1868,
+      "title": "Crum Brown and Fraser relate structure to physiological action",
+      "detail": "Alexander Crum Brown and Thomas Fraser, comparing alkaloids with their quaternary ammonium derivatives, conclude that physiological action is a function of chemical constitution — the first explicit statement of a structure–activity relationship.",
+      "people": [
+        "Alexander Crum Brown",
+        "Thomas Fraser"
+      ]
+    },
+    {
+      "year": 1897,
+      "title": "Acetylation of salicylic acid at Bayer",
+      "detail": "Felix Hoffmann prepares acetylsalicylic acid, marketed as aspirin in 1899; the acetyl group both improves tolerability and, as John Vane showed in 1971, acetylates the active-site serine of cyclooxygenase.",
+      "people": [
+        "Felix Hoffmann",
+        "John Vane"
+      ]
+    },
+    {
+      "year": 1909,
+      "title": "Ehrlich's arsenical and the idea of a chemotherapeutic index",
+      "detail": "Paul Ehrlich and Sahachiro Hata identify compound 606 (arsphenamine) after systematic screening of arsenical analogues, and Ehrlich formulates selective toxicity and the ratio of curative to toxic dose as the aim of design.",
+      "people": [
+        "Paul Ehrlich",
+        "Sahachiro Hata"
+      ]
+    },
+    {
+      "year": 1935,
+      "title": "Sulfanilamide explains Prontosil",
+      "detail": "Daniel Bovet and Jacques Tréfouël show that the azo dye Prontosil, found active by Gerhard Domagk in 1932, is a prodrug reduced in vivo to sulfanilamide — the first antibacterial drug class, and the first prodrug understood as such.",
+      "people": [
+        "Gerhard Domagk",
+        "Daniel Bovet",
+        "Jacques Tréfouël"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "The structure of penicillin",
+      "detail": "Dorothy Hodgkin's X-ray analysis settles the β-lactam structure of penicillin, isolated and shown to cure infection by Howard Florey, Ernst Chain and colleagues in 1940–41; 6-aminopenicillanic acid in 1959 made the class semi-synthetic.",
+      "people": [
+        "Dorothy Hodgkin",
+        "Howard Florey",
+        "Ernst Chain"
+      ]
+    },
+    {
+      "year": 1964,
+      "title": "Hansch and Fujita make structure–activity analysis quantitative",
+      "detail": "Corwin Hansch and Toshio Fujita correlate biological activity with the partition coefficient and electronic substituent constants, founding QSAR and introducing the substituent constant π.",
+      "people": [
+        "Corwin Hansch",
+        "Toshio Fujita"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Ligands designed from a protein structure",
+      "detail": "Christopher Beddell, Peter Goodford and colleagues design benzaldehydes for the central cavity of haemoglobin and show they alter its oxygen affinity as predicted: the beginning of structure-based drug design. Akira Endo reports the first HMG-CoA reductase inhibitor in the same year.",
+      "people": [
+        "Christopher Beddell",
+        "Peter Goodford",
+        "Akira Endo"
+      ]
+    },
+    {
+      "year": 1977,
+      "title": "Captopril designed on a model of the target",
+      "detail": "David Cushman and Miguel Ondetti publish the design of an angiotensin-converting enzyme inhibitor reasoned from the structure of carboxypeptidase A and from by-product analogues, exchanging a carboxylate for a zinc-binding thiol; approved in 1981.",
+      "people": [
+        "David Cushman",
+        "Miguel Ondetti"
+      ]
+    },
+    {
+      "year": 1997,
+      "title": "Lipinski's rule of five",
+      "detail": "Christopher Lipinski, Franco Lombardo, Beryl Dominy and Paul Feeney analyse compounds that reached phase 2 and distil the physical-property limits associated with oral absorption, making drug-likeness an explicit design criterion.",
+      "people": [
+        "Christopher Lipinski",
+        "Franco Lombardo",
+        "Beryl Dominy",
+        "Paul Feeney"
+      ]
+    },
+    {
+      "year": 2001,
+      "title": "Imatinib, and targeted degradation",
+      "detail": "Imatinib is approved for chronic myeloid leukaemia, and the structure from John Kuriyan's group explains its selectivity for the inactive DFG-out conformation of ABL; in the same year Kathleen Sakamoto, Raymond Deshaies and Craig Crews demonstrate targeted protein degradation with a bifunctional molecule.",
+      "people": [
+        "Brian Druker",
+        "Nicholas Lydon",
+        "Jürg Zimmermann",
+        "Craig Crews",
+        "Raymond Deshaies"
+      ]
+    },
+    {
+      "year": 2021,
+      "title": "Structure prediction becomes routine",
+      "detail": "John Jumper and colleagues report AlphaFold2, which predicts protein folds from sequence with near-experimental accuracy for most proteins, changing the starting point of structure-based design while leaving the problems of conformation, water and protonation untouched.",
+      "people": [
+        "John Jumper",
+        "Demis Hassabis"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "An Introduction to Medicinal Chemistry",
+      "authors": "Graham L. Patrick",
+      "year": 2023,
+      "note": "Seventh edition. The standard undergraduate text and the natural main reference for this course: targets, pharmacokinetics, optimisation and a long set of case studies, all explained chemically."
+    },
+    {
+      "title": "The Organic Chemistry of Drug Design and Drug Action",
+      "authors": "Richard B. Silverman and Mark W. Holladay",
+      "year": 2022,
+      "note": "Fourth edition. The mechanistic companion to Patrick: enzyme and receptor chemistry, prodrugs, covalent inhibition and metabolism treated as physical organic chemistry."
+    },
+    {
+      "title": "Burger's Medicinal Chemistry, Drug Discovery and Development",
+      "authors": "Donald J. Abraham and David P. Rotella (editors)",
+      "year": 2010,
+      "note": "Seventh edition, eight volumes. The reference work to consult for a target family, a drug class or a development topic in depth."
+    },
+    {
+      "title": "The Practice of Medicinal Chemistry",
+      "authors": "Camille G. Wermuth, David Aldous, Pierre Raboisson and Didier Rognan (editors)",
+      "year": 2015,
+      "note": "Fourth edition. Practical chapters by practitioners on pharmacophores, bioisosterism, lead optimisation, physical properties and the design of analogue series."
+    },
+    {
+      "title": "Structure and Mechanism in Protein Science",
+      "authors": "Alan Fersht",
+      "year": 1999,
+      "note": "The physical-chemical foundation behind binding and catalysis: free-energy analysis of complexes, kinetics and the limits of additivity."
+    },
+    {
+      "title": "Experimental and Computational Approaches to Estimate Solubility and Permeability in Drug Discovery and Development Settings",
+      "authors": "Christopher A. Lipinski, Franco Lombardo, Beryl W. Dominy and Paul J. Feeney",
+      "year": 1997,
+      "note": "Advanced Drug Delivery Reviews 23, 3–25. The rule-of-five paper: worth reading in the original for how carefully its authors stated what it does and does not mean."
+    },
+    {
+      "title": "Pharmacokinetics and Metabolism in Drug Design",
+      "authors": "Dennis A. Smith, Charlotte Allerton, Amit S. Kalgutkar, Han van de Waterbeemd and Don K. Walker",
+      "year": 2012,
+      "note": "Third edition. Short and quantitative on clearance, volume of distribution, protein binding, metabolism and how physical properties drive all of them."
+    },
+    {
+      "title": "The Molecular Basis of Drug Design",
+      "authors": "Hugo Kubinyi and Gerhard Müller (editors), Methods and Principles in Medicinal Chemistry",
+      "year": 2004,
+      "note": "Volumes on QSAR, docking and scoring, and virtual screening; the place to follow up the computational chapters and their validation literature."
+    }
+  ],
+  "next": [
+    "green-chemistry"
+  ]
 }
