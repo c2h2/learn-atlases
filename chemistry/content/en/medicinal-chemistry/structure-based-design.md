@@ -50,7 +50,7 @@ Four misreadings waste more synthesis than any other error in structure-based de
 f: sqrt(x/(8*pi^2))
 x: 0, 100
 y: 0, 1.2
-hlines: 0.5, 1.0
+hlines: 0.5; 1.0
 points: 20,0.5; 40,0.71; 80,1.01
 labels: u_\mathrm{rms}/\text{Å}
 caption: Root-mean-square atomic displacement $u_\mathrm{rms} = \sqrt{B/8\pi^2}$ against the B factor, from [[#eq-bfac]]; the marked points are the three atom classes of [[#ex-bfactor]]. The guide line at $0.5\ \text{Å}$ is about a third of a C–C bond, the one at $1.0\ \text{Å}$ the point where coordinates stop carrying design information. The square root is steep at small $B$ and flat at large $B$, so the difference between $B = 10$ and $30\ \text{Å}^2$ matters far more than that between $70$ and $90\ \text{Å}^2$.

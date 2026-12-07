@@ -213,7 +213,7 @@ x: 250, 600
 y: -10, 10
 sliders: dH=57:0:120:1; dS=176:0:400:1
 labels: \ln K
-vlines: 298, 350
+vlines: 298; 350
 caption: The van 't Hoff line $\ln K = -\Delta_\mathrm{r}H^\circ/(RT) + \Delta_\mathrm{r}S^\circ/R$ against temperature for the sliders $\Delta_\mathrm{r}H^\circ$ (in $\mathrm{kJ\,mol^{-1}}$) and $\Delta_\mathrm{r}S^\circ$ (in $\mathrm{J\,K^{-1}\,mol^{-1}}$); the defaults are the $\mathrm{N_2O_4}$ dissociation values, and the vertical lines mark $298$ and $350\,\mathrm{K}$, where the line passes through $\ln K = -1.9$ and $+1.6$ — the $K = 0.148$ and $4.53$ of the worked example. The line is straight in $1/T$ and crosses zero at $T^* = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ$. Slide $\Delta_\mathrm{r}H^\circ$ negative and the tilt reverses: exothermic reactions lose $K$ to heat, which is the ammonia synthesis problem in one glance.
 :::
 
