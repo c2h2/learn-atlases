@@ -273,7 +273,7 @@ Coefficients on stationary regressors (differences, or deviations from cointegra
 :::
 :::
 
-::: exercise System AIC {level=2 check="2"}
+::: exercise System AIC {level=2 check="1"}
 A bivariate VAR is estimated at $p = 1$ and $p = 2$ on $T = 200$. Suppose $\log\det\hat\Sigma$ equals $0.10$ at $p = 1$ and $0.08$ at $p = 2$. Using $\mathrm{AIC} = T\log\det\hat\Sigma + 2k$ with $k = n(np+1)$, which $p$ does AIC pick? (Enter $1$ or $2$.)
 ::: solution
 For $n=2$, $k = 2(2p+1)$: $k_1 = 6$, $k_2 = 10$. $\mathrm{AIC}(1) = 200\times 0.10 + 12 = 32$, $\mathrm{AIC}(2) = 200\times 0.08 + 20 = 36$. AIC picks $p = 1$.

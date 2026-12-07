@@ -273,7 +273,7 @@ $Z$在真实信息集中，而不在二元信息集中。若$Z$以一个滞后�
 :::
 :::
 
-::: exercise 系统AIC {level=2 check="2"}
+::: exercise 系统AIC {level=2 check="1"}
 在$T = 200$上以$p = 1$和$p = 2$估计一个二元VAR。设$\log\det\hat\Sigma$在$p = 1$时等于$0.10$，在$p = 2$时等于$0.08$。用$\mathrm{AIC} = T\log\det\hat\Sigma + 2k$，$k = n(np+1)$，AIC选择哪个$p$？（输入$1$或$2$。）
 ::: solution
 对$n=2$，$k = 2(2p+1)$：$k_1 = 6$，$k_2 = 10$。$\mathrm{AIC}(1) = 200\times 0.10 + 12 = 32$，$\mathrm{AIC}(2) = 200\times 0.08 + 20 = 36$。AIC选择$p = 1$。
