@@ -198,7 +198,7 @@ $\mathrm{[Mo_2Cl_8]^{4-}}$ 的 Mo–Mo 键级是多少？两个 $\mathrm{MoCl_4}
 ::: exercise 铁(III) 的酸性 {level=2 check="2.27"}
 取 $\mathrm{[Fe(H_2O)_6]^{3+}}$ 的 $\mathrm{p}K_\mathrm{a} = 2.2$，忽略进一步的水解与聚合，求 $0.010\ \mathrm{mol\,dm^{-3}}$ 硝酸铁(III) 溶液的 pH。同样的处理对久置的 $0.10\ \mathrm{mol\,dm^{-3}}$ 溶液为什么不再好用？（pH 保留三位有效数字。）
 ::: solution
-$K_\mathrm{a} = 10^{-2.2} = 6.31\times10^{-3}$。令 $x = [\mathrm{H^+}]$：$x^2/(0.010 - x) = 6.31\times10^{-3}$，即 $x^2 + 6.31\times10^{-3}x - 6.31\times10^{-5} = 0$，得 $x = 5.39\times10^{-3}\ \mathrm{mol\,dm^{-3}}$（近似 $x \ll c$ 在此严重失效）。pH $= 2.27$。浓度更高且久置时，$\mathrm{[Fe(OH)(H_2O)_5]^{2+}}$ 会二聚成氧桥或羟桥的 $\mathrm{[Fe_2(\mu\text{-}OH)_2(H_2O)_8]^{4+}$，继而聚合成胶态的氧化氢氧化物，释放更多酸；单个 $\mathrm{p}K_\mathrm{a}$ 不再能描述溶液。这就是铁(III) 储备液必须酸化保存的原因。
+$K_\mathrm{a} = 10^{-2.2} = 6.31\times10^{-3}$。令 $x = [\mathrm{H^+}]$：$x^2/(0.010 - x) = 6.31\times10^{-3}$，即 $x^2 + 6.31\times10^{-3}x - 6.31\times10^{-5} = 0$，得 $x = 5.39\times10^{-3}\ \mathrm{mol\,dm^{-3}}$（近似 $x \ll c$ 在此严重失效）。pH $= 2.27$。浓度更高且久置时，$\mathrm{[Fe(OH)(H_2O)_5]^{2+}}$ 会二聚成氧桥或羟桥的 $\mathrm{[Fe_2(\mu\text{-}OH)_2(H_2O)_8]^{4+}}$，继而聚合成胶态的氧化氢氧化物，释放更多酸；单个 $\mathrm{p}K_\mathrm{a}$ 不再能描述溶液。这就是铁(III) 储备液必须酸化保存的原因。
 :::
 :::
 
