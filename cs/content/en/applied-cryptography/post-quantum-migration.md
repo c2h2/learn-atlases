@@ -87,7 +87,7 @@ For forward secrecy the client deletes $dk$ and both sides delete $k$ after the 
 
 ## Hybrid key exchange
 
-ML-KEM is new. Its underlying problem has been studied for some two decades, far less than factoring, and the summer of 2022 saw two candidates from the same standardisation process (Rainbow and SIKE) broken outright by classical attacks. Its implementations are newer still. On the other side, elliptic-curve Diffie–Hellman is mature but falls to Shor's algorithm, and the events of late 2026 are a reminder that classical cryptanalysis does not stand still either ([[applied-cryptography/p256-2026]]). A **hybrid** key exchange runs one of each and derives the session key from both secrets, so that an attacker must break both.
+ML-KEM is new. Its underlying problem has been studied for some two decades, far less than factoring, and the summer of 2022 saw two candidates from the same standardisation process (Rainbow and SIKE) broken outright by classical attacks. Its implementations are newer still. On the other side, elliptic-curve Diffie–Hellman is mature but falls to Shor's algorithm, and it would be unwise to assume that classical cryptanalysis stands still either ([[applied-cryptography/p256-2026]] discusses the advisories of December 2026). A **hybrid** key exchange runs one of each and derives the session key from both secrets, so that an attacker must break both.
 
 ::: definition Combiner {#def-combiner}
 Let two key-establishment schemes produce shared secrets $k_1$ and $k_2$ and public transcripts $\tau_1$, $\tau_2$ (the shares or ciphertexts exchanged). A **combiner** derives the session key as
