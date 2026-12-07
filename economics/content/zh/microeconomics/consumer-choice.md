@@ -50,7 +50,7 @@ $$ {#eq-foc}
 拉格朗日函数[[#eq-lagrange]]的一阶条件是$\partial\mathcal{L}/\partial x_i = u_i - \lambda p_i = 0$与$\partial\mathcal{L}/\partial\lambda = m - \mathbf{p}\cdot\mathbf{x} = 0$。（由于$\mathbf{p} \neq \mathbf{0}$，约束规范条件成立。）用两个$u_i = \lambda p_i$方程相除即得MRS形式。$\lambda = \partial v/\partial m$是对$\mathcal{L}$应用包络定理的结果：把最大化后的拉格朗日函数对$m$求导时，$\mathbf{x}$与$\lambda$保持在其最优值上，剩下$\partial\mathcal{L}/\partial m = \lambda$。$\lambda$的非负性来自$u$的单调性。
 :::
 
-二阶条件：如果$u$拟凹，那么满足[[#eq-foc]]的点就是最大值点（对严格拟凹的$u$，[[mathematical-economics/constrained-optimisation]]中的加边海塞矩阵条件自动成立）。我们在例题中不检验加边海塞矩阵；我们选用已知拟凹的函数形式。
+二阶条件：如果$u$拟凹，那么满足[[#eq-foc]]的点就是最大值点（对严格拟凹的$u$，[[mathematical-economics/constrained-optimisation]]中的加边黑塞矩阵条件自动成立）。我们在例题中不检验加边黑塞矩阵；我们选用已知拟凹的函数形式。
 
 当非负约束$x_k \ge 0$可能起作用时，一阶条件变为库恩-塔克条件：
 
