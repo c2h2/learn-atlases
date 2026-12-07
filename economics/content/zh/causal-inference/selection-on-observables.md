@@ -191,11 +191,11 @@ caption: logistic倾向$e(x) = (1+e^{-(x-a)})^{-1}$。移动$a$以平移得分�
 :::
 
 ::: history
-**1983年，罗森鲍姆（Paul Rosenbaum）与鲁宾（Donald Rubin）。** “The Central Role of the Propensity Score in Observational Studies for Causal Effects”（*Biometrika*）证明了[[#thm-pscore]]，并提议在$e(x)$上分层与匹配。该文是应用工作谈论倾向得分的原因。
+**1983年，罗森鲍姆（Paul Rosenbaum）与鲁宾（Donald Rubin）。** *The Central Role of the Propensity Score in Observational Studies for Causal Effects*（*Biometrika*）证明了[[#thm-pscore]]，并提议在$e(x)$上分层与匹配。该文是应用工作谈论倾向得分的原因。
 
 **1986年与1999年，拉隆德与德赫贾–瓦哈巴。** 拉隆德的*AER*批评表明当时使用的可观测选择估计量未能通过实验检验。德赫贾与瓦哈巴的*JASA*回应表明，在倾向得分上匹配，加上共同支撑限制与两年处理前收入，可以恢复NSW基准——同样重要的是，结果依赖于那些选择。
 
-**1998年，安格里斯特（Joshua Angrist）。** “Estimating the Labor Market Impact of Voluntary Military Service Using Social Security Data on Military Applicants”（*Econometrica*）导出了带虚拟协变量的OLS的方差加权解释，即其原始设定中的[[#prop-ols-weights]]。
+**1998年，安格里斯特（Joshua Angrist）。** *Estimating the Labor Market Impact of Voluntary Military Service Using Social Security Data on Military Applicants*（*Econometrica*）导出了带虚拟协变量的OLS的方差加权解释，即其原始设定中的[[#prop-ols-weights]]。
 :::
 
 ## 通向何处

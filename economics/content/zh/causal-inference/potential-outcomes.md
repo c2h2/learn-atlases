@@ -226,7 +226,7 @@ $$ {#eq-reg}
 :::
 :::
 
-[[#ex-reg-bias]]中的数字可用`numpy.random.default_rng(42)`抽取$X$、$u$与$v$，并以$\hat\beta = (X^\T X)^{-1} X^\T y$做OLS来复现。
+[[#ex-reg-bias]]中的数字可用`numpy.random.default_rng(42)`抽取$X$、$u$与$v$，并以$\hat\beta = (X\T X)^{-1} X\T y$做OLS来复现。
 
 ## 因果图
 
