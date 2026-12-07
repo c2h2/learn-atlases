@@ -53,7 +53,7 @@ $$ {#eq-sat-condition}
 - [x] 三极管区，因为$V_D = 0.6\,\mathrm{V}$低于$V_G - V_{th} = 0.7\,\mathrm{V}$。
 - [ ] 饱和区，因为$V_{DS} = 0.4\,\mathrm{V}$小于$V_{GS} = 1.0\,\mathrm{V}$。
 ::: solution
-$V_{GS} = 1.0\,\mathrm{V} > V_{th}$，所以存在沟道。过驱动电压为$V_{OV} = 0.5\,\mathrm{V}$，而$V_{DS} = 0.4\,\mathrm{V} < V_{OV}$，所以沟道未被夹断：三极管区。检验式[[#eq-sat-condition]]不用计算$V_{DS}$就给出同样的答案：漏极不得低于$V_G - V_{th} = 0.7\,\mathrm{V}$，而它在$0.6\,\mathrm{V}$。拿$V_{DS}$与$V_{GS}$而不是与$V_{OV}$比较，是一个常见的失误。
+$V_{GS} = 1.0\,\mathrm{V} > V_{th}$，所以存在沟道。过驱动电压为$V_{OV} = 0.5\,\mathrm{V}$，而$V_{DS} = 0.4\,\mathrm{V} < V_{OV}$，所以沟道未被夹断：三极管区。用[[#eq-sat-condition]]检验，不必计算$V_{DS}$也能得到同样的答案：漏极不得低于$V_G - V_{th} = 0.7\,\mathrm{V}$，而它在$0.6\,\mathrm{V}$。拿$V_{DS}$与$V_{GS}$而不是与$V_{OV}$比较，是一个常见的失误。
 :::
 :::
 
