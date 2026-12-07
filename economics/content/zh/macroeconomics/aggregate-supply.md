@@ -152,7 +152,7 @@ $\beta=0.5$，$u_n=5\%$，$\pi$当前为8%，并预期保持在8%。中央银行
 [[macroeconomics/ad-as-and-stabilisation]]把SRAS与AD放在一起，研究冲击、时滞、规则与卢卡斯批判。[[business-cycles/nominal-rigidities]]与[[business-cycles/new-keynesian-model]]用卡尔沃定价与一个三方程系统取代[[#eq-sras]]。开放经济的供给冲击与输入型通货膨胀属于[[international-finance]]。
 
 ::: history
-**1958年，A. W. 菲利普斯（A. W. Phillips）。** 《1861—1957年英国失业与货币工资变化率之间的关系》（“The Relation Between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861–1957”，*Economica*）画出了一张向下倾斜的散点图，萨缪尔森与索洛（1960）把它转换为美国的通货膨胀-失业菜单。**1968年，米尔顿·弗里德曼（Milton Friedman）；1967—68年，埃德蒙·费尔普斯（Edmund Phelps）。** 自然率假说与附加预期的菲利普斯曲线。**1972年，罗伯特·卢卡斯（Robert Lucas）。** 《预期与货币中性》（“Expectations and the Neutrality of Money”，*Journal of Economic Theory*）由不完全信息推导出意外供给函数，并由此得出被预期到的货币的政策无效性。**1980年，约翰·泰勒（John Taylor）；1983年，吉列尔莫·卡尔沃（Guillermo Calvo）。** 交错工资合同与常数风险率的黏性价格模型，是新凯恩斯供给面的两大工作马。
+**1958年，A. W. 菲利普斯（A. W. Phillips）。** 《1861—1957年英国失业与货币工资变化率之间的关系》（*The Relation Between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861–1957*，Economica）画出了一张向下倾斜的散点图，萨缪尔森与索洛（1960）把它转换为美国的通货膨胀-失业菜单。**1968年，米尔顿·弗里德曼（Milton Friedman）；1967—68年，埃德蒙·费尔普斯（Edmund Phelps）。** 自然率假说与附加预期的菲利普斯曲线。**1972年，罗伯特·卢卡斯（Robert Lucas）。** 《预期与货币中性》（“Expectations and the Neutrality of Money”，*Journal of Economic Theory*）由不完全信息推导出意外供给函数，并由此得出被预期到的货币的政策无效性。**1980年，约翰·泰勒（John Taylor）；1983年，吉列尔莫·卡尔沃（Guillermo Calvo）。** 交错工资合同与常数风险率的黏性价格模型，是新凯恩斯供给面的两大工作马。
 :::
 
 ::: summary
