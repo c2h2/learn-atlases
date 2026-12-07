@@ -141,7 +141,7 @@ Mass shooting begins in the summer of 1941. The year is 1941. Wannsee is 1942 an
 :::
 :::
 
-:::exercise Month of the meeting {level=1 check="January"}
+:::exercise Month of the meeting {level=1}
 In which month of 1942 is the Wannsee conference? (Enter the month.)
 :::solution
 The conference is 20 January 1942. The month is January. December 1941, when Chełmno begins, is the previous month and the previous year. The answer is January.

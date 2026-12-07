@@ -43,8 +43,6 @@ title: Jeans parameter for atomic hydrogen, stylised
 f: 30-15*x
 x: 0.3, 1.6
 y: 0, 25
-xlabel: distance from the Sun (AU)
-ylabel: Jeans parameter (stylised)
 labels: retention strength
 caption: A stylised decline of hydrogen retention with distance - the true values depend on exospheric temperature, which falls with distance and partly offsets gravity's decline, so the real gradient is shallower and Mercury's dayside is not the easiest place to keep hydrogen. The lesson of the slope is nonetheless real: from Mercury to Mars the ability to hold light gases degrades steadily, and the isotope fossils (Venus's 100x terrestrial D/H, Mars's 6x, Earth's 1.6x) are the measured record of how much hydrogen each world lost down that gradient, four billion years before anyone could measure a rate.
 :::

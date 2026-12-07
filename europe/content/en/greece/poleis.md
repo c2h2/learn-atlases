@@ -177,14 +177,14 @@ Both dates are BCE, so subtract: 594 minus 508 is 86. Check by addition: 508 plu
 :::
 :::
 
-:::exercise Name the colony {level=1 check="polis"}
+:::exercise Name the colony {level=1}
 A mother-city sends settlers overseas. They make laws, elect or appoint their own magistrates, and later fight the mother-city. In the vocabulary of this chapter, what is the settlement: a county, a province, or a polis? (Enter one word: county, province, or polis.)
 :::solution
 [[#def-colony]] says a colony is a new polis. Fighting the mother-city is the behaviour of a separate citizen community, not of a county or a province of a Greek state. There is no Greek state for it to be a province of. The answer is polis.
 :::
 :::
 
-:::exercise What kind of date {level=1 check="tradition"}
+:::exercise What kind of date {level=1}
 The chronology calls 776 BCE the traditional date of the first Olympic games, and it says this is a later tradition, not a documented birth of a Greek nation. In one word, do we treat 776 BCE here as a tradition or as a foundation? (Enter tradition or foundation.)
 :::solution
 The lesson follows the chronology. The numeral is printed because the tradition is real as a tradition. It is not printed as the founding year of a nation. The answer is tradition.

@@ -43,8 +43,6 @@ title: Front width under upwind advection
 f: 10*sqrt(1 + x/5)
 x: 0, 60
 y: 8, 40
-xlabel: time (days)
-ylabel: front width (km)
 labels: upwind, 100 km grid
 caption: A sharp front advected by the first-order upwind scheme broadens as the square root of time, exactly like a diffusive process, with effective diffusivity u*Delta-x/2 (5e5 m2/s at 10 m/s and a 100 km cell; the plotted magnitudes are toy-scaled, the square-root shape is the physics). The physical front it should represent has not moved at all; the arithmetic has erased it in a month. Square-root-of-time spreading of observed tracer fronts in coarse models is the field signature of this fake diffusion, and the reason transport-scheme upgrades change climate sensitivity by changing nothing but the advection code.
 :::

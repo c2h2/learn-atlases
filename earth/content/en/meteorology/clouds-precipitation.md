@@ -13,7 +13,7 @@ The curve of $e/e_s$ against $r$ has a maximum, the **critical supersaturation**
 :::
 
 ::: proof
-The first term of the Köhler equation is the Kelvin effect: equating the chemical potential of liquid at a curved surface to that of the vapour gives $\RT \ln(e/e_s) = M_w p_L$, with the Laplace pressure $p_L = 2\sigma/r$, whence the exponential. The second is Raoult's law for a solution: the vapour pressure is lowered by the mole fraction of solute, which for a fixed mass of solute $n_s$ moles and van't Hoff factor $i$ in a droplet of volume $4\pi r^3/3$ is $n_s i/(n_w) \approx n_s i M_w/(\rho_w V)$.
+The first term of the Köhler equation is the Kelvin effect: equating the chemical potential of liquid at a curved surface to that of the vapour gives $RT \ln(e/e_s) = M_w p_L$, with the Laplace pressure $p_L = 2\sigma/r$, whence the exponential. The second is Raoult's law for a solution: the vapour pressure is lowered by the mole fraction of solute, which for a fixed mass of solute $n_s$ moles and van't Hoff factor $i$ in a droplet of volume $4\pi r^3/3$ is $n_s i/(n_w) \approx n_s i M_w/(\rho_w V)$.
 
 The two terms have opposite signs and different powers of $r$: the Kelvin term goes as $1/r$ and dominates at large radius, the solute term as $1/r^3$ and dominates at small. Their sum therefore has a maximum, found by setting the derivative to zero. For an ammonium sulphate particle of $0.1\ \mu\mathrm{m}$ dry radius the maximum is at $r \approx 0.15\ \mu\mathrm{m}$ and a supersaturation of $0.4\%$, and for a sea-salt particle of the same size at $0.08\ \mu\mathrm{m}$ and $0.1\%$ — which is why sea salt activates at the small supersaturations found in a shallow marine cloud and why a pollution particle must wait for a stronger updraught. ∎
 :::

@@ -199,7 +199,7 @@ Graded bedding and cross-lamination survive as a geometry even when the minerals
 :::
 :::
 
-::: exercise Unconformity types {level=1 check="disconformity"}
+::: exercise Unconformity types {level=1}
 Two parallel limestone beds are separated by a surface with iron-stained cobbles, a palaeosol and brackish oysters. What kind of unconformity is it, and what does the evidence show?
 ::: solution
 A **disconformity**: parallel beds, so no angular discordance, but the soil, the oxidised cobbles and the brackish oysters all show that the sea went away and the surface was weathered. The gap is proven by the fossils and the palaeosol, not by the geometry.
@@ -213,7 +213,7 @@ Maximum possible thickness $= 0.12\ \mathrm{mm\,yr^{-1}} \times 4\times10^{8}\ \
 :::
 :::
 
-::: exercise Reworked fossils {level=2 check="younger"}
+::: exercise Reworked fossils {level=2}
 A sandstone contains well-preserved ammonites of two faunas: one of the age of the beds below, and one of species otherwise known only from beds $200\ \mathrm{m}$ higher in the section. What is the age of the sandstone, and what happened to the second fauna?
 ::: solution
 The sandstone is the age of the beds it lies on — the older fauna is **indigenous** and gives the age. The second fauna has been **reworked**: the ammonite-bearing beds higher in the section were already exposed and eroded when the sand was being shed, and their fossils were transported and buried in the sand. Reworked fossils are identified by abrasion, by breakage, by mineralisation different from the matrix, and by occurring in a rock whose other contents contradict them. The rule is that the age given by the *best preserved, least transported* assemblage wins, and that a fauna containing species of two ages is evidence of erosion somewhere, not of two ages of deposition.

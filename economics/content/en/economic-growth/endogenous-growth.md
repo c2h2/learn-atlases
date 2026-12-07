@@ -48,7 +48,7 @@ $g_y = sA - \delta - n = 0.08 - 0.05 - 0.01 = 0.02$. If $s=0.25$, $g_y=0.10-0.05
 The empirical trouble is Kaldor's facts plus the time series of $s$. If $s$ is a growth-rate parameter, countries with persistently higher investment rates should grow persistently faster, not merely be richer. The conditional-convergence evidence of [[economic-growth/convergence]] — a negative coefficient on initial $y$ after conditioning on $s$ — is a Solow signature, not an AK signature. AK remains useful as a reduced form for "broad capital with little diminishing return over the relevant range", and as the skeleton of what follows.
 
 ::: widget plot
-f: exp((s*A-d-n)*x)
+f: exp((s*A-0.06)*x)
 sliders: s=0.2:0.1:0.3:0.01; A=0.4:0.25:0.5:0.01
 x: 0, 80
 y: 0, 40

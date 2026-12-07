@@ -69,7 +69,7 @@ $\gamma \approx 0.37/0.0357 \approx 10.4$. Meeting the bound means $m$ is *volat
 :::
 
 ::: widget plot
-f: 0.00236*g
+f: 0.00236*x
 x: 0, 40
 y: 0, 0.12
 labels: \text{approx premium}

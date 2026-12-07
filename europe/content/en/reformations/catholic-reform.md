@@ -168,7 +168,7 @@ The peace is 25 September 1555. It falls after 1545 and before 1563. The year is
 :::
 :::
 
-:::exercise Not a quotation {level=1 check="paraphrase"}
+:::exercise Not a quotation {level=1}
 When this lesson reports a decree of Trent, which word names the lawful way to do it: quotation or paraphrase? (Enter the single word.)
 :::solution
 The chronology forbids an invented decree's wording. The lesson therefore reports the sense and says that it is doing so. The word is paraphrase.

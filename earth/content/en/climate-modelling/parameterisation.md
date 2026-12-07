@@ -43,8 +43,6 @@ title: Cloud depth versus plume entrainment rate
 f: 6/(0.4 + 600*x)
 x: 0.0005, 0.006
 y: 1, 10
-xlabel: entrainment rate (per m)
-ylabel: mean detrainment level (km)
 labels: detrainment height
 caption: In entraining-plume theory the height to which a cloud reaches falls hyperbolically with the entrainment rate - the rate at which dry environmental air is mixed into the updraft. The deep-pool hypothesis makes this single curve the master control on cloud radiative forcing and climate sensitivity: the CMIP generation's too-large entrainment detains too low, and the 2017 Rippe-Vercamen constraint on tropical low clouds argues production schemes sit too far right on this curve.
 :::

@@ -50,8 +50,6 @@ f: 2*log(x)
 f: 4*log(x)
 x: 1, 1000
 y: 0, 30
-xlabel: distance from well (m)
-ylabel: drawdown (m)
 labels: half rate, full rate
 caption: The Theis-type cone of depression is logarithmic in distance: each tenfold step outward costs the same drawdown, so doubling the pumping rate deepens the whole cone by a constant amount rather than widening it dramatically. Management consequences follow: interference between neighbouring wells is severe near the wells and weak far away, while capture-zone width (the contaminant-risk radius) grows with rate roughly linearly. Compare the square-root-in-time growth of the cone radius, not shown here.
 :::

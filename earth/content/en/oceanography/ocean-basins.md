@@ -8,11 +8,11 @@ $$
 \begin{array}{l|c|c|l}
 \text{province} & \text{area} & \text{mean depth} & \text{what it does} \\ \hline
 \textbf{continental shelf} & 8.9\% & 130\ \mathrm{m} & 40\%\ \text{of production, all fisheries, most sediment} \\
-\textbf{continental slope} & 5.4\% & 1500\ \mathrm{m} & canyons, turbidity currents, slumps \\
-\textbf{continental rise} & \text{with slope} & 2500\ \mathrm{m} & the sediment wedge that feeds the abyssal plains \\
-\textbf{abyssal plain} & \sim 50\% & 4200\ \mathrm{m} & the largest landform on Earth \\
-\textbf{mid-ocean ridge} & 19.5\% & 2500\ \mathrm{m} & the volcano-tectonic conveyor, $65{,}000\ \mathrm{km}$ long \\
-\textbf{trench} & 0.25\% & 7300\ \mathrm{m} & subduction; the deepest point is $10{,}935\ \mathrm{m}$
+\textbf{continental slope} & 5.4\% & 1500\ \mathrm{m} & \text{canyons, turbidity currents, slumps} \\
+\textbf{continental rise} & \text{with slope} & 2500\ \mathrm{m} & \text{the sediment wedge that feeds the abyssal plains} \\
+\textbf{abyssal plain} & \sim 50\% & 4200\ \mathrm{m} & \text{the largest landform on Earth} \\
+\textbf{mid-ocean ridge} & 19.5\% & 2500\ \mathrm{m} & \text{the volcano-tectonic conveyor, }65{,}000\ \mathrm{km}\text{ long} \\
+\textbf{trench} & 0.25\% & 7300\ \mathrm{m} & \text{subduction; the deepest point is }10{,}935\ \mathrm{m}
 \end{array}
 $$
 The ridge system is the longest mountain range on the planet — $65{,}000\ \mathrm{km}$ girdling the globe at a crest depth of 2500 m, with a 2–3 km axial rift valley in fast-spreading segments and a 10–15 km deep detachment-fault valley in slow-spreading ones, cut by transform faults whose fracture zones preserve the offset of the spreading centre as linear scars extending thousands of kilometres beyond the ridge axis. The abyssal plains are the flattest surfaces on Earth, with gradients of 10 cm per kilometre, formed by turbidite blankets shed from the margins through 15,000-odd submarine canyons. The seamounts — at least 30,000 of them rising more than 1 km above the abyssal plain, and probably several times that — are hotspot and ridge-flank volcanoes, and the flat-topped ones, the guyots, are drowned atolls that record subsidence of hundreds of metres per ten million years.

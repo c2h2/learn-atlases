@@ -62,7 +62,7 @@ The cooling that followed has three candidate causes, and all three probably con
 Over the last $800{,}000$ years of the Antarctic ice-core record, the global mean temperature varied by about $9\ \mathrm{K}$ between glacial and interglacial states while carbon dioxide varied from $180$ to $290\ \mathrm{ppm}$. Find the radiative forcing from the carbon dioxide change alone, the warming it would produce with a no-feedback sensitivity of $0.8\ \mathrm{K\,(W\,m^{-2})^{-1}}$, and the amplification factor that the remaining warming requires.
 ::: solution
 $$
-\Delta F = 5.35\ln\frac{290}{180} = 2.6\ \mathrm{W\,m^{-2}}, \qquad \Delta T_\text{CO}_2 = 0.8\times2.6 = 2.1\ \mathrm{K}.
+\Delta F = 5.35\ln\frac{290}{180} = 2.6\ \mathrm{W\,m^{-2}}, \qquad \Delta T_{\mathrm{CO_2}} = 0.8\times2.6 = 2.1\ \mathrm{K}.
 $$
 The observed swing is $9\ \mathrm{K}$, so the amplification factor is $9/2.1 = 4.3$.
 

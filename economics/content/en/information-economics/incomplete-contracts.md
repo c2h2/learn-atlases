@@ -39,7 +39,7 @@ caption: Social surplus $4\sqrt{i} - i$ peaks at $i = 4$. The supplier’s priva
 :::
 
 ::: widget plot
-f: 8*a - 4*a*a
+f: 8*x - 4*x*x
 x: 0, 1
 y: 0, 4.2
 labels: \text{social surplus}

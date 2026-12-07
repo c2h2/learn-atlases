@@ -52,7 +52,7 @@ f: 2.898e6/x
 x: 200,6000
 y: 0,15000
 labels: T (K); peak wavelength (nm); ; ;
-hlines: 400,760
+hlines: 400; 760
 caption: The wavelength of peak emission against temperature, $\lambda _ { \max } T = 2 8 9 8 \ \mu \mathrm { m \, K }$ . The horizontal band is the visible window, $4 0 0$ to $7 6 0 \ \mathrm { n m }$ : only bodies between about $3 8 0 0$ and $7 2 0 0 \ \mathrm { K }$ peak inside it, which is why the colour of a glowing object is a rough thermometer, and why the Sun, at about $5 8 0 0 \ \mathrm { K }$ , peaks in the visible. Read off the room-temperature end: a $3 0 0 \ \mathrm { K }$ surface peaks at $9 . 7 \ \mu \mathrm { m }$ and a human face at $9 . 4 \ \mu \mathrm { m }$ , which is the band every thermal camera is built for and the band ordinary glass is opaque to.
 :::
 
@@ -346,10 +346,10 @@ $$\alpha _ { s } G = 2 \varepsilon \sigma T ^ { 4 } \qquad \Longrightarrow \qqua
 
 ::: widget plot
 title: Radiation is not a coefficient — but when you must, here it is
-f: 4*0.8*5.67e-8*pow(x,3); 4*0.05*5.67e-8*pow(x,3)
+f: 4*0.8*5.67e-8*x^3; 4*0.05*5.67e-8*x^3
 x: 250,1600
 y: 0,700
-labels: mean temperature (K); radiation heat-transfer coefficient (W/m2K); emissivity 0.8 (paint, oxide, brick); emissivity 0.05 (polished metal); ;
+labels: mean temperature (K); radiation heat-transfer coefficient (W/m2K); emissivity 0.8 (paint or oxide or brick); emissivity 0.05 (polished metal); ;
 caption: The linearised radiation coefficient $h _ { r } = 4 \varepsilon \sigma T _ { m } ^ { 3 }$ against temperature. **Read the shape: $h _ { r }$ grows as the cube of absolute temperature, so for $\varepsilon = 0 . 8$ it is already comparable with natural convection $( 2$ to $8 \ \mathrm { W / m ^ { 2 } K } )$ at room temperature, matches typical forced convection in gases $( 2 5$ to $2 5 0 )$ from about $5 0 0$ to $1 0 0 0 \ \mathrm { K }$ , and at $1 5 0 0 \ \mathrm { K }$ is worth $6 0 0 \ \mathrm { W / m ^ { 2 } K }$ .** **The two curves differ at every temperature by a factor of sixteen, which is the whole economic case for polished shields, shiny insulation jackets and low-emissivity coatings: at high temperature you cannot out-fan radiation, but you can out-reflect it.** **Use $h _ { r }$ only for small temperature differences and never for a flux calculation — the coefficient is a convenience, the fourth power is the law.**
 :::
 

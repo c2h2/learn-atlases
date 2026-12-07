@@ -155,7 +155,7 @@ How many years lie between Clermont in 1095 and the fall of Acre in 1291? (Enter
 :::
 :::
 
-:::exercise Which city in 1204 {level=1 check="Constantinople"}
+:::exercise Which city in 1204 {level=1}
 Which city does the Fourth Crusade sack on 13 April 1204? (Enter the name of the city.)
 :::solution
 Constantinople. The city is Christian, and the victims include Greek Christians. The date is not the fall of Acre and not the taking of Jerusalem. Enrico Dandolo is associated with the expedition. The eastern Roman state continues after the sack.

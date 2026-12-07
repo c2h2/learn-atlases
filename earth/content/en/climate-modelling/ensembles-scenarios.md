@@ -43,8 +43,6 @@ title: Scenario share of temperature variance through the century
 f: 100*x/(x+2.5)
 x: 0, 10
 y: 0, 90
-xlabel: decades from 2000
-ylabel: scenario share of total variance (percent)
 labels: scenario share
 caption: For global mean temperature, the share of projection variance owned by the scenario choice grows from near zero in the 2010s to roughly two thirds by the 2080s - the Hawkins-Sutton result in one saturating curve. The first decades belong to internal variability and model spread; the late century belongs to us. The width of the fan chart on the right is not ignorance but possibility, and the curve is why mitigation policy and model development answer to different decades.
 :::

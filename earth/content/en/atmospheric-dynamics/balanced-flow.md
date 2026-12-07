@@ -124,7 +124,7 @@ $V_T = g\Delta z\,|\nabla\bar T|/(f\bar T) = 9.81\times5200\times10^{-5}/(1.03\t
 :::
 :::
 
-::: exercise Direction {level=1 check="westerly"}
+::: exercise Direction {level=1}
 Cold air lies to the north, warm to the south, at $45\ ^\circ\mathrm{N}$. Is the thermal wind easterly or westerly? (Enter the direction as one word, lower case.)
 ::: solution
 **Westerly.** The thermal wind blows with warm air to the left, so with the warm-air side to the south the thermal wind points eastward — from the west. This is the reason the mid-latitude upper flow is westerly and the surface easterlies of the trade and polar-belt systems are confined to the shallow friction layer.

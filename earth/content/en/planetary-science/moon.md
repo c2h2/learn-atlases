@@ -43,8 +43,6 @@ title: Lunar crustal thickness from nearside to far side
 f: 25 + 0.55*x
 x: 0, 80
 y: 0, 80
-xlabel: distance from nearside centre (hundred km)
-ylabel: crustal thickness (km)
 labels: crustal thickness
 caption: GRAIL's first-order result in a straight line - crust thickening from near-zero under the Procellarum maria to 50-60 km on the far side, averaging 34 km. Whether the step is primary (an asymmetric magma ocean) or secondary (nearside heat production driving crustal removal) is the 2019-2025 argument; the Chang'e-6 far-side samples are the first data that can settle it. The thin nearside is also where the mascons, the maria and the Apollo landings are - the dichotomy decided where we landed and where we mine.
 :::

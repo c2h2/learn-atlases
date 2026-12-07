@@ -102,7 +102,7 @@ the **two-way fixed-effects** (TWFE) regression. Unit effects $\alpha_i$ absorb 
 ::: example A simulated two-by-two {#ex-did-sim}
 Fifty treated and fifty comparison units are observed in two periods. The DGP is $Y_{it} = 12 + 3 G_i + 1.5 P_t + 4 G_i P_t + u_{it}$ with $u_{it} \sim N(0, 1.5^2)$, drawn from `numpy.random.default_rng(2024)`. Cell means are: treated pre $15.02$, treated post $20.72$, comparison pre $11.65$, comparison post $13.42$. The DID is $5.70 - 1.76 = 3.94$. OLS of [[#eq-did-reg]] reproduces $\hat\tau = 3.94$ (standard error $0.42$). The true $\tau$ is $4$.
 ::: solution
-The four means recover [[#eq-did]] directly. The regression is algebraically identical to the four-mean formula in the two-by-two case, so it *must* give $3.94$. Sampling error of $0.06$ on a true effect of $4$, with standard error $0.42$, is unremarkable. Reproduce: stack the $200$ observations, form columns $(1, G, P, G\cdot P)$, and compute $\hat\beta = (X^\T X)^{-1} X^\T Y$. Adding unit and time dummies in a two-period panel, with a treatment indicator $D_{it} = G_i P_t$, gives the same $\hat\tau$.
+The four means recover [[#eq-did]] directly. The regression is algebraically identical to the four-mean formula in the two-by-two case, so it *must* give $3.94$. Sampling error of $0.06$ on a true effect of $4$, with standard error $0.42$, is unremarkable. Reproduce: stack the $200$ observations, form columns $(1, G, P, G\cdot P)$, and compute $\hat\beta = (X\T X)^{-1} X\T Y$. Adding unit and time dummies in a two-period panel, with a treatment indicator $D_{it} = G_i P_t$, gives the same $\hat\tau$.
 :::
 :::
 

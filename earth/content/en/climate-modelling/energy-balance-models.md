@@ -43,8 +43,6 @@ f: 240 + 0.6*x
 f: 212 + 0.6*x
 x: -10, 60
 y: 150, 300
-xlabel: global mean temperature (C)
-ylabel: flux (W/m2)
 labels: outgoing longwave, absorbed solar (ice-free), absorbed solar (icy)
 caption: Outgoing longwave (steep line) against absorbed solar on the warm (ice-free) and cold (icy) branches. Equilibria are crossings: the warm crossing at ~29 C and the cold crossing near ~9 C are both stable (emission slope exceeds absorption slope); the gap between the two absorption curves is the ice-albedo switch, and between the crossings lies the unstable threshold. Lower the sun a few percent and the warm crossing vanishes - the snowball fall. The two crossings and the fold between them are the entire content of the multiple-equilibria argument.
 :::

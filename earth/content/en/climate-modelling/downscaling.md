@@ -43,8 +43,6 @@ title: Where finer grids earn their compute
 f: 10000/(x+100)
 x: 4, 300
 y: 0, 100
-xlabel: grid spacing (km)
-ylabel: relative value for convective-extreme questions (percent)
 labels: relative value
 caption: A saturating curve of convenience - value for convective-extreme and complex-terrain questions rises steeply as grid spacing falls below the deep-convection scale of roughly 10-25 km and flattens into the convection-permitting band. The 12-km CORDEX tier sits on the steep flank, the 4-km tier in the flat high-value zone, and the 100-km global grid near the bottom. The curve is a decision heuristic, not a measurement: the right question is the decision test - what does the finer grid change for this variable, this region, this threshold?
 :::

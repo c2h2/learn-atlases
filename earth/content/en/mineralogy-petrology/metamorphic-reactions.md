@@ -180,7 +180,7 @@ Yes — both are **amphibolite facies** (the metabasite at its lower boundary, i
 :::
 :::
 
-::: exercise Polymorph density {level=1 check="kyanite"}
+::: exercise Polymorph density {level=1}
 Which $\mathrm{Al_2SiO_5}$ polymorph is the densest, and why is it the diagnostic mineral of subduction zones?
 ::: solution
 **Kyanite**, at $45.0\ \mathrm{cm^3\,mol^{-1}}$ against andalusite's $51.5$ and sillimanite's $50.2$. The densest polymorph is stable at highest pressure, and the pressures required — above about $6\ \mathrm{kbar}$ at $500^\circ\mathrm{C}$, and above $10\ \mathrm{kbar}$ in the colder parts of a subduction zone — are reached at 25–40 km depth beneath a cold, fast-subducting slab. Kyanite therefore marks a rock that was cold *and* deep, which is the definition of a subduction-zone environment.

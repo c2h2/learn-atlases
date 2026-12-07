@@ -168,7 +168,7 @@ About a factor of two, from a melt fraction near 0.16 to one near 0.33 (see [[#e
 :::
 :::
 
-::: exercise What is not a slab indicator {level=1 check="Nb"}
+::: exercise What is not a slab indicator {level=1}
 Which element, symbol Nb, gives the diagnostic negative anomaly in arc basalts, and why can neither fractional crystallisation nor partial melting produce that anomaly?
 ::: solution
 Because niobium, tantalum, lanthanum and the light rare earths have essentially identical bulk distribution coefficients in every anhydrous mantle and crustal mineral assemblage: they are all large, highly charged, incompatible cations, and they behave as a single group in every melting and crystallisation process. To pull niobium down by a factor of five relative to its neighbours requires a process that distinguishes them chemically — and the only one available in nature is the hydrolysis and differential retention of niobium and tantalum in a fluid at high oxygen fugacity.

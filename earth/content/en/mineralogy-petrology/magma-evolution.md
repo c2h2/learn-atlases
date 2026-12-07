@@ -222,7 +222,7 @@ $D = 0.02\times100 = 2.0$, so $C_L/C_0 = F^{\,2.0-1} = F = 0.50$: the chromium h
 :::
 :::
 
-::: exercise Europium anomaly {level=1 check="positive"}
+::: exercise Europium anomaly {level=1}
 A rock has a positive europium anomaly relative to its neighbouring rare earths. Which process does that record?
 ::: solution
 **Plagioclase accumulation.** Europium is divalent in reduced magmas, behaves like strontium, and enters plagioclase with $K_D \approx 1.5$–2.0 while all the other rare earths stay trivalent and incompatible. A rock with excess europium is therefore rich in cumulate plagioclase; a rock with a *negative* anomaly is a residue from which plagioclase was removed — which is why the bulk continental crust has a negative europium anomaly and why it is read as evidence that plagioclase is being buried in the lower crust.

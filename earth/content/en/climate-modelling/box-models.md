@@ -43,8 +43,6 @@ title: A fossil-carbon pulse in the four-box ocean
 f: 0.21 + 0.36*exp(-x/4) + 0.28*exp(-x/20) + 0.18*exp(-x/100)
 x: 0, 120
 y: 0, 1.05
-xlabel: time (100 years)
-ylabel: fraction of pulse remaining in atmosphere
 labels: four-box atmosphere fraction
 caption: The atmosphere's share of an instantaneous carbon pulse, in the classic four-exponential form (timescales compressed for the plot: decades, centuries, millennia). A third leaves in the first decade to the surface ocean and biosphere, two-thirds in a century to the thermocline, and then the curve flattens toward the fifth box no box model can close - carbonate neutralisation and weathering - leaving roughly a fifth of the pulse in the air for tens of thousands of years. The flat tail is the graph that makes "CO2 is forever" arithmetic rather than rhetoric.
 :::

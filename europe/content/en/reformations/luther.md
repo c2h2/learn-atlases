@@ -186,7 +186,7 @@ Both are locked to 1529. Speyer is the protest. Marburg is the disagreement on t
 :::
 :::
 
-:::exercise The month of the edict {level=1 check="May"}
+:::exercise The month of the edict {level=1}
 Luther appears at Worms in April 1521. In which month of 1521 is the Edict of Worms? (Enter the month.)
 :::solution
 The diet is April 1521. The edict that outlaws him is the following month. The month is May.

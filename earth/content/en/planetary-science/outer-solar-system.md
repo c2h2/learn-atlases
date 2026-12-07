@@ -43,8 +43,6 @@ title: Solar flux versus distance, stylised
 f: 1360/(x*x)
 x: 0.4, 5.5
 y: 0, 9000
-xlabel: distance from the Sun (AU)
-ylabel: solar flux (W per square metre)
 labels: solar flux
 caption: The inverse-square collapse that made the outer System - 50 W per square metre at Jupiter, 15 at Saturn, 6 at Uranus, 3.7 at Neptune, 0.9 at Pluto, against Earth's 1361. The 2.7-AU snow line sits where this curve and the nebula's temperature profile let water condense, multiplying the solid building mass four-to-tenfold and triggering the core accretion that built the giants; everything in this lesson - the giants' metal inventories, the ocean worlds' tidal rather than solar energy, the Kuiper belt's preserved accretion fossils - is downstream of the curve's left edge.
 :::

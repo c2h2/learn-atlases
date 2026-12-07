@@ -43,8 +43,6 @@ title: Mean squared error versus correlation
 f: 2 - 2*x
 x: 0, 1
 y: 0, 2
-xlabel: pattern correlation r
-ylabel: centred MSE (variances equal)
 labels: MSE = 2 - 2r
 caption: With model and observation variances equal, the centred mean squared error is 2 minus twice the correlation - the third term of the MSE decomposition. Correlation 0.9 still leaves ten percent of the variance as unexplained pattern error, and the whole curve ignores bias: a model can score perfectly here and sit ten degrees warm. The diagram is the field's argument that single scores are never evaluation, only the three-part decomposition - bias, variance mismatch, pattern error - tells you which kind of wrong you are holding.
 :::

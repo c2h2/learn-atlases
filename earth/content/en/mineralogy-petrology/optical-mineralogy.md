@@ -217,7 +217,7 @@ $t = \delta/\Delta n = 680/0.009 = 75\,600\ \mathrm{nm} \approx 76\ \mu\mathrm{m
 :::
 :::
 
-::: exercise Optic sign of calcite {level=1 check="negative"}
+::: exercise Optic sign of calcite {level=1}
 Calcite has $n_\omega = 1.658$ and $n_\varepsilon = 1.486$. What is its optic sign and birefringence?
 ::: solution
 $n_\varepsilon < n_\omega$, so calcite is **uniaxial negative**, and $\Delta n = 1.658 - 1.486 = 0.172$, the largest of any common rock-forming mineral.
@@ -252,7 +252,7 @@ The angle between the trace of a given crystallographic direction and the extinc
 :::
 :::
 
-::: exercise Biaxial sign {level=2 check="positive"}
+::: exercise Biaxial sign {level=2}
 A mineral has $n_\alpha = 1.544$, $n_\beta = 1.550$, $n_\gamma = 1.553$ and $2V_z = 50^\circ$. What is its optic sign?
 ::: solution
 **Positive.** The acute bisectrix is $Z$ whenever $2V_z < 90^\circ$, and here $2V_z = 50^\circ$. Equivalently, $n_\beta$ is much closer to $n_\alpha$ than to $n_\gamma$ ($0.006$ against $0.003$), which puts the acute bisectrix near $Z$. Had $2V_z$ been greater than $90^\circ$ the acute bisectrix would be $X$ and the mineral negative.

@@ -97,7 +97,7 @@ Three things are worth taking from this. First, the $1.5\ ^\circ\mathrm{C}$ targ
 f: 1333*(1-exp(-0.03*x))
 x: 0, 100
 y: 0, 1400
-hlines: 250, 1150
+hlines: 250; 1150
 caption: Cumulative emissions from now under a $3\%\ \mathrm{yr^{-1}}$ decline from $40\ \mathrm{GtCO_2\,yr^{-1}}$: the curve is $E_0(1 - e^{-kt})/k$ and it asymptotes to $E_0/k = 1333\ \mathrm{GtCO_2}$. The two horizontal lines are the remaining $1.5\ ^\circ\mathrm{C}$ and $2\ ^\circ\mathrm{C}$ budgets. The lower line is crossed in seven years and the upper in sixty-six. Halving the decline rate to $1.5\%$ moves the asymptote to $2670$ and the $2\ ^\circ\mathrm{C}$ crossing to about thirty-six years; raising it to $7\%$ puts the asymptote below the $2\ ^\circ\mathrm{C}$ line, so that budget is never spent. This is the whole physics of mitigation in one plot: cumulative emissions, not the date of net zero, is what sets the temperature.
 :::
 

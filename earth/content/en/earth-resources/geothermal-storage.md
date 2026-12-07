@@ -56,8 +56,6 @@ f: 10 + 0.030*x
 f: 10 + 0.070*x
 x: 0, 6000
 y: 0, 450
-xlabel: depth (m)
-ylabel: temperature (C)
 labels: normal gradient 30 C/km, volcanic gradient 70 C/km
 caption: Two gradients, one surface temperature. At 3 km depth the normal crust gives ~100 C (direct heating and binary plants) while the volcanic gradient gives ~220 C (flash steam). The drillable window for conventional wells ends near 4-5 km and 300 C; enhanced systems and supercritical pilots (Krafla's 427 C at 4.5 km) push toward the right edge of the plot. Compare with the petroleum lesson's burial-temperature logic: the same equation, different target.
 :::

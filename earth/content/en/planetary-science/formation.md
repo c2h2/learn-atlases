@@ -43,8 +43,6 @@ title: Gas surface density of the minimum-mass solar nebula
 f: 100/(x*x)
 x: 1, 30
 y: 0, 100
-xlabel: distance from the Sun (AU)
-ylabel: relative gas surface density (percent of 1 AU value)
 labels: gas surface density
 caption: The minimum-mass nebula's gas falls roughly as r to the -1.5 to -2 power - shown here as r to the -2 for the widget - so by Jupiter's orbit the disk is a hundredth as dense as at Earth's, and by Neptune's ten-thousandth. The profile plus the snow line at 2-3 AU sets where cores can grow fast enough to capture gas before photoevaporation ends the disk: the giants beyond, the rocks within, and Mars starved between.
 :::

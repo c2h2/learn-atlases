@@ -126,7 +126,7 @@ $$
 F = \frac{(\mathrm{SSE}_r - \mathrm{SSE}_{ur})/q}{\mathrm{SSE}_{ur}/(n-k-1)} \sim F_{q,\,n-k-1}.
 $$ {#eq-f}
 
-Reject at level $\alpha$ if $F > F_{q,\,n-k-1}(1-\alpha)$. Equivalently, $F = \dfrac{\hat{\boldsymbol\beta}\T R\T \bigl(R\,\widehat{\Var}(\hat{\boldsymbol\beta})\, R\T\bigr)^{-1} R\hat{\boldsymbol\beta} - \text{(terms in $\mathbf{r}$)}}{q}$ when $\mathbf{r} \ne \mathbf{0}$, with the obvious simplification when $\mathbf{r} = \mathbf{0}$.
+Reject at level $\alpha$ if $F > F_{q,\,n-k-1}(1-\alpha)$. Equivalently, $F = \dfrac{\hat{\boldsymbol\beta}\T R\T \bigl(R\,\widehat{\Var}(\hat{\boldsymbol\beta})\, R\T\bigr)^{-1} R\hat{\boldsymbol\beta} - \text{(terms in }\mathbf{r}\text{)}}{q}$ when $\mathbf{r} \ne \mathbf{0}$, with the obvious simplification when $\mathbf{r} = \mathbf{0}$.
 :::
 
 ::: proof

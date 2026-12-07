@@ -45,9 +45,9 @@ The law reaches into households, which is why it is not a small electoral techni
 
 :::widget venn
 sets: 3
-expr: A & B & C
-labels: Adult; Citizen parents; Man
-caption: The shaded region is the intersection the lesson treats as the participating body after 451 BCE. It is a diagram of a rule, not a count of people.
+expr: Adult & Citizen & Man
+labels: Adult; Citizen; Man
+caption: "Citizen" here means born of two citizen parents. The shaded region is the intersection the lesson treats as the participating body after 451 BCE. It is a diagram of a rule, not a count of people.
 :::
 
 Read the labels in order. Adult, citizen parents, and a man: all three, or no participation. A citizen woman is adult and of citizen parents, and she is not a man, so she is outside the shading. A metic man is adult and male, and he lacks citizen parents. An enslaved man may share that unshaded corner with him. The figure cannot tell those two apart, because both fail the same condition of the rule. That limit is a virtue. The diagram was never a census of statuses. Children of citizen parents fail “adult” until they are enrolled. We will not invent an age of majority as a numeral. Enrolment in the deme is the city’s own gate, and it was a gate for sons.
@@ -165,8 +165,8 @@ After the citizenship law of 451 BCE, how many citizen parents does the rule req
 :::
 :::
 
-:::exercise Which label fails {level=1 check="Man"}
-An invented adult woman has an Athenian mother and an Athenian father, after 451 BCE. Of the three labels on the figure, Adult, Citizen parents, and Man, which one does she fail? (Enter that label.)
+:::exercise Which label fails {level=1}
+An invented adult woman has an Athenian mother and an Athenian father, after 451 BCE. Of the three labels on the figure, Adult, Citizen (born of citizen parents), and Man, which one does she fail? (Enter that label.)
 :::solution
 She is adult and she has two citizen parents. She is not a man, so she is outside the shaded intersection. The label she fails is Man.
 :::

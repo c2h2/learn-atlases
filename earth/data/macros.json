@@ -1,4 +1,5 @@
 {
+  "\\permil": "\\text{‰}",
   "\\R": "\\mathbb{R}", "\\N": "\\mathbb{N}", "\\Z": "\\mathbb{Z}", "\\Q": "\\mathbb{Q}", "\\C": "\\mathbb{C}", "\\F": "\\mathbb{F}",
   "\\Prob": "\\mathbb{P}", "\\E": "\\mathbb{E}", "\\Var": "\\operatorname{Var}", "\\Cov": "\\operatorname{Cov}", "\\Corr": "\\operatorname{Corr}",
   "\\abs": "\\left|#1\\right|", "\\norm": "\\left\\lVert#1\\right\\rVert", "\\inner": "\\left\\langle#1,#2\\right\\rangle", "\\set": "\\left\\{#1\\right\\}",

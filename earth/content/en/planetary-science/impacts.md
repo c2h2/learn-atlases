@@ -47,8 +47,6 @@ title: Crater diameter versus impactor diameter
 f: 15*x
 x: 0.1, 10
 y: 0, 160
-xlabel: impactor diameter (km)
-ylabel: final complex-crater diameter (km)
 labels: final crater diameter
 caption: A stylised linear stand-in for the real power-law scaling - craters are roughly 15-20 times the impactor's diameter once gravity-dominated complex-crater scaling takes over. The 50-m Tunguska-class body leaves no crater at all (airburst), a 1-km object makes the 15-20 km simple-to-complex transition features, and the 10-km K-Pg impactor made the 180-km Chicxulub ring. The line's steepness is why the hazard curve is so much steeper than the population curve.
 :::

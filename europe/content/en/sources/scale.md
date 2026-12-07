@@ -31,9 +31,9 @@ The figure is the same point as a shaded overlap. One circle is a local fact. Th
 
 :::widget venn
 sets: 2
-expr: A & B
-labels: Local fact; State story
-caption: The shaded overlap is the rare case where a local fact is also the state story. Most of each circle is not in the other. Change the expression and the shading moves.
+expr: Local & State
+labels: Local; State
+caption: "Local" is the set of local facts and "State" the state story. The shaded overlap is the rare case where a local fact is also the state story. Most of each circle is not in the other. Change the expression and the shading moves.
 :::
 
 Read the labels before you admire the shading. "Local fact" is not a compliment, and "state story" is not an insult. They are sizes. The overlap is small on purpose. If you drag the expression away from the intersection, the shading leaves, and the lesson remains: the two circles were never the same disk. [[#thm-travel]] is what you have left when the shading is gone. A true local fact, unshaded, is still true. It has merely stopped pretending to be the kingdom.

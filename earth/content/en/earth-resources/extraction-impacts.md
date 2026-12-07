@@ -50,8 +50,6 @@ f: 100*exp(-0.05*x)
 f: 100*exp(-0.002*x)
 x: 0, 200
 y: 0, 105
-xlabel: years since event
-ylabel: impact intensity (percent of initial)
 labels: surface oil weathering, mine-drainage load
 caption: The asymmetry that defines extraction impacts. Surface oil weathers, biodegrades and disappears on a decade scale (fast exponential, tuned to large-spill shoreline records), while acid mine drainage from the same operation decays on the drainage-timescale of the flooded workings - centuries at 0.2 percent per year, and effectively perpetual where oxygen keeps reaching fresh pyrite. Regulation built for the first curve (spill response, fines, insurance) fits the second only when it pre-funds perpetual treatment.
 :::

@@ -43,8 +43,6 @@ title: Meteorite group abundance in witnessed falls
 f: 100/(1+x*x)
 x: 0, 5
 y: 0, 100
-xlabel: group rank (0 = ordinary chondrites)
-ylabel: relative abundance (percent of the dominant group)
 labels: relative abundance
 caption: A stylised steep decline - witnessed falls are dominated by ordinary chondrites (86 percent), with carbonaceous chondrites at a few percent, achondrites and irons rarer still. Finds tell a different story: irons are several times more common among finds because they survive the ground and catch the eye, the discovery-bias exercise that every meteorite-abundance statistic must survive before it means anything about the Solar System.
 :::

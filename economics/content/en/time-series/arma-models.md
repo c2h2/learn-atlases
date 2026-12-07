@@ -103,7 +103,7 @@ An MA process is always stationary. Invertibility is about recovering $\varepsil
 :::
 
 ::: widget plot
-f: theta/(1+theta^2)
+f: x/(1+x^2)
 x: -3, 3
 y: -0.6, 0.6
 hlines: 0.5; -0.5

@@ -70,7 +70,7 @@ $$
 410 & 9.0\to9.4 & 4.9\to5.1 & 3.7 & \text{olivine} \to \text{wadsleyite}\\
 520 & 9.8 & 5.3 & 3.9 & \text{wadsleyite} \to \text{ringwoodite}\\
 660 & 10.2\to10.8 & 5.5\to5.6 & 4.0\to4.4 & \text{ringwoodite} \to \text{perovskite} + \text{ferropericlase}\\
-2700 & 13.7 & 7.3 & 5.6 & \text{D^{\prime\prime}, the lowermost mantle layer}\\
+2700 & 13.7 & 7.3 & 5.6 & \mathrm{D}^{\prime\prime}\text{, the lowermost mantle layer}\\
 2891\ (\text{CMB}) & 13.7 \to 8.0 & 7.3 \to 0 & 5.6 \to 9.9 & \text{core--mantle boundary, a first-order discontinuity}\\
 5150\ (\text{ICB}) & 10.4 \to 11.0 & 3.5 \to 3.7 & 12.2 \to 12.8 & \text{inner-core boundary, solidification}\\
 6371 & 11.3 & 3.7 & 13.1 & \text{centre}

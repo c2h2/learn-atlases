@@ -226,7 +226,7 @@ The true ATE (and ATT, ATU) is $4$. The naive gap $6.44$ overstates it because t
 :::
 :::
 
-The numbers in [[#ex-reg-bias]] can be reproduced by drawing $X$, $u$ and $v$ from `numpy.random.default_rng(42)` and running OLS as $\hat\beta = (X^\T X)^{-1} X^\T y$.
+The numbers in [[#ex-reg-bias]] can be reproduced by drawing $X$, $u$ and $v$ from `numpy.random.default_rng(42)` and running OLS as $\hat\beta = (X\T X)^{-1} X\T y$.
 
 ## Causal diagrams
 

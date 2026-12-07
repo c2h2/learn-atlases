@@ -47,8 +47,6 @@ title: Compute cost per simulated year versus model generation
 f: exp(0.72*x)
 x: 0, 10
 y: 0, 1300
-xlabel: resolution doublings from 1970s GCM (1)
-ylabel: relative compute cost (1970s GCM = 1)
 labels: relative compute cost, exponential in resolution doublings
 caption: Each resolution doubling multiplies grid points eightfold and halves the stable time step, giving the sixteenfold rule of the definition; plotted here at a gentler effective exponent so the curve stays readable, the point is the vertical scale: the jump from the 100-km CMIP6 centennial ensemble (cost ~1) to a global km-scale century is a factor of a million, which is why the 2020s km-scale runs are weeks, not centuries, and why emulators exist.
 :::

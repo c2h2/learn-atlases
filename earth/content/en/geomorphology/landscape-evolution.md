@@ -38,12 +38,12 @@ The caution is that a straight slope–area line can also be produced by a **spa
 :::
 :::
 
-::: widget loglog
-f: 1.9/sqrt(x)
-x: 100, 1000000
-y: 0.001, 0.30
-labels: \text{slope}
-caption: The steady-state slope–area relation $S = 1.9\,A^{-0.5}$ for a concavity of 0.5. A reach that plots **on** the line is adjusting at the rate its boundary conditions require; a reach that plots **above** it is incising too fast and contains a knickpoint; a reach **below** it is being deposited on or is protected by a downstream control. The log-log presentation is not cosmetic — the power law is the observation, and the straightness of the line over three to five orders of magnitude of drainage area is one of the most robust empirical facts in the subject.
+::: widget plot
+f: log10(1.9) - 0.5*x
+x: 2, 6
+y: -3, -0.5
+labels: \log_{10} S
+caption: The steady-state slope–area relation $S = 1.9\,A^{-0.5}$ for a concavity of 0.5, drawn on logarithmic axes: the horizontal axis is $\log_{10}A$ (so 2 to 6 covers drainage areas from $10^2$ to $10^6$) and the vertical axis is $\log_{10}S$, on which the power law is a straight line of slope $-0.5$. A reach that plots **on** the line is adjusting at the rate its boundary conditions require; a reach that plots **above** it is incising too fast and contains a knickpoint; a reach **below** it is being deposited on or is protected by a downstream control. The log-log presentation is not cosmetic — the power law is the observation, and the straightness of the line over three to five orders of magnitude of drainage area is one of the most robust empirical facts in the subject.
 :::
 
 ::: example How fast does a knickpoint climb? {#ex-knickpoint}

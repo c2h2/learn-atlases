@@ -43,8 +43,6 @@ title: Blackbody temperature versus distance from the Sun
 f: 200/x
 x: 0.4, 1.6
 y: 100, 520
-xlabel: distance from the Sun (AU)
-ylabel: temperature (kelvin)
 labels: blackbody temperature
 caption: A stylised 200-over-x stand-in for the true inverse-square-root law - Mercury's orbit sits near 500 K, Venus near 290, Earth at 279, Mars near 225 in this crude form. The true blackbody values are 440, 328, 279 and 226 K; the true surface values are 440, 735, 288 and 210. The gap between the two sets is the greenhouse: negligible on Mercury, 400 K on Venus, 9 K on Earth, 1 K on Mars - the whole climate lesson of the three worlds in one subtraction.
 :::

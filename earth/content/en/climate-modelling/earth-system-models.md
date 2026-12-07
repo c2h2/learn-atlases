@@ -43,8 +43,6 @@ title: Natural carbon released per degree of warming
 f: 19*x
 x: 0, 4
 y: 0, 80
-xlabel: global warming (C)
-ylabel: extra natural carbon released (Gt C)
 labels: C4MIP central estimate
 caption: The C4MIP synthesis's central estimate - about 19 Gt of extra natural carbon released per degree Celsius of cumulative warming, dominated by the land biosphere. At 2 C the planet has volunteered about 40 Gt C, roughly four years of current emissions; the ensemble spread of tens of per cent is mostly the Amazon and northern soils. The straight line is the honest part; the curvature the smooth models miss lives in permafrost thaw, fire and dieback.
 :::

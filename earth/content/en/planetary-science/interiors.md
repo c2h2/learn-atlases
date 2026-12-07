@@ -43,8 +43,6 @@ title: S-wave velocity through Earth's depth profile, stylised
 f: 6-6*x
 x: 0, 1
 y: 0, 6
-xlabel: fractional depth (0 surface, 1 centre)
-ylabel: S-wave velocity (km/s)
 labels: shear velocity
 caption: A stylised stand-in for the real PREM profile - shear velocity rising from 4.5 km/s in the crust to about 6.5 in the deep mantle, then dropping to exactly zero across the outer core (the 1926 Jeffreys liquid proof), then returning in the solid inner core. The zero segment is the most consequential interval in the planet's history: a liquid conducting shell that convects, generates the field, lets the planet shed heat from its deepest engine, and blocks every S wave from crossing the shadow zone that started this science in 1906.
 :::

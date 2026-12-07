@@ -47,7 +47,7 @@ title: Piece cost against batch size — the whole case for tooling in one pictu
 f: 20; 1.1+4000/x; 1.1+40000/x
 x: 100,20000
 y: 0,45
-vlines: 212,2116
+vlines: 212; 2116
 labels: machined from bar, £20 a piece and no tooling; moulded with a £4,000 aluminium tool; moulded with a £40,000 production tool; break-even at 212; break-even at 2116
 caption: Piece cost against annual quantity for a small bracket made three ways. Machining has no tooling and a flat £20 a piece; moulding has a tool and a £1.10 piece. The aluminium "soft" tool breaks even against machining at 212 pieces and the steel production tool at 2,116, and the entire argument about tooling is contained in those two numbers: **a tool is worth making when the saving it buys repays its price**. Below 212 pieces the machined part is cheaper however elegant the mould is. In this simple model the soft tool always beats the steel one, because both make the same £1.10 piece; what the model leaves out is tool life. An aluminium tool wears out after some thousands of shots and makes worse flash as it does, so at production quantities its price must be paid again and again, and that is the case for the steel tool.
 :::

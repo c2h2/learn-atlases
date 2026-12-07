@@ -29,7 +29,7 @@ If the factors are themselves excess returns, $\boldsymbol\lambda = \E[\mathbf{f
 Ross (1976, *Journal of Economic Theory*) asked how far one can get without mean–variance preferences and without a market portfolio. The answer is an approximate linear pricing relation, in a large market, if residuals are well diversified and there is no **asymptotic arbitrage**.
 
 ::: definition Asymptotic arbitrage {#def-asarb}
-In a sequence of markets with $n$ assets, $n\to\infty$, an **asymptotic arbitrage** is a sequence of portfolios $\mathbf{w}^n$ with $\mathbf{w}^n\T\mathbf{1} = 0$ (zero net investment), $\E[R(\mathbf{w}^n)] \ge \delta > 0$ for all large $n$, and $\Var(R(\mathbf{w}^n)) \to 0$. Intuitively: a free lunch that becomes riskless as the market grows.
+In a sequence of markets with $n$ assets, $n\to\infty$, an **asymptotic arbitrage** is a sequence of portfolios $\mathbf{w}^n$ with $(\mathbf{w}^n)\T\mathbf{1} = 0$ (zero net investment), $\E[R(\mathbf{w}^n)] \ge \delta > 0$ for all large $n$, and $\Var(R(\mathbf{w}^n)) \to 0$. Intuitively: a free lunch that becomes riskless as the market grows.
 :::
 
 ::: proposition Ross APT {#prop-apt}
