@@ -198,7 +198,7 @@ and the filter becomes the first-order recursion $\hat x_k = (1 - K)\hat x_{k-1}
 :::
 
 ::: proof
-In the steady state $P^- = P + q$ and $P = P^-r/(P^- + r)$. Eliminating $P$: $P^- - q = P^-r/(P^- + r)$, i.e. $(P^- - q)(P^- + r) = P^-r$, which simplifies to $(P^-)^2 - qP^- - qr = 0$. Its positive root is [[#eq-steady}]. Convergence from any $P_0 \ge 0$ follows because the map $P^-\mapsto\frac{P^-r}{P^- + r} + q$ is increasing and concave with a single positive fixed point, so the iteration approaches it monotonically. Finally $P = (1 - K)P^- = \frac{r}{P^- + r}P^- = Kr$.
+In the steady state $P^- = P + q$ and $P = P^-r/(P^- + r)$. Eliminating $P$: $P^- - q = P^-r/(P^- + r)$, i.e. $(P^- - q)(P^- + r) = P^-r$, which simplifies to $(P^-)^2 - qP^- - qr = 0$. Its positive root is [[#eq-steady]]. Convergence from any $P_0 \ge 0$ follows because the map $P^-\mapsto\frac{P^-r}{P^- + r} + q$ is increasing and concave with a single positive fixed point, so the iteration approaches it monotonically. Finally $P = (1 - K)P^- = \frac{r}{P^- + r}P^- = Kr$.
 :::
 
 ::: example Tracking a drifting offset {#ex-drift}
