@@ -284,7 +284,7 @@ $C_{gd}\,\dd v/\dd t = 50\,\mathrm{pF}\times5\times10^{10}\,\mathrm{V/s} = 2.5\,
 :::
 
 ::: history
-在半导体出现之前，功率变换使用旋转的电动机-发电机组和汞弧整流器，后者由休伊特（Peter Cooper Hewitt）于1902年发明。硅时代始于贝尔实验室，莫尔（John Moll）、塔南鲍姆（Morris Tanenbaum）、戈尔迪（James Goldey）和何伦亚克（Nick Holonyak）于1956年描述了$pnpn$晶体管开关，通用电气公司于1957年将可控硅整流器推向市场。垂直功率MOSFET出现于20世纪70年代，巴利加（B. Jayant Baliga）在通用电气的团队于1982年报道了绝缘栅晶体管；巴利加还推导出预言了宽禁带材料优势的优值$\varepsilon\mu E_c^3$。英飞凌于2001年出售了第一批碳化硅肖特基二极管，商用GaN晶体管于2010年前后出现，Cree于2011年推出了第一款商用SiC MOSFET。
+在半导体出现之前，功率变换使用旋转的电动机-发电机组和汞弧整流器，后者由休伊特（Peter Cooper Hewitt）于1902年发明。硅时代始于贝尔实验室，莫尔（John Moll）、塔南鲍姆（Morris Tanenbaum）、戈尔迪（James Goldey）和霍洛尼亚克（Nick Holonyak）于1956年描述了$pnpn$晶体管开关，通用电气公司于1957年将可控硅整流器推向市场。垂直功率MOSFET出现于20世纪70年代，巴利加（B. Jayant Baliga）在通用电气的团队于1982年报道了绝缘栅晶体管；巴利加还推导出预言了宽禁带材料优势的优值$\varepsilon\mu E_c^3$。英飞凌于2001年出售了第一批碳化硅肖特基二极管，商用GaN晶体管于2010年前后出现，Cree于2011年推出了第一款商用SiC MOSFET。
 :::
 
 ## 后续内容

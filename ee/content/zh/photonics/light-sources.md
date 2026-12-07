@@ -336,7 +336,7 @@ $$ {#eq-bragg}
 :::
 
 ::: history
-爱因斯坦（Albert Einstein）在1916–1917年引入受激辐射以推导普朗克定律。汤斯（Charles Townes）、戈登（James Gordon）和蔡格（Herbert Zeiger）于1954年建成了氨分子微波激射器，巴索夫（Nikolay Basov）和普罗霍罗夫（Alexander Prokhorov）也独立地做到了这一点；肖洛（Arthur Schawlow）和汤斯于1958年提出了光学微波激射器，梅曼（Theodore Maiman）于1960年运行了第一台激光器——红宝石激光器。1962年，四个小组——通用电气公司霍尔（Robert Hall）的小组、IBM内森（Marshall Nathan）的小组、麻省理工学院林肯实验室雷迪克（Robert Rediker）的小组以及位于锡拉丘兹的通用电气公司的何伦亚克（Nick Holonyak）——在低温下演示了GaAs和GaAsP结中的脉冲激射。克勒默（Herbert Kroemer）和阿尔费罗夫（Zhores Alferov）于1963年独立地提出了同时约束载流子和光的双异质结；1970年实现了室温连续工作（阿尔费罗夫的小组；林严雄（Izuo Hayashi）和潘尼什（Morton Panish））。阿尔费罗夫和克勒默分享了2000年诺贝尔物理学奖。科格尼克（Herwig Kogelnik）和尚克（Charles Shank）于1971年提出了分布反馈。伊贺健一（Kenichi Iga）于1977年提出了面发射激光器，他的小组于1989年实现了室温连续工作。
+爱因斯坦（Albert Einstein）在1916–1917年引入受激辐射以推导普朗克定律。汤斯（Charles Townes）、戈登（James Gordon）和蔡格（Herbert Zeiger）于1954年建成了氨分子微波激射器，巴索夫（Nikolay Basov）和普罗霍罗夫（Alexander Prokhorov）也独立地做到了这一点；肖洛（Arthur Schawlow）和汤斯于1958年提出了光学微波激射器，梅曼（Theodore Maiman）于1960年运行了第一台激光器——红宝石激光器。1962年，四个小组——通用电气公司霍尔（Robert Hall）的小组、IBM内森（Marshall Nathan）的小组、麻省理工学院林肯实验室雷迪克（Robert Rediker）的小组以及位于锡拉丘兹的通用电气公司的霍洛尼亚克（Nick Holonyak）——在低温下演示了GaAs和GaAsP结中的脉冲激射。克勒默（Herbert Kroemer）和阿尔费罗夫（Zhores Alferov）于1963年独立地提出了同时约束载流子和光的双异质结；1970年实现了室温连续工作（阿尔费罗夫的小组；林严雄（Izuo Hayashi）和潘尼什（Morton Panish））。阿尔费罗夫和克勒默分享了2000年诺贝尔物理学奖。科格尼克（Herwig Kogelnik）和尚克（Charles Shank）于1971年提出了分布反馈。伊贺健一（Kenichi Iga）于1977年提出了面发射激光器，他的小组于1989年实现了室温连续工作。
 :::
 
 ## 后续内容
