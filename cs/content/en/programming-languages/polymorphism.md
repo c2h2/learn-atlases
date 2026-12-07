@@ -290,10 +290,10 @@ For the types $\mathsf{Top}$, base types (with a reflexive and transitive base r
 A similar argument shows that uses of T-Sub can be pushed to the arguments of applications: an algorithmic typing system checks $t_1\ t_2$ by computing the types $T_{11} \to T_{12}$ and $T_2$ and testing $T_2 <: T_{11}$, and every term then gets a **minimal type**.
 
 ::: widget graph
-nodes: Top@1.5,3; {x}@0.5,2; {y}@2.5,2; {x,y}@1.5,1; {x,y,z}@0.5,0; {x,y,c}@2.5,0
-edges: {x}>Top; {y}>Top; {x,y}>{x}; {x,y}>{y}; {x,y,z}>{x,y}; {x,y,c}>{x,y}
+nodes: Top@1.5,3; x@0.5,2; y@2.5,2; xy@1.5,1; xyz@0.5,0; xyc@2.5,0
+edges: x>Top; y>Top; xy>x; xy>y; xyz>xy; xyc>xy
 algorithm: topo
-caption: Record types with integer fields ($c$ a colour), ordered by width subtyping; an arrow points from a subtype to an immediate supertype, and $\mathsf{Top}$ is above everything. This is the **Hasse diagram** of a partial order — subtyping is reflexive and transitive, and S-Trans gives the arrows left out (from $\{x,y,z\}$ to $\{x\}$, say). Run the topological sort: every type is listed before all its supertypes. The least common supertype (**join**) of $\{x,y,z\}$ and $\{x,y,c\}$ is $\{x,y\}$: a conditional whose branches have these two types is given the join as its type, so joins matter for typing.
+caption: Record types with integer fields ($c$ a colour), ordered by width subtyping; each node is labelled with the record's field names, so $xyz$ stands for $\{x,y,z\}$; an arrow points from a subtype to an immediate supertype, and $\mathsf{Top}$ is above everything. This is the **Hasse diagram** of a partial order — subtyping is reflexive and transitive, and S-Trans gives the arrows left out (from $\{x,y,z\}$ to $\{x\}$, say). Run the topological sort: every type is listed before all its supertypes. The least common supertype (**join**) of $\{x,y,z\}$ and $\{x,y,c\}$ is $\{x,y\}$: a conditional whose branches have these two types is given the join as its type, so joins matter for typing.
 :::
 
 ::: quiz

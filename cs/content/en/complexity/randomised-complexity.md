@@ -286,7 +286,7 @@ The shifts $t_i$ form a short certificate that $A_w$ is large: a small set canno
 
 ::: widget venn
 sets: 3
-expr: A & B & C
+expr: BPP & NP & coNP
 labels: BPP; NP; coNP
 caption: What is known about $\mathsf{BPP}$, $\mathsf{NP}$ and $\mathsf{coNP}$ as of 2026: the three sets all contain $\mathsf{P}$ (inside the shaded common region), $\mathsf{RP} \subseteq \mathsf{BPP} \cap \mathsf{NP}$ and $\mathsf{coRP} \subseteq \mathsf{BPP} \cap \mathsf{coNP}$, and all three lie in $\Sigma_2^{\mathsf{p}} \cap \Pi_2^{\mathsf{p}}$ — $\mathsf{NP} \subseteq \Sigma_2^{\mathsf{p}} \cap \Pi_2^{\mathsf{p}}$ trivially and $\mathsf{BPP}$ by Sipser–Gács–Lautemann. Every region of the diagram might be empty or not, as far as anyone has proved. If the conjecture $\mathsf{P} = \mathsf{BPP}$ is true, the $\mathsf{BPP}$ circle contains nothing outside $\mathsf{P}$, which lies within the shaded centre.
 :::

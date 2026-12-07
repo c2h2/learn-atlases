@@ -252,7 +252,7 @@ Since 2002 we know more: $\mathit{PRIMES} \in \mathsf{P}$ (Agrawal–Kayal–Sax
 
 ::: widget venn
 sets: 2
-expr: A & B
+expr: NP & coNP
 labels: NP; coNP
 caption: The believed picture. The overlap $\mathsf{NP} \cap \mathsf{coNP}$ (shaded) contains $\mathsf{P}$, and also problems such as factoring (decision version) that are not known to be in $\mathsf{P}$. $\mathit{SAT}$ lies in $\mathsf{NP}$ outside the overlap and $\mathit{TAUT}$ in $\mathsf{coNP}$ outside it — unless $\mathsf{NP} = \mathsf{coNP}$, in which case the two circles coincide. Try the expression `A | B` for $\mathsf{NP} \cup \mathsf{coNP}$, and `A - B` for the problems that would witness $\mathsf{NP} \ne \mathsf{coNP}$.
 :::

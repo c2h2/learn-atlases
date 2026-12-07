@@ -154,9 +154,9 @@ The union (OR) and difference (AND NOT) of two sorted lists are computed by the 
 
 ::: widget venn
 sets: 3
-expr: (A | B) & C'
+expr: (rabbit | cat) & queen'
 labels: rabbit; cat; queen
-caption: The query `(rabbit OR cat) AND NOT queen` as a region of the Venn diagram of the three posting lists. Type another expression, such as `A & B & C` or `(A & C) | B`, and think about the order in which a query processor would merge the lists to compute it. On *Alice*'s chapters this query returns $\set{d_1, d_2, d_3, d_4, d_{10}}$ ([[#ex-boolean]]).
+caption: The query `(rabbit OR cat) AND NOT queen` as a region of the Venn diagram of the three posting lists. Type another expression, such as `rabbit & cat & queen` or `(rabbit & queen) | cat`, and think about the order in which a query processor would merge the lists to compute it. On *Alice*'s chapters this query returns $\set{d_1, d_2, d_3, d_4, d_{10}}$ ([[#ex-boolean]]).
 :::
 
 ::: example Evaluating a Boolean query {#ex-boolean}

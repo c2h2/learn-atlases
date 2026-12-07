@@ -17,11 +17,11 @@ Types are extended with **type variables** $\alpha, \beta, \ldots$: $T ::= \alph
 The identity function $\lambda x.\,x$ can be given the types $\mathsf{Int} \to \mathsf{Int}$, $\mathsf{Bool} \to \mathsf{Bool}$ and $(\mathsf{Int} \to \mathsf{Bool}) \to (\mathsf{Int} \to \mathsf{Bool})$, and all of them are instances of $\alpha \to \alpha$. That type is the "best" one: it says everything that is true of every use.
 
 ::: widget relation
-set: a→a; Int→Int; Bool→Bool; (b→b)→(b→b); a→b
-pairs: a→a,a→a; Int→Int,Int→Int; Bool→Bool,Bool→Bool; (b→b)→(b→b),(b→b)→(b→b); a→b,a→b; a→a,Int→Int; a→a,Bool→Bool; a→a,(b→b)→(b→b); a→b,a→a; a→b,Int→Int; a→b,Bool→Bool; a→b,(b→b)→(b→b)
+set: a→a; Int→Int; Bool→Bool; List b→List b; a→b
+pairs: a→a,a→a; Int→Int,Int→Int; Bool→Bool,Bool→Bool; List b→List b,List b→List b; a→b,a→b; a→a,Int→Int; a→a,Bool→Bool; a→a,List b→List b; a→b,a→a; a→b,Int→Int; a→b,Bool→Bool; a→b,List b→List b
 view: properties
 name: ≥
-caption: The relation "$S \ge T$: $T$ is an instance of $S$" on five types ($a$, $b$ are type variables). It is reflexive and transitive — a preorder — and on these representatives also antisymmetric (two types are instances of each other only when they differ by renaming variables). $a \to b$ is the most general type of a function; $a \to a$ is the principal type of the identity, above all its monomorphic types. Notice that $\mathsf{Int}\to\mathsf{Int}$ and $(b\to b)\to(b\to b)$ are incomparable: neither is an instance of the other.
+caption: The relation "$S \ge T$: $T$ is an instance of $S$" on five types ($a$, $b$ are type variables). It is reflexive and transitive — a preorder — and on these representatives also antisymmetric (two types are instances of each other only when they differ by renaming variables). $a \to b$ is the most general type of a function; $a \to a$ is the principal type of the identity, above all its monomorphic types. Notice that $\mathsf{Int}\to\mathsf{Int}$ and $\mathsf{List}\ b\to\mathsf{List}\ b$ are incomparable: neither is an instance of the other.
 :::
 
 ## Inference as constraint solving
