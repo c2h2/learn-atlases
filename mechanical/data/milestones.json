@@ -1,4 +1,305 @@
 {
   "_doc": "Field-wide milestones for the timeline (course-specific events live in each course.json). year < 0 means BC.",
-  "milestones": []
+  "milestones": [
+    {
+      "year": -250,
+      "title": "Archimedes on levers and buoyancy",
+      "detail": "Archimedes proves the law of the lever and the principle of buoyancy, the earliest mathematical results in statics and hydrostatics.",
+      "people": [
+        "Archimedes"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "year": 1638,
+      "title": "Galileo's Two New Sciences",
+      "detail": "Galileo treats the strength of beams and the motion of falling bodies and projectiles, founding the sciences of materials and of kinematics.",
+      "people": [
+        "Galileo Galilei"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "year": 1678,
+      "title": "Hooke's law",
+      "detail": "Hooke publishes the proportionality between the extension of a spring and the force on it, the basis of linear elasticity.",
+      "people": [
+        "Robert Hooke"
+      ],
+      "area": "materials"
+    },
+    {
+      "year": 1687,
+      "title": "Newton's Principia",
+      "detail": "Newton states the three laws of motion and the law of universal gravitation, from which the mechanics of machines and of the planets alike follow.",
+      "people": [
+        "Isaac Newton"
+      ],
+      "area": "dynamics"
+    },
+    {
+      "year": 1712,
+      "title": "The Newcomen engine",
+      "detail": "The first practical steam engine pumps water from mines using atmospheric pressure on a piston.",
+      "people": [
+        "Thomas Newcomen"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1738,
+      "title": "Bernoulli's Hydrodynamica",
+      "detail": "Daniel Bernoulli relates pressure and speed in a moving fluid; Euler gives the general equations of inviscid flow in 1757.",
+      "people": [
+        "Daniel Bernoulli",
+        "Leonhard Euler"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1750,
+      "title": "Beam theory",
+      "detail": "Euler and Daniel Bernoulli derive the bending equation for slender beams, and Euler finds the buckling load of a column.",
+      "people": [
+        "Leonhard Euler",
+        "Daniel Bernoulli"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "year": 1769,
+      "title": "Watt's separate condenser",
+      "detail": "Watt patents a condenser separate from the cylinder, which greatly cuts the fuel used by steam engines; his centrifugal governor of 1788 is an early feedback controller.",
+      "people": [
+        "James Watt"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1788,
+      "title": "Lagrange's analytical mechanics",
+      "detail": "Lagrange recasts mechanics in terms of energy and generalised coordinates, the method still used for multibody and robot dynamics.",
+      "people": [
+        "Joseph-Louis Lagrange"
+      ],
+      "area": "dynamics"
+    },
+    {
+      "year": 1798,
+      "title": "Interchangeable parts and machine tools",
+      "detail": "Maudslay's screw-cutting lathe and the growing use of gauges make accurate, interchangeable parts possible, the basis of mass production.",
+      "people": [
+        "Henry Maudslay",
+        "Eli Whitney"
+      ],
+      "area": "design"
+    },
+    {
+      "year": 1822,
+      "title": "Navier–Stokes equations and stress",
+      "detail": "Navier writes the equations of viscous flow, later given their modern form by Stokes, and Cauchy introduces the concept of stress at a point.",
+      "people": [
+        "Claude-Louis Navier",
+        "George Stokes",
+        "Augustin-Louis Cauchy"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1824,
+      "title": "Carnot and the limits of heat engines",
+      "detail": "Carnot shows that the efficiency of an ideal engine depends only on the temperatures between which it works, the starting point of the second law.",
+      "people": [
+        "Sadi Carnot"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1856,
+      "title": "Bessemer steel",
+      "detail": "The Bessemer converter makes steel cheaply in bulk, giving engineers a strong, tough structural material.",
+      "people": [
+        "Henry Bessemer"
+      ],
+      "area": "materials"
+    },
+    {
+      "year": 1868,
+      "title": "Maxwell's On Governors",
+      "detail": "Maxwell analyses the stability of governors with differential equations, the first mathematical paper in control theory.",
+      "people": [
+        "James Clerk Maxwell"
+      ],
+      "area": "control"
+    },
+    {
+      "year": 1876,
+      "title": "The four-stroke engine",
+      "detail": "Otto builds the four-stroke spark-ignition engine; Diesel's compression-ignition engine follows in the 1890s.",
+      "people": [
+        "Nikolaus Otto",
+        "Rudolf Diesel"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1883,
+      "title": "Reynolds number",
+      "detail": "Reynolds' pipe experiments show that the change from laminar to turbulent flow is governed by one dimensionless group.",
+      "people": [
+        "Osborne Reynolds"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1884,
+      "title": "The steam turbine",
+      "detail": "Parsons builds a multi-stage reaction turbine driving a generator, the machine that still produces most of the world's electricity.",
+      "people": [
+        "Charles Parsons"
+      ],
+      "area": "thermofluids"
+    },
+    {
+      "year": 1903,
+      "title": "Powered flight",
+      "detail": "The Wright brothers make the first sustained, controlled flights of a powered aeroplane at Kitty Hawk, having solved control about three axes.",
+      "people": [
+        "Orville Wright",
+        "Wilbur Wright"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1904,
+      "title": "The boundary layer",
+      "detail": "Prandtl shows that viscosity matters only in a thin layer next to a surface, which makes drag and flow separation calculable.",
+      "people": [
+        "Ludwig Prandtl"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1913,
+      "title": "The moving assembly line",
+      "detail": "Ford's Highland Park plant puts the Model T on a moving line and cuts assembly time for a car from over twelve hours to about ninety minutes.",
+      "people": [
+        "Henry Ford"
+      ],
+      "area": "design"
+    },
+    {
+      "year": 1920,
+      "title": "Fracture mechanics",
+      "detail": "Griffith explains why brittle solids break at stresses far below their theoretical strength by considering the energy of a growing crack.",
+      "people": [
+        "A. A. Griffith"
+      ],
+      "area": "materials"
+    },
+    {
+      "year": 1926,
+      "title": "The liquid-fuelled rocket",
+      "detail": "Goddard launches the first rocket burning liquid propellants; Tsiolkovsky had published the rocket equation in 1903.",
+      "people": [
+        "Robert Goddard",
+        "Konstantin Tsiolkovsky"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1937,
+      "title": "The jet engine",
+      "detail": "Whittle in Britain and von Ohain in Germany independently run the first turbojet engines; a jet aircraft first flies in 1939.",
+      "people": [
+        "Frank Whittle",
+        "Hans von Ohain"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1947,
+      "title": "Supersonic flight",
+      "detail": "Yeager flies the rocket-powered Bell X-1 faster than sound in level flight.",
+      "people": [
+        "Chuck Yeager"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1956,
+      "title": "The finite element method",
+      "detail": "Turner, Clough and colleagues publish the stiffness method for aircraft structures, and Clough names it the finite element method in 1960.",
+      "people": [
+        "M. J. Turner",
+        "Ray Clough"
+      ],
+      "area": "mechanics"
+    },
+    {
+      "year": 1957,
+      "title": "Sputnik and the space age",
+      "detail": "The Soviet Union places the first artificial satellite in orbit; Gagarin orbits the Earth in 1961.",
+      "people": [
+        "Sergei Korolev",
+        "Yuri Gagarin"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1960,
+      "title": "State-space control and the Kalman filter",
+      "detail": "Kalman's work on state-space models, optimal control and filtering founds modern control theory.",
+      "people": [
+        "Rudolf Kalman"
+      ],
+      "area": "control"
+    },
+    {
+      "year": 1961,
+      "title": "The industrial robot",
+      "detail": "Unimate, the first industrial robot, starts work unloading a die-casting machine at a General Motors plant.",
+      "people": [
+        "George Devol",
+        "Joseph Engelberger"
+      ],
+      "area": "control"
+    },
+    {
+      "year": 1963,
+      "title": "Computer-aided design",
+      "detail": "Sutherland's Sketchpad lets a designer draw and constrain geometry directly on a screen, the ancestor of every CAD system.",
+      "people": [
+        "Ivan Sutherland"
+      ],
+      "area": "design"
+    },
+    {
+      "year": 1969,
+      "title": "Apollo 11",
+      "detail": "Two astronauts land on the Moon and return safely, the culmination of a decade of work in propulsion, guidance, structures and systems engineering.",
+      "people": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Michael Collins"
+      ],
+      "area": "aerospace"
+    },
+    {
+      "year": 1986,
+      "title": "Additive manufacturing",
+      "detail": "Hull patents stereolithography, which builds parts layer by layer from a computer model, the first of the 3D-printing processes.",
+      "people": [
+        "Chuck Hull"
+      ],
+      "area": "design"
+    },
+    {
+      "year": 2015,
+      "title": "Reusable orbital rockets",
+      "detail": "A Falcon 9 first stage returns to land after sending a payload to orbit, which begins routine reuse of launch vehicles.",
+      "people": [],
+      "area": "aerospace"
+    }
+  ]
 }

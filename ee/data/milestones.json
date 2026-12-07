@@ -1,4 +1,255 @@
 {
   "_doc": "Field-wide milestones for the timeline (course-specific events live in each course.json). year < 0 means BC.",
-  "milestones": []
+  "milestones": [
+    {
+      "year": 1800,
+      "title": "The voltaic pile",
+      "detail": "Volta's stack of zinc and copper discs separated by brine-soaked card gives the first steady source of electric current.",
+      "people": [
+        "Alessandro Volta"
+      ],
+      "area": "circuits"
+    },
+    {
+      "year": 1820,
+      "title": "Electricity deflects a compass",
+      "detail": "Ørsted finds that a current moves a nearby magnetic needle, and within months Ampère gives a mathematical account of the forces between currents.",
+      "people": [
+        "Hans Christian Ørsted",
+        "André-Marie Ampère"
+      ],
+      "area": "em"
+    },
+    {
+      "year": 1827,
+      "title": "Ohm's law",
+      "detail": "Ohm publishes the proportionality between voltage and current in a conductor, the first quantitative law of circuits.",
+      "people": [
+        "Georg Ohm"
+      ],
+      "area": "circuits"
+    },
+    {
+      "year": 1831,
+      "title": "Electromagnetic induction",
+      "detail": "Faraday shows that a changing magnetic field drives a current in a circuit, the principle of every generator and transformer.",
+      "people": [
+        "Michael Faraday"
+      ],
+      "area": "em"
+    },
+    {
+      "year": 1844,
+      "title": "The electric telegraph",
+      "detail": "Morse's line between Washington and Baltimore carries its first public message, and telegraph networks spread across continents within two decades.",
+      "people": [
+        "Samuel Morse"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1845,
+      "title": "Kirchhoff's circuit laws",
+      "detail": "Kirchhoff states the current and voltage laws that allow any network of conductors to be analysed.",
+      "people": [
+        "Gustav Kirchhoff"
+      ],
+      "area": "circuits"
+    },
+    {
+      "year": 1865,
+      "title": "Maxwell's equations",
+      "detail": "Maxwell unifies electricity and magnetism in a single field theory and predicts electromagnetic waves travelling at the speed of light.",
+      "people": [
+        "James Clerk Maxwell"
+      ],
+      "area": "em"
+    },
+    {
+      "year": 1876,
+      "title": "The telephone",
+      "detail": "Bell patents a means of sending speech as a varying electric current.",
+      "people": [
+        "Alexander Graham Bell"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1882,
+      "title": "Central power stations",
+      "detail": "Edison's Pearl Street station in New York begins supplying direct current to paying customers, the start of the electricity supply industry.",
+      "people": [
+        "Thomas Edison"
+      ],
+      "area": "power"
+    },
+    {
+      "year": 1887,
+      "title": "Radio waves demonstrated",
+      "detail": "Hertz generates and detects electromagnetic waves in the laboratory, confirming Maxwell's prediction.",
+      "people": [
+        "Heinrich Hertz"
+      ],
+      "area": "em"
+    },
+    {
+      "year": 1888,
+      "title": "The induction motor and polyphase AC",
+      "detail": "Tesla patents the polyphase induction motor, and alternating current, which transformers can step up for transmission, wins out over direct current for power distribution.",
+      "people": [
+        "Nikola Tesla",
+        "George Westinghouse"
+      ],
+      "area": "power"
+    },
+    {
+      "year": 1893,
+      "title": "Phasor analysis",
+      "detail": "Steinmetz introduces complex numbers for alternating-current circuits, turning differential equations into algebra.",
+      "people": [
+        "Charles Proteus Steinmetz"
+      ],
+      "area": "circuits"
+    },
+    {
+      "year": 1901,
+      "title": "Transatlantic radio",
+      "detail": "Marconi reports receiving a radio signal sent across the Atlantic from Cornwall to Newfoundland.",
+      "people": [
+        "Guglielmo Marconi"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1906,
+      "title": "The triode",
+      "detail": "De Forest adds a control grid to the vacuum diode, giving the first electronic amplifier and making long-distance telephony and broadcasting possible.",
+      "people": [
+        "Lee de Forest"
+      ],
+      "area": "electronics"
+    },
+    {
+      "year": 1927,
+      "title": "Negative feedback amplifier",
+      "detail": "Black invents the feedback amplifier, which trades gain for linearity and stability; Nyquist's stability criterion follows in 1932 and Bode's design methods soon after.",
+      "people": [
+        "Harold Black",
+        "Harry Nyquist",
+        "Hendrik Bode"
+      ],
+      "area": "control"
+    },
+    {
+      "year": 1947,
+      "title": "The transistor",
+      "detail": "Bardeen and Brattain demonstrate the point-contact transistor at Bell Labs, and Shockley follows with the junction transistor.",
+      "people": [
+        "John Bardeen",
+        "Walter Brattain",
+        "William Shockley"
+      ],
+      "area": "electronics"
+    },
+    {
+      "year": 1948,
+      "title": "Information theory",
+      "detail": "Shannon's A Mathematical Theory of Communication defines channel capacity and shows that reliable communication is possible at any rate below it.",
+      "people": [
+        "Claude Shannon"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1958,
+      "title": "The integrated circuit",
+      "detail": "Kilby at Texas Instruments and, months later, Noyce at Fairchild build complete circuits on a single piece of semiconductor.",
+      "people": [
+        "Jack Kilby",
+        "Robert Noyce"
+      ],
+      "area": "electronics"
+    },
+    {
+      "year": 1960,
+      "title": "The laser, the MOSFET and the Kalman filter",
+      "detail": "Maiman operates the first laser, Atalla and Kahng demonstrate the MOS transistor, and Kalman publishes his recursive filter for estimating the state of a system.",
+      "people": [
+        "Theodore Maiman",
+        "Mohamed Atalla",
+        "Dawon Kahng",
+        "Rudolf Kalman"
+      ],
+      "area": "control"
+    },
+    {
+      "year": 1965,
+      "title": "The fast Fourier transform",
+      "detail": "Cooley and Tukey publish an efficient algorithm for the discrete Fourier transform, which makes digital signal processing practical.",
+      "people": [
+        "James Cooley",
+        "John Tukey"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1970,
+      "title": "Low-loss optical fibre",
+      "detail": "Corning produces glass fibre with loss below 20 dB per kilometre, the level Kao had identified in 1966 as needed for optical communication.",
+      "people": [
+        "Charles Kao",
+        "Robert Maurer"
+      ],
+      "area": "em"
+    },
+    {
+      "year": 1971,
+      "title": "The microprocessor",
+      "detail": "The Intel 4004 puts a complete central processing unit on one chip.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Stanley Mazor",
+        "Masatoshi Shima"
+      ],
+      "area": "digital"
+    },
+    {
+      "year": 1973,
+      "title": "The handheld mobile phone",
+      "detail": "Cooper at Motorola makes the first call on a handheld cellular telephone; commercial cellular networks open around 1980.",
+      "people": [
+        "Martin Cooper"
+      ],
+      "area": "signals"
+    },
+    {
+      "year": 1980,
+      "title": "The IGBT and modern power electronics",
+      "detail": "The insulated-gate bipolar transistor combines easy gate drive with high power handling, and becomes the standard switch in motor drives and inverters.",
+      "people": [
+        "B. Jayant Baliga"
+      ],
+      "area": "power"
+    },
+    {
+      "year": 1993,
+      "title": "The blue LED and turbo codes",
+      "detail": "Nakamura's bright blue gallium nitride LED makes efficient white lighting possible, and Berrou and Glavieux present codes that come close to the Shannon limit.",
+      "people": [
+        "Shuji Nakamura",
+        "Isamu Akasaki",
+        "Hiroshi Amano",
+        "Claude Berrou"
+      ],
+      "area": "electronics"
+    },
+    {
+      "year": 1995,
+      "title": "GPS fully operational",
+      "detail": "The Global Positioning System reaches full operational capability with twenty-four satellites, providing position and time worldwide.",
+      "people": [],
+      "area": "signals"
+    }
+  ]
 }

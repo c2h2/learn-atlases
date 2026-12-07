@@ -1,4 +1,262 @@
 {
   "_doc": "Field-wide milestones for the timeline (course-specific events live in each course.json). year < 0 means BC.",
-  "milestones": []
+  "milestones": [
+    {
+      "year": -350,
+      "title": "Aristotle founds zoology",
+      "detail": "In the History of Animals and related works Aristotle describes and classifies several hundred kinds of animal from observation and dissection, the first systematic study of living things.",
+      "people": [
+        "Aristotle"
+      ],
+      "area": "organisms"
+    },
+    {
+      "year": 1628,
+      "title": "Harvey shows that blood circulates",
+      "detail": "De Motu Cordis argues from measurement and experiment that the heart pumps blood around the body in a closed circuit, replacing Galen's physiology.",
+      "people": [
+        "William Harvey"
+      ],
+      "area": "organisms"
+    },
+    {
+      "year": 1665,
+      "title": "Hooke names the cell",
+      "detail": "Micrographia illustrates the box-like compartments of cork seen under a microscope and calls them cells; within a decade van Leeuwenhoek is describing living microorganisms.",
+      "people": [
+        "Robert Hooke",
+        "Antonie van Leeuwenhoek"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 1735,
+      "title": "Linnaeus publishes Systema Naturae",
+      "detail": "Linnaeus arranges organisms in a nested hierarchy of ranks, and his later consistent use of two-part Latin names gives biology the naming system it still uses.",
+      "people": [
+        "Carl Linnaeus"
+      ],
+      "area": "organisms"
+    },
+    {
+      "year": 1839,
+      "title": "Cell theory",
+      "detail": "Schleiden for plants and Schwann for animals propose that all organisms are built from cells; Virchow adds in 1855 that every cell comes from an existing cell.",
+      "people": [
+        "Matthias Schleiden",
+        "Theodor Schwann",
+        "Rudolf Virchow"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 1859,
+      "title": "On the Origin of Species",
+      "detail": "Darwin sets out the evidence for descent with modification and proposes natural selection as its mechanism, an idea Wallace had reached independently and announced with him in 1858.",
+      "people": [
+        "Charles Darwin",
+        "Alfred Russel Wallace"
+      ],
+      "area": "evolution"
+    },
+    {
+      "year": 1866,
+      "title": "Mendel's laws of inheritance",
+      "detail": "Breeding experiments with garden peas show that traits are passed on as discrete factors that segregate and assort; the paper is overlooked until its rediscovery in 1900.",
+      "people": [
+        "Gregor Mendel"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1876,
+      "title": "Germ theory established",
+      "detail": "Koch shows that a specific bacterium causes anthrax, and with Pasteur's work on fermentation and vaccines this establishes that microorganisms cause infectious disease.",
+      "people": [
+        "Robert Koch",
+        "Louis Pasteur"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 1888,
+      "title": "The neuron doctrine",
+      "detail": "Using Golgi's silver stain, Ramón y Cajal shows that the nervous system is made of separate cells that contact one another rather than a continuous network.",
+      "people": [
+        "Santiago Ramón y Cajal",
+        "Camillo Golgi"
+      ],
+      "area": "neuro"
+    },
+    {
+      "year": 1910,
+      "title": "Genes located on chromosomes",
+      "detail": "Morgan's white-eyed fruit fly shows a gene inherited with the X chromosome, and his group goes on to map genes in linear order along chromosomes.",
+      "people": [
+        "Thomas Hunt Morgan",
+        "Alfred Sturtevant"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1930,
+      "title": "Population genetics and the modern synthesis",
+      "detail": "Fisher, Haldane and Wright show mathematically how Mendelian inheritance and natural selection work together in populations, the foundation of the modern evolutionary synthesis.",
+      "people": [
+        "Ronald Fisher",
+        "J. B. S. Haldane",
+        "Sewall Wright"
+      ],
+      "area": "quantitative"
+    },
+    {
+      "year": 1935,
+      "title": "The ecosystem concept",
+      "detail": "Tansley introduces the term ecosystem for a community of organisms together with its physical environment, treated as one system of exchanging matter and energy.",
+      "people": [
+        "Arthur Tansley"
+      ],
+      "area": "ecology"
+    },
+    {
+      "year": 1937,
+      "title": "The citric acid cycle",
+      "detail": "Krebs works out the cyclic series of reactions by which cells oxidise the breakdown products of food, the central pathway of aerobic metabolism.",
+      "people": [
+        "Hans Krebs"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 1944,
+      "title": "DNA is the genetic material",
+      "detail": "Avery, MacLeod and McCarty show that the substance that transforms one strain of pneumococcus into another is DNA, not protein.",
+      "people": [
+        "Oswald Avery",
+        "Colin MacLeod",
+        "Maclyn McCarty"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1952,
+      "title": "The action potential explained",
+      "detail": "Hodgkin and Huxley describe the nerve impulse in the squid giant axon with a quantitative model of voltage-dependent sodium and potassium currents.",
+      "people": [
+        "Alan Hodgkin",
+        "Andrew Huxley"
+      ],
+      "area": "neuro"
+    },
+    {
+      "year": 1953,
+      "title": "The double helix",
+      "detail": "Watson and Crick, using X-ray diffraction data from Franklin and Wilkins, propose the double-helical structure of DNA, which at once suggests how it is copied.",
+      "people": [
+        "James Watson",
+        "Francis Crick",
+        "Rosalind Franklin",
+        "Maurice Wilkins"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1961,
+      "title": "The operon and the genetic code",
+      "detail": "Jacob and Monod explain how bacteria switch genes on and off, and Nirenberg and Matthaei decipher the first codon, opening the way to the full genetic code by 1966.",
+      "people": [
+        "François Jacob",
+        "Jacques Monod",
+        "Marshall Nirenberg"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1967,
+      "title": "Endosymbiotic origin of organelles",
+      "detail": "Margulis argues that mitochondria and chloroplasts descend from free-living bacteria taken up by ancestral cells, a view later confirmed by their DNA.",
+      "people": [
+        "Lynn Margulis"
+      ],
+      "area": "evolution"
+    },
+    {
+      "year": 1973,
+      "title": "Recombinant DNA",
+      "detail": "Cohen and Boyer join DNA from different sources and grow it in bacteria, founding genetic engineering and the biotechnology industry.",
+      "people": [
+        "Stanley Cohen",
+        "Herbert Boyer"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 1977,
+      "title": "DNA sequencing and the three domains",
+      "detail": "Sanger publishes the chain-termination method for reading DNA, and Woese and Fox use ribosomal RNA to recognise the archaea as a third form of life.",
+      "people": [
+        "Frederick Sanger",
+        "Carl Woese",
+        "George Fox"
+      ],
+      "area": "quantitative"
+    },
+    {
+      "year": 1983,
+      "title": "The polymerase chain reaction",
+      "detail": "Mullis devises a method that copies a chosen stretch of DNA exponentially in a test tube, which soon becomes a routine tool in every part of biology.",
+      "people": [
+        "Kary Mullis"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 1996,
+      "title": "Dolly the sheep",
+      "detail": "The first mammal cloned from an adult body cell shows that a differentiated nucleus keeps all the information needed to make a whole animal.",
+      "people": [
+        "Ian Wilmut",
+        "Keith Campbell"
+      ],
+      "area": "organisms"
+    },
+    {
+      "year": 2003,
+      "title": "The human genome completed",
+      "detail": "The Human Genome Project announces an essentially finished sequence of about three thousand million base pairs, two years after the draft sequences were published.",
+      "people": [
+        "Human Genome Project"
+      ],
+      "area": "quantitative"
+    },
+    {
+      "year": 2006,
+      "title": "Induced pluripotent stem cells",
+      "detail": "Yamanaka shows that four transcription factors can return an adult mouse cell to an embryonic-like state able to form any tissue.",
+      "people": [
+        "Shinya Yamanaka"
+      ],
+      "area": "cells"
+    },
+    {
+      "year": 2012,
+      "title": "CRISPR–Cas9 genome editing",
+      "detail": "Doudna and Charpentier show that the bacterial Cas9 protein can be directed by a guide RNA to cut a chosen DNA sequence, a simple and general editing tool.",
+      "people": [
+        "Jennifer Doudna",
+        "Emmanuelle Charpentier"
+      ],
+      "area": "genetics"
+    },
+    {
+      "year": 2021,
+      "title": "Protein structure prediction",
+      "detail": "AlphaFold2 predicts the three-dimensional structures of proteins from their sequences with accuracy close to experiment, and structures for most known proteins are released.",
+      "people": [
+        "John Jumper",
+        "Demis Hassabis"
+      ],
+      "area": "quantitative"
+    }
+  ]
 }

@@ -1,4 +1,263 @@
 {
   "_doc": "Field-wide milestones for the timeline (course-specific events live in each course.json). year < 0 means BC.",
-  "milestones": []
+  "milestones": [
+    {
+      "year": 1843,
+      "title": "Lovelace's notes on the Analytical Engine",
+      "detail": "Ada Lovelace publishes notes on Babbage's proposed general-purpose mechanical computer, including a method for computing Bernoulli numbers often called the first published program.",
+      "people": [
+        "Ada Lovelace",
+        "Charles Babbage"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1854,
+      "title": "Boolean algebra",
+      "detail": "Boole's Laws of Thought treats logic as algebra on two values, the mathematics that later describes every digital circuit.",
+      "people": [
+        "George Boole"
+      ],
+      "area": "theory"
+    },
+    {
+      "year": 1936,
+      "title": "Turing machines and computability",
+      "detail": "Turing defines an abstract machine that captures what can be computed and proves that some problems, such as the halting problem, cannot be solved by any algorithm; Church reaches equivalent results with the lambda calculus.",
+      "people": [
+        "Alan Turing",
+        "Alonzo Church"
+      ],
+      "area": "theory"
+    },
+    {
+      "year": 1937,
+      "title": "Switching circuits as logic",
+      "detail": "Shannon's master's thesis shows that relay circuits can be designed and analysed with Boolean algebra, joining logic to electrical engineering.",
+      "people": [
+        "Claude Shannon"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1945,
+      "title": "The stored-program computer",
+      "detail": "Von Neumann's report on the EDVAC describes a machine that holds its program in the same memory as its data, the design of nearly every later computer.",
+      "people": [
+        "John von Neumann",
+        "J. Presper Eckert",
+        "John Mauchly"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1948,
+      "title": "Information theory",
+      "detail": "Shannon defines the bit and entropy and proves limits on compression and on reliable communication over a noisy channel.",
+      "people": [
+        "Claude Shannon"
+      ],
+      "area": "networks"
+    },
+    {
+      "year": 1956,
+      "title": "Artificial intelligence named",
+      "detail": "The Dartmouth summer workshop gives the field of artificial intelligence its name and its early research agenda.",
+      "people": [
+        "John McCarthy",
+        "Marvin Minsky",
+        "Allen Newell",
+        "Herbert Simon"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1957,
+      "title": "FORTRAN",
+      "detail": "The first widely used high-level language and optimising compiler shows that programs written in mathematical notation can run nearly as fast as hand-written machine code.",
+      "people": [
+        "John Backus"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1958,
+      "title": "LISP",
+      "detail": "McCarthy designs a language built on lists and recursive functions, which introduces garbage collection and remains the root of functional programming.",
+      "people": [
+        "John McCarthy"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1965,
+      "title": "Moore's law",
+      "detail": "Moore observes that the number of components on an integrated circuit doubles at a regular interval, a trend that held for about half a century.",
+      "people": [
+        "Gordon Moore"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1968,
+      "title": "Software engineering and structured programming",
+      "detail": "A NATO conference names software engineering in response to failing large projects, and Dijkstra's letter against the goto statement argues for structured programs.",
+      "people": [
+        "Edsger Dijkstra"
+      ],
+      "area": "software"
+    },
+    {
+      "year": 1969,
+      "title": "ARPANET and Unix",
+      "detail": "The first packets pass between ARPANET nodes, and Thompson and Ritchie begin Unix at Bell Labs, followed within a few years by the C language.",
+      "people": [
+        "Ken Thompson",
+        "Dennis Ritchie"
+      ],
+      "area": "networks"
+    },
+    {
+      "year": 1970,
+      "title": "The relational model",
+      "detail": "Codd proposes storing data as relations queried by a declarative language, the basis of SQL and of most database systems since.",
+      "people": [
+        "Edgar Codd"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1971,
+      "title": "NP-completeness",
+      "detail": "Cook shows that satisfiability is as hard as any problem in NP, and Karp soon lists twenty-one more such problems, posing the P versus NP question.",
+      "people": [
+        "Stephen Cook",
+        "Richard Karp",
+        "Leonid Levin"
+      ],
+      "area": "theory"
+    },
+    {
+      "year": 1974,
+      "title": "TCP/IP",
+      "detail": "Cerf and Kahn describe a protocol for connecting different packet networks into one internetwork; the ARPANET adopts it in 1983.",
+      "people": [
+        "Vint Cerf",
+        "Robert Kahn"
+      ],
+      "area": "networks"
+    },
+    {
+      "year": 1976,
+      "title": "Public-key cryptography",
+      "detail": "Diffie and Hellman show how two parties can agree a secret key over an open channel, and Rivest, Shamir and Adleman publish the RSA system in 1978.",
+      "people": [
+        "Whitfield Diffie",
+        "Martin Hellman",
+        "Ron Rivest",
+        "Adi Shamir",
+        "Leonard Adleman"
+      ],
+      "area": "security"
+    },
+    {
+      "year": 1981,
+      "title": "The personal computer",
+      "detail": "The IBM PC, following the Apple II of 1977, makes the computer a standard office and household machine with an open hardware design.",
+      "people": [],
+      "area": "systems"
+    },
+    {
+      "year": 1984,
+      "title": "The graphical user interface reaches the public",
+      "detail": "The Apple Macintosh brings windows, icons and the mouse, developed at Xerox PARC in the 1970s, to a mass-market computer.",
+      "people": [],
+      "area": "software"
+    },
+    {
+      "year": 1986,
+      "title": "Backpropagation popularised",
+      "detail": "Rumelhart, Hinton and Williams show that multi-layer neural networks can learn useful internal representations by propagating errors backwards.",
+      "people": [
+        "David Rumelhart",
+        "Geoffrey Hinton",
+        "Ronald Williams"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1988,
+      "title": "The Morris worm",
+      "detail": "A self-replicating program disables a noticeable fraction of the hosts on the early Internet and leads to the first computer emergency response team.",
+      "people": [
+        "Robert Tappan Morris"
+      ],
+      "area": "security"
+    },
+    {
+      "year": 1989,
+      "title": "The World Wide Web",
+      "detail": "Berners-Lee proposes a system of hypertext documents linked across the Internet, and the first web server and browser run at CERN by the end of 1990.",
+      "people": [
+        "Tim Berners-Lee"
+      ],
+      "area": "networks"
+    },
+    {
+      "year": 1991,
+      "title": "Linux and open-source development",
+      "detail": "Torvalds releases a free Unix-like kernel which, combined with GNU software, grows through worldwide collaboration into the most widely deployed operating system.",
+      "people": [
+        "Linus Torvalds",
+        "Richard Stallman"
+      ],
+      "area": "software"
+    },
+    {
+      "year": 1994,
+      "title": "Shor's algorithm",
+      "detail": "Shor shows that a quantum computer could factor large integers in polynomial time, which threatens RSA and makes quantum computing a major research field.",
+      "people": [
+        "Peter Shor"
+      ],
+      "area": "theory"
+    },
+    {
+      "year": 1998,
+      "title": "Web search at scale",
+      "detail": "Brin and Page describe PageRank and found Google; the company's later papers on its file system and MapReduce shape large-scale data processing.",
+      "people": [
+        "Sergey Brin",
+        "Larry Page"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 2007,
+      "title": "The smartphone",
+      "detail": "The iPhone, and Android a year later, turn the mobile phone into a general-purpose networked computer carried by most people.",
+      "people": [],
+      "area": "systems"
+    },
+    {
+      "year": 2012,
+      "title": "Deep learning breaks through",
+      "detail": "AlexNet, a convolutional network trained on graphics processors, wins the ImageNet competition by a wide margin and starts the rapid adoption of deep learning.",
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 2017,
+      "title": "The Transformer",
+      "detail": "The paper Attention Is All You Need introduces an architecture built on attention alone, the basis of the large language models that follow.",
+      "people": [
+        "Ashish Vaswani"
+      ],
+      "area": "data"
+    }
+  ]
 }
