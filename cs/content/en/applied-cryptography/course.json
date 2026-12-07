@@ -1,0 +1,306 @@
+{
+  "slug": "applied-cryptography",
+  "title": "Applied Cryptography",
+  "full_title": "Applied Cryptography and Cryptanalysis",
+  "area": "security",
+  "level": 4,
+  "order": 165,
+  "tagline": "Elliptic curves and their standards, discrete-logarithm and factoring attacks, signature and randomness failures, side channels, security levels, TLS and PKI in practice, post-quantum deployment, the P-256 advisories of 2026, and cryptographic agility",
+  "summary": "The first cryptography course defines what security means and proves it from assumptions. This course is about what happens to those assumptions and to real deployments: how elliptic curves are chosen and attacked, how the best algorithms for discrete logarithms and factoring set key sizes, how signatures, random number generators and implementations fail, how TLS and the Web PKI are run, how post-quantum algorithms are being deployed, and how to respond when an algorithm is weakened, with the events around P-256 in December 2026 as a case study.",
+  "overview": [
+    "A cryptosystem is secure only as long as three things hold: the mathematical problem under it stays hard, the parameters chosen for it leave a margin over the best known attack, and the implementation and the surrounding protocol do not give the secret away by some other route. The first cryptography course concentrates on definitions and proofs that reduce security to a hardness assumption. This course looks at the assumptions themselves and at everything around them. It asks how hard the elliptic-curve discrete-logarithm problem and integer factoring actually are, how that hardness is measured and turned into key sizes, and what has gone wrong in practice even when the mathematics held.",
+    "The course begins with elliptic curves, because most public-key cryptography deployed in the 2010s and 2020s rests on them: the arithmetic and its several coordinate systems, and the history and criteria behind the standard curves, including the long-unexplained seeds of the NIST curves, whose origin was finally traced in 2026. It then studies attacks: the generic square-root algorithms that apply to every group, the special attacks that rule out particular families of curves, factoring and the many ways RSA has been broken in use, the nonce and lattice attacks on ECDSA, side channels, failures of randomness, and the cryptanalysis of block ciphers and hash functions. A chapter on security levels draws these together and makes precise what cryptographers mean when they call a system broken, which is usually something much weaker than keys being recovered.",
+    "The last part is about deployment and change. It covers TLS 1.3 and the Web PKI as they are operated, the deployment of the post-quantum algorithms ML-KEM and ML-DSA and of hybrid key exchange, and the engineering discipline of cryptographic agility. Between them sits a case study of December 2026, when a United States government advisory urged an immediate move to post-quantum cryptography, browser vendors announced that they would stop trusting certificate authorities with P-256 keys, and no attack had been published. The chapter separates what was stated from what was inferred, and uses the episode to practise reasoning about risk under incomplete information. It records the state of public knowledge at the date given in the chapter and will go out of date.",
+    "The material is taught from the defender’s side. Attacks are explained mathematically, at the level of the published literature and on toy parameters small enough to compute by hand or in a few lines of Python, so that the reasons for each defence and each parameter choice are clear. The difficulty of the course is its breadth: number theory, algorithms, probability, systems and protocol engineering all appear. Work the small examples, and keep asking of every scheme which of the three conditions above it depends on."
+  ],
+  "prerequisites": [
+    "cryptography"
+  ],
+  "outcomes": [
+    "Compute with points on elliptic curves in Weierstrass, Montgomery and Edwards form and explain why implementations choose each.",
+    "Explain how standard curves were generated and state the criteria used to judge whether a curve is safe to use.",
+    "Analyse the running time and memory of baby-step giant-step, Pohlig–Hellman and Pollard’s rho, and derive the square-root bound for generic groups.",
+    "Identify curves and inputs that admit special attacks, and explain the validation checks that prevent small-subgroup and invalid-curve attacks.",
+    "Describe how the number field sieve sets RSA key sizes and recognise the classic misuses of RSA.",
+    "Recover an ECDSA key from repeated nonces on toy parameters and explain how biased nonces lead to a lattice problem.",
+    "Explain how timing, cache and power side channels arise and write code that avoids secret-dependent branches and memory access.",
+    "Evaluate how a system obtains randomness and explain the consequences of historical random-number failures.",
+    "Convert the cost of an attack into a security level and compare key sizes across systems, stating the assumptions of the cost model.",
+    "Describe how TLS 1.3, certificate chains, certificate transparency and root programmes work together in practice.",
+    "Explain hybrid key exchange and the engineering costs of post-quantum signatures.",
+    "Separate confirmed facts from inference in a security advisory and plan the replacement of a weakened algorithm."
+  ],
+  "chapters": [
+    {
+      "slug": "elliptic-curve-arithmetic",
+      "title": "Elliptic-curve arithmetic",
+      "summary": "The group law in Weierstrass, Montgomery and Edwards form, projective coordinates, scalar multiplication and point compression.",
+      "requires": [
+        "cryptography/public-key",
+        "cryptography/number-theory"
+      ]
+    },
+    {
+      "slug": "curve-standards",
+      "title": "Choosing and standardising curves",
+      "summary": "The NIST P-curves and their seeds, Curve25519, secp256k1 and Brainpool, the criteria a safe curve must meet, and the 2026 discovery of how the NIST seeds were generated.",
+      "requires": [
+        "applied-cryptography/elliptic-curve-arithmetic"
+      ]
+    },
+    {
+      "slug": "generic-discrete-log",
+      "title": "Generic discrete-logarithm attacks",
+      "summary": "Baby-step giant-step, Pohlig–Hellman, Pollard’s rho and kangaroo methods, parallel collision search, the square-root lower bound for generic groups, and computational records.",
+      "requires": [
+        "applied-cryptography/elliptic-curve-arithmetic"
+      ]
+    },
+    {
+      "slug": "special-curve-attacks",
+      "title": "Attacks on special curves and bad inputs",
+      "summary": "Pairing transfers to finite fields, anomalous curves, Weil descent and index calculus, small-subgroup and invalid-curve attacks, and twist security.",
+      "requires": [
+        "applied-cryptography/generic-discrete-log",
+        "applied-cryptography/curve-standards"
+      ]
+    },
+    {
+      "slug": "factoring-and-rsa",
+      "title": "Factoring and attacks on RSA",
+      "summary": "Factoring from trial division to the number field sieve, and attacks on RSA in use: small exponents, Coppersmith’s method, Wiener’s attack, shared primes and padding oracles.",
+      "requires": [
+        "cryptography/public-key",
+        "cryptography/number-theory"
+      ]
+    },
+    {
+      "slug": "signature-failures",
+      "title": "How signatures fail in practice",
+      "summary": "Repeated and biased ECDSA nonces, the hidden number problem and lattice reduction, deterministic nonces and EdDSA, malleability and fault attacks.",
+      "requires": [
+        "applied-cryptography/elliptic-curve-arithmetic",
+        "cryptography/signatures"
+      ]
+    },
+    {
+      "slug": "side-channels",
+      "title": "Side channels and constant-time code",
+      "summary": "Timing, cache and power leakage, attacks on table lookups and scalar multiplication, and constant-time programming, ladders and blinding as defences.",
+      "requires": [
+        "applied-cryptography/elliptic-curve-arithmetic"
+      ]
+    },
+    {
+      "slug": "randomness",
+      "title": "Randomness in practice",
+      "summary": "Entropy sources, deterministic random bit generators, operating-system interfaces, and failures from Debian OpenSSL to Dual_EC_DRBG and weak embedded keys.",
+      "requires": [
+        "cryptography/computational-security"
+      ]
+    },
+    {
+      "slug": "symmetric-cryptanalysis",
+      "title": "Cryptanalysis of symmetric primitives",
+      "summary": "Differential and linear cryptanalysis, meet-in-the-middle and birthday attacks, length extension, and nonce misuse in authenticated encryption.",
+      "requires": [
+        "cryptography/block-ciphers",
+        "cryptography/hash-mac"
+      ]
+    },
+    {
+      "slug": "security-levels",
+      "title": "Security levels and what “broken” means",
+      "summary": "Bits of security, cost models for attacks, comparing key sizes across RSA, finite-field and elliptic-curve systems, security margins, and how a square-root, cube-root or subexponential attack changes the numbers.",
+      "requires": [
+        "applied-cryptography/generic-discrete-log",
+        "applied-cryptography/factoring-and-rsa"
+      ]
+    },
+    {
+      "slug": "tls-and-pki-in-practice",
+      "title": "TLS and the Web PKI in practice",
+      "summary": "TLS 1.3 deployment, cipher-suite and group negotiation, downgrade attacks, certificate chains, certificate transparency, revocation and root programmes.",
+      "requires": [
+        "cryptography/protocols",
+        "cryptography/signatures"
+      ]
+    },
+    {
+      "slug": "post-quantum-migration",
+      "title": "Deploying post-quantum cryptography",
+      "summary": "ML-KEM and ML-DSA in protocols, hybrid key exchange such as X25519MLKEM768, harvest-now-decrypt-later, the size of post-quantum signatures and Merkle tree certificates.",
+      "requires": [
+        "cryptography/post-quantum",
+        "applied-cryptography/tls-and-pki-in-practice"
+      ]
+    },
+    {
+      "slug": "p256-2026",
+      "title": "Case study: P-256 and the advisories of December 2026",
+      "summary": "What was announced and by whom, what was inferred and by whom, what remains unpublished, how browsers and certificate authorities responded, and how to reason about an undisclosed cryptanalytic advance.",
+      "requires": [
+        "applied-cryptography/curve-standards",
+        "applied-cryptography/security-levels",
+        "applied-cryptography/post-quantum-migration"
+      ]
+    },
+    {
+      "slug": "cryptographic-agility",
+      "title": "Cryptographic agility and algorithm transitions",
+      "summary": "Inventories of cryptography, designing protocols and systems so algorithms can be replaced, the retirements of MD5, SHA-1, RC4 and 1024-bit RSA, and planning the response to a broken algorithm.",
+      "requires": [
+        "applied-cryptography/tls-and-pki-in-practice",
+        "applied-cryptography/security-levels"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1978,
+      "title": "Pollard’s rho method for discrete logarithms",
+      "detail": "John Pollard publishes Monte Carlo methods for index computation that find a discrete logarithm in about the square root of the group order steps with negligible memory.",
+      "people": [
+        "John Pollard"
+      ]
+    },
+    {
+      "year": 1985,
+      "title": "Elliptic curves proposed for cryptography",
+      "detail": "Neal Koblitz and Victor Miller independently propose using the group of points of an elliptic curve over a finite field for Diffie–Hellman key exchange.",
+      "people": [
+        "Neal Koblitz",
+        "Victor Miller"
+      ]
+    },
+    {
+      "year": 1993,
+      "title": "The MOV attack and the number field sieve",
+      "detail": "Menezes, Okamoto and Vanstone publish the reduction of discrete logarithms on some curves to a finite field using the Weil pairing, and the volume The Development of the Number Field Sieve collects the factoring algorithm that still sets RSA key sizes.",
+      "people": [
+        "Alfred Menezes",
+        "Tatsuaki Okamoto",
+        "Scott Vanstone",
+        "Arjen Lenstra",
+        "Hendrik Lenstra"
+      ]
+    },
+    {
+      "year": 1996,
+      "title": "Timing attacks",
+      "detail": "Paul Kocher shows that the time taken by modular exponentiation can reveal private keys, founding the study of side channels.",
+      "people": [
+        "Paul Kocher"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "Bleichenbacher’s padding-oracle attack",
+      "detail": "Daniel Bleichenbacher shows that a server revealing whether an RSA PKCS #1 v1.5 ciphertext is correctly padded can be used to decrypt a chosen ciphertext.",
+      "people": [
+        "Daniel Bleichenbacher"
+      ]
+    },
+    {
+      "year": 2000,
+      "title": "NIST publishes its elliptic curves",
+      "detail": "FIPS 186-2 recommends fifteen curves, including P-256, generated from seeds whose origin was not documented.",
+      "people": []
+    },
+    {
+      "year": 2006,
+      "title": "Curve25519",
+      "detail": "Daniel J. Bernstein publishes a Montgomery curve over the field of 2^255 − 19 elements designed for fast, simple, constant-time Diffie–Hellman.",
+      "people": [
+        "Daniel J. Bernstein"
+      ]
+    },
+    {
+      "year": 2008,
+      "title": "The Debian OpenSSL random-number failure",
+      "detail": "A change made in 2006 is found to have left the Debian OpenSSL generator with only the process identifier as entropy, so that all keys generated on affected systems came from a small, enumerable set.",
+      "people": [
+        "Luciano Bello"
+      ]
+    },
+    {
+      "year": 2013,
+      "title": "Dual_EC_DRBG",
+      "detail": "Documents reported in the press indicate that the Dual_EC_DRBG generator, standardised in NIST SP 800-90A, contained a deliberate weakness; NIST withdraws its recommendation.",
+      "people": []
+    },
+    {
+      "year": 2018,
+      "title": "TLS 1.3",
+      "detail": "RFC 8446 removes static RSA key exchange and legacy cipher suites and encrypts most of the handshake.",
+      "people": [
+        "Eric Rescorla"
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "Post-quantum standards",
+      "detail": "NIST publishes FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA).",
+      "people": []
+    },
+    {
+      "year": 2026,
+      "title": "The NIST curve seeds explained, and the December advisories",
+      "detail": "In October Anthropic reports that the seeds of the NIST prime curves are outputs of the C library generator lrand48 seeded with a timestamp. On 2 December the NSA advises an immediate transition to post-quantum cryptography, and on 3 December Chrome announces that it intends to stop trusting P-256 certificate-authority keys from 15 March 2027; no attack is published.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Guide to Elliptic Curve Cryptography",
+      "authors": "Darrel Hankerson, Alfred Menezes, Scott Vanstone",
+      "year": 2004,
+      "note": "The standard reference for elliptic-curve arithmetic, standards and implementation."
+    },
+    {
+      "title": "Mathematics of Public Key Cryptography",
+      "authors": "Steven D. Galbraith",
+      "year": 2012,
+      "note": "Rigorous treatment of discrete-logarithm and factoring algorithms, lattices and their use in attacks."
+    },
+    {
+      "title": "A Graduate Course in Applied Cryptography",
+      "authors": "Dan Boneh, Victor Shoup",
+      "year": 2023,
+      "note": "Free online textbook; definitions, proofs and many attacks on deployed schemes."
+    },
+    {
+      "title": "Serious Cryptography, 2nd edition",
+      "authors": "Jean-Philippe Aumasson",
+      "year": 2024,
+      "note": "A practitioner’s account of how primitives work and how they fail."
+    },
+    {
+      "title": "Introduction to Modern Cryptography, 3rd edition",
+      "authors": "Jonathan Katz, Yehuda Lindell",
+      "year": 2020,
+      "note": "The definitions and proofs assumed from the first course."
+    },
+    {
+      "title": "Twenty Years of Attacks on the RSA Cryptosystem",
+      "authors": "Dan Boneh",
+      "year": 1999,
+      "note": "Short survey of the classic RSA attacks; Notices of the AMS 46(2)."
+    },
+    {
+      "title": "A Riddle Wrapped in an Enigma",
+      "authors": "Neal Koblitz, Alfred Menezes",
+      "year": 2016,
+      "note": "On the NSA’s 2015 announcement of a transition away from elliptic curves and on the provenance of the NIST curves; IEEE Security & Privacy 14(6)."
+    },
+    {
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3 (RFC 8446)",
+      "authors": "Eric Rescorla",
+      "year": 2018,
+      "note": "The protocol specification."
+    }
+  ],
+  "next": [
+    "quantum-computing"
+  ]
+}
