@@ -90,8 +90,6 @@ $a_1 + a_2 = 2$ because total baseline $12$ and budget $10$. Cost-effectiveness:
 :::
 :::
 
-The example's heading has `{level=2}` which is for exercises not examples. I need to remove that.
-
 ## Evidence from energy systems
 
 IEA *World Energy Outlook 2024* reports that fossil fuels supplied about $80\%$ of global primary energy in 2023, while renewables supplied about $30\%$ of electricity. In the Stated Policies Scenario (STEPS), fossil demand peaks before 2030 in aggregate; in the Net Zero Emissions by 2050 (NZE) scenario, declines are far steeper and warming in 2100 is consistent with $1.5^{\circ}\mathrm{C}$. These are scenarios, not predictions. The IEA is explicit that NZE is a pathway to a target, not a forecast of what will happen.

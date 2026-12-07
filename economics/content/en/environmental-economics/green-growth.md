@@ -132,7 +132,7 @@ $0.8+2-1.5 - x = 0 \Rightarrow x = 1.3\%$. Carbon intensity of energy must fall 
 :::
 :::
 
-::: exercise Rebound {level=1 check="80"}
+::: exercise Rebound {level=1 check="8"}
 An engineering estimate says a more efficient boiler cuts gas use by $10$ units. Rebound is $20\%$. Report the actual cut.
 ::: solution
 $10 \times (1-0.20) = 8$.
