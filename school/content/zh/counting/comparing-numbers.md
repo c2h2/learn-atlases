@@ -28,11 +28,11 @@
 这里有一幅图，画着三种水果。哪种最多？哪种最少？
 
 ::: widget chart
-data: apples=6; pears=4; plums=6
+data: 苹果=6; 梨=4; 李子=6
 type: block
 switch: false
 edit: true
-xlabel: Fruit
+xlabel: 水果
 caption: 一个方块表示一个水果。哪一列最高？苹果和李子一样高：它们同样多。按+和−改一改数量，说一说哪种水果最多。
 :::
 

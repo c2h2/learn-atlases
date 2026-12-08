@@ -74,6 +74,11 @@ one and reports any difference as an ERROR.
 - Classic problem types keep their Chinese names: 和差问题、和倍问题、鸡兔同笼、植树问题、年龄问题、
   盈亏问题、行程问题（相遇、追及）、工程问题、数阵图、竖式谜、定义新运算、抽屉原理、容斥原理。
 
+- Figures: in `:::widget chart` translate the category names in `data:` (`apples=5; pears=3` →
+  `苹果=5; 梨=3`, same numbers and order) and `xlabel:`/`ylabel:`; in every figure translate `caption:`
+  and `title:`. All other figure keys stay identical (venn set names must match their `expr`, so keep
+  them).
+
 ## Terminology (人教版 usage)
 
 | English | 中文 |
