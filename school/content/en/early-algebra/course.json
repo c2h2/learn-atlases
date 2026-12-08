@@ -5,47 +5,160 @@
   "area": "algebra",
   "level": 2,
   "order": 160,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "From patterns to equations: number sequences and their rules, missing numbers, formulas with letters, solving equations, and puzzles with two unknowns.",
+  "summary": "Sequences that grow by the same step and rules that jump straight to any term, boxes and letters for unknown numbers, the equals sign as a balance, formulas in words and letters, one-step and two-step equations, and listing every pair of numbers that fits a puzzle.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. It is a first step into algebra, taken gently and with real objects. It starts with number patterns: lists of numbers that go up or down by the same step, like the money in a money box that grows by £3 every week. Finding a rule for such a pattern leads to the first formula with a letter in it. From there the course moves to missing numbers in boxes, to the equals sign as a pair of balanced scales, to formulas such as the cost of hiring a bike, and to solving equations by undoing each step.",
+    "Algebra often feels hard later on because children meet letters before they understand what the letters mean. This course builds the meaning first. A letter is just a name for a number we do not know yet, or for a number that can change. The equals sign means \"is the same as\", not \"now write the answer\" — a misunderstanding that causes many difficulties in secondary school. Every rule comes with a reason children can see: hops on a number line, an array of dots, a balance with marbles, a function machine run backwards.",
+    "The five chapters go in order. Number patterns and missing numbers prepare for formulas; formulas and the balance idea prepare for equations; and the last chapter shows that a puzzle with two unknowns can have many answers, and how to list them all in a table. Use the figures: add hops on a number line, change the step of a sequence, find where a line reaches a given height. At home, \"I think of a number\" games, balance scales, matchsticks and coins are excellent practice. Notes for parents and teachers point out the mistakes children make most often."
+  ],
   "prerequisites": [
     "written-methods"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Continue a sequence that goes up or down by a fixed step, and describe it with a term-to-term rule.",
+    "Find any term of such a sequence without listing all the terms before it, and decide whether a number belongs to it.",
+    "Find a missing number in an addition, subtraction, multiplication or division by using the opposite operation.",
+    "Explain that the equals sign means \"is the same as\", and keep an equation balanced by doing the same to both sides.",
+    "Write a rule in words and with letters, and substitute numbers into a formula in the correct order.",
+    "Solve one-step and two-step equations by undoing the steps in reverse order, and check the answer.",
+    "List all the whole-number pairs that fit an equation with two unknowns, systematically and without repeats, and use a second clue to choose between them."
+  ],
   "chapters": [
     {
       "slug": "number-patterns",
       "title": "Number patterns",
-      "summary": "Sequences that grow by the same amount, describing a rule.",
-      "requires": []
+      "summary": "Sequences that grow or shrink by the same step, term-to-term rules, and rules that jump straight to any term.",
+      "requires": [
+        "counting/counting-in-steps",
+        "written-methods/times-tables-to-12"
+      ]
     },
     {
       "slug": "missing-numbers",
       "title": "Missing numbers",
-      "summary": "Boxes and letters for unknown numbers, the balance idea.",
-      "requires": []
+      "summary": "Boxes and letters for unknown numbers, undoing a calculation with the opposite operation, and the equals sign as a balance.",
+      "requires": [
+        "adding-subtracting/fact-families",
+        "groups-and-sharing/grouping"
+      ]
     },
     {
       "slug": "formulas-in-words",
       "title": "Formulas",
-      "summary": "Rules in words and in letters, substituting numbers.",
-      "requires": []
+      "summary": "Rules in words and in letters, letter shorthand such as 2h, and substituting numbers into a formula.",
+      "requires": [
+        "early-algebra/missing-numbers",
+        "written-methods/order-of-operations"
+      ]
     },
     {
       "slug": "simple-equations",
       "title": "Simple equations",
-      "summary": "Solving one-step and two-step equations.",
-      "requires": []
+      "summary": "Solving one-step and two-step equations by doing the same to both sides and undoing the steps in reverse order.",
+      "requires": [
+        "early-algebra/missing-numbers",
+        "early-algebra/formulas-in-words"
+      ]
     },
     {
       "slug": "two-unknowns",
       "title": "Two unknowns",
-      "summary": "Finding pairs of numbers that fit, listing possibilities systematically.",
-      "requires": []
+      "summary": "Finding pairs of numbers that fit, listing possibilities systematically in a table, and using two clues together.",
+      "requires": [
+        "early-algebra/simple-equations",
+        "factors-and-primes/factors"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "Aha problems in the Rhind papyrus",
+      "detail": "The Egyptian scribe Ahmes copied a scroll of maths problems. Some ask for an unknown quantity, called aha (\"heap\"), for example a heap and one seventh of it together making 19.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": -500,
+      "title": "Pebble patterns",
+      "detail": "Followers of Pythagoras in ancient Greece arranged pebbles in triangles and squares and studied how the triangular and square numbers grow from one pattern to the next.",
+      "people": [
+        "Pythagoras"
+      ]
+    },
+    {
+      "year": 100,
+      "title": "The Nine Chapters",
+      "detail": "The Chinese book The Nine Chapters on the Mathematical Art, put together by about this time, has a chapter on problems with several unknowns, solved by laying out counting rods in a table.",
+      "people": []
+    },
+    {
+      "year": 820,
+      "title": "Al-Khwarizmi's book on al-jabr",
+      "detail": "In Baghdad, Muhammad ibn Musa al-Khwarizmi wrote a book on solving equations by restoring and balancing. The word algebra comes from al-jabr in its title.",
+      "people": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ]
+    },
+    {
+      "year": 1557,
+      "title": "The equals sign",
+      "detail": "Robert Recorde introduced the sign = in his book The Whetstone of Witte, choosing two parallel lines because no two things can be more equal.",
+      "people": [
+        "Robert Recorde"
+      ]
+    },
+    {
+      "year": 1591,
+      "title": "Letters for numbers",
+      "detail": "François Viète used letters systematically for both unknown and known numbers, so that one rule could be written for all numbers at once.",
+      "people": [
+        "François Viète"
+      ]
+    },
+    {
+      "year": 1637,
+      "title": "x, y and z",
+      "detail": "René Descartes used x, y and z for unknowns in La Géométrie, a way of writing algebra very close to the one used today.",
+      "people": [
+        "René Descartes"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "A friendly guide for parents to the methods children learn in primary school, including patterns and early algebra."
+    },
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "For teachers: a famous study of how primary teachers in China and the United States understand and explain arithmetic."
+    },
+    {
+      "title": "Thinking Mathematically",
+      "authors": "John Mason, Leone Burton and Kaye Stacey",
+      "year": 1982,
+      "note": "For adults and keen older children: how to tackle puzzles, spot patterns and make and test general rules."
+    },
+    {
+      "title": "The Number Devil",
+      "authors": "Hans Magnus Enzensberger",
+      "year": 1997,
+      "note": "A story in which a boy meets a number devil in his dreams and discovers number patterns such as triangular numbers and the Fibonacci sequence."
+    },
+    {
+      "title": "Unknown Quantity: A Real and Imaginary History of Algebra",
+      "authors": "John Derbyshire",
+      "year": 2006,
+      "note": "For adults: a readable history of algebra from Babylon and al-Khwarizmi to modern times."
+    }
+  ],
   "next": [
     "expressions-and-equations"
   ]
