@@ -5,47 +5,159 @@
   "area": "data",
   "level": 1,
   "order": 70,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Sorting things into groups, counting them with tally marks, and showing what we found in pictograms and block diagrams.",
+  "summary": "A first course in data: sorting things by a rule, Venn and Carroll diagrams, tally charts, pictograms with a key, block diagrams and simple bar charts, and asking and answering questions with a class survey.",
+  "overview": [
+    "This course is a child's first meeting with data, written for a child aged about five to seven reading together with an adult. It starts with something children already do: tidying up. Toys, buttons, fruit and animals can be put into groups by a rule, and the same things can be sorted in more than one way. From sorting we move to counting what is in each group, first with tally marks drawn in gates of five, then with pictures in a pictogram, and then with blocks and bars that make it easy to see which group is biggest.",
+    "Data is everywhere: the weather each day, the birds in the garden, the way children travel to school, the fruit a class likes best. Learning to sort carefully, to count without missing anything and to read a chart is the start of statistics, which later grows into bar charts with scales, line graphs, pie charts and averages. The course also practises adding and finding the difference with small numbers, because the questions we ask about a chart are mostly \"how many altogether?\" and \"how many more?\".",
+    "Each chapter is short and is best read in small pieces with real things to hand: a box of buttons or toy animals to sort, paper and a pencil for tally marks, squared paper or building bricks for block diagrams. Let the child change the numbers in the charts and say what changed. The last chapter plans a small survey from start to finish, which works well at home with the family or in a classroom. The quick checks and exercises all have answers, and most can be typed in and checked on the page. Notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
   "prerequisites": [
     "counting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Sort a set of objects into groups by a rule, and say what the rule was by looking at the groups.",
+    "Sort by two properties at once using a Carroll diagram or a Venn diagram, and read how many things are in each part.",
+    "Count with tally marks in gates of five and read a tally chart by counting in fives and then ones.",
+    "Read and draw pictograms, using a key where one picture stands for 1, 2, 5 or 10 things, including half pictures.",
+    "Read and draw block diagrams and simple bar charts, and find the biggest and smallest groups.",
+    "Answer \"how many altogether?\" and \"how many more?\" questions from a tally chart, pictogram or block diagram.",
+    "Plan a simple survey: choose a question, collect the answers, show them in a chart and say what the chart tells us."
+  ],
   "chapters": [
     {
       "slug": "sorting-things",
       "title": "Sorting things",
-      "summary": "Sorting into groups, sorting by two properties, Venn and Carroll diagrams.",
-      "requires": []
+      "summary": "Sorting things into groups by a rule, sorting by two properties, and Venn and Carroll diagrams.",
+      "requires": [
+        "counting/counting-to-20"
+      ]
     },
     {
       "slug": "tally-charts",
       "title": "Tally charts",
-      "summary": "Counting with tally marks in fives (and with 正 in Chinese), tables of counts.",
-      "requires": []
+      "summary": "Counting with tally marks in gates of five, reading and making tally charts and tables of counts.",
+      "requires": [
+        "sorting/sorting-things",
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "pictograms",
       "title": "Pictograms",
-      "summary": "Reading and drawing pictograms, a key where one picture stands for 2, 5 or 10.",
-      "requires": []
+      "summary": "Reading and drawing pictograms, and using a key where one picture stands for 2, 5 or 10.",
+      "requires": [
+        "sorting/tally-charts",
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "block-diagrams",
       "title": "Block diagrams",
-      "summary": "Blocks and simple bar charts, comparing totals.",
-      "requires": []
+      "summary": "Block diagrams and simple bar charts, finding the biggest group and comparing totals.",
+      "requires": [
+        "sorting/pictograms",
+        "counting/comparing-numbers"
+      ]
     },
     {
       "slug": "asking-questions",
       "title": "Asking questions with data",
-      "summary": "Planning a class survey, answering how many more and how many altogether.",
-      "requires": []
+      "summary": "Planning a class survey, and answering how many more and how many altogether from a chart.",
+      "requires": [
+        "sorting/block-diagrams",
+        "adding-subtracting/subtracting"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -20000,
+      "title": "The Ishango bone",
+      "detail": "A baboon bone about 20,000 years old, found at Ishango in Central Africa, has groups of notches cut into it. Many people think the notches are tally marks, one of the oldest ways of keeping count.",
+      "people": []
+    },
+    {
+      "year": 1086,
+      "title": "The Domesday Book",
+      "detail": "King William I had a great survey made of England: in each village, people were asked who held the land and how many ploughs, mills and animals there were. The answers were written down in the Domesday Book.",
+      "people": [
+        "William I"
+      ]
+    },
+    {
+      "year": 1786,
+      "title": "The first bar chart",
+      "detail": "William Playfair, a Scottish engineer, published a book of charts about trade that included a bar chart, one of the first ever printed. He later also drew one of the first pie charts.",
+      "people": [
+        "William Playfair"
+      ]
+    },
+    {
+      "year": 1834,
+      "title": "The end of tally sticks",
+      "detail": "For hundreds of years the English government kept accounts on wooden tally sticks with notches cut into them. When they were no longer used, the old sticks were burned in a stove, and the fire spread and burned down most of the old Houses of Parliament.",
+      "people": []
+    },
+    {
+      "year": 1880,
+      "title": "Venn diagrams",
+      "detail": "The English mathematician John Venn wrote about drawing overlapping circles to show groups of things and what they have in common. Diagrams like these are now called Venn diagrams.",
+      "people": [
+        "John Venn"
+      ]
+    },
+    {
+      "year": 1886,
+      "title": "Carroll diagrams",
+      "detail": "Charles Dodgson, who wrote Alice's Adventures in Wonderland under the name Lewis Carroll, published The Game of Logic, which sorts things into the boxes of a square diagram. Sorting tables like this are called Carroll diagrams.",
+      "people": [
+        "Lewis Carroll"
+      ]
+    },
+    {
+      "year": 1925,
+      "title": "Pictures for counting",
+      "detail": "In Vienna, Otto Neurath and his team began making charts in which each small picture stands for a number of people or things. Their picture language, later called Isotype, is the ancestor of today's pictograms.",
+      "people": [
+        "Otto Neurath",
+        "Marie Neurath",
+        "Gerd Arntz"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Button Box",
+      "authors": "Margarette S. Reid",
+      "year": 1990,
+      "note": "A child sorts the buttons in Grandma's button box in many different ways; a lovely way into the sorting things chapter."
+    },
+    {
+      "title": "Tally O'Malley",
+      "authors": "Stuart J. Murphy",
+      "year": 2004,
+      "note": "A family plays a tallying game on a long car journey, counting coloured cars with tally marks; fits the tally charts chapter."
+    },
+    {
+      "title": "Lemonade for Sale",
+      "authors": "Stuart J. Murphy",
+      "year": 1998,
+      "note": "Four friends keep a bar graph of the cups of lemonade they sell each day and use it to see what is going on."
+    },
+    {
+      "title": "The Great Graph Contest",
+      "authors": "Loreen Leedy",
+      "year": 2005,
+      "note": "Two friends compete to make the best graphs, showing many kinds of charts, from sorting diagrams to pictograms and bar graphs."
+    },
+    {
+      "title": "Tiger Math: Learning to Graph from a Baby Tiger",
+      "authors": "Ann Whitehead Nagda and Cindy Bickel",
+      "year": 2000,
+      "note": "The true story of a tiger cub raised at a zoo, told with graphs of its weight and food; for older readers in this stage."
+    }
+  ],
   "next": [
     "charts-and-averages"
   ]
