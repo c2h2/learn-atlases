@@ -382,6 +382,134 @@
         }
       },
       "example": "text: Meet me at noon\nshift: 3"
+    },
+    "stackqueue": {
+      "file": "coding",
+      "title": "Stack and queue",
+      "zh": "栈与队列",
+      "desc": "A stack (last in, first out) and a queue (first in, first out), side by side or on their own. Buttons push and pop, enqueue and dequeue, or peek; in both mode the same items go into each so the order they come out can be compared. Full and empty structures give overflow and underflow messages. With ops, a fixed list of operations is stepped through instead.",
+      "zh_desc": "栈（后进先出）和队列（先进先出），可以并排显示，也可以单独显示。按钮可以压栈、出栈、入队、出队或查看；在 both 模式下同样的项同时放进两者，便于比较取出的顺序。满了或空了会提示上溢或下溢。给出 ops 时，则逐步执行一串固定的操作。",
+      "params": {
+        "kind": {
+          "type": "enum",
+          "values": [
+            "both",
+            "stack",
+            "queue"
+          ],
+          "default": "both"
+        },
+        "items": {
+          "type": "list",
+          "desc": "items already inside at the start, bottom / front first"
+        },
+        "values": {
+          "type": "list",
+          "default": "A; B; C; D; E; F; G; H",
+          "desc": "items the add button uses, in turn"
+        },
+        "capacity": {
+          "type": "int",
+          "default": "6",
+          "desc": "most items each can hold, 1–10"
+        },
+        "ops": {
+          "type": "list",
+          "desc": "fixed operations to step through, e.g. push 5; push 8; pop; enqueue X; dequeue; peek (add / remove act on both)"
+        }
+      },
+      "example": "kind: both\nvalues: A; B; C; D; E"
+    },
+    "fsm": {
+      "file": "coding",
+      "title": "Finite state machine",
+      "zh": "有限状态机",
+      "desc": "A finite state machine drawn as circles and arrows, fed one input symbol at a time: the current state is filled in and the arrow just used lights up. Buttons feed symbols, or a fixed input is stepped through. Accepting states have a double ring; at the end the machine says whether the input is accepted. A symbol with no arrow stops the machine.",
+      "zh_desc": "用圆圈和箭头画出的有限状态机，每次读入一个输入符号：当前状态涂色，刚走过的箭头高亮。可以用按钮输入符号，也可以逐步执行给定的输入。接受状态画成双圈；结束时显示输入是否被接受。若某个符号没有对应的箭头，状态机就停下来。",
+      "params": {
+        "states": {
+          "type": "list",
+          "default": "Locked; Unlocked",
+          "desc": "1–8 state names; a display name may follow =, e.g. S0=Start"
+        },
+        "start": {
+          "type": "str",
+          "desc": "the start state (default: the first)"
+        },
+        "accept": {
+          "type": "list",
+          "desc": "accepting states (double ring)"
+        },
+        "transitions": {
+          "type": "list",
+          "default": "Locked,coin,Unlocked; Locked,push,Locked; Unlocked,push,Locked; Unlocked,coin,Unlocked",
+          "desc": "from,symbol,to items"
+        },
+        "input": {
+          "type": "str",
+          "desc": "a fixed input to step through: symbols separated by spaces, or one character each (e.g. 0110)"
+        },
+        "buttons": {
+          "type": "bool",
+          "default": "true",
+          "desc": "when there is no fixed input, a button for each symbol"
+        }
+      },
+      "example": "states: S0=even; S1=odd\naccept: S0\ntransitions: S0,1,S1; S1,1,S0; S0,0,S0; S1,0,S1\ninput: 1011"
+    },
+    "knn": {
+      "file": "coding",
+      "title": "Nearest neighbours",
+      "zh": "最近邻分类",
+      "desc": "Points of two or three groups on a plane and a new point to drag (or tap to place). Its k nearest neighbours are joined to it and vote; the new point gets the most common group (a tie goes to the group of the nearest point). Change k and show the regions every position would be given. Groups are told apart by shape as well as colour.",
+      "zh_desc": "平面上有两组或三组点，以及一个可以拖动（或点击放置）的新点。离它最近的 k 个邻居与它连线并投票；新点被归入票数最多的那一组（平票时归入最近那个点所在的组）。可以改变 k，并显示每个位置会被分到哪一组的区域。各组除了颜色还用形状区分。",
+      "params": {
+        "points": {
+          "type": "list",
+          "desc": "x,y,group items with x and y from 0 to 10, e.g. 2,3,cat; 7,8,dog (default: seeded random clusters)"
+        },
+        "labels": {
+          "type": "list",
+          "desc": "group names for the random clusters (default Group A, Group B …)"
+        },
+        "classes": {
+          "type": "int",
+          "default": "2",
+          "desc": "number of random clusters, 2–3"
+        },
+        "n": {
+          "type": "int",
+          "default": "8",
+          "desc": "points per random cluster"
+        },
+        "seed": {
+          "type": "int",
+          "default": "7"
+        },
+        "k": {
+          "type": "int",
+          "default": "3"
+        },
+        "query": {
+          "type": "str",
+          "default": "5, 5",
+          "desc": "where the new point starts"
+        },
+        "region": {
+          "type": "bool",
+          "default": "false",
+          "desc": "start with the regions shown"
+        },
+        "xlabel": {
+          "type": "str",
+          "desc": "what the horizontal position means, e.g. ear length"
+        },
+        "ylabel": {
+          "type": "str",
+          "desc": "what the vertical position means"
+        }
+      },
+      "example": "labels: cat; dog\nk: 3\nxlabel: weight\nylabel: ear length"
     }
   }
 }

@@ -1,5 +1,5 @@
 /* School Coding Atlas — figures made for this atlas.
-   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm.
+   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm, knn.
    Keys and defaults: data/widgets.json (merged from data/widgets-local.json by tools/mkatlas.py).
    Every visible string goes through MA.t; the Chinese text is in inc/lang/zh-figures-local.php.
    No network, no eval: programs in parameters are parsed and run by the small interpreters below. */
@@ -1736,6 +1736,315 @@
       }
       bt.set(brute);
     }
+    draw();
+  });
+  // ------------------------------------------------------------------ stackqueue
+  MA.widget('stackqueue', (stage, cfg) => {
+    setup(stage, cfg);
+    const kind = C.str(cfg.kind, 'both');
+    if (!['stack', 'queue', 'both'].includes(kind)) throw new Error('kind must be stack, queue or both');
+    const cap = clamp(C.int(cfg.capacity, 6), 1, 10);
+    const init = C.list(cfg.items);
+    if (init.length > cap) throw new Error('more items than the capacity');
+    const pool = C.list(C.str(cfg.values, 'A; B; C; D; E; F; G; H'));
+    if (!pool.length) throw new Error('values needs at least one item');
+    const script = C.list(cfg.ops).map((q) => {
+      const m = /^(push|pop|enqueue|dequeue|add|remove|peek)(?:\s+(.+))?$/i.exec(q);
+      if (!m) throw new Error('ops are push X, pop, enqueue X, dequeue, peek — got ' + q);
+      return { op: m[1].toLowerCase(), v: m[2] ? m[2].trim() : null };
+    });
+    const showS = kind !== 'queue', showQ = kind !== 'stack';
+    let st, qu, next, outS, outQ, msg, peekS, peekQ;
+    const reset = () => { st = init.slice(); qu = init.slice(); next = 0; outS = []; outQ = []; msg = ''; peekS = peekQ = false; };
+    const nextVal = () => pool[next++ % pool.length];
+    function apply(op, v) {
+      peekS = peekQ = false;
+      const adding = ['push', 'enqueue', 'add'].includes(op), removing = ['pop', 'dequeue', 'remove'].includes(op);
+      const toS = showS && (op === 'push' || (kind === 'both' && (op === 'add' || op === 'enqueue'))) || (kind === 'stack' && op === 'add');
+      const toQ = showQ && (op === 'enqueue' || (kind === 'both' && (op === 'add' || op === 'push'))) || (kind === 'queue' && op === 'add');
+      const fromS = showS && (op === 'pop' || (kind === 'both' && (op === 'remove' || op === 'dequeue'))) || (kind === 'stack' && op === 'remove');
+      const fromQ = showQ && (op === 'dequeue' || (kind === 'both' && (op === 'remove' || op === 'pop'))) || (kind === 'queue' && op === 'remove');
+      const parts = [];
+      if (adding) {
+        const x = v || nextVal();
+        if (toS) { if (st.length >= cap) parts.push(T('Stack overflow: the stack is full.')); else { st.push(x); parts.push(T('Push %s onto the top of the stack.', x)); } }
+        if (toQ) { if (qu.length >= cap) parts.push(T('The queue is full.')); else { qu.push(x); parts.push(T('Enqueue %s at the back of the queue.', x)); } }
+      } else if (removing) {
+        if (fromS) { if (!st.length) parts.push(T('Stack underflow: the stack is empty.')); else { const x = st.pop(); outS.push(x); parts.push(T('Pop %s off the top of the stack.', x)); } }
+        if (fromQ) { if (!qu.length) parts.push(T('The queue is empty.')); else { const x = qu.shift(); outQ.push(x); parts.push(T('Dequeue %s from the front of the queue.', x)); } }
+      } else if (op === 'peek') {
+        if (showS) { peekS = true; parts.push(st.length ? T('Peek: %s is on top of the stack.', st[st.length - 1]) : T('Stack underflow: the stack is empty.')); }
+        if (showQ) { peekQ = true; parts.push(qu.length ? T('Peek: %s is at the front of the queue.', qu[0]) : T('The queue is empty.')); }
+      }
+      msg = parts.join(MA.sep);
+    }
+    const W = (showS ? 170 : 0) + (showQ ? 70 + cap * 58 : 0) + 20, H = 70 + cap * 40;
+    const box = svgBox(stage, W, H, kind === 'stack' ? T('A stack') : kind === 'queue' ? T('A queue') : T('A stack and a queue'), Math.min(720, W * 1.3));
+    const note = el('div', { class: 'cw-panel cw-msg', 'aria-live': 'polite' });
+    stage.append(note);
+    const bar = MA.ui.bar(stage);
+    function draw() {
+      const svg = box.svg;
+      svg.replaceChildren();
+      let x0 = 20;
+      if (showS) {
+        const bw = 110, bx = x0 + 10, by = H - 20;
+        txt(svg, bx + bw / 2, 16, T('Stack'), { size: 14, weight: 800 });
+        add(svg, 'path', { d: `M${bx - 6},${by - cap * 40 - 4}V${by + 4}H${bx + bw + 6}V${by - cap * 40 - 4}`, style: 'fill:none;stroke:var(--ink-3);stroke-width:2.5' });
+        st.forEach((v, i) => {
+          const y = by - (i + 1) * 40 + 3, top = i === st.length - 1;
+          add(svg, 'rect', { x: bx, y, width: bw, height: 34, rx: 6, style: `fill:${top ? (peekS ? 'var(--series-2)' : 'var(--series-1)') : 'var(--accent-wash)'};stroke:var(--rule-2)` });
+          txt(svg, bx + bw / 2, y + 17, v, { size: 15, color: top ? 'var(--plot-bg)' : 'var(--ink)', weight: 700 });
+          if (top) txt(svg, bx + bw + 14, y + 17, '← ' + T('top'), { size: 12, anchor: 'start', color: 'var(--ink-2)' });
+        });
+        if (outS.length) txt(svg, bx + bw / 2, 36, T('out: %s', outS.join(' ')), { size: 11, color: 'var(--ink-3)', weight: 600 });
+        x0 += 170;
+      }
+      if (showQ) {
+        const cw = 58, qx = x0 + 40, qy = H / 2 - 17 + 10;
+        txt(svg, qx + cap * cw / 2, 16, T('Queue'), { size: 14, weight: 800 });
+        add(svg, 'path', { d: `M${qx - 4},${qy - 6}H${qx + cap * cw + 4}M${qx - 4},${qy + 40}H${qx + cap * cw + 4}`, style: 'fill:none;stroke:var(--ink-3);stroke-width:2.5' });
+        qu.forEach((v, i) => {
+          const x = qx + i * cw + 3, front = i === 0;
+          add(svg, 'rect', { x, y: qy, width: cw - 6, height: 34, rx: 6, style: `fill:${front ? (peekQ ? 'var(--series-2)' : 'var(--series-3)') : 'var(--accent-wash)'};stroke:var(--rule-2)` });
+          txt(svg, x + (cw - 6) / 2, qy + 17, v, { size: 15, color: front ? 'var(--plot-bg)' : 'var(--ink)', weight: 700 });
+        });
+        txt(svg, qx - 10, qy + 17, '←', { size: 18, anchor: 'end', color: 'var(--ink-3)' });
+        txt(svg, qx + 6, qy + 58, T('front'), { size: 12, anchor: 'start', color: 'var(--ink-2)' });
+        if (qu.length) txt(svg, qx + qu.length * cw - 6, qy + 58, T('back'), { size: 12, anchor: 'end', color: 'var(--ink-2)' });
+        if (outQ.length) txt(svg, qx + cap * cw / 2, 36, T('out: %s', outQ.join(' ')), { size: 11, color: 'var(--ink-3)', weight: 600 });
+      }
+      note.textContent = msg || (script.length ? T('Press Step to run the next operation.') : T('Add and remove items to see the order they come out.'));
+    }
+    reset();
+    if (script.length) {
+      const list = codeList(el('div'));
+      const frames = [];
+      reset();
+      frames.push({ st: st.slice(), qu: qu.slice(), outS: [], outQ: [], msg: '', peekS: false, peekQ: false, next });
+      script.forEach((s) => { apply(s.op, s.v); frames.push({ st: st.slice(), qu: qu.slice(), outS: outS.slice(), outQ: outQ.slice(), msg, peekS, peekQ, next }); });
+      const ops = panel(stage, T('Operations'));
+      ops.append(list.el);
+      list.set(script.map((s) => ({ text: s.op + (s.v ? ' ' + s.v : '') })), true);
+      player(bar, { count: () => frames.length - 1, show: (k) => { const f = frames[k]; st = f.st.slice(); qu = f.qu.slice(); outS = f.outS.slice(); outQ = f.outQ.slice(); msg = f.msg; peekS = f.peekS; peekQ = f.peekQ; list.mark((i) => i === k - 1); draw(); }, delay: () => 1000 }).go(0);
+    } else {
+      const b = (label, op) => MA.ui.button(bar, { label, onClick: () => { apply(op); draw(); } });
+      if (kind === 'stack') { b(T('Push'), 'push'); b(T('Pop'), 'pop'); }
+      else if (kind === 'queue') { b(T('Enqueue'), 'enqueue'); b(T('Dequeue'), 'dequeue'); }
+      else { b(T('Add (push / enqueue)'), 'add'); b(T('Remove (pop / dequeue)'), 'remove'); }
+      b(T('Peek'), 'peek');
+      MA.ui.button(bar, { label: T('Reset'), onClick: () => { reset(); draw(); } });
+      draw();
+    }
+  });
+
+  // ------------------------------------------------------------------ fsm
+  MA.widget('fsm', (stage, cfg) => {
+    setup(stage, cfg);
+    const states = [], label = {};
+    C.list(C.str(cfg.states, 'Locked; Unlocked')).forEach((q) => {
+      const m = /^([^=]+?)\s*(?:=\s*(.+))?$/.exec(q);
+      states.push(m[1]);
+      label[m[1]] = m[2] ? m[2].trim() : m[1];
+    });
+    if (states.length < 1 || states.length > 8) throw new Error('1–8 states');
+    const start = C.str(cfg.start, states[0]);
+    if (!states.includes(start)) throw new Error('start must be one of the states');
+    const accept = new Set(C.list(cfg.accept));
+    accept.forEach((a) => { if (!states.includes(a)) throw new Error('accept: unknown state ' + a); });
+    const delta = new Map(), symbols = [];
+    C.list(C.str(cfg.transitions, 'Locked,coin,Unlocked; Locked,push,Locked; Unlocked,push,Locked; Unlocked,coin,Unlocked')).forEach((q) => {
+      const p = q.split(',').map((x) => x.trim());
+      if (p.length !== 3) throw new Error('a transition must be from,symbol,to — got ' + q);
+      if (!states.includes(p[0]) || !states.includes(p[2])) throw new Error('unknown state in ' + q);
+      if (delta.has(p[0] + '\u0000' + p[1])) throw new Error('two transitions from ' + p[0] + ' on ' + p[1]);
+      delta.set(p[0] + '\u0000' + p[1], p[2]);
+      if (!symbols.includes(p[1])) symbols.push(p[1]);
+    });
+    const inSrc = C.str(cfg.input, '');
+    const splitIn = (s) => (/[\s;,]/.test(s.trim()) ? s.split(/[\s;,]+/).filter(Boolean) : s.trim().split(''));
+    const script = inSrc ? splitIn(inSrc) : [];
+    const buttons = C.bool(cfg.buttons, true);
+    let cur, fed, last, stuck;
+    const reset = () => { cur = start; fed = []; last = null; stuck = false; };
+    function feed(sym) {
+      if (stuck) return;
+      const to = delta.get(cur + '\u0000' + sym);
+      fed.push(sym);
+      if (to === undefined) { stuck = true; last = null; return; }
+      last = { from: cur, sym, to };
+      cur = to;
+    }
+    // layout: states on a circle (or a row for 2–3)
+    const W = 560, H = states.length <= 3 ? 230 : 360, R = 30;
+    const pos = {};
+    states.forEach((s, i) => {
+      if (states.length <= 3) pos[s] = [W / 2 + (i - (states.length - 1) / 2) * 200, H / 2 + 10];
+      else { const a = -Math.PI / 2 + i * 2 * Math.PI / states.length - (states.length % 2 ? 0 : Math.PI / states.length); pos[s] = [W / 2 + 200 * Math.cos(a), H / 2 + 125 * Math.sin(a)]; }
+    });
+    const edges = new Map();
+    delta.forEach((to, k) => { const [from, sym] = k.split('\u0000'); const key = from + '\u0000' + to; if (!edges.has(key)) edges.set(key, { from, to, syms: [] }); edges.get(key).syms.push(sym); });
+    const box = svgBox(stage, W, H, T('State machine'), 640);
+    const tape = el('div', { class: 'cw-panel cw-mono', 'aria-live': 'polite', style: 'font-size:1rem' });
+    stage.append(tape);
+    const bar = MA.ui.bar(stage);
+    let bar2 = null;
+    const info = MA.ui.info(stage);
+    function arrowHead(g, x, y, ang, col) {
+      const a = 9, b = 5;
+      add(g, 'path', { d: `M${r2(x)},${r2(y)}L${r2(x - a * Math.cos(ang) + b * Math.sin(ang))},${r2(y - a * Math.sin(ang) - b * Math.cos(ang))}L${r2(x - a * Math.cos(ang) - b * Math.sin(ang))},${r2(y - a * Math.sin(ang) + b * Math.cos(ang))}Z`, style: 'fill:' + col });
+    }
+    function draw() {
+      const svg = box.svg;
+      svg.replaceChildren();
+      const gE = add(svg, 'g', {}), gS = add(svg, 'g', {});
+      edges.forEach((e) => {
+        const hot = last && last.from === e.from && last.to === e.to;
+        const col = hot ? 'var(--series-2)' : 'var(--ink-3)', sw = hot ? 3 : 1.8;
+        const [x1, y1] = pos[e.from], [x2, y2] = pos[e.to];
+        const lab = e.syms.join(', ');
+        if (e.from === e.to) {
+          const up = y1 <= H / 2 + 20 ? -1 : 1;
+          const d = `M${r2(x1 - 14)},${r2(y1 + up * (R - 6))}C${r2(x1 - 40)},${r2(y1 + up * (R + 50))} ${r2(x1 + 40)},${r2(y1 + up * (R + 50))} ${r2(x1 + 14)},${r2(y1 + up * (R - 2))}`;
+          add(gE, 'path', { d, style: `fill:none;stroke:${col};stroke-width:${sw}` });
+          arrowHead(gE, x1 + 14, y1 + up * (R - 2), up < 0 ? Math.PI / 2 + 0.5 : -Math.PI / 2 - 0.5, col);
+          txt(gE, x1, y1 + up * (R + 46), lab, { size: 13, color: hot ? 'var(--series-2)' : 'var(--ink)', halo: true });
+          return;
+        }
+        const both = edges.has(e.to + '\u0000' + e.from);
+        const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L;
+        const off = both ? 28 : 0;
+        const cx = (x1 + x2) / 2 + nx * off, cy = (y1 + y2) / 2 + ny * off;
+        const a1 = Math.atan2(cy - y1, cx - x1), a2 = Math.atan2(y2 - cy, x2 - cx);
+        const sx = x1 + R * Math.cos(a1), sy = y1 + R * Math.sin(a1), ex = x2 - R * Math.cos(a2), ey = y2 - R * Math.sin(a2);
+        add(gE, 'path', { d: `M${r2(sx)},${r2(sy)}Q${r2(cx)},${r2(cy)} ${r2(ex)},${r2(ey)}`, style: `fill:none;stroke:${col};stroke-width:${sw}` });
+        arrowHead(gE, ex, ey, a2, col);
+        const mx = 0.25 * sx + 0.5 * cx + 0.25 * ex, my = 0.25 * sy + 0.5 * cy + 0.25 * ey;
+        txt(gE, mx + nx * 12 * (both ? 1 : 0.8), my + ny * 12 * (both ? 1 : 0.8), lab, { size: 13, color: hot ? 'var(--series-2)' : 'var(--ink)', halo: true });
+      });
+      // start arrow
+      const [sx0, sy0] = pos[start];
+      add(gE, 'path', { d: `M${r2(sx0 - R - 34)},${r2(sy0)}H${r2(sx0 - R - 2)}`, style: 'stroke:var(--ink);stroke-width:2' });
+      arrowHead(gE, sx0 - R - 1, sy0, 0, 'var(--ink)');
+      txt(gE, sx0 - R - 38, sy0 - 12, T('start'), { size: 11, anchor: 'start', color: 'var(--ink-3)' });
+      states.forEach((s) => {
+        const [x, y] = pos[s], on = s === cur && !stuck;
+        add(gS, 'circle', { cx: r2(x), cy: r2(y), r: R, style: `fill:${on ? 'var(--accent)' : 'var(--paper)'};stroke:${on ? 'var(--accent)' : 'var(--ink)'};stroke-width:2` });
+        if (accept.has(s)) add(gS, 'circle', { cx: r2(x), cy: r2(y), r: R - 5, style: `fill:none;stroke:${on ? 'var(--plot-bg)' : 'var(--ink)'};stroke-width:1.5` });
+        const t = label[s];
+        txt(gS, x, y, t.length > 9 ? t.slice(0, 9) + '…' : t, { size: t.length > 6 ? 10 : 13, color: on ? 'var(--plot-bg)' : 'var(--ink)', weight: 700 });
+      });
+      // tape
+      tape.replaceChildren();
+      const seq = script.length ? script : fed;
+      if (!seq.length) tape.append(el('span', { class: 'muted', style: 'font-family:var(--font)', text: T('Input: none yet') }));
+      else seq.forEach((sym, i) => tape.append(el('span', { style: `display:inline-block;padding:2px 8px;margin:2px;border-radius:6px;border:1px solid var(--rule-2);${i < fed.length ? 'background:var(--accent-wash);' : ''}${i === fed.length - 1 ? 'outline:2px solid var(--series-2);' : ''}`, text: sym })));
+      const parts = [MA.ui.kv(T('State'), stuck ? T('stuck') : label[cur])];
+      if (stuck) parts.push(el('span', { class: 'cw-msg bad', text: T('No arrow for “%s” from here, so the machine stops and rejects.', fed[fed.length - 1]) }));
+      else if (last) parts.push(el('span', { text: T('Read “%s”: %s → %s', last.sym, label[last.from], label[last.to]) }));
+      if (accept.size && (fed.length || script.length)) {
+        const done = !script.length || fed.length >= script.length;
+        if (done || stuck) parts.push(el('span', { class: 'cw-msg ' + (!stuck && accept.has(cur) ? 'good' : 'bad'), text: !stuck && accept.has(cur) ? T('Accepted: it ends in an accepting state.') : T('Rejected.') }));
+      }
+      info.set(...parts);
+    }
+    reset();
+    if (script.length) {
+      const frames = [];
+      reset();
+      frames.push({ cur, fed: [], last, stuck });
+      script.forEach((s) => { feed(s); frames.push({ cur, fed: fed.slice(), last, stuck }); });
+      player(bar, { count: () => frames.length - 1, show: (k) => { const f = frames[k]; cur = f.cur; fed = f.fed.slice(); last = f.last; stuck = f.stuck; draw(); }, delay: () => 900 }).go(0);
+    }
+    if (buttons && !script.length) {
+      bar2 = bar;
+      bar2.append(el('span', { class: 'cw-h', style: 'margin:0', text: T('Input') }));
+      symbols.forEach((sym) => MA.ui.button(bar2, { label: sym, onClick: () => { feed(sym); draw(); } }));
+      MA.ui.button(bar2, { label: T('Reset'), onClick: () => { reset(); draw(); } });
+    }
+    draw();
+  });
+
+  // ------------------------------------------------------------------ knn
+  MA.widget('knn', (stage, cfg) => {
+    setup(stage, cfg);
+    const names = C.list(C.str(cfg.labels, ''));
+    let pts = C.list(cfg.points).map((q) => {
+      const p = q.split(',').map((x) => x.trim());
+      if (p.length !== 3) throw new Error('a point must be x,y,class — got ' + q);
+      const x = C.num(p[0]), y = C.num(p[1]);
+      if (!(x >= 0 && x <= 10 && y >= 0 && y <= 10)) throw new Error('points must be between 0 and 10: ' + q);
+      if (!names.includes(p[2])) names.push(p[2]);
+      return { x, y, c: names.indexOf(p[2]) };
+    });
+    if (!pts.length) {
+      const nc = clamp(C.int(cfg.classes, 2), 2, 3), n = clamp(C.int(cfg.n, 8), 2, 30);
+      const rand = rng(C.int(cfg.seed, 7));
+      const centres = [[3, 3.2], [7, 6.8], [7.2, 2.6]];
+      for (let c = 0; c < nc; c++) {
+        if (!names[c]) names[c] = T('Group %s', 'ABC'[c]);
+        for (let i = 0; i < n; i++) {
+          const r = 2.1 * Math.sqrt(rand()), a = rand() * 2 * Math.PI;
+          pts.push({ x: clamp(centres[c][0] + r * Math.cos(a), 0.3, 9.7), y: clamp(centres[c][1] + r * Math.sin(a), 0.3, 9.7), c });
+        }
+      }
+    }
+    if (names.length > 3) throw new Error('at most 3 classes');
+    let k = clamp(C.int(cfg.k, 3), 1, pts.length);
+    let region = C.bool(cfg.region, false);
+    const q0 = C.has(cfg.query) ? C.str(cfg.query).split(',').map((x) => C.num(x)) : [5, 5];
+    const COLS = ['var(--series-1)', 'var(--series-2)', 'var(--series-3)'];
+    const Pl = new MA.Plot(stage, { width: 520, height: 520, x: [0, 10], y: [0, 10], equal: true, grid: true, axes: false, ticks: false, pad: [10, 10, 24, 30], label: T('Nearest neighbours'),
+      xLabel: C.str(cfg.xlabel, ''), yLabel: C.str(cfg.ylabel, '') });
+    Pl.svg.style.maxWidth = '520px';
+    Pl.svg.style.margin = '0 auto';
+    if (C.has(cfg.xlabel)) Pl.text(5, 0, C.str(cfg.xlabel), { anchor: 'middle', dy: 18, color: 'var(--ink-2)' });
+    if (C.has(cfg.ylabel)) Pl.text(0, 10, C.str(cfg.ylabel), { dx: 4, dy: 12, color: 'var(--ink-2)' });
+    const bar = MA.ui.bar(stage);
+    const info = MA.ui.info(stage);
+    function vote(x, y) {
+      const ds = pts.map((p) => ({ p, d: Math.hypot(p.x - x, p.y - y) })).sort((a, b) => a.d - b.d || a.p.c - b.p.c);
+      const near = ds.slice(0, k);
+      const cnt = names.map(() => 0);
+      near.forEach((n) => { cnt[n.p.c]++; });
+      const best = Math.max(...cnt);
+      const top = cnt.map((v, i) => (v === best ? i : -1)).filter((i) => i >= 0);
+      const win = top.length === 1 ? top[0] : near.find((n) => top.includes(n.p.c)).p.c; // tie: the nearest of the tied classes
+      return { near, cnt, win, tie: top.length > 1 };
+    }
+    function shape(c, x, y, r, o = {}) {
+      const X = Pl.X(x), Y = Pl.Y(y), col = COLS[c];
+      const st = `fill:${o.hollow ? 'var(--plot-bg)' : col};stroke:${o.hollow ? col : 'var(--plot-bg)'};stroke-width:${o.hollow ? 2.5 : 1.5}`;
+      let e;
+      if (c === 0) e = el('circle', { cx: X, cy: Y, r, style: st });
+      else if (c === 1) e = el('rect', { x: X - r, y: Y - r, width: 2 * r, height: 2 * r, style: st });
+      else e = el('path', { d: `M${X},${Y - r * 1.2}L${X + r * 1.1},${Y + r * 0.8}L${X - r * 1.1},${Y + r * 0.8}Z`, style: st });
+      Pl.layers.marks.append(e);
+    }
+    let h;
+    function draw() {
+      Pl.clear('fill', 'marks', 'curves');
+      if (region) {
+        const N = 40;
+        for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+          const x = (i + 0.5) * 10 / N, y = (j + 0.5) * 10 / N;
+          Pl.rect(i * 10 / N, j * 10 / N, 10 / N, 10 / N, { fill: COLS[vote(x, y).win], fillOpacity: 0.13, width: 0 });
+        }
+      }
+      const v = vote(h.x, h.y);
+      const rr = v.near[v.near.length - 1].d;
+      Pl.circle(h.x, h.y, rr, { color: 'var(--ink-3)', width: 1.2, dash: true, layer: 'curves' });
+      v.near.forEach((n) => Pl.line(h.x, h.y, n.p.x, n.p.y, { color: COLS[n.p.c], width: 2, layer: 'curves' }));
+      pts.forEach((p) => shape(p.c, p.x, p.y, v.near.some((n) => n.p === p) ? 8 : 6));
+      shape(v.win, h.x, h.y, 11, { hollow: true });
+      info.set(MA.ui.kv('k', String(k)), ...names.map((nm, i) => MA.ui.kv(nm, String(v.cnt[i]))),
+        el('span', { class: 'cw-msg', text: T('Prediction: %s', names[v.win]) + (v.tie ? ' (' + T('a tie, decided by the nearest point') + ')' : '') }));
+    }
+    h = Pl.handle(q0[0], q0[1], { color: 'var(--ink)', label: T('New point'), constrain: (x, y) => [clamp(x, 0, 10), clamp(y, 0, 10)], onDrag: () => draw(), step: 0.2 });
+    Pl.onClick((x, y) => { h.set(clamp(x, 0, 10), clamp(y, 0, 10)); draw(); });
+    MA.ui.slider(bar, { label: 'k', min: 1, max: Math.min(15, pts.length), step: 1, value: k, fmt: (x) => String(x), onInput: (x) => { k = x; draw(); } });
+    MA.ui.toggle(bar, { label: T('Show regions'), value: region, onChange: (x) => { region = x; draw(); } });
+    MA.ui.legend(stage, names.map((nm, i) => ({ label: nm, color: COLS[i], swatch: true })));
     draw();
   });
 })();
