@@ -5,59 +5,170 @@
   "area": "calculus",
   "level": 4,
   "order": 390,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
-  "prerequisites": [
-    "differentiation"
+  "tagline": "Undoing differentiation and adding up infinitely many thin strips: two ideas that turn out to be the same.",
+  "summary": "Indefinite integrals as reverse differentiation, definite integrals as areas, the fundamental theorem of calculus, the trapezium rule, substitution, integration by parts, partial fractions and first-order differential equations for growth, decay and cooling.",
+  "overview": [
+    "Differentiation answers the question: given a quantity, how fast is it changing? Integration answers the reverse: given how fast something changes, how much of it is there? A speed becomes a distance, a rate of flow becomes a volume, a gradient becomes a curve. Integration also answers an apparently different question, as old as Greek geometry: what is the area of a region with a curved edge? The fundamental theorem of calculus says that these two questions have the same answer, and that discovery is the reason calculus is so powerful.",
+    "The course starts with integration as reverse differentiation: antiderivatives, the constant of integration and the standard results you can read backwards from the rules of differentiation. It then defines the definite integral as the limit of sums of thin rectangles, proves the fundamental theorem and uses it to find areas under curves and between curves, with the trapezium rule for integrals that cannot be found exactly. The middle chapters turn the chain rule and the product rule round into integration by substitution and integration by parts, and collect the trigonometric, exponential and logarithmic integrals, with partial fractions for rational functions. The last chapter applies everything to differential equations: separating the variables, and modelling exponential growth and decay and Newton's law of cooling.",
+    "Every lesson proves its rules, works through several exam-style examples in full and ends with exercises from routine practice to proofs. Integration is learned by doing: try each example before reading the solution, check every antiderivative by differentiating it, and use the figures to see rectangles turning into areas and solution curves filling the plane. The course follows Differentiation and assumes its rules; the derivatives of eˣ, ln x, sin x and cos x are used from the first chapter on."
   ],
-  "outcomes": [],
+  "prerequisites": [
+    "differentiation",
+    "functions-and-graphs",
+    "trigonometry"
+  ],
+  "outcomes": [
+    "Find indefinite integrals of powers of x, eˣ, 1/x, sin x and cos x and their sums and multiples, and use a given point to find the constant of integration.",
+    "Explain the definite integral as the limit of sums of rectangles, prove the fundamental theorem of calculus in outline and use it to evaluate definite integrals.",
+    "Find areas under curves, between two curves and between a curve and a line, taking account of regions below the x-axis.",
+    "Estimate integrals with the trapezium rule and decide whether the estimate is too large or too small.",
+    "Integrate by recognising the reverse chain rule, by substitution (changing the limits of definite integrals) and by parts.",
+    "Integrate trigonometric functions using identities, functions of the form f′(x)/f(x) and rational functions using partial fractions.",
+    "Solve first-order differential equations by separating the variables, and model exponential growth, decay and Newton's law of cooling."
+  ],
   "chapters": [
     {
       "slug": "antiderivatives",
       "title": "Integration as reverse differentiation",
-      "summary": "Indefinite integrals, the constant.",
-      "requires": []
+      "summary": "Antiderivatives and indefinite integrals, the constant of integration, integrating powers, eˣ, 1/x, sin x and cos x, and finding the constant from a known point.",
+      "requires": [
+        "differentiation/power-rule",
+        "differentiation/exponentials-and-trig"
+      ]
     },
     {
       "slug": "definite-integrals",
       "title": "Definite integrals and area",
-      "summary": "Area under a curve, signed area.",
-      "requires": []
+      "summary": "The area under a curve as a limit of rectangle sums, the fundamental theorem of calculus, properties of definite integrals and signed area below the x-axis.",
+      "requires": [
+        "integration/antiderivatives",
+        "sequences-and-proof/sigma-notation"
+      ]
     },
     {
       "slug": "area-between-curves",
       "title": "Area between curves",
-      "summary": "And the trapezium rule.",
-      "requires": []
+      "summary": "Areas enclosed between two curves or a curve and a line, compound regions, and estimating integrals with the trapezium rule.",
+      "requires": [
+        "integration/definite-integrals",
+        "quadratics/solving-quadratics"
+      ]
     },
     {
       "slug": "integration-by-substitution",
       "title": "Integration by substitution",
-      "summary": "Reversing the chain rule.",
-      "requires": []
+      "summary": "Reversing the chain rule: recognising f′(g(x))g′(x), changing the variable, and changing the limits of a definite integral.",
+      "requires": [
+        "integration/definite-integrals",
+        "differentiation/chain-product-quotient"
+      ]
     },
     {
       "slug": "integration-by-parts",
       "title": "Integration by parts",
-      "summary": "Reversing the product rule.",
-      "requires": []
+      "summary": "Reversing the product rule: choosing the parts, using the formula twice, integrating ln x and definite integrals by parts.",
+      "requires": [
+        "integration/integration-by-substitution",
+        "differentiation/chain-product-quotient"
+      ]
     },
     {
       "slug": "standard-integrals",
       "title": "More integrals",
-      "summary": "Trigonometric and exponential integrals, partial fractions.",
-      "requires": []
+      "summary": "Integrals of e^(kx), 1/(ax + b) and trigonometric functions, using trigonometric identities, f′(x)/f(x) and partial fractions.",
+      "requires": [
+        "integration/integration-by-substitution",
+        "trigonometry/trig-identities",
+        "trigonometry/addition-formulae",
+        "functions-and-graphs/partial-fractions"
+      ]
     },
     {
       "slug": "differential-equations",
       "title": "Differential equations",
-      "summary": "Separating variables, modelling growth and cooling.",
-      "requires": []
+      "summary": "First-order differential equations, general and particular solutions, separating the variables, and models of exponential growth, decay and Newton's law of cooling.",
+      "requires": [
+        "integration/standard-integrals",
+        "exponentials-and-logarithms/e-and-ln"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -250,
+      "title": "Archimedes squares the parabola",
+      "detail": "In the third century BC Archimedes proved, in his Quadrature of the Parabola, that a segment of a parabola cut off by a chord has 4/3 of the area of a certain inscribed triangle, by filling it with ever smaller triangles: an early limiting argument for a curved area.",
+      "people": ["Archimedes"]
+    },
+    {
+      "year": 1635,
+      "title": "Cavalieri's indivisibles",
+      "detail": "Bonaventura Cavalieri's Geometria indivisibilibus treated areas and volumes as made of infinitely many lines and planes, and used the idea to find areas under curves of the form y = xⁿ.",
+      "people": ["Bonaventura Cavalieri"]
+    },
+    {
+      "year": 1675,
+      "title": "The integral sign",
+      "detail": "In a manuscript of October 1675 Gottfried Wilhelm Leibniz first wrote the integral sign ∫, a long letter S for summa (sum), to stand for a sum of infinitely many thin strips.",
+      "people": ["Gottfried Wilhelm Leibniz"]
+    },
+    {
+      "year": 1686,
+      "title": "Integration in print",
+      "detail": "Leibniz's paper De geometria recondita, published in the Acta Eruditorum, used the ∫ notation in print and treated integration as the inverse of differentiation.",
+      "people": ["Gottfried Wilhelm Leibniz"]
+    },
+    {
+      "year": 1701,
+      "title": "Newton's law of cooling",
+      "detail": "Isaac Newton published, anonymously, a scale of temperatures in which he stated that a hot body loses heat at a rate proportional to the difference between its temperature and that of its surroundings.",
+      "people": ["Isaac Newton"]
+    },
+    {
+      "year": 1823,
+      "title": "The integral as a limit of sums",
+      "detail": "Augustin-Louis Cauchy defined the definite integral of a continuous function as the limit of sums of products f(x)·Δx and proved the fundamental theorem of calculus from that definition.",
+      "people": ["Augustin-Louis Cauchy"]
+    },
+    {
+      "year": 1854,
+      "title": "Riemann's integral",
+      "detail": "In his Habilitation thesis Bernhard Riemann gave the definition of the integral by upper and lower sums that is still taught today, and asked exactly which functions can be integrated.",
+      "people": ["Bernhard Riemann"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Calculus Made Easy",
+      "authors": "Silvanus P. Thompson",
+      "year": 1910,
+      "note": "A friendly classic introduction to differentiation and integration, still in print (later editions revised by Martin Gardner)."
+    },
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 2",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "A-level textbook; its integration chapters cover substitution, parts, partial fractions, the trapezium rule and differential equations with many graded exercises."
+    },
+    {
+      "title": "Cambridge International AS & A Level Mathematics: Pure Mathematics 2 & 3",
+      "authors": "Sue Pemberton",
+      "year": 2018,
+      "note": "Coursebook with clear worked examples on integration techniques and first-order differential equations."
+    },
+    {
+      "title": "What Is Mathematics?",
+      "authors": "Richard Courant, Herbert Robbins",
+      "year": 1941,
+      "note": "A classic tour of mathematics whose calculus chapter explains the integral as a limit of sums and the fundamental theorem."
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "year": 1967,
+      "note": "A rigorous university text for students who want to see the definition of the integral and the fundamental theorem proved with full care."
+    }
+  ],
   "next": [
     "mechanics"
   ]
