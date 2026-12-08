@@ -50,7 +50,7 @@ Every face of a cube is a square, like this one:
 
 ::: widget polygon
 sides: 4
-caption: One face of a cube is a square. Count its sides: each side is an edge of the cube. Press + on Sides: a face with 3 sides is a triangle, like the faces of a pyramid.
+caption: One face of a cube is a square. Count its sides: each side is an edge of the cube. Press − on Sides: a face with 3 sides is a triangle, like the faces of a pyramid.
 :::
 
 ::: theorem The cube {#thm-cube}
