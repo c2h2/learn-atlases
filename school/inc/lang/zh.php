@@ -307,6 +307,7 @@ return [
     'Transformations and vectors' => '变换与向量',
     'Numbers, sets and patterns' => '数、集合与规律',
     'Chance and data' => '可能性与数据',
+    'Counting, shapes and time' => '数、图形与时间',
     'The lessons are original texts that follow the content of common school curricula — the English National Curriculum, GCSE and A-level, and the Chinese compulsory-education and senior-high-school standards — with the usual names and notation; the Olympiad courses follow the topics of the UK Mathematics Trust and Mathematical Olympiad competitions and of Chinese 奥数 and 数学联赛 training. Each course page suggests books for further practice. Every worked answer was checked by direct calculation.' => '课文均为原创，内容依据常见的中小学课程标准——英国国家课程、GCSE 与 A-level，以及中国义务教育和普通高中数学课程标准——并采用通行的名称和记号；奥数课程依据英国数学信托（UKMT）与数学奥林匹克竞赛，以及国内奥数和数学联赛培训的常见内容。每门课程页面都推荐了延伸练习的书目。每道例题和练习的答案都经过直接计算核对。',
     'Ages 5–7' => '小学低年级',
     'Ages 7–11' => '小学中高年级',

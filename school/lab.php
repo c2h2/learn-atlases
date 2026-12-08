@@ -12,6 +12,7 @@ $GROUPS = [
     'linalg' => 'Transformations and vectors',
     'discrete' => 'Numbers, sets and patterns',
     'prob' => 'Chance and data',
+    'school' => 'Counting, shapes and time',
 ];
 
 /** "key: value" lines -> config array. */

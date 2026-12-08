@@ -169,19 +169,29 @@
   "regression",
   "clt",
   "transform2d",
-  "projection"
+  "projection",
+  "numberline",
+  "placevalue",
+  "fractionbar",
+  "clock",
+  "array",
+  "polygon",
+  "angle",
+  "chart"
  ],
  "lab_groups": {
   "calculus": "Graphs and curves",
   "linalg": "Transformations and vectors",
   "discrete": "Numbers, sets and patterns",
-  "prob": "Chance and data"
+  "prob": "Chance and data",
+  "school": "Counting, shapes and time"
  },
  "lab_groups_zh": {
   "calculus": "函数图象与曲线",
   "linalg": "变换与向量",
   "discrete": "数、集合与规律",
-  "prob": "可能性与数据"
+  "prob": "可能性与数据",
+  "school": "数、图形与时间"
  },
  "paths": {
   "number": [

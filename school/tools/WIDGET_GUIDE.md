@@ -104,6 +104,29 @@ every visible string (translated later); keep strings short and use `%d`/`%s` fo
 - Robustness: invalid or extreme inputs (division by zero, huge values, NaN) must never throw
   from event handlers — clamp, skip non-finite points and show a short message instead.
 
+## School figure types (ages 5–11)
+
+Eight types belong to this atlas only: they are catalogued in `data/widgets-local.json` (mkatlas
+merges them into `data/widgets.json`), implemented in `assets/js/widgets/school.js` (lab group
+"Counting, shapes and time") and translated in `inc/lang/zh-figures-local.php` (every `MA.t` string
+of school.js; that file is sent to the browser whole). All take `title`; see the catalogue or the
+Lab page for every key and default.
+
+| Type | What it shows | Example block |
+|---|---|---|
+| `numberline` | number line (`range`, `step` 1, 1/4, 0.1; `format`), marked `points`, `start` + `jumps` as arcs with Next hop / Back (`stepwise`), draggable point `drag` with `snap` | `range: 0, 12` / `start: 3` / `jumps: +4; -2` / `drag: 9` |
+| `placevalue` | base-ten blocks for `number` (0–9999) in `places` columns, + / − per place, digits, expanded form and words; `regroup: true` lets blocks pile up and adds exchange buttons | `number: 345` / `regroup: true` |
+| `fractionbar` | `fractions` as bars or circles (`shape`) with numerator/denominator steppers; `mode: compare` (two fractions, < > =, common denominator); `mode: wall` (`rows` of unit fractions, tap a piece for equivalents) | `fractions: 1/2; 3/4` / `mode: compare` |
+| `clock` | analogue clock at `time` (3:30, 15:30, 3:30 pm) with draggable hands (minute hand drives the hour hand), 12- and 24-hour read-out, `words`, `minutes` ring, `snap` | `time: 3:30` / `words: true` |
+| `array` | `rows` × `cols` dots with steppers, Turn round (a × b = b × a), `split` line for the distributive law; `mode: divide` puts `total` objects into groups of `group` with the remainder | `rows: 7` / `cols: 6` / `split: 5` |
+| `polygon` | regular polygon with `sides` (3–12) and side `size`, or your own `points` on a grid with draggable corners; toggles `symmetry`, `angles` (with the sum), `lengths` (`unit`), `diagonals`; names the shape | `sides: 6` / `symmetry: true` / `angles: true` |
+| `angle` | an angle of `angle` degrees with a draggable arm and a protractor, its type (acute … reflex), `turn` as a fraction of a whole turn; `reflex: false` keeps it to 0–180°, `fixed: true` for reading only | `angle: 50` / `turn: true` |
+| `chart` | `data: apples=5; pears=3; plums=8` as a tally chart, pictogram (`key`, `symbol`), block diagram, bar chart or pie chart (`type`, switchable); `mean` line, `edit` steppers, `xlabel`, `ylabel` | `data: apples=5; pears=3; plums=8` / `type: pictogram` / `key: 2` |
+
+(In a lesson each `/` above is a new line of the block.) Category names in `chart` data and
+`unit` are shown as written: write them in Chinese in Chinese lessons. Times in words, Chinese
+tallies (正) and the 12-hour form (上午/下午) follow the page language automatically.
+
 ## Testing
 
 Every type has a live page: `http://f.g77k.com/a/school/lab.php?w=<type>` (renders the

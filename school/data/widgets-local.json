@@ -1,0 +1,147 @@
+{
+  "_doc": "Figure types that belong to the School Maths Atlas (ages 5–11). tools/mkatlas.py merges them into data/widgets.json on refresh. They are implemented in assets/js/widgets/school.js; their Chinese interface strings are in inc/lang/zh-figures-local.php. Every type also takes title.",
+  "types": {
+    "numberline": {
+      "file": "school",
+      "title": "Number line",
+      "zh": "数轴",
+      "desc": "A number line with whole numbers, fractions, decimals or negatives. Marked points, hops drawn as arcs to show adding and subtracting (step through them one at a time), and a point to drag that reads out its value.",
+      "zh_desc": "可以是整数、分数、小数或负数的数轴。可标出点，用弧线表示向前、向后跳（演示加法和减法，可一步一步看），还可以拖动一个点读出它的值。",
+      "params": {
+        "range": {"type": "range", "default": "0, 10", "desc": "first and last number on the line"},
+        "step": {"type": "num", "default": "1", "desc": "distance between ticks; write 1/4 for quarters (labels become fractions), 0.1 for tenths"},
+        "format": {"type": "enum", "values": ["auto", "whole", "fraction", "mixed", "decimal"], "default": "auto", "desc": "how labels are written; auto: fractions if step contains /, else whole numbers or decimals"},
+        "points": {"type": "list", "desc": "numbers to mark with a dot, e.g. 2; 7/2; -1"},
+        "start": {"type": "num", "desc": "where the hops start (default 0, or the left end)"},
+        "jumps": {"type": "list", "desc": "hops in order, e.g. +4; -2 (positive hops blue, negative hops orange)"},
+        "stepwise": {"type": "bool", "default": "false", "desc": "start with no hops shown; the Next hop button adds them one by one"},
+        "drag": {"type": "num", "desc": "start value of a draggable point (or true for the middle); tapping the line moves it"},
+        "snap": {"type": "num", "desc": "the draggable point moves in steps of this size (default: step)"}
+      },
+      "example": "range: 0, 12\nstart: 3\njumps: +4; -2\ndrag: 9"
+    },
+    "placevalue": {
+      "file": "school",
+      "title": "Place value blocks",
+      "zh": "数位与计数块",
+      "desc": "Base-ten blocks (thousands cubes, hundreds flats, tens rods, ones) for a number, with + and − for each place. The number is shown in digits, in expanded form (300 + 40 + 5) and in words. With regroup, a column may hold up to 19 blocks and buttons exchange 10 ones for 1 ten (and back).",
+      "zh_desc": "用计数块（千的大方块、百的方片、十的长条、一的小方块）表示一个数，每个数位都有 + 和 − 按钮。同时显示数字、展开式（300 + 40 + 5）和数位读法。打开 regroup 后，每列最多可放 19 块，并可以用按钮把 10 个一换成 1 个十（或反过来）。",
+      "params": {
+        "number": {"type": "int", "default": "345", "desc": "starting number, 0–9999"},
+        "places": {"type": "int", "desc": "number of columns, 1–4 (default: the digits of number, at least 2)"},
+        "regroup": {"type": "bool", "default": "false", "desc": "false: + and − carry and borrow at once (with a note); true: blocks pile up and the child exchanges them"}
+      },
+      "example": "number: 345\nplaces: 4"
+    },
+    "fractionbar": {
+      "file": "school",
+      "title": "Fraction bars",
+      "zh": "分数条",
+      "desc": "Fractions as bars or circles split into equal parts with some shaded, with steppers for the top and bottom numbers. Compare mode lines up two fractions and says which is bigger; wall mode stacks halves, thirds … twelfths and finds equivalent fractions when a piece is tapped.",
+      "zh_desc": "把分数画成平均分成若干份、涂色一部分的长条或圆，可用按钮改变分子和分母。compare 模式把两个分数上下对齐并比较大小；wall 模式把二分之一、三分之一……十二分之一叠成分数墙，点一块就找出与它相等的分数。",
+      "params": {
+        "fractions": {"type": "list", "default": "3/4", "desc": "up to four fractions, e.g. 1/2; 2/3 (in compare mode the first two; in wall mode the first is selected)"},
+        "mode": {"type": "enum", "values": ["show", "compare", "wall"], "default": "show"},
+        "shape": {"type": "enum", "values": ["bar", "circle"], "default": "bar"},
+        "toggle": {"type": "bool", "default": "true", "desc": "show the bars / circles switch"},
+        "steppers": {"type": "bool", "default": "true", "desc": "show + / − for numerator and denominator"},
+        "maxden": {"type": "int", "default": "12", "desc": "largest denominator the stepper reaches"},
+        "improper": {"type": "bool", "desc": "allow fractions bigger than 1 (default: true if one is given)"},
+        "rows": {"type": "list", "default": "1;2;3;4;5;6;7;8;9;10;11;12", "desc": "wall mode: the denominators of the rows"}
+      },
+      "example": "fractions: 1/2; 3/4\nmode: compare"
+    },
+    "clock": {
+      "file": "school",
+      "title": "Clock",
+      "zh": "钟面",
+      "desc": "An analogue clock with hands to drag: turning the minute hand moves the hour hand. Shows the time in 12-hour and 24-hour form and, optionally, in words (half past three).",
+      "zh_desc": "可以拖动指针的钟面：拨动分针时，时针也跟着走。显示 12 时制和 24 时制的时间，也可以用文字读出（三点半）。",
+      "params": {
+        "time": {"type": "str", "default": "3:00", "desc": "starting time, e.g. 3:30, 15:30 or 3:30 pm"},
+        "drag": {"type": "bool", "default": "true", "desc": "hands can be dragged"},
+        "snap": {"type": "int", "default": "1", "desc": "minutes per step when dragging (5 for five-minute steps)"},
+        "digital": {"type": "bool", "default": "true", "desc": "show the digital time at the start"},
+        "words": {"type": "bool", "default": "false", "desc": "show the time in words at the start"},
+        "minutes": {"type": "bool", "default": "false", "desc": "write the minutes 05, 10 … 55 round the edge"}
+      },
+      "example": "time: 3:30\nwords: true"
+    },
+    "array": {
+      "file": "school",
+      "title": "Arrays of dots",
+      "zh": "点阵",
+      "desc": "Rows × columns of dots with steppers. Turn round shows a × b = b × a; a split line shows the distributive law (7 × 6 = 5 × 6 + 2 × 6). Divide mode puts n objects into groups of k and shows the remainder.",
+      "zh_desc": "行 × 列的点阵，可用按钮改变行数和列数。“转一转”说明 a × b = b × a；分割线说明分配律（7 × 6 = 5 × 6 + 2 × 6）。divide 模式把 n 个物体每 k 个分成一组，并显示余数。",
+      "params": {
+        "mode": {"type": "enum", "values": ["multiply", "divide"], "default": "multiply"},
+        "rows": {"type": "int", "default": "3"},
+        "cols": {"type": "int", "default": "4"},
+        "max": {"type": "int", "default": "10", "desc": "largest number of rows or columns (up to 12)"},
+        "split": {"type": "int", "default": "0", "desc": "draw a split line after this row (0: none)"},
+        "splitter": {"type": "bool", "default": "true", "desc": "show the split stepper"},
+        "rotate": {"type": "bool", "default": "true", "desc": "show the Turn round button"},
+        "steppers": {"type": "bool", "default": "true", "desc": "show the rows and columns steppers"},
+        "total": {"type": "int", "default": "14", "desc": "divide mode: number of objects"},
+        "group": {"type": "int", "default": "4", "desc": "divide mode: objects in each group (1–12)"},
+        "maxtotal": {"type": "int", "default": "60", "desc": "divide mode: largest number of objects"}
+      },
+      "example": "rows: 7\ncols: 6\nsplit: 5"
+    },
+    "polygon": {
+      "file": "school",
+      "title": "Polygons",
+      "zh": "多边形",
+      "desc": "A regular polygon with 3–12 sides, or a shape with corners to drag. Buttons show the lines of symmetry, the interior angles and their sum, the side lengths and the diagonals; the shape is named (rectangle, kite, isosceles triangle …).",
+      "zh_desc": "3 到 12 条边的正多边形，或者可以拖动顶点的图形。按钮可以显示对称轴、内角及内角和、边长和对角线；并说出图形的名称（长方形、筝形、等腰三角形……）。",
+      "params": {
+        "sides": {"type": "int", "default": "5", "desc": "number of sides of the regular polygon (3–12)"},
+        "points": {"type": "points", "desc": "corners of your own shape on a grid, e.g. 0,0; 4,0; 4,3 (turns on grid and drag)"},
+        "size": {"type": "num", "default": "4", "desc": "side length of the regular polygon"},
+        "unit": {"type": "str", "desc": "unit written after side lengths, e.g. cm"},
+        "drag": {"type": "bool", "desc": "corners can be dragged (default: true with points)"},
+        "grid": {"type": "bool", "desc": "squared grid; dragged corners snap to half squares (default: true with points)"},
+        "symmetry": {"type": "bool", "default": "false"},
+        "angles": {"type": "bool", "default": "false"},
+        "lengths": {"type": "bool", "default": "false"},
+        "diagonals": {"type": "bool", "default": "false"}
+      },
+      "example": "sides: 6\nsymmetry: true\nangles: true"
+    },
+    "angle": {
+      "file": "school",
+      "title": "Angles and protractor",
+      "zh": "角与量角器",
+      "desc": "An angle with one arm to drag and a protractor laid over it. Reads out the angle in degrees and its type (acute, right, obtuse, straight, reflex), and optionally the fraction of a whole turn.",
+      "zh_desc": "一边可以拖动的角，上面放着量角器。显示角的度数和种类（锐角、直角、钝角、平角、优角），也可以显示它占一整周的几分之几。",
+      "params": {
+        "angle": {"type": "num", "default": "50", "desc": "starting angle in degrees"},
+        "snap": {"type": "num", "default": "1", "desc": "degrees per step when dragging"},
+        "protractor": {"type": "bool", "default": "true", "desc": "show the protractor at the start"},
+        "reflex": {"type": "bool", "default": "true", "desc": "allow angles above 180° (false: a half-circle figure up to 180°)"},
+        "turn": {"type": "bool", "default": "false", "desc": "show the fraction of a turn"},
+        "fixed": {"type": "bool", "default": "false", "desc": "the arm cannot be moved (for reading a protractor)"}
+      },
+      "example": "angle: 50\nturn: true"
+    },
+    "chart": {
+      "file": "school",
+      "title": "Charts of a data set",
+      "zh": "统计图",
+      "desc": "One small data set shown as a tally chart, pictogram (with a key: one symbol = k), block diagram, bar chart or pie chart, with a switch between them. Optional mean line for bar charts and block diagrams; optional steppers to change the data.",
+      "zh_desc": "同一组小数据可以画成划记表、象形统计图（附图例：一个符号代表 k 个）、方块图、条形统计图或扇形统计图，并可以切换。条形图和方块图可显示平均数线；还可以用按钮修改数据。",
+      "params": {
+        "data": {"type": "str", "default": "apples=5; pears=3; plums=8", "desc": "up to 8 items name=value"},
+        "type": {"type": "enum", "values": ["tally", "pictogram", "block", "bar", "pie"], "default": "bar"},
+        "switch": {"type": "bool", "default": "true", "desc": "show the buttons that change the chart type"},
+        "key": {"type": "int", "default": "1", "desc": "pictogram: one symbol stands for this many (parts of a symbol show the rest)"},
+        "symbol": {"type": "enum", "values": ["circle", "star", "square"], "default": "circle", "desc": "pictogram symbol"},
+        "mean": {"type": "bool", "default": "false", "desc": "draw the mean as a dashed line (bar chart and block diagram)"},
+        "edit": {"type": "bool", "default": "false", "desc": "steppers to change each value"},
+        "xlabel": {"type": "str", "desc": "name of the categories, e.g. Fruit"},
+        "ylabel": {"type": "str", "desc": "label of the vertical axis (default Number)"}
+      },
+      "example": "data: apples=5; pears=3; plums=8\ntype: pictogram\nkey: 2"
+    }
+  }
+}
