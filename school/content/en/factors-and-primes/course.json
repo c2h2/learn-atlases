@@ -5,53 +5,157 @@
   "area": "number",
   "level": 2,
   "order": 130,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "What numbers are made of: multiples, factors, divisibility tests, prime numbers, squares and cubes, and factor trees.",
+  "summary": "The times tables seen from the inside: multiples and common multiples, factor pairs and common factors, quick tests for divisibility, prime and composite numbers, square and cube numbers, and breaking any number into its prime building blocks.",
+  "overview": [
+    "This course is for children aged about seven to eleven, reading on their own or with an adult. It looks at the times tables in a new way. Instead of asking \"what is 4 × 6?\", it asks questions about the answer: which numbers go into 24? Is 24 in the 3 times table? Which numbers cannot be split into smaller equal groups at all? These questions lead to multiples, factors and prime numbers, the building blocks of whole numbers.",
+    "These ideas are used all through later mathematics. Factors make it possible to simplify fractions and find common denominators; multiples tell us when two repeating events happen together; divisibility tests let us check a calculation at a glance; square numbers lead to square roots and Pythagoras; and the fact that every number breaks into primes in only one way is one of the most important facts in all of mathematics. Children who know their times tables well will find this course a chance to use them; children who do not will get plenty of practice.",
+    "The six chapters go in order: multiples, factors, divisibility rules, prime numbers, square and cube numbers, and prime factors. Each chapter explains a rule and why it works (usually with a picture of dots in rows and columns), shows worked examples step by step, and ends with exercises whose answers can be typed in and checked. Counters, buttons or squared paper are ideal for making arrays at home, and a 100 square is useful for the chapters on multiples and primes."
+  ],
   "prerequisites": [
     "written-methods"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "List the multiples of a number, recognise multiples of numbers up to 12, and find common multiples and the lowest common multiple of two numbers.",
+    "Find all the factors of a number in pairs, using arrays and a systematic list, and find the common factors and highest common factor of two numbers.",
+    "Use divisibility tests for 2, 3, 4, 5, 6, 9 and 10 and explain why the tests work.",
+    "Explain what prime and composite numbers are, use the sieve of Eratosthenes to find the primes up to 100, and decide whether a number up to 100 is prime.",
+    "Recognise square numbers and cube numbers, use the notation ² and ³, and explain why square numbers make square arrays.",
+    "Break a number into its prime factors with a factor tree or by repeated division, and write the answer as a product of primes.",
+    "Solve puzzles and everyday problems about equal groups, arrangements and repeating events using factors and multiples."
+  ],
   "chapters": [
     {
       "slug": "multiples",
       "title": "Multiples",
-      "summary": "Multiples of a number, common multiples.",
-      "requires": []
+      "summary": "The multiples of a number as its times table going on for ever, multiples on a number line and a 100 square, common multiples and the lowest common multiple.",
+      "requires": [
+        "written-methods/times-tables-to-12",
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "factors",
       "title": "Factors",
-      "summary": "Factor pairs, common factors.",
-      "requires": []
+      "summary": "Factors as the numbers that divide exactly, finding all the factor pairs of a number with arrays, and common factors and the highest common factor.",
+      "requires": [
+        "factors-and-primes/multiples",
+        "groups-and-sharing/arrays"
+      ]
     },
     {
       "slug": "divisibility",
       "title": "Divisibility rules",
-      "summary": "Tests for 2, 3, 4, 5, 6, 9 and 10, and why they work.",
-      "requires": []
+      "summary": "Quick tests for divisibility by 2, 3, 4, 5, 6, 9 and 10 from the digits of a number, and why each test works.",
+      "requires": [
+        "factors-and-primes/factors",
+        "place-value/hundreds-tens-ones"
+      ]
     },
     {
       "slug": "prime-numbers",
       "title": "Prime numbers",
-      "summary": "Primes and composites, the sieve of Eratosthenes, primes to 100.",
-      "requires": []
+      "summary": "Prime and composite numbers, why 1 is neither, the sieve of Eratosthenes and the 25 primes up to 100.",
+      "requires": [
+        "factors-and-primes/factors",
+        "factors-and-primes/divisibility"
+      ]
     },
     {
       "slug": "square-and-cube-numbers",
       "title": "Square and cube numbers",
-      "summary": "Squares, cubes, ² and ³ notation.",
-      "requires": []
+      "summary": "Square numbers as square arrays, cube numbers as cubes of blocks, the notation ² and ³, and patterns in squares and cubes.",
+      "requires": [
+        "factors-and-primes/factors",
+        "written-methods/times-tables-to-12"
+      ]
     },
     {
       "slug": "prime-factors",
       "title": "Prime factors",
-      "summary": "Breaking a number into primes, factor trees.",
-      "requires": []
+      "summary": "Breaking a number into primes with a factor tree or by repeated division, writing it as a product of primes, and using prime factors to find factors.",
+      "requires": [
+        "factors-and-primes/prime-numbers",
+        "factors-and-primes/square-and-cube-numbers"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "The Greek mathematician Euclid, working in Alexandria, collected the facts about whole numbers known in his time in his Elements. Its books on numbers define prime numbers, give a method for the greatest common divisor, and prove that there are infinitely many primes.",
+      "people": [
+        "Euclid"
+      ]
+    },
+    {
+      "year": -240,
+      "title": "The sieve of Eratosthenes",
+      "detail": "Eratosthenes of Cyrene, librarian at Alexandria and the man who estimated the size of the Earth, is credited with the sieve: a method of finding primes by crossing out the multiples of each prime in turn.",
+      "people": [
+        "Eratosthenes"
+      ]
+    },
+    {
+      "year": 1640,
+      "title": "Fermat's little theorem",
+      "detail": "Pierre de Fermat described in a letter a property shared by all prime numbers, now called Fermat's little theorem. It is still used today to test whether very large numbers are prime.",
+      "people": [
+        "Pierre de Fermat"
+      ]
+    },
+    {
+      "year": 1801,
+      "title": "One way to factorise",
+      "detail": "Carl Friedrich Gauss published Disquisitiones Arithmeticae, which contains a clear proof that every whole number greater than 1 breaks into primes in only one way: the fundamental theorem of arithmetic.",
+      "people": [
+        "Carl Friedrich Gauss"
+      ]
+    },
+    {
+      "year": 1977,
+      "title": "Primes keep secrets",
+      "detail": "Ron Rivest, Adi Shamir and Leonard Adleman invented the RSA method of secret codes. It relies on the fact that multiplying two huge primes is quick, but splitting the answer back into its prime factors is extremely slow.",
+      "people": [
+        "Ron Rivest",
+        "Adi Shamir",
+        "Leonard Adleman"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Number Devil: A Mathematical Adventure",
+      "authors": "Hans Magnus Enzensberger",
+      "year": 1998,
+      "note": "A story in which a boy meets a devil who shows him prime numbers, square numbers and other number patterns in his dreams; ideal for reading together."
+    },
+    {
+      "title": "Alex's Adventures in Numberland",
+      "authors": "Alex Bellos",
+      "year": 2010,
+      "note": "Popular book about numbers, with chapters touching on primes and number patterns; for adults and keen older children."
+    },
+    {
+      "title": "The Music of the Primes",
+      "authors": "Marcus du Sautoy",
+      "year": 2003,
+      "note": "The story of the search for patterns in the prime numbers; background reading for parents and teachers."
+    },
+    {
+      "title": "The Penguin Dictionary of Curious and Interesting Numbers",
+      "authors": "David Wells",
+      "year": 1986,
+      "note": "Short entries on hundreds of numbers and their properties: a good place to look up a number and find out what is special about it."
+    },
+    {
+      "title": "Elements",
+      "authors": "Euclid (translated by Thomas L. Heath)",
+      "year": 1908,
+      "note": "Heath's classic English translation; Books VII to IX contain Euclid's work on primes, factors and the infinity of primes."
+    }
+  ],
   "next": [
     "integers-and-powers"
   ]
