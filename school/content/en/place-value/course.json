@@ -5,59 +5,171 @@
   "area": "number",
   "level": 2,
   "order": 110,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "How ten digits can write any number: hundreds, thousands and millions, comparing, rounding, negative numbers and Roman numerals.",
+  "summary": "Place value from hundreds to millions: reading, writing, comparing and rounding large numbers, counting below zero, Roman numerals, and what happens to the digits when we multiply and divide by 10, 100 and 1000.",
+  "overview": [
+    "This course is for children aged about seven to eleven, reading on their own or with an adult. It takes the idea of tens and ones from the first counting course and follows it all the way up: ten tens make a hundred, ten hundreds make a thousand, and so on to ten million. With only ten digits, 0 to 9, we can write every whole number, because the place of a digit tells us what it is worth.",
+    "Place value is the engine behind every written method of calculation. Column addition and subtraction, long multiplication, decimals, rounding and estimating all rest on it. A child who can partition 3052 into 3000 + 50 + 2, who knows why 45 812 is larger than 45 281, and who sees that multiplying by 10 moves each digit one place to the left, will find the written methods and decimals that follow far easier. The course also crosses zero to meet negative numbers on a thermometer, and looks back at Roman numerals to see why our own system won.",
+    "The seven chapters go in order: hundreds, tens and ones; thousands to millions; comparing and ordering; rounding and estimating; negative numbers; Roman numerals; and multiplying and dividing by 10, 100 and 1000. Each chapter explains a rule and why it works, shows worked examples step by step, and ends with exercises whose answers can be typed in and checked. Use real objects where you can: bundles of straws, base-ten blocks, coins, a thermometer, a tape measure."
+  ],
   "prerequisites": [
     "counting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Read and write whole numbers up to ten million in digits and in words, and say what each digit is worth.",
+    "Partition numbers into hundreds, tens and ones (and larger places) in the usual way and in other ways, such as 345 = 200 + 140 + 5.",
+    "Compare and order large numbers using the signs < and >, and place numbers on number lines with large scales.",
+    "Round whole numbers to the nearest 10, 100, 1000, 10 000, 100 000 and million, and use rounding to estimate and check answers.",
+    "Use negative numbers in context, count forwards and backwards through zero, and find the difference between temperatures above and below zero.",
+    "Read and write Roman numerals up to 3999 and explain why a place-value system is easier to calculate with.",
+    "Multiply and divide whole numbers by 10, 100 and 1000 by moving digits, and use this to convert between units of length, mass and money."
+  ],
   "chapters": [
     {
       "slug": "hundreds-tens-ones",
       "title": "Hundreds, tens and ones",
-      "summary": "Numbers to 1000, place value, partitioning.",
-      "requires": []
+      "summary": "Numbers to 1000 as hundreds, tens and ones, the value of each digit, zero as a place holder, and partitioning in more than one way.",
+      "requires": [
+        "counting/tens-and-ones"
+      ]
     },
     {
       "slug": "thousands-and-beyond",
       "title": "Thousands to millions",
-      "summary": "Place value to 10 000 000, reading and writing large numbers.",
-      "requires": []
+      "summary": "Place value up to 10 000 000, each place ten times the one to its right, and reading and writing large numbers in digits and words.",
+      "requires": [
+        "place-value/hundreds-tens-ones"
+      ]
     },
     {
       "slug": "comparing-large-numbers",
       "title": "Comparing and ordering large numbers",
-      "summary": "<, >, number lines with large scales.",
-      "requires": []
+      "summary": "Comparing large numbers digit by digit from the left with < and >, putting them in order, and reading number lines with large scales.",
+      "requires": [
+        "place-value/thousands-and-beyond",
+        "counting/comparing-numbers"
+      ]
     },
     {
       "slug": "rounding",
       "title": "Rounding",
-      "summary": "To the nearest 10, 100, 1000 and beyond, estimating.",
-      "requires": []
+      "summary": "Rounding to the nearest 10, 100, 1000 and beyond by looking at the next digit, and using rounded numbers to estimate and check.",
+      "requires": [
+        "place-value/comparing-large-numbers",
+        "counting/number-line"
+      ]
     },
     {
       "slug": "negative-numbers",
       "title": "Negative numbers",
-      "summary": "Temperatures below zero, counting through zero, the number line both ways.",
-      "requires": []
+      "summary": "Temperatures below zero, counting forwards and backwards through zero, and the number line in both directions.",
+      "requires": [
+        "counting/number-line",
+        "measuring/temperature"
+      ]
     },
     {
       "slug": "roman-numerals",
       "title": "Roman numerals",
-      "summary": "I, V, X, L, C, D, M, how the Roman system works, why place value is better.",
-      "requires": []
+      "summary": "The letters I, V, X, L, C, D and M, the adding and subtracting rules of the Roman system, and why place value is better.",
+      "requires": [
+        "place-value/thousands-and-beyond"
+      ]
     },
     {
       "slug": "multiplying-by-10-100-1000",
       "title": "Multiplying and dividing by 10, 100 and 1000",
-      "summary": "Digits move places.",
-      "requires": []
+      "summary": "Digits move one, two or three places when we multiply or divide by 10, 100 or 1000, and how this helps with converting units.",
+      "requires": [
+        "place-value/thousands-and-beyond",
+        "groups-and-sharing/times-tables-2-5-10"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -3000,
+      "title": "Egyptian signs for powers of ten",
+      "detail": "Egyptian hieroglyphs had a separate sign for each power of ten from one up to a million. A number was written by repeating each sign as many times as needed, with no zero and no place value.",
+      "people": []
+    },
+    {
+      "year": -1800,
+      "title": "Babylonian place value",
+      "detail": "Scribes in Babylonia wrote numbers on clay tablets in a place-value system based on sixty. The same wedge-shaped mark could mean 1, 60 or 3600 depending on its position, a system we still use for minutes and seconds.",
+      "people": []
+    },
+    {
+      "year": 263,
+      "title": "Counting rods in red and black",
+      "detail": "Liu Hui's commentary on The Nine Chapters on the Mathematical Art explains calculating with counting rods laid out in place-value columns, using red rods for positive and black rods for negative numbers.",
+      "people": [
+        "Liu Hui"
+      ]
+    },
+    {
+      "year": 628,
+      "title": "Zero as a number",
+      "detail": "The Indian mathematician Brahmagupta gave rules for calculating with zero and with negative numbers, which he called debts.",
+      "people": [
+        "Brahmagupta"
+      ]
+    },
+    {
+      "year": 876,
+      "title": "A written zero at Gwalior",
+      "detail": "An inscription in a temple at Gwalior in India writes the number 270 with a small circle for zero, one of the oldest dated uses of the zero symbol in the digits we use today.",
+      "people": []
+    },
+    {
+      "year": 1202,
+      "title": "Hindu–Arabic numerals reach Europe",
+      "detail": "Leonardo of Pisa, known as Fibonacci, explained the nine Indian digits and the sign 0 in his book Liber Abaci, and showed merchants how much easier they made calculation than Roman numerals.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1585,
+      "title": "Decimal fractions",
+      "detail": "Simon Stevin's booklet De Thiende (The Tenth) showed how to extend place value to tenths, hundredths and smaller parts, so that the rules for whole numbers work for decimals too.",
+      "people": [
+        "Simon Stevin"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "How Much Is a Million?",
+      "authors": "David M. Schwartz, illustrated by Steven Kellogg",
+      "year": 1985,
+      "note": "A picture book that makes a million, a billion and a trillion feel real; good to read together with the chapter on thousands and millions."
+    },
+    {
+      "title": "Alex's Adventures in Numberland",
+      "authors": "Alex Bellos",
+      "year": 2010,
+      "note": "Popular book about numbers around the world, including counting systems, place value and the abacus; for adults and keen older children."
+    },
+    {
+      "title": "The Universal History of Numbers",
+      "authors": "Georges Ifrah",
+      "year": 2000,
+      "note": "A large, detailed history of how people have written numbers, from tally marks and Roman numerals to the Indian digits and zero."
+    },
+    {
+      "title": "Zero: The Biography of a Dangerous Idea",
+      "authors": "Charles Seife",
+      "year": 2000,
+      "note": "The story of zero from Babylon and India to modern science; background reading for parents and teachers."
+    },
+    {
+      "title": "Number: The Language of Science",
+      "authors": "Tobias Dantzig",
+      "year": 1930,
+      "note": "A classic account of how the idea of number grew, with a famous chapter on the invention of place value and zero."
+    }
+  ],
   "next": [
     "written-methods",
     "decimals-and-percentages",
