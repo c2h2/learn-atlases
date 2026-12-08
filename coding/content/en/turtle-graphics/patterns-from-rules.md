@@ -56,10 +56,10 @@ The turns add up to 24 × 15 = 360°, so the last square comes round to the star
 :::
 :::
 
-The figure writes out the 24 squares one by one, 10, 15, 20, … 125, with a turn of `a` between them.
+The figure runs the same loop. `set size 10` starts the rule and `add size 5` is the change (in Python, `size = size + 5`); the turn between squares is `a` on the slider.
 
 ::: widget turtle
-program: repeat 4 [forward 10; left 90]; left a; repeat 4 [forward 15; left 90]; left a; repeat 4 [forward 20; left 90]; left a; repeat 4 [forward 25; left 90]; left a; repeat 4 [forward 30; left 90]; left a; repeat 4 [forward 35; left 90]; left a; repeat 4 [forward 40; left 90]; left a; repeat 4 [forward 45; left 90]; left a; repeat 4 [forward 50; left 90]; left a; repeat 4 [forward 55; left 90]; left a; repeat 4 [forward 60; left 90]; left a; repeat 4 [forward 65; left 90]; left a; repeat 4 [forward 70; left 90]; left a; repeat 4 [forward 75; left 90]; left a; repeat 4 [forward 80; left 90]; left a; repeat 4 [forward 85; left 90]; left a; repeat 4 [forward 90; left 90]; left a; repeat 4 [forward 95; left 90]; left a; repeat 4 [forward 100; left 90]; left a; repeat 4 [forward 105; left 90]; left a; repeat 4 [forward 110; left 90]; left a; repeat 4 [forward 115; left 90]; left a; repeat 4 [forward 120; left 90]; left a; repeat 4 [forward 125; left 90]; left a
+program: set size 10; repeat 24 [repeat 4 [forward size; left 90]; left a; add size 5]
 sliders: a=15:0:30:1
 heading: 0
 grid: false
@@ -104,12 +104,12 @@ Here two things change together: the colour comes from the list, and the number 
 :::
 
 ::: widget turtle
-program: width 4; color red; repeat 3 [forward 60; left 360/3]; color orange; repeat 4 [forward 60; left 360/4]; color green; repeat 5 [forward 60; left 360/5]; color blue; repeat 6 [forward 60; left 360/6]; color purple; repeat 7 [forward 60; left 360/7]
+program: width 4; set sides 3; color red; repeat sides [forward 60; left 360/sides]; add sides 1; color orange; repeat sides [forward 60; left 360/sides]; add sides 1; color green; repeat sides [forward 60; left 360/sides]; add sides 1; color blue; repeat sides [forward 60; left 360/sides]; add sides 1; color purple; repeat sides [forward 60; left 360/sides]; add sides 1
 heading: 0
 grid: false
 size: 300
 speed: 6
-caption: The growing polygons, written out one polygon at a time. Step through and notice that every polygon starts and ends at the same corner, so they all share the bottom side. Which polygon would come next if the list had a sixth colour?
+caption: The growing polygons. The five times round the loop are written out, one for each colour in the list, but the number of sides comes from the rule, as in the program: set sides 3 before, and add sides 1 after each polygon. Step through and notice that every polygon starts and ends at the same corner, so they all share the bottom side. Which polygon would come next if the list had a sixth colour?
 :::
 
 ::: algorithm Design a pattern from a rule {#alg-design}
@@ -201,6 +201,16 @@ for i in range(4):
 
 (Put this after the `def`s of `jump_to`, `branch` and `snowflake`.) The snowflakes have arms of 20, 30, 40 and 50, and their middles are at x = −180, −60, 60 and 180. The rule for x moves each one 120 steps to the right of the last; the rule for size makes each one bigger. Three short procedures and a loop with two rules make a whole picture of 144 lines.
 :::
+:::
+
+::: widget turtle
+program: set x -180; set size 20; repeat 4 [penup; goto x 0; pendown; repeat 6 [forward size; left 45; forward size/3; back size/3; right 90; forward size/3; back size/3; left 45; back size; left 60]; add x 120; add size 10]
+heading: 0
+grid: false
+size: 520
+speed: 40
+drawn: true
+caption: The sky of snowflakes, with jump_to and snowflake written out inside the loop. The two rules are at the end of the loop: add x 120 and add size 10. Step through and watch x and size in the box under the drawing change after each snowflake.
 :::
 
 ::: history

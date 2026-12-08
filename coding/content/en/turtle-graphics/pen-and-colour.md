@@ -120,6 +120,15 @@ Each square is drawn from its bottom left corner. Because `goto` does not turn t
 :::
 :::
 
+::: widget turtle
+program: penup; goto -150 0; pendown; repeat 4 [forward 50; left 90]; penup; goto -25 0; pendown; repeat 4 [forward 50; left 90]; penup; goto 100 0; pendown; repeat 4 [forward 50; left 90]
+heading: 0
+grid: true
+size: 400
+speed: 4
+caption: The three squares, with each jump_to(x, y) written out as penup, goto, pendown, and each square(50) as its loop. Step through and watch x and y in the box under the drawing: each goto takes the turtle straight to a corner, and the heading stays at 0° the whole time. Which commands would you remove to see the jumps drawn as lines?
+:::
+
 ::: warning goto draws if the pen is down
 `t.goto(x, y)` with the pen down draws a straight line all the way there, often a long diagonal line across your picture. If a stray line appears that you did not expect, look for a `goto` without a `penup` before it. And after `penup`, remember `pendown`: if you forget it, the turtle moves around quite happily and draws nothing at all. `t.home()` also draws its line back to the middle if the pen is down.
 :::
@@ -239,6 +248,16 @@ The box is a rectangle from (−40, −110) to (40, 110), filled grey. It must b
 :::
 :::
 
+::: widget turtle
+program: penup; goto -40 -110; pendown; color black grey; begin_fill; repeat 2 [forward 80; left 90; forward 220; left 90]; end_fill; penup; goto 0 -85; pendown; color black green; begin_fill; circle 25; end_fill; penup; goto 0 -25; pendown; color black yellow; begin_fill; circle 25; end_fill; penup; goto 0 35; pendown; color black red; begin_fill; circle 25; end_fill
+heading: 0
+grid: true
+size: 300
+speed: 12
+drawn: true
+caption: The traffic light program, with each jump_to and light call written out. Press Reset, then step through: the colour appears only at end_fill, once the turtle has walked all the way round the shape. Each circle starts at the bottom of its light and goes round anticlockwise, because the centre is on the turtle's left.
+:::
+
 ::: example A house and the sun {#ex-scene}
 Put everything together: a scene with a yellow sun, a pink house with a red roof and a line of green grass. Use thick lines.
 
@@ -295,6 +314,16 @@ turtle.done()
 
 Every part follows the same pattern: jump to the start, choose colours, begin the fill, draw, end the fill. The walls are a square from (0, −100), so their top edge is at y = 20; the roof is a triangle standing on that edge. The grass is not filled, just a long green line along the bottom of the walls. Comments with `#` label the parts, so that it is easy to find the part you want to change.
 :::
+:::
+
+::: widget turtle
+program: width 3; penup; goto -150 100; pendown; color orange yellow; begin_fill; circle 40; end_fill; penup; goto 0 -100; pendown; color brown pink; begin_fill; repeat 4 [forward 120; left 90]; end_fill; penup; goto 0 20; pendown; color brown red; begin_fill; repeat 3 [forward 120; left 120]; end_fill; penup; goto -200 -100; pendown; color green; forward 400
+heading: 0
+grid: false
+size: 440
+speed: 12
+drawn: true
+caption: The whole scene, with the procedure calls written out. Step through it and find the four parts: sun, walls, roof and grass. Notice that t.color("green") with one colour sets the pen colour (and the fill colour too, though nothing is filled after it).
 :::
 
 ::: history
@@ -467,5 +496,15 @@ turtle.done()
 ```
 
 The pole goes from y = −100 up to y = 100, drawn with `goto` because the pen is down. The flag is 80 tall and its top must be at y = 100, so its bottom left corner is at (−100, 20). The turtle still faces right after all the `goto`s, so the rectangle goes to the right of the pole.
+
+::: widget turtle
+program: penup; goto -100 -100; pendown; width 5; color brown; goto -100 100; width 1; penup; goto -100 20; pendown; color red red; begin_fill; repeat 2 [forward 120; left 90; forward 80; left 90]; end_fill
+heading: 0
+grid: true
+size: 300
+speed: 4
+drawn: true
+caption: The flag program, with jump_to written out. Step through it and check the corners in the box under the drawing: the pole ends at (−100, 100), and the flag's corners are (−100, 20), (20, 20), (20, 100) and (−100, 100).
+:::
 :::
 :::

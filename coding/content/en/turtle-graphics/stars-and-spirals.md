@@ -185,17 +185,17 @@ Output:
 after the loop: 48
 ```
 
-The figures cannot change a variable, so the next one writes the spiral out line by line: forward 8, forward 16, forward 24, and so on up to 160, with a turn of `a` after each.
+The next figure runs the square spiral as a loop. In the figure's commands, `set length 8` means `length = 8`, and `add length 8` means `length = length + 8`. Step through it and watch `length` in the box under the drawing: it grows by 8 after every line.
 
 ::: widget turtle
-program: forward 8; right a; forward 16; right a; forward 24; right a; forward 32; right a; forward 40; right a; forward 48; right a; forward 56; right a; forward 64; right a; forward 72; right a; forward 80; right a; forward 88; right a; forward 96; right a; forward 104; right a; forward 112; right a; forward 120; right a; forward 128; right a; forward 136; right a; forward 144; right a; forward 152; right a; forward 160; right a
+program: set length 8; repeat 20 [forward length; right a; add length 8]
 sliders: a=90:60:160:1
 heading: 0
 grid: false
 size: 400
 speed: 10
 drawn: true
-caption: The square spiral from the example, with a turn of a degrees after each line. With a = 90 it is square. Try 89 and 91: the spiral twists slowly round. Try 120 for a triangle spiral, 60 for a hexagon spiral, and 144 for a spiral star.
+caption: The square spiral from the example, with a turn of a degrees after each line instead of 90. The line set length 8 comes before the loop and add length 8 is inside it, just as in the Python program. With a = 90 it is square. Try 89 and 91: the spiral twists slowly round. Try 120 for a triangle spiral, 60 for a hexagon spiral, and 144 for a spiral star.
 :::
 
 ::: warning Where you put the variable matters
@@ -219,6 +219,17 @@ turtle.done()
 ::: solution
 This time we do not need our own variable: the counter `i` grows by 1 each time round, so we use it as the length. The lines are 0, 1, 2, … 59 steps long, with a left turn of 20° after each. A turn of 20° on its own would make an 18-sided shape that looks almost round (18 × 20 = 360). Because the sides keep growing, the "circle" never closes, and we get a smooth **round spiral** winding anticlockwise outwards from the middle. The first line, `t.forward(0)`, does not move the turtle at all.
 :::
+:::
+
+::: widget turtle
+program: set i 0; repeat 60 [forward i; left a; add i 1]
+sliders: a=20:5:120:1
+heading: 0
+grid: false
+size: 400
+speed: 20
+drawn: true
+caption: The round spiral. The figure's repeat has no counter, so it keeps its own: set i 0 before the loop and add i 1 at the end of it count 0, 1, 2, … 59, just as range(60) does. With a = 20 it is the program above. Try 10, 45, 90 and 121: which turns make a round spiral, and which make arms?
 :::
 
 ::: history
