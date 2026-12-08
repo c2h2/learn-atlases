@@ -5,66 +5,184 @@
   "area": "olympiad",
   "level": 2,
   "order": 197,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "The famous families of maths-competition word problems, solved with bar models, careful pictures and the assumption method.",
+  "summary": "Eight classic types of word problem: sum and difference, sum and multiple, chickens and rabbits, trees and gaps, ages, surplus and shortage, journeys and working together. Each one has a picture and a method that solves the whole family.",
+  "overview": [
+    "This course is for a child aged about seven to eleven who enjoys puzzles, and for the parent or teacher who works through it with them. It collects the word problems that appear again and again in maths competitions and in the problem books of many countries, especially in China, where each type has its own name. Two numbers are given by their sum and their difference; a farmyard has so many heads and so many legs; trees are planted along a road; a father is three times as old as his son; children share out stickers and some are left over; two cyclists ride towards each other; two taps fill a bath. Each type looks hard the first time and becomes friendly once you know its picture.",
+    "The methods matter more than the answers. A **bar model** turns numbers into strips you can line up and compare. The **assumption method** says: pretend everything is the same, see how wrong the pretend answer is, and fix it one step at a time. Counting **gaps** instead of things, noticing that an age difference never changes, comparing two ways of sharing, and thinking about how much distance or work is done in one hour: these ideas solve whole families of problems, and they are exactly the ideas that algebra later writes with letters.",
+    "Each chapter teaches one type. It starts with a puzzle, shows the picture and the method, proves the rule in a few sentences and then solves problems from a warm-up to a real competition-style question. Work with paper and pencil, draw every bar and every gap, and check each answer against the story. The exercises at the end are harder than in an ordinary lesson; hints are there for the hardest ones, and every solution explains the idea, not only the working."
+  ],
   "prerequisites": [
     "written-methods",
     "fractions"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Draw a bar model for a word problem and use it to find two numbers from their sum and difference, or from their sum or difference and how many times one is the other.",
+    "Solve chickens-and-rabbits problems with the assumption method and explain why each swap changes the total by the same amount.",
+    "Count the trees, posts and gaps on a line, on a road with both ends planted or empty, and around a closed loop.",
+    "Solve age problems using the fact that the difference between two ages never changes.",
+    "Solve surplus-and-shortage problems by comparing two ways of sharing out the same things.",
+    "Use distance = speed × time to solve meeting and chasing problems with the combined speed and the difference of speeds.",
+    "Solve working-together problems by finding the part of the job each worker does in one hour or one day.",
+    "Recognise which classic type a new problem belongs to, explain the method in words and check the answer against every fact in the story."
+  ],
   "chapters": [
     {
       "slug": "sum-and-difference",
       "title": "Sum and difference",
-      "summary": "Two numbers from their sum and difference (和差问题).",
-      "requires": []
+      "summary": "Finding two numbers from their sum and their difference with a bar model: take the difference away and halve, or add it on and halve.",
+      "requires": [
+        "early-algebra/two-unknowns"
+      ]
     },
     {
       "slug": "sum-and-multiple",
       "title": "Sum and multiple, difference and multiple",
-      "summary": "Bar models (和倍、差倍问题).",
-      "requires": []
+      "summary": "Bar models for problems where one number is a number of times the other, given their sum or their difference.",
+      "requires": [
+        "olympiad-word-problems/sum-and-difference"
+      ]
     },
     {
       "slug": "chickens-and-rabbits",
       "title": "Chickens and rabbits",
-      "summary": "The assumption method (鸡兔同笼).",
-      "requires": []
+      "summary": "The assumption method: pretend all the animals are the same kind, then swap them one at a time to fix the number of legs.",
+      "requires": [
+        "olympiad-word-problems/sum-and-difference",
+        "early-algebra/two-unknowns"
+      ]
     },
     {
       "slug": "tree-planting",
       "title": "Trees, posts and gaps",
-      "summary": "Counting intervals (植树问题).",
-      "requires": []
+      "summary": "Counting intervals: trees along a road with both ends, one end or no ends planted, trees around a closed loop, and cutting and sawing problems.",
+      "requires": [
+        "olympiad-puzzles/picture-problems"
+      ]
     },
     {
       "slug": "age-problems",
       "title": "Age problems",
-      "summary": "The difference in ages never changes (年龄问题).",
-      "requires": []
+      "summary": "The difference in ages never changes, so age problems become sum-and-difference and difference-and-multiple problems.",
+      "requires": [
+        "olympiad-word-problems/sum-and-multiple"
+      ]
     },
     {
       "slug": "surplus-and-shortage",
       "title": "Surplus and shortage",
-      "summary": "Sharing with some left over or some missing (盈亏问题).",
-      "requires": []
+      "summary": "Sharing the same things in two ways, with some left over or some missing: compare the two ways to find the number of people.",
+      "requires": [
+        "olympiad-word-problems/sum-and-difference"
+      ]
     },
     {
       "slug": "journeys",
       "title": "Journeys",
-      "summary": "Meeting and chasing, distance = speed × time (行程问题).",
-      "requires": []
+      "summary": "Distance = speed × time; meeting problems with the sum of the speeds and chasing problems with the difference of the speeds.",
+      "requires": [
+        "olympiad-word-problems/sum-and-difference",
+        "measurement/time-and-timetables"
+      ]
     },
     {
       "slug": "working-together",
       "title": "Working together",
-      "summary": "Jobs done at different rates (工程问题).",
-      "requires": []
+      "summary": "Jobs done at different rates: the fraction of the job done in one hour, adding rates when people work together, and filling and emptying.",
+      "requires": [
+        "olympiad-word-problems/journeys",
+        "fractions/adding-and-subtracting-fractions"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "Aha problems",
+      "detail": "The Rhind papyrus, copied in Egypt by a scribe called Ahmes, contains problems such as: a quantity and its seventh added together make 19; what is the quantity? They were solved by guessing a convenient number and then scaling the guess.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": -450,
+      "title": "Achilles and the tortoise",
+      "detail": "The Greek thinker Zeno of Elea argued that fast Achilles could never catch a tortoise with a head start, because each time he reaches the place where the tortoise was, it has moved on a little. A chasing problem with the difference of the speeds shows exactly when he does catch it.",
+      "people": [
+        "Zeno of Elea"
+      ]
+    },
+    {
+      "year": 100,
+      "title": "The Nine Chapters",
+      "detail": "The Chinese classic The Nine Chapters on the Mathematical Art, put together around this time from older material, has a whole chapter on surplus and shortage problems (people buying something together, with money left over or missing) and problems about rates of work and travel.",
+      "people": []
+    },
+    {
+      "year": 250,
+      "title": "Diophantus divides a number",
+      "detail": "The first problem of the Arithmetica of Diophantus of Alexandria is to split a given number into two numbers with a given difference: a sum-and-difference problem.",
+      "people": [
+        "Diophantus of Alexandria"
+      ]
+    },
+    {
+      "year": 400,
+      "title": "Pheasants and rabbits in one cage",
+      "detail": "The Chinese book known as the Mathematical Classic of Master Sun (Sunzi Suanjing), written some time between the 3rd and 5th centuries, asks how many pheasants and rabbits share a cage with 35 heads and 94 feet. Today the type is called chickens and rabbits in one cage.",
+      "people": [
+        "Sunzi"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Double false position",
+      "detail": "In his book Liber Abaci, Leonardo of Pisa (Fibonacci) taught the method of two false guesses, which he learned from Arabic mathematics. It is the same idea as the Chinese surplus and shortage rule: try two answers, see how wrong each is, and combine them.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "How to Solve It",
+      "detail": "George Pólya published How to Solve It, a short book about solving problems: understand the problem, make a plan, carry it out, and look back to check.",
+      "people": [
+        "George Pólya"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "How to Solve It",
+      "authors": "George Pólya",
+      "year": 1945,
+      "note": "For the adult: the classic little book on how to attack a problem you have not seen before, with advice that fits every chapter of this course."
+    },
+    {
+      "title": "The Nine Chapters on the Mathematical Art: Companion and Commentary",
+      "authors": "Shen Kangshen, John N. Crossley and Anthony W.-C. Lun",
+      "year": 1999,
+      "note": "For the adult: an English translation of the Chinese classic with commentary, including its chapter on surplus and shortage."
+    },
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin and Ilia Itenberg",
+      "year": 1996,
+      "note": "For the adult: a famous collection of problems and teaching ideas from Russian maths circles; many problems in its early chapters suit this age."
+    },
+    {
+      "title": "536 Puzzles and Curious Problems",
+      "authors": "Henry Ernest Dudeney, edited by Martin Gardner",
+      "year": 1967,
+      "note": "Hundreds of classic puzzles, many of them about ages, money, journeys and work, by a great English puzzle maker."
+    },
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "For the teacher: how teachers in China and the United States understand and teach primary arithmetic, with many insights into word problems and models."
+    }
+  ],
   "next": [
     "olympiad-algebra-1"
   ]
