@@ -169,7 +169,20 @@
   "regression",
   "bayes",
   "transform2d",
-  "gradientdescent"
+  "gradientdescent",
+  "gridrobot",
+  "turtle",
+  "binary",
+  "pixels",
+  "sorter",
+  "searcher",
+  "gates",
+  "tracer",
+  "caesar",
+  "stackqueue",
+  "fsm",
+  "knn",
+  "packets"
  ],
  "lab_groups": {
   "discrete": "Logic, sets, graphs and numbers",
@@ -177,7 +190,8 @@
   "calculus": "Graphs and patterns",
   "prob": "Chance and data",
   "linalg": "Moving shapes",
-  "multivar": "Learning by small steps"
+  "multivar": "Learning by small steps",
+  "coding": "Robots, bits and algorithms"
  },
  "lab_groups_zh": {
   "discrete": "逻辑、集合、图与数",
@@ -185,7 +199,8 @@
   "calculus": "图象与规律",
   "prob": "可能性与数据",
   "linalg": "图形的变换",
-  "multivar": "一小步一小步地学习"
+  "multivar": "一小步一小步地学习",
+  "coding": "机器人、二进制与算法"
  },
  "paths": {
   "blocks": [

@@ -8,13 +8,13 @@ if ($one !== '' && !isset($cat[$one])) {
     $one = '';
 }
 $GROUPS = [
-    'coding' => 'Robots, bits and algorithms',
     'discrete' => 'Logic, sets, graphs and numbers',
     'numerical' => 'Number representation',
     'calculus' => 'Graphs and patterns',
     'prob' => 'Chance and data',
     'linalg' => 'Moving shapes',
     'multivar' => 'Learning by small steps',
+    'coding' => 'Robots, bits and algorithms',
 ];
 
 /** "key: value" lines -> config array. */
