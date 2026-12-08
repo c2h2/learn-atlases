@@ -227,7 +227,7 @@ Python keywords and gate names in English. In a `flowchart`, translate box label
 its code after `|` (`d,decision,下雨了吗？| rain == 1`). Every value is one line: a `tracer` program is written
 `code: total = 0 | for i in range(1, 5): |     total = total + i | print(total)` (four spaces of
 indent after `| `). The tracer runs only the small Python subset listed in `data/widgets.json`
-(no `def`, no slices, no f-strings) — check the program in the Lab before using it.
+(functions and recursion, lists, dictionaries, tuples, slices and f-strings; no classes, `try`, files or imports — see tools/WIDGET_GUIDE.md) — check the program in the Lab before using it.
 
 Example:
 
