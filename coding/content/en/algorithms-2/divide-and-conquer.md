@@ -115,6 +115,13 @@ When searching for $37$, the middle of positions $0..14$ is position $7$, holdin
 :::
 :::
 
+::: widget tracer
+code: def binary_search(xs, target, lo, hi): |     """Return an index of target in the sorted slice xs[lo..hi], or -1.""" |     print(f"search positions {lo}..{hi}") |     if lo > hi: |         return -1 |     mid = (lo + hi) // 2 |     if xs[mid] == target: |         return mid |     elif xs[mid] < target: |         return binary_search(xs, target, mid + 1, hi) |     else: |         return binary_search(xs, target, lo, mid - 1) | | primes = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47] | print("found at", binary_search(primes, 37, 0, len(primes) - 1)) | print("found at", binary_search(primes, 4, 0, len(primes) - 1))
+vars: lo; hi; mid
+table: changes
+caption: The program of [[#ex-binary-search]] (without its comments). Watch the Call stack panel during the search for 4: each call that does not finish pushes a frame with a smaller range, 0..14, 0..6, 0..2, 2..2 and finally the empty 2..1, five frames in all. The base case returns −1, and each waiting call hands that value straight back with its `return` — the empty "combine" step. How many frames does the search for 37 need?
+:::
+
 How many calls can there be? Each call that does not finish cuts the number of positions $m = hi - lo + 1$ to at most $\lfloor m/2 \rfloor$. Starting from $n$, the number of positions after $k$ calls is at most $n / 2^k$, which drops below $1$ once $2^k > n$. So there are at most $\lfloor \log_2 n \rfloor + 2$ calls, each doing $O(1)$ work: binary search is $O(\log n)$. With a million items, at most $21$ calls.
 
 ## Merge sort
