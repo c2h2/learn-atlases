@@ -227,4 +227,18 @@ return [
     'Prediction: %s' => '预测：%s',
     'a tie, decided by the nearest point' => '平票，由最近的点决定',
     'Show regions' => '显示区域',
+    // packets
+    'Packets crossing a network' => '穿过网络的分组',
+    'Sender' => '发送方',
+    'Receiver' => '接收方',
+    'Time %d' => '时刻 %d',
+    'Arrived, in order of arrival' => '已到达（按到达顺序）',
+    'nothing yet' => '还没有',
+    'Put back in order by packet number' => '按分组编号重新排好',
+    'Packet %d was lost on the way.' => '第 %d 个分组在途中丢失了。',
+    'Packet %d never arrived, so the receiver asked for it again.' => '第 %d 个分组一直没有到达，所以接收方要求重新发送。',
+    'All %d packets have arrived and the message is complete.' => '全部 %d 个分组都已到达，信息完整了。',
+    'Packets' => '分组数',
+    'Characters per packet' => '每个分组的字符数',
+    'The number on a link is the time it takes to cross it.' => '链路上的数字表示通过这条链路所需的时间。',
 ];

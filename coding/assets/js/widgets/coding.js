@@ -1,5 +1,5 @@
 /* School Coding Atlas — figures made for this atlas.
-   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm, knn.
+   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm, knn, packets.
    Keys and defaults: data/widgets.json (merged from data/widgets-local.json by tools/mkatlas.py).
    Every visible string goes through MA.t; the Chinese text is in inc/lang/zh-figures-local.php.
    No network, no eval: programs in parameters are parsed and run by the small interpreters below. */
@@ -2046,5 +2046,102 @@
     MA.ui.toggle(bar, { label: T('Show regions'), value: region, onChange: (x) => { region = x; draw(); } });
     MA.ui.legend(stage, names.map((nm, i) => ({ label: nm, color: COLS[i], swatch: true })));
     draw();
+  });
+  // ------------------------------------------------------------------ packets
+  MA.widget('packets', (stage, cfg) => {
+    setup(stage, cfg);
+    const message = C.str(cfg.message, 'MEET ME AT THE PARK');
+    if (message.length > 80) throw new Error('message: at most 80 characters');
+    const size = clamp(C.int(cfg.size, 4), 1, 20);
+    const lose = C.int(cfg.lose, 0);
+    const rand = rng(C.int(cfg.seed, 3));
+    const chunks = [];
+    for (let i = 0; i < message.length; i += size) chunks.push(message.slice(i, i + size));
+    if (chunks.length > 12) throw new Error('too many packets: use a bigger size or a shorter message');
+    if (lose < 0 || lose > chunks.length) throw new Error('lose must be 0 (none) or a packet number');
+    const N = { S: [50, 150], A: [190, 60], B: [190, 240], C: [350, 60], D: [350, 240], E: [270, 150], R: [490, 150] };
+    const LINKS = ['S-A', 'S-B', 'A-C', 'A-E', 'B-E', 'B-D', 'E-C', 'E-D', 'C-R', 'D-R'];
+    const delay = {};
+    LINKS.forEach((l) => { const d = 1 + Math.floor(rand() * 3); delay[l] = d; delay[l.split('-').reverse().join('-')] = d; });
+    const ROUTES = [['S', 'A', 'C', 'R'], ['S', 'B', 'D', 'R'], ['S', 'A', 'E', 'D', 'R'], ['S', 'B', 'E', 'C', 'R'], ['S', 'A', 'E', 'C', 'R'], ['S', 'B', 'E', 'D', 'R']];
+    const travel = (route) => route.slice(1).reduce((s, n, i) => s + delay[route[i] + '-' + n], 0);
+    const fastest = ROUTES.reduce((b, r) => (travel(r) < travel(b) ? r : b), ROUTES[0]);
+    // each packet: route, departure tick, lost at hop
+    const pk = chunks.map((data, i) => ({ n: i + 1, data, route: ROUTES[Math.floor(rand() * ROUTES.length)], dep: i, lostHop: i + 1 === lose ? 1 : -1 }));
+    pk.forEach((p) => {
+      p.arr = p.lostHop >= 0 ? Infinity : p.dep + travel(p.route);
+      if (p.lostHop >= 0) p.lostAt = p.dep + travel(p.route.slice(0, p.lostHop + 1)) + Math.ceil(delay[p.route[p.lostHop] + '-' + p.route[p.lostHop + 1]] / 2);
+    });
+    if (lose) {
+      const others = Math.max(...pk.filter((p) => p.n !== lose).map((p) => p.arr), chunks.length);
+      const re = { n: lose, data: chunks[lose - 1], route: fastest, dep: others + 1, lostHop: -1, resend: true };
+      re.arr = re.dep + travel(re.route);
+      pk.push(re);
+    }
+    const end = Math.max(...pk.filter((p) => p.arr !== Infinity).map((p) => p.arr)) + 1;
+    /** where packet p is at tick t: null (not sent / arrived / lost) or [x, y] */
+    function where(p, t) {
+      if (t < p.dep || t >= p.arr) return null;
+      let tt = p.dep;
+      for (let h = 0; h < p.route.length - 1; h++) {
+        const a = p.route[h], b = p.route[h + 1], d = delay[a + '-' + b];
+        if (p.lostHop === h && t >= tt + Math.ceil(d / 2)) return t === tt + Math.ceil(d / 2) ? { lost: true, at: lerp(N[a], N[b], 0.7) } : null;
+        if (t < tt + d) return { at: lerp(N[a], N[b], (t - tt) / d) };
+        tt += d;
+      }
+      return null;
+    }
+    const lerp = (a, b, f) => [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
+    const W = 540, H = 300;
+    const box = svgBox(stage, W, H, T('Packets crossing a network'), 620);
+    const recv = el('div', { class: 'cw-panel', 'aria-live': 'polite' });
+    stage.append(recv);
+    const bar = MA.ui.bar(stage);
+    const COLS = ['var(--series-1)', 'var(--series-2)', 'var(--series-3)', 'var(--series-4)'];
+    const names = { S: T('Sender'), R: T('Receiver') };
+    function draw(t) {
+      const svg = box.svg;
+      svg.replaceChildren();
+      LINKS.forEach((l) => {
+        const [a, b] = l.split('-');
+        add(svg, 'line', { x1: N[a][0], y1: N[a][1], x2: N[b][0], y2: N[b][1], style: 'stroke:var(--rule-2);stroke-width:3' });
+        const m = lerp(N[a], N[b], 0.5);
+        add(svg, 'circle', { cx: r2(m[0]), cy: r2(m[1]), r: 8, style: 'fill:var(--plot-bg);stroke:var(--rule-2);stroke-width:1.5' });
+        txt(svg, m[0], m[1], String(delay[l]), { size: 10, color: 'var(--ink-2)', weight: 700 });
+      });
+      Object.keys(N).forEach((k) => {
+        const [x, y] = N[k], big = k === 'S' || k === 'R';
+        add(svg, 'rect', { x: x - (big ? 30 : 18), y: y - 18, width: big ? 60 : 36, height: 36, rx: big ? 8 : 18, style: `fill:${big ? 'var(--accent-wash)' : 'var(--paper)'};stroke:var(--ink-3);stroke-width:1.5` });
+        txt(svg, x, y, big ? names[k] : k, { size: big ? 11 : 13, weight: 700 });
+      });
+      pk.forEach((p) => {
+        const w = where(p, t);
+        if (!w) return;
+        const x = w.at[0], y = w.at[1] - (Object.values(N).some((q) => Math.hypot(q[0] - w.at[0], q[1] - w.at[1]) < 1) ? 30 : 0);
+        if (w.lost) { txt(svg, x, y, '✕', { size: 26, color: 'var(--bad)', weight: 800 }); return; }
+        add(svg, 'rect', { x: x - 13, y: y - 11, width: 26, height: 22, rx: 5, style: `fill:${COLS[(p.n - 1) % 4]};stroke:var(--plot-bg);stroke-width:1.5` });
+        txt(svg, x, y, String(p.n), { size: 12, color: 'var(--plot-bg)', weight: 800 });
+      });
+      txt(svg, 10, H - 12, T('Time %d', t), { size: 12, anchor: 'start', color: 'var(--ink-2)' });
+      // receiver
+      const got = pk.filter((p) => p.arr <= t).sort((a, b) => a.arr - b.arr || a.n - b.n);
+      const have = new Set(got.map((p) => p.n));
+      const chip = (p) => el('span', { class: 'cw-mono', style: `display:inline-block;margin:2px 4px 2px 0;padding:2px 6px;border-radius:6px;border:1.5px solid ${COLS[(p.n - 1) % 4]}`, text: '#' + p.n + ' “' + p.data + '”' });
+      const slots = chunks.map((c, i) => (have.has(i + 1) ? c : '_'.repeat(c.length))).join('');
+      const kids = [el('div', { class: 'cw-h', text: T('Arrived, in order of arrival') }), el('div', {}, ...(got.length ? got.map(chip) : [el('span', { class: 'muted', text: T('nothing yet') })])),
+        el('div', { class: 'cw-h', style: 'margin-top:10px', text: T('Put back in order by packet number') }), el('div', { class: 'cw-big cw-mono', style: 'white-space:pre-wrap', text: slots })];
+      const lostP = pk.find((p) => p.lostHop >= 0);
+      const re = pk.find((p) => p.resend);
+      if (lostP && t >= lostP.lostAt && !(re && t >= re.dep)) kids.push(el('div', { class: 'cw-msg bad', text: T('Packet %d was lost on the way.', lostP.n) }));
+      if (re && t >= re.dep && t < re.arr) kids.push(el('div', { class: 'cw-msg', text: T('Packet %d never arrived, so the receiver asked for it again.', re.n) }));
+      if (have.size === chunks.length) kids.push(el('div', { class: 'cw-msg good', text: T('All %d packets have arrived and the message is complete.', chunks.length) }));
+      recv.replaceChildren(...kids);
+    }
+    player(bar, { count: () => end, show: draw, delay: () => 800 }).go(0);
+    info(stage);
+    function info(st) {
+      const i = MA.ui.info(st);
+      i.set(MA.ui.kv(T('Packets'), String(chunks.length)), MA.ui.kv(T('Characters per packet'), String(size)), T('The number on a link is the time it takes to cross it.'));
+    }
   });
 })();
