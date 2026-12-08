@@ -311,8 +311,8 @@
       "file": "coding",
       "title": "Program tracer",
       "zh": "程序跟踪",
-      "desc": "A short Python program run one line at a time. The current line is highlighted; the variables, the output and a trace table (one row per step) update as it goes, and if, while and for lines show the condition or the loop variable. The program is fixed by the lesson and run by a small built-in interpreter (variables, numbers, strings, lists, if / elif / else, while, for … in range, print, input and a few functions), so mistakes such as a NameError or ZeroDivisionError show as Python would report them.",
-      "zh_desc": "一行一行地运行一段简短的 Python 程序。当前行会高亮显示；变量、输出和跟踪表（每步一行）随之更新，if、while、for 行会显示条件的值或循环变量。程序由课文给定，由一个小型内置解释器运行（支持变量、数、字符串、列表、if / elif / else、while、for … in range、print、input 和若干函数），因此 NameError、ZeroDivisionError 等错误会像 Python 一样报告出来。",
+      "desc": "A short Python program run one line at a time. The current line is highlighted; the variables, the output and a trace table (one row per step) update as it goes, and if, while and for lines show the condition or the loop variable. Functions defined with def can be called, also recursively: each call opens a frame on the call stack, shown beside the variables with its local variables, and the return value is noted when the call ends. The program is fixed by the lesson and run by a small built-in interpreter (numbers, strings, lists, tuples and dictionaries, slices, f-strings, if / elif / else, while, for, def / return, print, input and the common functions and methods), so mistakes such as a NameError, KeyError or RecursionError show as Python would report them.",
+      "zh_desc": "一行一行地运行一段简短的 Python 程序。当前行会高亮显示；变量、输出和跟踪表（每步一行）随之更新，if、while、for 行会显示条件的值或循环变量。用 def 定义的函数可以调用，也可以递归调用：每次调用都会在调用栈上新开一个帧，与变量并排显示其局部变量，调用结束时会注明返回值。程序由课文给定，由一个小型内置解释器运行（支持数、字符串、列表、元组和字典，切片，f-字符串，if / elif / else、while、for、def / return、print、input 以及常用的函数和方法），因此 NameError、KeyError、RecursionError 等错误会像 Python 一样报告出来。",
       "params": {
         "code": {
           "type": "str",
@@ -341,9 +341,14 @@
           "type": "int",
           "default": "200",
           "desc": "stop after this many steps (10–2000), to show a loop that never ends"
+        },
+        "maxdepth": {
+          "type": "int",
+          "default": "50",
+          "desc": "deepest chain of function calls (5–200) before a RecursionError, to show recursion that never reaches its base case"
         }
       },
-      "example": "code: total = 0 | for i in range(1, 5): |     total = total + i |     print(i, total) | print(\"Done\")"
+      "example": "code: def fact(n): |     if n <= 1: |         return 1 |     return n * fact(n - 1) | scores = {\"Ann\": 3, \"Bo\": 4} | for name, k in scores.items(): |     print(f\"{name}: {k}! = {fact(k)}\")"
     },
     "caesar": {
       "file": "coding",
