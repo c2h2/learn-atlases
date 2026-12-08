@@ -5,60 +5,189 @@
   "area": "olympiad",
   "level": 2,
   "order": 196,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Number tricks and puzzles: make tens and hundreds, multiply in your head, add long lists in one step, crack digit codes and fill magic grids.",
+  "summary": "The second course of the Olympiad track: clever ways to add, subtract, multiply and divide, Gauss's trick for long sums, missing-digit and letter puzzles, magic squares and number triangles, remainders and repeating cycles, and made-up operations.",
+  "overview": [
+    "This course is for a child of about seven to eleven who already knows the four operations and the times tables, and who enjoys a puzzle. Each chapter opens with a challenge that looks like hard work: add 37, 48, 63 and 52 in your head; work out 25 × 37 × 4; add every number from 1 to 100; find the day of the week 100 days from now. Then it shows the trick that makes the challenge quick, and explains why the trick works, usually with a picture of dots, a number line or a pile of blocks.",
+    "Clever calculation is more than speed. Every trick in the course is a rule of arithmetic in disguise: adding in any order, the distributive law, keeping a difference or a quotient the same, pairing numbers from both ends of a list, the remainder after sharing. A child who uses these rules on purpose is already doing algebra, and the same ideas come back in every later Olympiad course, from number theory to sequences.",
+    "The seven chapters can be read in order; the first three are about calculating, the last four about puzzles built from numbers. Each chapter teaches one or two methods on a few problems, from a warm-up to a real competition-style problem, and ends with exercises with hints and full solutions. Work with paper and a pencil, try each problem before reading the solution, and check every answer the slow way at least once. Notes for parents and teachers suggest games, the mistakes to expect and what comes next."
+  ],
   "prerequisites": [
     "written-methods",
     "olympiad-puzzles"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Add and subtract long calculations quickly by making tens and hundreds, regrouping and compensating.",
+    "Multiply and divide in your head using friendly pairs such as 25 × 4 and 125 × 8, the distributive law and the 99 × n trick.",
+    "Add a long list of evenly spaced numbers with the Gauss pairing trick, and count how many numbers the list holds.",
+    "Solve missing-digit sums and letter puzzles by working column by column and reasoning about carries.",
+    "Find the magic total and the centre of a 3 × 3 magic square, and complete magic squares and number triangles.",
+    "Use remainders to predict repeating patterns, days of the week and the last digit of a large power.",
+    "Calculate with a made-up operation from its definition, test whether order matters and work backwards to a missing number.",
+    "Explain why each trick works, using pictures of dots, number lines or blocks."
+  ],
   "chapters": [
     {
       "slug": "clever-adding",
       "title": "Clever adding and subtracting",
-      "summary": "Making tens and hundreds, regrouping, compensating (凑整).",
-      "requires": []
+      "summary": "Making tens and hundreds, adding in a clever order, compensating and keeping the difference the same (凑整).",
+      "requires": [
+        "written-methods/mental-strategies",
+        "olympiad-puzzles/number-puzzles"
+      ]
     },
     {
       "slug": "clever-multiplying",
       "title": "Clever multiplying and dividing",
-      "summary": "25 × 4, 125 × 8, the distributive law, 99 × n.",
-      "requires": []
+      "summary": "Friendly pairs such as 25 × 4 and 125 × 8, the distributive law, the 99 × n trick and keeping a quotient the same.",
+      "requires": [
+        "olympiad-calculation/clever-adding",
+        "written-methods/times-tables-to-12"
+      ]
     },
     {
       "slug": "gauss-sums",
       "title": "Adding a long list",
-      "summary": "The Gauss trick, sums of arithmetic sequences.",
-      "requires": []
+      "summary": "The Gauss pairing trick, counting the numbers in a list, and sums of evenly spaced (arithmetic) sequences.",
+      "requires": [
+        "olympiad-calculation/clever-multiplying",
+        "olympiad-puzzles/spot-the-pattern"
+      ]
     },
     {
       "slug": "digit-puzzles",
       "title": "Digit puzzles",
-      "summary": "Cryptarithms and missing-digit calculations (竖式谜).",
-      "requires": []
+      "summary": "Missing-digit sums and letter puzzles (cryptarithms), solved column by column with carries (竖式谜).",
+      "requires": [
+        "olympiad-calculation/clever-adding",
+        "written-methods/column-addition",
+        "written-methods/column-subtraction"
+      ]
     },
     {
       "slug": "magic-squares",
       "title": "Magic squares and number grids",
-      "summary": "3 × 3 magic squares, number triangles (数阵图).",
-      "requires": []
+      "summary": "The magic total and centre of a 3 × 3 magic square, completing magic squares, and number triangles (数阵图).",
+      "requires": [
+        "olympiad-puzzles/number-puzzles",
+        "olympiad-calculation/gauss-sums"
+      ]
     },
     {
       "slug": "remainders",
       "title": "Remainders and cycles",
-      "summary": "Remainders, repeating patterns (days of the week, last digits).",
-      "requires": []
+      "summary": "Remainders, repeating patterns, days of the week and the last digits of large powers.",
+      "requires": [
+        "written-methods/short-division",
+        "olympiad-calculation/clever-multiplying"
+      ]
     },
     {
       "slug": "new-operations",
       "title": "Made-up operations",
-      "summary": "Defining a new operation and calculating with it (定义新运算).",
-      "requires": []
+      "summary": "Defining a new operation, calculating with it, checking whether order matters and working backwards (定义新运算).",
+      "requires": [
+        "written-methods/order-of-operations",
+        "olympiad-calculation/clever-multiplying"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1650,
+      "title": "The Rhind papyrus",
+      "detail": "An Egyptian scroll copied by the scribe Ahmes shows how to multiply by doubling and adding, and includes a problem of sharing loaves in amounts that go up in equal steps.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": 400,
+      "title": "Sunzi's remainder problem",
+      "detail": "The Chinese book Sunzi Suanjing, written some time between the 3rd and 5th centuries, asks for a number that leaves remainder 2 when divided by 3, remainder 3 when divided by 5 and remainder 2 when divided by 7. The answer it gives is 23.",
+      "people": [
+        "Sunzi"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Liber Abaci",
+      "detail": "Leonardo of Pisa, later called Fibonacci, published a book that taught Europe to calculate with the Hindu–Arabic digits 0 to 9, full of worked problems and puzzles.",
+      "people": [
+        "Leonardo of Pisa (Fibonacci)"
+      ]
+    },
+    {
+      "year": 1275,
+      "title": "Yang Hui's magic squares",
+      "detail": "The Chinese mathematician Yang Hui wrote about magic squares of many sizes and showed methods for building them.",
+      "people": [
+        "Yang Hui"
+      ]
+    },
+    {
+      "year": 1514,
+      "title": "Dürer's magic square",
+      "detail": "The German artist Albrecht Dürer put a 4 × 4 magic square in his engraving Melencolia I; the two middle numbers of the bottom row show the year, 1514.",
+      "people": [
+        "Albrecht Dürer"
+      ]
+    },
+    {
+      "year": 1801,
+      "title": "Arithmetic of remainders",
+      "detail": "Carl Friedrich Gauss published Disquisitiones Arithmeticae, which made calculating with remainders (congruences) a main part of number theory. A famous story says that as a schoolboy he added the numbers 1 to 100 in moments.",
+      "people": [
+        "Carl Friedrich Gauss"
+      ]
+    },
+    {
+      "year": 1924,
+      "title": "SEND + MORE = MONEY",
+      "detail": "The English puzzle writer Henry Dudeney published this letter puzzle, in which each letter stands for a different digit. It became the most famous cryptarithm of all.",
+      "people": [
+        "Henry Ernest Dudeney"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Moscow Puzzles: 359 Mathematical Recreations",
+      "authors": "Boris A. Kordemsky (edited by Martin Gardner)",
+      "year": 1972,
+      "note": "A treasure chest of number puzzles, digit puzzles and magic squares, many of them right for this age."
+    },
+    {
+      "title": "Amusements in Mathematics",
+      "authors": "Henry Ernest Dudeney",
+      "year": 1917,
+      "note": "Classic puzzles from the inventor of many famous number and letter puzzles."
+    },
+    {
+      "title": "Secrets of Mental Math",
+      "authors": "Arthur Benjamin and Michael Shermer",
+      "year": 2006,
+      "note": "Tricks for adding, subtracting, multiplying and dividing in your head, with the reasons behind them."
+    },
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin and Ilia Itenberg",
+      "year": 1996,
+      "note": "Problems from Russian maths circles, including remainders and number puzzles; for older children and teachers."
+    },
+    {
+      "title": "Prealgebra",
+      "authors": "Richard Rusczyk, David Patrick and Ravi Boppana",
+      "year": 2011,
+      "note": "A problem-solving textbook (Art of Problem Solving) with many clever-calculation and counting problems."
+    },
+    {
+      "title": "The Penguin Dictionary of Curious and Interesting Numbers",
+      "authors": "David Wells",
+      "year": 1986,
+      "note": "Facts and stories about numbers, magic squares and patterns, to dip into."
+    }
+  ],
   "next": [
     "olympiad-number-theory-1",
     "olympiad-algebra-1"
