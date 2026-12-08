@@ -4,7 +4,7 @@ $$
 20t - 5t^2 = 15.
 $$
 
-This is not a linear equation: the unknown appears squared, and no sequence of "undo" steps will isolate $t$. Yet the answer is easy to find once we know how. Rearranged and divided by $5$, the equation becomes $t^2 - 4t + 3 = 0$, which factorises as $(t - 1)(t - 3) = 0$. So $t = 1$ or $t = 3$: the ball passes $15$ metres once on the way up and once on the way down. Two answers, both meaningful.
+This is not a linear equation: the unknown appears squared, and no sequence of "undo" steps will isolate $t$. Yet the answer takes only a few lines once we know how. Rearranged and divided by $5$, the equation becomes $t^2 - 4t + 3 = 0$, which factorises as $(t - 1)(t - 3) = 0$. So $t = 1$ or $t = 3$: the ball passes $15$ metres once on the way up and once on the way down. Two answers, both meaningful.
 
 This chapter is about equations like this one — **quadratic equations**. We meet the two standard methods of solving them: factorising, which is quick when it works, and the quadratic formula, which always works. Along the way we see why a quadratic equation can have two solutions, one or none, and how the solutions are linked to the coefficients.
 
@@ -132,7 +132,7 @@ $x + 4 = 0$ gives $x = -4$, and $2x - 3 = 0$ gives $x = \tfrac{3}{2}$. Notice th
 
 ## The quadratic formula {#sec-formula}
 
-Factorising works only when the roots are rational, and most quadratics do not have rational roots. For example $x^2 + 4x - 1 = 0$ cannot be factorised with whole numbers, but its graph clearly crosses the $x$-axis twice. A formula gives the roots of every quadratic directly from its coefficients.
+Factorising works only when the roots are rational, and most quadratics do not have rational roots. For example $x^2 + 4x - 1 = 0$ cannot be factorised with whole numbers, but its graph visibly crosses the $x$-axis twice. A formula gives the roots of every quadratic directly from its coefficients.
 
 ::: theorem The quadratic formula {#thm-formula}
 If $a \ne 0$ and $b^2 - 4ac \ge 0$, the solutions of $ax^2 + bx + c = 0$ are
