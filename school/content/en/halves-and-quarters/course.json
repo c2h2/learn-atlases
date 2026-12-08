@@ -5,53 +5,136 @@
   "area": "fractions",
   "level": 1,
   "order": 40,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Cutting things fairly: equal parts, halves, quarters and thirds of shapes, groups, numbers, time and turns.",
+  "summary": "A first look at fractions: what makes parts equal, halves, quarters and thirds of shapes and groups, the signs ½, ¼, ¾, ⅓ and ⅔, fractions of small numbers and on the number line, and fractions in everyday life such as half past, quarter turns and half a cup.",
+  "overview": [
+    "This course is a child's first meeting with fractions, written for a child aged about five to seven reading together with an adult. It starts with something every child cares about: is the sharing fair? A whole cut into equal parts is fair; a whole cut into parts of different sizes is not. From that one idea come halves, quarters and thirds, first of shapes (a pancake, a sandwich, a ribbon) and then of groups of objects (marbles, buttons, apples).",
+    "Fractions are one of the big ideas of school mathematics, and many later difficulties go back to a shaky start. A child who knows that a half means one of two equal parts, that two quarters make a half, and that a third is smaller than a half even though 3 is bigger than 2, is well prepared for the fractions course that follows. The last two chapters connect fractions to numbers, the number line, the clock, turning and cooking, so that fractions become part of everyday talk.",
+    "Each chapter is short and is best read in small pieces with real things on the table: paper to fold, play dough to cut, counters or buttons to share out. Let the child change the pictures in the figures and say what they see. The quick checks and exercises all have answers, and most can be typed in and checked on the page. Notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
   "prerequisites": [
     "groups-and-sharing"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Tell whether a shape or a group has been cut into equal parts, and explain why unequal parts are not fair.",
+    "Find half of a shape and half of a group of objects, and write one half as ½.",
+    "Find quarters of shapes and groups, write ¼ and ¾, and explain why two quarters make a half.",
+    "Find thirds of shapes and groups and write ⅓ and ⅔.",
+    "Explain that the more equal parts a whole is cut into, the smaller each part is.",
+    "Find a half, a quarter and a third of a small number by sharing, and place ½, ¼ and ¾ on a number line.",
+    "Use halves and quarters in everyday life: half past and quarter past the hour, half, quarter and three-quarter turns, and half a cup or half a metre."
+  ],
   "chapters": [
     {
       "slug": "equal-parts",
       "title": "Equal parts",
-      "summary": "A whole cut into equal parts, which cuts are fair.",
-      "requires": []
+      "summary": "A whole cut into equal parts, and how to tell which cuts are fair.",
+      "requires": [
+        "groups-and-sharing/sharing-equally"
+      ]
     },
     {
       "slug": "halves",
       "title": "Halves",
-      "summary": "Half of a shape, half of a group of objects, ½.",
-      "requires": []
+      "summary": "Half of a shape and half of a group of objects, and the sign ½.",
+      "requires": [
+        "halves-and-quarters/equal-parts",
+        "groups-and-sharing/doubling-and-halving"
+      ]
     },
     {
       "slug": "quarters",
       "title": "Quarters",
-      "summary": "Quarters of shapes and groups, ¼ and ¾, two quarters make a half.",
-      "requires": []
+      "summary": "Quarters of shapes and groups, ¼ and ¾, and why two quarters make a half.",
+      "requires": [
+        "halves-and-quarters/halves"
+      ]
     },
     {
       "slug": "thirds",
       "title": "Thirds",
-      "summary": "⅓ and ⅔ of shapes and groups.",
-      "requires": []
+      "summary": "One third and two thirds of shapes and groups, ⅓ and ⅔.",
+      "requires": [
+        "halves-and-quarters/quarters"
+      ]
     },
     {
       "slug": "fractions-of-amounts",
       "title": "Fractions of numbers",
-      "summary": "Half, quarter and third of a number, fractions on a number line.",
-      "requires": []
+      "summary": "A half, a quarter and a third of a number, and fractions on a number line.",
+      "requires": [
+        "halves-and-quarters/thirds",
+        "counting/number-line"
+      ]
     },
     {
       "slug": "fractions-of-time-and-turns",
       "title": "Fractions in everyday life",
-      "summary": "Half past and quarter past, half and quarter turns, half a cup.",
-      "requires": []
+      "summary": "Half past and quarter past, half and quarter turns, and half a cup.",
+      "requires": [
+        "halves-and-quarters/quarters",
+        "halves-and-quarters/fractions-of-amounts"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian counting in sixties",
+      "detail": "Babylonian scribes in Mesopotamia wrote numbers and fractions in a system based on 60. Splitting things into 60 parts makes halves, thirds and quarters come out exactly, and our 60 minutes in an hour and 60 seconds in a minute come from this way of counting.",
+      "people": []
+    },
+    {
+      "year": -1550,
+      "title": "The Rhind papyrus",
+      "detail": "The scribe Ahmes copied an Egyptian book of mathematics problems, now called the Rhind papyrus. Several problems share loaves of bread fairly among men, and the answers are written as fractions with one on top, plus a special sign for two thirds.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": 263,
+      "title": "Liu Hui and the Nine Chapters",
+      "detail": "Liu Hui wrote a famous commentary on the Chinese book The Nine Chapters on the Mathematical Art, whose first chapter explains how to work with fractions, including how to make a fraction simpler.",
+      "people": [
+        "Liu Hui"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "The fraction bar in Europe",
+      "detail": "Leonardo of Pisa, known as Fibonacci, used a line between the top and bottom number of a fraction in his book Liber Abaci, as Arab mathematicians did. This is the way we still write ½ and ¾ today.",
+      "people": [
+        "Fibonacci"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Give Me Half!",
+      "authors": "Stuart J. Murphy",
+      "year": 1996,
+      "note": "A brother and sister learn to share a pizza and a drink fairly; a short picture book about halves from the MathStart series."
+    },
+    {
+      "title": "Eating Fractions",
+      "authors": "Bruce McMillan",
+      "year": 1991,
+      "note": "Photographs of children cutting food into halves, thirds and quarters, with simple recipes to make together."
+    },
+    {
+      "title": "Fraction Action",
+      "authors": "Loreen Leedy",
+      "year": 1994,
+      "note": "A teacher and her animal pupils find fractions in sharing, shopping and games; good for reading aloud after the halves and quarters chapters."
+    },
+    {
+      "title": "Full House: An Invitation to Fractions",
+      "authors": "Dayle Ann Dodds",
+      "year": 2007,
+      "note": "A rhyming story in which the guests at an inn share a cake into equal slices; a gentle step beyond halves and quarters."
+    }
+  ],
   "next": [
     "fractions"
   ]
