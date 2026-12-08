@@ -169,9 +169,8 @@ A set of tests achieves **statement coverage** if every statement of the code is
 :::
 
 ::: widget tracer
-code: for percent in [85, 65, 30]: |     if percent >= 80: |         band = "secure" |     elif percent >= 50: |         band = "developing" |     else: |         band = "needs practice" |     print(percent, band)
-vars: percent; band
-caption: Three tests that give `band`'s decisions full branch coverage. Step through and watch which lines light up: 85 takes the first branch, 65 makes the first condition false and the second true, and 30 makes both false. Remove any one of the three values in your head and find the line that would never run. The tests 85 and 65 alone reach every *decision*, but never the `else` — the kind of gap a coverage tool reports.
+code: def band(percent): |     if percent >= 80: |         return "secure" |     elif percent >= 50: |         return "developing" |     else: |         return "needs practice" | | for percent in [85, 65, 30]: |     print(percent, band(percent))
+caption: The function `band` of [[#ex-unittest]], after the fix (`>=` on line 4), called with three tests that give its decisions full branch coverage. Step through and watch which lines light up: 85 takes the first branch, 65 makes the first condition false and the second true, and 30 makes both false. Remove any one of the three values in your head and find the line that would never run. The tests 85 and 65 alone reach every *decision*, but never the `else` — the kind of gap a coverage tool reports.
 :::
 
 The two viewpoints catch different bugs. Black-box tests find **missing** behaviour — the validation that was never written cannot be found by examining code that does not exist. White-box tests find **untested** code — a branch that handles a rare case, which nobody thought to write a test for because the specification did not mention it. Tools such as the `coverage` package measure which lines a test suite runs; 100% coverage does not prove a program correct, but an untested line is one about which you know nothing.

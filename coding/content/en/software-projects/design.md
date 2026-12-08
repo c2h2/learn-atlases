@@ -184,12 +184,12 @@ The algorithm returns $0$: **Fe** is asked next. K has the highest priority ($3$
 :::
 :::
 
-The same algorithm, written in Python with parallel lists so that you can step through it, follows. Step it and compare each row of its trace table with the dry run.
+The same algorithm, written as a Python function with each question stored as a dictionary, follows. Step it and compare each row of its trace table with the dry run.
 
 ::: widget tracer
-code: names = ["Fe", "Na", "K", "Cu"] | wrong = [2, 0, 3, 1] | right = [1, 2, 0, 1] | last = 2 | best = -1 | best_p = 0 | for i in range(len(names)): |     if i != last: |         p = wrong[i] - right[i] |         if best == -1 or p > best_p: |             best = i |             best_p = p | print(names[best])
-vars: i; p; best; best_p
-caption: The choose-next algorithm on the four questions of the dry run. Step through and check that `best` changes only once, at `i = 0`, and that the line computing `p` is skipped when `i` is 2. Then edit nothing but imagine `last = 0`: which question would be chosen? (K, with priority 3.)
+code: def choose_next(questions, last): |     best = -1 |     best_priority = 0 |     for i in range(len(questions)): |         if i != last: |             p = questions[i]["wrong"] - questions[i]["right"] |             if best == -1 or p > best_priority: |                 best = i |                 best_priority = p |     return best | | questions = [] | questions.append({"name": "Fe", "wrong": 2, "right": 1}) | questions.append({"name": "Na", "wrong": 0, "right": 2}) | questions.append({"name": "K", "wrong": 3, "right": 0}) | questions.append({"name": "Cu", "wrong": 1, "right": 1}) | print(questions[choose_next(questions, 2)]["name"])
+vars: i; p; best; best_priority
+caption: The choose-next algorithm on the four questions of the dry run: `questions[i]["wrong"]` is the pseudocode's `questions[i].wrong`. Step through and check that `best` changes only once, at `i = 0`, and that the line computing `p` is skipped when `i` is 2. The function returns the position 0, and the last line looks up its name. Then edit nothing but imagine the call `choose_next(questions, 0)`: which question would be chosen? (K, with priority 3.)
 :::
 
 ::: warning Pseudocode that is really Python
