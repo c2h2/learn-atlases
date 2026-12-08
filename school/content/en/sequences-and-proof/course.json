@@ -5,60 +5,175 @@
   "area": "number",
   "level": 4,
   "order": 340,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Patterns of numbers, their sums and the binomial expansion, and the ways mathematicians prove that a pattern holds for ever.",
+  "summary": "Arithmetic and geometric sequences and series, sigma notation and recurrence relations, Pascal's triangle and the binomial expansion, and the main methods of proof: deduction, exhaustion, counter-example, contradiction and induction.",
+  "overview": [
+    "A sequence is a list of numbers that follows a rule, and a series is what you get when you add its terms. The two simplest kinds — arithmetic sequences, which go up by the same amount each time, and geometric sequences, which are multiplied by the same number each time — describe rows of seats, savings plans, loans, bouncing balls and radioactive decay. This course finds their terms and their sums, including the surprising fact that infinitely many numbers can add up to a finite total.",
+    "The first half builds the tools: formulas for the nth term and the sum of arithmetic and geometric series, sigma notation for writing long sums compactly, sequences defined by recurrence relations, and the binomial expansion of (a + b)ⁿ with Pascal's triangle and combinations. The second half asks how we can be sure that a pattern is true. Checking examples is never enough, so the course teaches the methods of proof used in A-level and university mathematics: proof by deduction, by exhaustion and by counter-example, proof by contradiction (with the classic proofs that √2 is irrational and that there are infinitely many primes), and proof by induction.",
+    "Every rule is proved, every example is worked in full, and the exercises end with proofs for you to write. Work with a pencil: write out the first few terms of every sequence, check every formula on a small case, and when you write a proof, say in words why each step follows from the one before. The interactive figures let you change the first term, the difference or the ratio and watch the terms and the sums respond."
+  ],
   "prerequisites": [
     "integers-and-powers",
     "quadratics"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Find the nth term and the sum of the first n terms of an arithmetic sequence, and solve problems about rows, savings and repeated increases.",
+    "Find the nth term, the sum of n terms and, when |r| < 1, the sum to infinity of a geometric sequence, and use logarithms to find how many terms are needed.",
+    "Read and write sums in sigma notation, use the standard sums of r, r² and r³, and work with sequences defined by recurrence relations, describing them as increasing, decreasing or periodic.",
+    "Build Pascal's triangle, calculate combinations ⁿCᵣ and expand (a + b)ⁿ, finding individual coefficients and using the expansion for approximations.",
+    "Prove statements by deduction and by exhaustion, and disprove them with a counter-example.",
+    "Write proofs by contradiction, including the proofs that √2 is irrational and that there are infinitely many primes.",
+    "Prove results about sums, divisibility, inequalities and recurrences by mathematical induction."
+  ],
   "chapters": [
     {
       "slug": "arithmetic-sequences",
       "title": "Arithmetic sequences and series",
-      "summary": "Nth term, sum of n terms.",
-      "requires": []
+      "summary": "Sequences that change by a common difference: the nth term, the number of terms and the sum of the first n terms, with Gauss's pairing trick.",
+      "requires": [
+        "sequences-and-graphs/sequences",
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "geometric-sequences",
       "title": "Geometric sequences and series",
-      "summary": "Nth term, sum, sum to infinity.",
-      "requires": []
+      "summary": "Sequences with a common ratio: the nth term, the sum of n terms, and the sum to infinity when the ratio lies between −1 and 1.",
+      "requires": [
+        "sequences-and-proof/arithmetic-sequences",
+        "ratio-and-proportion/compound-interest",
+        "exponentials-and-logarithms/logarithms"
+      ]
     },
     {
       "slug": "sigma-notation",
       "title": "Sigma notation and recurrences",
-      "summary": "∑, sequences defined by recurrence, increasing, decreasing and periodic sequences.",
-      "requires": []
+      "summary": "Writing sums with ∑, the standard sums of r and r², sequences defined by recurrence relations, and increasing, decreasing and periodic sequences.",
+      "requires": [
+        "sequences-and-proof/arithmetic-sequences",
+        "sequences-and-proof/geometric-sequences"
+      ]
     },
     {
       "slug": "binomial-expansion",
       "title": "The binomial expansion",
-      "summary": "Pascal's triangle, combinations, (a + b)ⁿ.",
-      "requires": []
+      "summary": "Pascal's triangle, factorials and combinations ⁿCᵣ, the expansion of (a + b)ⁿ, single coefficients and approximations.",
+      "requires": [
+        "expressions-and-equations/expanding-brackets",
+        "integers-and-powers/index-laws",
+        "sequences-and-proof/sigma-notation"
+      ]
     },
     {
       "slug": "proof",
       "title": "Proof",
-      "summary": "Deduction, proof by exhaustion, counter-examples.",
-      "requires": []
+      "summary": "What a proof is: proof by deduction, proof by exhaustion, and disproof by counter-example, with odd and even numbers, divisibility and inequalities.",
+      "requires": [
+        "expressions-and-equations/expanding-brackets",
+        "factors-and-primes/prime-numbers"
+      ]
     },
     {
       "slug": "proof-by-contradiction",
       "title": "Proof by contradiction",
-      "summary": "√2 is irrational, infinitely many primes.",
-      "requires": []
+      "summary": "Assuming the opposite and reaching an impossibility: √2 is irrational, there are infinitely many primes, and other classic proofs.",
+      "requires": [
+        "sequences-and-proof/proof",
+        "quadratics/surds"
+      ]
     },
     {
       "slug": "proof-by-induction",
       "title": "Proof by induction",
-      "summary": "The domino idea, sums and divisibility.",
-      "requires": []
+      "summary": "The domino idea: proving statements for every positive integer, with sums, divisibility, inequalities and recurrence relations.",
+      "requires": [
+        "sequences-and-proof/proof",
+        "sequences-and-proof/sigma-notation"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "A geometric series in the Rhind papyrus",
+      "detail": "The Egyptian Rhind mathematical papyrus, copied by the scribe Ahmes, contains a problem of 7 houses, each with 7 cats, each cat catching 7 mice, and so on, adding up the powers of 7.",
+      "people": ["Ahmes"]
+    },
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid's Elements builds geometry and number theory by deduction from stated assumptions. Book IX proves that there are more primes than any given finite list and gives a rule for summing a geometric progression.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": -250,
+      "title": "Archimedes sums an infinite series",
+      "detail": "In The Quadrature of the Parabola Archimedes finds the area of a parabolic segment using the sum 1 + 1/4 + 1/16 + … = 4/3.",
+      "people": ["Archimedes"]
+    },
+    {
+      "year": 1202,
+      "title": "Fibonacci's rabbits",
+      "detail": "Leonardo of Pisa's Liber Abaci poses the rabbit problem whose answer is the sequence 1, 1, 2, 3, 5, 8, …, defined by a recurrence relation.",
+      "people": ["Leonardo of Pisa (Fibonacci)"]
+    },
+    {
+      "year": 1303,
+      "title": "The triangle in Zhu Shijie's Jade Mirror",
+      "detail": "Zhu Shijie's Jade Mirror of the Four Unknowns prints the triangle of binomial coefficients, which Chinese mathematicians had used since Jia Xian in the eleventh century.",
+      "people": ["Zhu Shijie", "Jia Xian"]
+    },
+    {
+      "year": 1654,
+      "title": "Pascal's Treatise on the Arithmetical Triangle",
+      "detail": "Blaise Pascal writes his treatise on the arithmetical triangle (published in 1665), proving its properties with an argument that is an early form of mathematical induction.",
+      "people": ["Blaise Pascal"]
+    },
+    {
+      "year": 1838,
+      "title": "Induction gets its name",
+      "detail": "Augustus De Morgan describes the method and names it mathematical induction in an article in the Penny Cyclopaedia.",
+      "people": ["Augustus De Morgan"]
+    },
+    {
+      "year": 1889,
+      "title": "Peano's axioms",
+      "detail": "Giuseppe Peano publishes axioms for the natural numbers, with the principle of induction as one of them.",
+      "people": ["Giuseppe Peano"]
+    }
+  ],
+  "references": [
+    {
+      "title": "How to Prove It: A Structured Approach",
+      "authors": "Daniel J. Velleman",
+      "year": 2006,
+      "note": "A patient introduction to logic and to writing proofs, including contradiction and induction (second edition)."
+    },
+    {
+      "title": "Concrete Mathematics",
+      "authors": "Ronald L. Graham, Donald E. Knuth, Oren Patashnik",
+      "year": 1989,
+      "note": "Sums, recurrences and binomial coefficients in depth, for the reader who wants to go much further."
+    },
+    {
+      "title": "A Concise Introduction to Pure Mathematics",
+      "authors": "Martin Liebeck",
+      "year": 2000,
+      "note": "A short bridge from school to university mathematics: proofs, primes, irrational numbers and induction."
+    },
+    {
+      "title": "Proofs from THE BOOK",
+      "authors": "Martin Aigner, Günter M. Ziegler",
+      "year": 1998,
+      "note": "Beautiful proofs of famous theorems, starting with several proofs that there are infinitely many primes."
+    },
+    {
+      "title": "Pascal's Arithmetical Triangle",
+      "authors": "A. W. F. Edwards",
+      "year": 1987,
+      "note": "The history of the triangle of binomial coefficients from ancient India and China to Pascal."
+    }
+  ],
   "next": [
     "integration"
   ]
