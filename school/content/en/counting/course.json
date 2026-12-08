@@ -5,57 +5,165 @@
   "area": "number",
   "level": 1,
   "order": 10,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Counting objects, numbers to 100, tens and ones, and putting numbers in order.",
+  "summary": "The first steps in number: counting objects carefully, zero, tens and ones up to 100, comparing and ordering numbers, the number line, counting in steps, odd and even numbers, and first, second and third.",
+  "overview": [
+    "This is the very first course of the School Maths Atlas, written for a child aged about five to seven reading together with an adult. It starts where every child starts: touching objects one at a time and saying one number for each. From there it builds up the numbers to 100, shows how a number like 47 is made of 4 tens and 7 ones, and uses that to compare, order and place numbers on a number line.",
+    "Counting is the root of all later arithmetic. Adding is counting on, subtracting is counting back, and multiplying grows out of counting in 2s, 5s and 10s. A child who knows that 10 ones make a ten, who can say one more or ten less than any number to 100, and who can spot odd and even numbers has a firm footing for everything in the next courses.",
+    "Each chapter is short and is meant to be read aloud in small pieces, with real objects on the table: buttons, toy cars, coins, pasta shapes. Let the child move the pictures in the figures and say the numbers out loud. The quick checks and exercises all have answers; most can be typed in and checked on the page. Small notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
   "prerequisites": [],
-  "outcomes": [],
+  "outcomes": [
+    "Count up to 20 objects reliably, saying one number for each object, and know that the last number said tells how many.",
+    "Count forwards and backwards from any number to 100, and understand zero as none.",
+    "Read and write numbers to 100 in digits and in words, and split any two-digit number into tens and ones.",
+    "Compare two numbers with the words more, fewer and the same and the signs <, > and =, and put several numbers in order.",
+    "Place numbers on a number line, find a number between two others, and say one more, one less, ten more and ten less than a number.",
+    "Count in steps of 2, 3, 5 and 10, forwards and backwards.",
+    "Recognise odd and even numbers by pairing objects and by looking at the last digit.",
+    "Use first, second, third and other ordinal words for positions, and make sensible estimates of how many."
+  ],
   "chapters": [
     {
       "slug": "counting-to-20",
       "title": "Counting to 20",
-      "summary": "One number for each object, the last number says how many, zero, counting on and back.",
+      "summary": "Counting objects with one number for each, knowing that the last number says how many, zero, and counting on and back.",
       "requires": []
     },
     {
       "slug": "tens-and-ones",
       "title": "Tens and ones",
-      "summary": "Numbers to 100 as tens and ones, reading and writing numbers in digits and words.",
-      "requires": []
+      "summary": "Numbers to 100 as tens and ones, and reading and writing them in digits and in words.",
+      "requires": [
+        "counting/counting-to-20"
+      ]
     },
     {
       "slug": "comparing-numbers",
       "title": "Comparing and ordering",
-      "summary": "More, fewer, the same; greater than and less than with < and >; ordering numbers.",
-      "requires": []
+      "summary": "More, fewer and the same, the signs < and >, and putting numbers in order.",
+      "requires": [
+        "counting/tens-and-ones"
+      ]
     },
     {
       "slug": "number-line",
       "title": "The number line",
-      "summary": "Numbers in order on a line, finding a number between two others, one more and one less, ten more and ten less.",
-      "requires": []
+      "summary": "Numbers in order on a line, a number between two others, one more and one less, ten more and ten less.",
+      "requires": [
+        "counting/tens-and-ones",
+        "counting/comparing-numbers"
+      ]
     },
     {
       "slug": "counting-in-steps",
       "title": "Counting in steps",
-      "summary": "Counting in 2s, 5s and 10s (and 3s), skip counting forwards and backwards.",
-      "requires": []
+      "summary": "Counting in 2s, 5s, 10s and 3s, forwards and backwards.",
+      "requires": [
+        "counting/number-line"
+      ]
     },
     {
       "slug": "odd-and-even",
       "title": "Odd and even",
-      "summary": "Pairs, odd and even numbers, patterns in the last digit.",
-      "requires": []
+      "summary": "Making pairs, odd and even numbers, and the pattern in the last digit.",
+      "requires": [
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "ordinal-numbers",
       "title": "First, second, third",
-      "summary": "Ordinal numbers, position in a line, estimating how many.",
-      "requires": []
+      "summary": "Ordinal numbers for positions in a line, and estimating how many.",
+      "requires": [
+        "counting/counting-to-20"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -20000,
+      "title": "The Ishango bone",
+      "detail": "A bone found at Ishango, in what is now the Democratic Republic of the Congo, carries groups of carved notches. It is roughly 20,000 years old and is one of the oldest known objects that may have been used for counting.",
+      "people": []
+    },
+    {
+      "year": -3000,
+      "title": "Egyptian number signs",
+      "detail": "Ancient Egyptians wrote numbers with separate pictures for 1, 10, 100 and 1000: a stroke for one, a sign like an upside-down U for ten and a coiled rope for a hundred. Each sign was repeated as many times as needed.",
+      "people": []
+    },
+    {
+      "year": -300,
+      "title": "Chinese counting rods",
+      "detail": "In ancient China numbers were laid out with small bamboo rods in columns for ones, tens, hundreds and so on, an early form of place value. An empty column meant zero.",
+      "people": []
+    },
+    {
+      "year": 628,
+      "title": "Zero as a number",
+      "detail": "The Indian mathematician Brahmagupta wrote down rules for calculating with zero as a number in its own right, such as adding zero to a number leaving it unchanged.",
+      "people": [
+        "Brahmagupta"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Liber Abaci",
+      "detail": "Leonardo of Pisa, known as Fibonacci, published Liber Abaci, which showed European readers how to write and calculate with the ten digits 0 to 9 that came from India through the Arab world.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1557,
+      "title": "The equals sign",
+      "detail": "The Welsh mathematician Robert Recorde introduced the sign = in his book The Whetstone of Witte, choosing two parallel lines because no two things could be more equal.",
+      "people": [
+        "Robert Recorde"
+      ]
+    },
+    {
+      "year": 1631,
+      "title": "The signs < and >",
+      "detail": "The signs for less than and greater than appeared in a book by the English mathematician Thomas Harriot, printed ten years after his death.",
+      "people": [
+        "Thomas Harriot"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Anno's Counting Book",
+      "authors": "Mitsumasa Anno",
+      "year": 1977,
+      "note": "A wordless picture book in which a village grows through the months, with one more of everything on each page; lovely for counting and talking together."
+    },
+    {
+      "title": "One Is a Snail, Ten Is a Crab: A Counting by Feet Book",
+      "authors": "April Pulley Sayre and Jeff Sayre",
+      "year": 2003,
+      "note": "Counts animal feet up to 100, mixing tens and ones in a funny way; good alongside the tens-and-ones and counting-in-steps chapters."
+    },
+    {
+      "title": "Ten Black Dots",
+      "authors": "Donald Crews",
+      "year": 1968,
+      "note": "A classic counting picture book from one to ten, showing the same number of dots as everyday objects."
+    },
+    {
+      "title": "How Big Is a Million?",
+      "authors": "Anna Milbourne",
+      "year": 2007,
+      "note": "A little penguin wants to know how big a million is; a gentle story about large numbers and estimating."
+    },
+    {
+      "title": "Mouse Count",
+      "authors": "Ellen Stoll Walsh",
+      "year": 1991,
+      "note": "A snake counts mice into a jar and the mice count themselves back out: counting up to ten and back down again."
+    }
+  ],
   "next": [
     "adding-subtracting",
     "place-value"
