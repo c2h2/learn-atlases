@@ -5,47 +5,161 @@
   "area": "data",
   "level": 2,
   "order": 190,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Reading and drawing bar charts, tables, line graphs and pie charts, finding the mean, and asking whether a chart tells the truth.",
+  "summary": "Scales and two-way tables, bar charts, line graphs for data that changes over time, pie charts as fractions of a circle, the mean as fair sharing, and reading data carefully, including spotting misleading charts.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. It follows on from the tally charts, pictograms and block diagrams of the first data course and moves on to the charts that fill newspapers, weather forecasts and science lessons. Children learn to read a scale that counts in 2s, 5s, 10s or 25s, to read and complete two-way tables, to draw and read line graphs of things that change over time, to read and draw pie charts, and to find the mean of a set of numbers. The last chapter puts everything together: answering real questions from data and spotting charts that give the wrong impression.",
+    "Data is everywhere, and children meet charts long before they draw them. Reading a chart well is a skill for life: it means looking at the title, the labels and the scale before looking at the shape. The course also uses a lot of arithmetic in a real setting: reading scales uses division, pie charts use fractions and angles, and the mean uses adding and dividing. Every rule comes with a reason children can see, such as levelling towers of cubes for the mean, or a pie cut into equal slices for pie charts.",
+    "The chapters are best taken in order. The first chapter, on scales and tables, is needed for everything after it; pie charts use fractions of amounts and angles in degrees, and the mean uses short division. Use the figures: change the data in a chart with the steppers and watch the bars, the slices and the mean line move; switch between a bar chart and a pie chart of the same data. At home, collect real data together (the temperature each hour, the time spent reading each day, the family's favourite fruit) and draw it. Notes for parents and teachers suggest what to practise and which mistakes to expect."
+  ],
   "prerequisites": [
     "sorting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Read a scale that goes up in steps of 2, 5, 10, 25 or 100, including values between the marked numbers.",
+    "Read, draw and compare bar charts, choosing a sensible scale.",
+    "Read and complete two-way tables using row and column totals.",
+    "Draw and read line graphs of data that changes over time, and estimate values between the plotted points.",
+    "Read a pie chart as fractions of a whole, and draw one by working out the angle for each sector.",
+    "Calculate the mean of a set of numbers, explain it as sharing out equally, and use the mean to find a total or a missing value.",
+    "Answer questions from tables and charts, choose a suitable chart for a set of data, and explain why a chart is misleading."
+  ],
   "chapters": [
     {
       "slug": "bar-charts-and-tables",
       "title": "Bar charts and tables",
-      "summary": "Reading scales, two-way tables.",
-      "requires": []
+      "summary": "Reading scales that count in 2s, 5s, 10s and more, reading and drawing bar charts, and reading and completing two-way tables.",
+      "requires": [
+        "sorting/block-diagrams",
+        "sorting/asking-questions"
+      ]
     },
     {
       "slug": "line-graphs",
       "title": "Line graphs",
-      "summary": "Data that changes over time, reading between points.",
-      "requires": []
+      "summary": "Line graphs for data that changes over time: plotting and joining points, reading rises and falls, estimating between points, and comparing two lines.",
+      "requires": [
+        "charts-and-averages/bar-charts-and-tables"
+      ]
     },
     {
       "slug": "pie-charts",
       "title": "Pie charts",
-      "summary": "Sectors as fractions of the whole, reading and drawing.",
-      "requires": []
+      "summary": "Pie charts as fractions of a whole: reading sectors as halves, quarters and percentages, working out angles out of 360°, and drawing a pie chart.",
+      "requires": [
+        "charts-and-averages/bar-charts-and-tables",
+        "fractions/fractions-of-quantities",
+        "angles-and-shapes/angles-and-turns"
+      ]
     },
     {
       "slug": "the-mean",
       "title": "The mean",
-      "summary": "The average as sharing equally, computing and using the mean.",
-      "requires": []
+      "summary": "The mean as sharing out equally: total divided by the number of values, using the mean to find a total or a missing value, and comparing groups.",
+      "requires": [
+        "charts-and-averages/bar-charts-and-tables",
+        "written-methods/short-division"
+      ]
     },
     {
       "slug": "interpreting-data",
       "title": "Interpreting data",
-      "summary": "Misleading charts, answering questions from data.",
-      "requires": []
+      "summary": "Answering questions from tables and charts, choosing the right chart, and spotting misleading charts such as axes that do not start at zero.",
+      "requires": [
+        "charts-and-averages/line-graphs",
+        "charts-and-averages/pie-charts",
+        "charts-and-averages/the-mean"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Tables on clay",
+      "detail": "Scribes in ancient Babylonia, in what is now Iraq, wrote numbers in rows and columns on clay tablets about 3800 years ago: multiplication tables, tables for dividing, and the famous tablet called Plimpton 322.",
+      "people": []
+    },
+    {
+      "year": -400,
+      "title": "The arithmetic mean",
+      "detail": "Greek mathematicians wrote about three kinds of mean, the arithmetic, geometric and harmonic means. Archytas of Tarentum described them in connection with music. The arithmetic mean is the one we call the mean today.",
+      "people": [
+        "Archytas"
+      ]
+    },
+    {
+      "year": 1786,
+      "title": "Line graphs and bar charts",
+      "detail": "William Playfair, a Scottish engineer, published The Commercial and Political Atlas, with line graphs showing how England's trade changed over many years and a bar chart of Scotland's trade with other countries.",
+      "people": [
+        "William Playfair"
+      ]
+    },
+    {
+      "year": 1801,
+      "title": "The first pie charts",
+      "detail": "In his Statistical Breviary, William Playfair drew circles divided into sectors to show the parts of a whole, among the first pie charts ever printed.",
+      "people": [
+        "William Playfair"
+      ]
+    },
+    {
+      "year": 1835,
+      "title": "The average man",
+      "detail": "The Belgian scientist Adolphe Quetelet measured large numbers of people and used means to describe an 'average man', bringing averages into the study of people and society.",
+      "people": [
+        "Adolphe Quetelet"
+      ]
+    },
+    {
+      "year": 1858,
+      "title": "Florence Nightingale's diagrams",
+      "detail": "After the Crimean War, Florence Nightingale drew circular diagrams showing that far more soldiers had died of disease than of wounds. Her charts helped persuade the government to improve hygiene in army hospitals.",
+      "people": [
+        "Florence Nightingale"
+      ]
+    },
+    {
+      "year": 1954,
+      "title": "How to Lie with Statistics",
+      "detail": "Darrell Huff's short book showed, with cartoons, how charts and averages can be used to mislead: axes that do not start at zero, pictures that grow in two directions, and averages chosen to suit the writer.",
+      "people": [
+        "Darrell Huff"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "How to Lie with Statistics",
+      "authors": "Darrell Huff",
+      "year": 1954,
+      "note": "A short, funny classic about misleading charts and averages; for adults, and for older children with the interpreting data chapter."
+    },
+    {
+      "title": "The Visual Display of Quantitative Information",
+      "authors": "Edward R. Tufte",
+      "year": 1983,
+      "note": "A beautiful book about good and bad charts, with Playfair's and Nightingale's charts among its examples; for adults."
+    },
+    {
+      "title": "The Art of Statistics: Learning from Data",
+      "authors": "David Spiegelhalter",
+      "year": 2019,
+      "note": "A friendly introduction to thinking with data, from averages and charts to bigger questions; for adults and older students."
+    },
+    {
+      "title": "How to Make the World Add Up",
+      "authors": "Tim Harford",
+      "year": 2020,
+      "note": "Ten rules for reading numbers and charts in the news with a clear head; for adults."
+    },
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "Explains the primary school methods, including charts and averages, for parents helping at home."
+    }
+  ],
   "next": [
     "probability-and-statistics"
   ]
