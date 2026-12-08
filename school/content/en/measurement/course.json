@@ -5,60 +5,173 @@
   "area": "geometry",
   "level": 2,
   "order": 180,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Measuring the world with numbers: metric units and converting, perimeter, area, volume, time and timetables, money, and problems that mix them.",
+  "summary": "Metric units of length, mass and capacity and how to convert between them, the perimeter and area of rectangles and other shapes, the volume of cuboids, the 24-hour clock and timetables, calculating with money, and multi-step problems that mix different units.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. In the early years children compare lengths, weigh things on a balance, fill jugs, read o'clock times and count coins. Here those skills grow into real measuring and calculating. The course starts with the metric units (millimetres, centimetres, metres and kilometres; grams and kilograms; millilitres and litres) and shows that converting between them is multiplying or dividing by 10, 100 or 1000. Then it measures shapes: the perimeter is the distance around a shape, the area is the space it covers in squares, and the volume is the space a solid takes up in cubes. After that come time, with the 12-hour and 24-hour clocks, durations and timetables, and money, with totals, change and best buys. The last chapter puts everything together in problems with several steps.",
+    "Measuring is the part of primary mathematics that children use most outside school: in cooking, shopping, travelling, building and sport. It also gives meaning to the calculation they have learned. Multiplying by 1000 is easier to remember when it turns kilometres into metres, and a rectangle of squares shows at once why the area of a rectangle is length times width. Every rule in this course comes with a reason a child can see: rows of squares for area, layers of cubes for volume, counting on along a time line for durations, counting up coins for change.",
+    "The chapters go in order, but the time and money chapters can be read at any point after the first one. Use the figures: build rectangles and boxes from rows of dots, drag the corners of a shape and watch its side lengths, turn the hands of a clock and read the 24-hour time, hop along a number line to count on. At home, a ruler, a tape measure, kitchen scales, a measuring jug, a clock with hands and a few real coins are the best equipment there is. Notes for parents and teachers suggest how to practise and point out the mistakes children make most often."
+  ],
   "prerequisites": [
     "measuring",
     "written-methods"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Name and use the metric units of length, mass and capacity, convert between them by multiplying or dividing by 10, 100 or 1000, and know roughly how a few imperial units compare.",
+    "Read scales on rulers, jugs and weighing scales, including scales where each mark is worth 2, 5, 10, 50 or 100.",
+    "Find the perimeter of rectangles, regular polygons and shapes made of rectangles, including shapes with missing side lengths.",
+    "Find areas by counting squares and with the formulas for rectangles, triangles and parallelograms, and explain why the formulas work.",
+    "Find the volume of a cuboid by counting cubes in layers and with length × width × height, in cm³ and m³, and connect cm³ with millilitres.",
+    "Read and write times on 12-hour and 24-hour clocks, convert between units of time, find durations and read timetables.",
+    "Add, subtract, multiply and divide amounts of money, give change, and compare prices to find the best buy.",
+    "Solve problems with several steps that mix units, by changing to one unit first and checking that the answer is sensible."
+  ],
   "chapters": [
     {
       "slug": "units-and-converting",
       "title": "Units and converting",
-      "summary": "Metric units of length, mass and capacity, converting, a few imperial units.",
-      "requires": []
+      "summary": "The metric units of length, mass and capacity, converting between them by multiplying or dividing by 10, 100 and 1000, reading scales, and a few imperial units.",
+      "requires": [
+        "measuring/length-and-height",
+        "measuring/mass",
+        "measuring/capacity",
+        "place-value/multiplying-by-10-100-1000"
+      ]
     },
     {
       "slug": "perimeter",
       "title": "Perimeter",
-      "summary": "The distance around a shape, rectilinear shapes.",
-      "requires": []
+      "summary": "The distance all the way around a shape: rectangles, regular polygons, and shapes made of rectangles with missing sides.",
+      "requires": [
+        "measurement/units-and-converting",
+        "angles-and-shapes/polygons"
+      ]
     },
     {
       "slug": "area",
       "title": "Area",
-      "summary": "Counting squares, rectangles, triangles and parallelograms.",
-      "requires": []
+      "summary": "The space a shape covers: counting squares, square units, and the area of rectangles, triangles, parallelograms and shapes made of rectangles.",
+      "requires": [
+        "measurement/perimeter",
+        "groups-and-sharing/arrays",
+        "written-methods/times-tables-to-12"
+      ]
     },
     {
       "slug": "volume",
       "title": "Volume",
-      "summary": "Counting cubes, cuboids, cm³ and m³.",
-      "requires": []
+      "summary": "The space a solid takes up: counting cubes, the volume of a cuboid, cubic centimetres and cubic metres, and volume and capacity.",
+      "requires": [
+        "measurement/area",
+        "angles-and-shapes/3d-shapes-and-nets"
+      ]
     },
     {
       "slug": "time-and-timetables",
       "title": "Time and timetables",
-      "summary": "12- and 24-hour clocks, durations, timetables.",
-      "requires": []
+      "summary": "The 12-hour and 24-hour clocks, converting between units of time, working out durations, and reading timetables.",
+      "requires": [
+        "measuring/telling-the-time",
+        "measuring/days-months-years"
+      ]
     },
     {
       "slug": "money-problems",
       "title": "Money problems",
-      "summary": "Calculating with money, best buys, change.",
-      "requires": []
+      "summary": "Adding, subtracting, multiplying and dividing amounts of money, giving change by counting on, and comparing prices to find the best buy.",
+      "requires": [
+        "measuring/money",
+        "decimals-and-percentages/calculating-with-decimals"
+      ]
     },
     {
       "slug": "measurement-problems",
       "title": "Measurement problems",
-      "summary": "Multi-step problems mixing units.",
-      "requires": []
+      "summary": "Problems with several steps that mix units of length, mass, capacity, time and money: planning, changing to one unit, rates, and checking answers.",
+      "requires": [
+        "measurement/units-and-converting",
+        "measurement/area",
+        "measurement/time-and-timetables",
+        "measurement/money-problems"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -2600,
+      "title": "Cubits for the pyramids",
+      "detail": "Egyptian builders measured the great pyramids at Giza in royal cubits, a length a little over half a metre. Each side of the Great Pyramid's base is about 230 metres long, yet the four sides differ in length by less than a quarter of a metre.",
+      "people": []
+    },
+    {
+      "year": -1800,
+      "title": "Sixty minutes in an hour",
+      "detail": "Mathematicians in ancient Babylon counted in sixties. We still divide an hour into 60 minutes and a minute into 60 seconds because of their way of counting.",
+      "people": []
+    },
+    {
+      "year": 1795,
+      "title": "The metric system",
+      "detail": "France made the metre, the gram and the litre its units of measure, with prefixes such as kilo- for a thousand and centi- for a hundredth. In 1799 a platinum metre bar and a platinum kilogram were made and kept in Paris.",
+      "people": []
+    },
+    {
+      "year": 1875,
+      "title": "The Metre Convention",
+      "detail": "Seventeen countries signed a treaty in Paris to share the same metre and kilogram, and set up an international office near Paris to look after them.",
+      "people": []
+    },
+    {
+      "year": 1884,
+      "title": "Greenwich and world time",
+      "detail": "At a conference in Washington, countries agreed that the line of longitude through Greenwich in London would be the starting line for longitude and for counting time zones around the world.",
+      "people": []
+    },
+    {
+      "year": 1960,
+      "title": "The International System of Units",
+      "detail": "The metric units were given the name International System of Units, SI for short. Almost every country now uses it in science, trade and daily life.",
+      "people": []
+    },
+    {
+      "year": 1971,
+      "title": "Decimal money in Britain",
+      "detail": "On 15 February 1971 Britain changed to decimal money, with 100 pence in a pound. Before that a pound was 20 shillings and a shilling was 12 pence.",
+      "people": []
+    },
+    {
+      "year": 2019,
+      "title": "A new kilogram",
+      "detail": "The kilogram stopped being the mass of a metal cylinder kept in France. It is now defined by a fixed number from physics, the Planck constant, so it can be measured anywhere in the world.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "A friendly guide for parents to the methods children learn in primary school, including measures, time and money."
+    },
+    {
+      "title": "How Big Is a Foot?",
+      "authors": "Rolf Myller",
+      "year": 1962,
+      "note": "A picture book about a bed made with the wrong-sized feet: a funny way into why everyone needs the same units."
+    },
+    {
+      "title": "Millions to Measure",
+      "authors": "David M. Schwartz",
+      "year": 2003,
+      "note": "A picture book, illustrated by Steven Kellogg, that tells how people came to measure length, mass and capacity and explains the metric prefixes."
+    },
+    {
+      "title": "The Measure of All Things",
+      "authors": "Ken Alder",
+      "year": 2002,
+      "note": "For adults: the true story of the two French astronomers who measured the Earth in the 1790s to fix the length of the metre."
+    }
+  ],
   "next": [
     "area-and-volume"
   ]
