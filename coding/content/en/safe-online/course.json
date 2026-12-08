@@ -1,0 +1,141 @@
+{
+  "slug": "safe-online",
+  "title": "Safe and Kind Online",
+  "full_title": "Being Safe and Kind Online",
+  "area": "society",
+  "level": 1,
+  "order": 60,
+  "tagline": "What online means, private information, trusted adults, being kind, true and untrue, and balancing screen time",
+  "summary": "Children learn what being online means, which information to keep private, and to tell a trusted adult whenever something online worries them. They practise being kind in messages, learn that not everything online is true, and think about balancing screen time with the other things they enjoy.",
+  "overview": [
+    "Many children are online (watching videos, playing games, video-calling family) before they start school. This course gives them simple, positive habits for that world and, above all, one rule that covers everything they cannot yet judge for themselves: if something online makes you feel worried, upset or unsure, stop and tell a trusted adult.",
+    "The chapters build up together: what 'online' means, and that real people are on the other side of the screen; which information is private (your full name, address, school, passwords and photos of yourself) and why; who your trusted adults are and when to ask them; being kind in messages, and what to do if someone is unkind; why not everything online is true, including pictures that have been changed and adverts dressed up as games; and balancing screen time with sleep, play and people.",
+    "Every rule comes with its reason, so that children can use it in situations the lesson never mentions. The lessons never try to frighten, use only made-up characters and websites, and keep their examples gentle: a pop-up asking for your name, a game that wants you to buy something, an unkind comment. The course has no prerequisites and leads on to Digital Citizenship at stage 2. A grown-up can help most by being the trusted adult the lessons describe: talking about what the child does online, staying calm when they come with a worry, and sharing their own good habits."
+  ],
+  "prerequisites": [],
+  "outcomes": [
+    "Explain in simple words what being online means, and name things people do online.",
+    "Say which information is private, such as their full name, address, school and passwords, and why they keep it private.",
+    "Name their trusted adults and say when to tell one: when something online makes them feel worried, upset or unsure, and before they share, download or buy anything.",
+    "Write kind messages, and say what to do if someone is unkind online.",
+    "Explain that not everything online is true, and check something they are unsure about with a trusted adult.",
+    "Recognise adverts and requests to buy things in apps and games, and ask before tapping them.",
+    "Describe a healthy balance between screen time and other activities, and stop when time is up."
+  ],
+  "chapters": [
+    {
+      "slug": "what-is-online",
+      "title": "What does online mean?",
+      "summary": "Being online means a device is joined to the internet, so we can watch, play, talk and find things out, and real people are on the other side of the screen.",
+      "requires": []
+    },
+    {
+      "slug": "private-information",
+      "title": "Keeping information private",
+      "summary": "Some information belongs only to you and your family: your full name, address, school, passwords and photos. We sort what is fine to share from what stays private, and say why.",
+      "requires": [
+        "safe-online/what-is-online"
+      ]
+    },
+    {
+      "slug": "telling-a-trusted-adult",
+      "title": "Telling a trusted adult",
+      "summary": "We name our trusted adults and practise the most important rule: if something online makes you feel worried, upset or unsure, stop and tell one.",
+      "requires": [
+        "safe-online/what-is-online"
+      ]
+    },
+    {
+      "slug": "being-kind",
+      "title": "Being kind online",
+      "summary": "Words on a screen can make people happy or sad. We write kind messages and practise what to do if someone is unkind to us or to a friend.",
+      "requires": [
+        "safe-online/telling-a-trusted-adult"
+      ]
+    },
+    {
+      "slug": "not-everything-is-true",
+      "title": "Not everything online is true",
+      "summary": "Anyone can put things online, and pictures can be changed. We spot adverts, ask 'how do we know?' and check with a trusted adult.",
+      "requires": [
+        "safe-online/telling-a-trusted-adult"
+      ]
+    },
+    {
+      "slug": "balancing-screen-time",
+      "title": "Balancing screen time",
+      "summary": "Screens are fun, and so are playing outside, reading, making things and sleeping well. We plan a balanced day and practise stopping when time is up.",
+      "requires": [
+        "safe-online/what-is-online"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1969,
+      "title": "The first message between networked computers",
+      "detail": "On 29 October a student at the University of California, Los Angeles, tried to send the word LOGIN over the ARPANET to a computer at Stanford. The system stopped after 'LO', but the network that grew into the internet had carried its first message.",
+      "people": [
+        "Leonard Kleinrock",
+        "Charley Kline"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "The first email",
+      "detail": "Ray Tomlinson sent the first email between two computers on a network, and chose the @ sign to separate a person's name from the name of their computer.",
+      "people": [
+        "Ray Tomlinson"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "The web opens to everyone",
+      "detail": "Tim Berners-Lee's World Wide Web was opened to everyone on the internet, making it easy to share pages of words, pictures and links, and making it possible for anyone to put things online.",
+      "people": [
+        "Tim Berners-Lee"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "A law to protect children's information",
+      "detail": "The United States passed the Children's Online Privacy Protection Act, which requires websites and apps to get a parent's permission before collecting personal information from children under 13. It is one reason why many apps ask for a grown-up when a child signs up.",
+      "people": []
+    },
+    {
+      "year": 2004,
+      "title": "The first Safer Internet Day",
+      "detail": "Safer Internet Day began in Europe. It is now held every February in many countries, and schools spend the day on staying safe and kind online.",
+      "people": []
+    },
+    {
+      "year": 2021,
+      "title": "Children's rights online",
+      "detail": "The United Nations Committee on the Rights of the Child adopted General Comment No. 25, explaining that children's rights (to safety, privacy, information and play) apply online just as they do offline.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Chicken Clicking",
+      "authors": "Jeanne Willis and Tony Ross",
+      "year": 2014,
+      "note": "A picture book about a chick who goes online at night, buys things and agrees to meet a new 'friend'. Many schools use it to start talking about asking first; read it yourself before sharing, as its ending is meant to prompt a conversation."
+    },
+    {
+      "title": "#Goldilocks",
+      "authors": "Jeanne Willis and Tony Ross",
+      "year": 2016,
+      "note": "Goldilocks posts ever sillier photos to get more likes; a rhyming picture book for talking about what we share, who sees it and why."
+    },
+    {
+      "title": "Education for a Connected World",
+      "authors": "UK Council for Internet Safety",
+      "year": 2020,
+      "note": "A free framework for teachers that sets out what children should learn about life online at each age, from the early years upwards; useful for planning and for parents wanting to know what fits at 5–7."
+    }
+  ],
+  "next": [
+    "digital-citizenship"
+  ]
+}

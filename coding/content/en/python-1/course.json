@@ -1,0 +1,200 @@
+{
+  "slug": "python-1",
+  "title": "Python: First Programs",
+  "full_title": "Python: First Programs",
+  "area": "programming",
+  "level": 3,
+  "order": 210,
+  "tagline": "Printing, variables, numbers, strings, input, if, while and for loops, lists and fixing errors",
+  "summary": "Move from Scratch blocks to typed code. You will write Python programs that do arithmetic, work with text, ask the user questions, make decisions, repeat with loops and keep lists of data, and you will learn to read error messages and fix your own bugs.",
+  "overview": [
+    "Python is a text-based programming language: instead of snapping blocks together, you type instructions that the computer reads line by line. It is used by scientists, web developers, games makers and data analysts, and it is the language most schools choose for a first typed language because its programs are short and readable. If you have built scripts in Scratch, you already know the big ideas — sequence, repetition, decisions and variables. This course shows you how to write those same ideas in Python, and what typed code lets you do that blocks make awkward.",
+    "The course is organised in the order you will need things. You start by printing messages and storing values in variables, then learn how Python handles numbers and text, and how to ask the user for input. Next come the three structures every program is built from: decisions with if, and repetition with while and for loops. Lists let you keep many values together, and the last chapter brings everything together by showing you how to find and fix the errors that every programmer makes. Each chapter has short programs with their exact output, trace tables, quick checks and exercises with answers.",
+    "What feels hard at first is that Python is exact. A missing colon, a misspelt name or one space too few stops the program, and the computer will never guess what you meant. That is normal, and it happens to experienced programmers every day. The way to learn is to type the examples yourself, change them, predict what will happen before you run them, and read each error message as a clue rather than a telling-off. Keep your programs small, run them often, and you will be surprised how quickly you can build useful things."
+  ],
+  "prerequisites": [
+    "scratch-programming"
+  ],
+  "outcomes": [
+    "Write, save and run Python programs that print messages and the results of calculations.",
+    "Store values in variables, update them, and use a trace table to follow how they change.",
+    "Use integers, floats and strings correctly, including integer division, remainders and converting between types.",
+    "Ask the user for input and use it in calculations and messages formatted with f-strings.",
+    "Write programs that make decisions with if, elif and else, using comparisons and and, or and not.",
+    "Repeat instructions with while and for loops, choose the right kind of loop for a task, and avoid off-by-one mistakes with range.",
+    "Store data in lists, loop over them, and find totals, averages and the largest value.",
+    "Recognise syntax, runtime and logic errors, read Python's error messages, and track down bugs by tracing and printing values."
+  ],
+  "chapters": [
+    {
+      "slug": "hello-python",
+      "title": "Hello, Python",
+      "summary": "What Python is, writing and running your first program with print, and the difference between the editor and the shell.",
+      "requires": [
+        "scratch-programming/events-and-scripts"
+      ]
+    },
+    {
+      "slug": "variables-and-values",
+      "title": "Variables and values",
+      "summary": "Storing values in named variables, assignment with =, changing a variable, and tracing what each variable holds.",
+      "requires": [
+        "python-1/hello-python",
+        "scratch-programming/variables"
+      ]
+    },
+    {
+      "slug": "numbers-and-arithmetic",
+      "title": "Numbers and arithmetic",
+      "summary": "Integers and floats, the operators + − * / // % and **, the order of operations, and rounding results.",
+      "requires": [
+        "python-1/variables-and-values"
+      ]
+    },
+    {
+      "slug": "strings",
+      "title": "Strings",
+      "summary": "Text in quotes, joining and repeating strings, len, indexing and slicing, upper and lower case, and converting between strings and numbers.",
+      "requires": [
+        "python-1/variables-and-values"
+      ]
+    },
+    {
+      "slug": "input-and-output",
+      "title": "Input and output",
+      "summary": "Asking the user a question with input, turning the answer into a number, and setting out results neatly with f-strings.",
+      "requires": [
+        "python-1/numbers-and-arithmetic",
+        "python-1/strings",
+        "scratch-programming/sensing-and-input"
+      ]
+    },
+    {
+      "slug": "decisions-with-if",
+      "title": "Decisions with if",
+      "summary": "Comparisons and Boolean values, if, elif and else, combining conditions with and, or and not, and why indentation matters.",
+      "requires": [
+        "python-1/input-and-output",
+        "scratch-programming/if-then-else"
+      ]
+    },
+    {
+      "slug": "while-loops",
+      "title": "While loops",
+      "summary": "Repeating while a condition is true, counters and running totals, checking input until it is valid, and avoiding loops that never stop.",
+      "requires": [
+        "python-1/decisions-with-if",
+        "scratch-programming/loops"
+      ]
+    },
+    {
+      "slug": "for-loops-and-range",
+      "title": "For loops and range",
+      "summary": "Counting loops with range, looping over the letters of a string, the off-by-one trap, and loops inside loops.",
+      "requires": [
+        "python-1/while-loops"
+      ]
+    },
+    {
+      "slug": "lists",
+      "title": "Lists",
+      "summary": "Keeping many values in one list, indexing, adding and removing items, looping over a list, and finding totals and the largest value.",
+      "requires": [
+        "python-1/for-loops-and-range",
+        "scratch-programming/lists-in-scratch"
+      ]
+    },
+    {
+      "slug": "finding-errors",
+      "title": "Finding and fixing errors",
+      "summary": "Syntax, runtime and logic errors, how to read Python's error messages, and finding bugs with trace tables and extra print lines.",
+      "requires": [
+        "python-1/lists",
+        "scratch-programming/debugging-scratch"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1964,
+      "title": "BASIC at Dartmouth",
+      "detail": "John Kemeny and Thomas Kurtz created BASIC at Dartmouth College so that students who were not scientists could write their own programs; the first BASIC programs ran on 1 May 1964. For the next twenty years it was the first typed language most young programmers met.",
+      "people": [
+        "John Kemeny",
+        "Thomas Kurtz"
+      ]
+    },
+    {
+      "year": 1967,
+      "title": "Logo, a language for children",
+      "detail": "Seymour Papert, Wally Feurzeig and Cynthia Solomon designed Logo, a programming language meant for children to explore ideas with, later famous for its drawing turtle. Its ideas lead, through Scratch, to the way programming is taught in schools today.",
+      "people": [
+        "Seymour Papert",
+        "Wally Feurzeig",
+        "Cynthia Solomon"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "Python is released",
+      "detail": "Guido van Rossum began Python as a hobby project at the CWI research institute in Amsterdam over Christmas 1989 and released version 0.9.0 in February 1991. He named it after the comedy series Monty Python's Flying Circus, not the snake.",
+      "people": [
+        "Guido van Rossum"
+      ]
+    },
+    {
+      "year": 2007,
+      "title": "Scratch is launched",
+      "detail": "The Lifelong Kindergarten group at the MIT Media Lab, led by Mitchel Resnick, released Scratch, where programs are built by snapping blocks together. Many young programmers now meet loops, decisions and variables in Scratch before moving to a typed language such as Python.",
+      "people": [
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2008,
+      "title": "Python 3",
+      "detail": "Python 3.0 was released in December 2008. It tidied up the language in ways that broke some older programs — print became a function, so print(\"Hello\") replaced print \"Hello\" — and it is the version taught in this course.",
+      "people": [
+        "Guido van Rossum"
+      ]
+    },
+    {
+      "year": 2014,
+      "title": "Typed programming in England's schools",
+      "detail": "From September 2014 the national curriculum in England replaced ICT with computing and asked pupils aged 11–14 to use at least two programming languages, at least one of them textual. Python became the most common choice.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Python for Kids: A Playful Introduction to Programming",
+      "authors": "Jason R. Briggs",
+      "year": 2022,
+      "note": "Second edition. A friendly first Python book that starts from nothing and ends with simple games; good for reading alongside this course at ages 10–14."
+    },
+    {
+      "title": "Hello World! Computer Programming for Kids and Other Beginners",
+      "authors": "Warren Sande and Carter Sande",
+      "year": 2019,
+      "note": "Third edition, written by a father and his son. Covers the same ground as this course in a chatty style and is good for a parent and child learning together; published in Chinese as 《父与子的编程之旅》."
+    },
+    {
+      "title": "Invent Your Own Computer Games with Python",
+      "authors": "Al Sweigart",
+      "year": 2016,
+      "note": "Fourth edition, free to read online. Each chapter is a complete small text game, so it is a good next step once loops and lists make sense."
+    },
+    {
+      "title": "Python Crash Course",
+      "authors": "Eric Matthes",
+      "year": 2023,
+      "note": "Third edition. A clear adult introduction; confident 13–14-year-olds can use its first part as a second explanation and its projects for practice."
+    }
+  ],
+  "next": [
+    "python-2",
+    "web-pages",
+    "algorithms-1",
+    "working-with-data"
+  ]
+}

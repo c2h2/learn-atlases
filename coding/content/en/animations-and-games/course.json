@@ -1,0 +1,191 @@
+{
+  "slug": "animations-and-games",
+  "title": "Making Games",
+  "full_title": "Making Games and Animations",
+  "area": "creative",
+  "level": 2,
+  "order": 120,
+  "tagline": "Planning, animation frames, the game loop, collisions, scores and lives, levels, randomness and playtesting",
+  "summary": "Design and build your own animations and games in Scratch, from a bouncing ball to a game with levels, lives and a high score. You learn how games really work inside — the game loop, collisions, randomness — and how to plan, test and improve a game with real players.",
+  "overview": [
+    "Almost everyone who learns to program wants to make a game, and that is a very good reason to learn. A game is a real program with real problems in it: things must move smoothly, notice when they touch, keep score, get harder at the right speed and still be fair. Solving those problems uses everything from Programming with Scratch — events, loops, if–then–else, variables, broadcasts and clones — and shows why each of them matters.",
+    "The course follows the way a game is actually made. It starts on paper, with an idea, a goal, rules and a sketch of the screen. Then it builds the moving parts: animation from a sequence of costumes, the game loop that checks the keys, moves everything and checks again many times a second, and collisions between sprites. After that come the things that turn a demo into a game — scores and lives, levels that get harder, and randomness that makes every game a little different. The last chapter is about playtesting: watching other people play, writing down what they do, and improving the game from what you see.",
+    "The hard part of making a game is usually not one difficult block but keeping a growing project organised. A good habit is to build the smallest version that works first, test it, and then add one feature at a time, saving a copy each time something works. Expect your first plan to change once people play the game; that is normal, and it is how professional game designers work too.",
+    "A grown-up can help by being a playtester: play the game, say out loud what you are thinking, and let the young designer decide what to change. Talking about why familiar games feel fair or unfair is a great way to start a design conversation."
+  ],
+  "prerequisites": [
+    "scratch-programming"
+  ],
+  "outcomes": [
+    "Plan a game on paper with a goal, rules, controls and a sketch of each screen before building it.",
+    "Animate a sprite by switching costumes at a steady speed, and explain how a sequence of still pictures looks like movement.",
+    "Build a game loop that reads the controls, moves the sprites and checks what is happening, over and over.",
+    "Detect collisions between sprites, edges and colours and decide what should happen when they touch.",
+    "Keep score, count lives and end the game with variables and broadcasts.",
+    "Make a game harder in steps by changing speeds, numbers of enemies or time limits from one level to the next.",
+    "Use random numbers so that positions, timings and choices change from game to game, while keeping the game fair.",
+    "Playtest a game with other people, record what they do and say, and use what you find to improve it."
+  ],
+  "chapters": [
+    {
+      "slug": "planning-a-game",
+      "title": "Planning a game",
+      "summary": "Turning an idea into a plan: the goal, the rules, the controls, the sprites and a sketch of each screen, kept small enough to finish.",
+      "requires": [
+        "scratch-programming/the-scratch-stage",
+        "scratch-programming/events-and-scripts"
+      ]
+    },
+    {
+      "slug": "animation-frames",
+      "title": "Animation frames",
+      "summary": "How a sequence of still pictures becomes movement: costumes as frames, frame speed, walking and flying sprites, and smooth gliding.",
+      "requires": [
+        "scratch-programming/loops"
+      ]
+    },
+    {
+      "slug": "the-game-loop",
+      "title": "The game loop",
+      "summary": "The forever loop at the heart of every game: read the controls, move everything, check what happened, and repeat many times a second.",
+      "requires": [
+        "scratch-programming/loops",
+        "scratch-programming/sensing-and-input"
+      ]
+    },
+    {
+      "slug": "collisions",
+      "title": "Collisions",
+      "summary": "Noticing when sprites touch each other, the edge or a colour, and making them bounce, collect, block or explode.",
+      "requires": [
+        "animations-and-games/the-game-loop",
+        "scratch-programming/if-then-else"
+      ]
+    },
+    {
+      "slug": "scores-and-lives",
+      "title": "Scores and lives",
+      "summary": "Variables for the score, lives and a timer, a game-over screen, and remembering a high score.",
+      "requires": [
+        "animations-and-games/collisions",
+        "scratch-programming/variables",
+        "scratch-programming/broadcasts"
+      ]
+    },
+    {
+      "slug": "levels-and-difficulty",
+      "title": "Levels and difficulty",
+      "summary": "Changing backdrops and rules from level to level, and making a game harder at a pace that keeps it fun.",
+      "requires": [
+        "animations-and-games/scores-and-lives"
+      ]
+    },
+    {
+      "slug": "randomness-in-games",
+      "title": "Randomness in games",
+      "summary": "Random positions, timings and choices with pick random, clones that appear unpredictably, and keeping a random game fair.",
+      "requires": [
+        "animations-and-games/the-game-loop",
+        "scratch-programming/clones"
+      ]
+    },
+    {
+      "slug": "playtesting",
+      "title": "Playtesting",
+      "summary": "Watching real players, noting where they get stuck or bored, fixing bugs, and improving the game one change at a time.",
+      "requires": [
+        "animations-and-games/planning-a-game",
+        "scratch-programming/debugging-scratch"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1834,
+      "title": "The zoetrope",
+      "detail": "William Horner described a spinning drum with slits, later called the zoetrope. Looking through the slits at a strip of slightly different pictures makes them seem to move — the same trick as switching costumes in Scratch.",
+      "people": [
+        "William Horner"
+      ]
+    },
+    {
+      "year": 1878,
+      "title": "The Horse in Motion",
+      "detail": "Eadweard Muybridge used a row of cameras to photograph a galloping horse frame by frame, showing for the first time how its legs really move and laying the ground for moving pictures.",
+      "people": [
+        "Eadweard Muybridge"
+      ]
+    },
+    {
+      "year": 1958,
+      "title": "Tennis for Two",
+      "detail": "William Higinbotham built a tennis game on an oscilloscope screen for visitors to Brookhaven National Laboratory, one of the first games made to be played on an electronic display.",
+      "people": [
+        "William Higinbotham"
+      ]
+    },
+    {
+      "year": 1962,
+      "title": "Spacewar!",
+      "detail": "Steve Russell and friends at MIT wrote Spacewar!, a two-player battle between spaceships, on a PDP-1 computer. Copies spread to other universities and it became one of the first widely played computer games.",
+      "people": [
+        "Steve Russell"
+      ]
+    },
+    {
+      "year": 1972,
+      "title": "Pong",
+      "detail": "Atari released the arcade game Pong, which Allan Alcorn built from logic chips rather than software. Its simple rules — a ball, two bats, collisions and a score — made it the first big commercial video-game success.",
+      "people": [
+        "Allan Alcorn",
+        "Nolan Bushnell"
+      ]
+    },
+    {
+      "year": 1980,
+      "title": "Pac-Man",
+      "detail": "Namco's Pac-Man, designed by Toru Iwatani, gave each of its four ghosts its own way of chasing the player, so that the enemies felt like characters instead of moving at random.",
+      "people": [
+        "Toru Iwatani"
+      ]
+    },
+    {
+      "year": 1984,
+      "title": "Tetris",
+      "detail": "Alexey Pajitnov created Tetris in Moscow. Its pieces arrive in random order and fall faster as the levels go up, a simple and famous example of difficulty that grows step by step.",
+      "people": [
+        "Alexey Pajitnov"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Scratch Programming Playground: Learn to Program by Making Cool Games",
+      "authors": "Al Sweigart",
+      "year": 2016,
+      "note": "Complete games — a maze, a platformer, a brick breaker and more — built in Scratch step by step. Good for confident readers aged 9 and over."
+    },
+    {
+      "title": "Scratch (scratch.mit.edu)",
+      "authors": "Scratch Foundation and MIT Media Lab",
+      "year": 2019,
+      "note": "The free Scratch 3.0 editor and its game tutorials; looking inside other people's shared games is a good way to learn new tricks, as long as you give them credit when you remix."
+    },
+    {
+      "title": "A Theory of Fun for Game Design",
+      "authors": "Raph Koster",
+      "year": 2004,
+      "note": "A short, illustrated book about why games are fun and what makes them boring. For teachers and parents, and for older children who want to think like designers."
+    },
+    {
+      "title": "The Art of Game Design: A Book of Lenses",
+      "authors": "Jesse Schell",
+      "year": 2008,
+      "note": "A designer's handbook of questions to ask about a game, from rules and balance to playtesting. For teachers and keen teenagers; the playtesting chapters adapt well to the classroom."
+    }
+  ],
+  "next": [
+    "web-pages",
+    "software-projects"
+  ]
+}

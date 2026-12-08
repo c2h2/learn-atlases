@@ -1,0 +1,202 @@
+{
+  "slug": "computer-hardware",
+  "title": "Inside a Computer",
+  "full_title": "Inside a Computer",
+  "area": "systems",
+  "level": 3,
+  "order": 250,
+  "tagline": "The CPU, the fetch–decode–execute cycle, memory, storage, logic gates, operating systems, programming languages and embedded systems",
+  "summary": "Open up a computer and see how it works. You will learn what the processor, memory and storage each do, follow a program through the fetch–decode–execute cycle, build simple circuits from logic gates, and explain how operating systems, translators and embedded systems fit into the picture.",
+  "overview": [
+    "A phone, a laptop, a games console and the controller in a washing machine all work in the same basic way: a processor fetches instructions from memory one after another and carries them out, millions or billions of times a second. In Computers Around Us you learned that computers take input, process it and give output. This course looks inside the box to see how that processing actually happens, and why some computers are faster, hold more or last longer on a battery than others.",
+    "The course follows the path of a program. It starts with the central processing unit and its parts, then follows the fetch–decode–execute cycle step by step through a tiny imaginary computer. Next come main memory, where programs and data are kept while they run, and secondary storage, where files are kept when the power is off. The logic gates chapter shows how the processor is built from simple switches that compute AND, OR and NOT. Then we move up from the hardware to the software that manages it: the operating system, and the compilers and interpreters that turn programs into machine code. The last chapter is about embedded systems, the computers hidden inside everyday things.",
+    "Computer hardware comes with many new words, and it is easy to learn them as a list without seeing how they connect. Try instead to follow one thing all the way through — what happens, in order, when you press a key and a letter appears on the screen — and fit each new part into that story. Specifications change every year, so the course teaches ideas that last and dates any figures that will change. Where the ideas go deeper, the Computer Architecture course in the next stage takes them further."
+  ],
+  "prerequisites": [
+    "computers-around-us",
+    "logic-and-decisions"
+  ],
+  "outcomes": [
+    "Describe the job of the CPU and its main parts, and explain how clock speed, the number of cores and cache size affect performance.",
+    "Explain the stored-program idea and trace the fetch–decode–execute cycle for a short program.",
+    "Explain the difference between RAM and ROM, and between main memory and secondary storage.",
+    "Compare magnetic, solid-state and optical storage by capacity, speed, cost, portability and durability, and choose suitable storage for a task.",
+    "Draw and complete truth tables for AND, OR and NOT gates and for simple circuits that combine them.",
+    "Describe what an operating system does to manage programs, memory, files, devices and users.",
+    "Distinguish high-level and low-level languages, and explain how compilers and interpreters translate programs.",
+    "Recognise embedded systems in everyday devices and explain how they differ from general-purpose computers."
+  ],
+  "chapters": [
+    {
+      "slug": "the-cpu",
+      "title": "The CPU",
+      "summary": "What the processor does, its main parts — control unit, arithmetic logic unit, registers and cache — and what clock speed and cores mean.",
+      "requires": [
+        "computers-around-us/what-is-a-computer",
+        "computers-around-us/input-and-output"
+      ]
+    },
+    {
+      "slug": "fetch-decode-execute",
+      "title": "The fetch–decode–execute cycle",
+      "summary": "How the CPU runs a program one instruction at a time, the stored-program idea, and a step-by-step trace through a tiny computer.",
+      "requires": [
+        "computer-hardware/the-cpu"
+      ]
+    },
+    {
+      "slug": "memory",
+      "title": "Memory",
+      "summary": "RAM and ROM, memory addresses, what is held in memory while programs run, and why more RAM can make a computer feel faster.",
+      "requires": [
+        "computer-hardware/fetch-decode-execute"
+      ]
+    },
+    {
+      "slug": "storage",
+      "title": "Storage",
+      "summary": "Secondary storage on magnetic disks, solid-state drives and optical discs, how they compare, and what cloud storage really is.",
+      "requires": [
+        "computer-hardware/memory",
+        "computers-around-us/saving-and-opening"
+      ]
+    },
+    {
+      "slug": "logic-gates",
+      "title": "Logic gates",
+      "summary": "AND, OR and NOT gates and their truth tables, and combining gates into circuits that make simple decisions.",
+      "requires": [
+        "computer-hardware/the-cpu",
+        "logic-and-decisions/and-or-not",
+        "logic-and-decisions/truth-tables"
+      ]
+    },
+    {
+      "slug": "operating-systems",
+      "title": "Operating systems",
+      "summary": "What an operating system does: running several programs at once, managing memory, files and devices, user accounts, and the user interface.",
+      "requires": [
+        "computer-hardware/memory",
+        "computer-hardware/storage"
+      ]
+    },
+    {
+      "slug": "software-and-languages",
+      "title": "Software and programming languages",
+      "summary": "System and application software, high-level and low-level languages, machine code, and how compilers and interpreters translate programs.",
+      "requires": [
+        "computer-hardware/fetch-decode-execute",
+        "computer-hardware/operating-systems"
+      ]
+    },
+    {
+      "slug": "embedded-systems",
+      "title": "Embedded systems",
+      "summary": "The small computers built into washing machines, cars, toys and traffic lights, and how they differ from general-purpose computers.",
+      "requires": [
+        "computer-hardware/the-cpu",
+        "computers-around-us/hidden-computers"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1837,
+      "title": "The Analytical Engine",
+      "detail": "Charles Babbage described the Analytical Engine, a mechanical computer with a 'mill' for calculating and a 'store' for numbers — the same split as a processor and memory today. It was never finished, but Ada Lovelace wrote about how it could be programmed.",
+      "people": [
+        "Charles Babbage",
+        "Ada Lovelace"
+      ]
+    },
+    {
+      "year": 1938,
+      "title": "Switches can do logic",
+      "detail": "Claude Shannon's master's thesis, published in 1938, showed that circuits of electrical switches can carry out Boolean logic, so that circuits for calculating can be designed with algebra. Every logic gate in a modern processor rests on this idea.",
+      "people": [
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "The stored-program computer",
+      "detail": "John von Neumann's report on the EDVAC described a computer that keeps its program in the same memory as its data and fetches instructions one by one. Almost every computer since has followed this design.",
+      "people": [
+        "John von Neumann"
+      ]
+    },
+    {
+      "year": 1948,
+      "title": "The Manchester Baby runs a program",
+      "detail": "On 21 June 1948 the Small-Scale Experimental Machine at the University of Manchester, nicknamed the Baby, ran the first program held in a computer's electronic memory.",
+      "people": [
+        "Frederic Williams",
+        "Tom Kilburn",
+        "Geoff Tootill"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "The first hard disk",
+      "detail": "IBM's 350 disk storage unit, sold with the RAMAC computer, stored about 5 million characters on fifty spinning disks about 60 cm across — less than a single photo today, in a cabinet the size of two fridges.",
+      "people": []
+    },
+    {
+      "year": 1958,
+      "title": "The integrated circuit",
+      "detail": "Jack Kilby at Texas Instruments built the first integrated circuit, putting several components on one piece of semiconductor; Robert Noyce at Fairchild soon developed a version on silicon that could be mass-produced. Chips made it possible to shrink computers from rooms to pockets.",
+      "people": [
+        "Jack Kilby",
+        "Robert Noyce"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "A processor on one chip",
+      "detail": "Intel's 4004 put a whole central processing unit, about 2,300 transistors, onto one chip. Processors in today's phones have billions.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Stanley Mazor",
+        "Masatoshi Shima"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "Linux",
+      "detail": "Linus Torvalds, a student in Helsinki, released the first version of the Linux kernel, the core of an operating system. Linux and its relatives now run most web servers, Android phones and many embedded systems.",
+      "people": [
+        "Linus Torvalds"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "authors": "Charles Petzold",
+      "year": 2022,
+      "note": "Second edition. Builds a working computer in the reader's mind, from switches and logic gates to memory and a processor; ideal for curious students and for teachers. Published in Chinese as 《编码：隐匿在计算机软硬件背后的语言》."
+    },
+    {
+      "title": "But How Do It Know? The Basic Principles of Computers for Everyone",
+      "authors": "J. Clark Scott",
+      "year": 2009,
+      "note": "A plain-language walk through how gates, memory and a simple CPU run a program, step by step; readable by keen 13–14-year-olds."
+    },
+    {
+      "title": "How Computers Really Work",
+      "authors": "Matthew Justice",
+      "year": 2020,
+      "note": "Covers circuits, processors, memory, operating systems and programming languages with hands-on projects; good for older students and adults."
+    },
+    {
+      "title": "The Elements of Computing Systems: Building a Modern Computer from First Principles",
+      "authors": "Noam Nisan and Shimon Schocken",
+      "year": 2021,
+      "note": "Second edition, the book of the Nand2Tetris course: build a computer from logic gates up, in a simulator. An extension project for very keen students, leading on to Computer Architecture."
+    }
+  ],
+  "next": [
+    "computer-architecture"
+  ]
+}

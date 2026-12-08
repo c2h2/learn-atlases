@@ -1,0 +1,186 @@
+{
+  "slug": "networks-and-security",
+  "title": "Networks and Cyber Security",
+  "full_title": "Networks and Cyber Security",
+  "area": "systems",
+  "level": 3,
+  "order": 270,
+  "tagline": "Types of network, network hardware, protocols and layers, IP addresses and DNS, wired and wireless, threats, defences and encryption",
+  "summary": "Learn how computers connect into networks and how those networks are kept safe. You will explain the hardware, addresses and protocols that carry data across the internet, recognise the main threats to people and systems, and choose sensible defences, including encryption.",
+  "overview": [
+    "When you send a message, stream a video or load a web page, data crosses several networks — your home or school network, your internet provider's, and many more — in a fraction of a second. In The Internet and the Web you met packets, routers and addresses. This course looks at how networks are built and organised: the kinds of network, the hardware that joins them, the protocols that every device must follow, and the addressing system that lets a message find one computer among billions.",
+    "The second half of the course is about cyber security: keeping data, devices and people safe. Networks are useful because they connect everyone, and that is also what makes them a target. You will learn how malware, phishing, social engineering, weak passwords and intercepted data work in principle, and — always alongside each threat — the defences that stop them: strong passwords and password managers, two-factor authentication, updates, firewalls, backups and encryption. Ciphers such as the Caesar cipher appear as puzzles, with the reason they are not secure, and the encryption that protects real websites is explained by its idea.",
+    "Two things make this subject tricky. Networking has many acronyms — LAN, WAN, IP, DNS, TCP, HTTP — and they only make sense when you see what job each one does in the journey of a message, so keep coming back to that journey. And security is about people as much as technology: most successful attacks trick someone rather than break a computer. This course never teaches how to get into anything you do not own; it teaches how attacks work so that you can recognise them and protect yourself, your family and your school. If something online ever worries you, tell a trusted adult."
+  ],
+  "prerequisites": [
+    "how-the-internet-works"
+  ],
+  "outcomes": [
+    "Describe LANs and WANs, client–server and peer-to-peer networks, and star and mesh topologies, with their advantages and disadvantages.",
+    "Explain the job of network interface cards, switches, routers, wireless access points and cables.",
+    "Explain what a protocol is, name common protocols such as HTTP, HTTPS, TCP and IP, and describe why networks are organised in layers.",
+    "Describe IP and MAC addresses and explain how DNS turns a domain name into an IP address.",
+    "Compare Ethernet, Wi-Fi, Bluetooth and mobile data by speed, range and security.",
+    "Describe common threats — malware, phishing, social engineering, weak passwords and interception — and explain why each one works.",
+    "Choose suitable defences for a person or a school, including strong passwords, two-factor authentication, updates, firewalls and backups.",
+    "Encrypt and decrypt messages with simple ciphers, explain why they are easy to break, and describe what modern encryption protects."
+  ],
+  "chapters": [
+    {
+      "slug": "types-of-network",
+      "title": "Types of network",
+      "summary": "LANs and WANs, the internet as a network of networks, client–server and peer-to-peer, and star and mesh topologies.",
+      "requires": [
+        "how-the-internet-works/networks-connect-computers"
+      ]
+    },
+    {
+      "slug": "network-hardware",
+      "title": "Network hardware",
+      "summary": "Network interface cards, switches, routers, wireless access points and cables, and what each does to get data to the right place.",
+      "requires": [
+        "networks-and-security/types-of-network",
+        "how-the-internet-works/addresses-and-routers"
+      ]
+    },
+    {
+      "slug": "protocols-and-layers",
+      "title": "Protocols and layers",
+      "summary": "Why devices need agreed rules, common protocols such as HTTP, HTTPS, TCP and IP, and how layers each do one part of the job.",
+      "requires": [
+        "networks-and-security/network-hardware",
+        "how-the-internet-works/packets"
+      ]
+    },
+    {
+      "slug": "ip-and-dns",
+      "title": "IP addresses and DNS",
+      "summary": "IP and MAC addresses, how DNS turns a domain name into an IP address, and what happens between typing a web address and seeing the page.",
+      "requires": [
+        "networks-and-security/protocols-and-layers",
+        "how-the-internet-works/the-world-wide-web"
+      ]
+    },
+    {
+      "slug": "wired-and-wireless",
+      "title": "Wired and wireless",
+      "summary": "Ethernet, Wi-Fi, Bluetooth and mobile data, bandwidth, and the trade-offs between speed, range, reliability and security.",
+      "requires": [
+        "networks-and-security/network-hardware"
+      ]
+    },
+    {
+      "slug": "threats",
+      "title": "Threats",
+      "summary": "Malware, phishing, social engineering, weak passwords and intercepted data: what they are, why they work and how to recognise them.",
+      "requires": [
+        "networks-and-security/protocols-and-layers",
+        "how-the-internet-works/email-and-messaging",
+        "how-the-internet-works/judging-websites"
+      ]
+    },
+    {
+      "slug": "defences",
+      "title": "Defences",
+      "summary": "Strong passwords and password managers, two-factor authentication, software updates, anti-malware, firewalls, backups and good habits.",
+      "requires": [
+        "networks-and-security/threats"
+      ]
+    },
+    {
+      "slug": "encryption-basics",
+      "title": "Encryption basics",
+      "summary": "Caesar and substitution ciphers as puzzles, why they are easy to break, keys, and the idea behind the encryption that protects HTTPS.",
+      "requires": [
+        "networks-and-security/threats"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1969,
+      "title": "The first ARPANET message",
+      "detail": "On 29 October 1969 a computer at the University of California, Los Angeles sent the first message over the ARPANET to one at the Stanford Research Institute. The system crashed after the first two letters, so the first message was 'LO'.",
+      "people": [
+        "Leonard Kleinrock",
+        "Charley Kline"
+      ]
+    },
+    {
+      "year": 1973,
+      "title": "Ethernet",
+      "detail": "Robert Metcalfe and colleagues at Xerox PARC designed Ethernet to connect computers and printers in one building, the first local area network of its kind. Its descendants still connect most wired computers.",
+      "people": [
+        "Robert Metcalfe",
+        "David Boggs"
+      ]
+    },
+    {
+      "year": 1974,
+      "title": "TCP/IP is proposed",
+      "detail": "Vint Cerf and Bob Kahn published a design for connecting different networks into one 'network of networks', splitting data into packets that any network could carry. Their protocols became TCP and IP, the basis of the internet.",
+      "people": [
+        "Vint Cerf",
+        "Bob Kahn"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Public-key cryptography",
+      "detail": "Whitfield Diffie and Martin Hellman published 'New Directions in Cryptography', showing how two people who have never met can agree a secret key over a public network. This idea is what makes secure websites possible.",
+      "people": [
+        "Whitfield Diffie",
+        "Martin Hellman"
+      ]
+    },
+    {
+      "year": 1983,
+      "title": "TCP/IP and domain names",
+      "detail": "On 1 January 1983 the ARPANET switched to TCP/IP. Later that year Paul Mockapetris described the Domain Name System, which lets people use names instead of numeric addresses.",
+      "people": [
+        "Paul Mockapetris"
+      ]
+    },
+    {
+      "year": 1988,
+      "title": "The Morris worm",
+      "detail": "A self-copying program released onto the early internet spread far faster than its author expected and slowed or stopped thousands of computers. It led to the first computer emergency response team and showed how much network security mattered.",
+      "people": []
+    },
+    {
+      "year": 1997,
+      "title": "Wi-Fi",
+      "detail": "The IEEE published the 802.11 standard for wireless local area networks. Later versions of it, marketed as Wi-Fi, now connect most phones and laptops at home and at school.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "The Code Book: The Secret History of Codes and Code-breaking",
+      "authors": "Simon Singh",
+      "year": 1999,
+      "note": "The story of ciphers from Caesar to public-key cryptography, told through the people who made and broke them; gripping for students of 13 and over, and a young adult edition exists."
+    },
+    {
+      "title": "The Cryptoclub: Using Mathematics to Make and Break Secret Codes",
+      "authors": "Janet Beissinger and Vera Pless",
+      "year": 2006,
+      "note": "Written for ages about 10–14, with a story, puzzles and activities on Caesar, substitution and simple modern ciphers; good for the encryption chapter."
+    },
+    {
+      "title": "Tubes: A Journey to the Center of the Internet",
+      "authors": "Andrew Blum",
+      "year": 2012,
+      "note": "A journalist visits the cables, exchanges and data centres that make up the physical internet; makes the network hardware chapters real for older students and adults."
+    },
+    {
+      "title": "How Computers Really Work",
+      "authors": "Matthew Justice",
+      "year": 2020,
+      "note": "Its chapters on the internet and the web explain addresses, protocols and layers clearly, with small hands-on projects."
+    }
+  ],
+  "next": [
+    "networks-advanced"
+  ]
+}

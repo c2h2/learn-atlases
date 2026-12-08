@@ -1,0 +1,797 @@
+{
+ "slug": "coding",
+ "name": "School Coding Atlas",
+ "name_zh": "中小学编程图谱",
+ "card_name": "School Coding Atlas",
+ "card_name_zh": "中小学编程图谱",
+ "desc": "A friendly, interactive course in programming and computing from Year 1 to the end of school (ages 5–18), in English and Chinese: algorithms and logic, block coding, Scratch and Python, data and binary, how computers and the internet work, games, web pages and gadgets, artificial intelligence, and staying safe online.",
+ "desc_zh": "一套亲切、可交互的中小学编程与计算机课程，从一年级一直到高中毕业（5–18 岁），提供中英文版本：算法与逻辑、积木编程、Scratch 与 Python、数据与二进制、计算机与互联网如何工作、游戏、网页与小装置、人工智能，以及网络安全与文明上网。",
+ "lede": "Programming and computing from the first year of school to the last, for children, teenagers and the adults who help them — giving instructions and finding bugs, block coding and Scratch, Python, algorithms and data structures, binary and data, how computers and the internet work, making games, web pages and gadgets, artificial intelligence, and living well with technology. Courses are arranged in four stages by age, and every lesson is written in English and Chinese, with pictures to play with, programs to read and run, worked examples and practice questions with answers.",
+ "lede_zh": "从入学第一年到中学最后一年的编程与计算机课程，写给孩子、少年，以及帮助他们学习的大人——下指令与找错误，积木编程与 Scratch，Python，算法与数据结构，二进制与数据，计算机与互联网如何工作，制作游戏、网页与小装置，人工智能，以及与科技健康相处。课程按年龄分为四个学段，每一课都有中英文版本，配有可以动手操作的图、可以阅读和运行的程序、详细的例题和附答案的练习。",
+ "foot": "a free, friendly and interactive course in programming and computing from Year 1 to the end of school, in English and Chinese.",
+ "foot_zh": "一套免费、亲切、可交互的中小学编程与计算机课程，从一年级到高中毕业，提供中英文版本。",
+ "about_lede": "School Coding Atlas is a free course in the programming and computing taught at school, from giving a floor robot its first instructions at age five to the algorithms, data structures, Python and computer systems studied before university. Young children can read it with a parent or teacher; older students can learn from it on their own, alongside lessons and textbooks.",
+ "about_lede_zh": "中小学编程图谱是一套免费的课程，涵盖学校里教的编程与计算机知识：从五岁时给地板机器人下第一条指令，到上大学前学习的算法、数据结构、Python 与计算机系统。年幼的孩子可以和家长或老师一起读；年龄大一些的学生可以配合课堂和课本自学。",
+ "timeline_desc": "From the abacus and Lovelace’s notes to Logo, Scratch, the web and AI: where the ideas of school computing came from.",
+ "timeline_desc_zh": "从算盘和洛夫莱斯的笔记，到 Logo、Scratch、万维网与人工智能：中小学编程与计算机知识从何而来。",
+ "timeline_title": "Timeline of computing for schools",
+ "timeline_title_zh": "中小学编程与计算机时间线",
+ "timeline_lede": "Where the ideas of school computing came from: calculating machines and binary, the first programmers and programming languages, Logo’s turtle, personal computers, the internet and the web, Scratch and Python, and artificial intelligence. Coloured dots show the area; links lead to the course where the idea is taught.",
+ "timeline_lede_zh": "中小学编程与计算机知识中的思想从何而来：计算机器与二进制、最早的程序员与程序设计语言、Logo 的小海龟、个人计算机、互联网与万维网、Scratch 与 Python，以及人工智能。彩色圆点表示所属领域；链接指向讲授该内容的课程。",
+ "card_desc": "Programming and computing from Year 1 to the end of school (ages 5–18), in English and Chinese: algorithms and logic, block coding, Scratch and Python, data structures, binary and data, computers and networks, games, web pages and gadgets, artificial intelligence, and digital citizenship.",
+ "card_desc_zh": "从一年级到高中毕业（5–18 岁）的编程与计算机课程，提供中英文版本：算法与逻辑、积木编程、Scratch 与 Python、数据结构、二进制与数据、计算机与网络、游戏、网页与小装置、人工智能，以及数字公民素养。",
+ "sources": "The lessons are original texts that follow the content of common school curricula — the English National Curriculum for computing, GCSE and A-level Computer Science, and the Chinese compulsory-education information-technology and senior-high-school information-technology standards — with the usual names and notation. Each course page suggests books and tools for further practice. Every program in the lessons was run, and its output is shown as it was printed.",
+ "sources_zh": "课文均为原创，内容依据常见的中小学课程标准——英国国家课程中的计算课程、GCSE 与 A-level 计算机科学，以及中国义务教育信息科技课程标准和普通高中信息技术课程标准——并采用通行的名称和记号。每门课程页面都推荐了延伸练习的书目和工具。课文中的每个程序都实际运行过，所示输出与运行结果一致。",
+ "levels": {
+  "labels": [
+   "Ages 5–7",
+   "Ages 7–11",
+   "Ages 11–14",
+   "Ages 14–18"
+  ],
+  "labels_zh": [
+   "小学低年级",
+   "小学中高年级",
+   "初中",
+   "高中"
+  ],
+  "filter": "Stage",
+  "filter_zh": "学段",
+  "any": "Any stage",
+  "any_zh": "全部学段"
+ },
+ "labels": {
+  "theorem": [
+   "Rule",
+   "规则"
+  ],
+  "theorems": [
+   "Rules",
+   "规则"
+  ],
+  "proof": [
+   "Why it works",
+   "道理"
+  ],
+  "end_proof": [
+   "End of explanation",
+   "说明完毕"
+  ],
+  "page": [
+   "Definitions and rules",
+   "定义与规则"
+  ],
+  "page_desc": [
+   "Every definition and rule in the atlas, with its statement and a link to the lesson.",
+   "图谱中的每一条定义和规则，附有表述和指向相应课文的链接。"
+  ],
+  "page_lede": [
+   "Every numbered definition, rule and algorithm in the atlas with its exact statement. Follow a link to read why it works, the examples and programs around it and the exercises that use it.",
+   "图谱中每一条带编号的定义、规则和算法及其准确表述。点击链接即可阅读其中的道理、相关例题和程序，以及用到它的练习。"
+  ],
+  "about_definition": [
+   "Clear definitions of the words and ideas we use, numbered so they can be referred to.",
+   "对所用词语和概念的清楚定义，带有编号，便于引用。"
+  ],
+  "about_theorem": [
+   "Rules and facts, each followed by an explanation of why it works, at a level that suits the stage.",
+   "规则与结论，每一条后面都有适合该学段水平的道理说明。"
+  ],
+  "about_example": [
+   "Worked examples and programs with every step shown.",
+   "详细的例题和程序，每一步都写出来。"
+  ],
+  "about_intuition": [
+   "The picture behind the idea.",
+   "概念背后的直观图景。"
+  ],
+  "report": [
+   "If you find an error, please report it on %s, noting the chapter and the number of the definition, example or exercise.",
+   "如果你发现错误，请在 %s 上报告，并注明章节以及定义、例题或练习的编号。"
+  ]
+ },
+ "brand": "<rect x=\"3\" y=\"4\" width=\"9\" height=\"7\" rx=\"1.5\" style=\"fill:var(--a-programming)\"/><rect x=\"14\" y=\"4\" width=\"9\" height=\"7\" rx=\"1.5\" style=\"fill:var(--a-thinking)\"/><path d=\"M27 4l-2 7h-0.01M30 4l4 3.5-4 3.5\" style=\"fill:none;stroke:var(--a-data);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round\"/><path d=\"M3 15h32\" style=\"fill:none;stroke:var(--rule-2);stroke-width:1.5\"/>",
+ "areas": [
+  {
+   "key": "thinking",
+   "palette": "foundations",
+   "label": "Algorithms and logic",
+   "blurb": "Instructions, logic and decisions, searching and sorting, data structures, complexity and the limits of computation.",
+   "label_zh": "算法与逻辑",
+   "blurb_zh": "指令、逻辑与判断、查找与排序、数据结构、复杂度以及计算的极限。"
+  },
+  {
+   "key": "programming",
+   "palette": "algebra",
+   "label": "Programming",
+   "blurb": "From floor robots and blocks to Scratch, turtle graphics, Python and object-oriented programming.",
+   "label_zh": "程序设计",
+   "blurb_zh": "从地板机器人和积木，到 Scratch、海龟绘图、Python 与面向对象程序设计。"
+  },
+  {
+   "key": "data",
+   "palette": "probability",
+   "label": "Data and information",
+   "blurb": "Sorting and patterns, binary, how text, pictures and sound are stored, spreadsheets, charts and databases.",
+   "label_zh": "数据与信息",
+   "blurb_zh": "分类与规律、二进制、文字图片声音如何存储、电子表格、图表与数据库。"
+  },
+  {
+   "key": "systems",
+   "palette": "analysis",
+   "label": "Computers and networks",
+   "blurb": "What is inside a computer, how the internet and the web work, and how networks are kept secure.",
+   "label_zh": "计算机与网络",
+   "blurb_zh": "计算机里面有什么，互联网和万维网如何工作，以及如何保护网络安全。"
+  },
+  {
+   "key": "creative",
+   "palette": "applied",
+   "label": "Making things",
+   "blurb": "Games and animations, gadgets with lights and sensors, web pages, and software projects from idea to finish.",
+   "label_zh": "动手创作",
+   "blurb_zh": "游戏与动画、带灯光和传感器的小装置、网页，以及从构想到完成的软件项目。"
+  },
+  {
+   "key": "ai",
+   "palette": "discrete",
+   "label": "Artificial intelligence",
+   "blurb": "What AI is, how machines learn from examples, and how to use AI tools wisely.",
+   "label_zh": "人工智能",
+   "blurb_zh": "什么是人工智能，机器如何从例子中学习，以及如何明智地使用人工智能工具。"
+  },
+  {
+   "key": "society",
+   "palette": "geometry",
+   "label": "Digital citizenship",
+   "blurb": "Staying safe and kind online, privacy and passwords, law and ethics, and computing careers.",
+   "label_zh": "数字公民",
+   "blurb_zh": "安全文明上网、隐私与密码、法律与伦理，以及与计算机相关的职业。"
+  }
+ ],
+ "widgets": [
+  "plot",
+  "sequence",
+  "truthtable",
+  "venn",
+  "relation",
+  "mapping",
+  "graph",
+  "permutation",
+  "pascal",
+  "modular",
+  "euclid",
+  "sieve",
+  "floatline",
+  "markov",
+  "montecarlo",
+  "distribution",
+  "regression",
+  "bayes",
+  "transform2d",
+  "gradientdescent"
+ ],
+ "lab_groups": {
+  "discrete": "Logic, sets, graphs and numbers",
+  "numerical": "Number representation",
+  "calculus": "Graphs and patterns",
+  "prob": "Chance and data",
+  "linalg": "Moving shapes",
+  "multivar": "Learning by small steps"
+ },
+ "lab_groups_zh": {
+  "discrete": "逻辑、集合、图与数",
+  "numerical": "数的表示",
+  "calculus": "图象与规律",
+  "prob": "可能性与数据",
+  "linalg": "图形的变换",
+  "multivar": "一小步一小步地学习"
+ },
+ "paths": {
+  "blocks": [
+   "From blocks to Python",
+   [
+    "first-algorithms",
+    "floor-robots",
+    "block-coding",
+    "scratch-programming",
+    "python-1",
+    "python-2",
+    "programming-techniques",
+    "object-oriented-programming"
+   ]
+  ],
+  "algorithms": [
+   "Algorithms from puzzles to olympiads",
+   [
+    "first-algorithms",
+    "everyday-algorithms",
+    "logic-and-decisions",
+    "algorithms-1",
+    "data-structures",
+    "algorithms-2",
+    "theory-of-computation",
+    "olympiad-problem-solving"
+   ]
+  ],
+  "machines": [
+   "How computers work",
+   [
+    "computers-around-us",
+    "how-the-internet-works",
+    "computer-hardware",
+    "networks-and-security",
+    "computer-architecture",
+    "networks-advanced"
+   ]
+  ],
+  "data": [
+   "Data from pictures to databases",
+   [
+    "patterns-and-pictures",
+    "binary-and-data",
+    "data-representation",
+    "working-with-data",
+    "databases-and-sql"
+   ]
+  ],
+  "making": [
+   "Making things",
+   [
+    "block-coding",
+    "scratch-programming",
+    "animations-and-games",
+    "physical-computing",
+    "web-pages",
+    "software-projects"
+   ]
+  ],
+  "ai": [
+   "Towards artificial intelligence",
+   [
+    "logic-and-decisions",
+    "ai-basics",
+    "python-2",
+    "working-with-data",
+    "ai-and-machine-learning"
+   ]
+  ],
+  "citizen": [
+   "Living with technology",
+   [
+    "safe-online",
+    "digital-citizenship",
+    "computing-and-society"
+   ]
+  ]
+ },
+ "paths_zh": {
+  "blocks": "从积木到 Python",
+  "algorithms": "从益智游戏到信息学竞赛",
+  "machines": "计算机如何工作",
+  "data": "从图片到数据库",
+  "making": "动手创作",
+  "ai": "走向人工智能",
+  "citizen": "与科技相处"
+ },
+ "min_words": [
+  800,
+  1500,
+  2500,
+  3000
+ ],
+ "courses": [
+  {
+   "slug": "first-algorithms",
+   "title": "Instructions and Algorithms",
+   "full_title": "Instructions and Algorithms: Thinking Like a Computer",
+   "area": "thinking",
+   "level": 1,
+   "order": 10,
+   "prerequisites": [],
+   "next": [
+    "floor-robots",
+    "logic-and-decisions",
+    "everyday-algorithms"
+   ]
+  },
+  {
+   "slug": "floor-robots",
+   "title": "Robots and Directions",
+   "full_title": "Robots, Directions and Grids",
+   "area": "programming",
+   "level": 1,
+   "order": 20,
+   "prerequisites": [
+    "first-algorithms"
+   ],
+   "next": [
+    "block-coding",
+    "turtle-graphics"
+   ]
+  },
+  {
+   "slug": "block-coding",
+   "title": "First Block Coding",
+   "full_title": "First Block Coding: Stories and Animations",
+   "area": "programming",
+   "level": 1,
+   "order": 30,
+   "prerequisites": [
+    "floor-robots"
+   ],
+   "next": [
+    "scratch-programming"
+   ]
+  },
+  {
+   "slug": "computers-around-us",
+   "title": "Computers Around Us",
+   "full_title": "Computers Around Us",
+   "area": "systems",
+   "level": 1,
+   "order": 40,
+   "prerequisites": [],
+   "next": [
+    "how-the-internet-works",
+    "computer-hardware"
+   ]
+  },
+  {
+   "slug": "patterns-and-pictures",
+   "title": "Patterns, Pixels and Sorting",
+   "full_title": "Patterns, Pixels and Sorting Things",
+   "area": "data",
+   "level": 1,
+   "order": 50,
+   "prerequisites": [],
+   "next": [
+    "binary-and-data"
+   ]
+  },
+  {
+   "slug": "safe-online",
+   "title": "Safe and Kind Online",
+   "full_title": "Being Safe and Kind Online",
+   "area": "society",
+   "level": 1,
+   "order": 60,
+   "prerequisites": [],
+   "next": [
+    "digital-citizenship"
+   ]
+  },
+  {
+   "slug": "scratch-programming",
+   "title": "Programming with Scratch",
+   "full_title": "Programming with Scratch: Sprites, Loops and Variables",
+   "area": "programming",
+   "level": 2,
+   "order": 110,
+   "prerequisites": [
+    "block-coding"
+   ],
+   "next": [
+    "animations-and-games",
+    "physical-computing",
+    "python-1"
+   ]
+  },
+  {
+   "slug": "animations-and-games",
+   "title": "Making Games",
+   "full_title": "Making Games and Animations",
+   "area": "creative",
+   "level": 2,
+   "order": 120,
+   "prerequisites": [
+    "scratch-programming"
+   ],
+   "next": [
+    "web-pages",
+    "software-projects"
+   ]
+  },
+  {
+   "slug": "turtle-graphics",
+   "title": "Drawing with Code",
+   "full_title": "Drawing with Code: Turtle Graphics",
+   "area": "programming",
+   "level": 2,
+   "order": 130,
+   "prerequisites": [
+    "floor-robots"
+   ],
+   "next": [
+    "python-1"
+   ]
+  },
+  {
+   "slug": "logic-and-decisions",
+   "title": "Logic and Decisions",
+   "full_title": "Logic, Decisions and Flowcharts",
+   "area": "thinking",
+   "level": 2,
+   "order": 140,
+   "prerequisites": [
+    "first-algorithms"
+   ],
+   "next": [
+    "algorithms-1",
+    "ai-basics",
+    "python-1",
+    "computer-hardware"
+   ]
+  },
+  {
+   "slug": "everyday-algorithms",
+   "title": "Clever Algorithms",
+   "full_title": "Clever Algorithms: Searching, Sorting and Shortest Paths",
+   "area": "thinking",
+   "level": 2,
+   "order": 150,
+   "prerequisites": [
+    "first-algorithms"
+   ],
+   "next": [
+    "algorithms-1"
+   ]
+  },
+  {
+   "slug": "binary-and-data",
+   "title": "Binary, Pixels and Codes",
+   "full_title": "Binary, Pixels and Secret Codes",
+   "area": "data",
+   "level": 2,
+   "order": 160,
+   "prerequisites": [
+    "patterns-and-pictures"
+   ],
+   "next": [
+    "data-representation",
+    "working-with-data"
+   ]
+  },
+  {
+   "slug": "how-the-internet-works",
+   "title": "The Internet and the Web",
+   "full_title": "How the Internet and the Web Work",
+   "area": "systems",
+   "level": 2,
+   "order": 170,
+   "prerequisites": [
+    "computers-around-us"
+   ],
+   "next": [
+    "networks-and-security"
+   ]
+  },
+  {
+   "slug": "physical-computing",
+   "title": "Physical Computing",
+   "full_title": "Physical Computing: Lights, Buttons and Sensors",
+   "area": "creative",
+   "level": 2,
+   "order": 180,
+   "prerequisites": [
+    "scratch-programming"
+   ],
+   "next": [
+    "computer-hardware",
+    "software-projects"
+   ]
+  },
+  {
+   "slug": "digital-citizenship",
+   "title": "Digital Citizenship",
+   "full_title": "Digital Citizenship: Privacy, Passwords and Respect",
+   "area": "society",
+   "level": 2,
+   "order": 190,
+   "prerequisites": [
+    "safe-online"
+   ],
+   "next": [
+    "networks-and-security",
+    "computing-and-society"
+   ]
+  },
+  {
+   "slug": "python-1",
+   "title": "Python: First Programs",
+   "full_title": "Python: First Programs",
+   "area": "programming",
+   "level": 3,
+   "order": 210,
+   "prerequisites": [
+    "scratch-programming"
+   ],
+   "next": [
+    "python-2",
+    "web-pages",
+    "algorithms-1",
+    "working-with-data"
+   ]
+  },
+  {
+   "slug": "python-2",
+   "title": "Python: Functions and Data",
+   "full_title": "Python: Functions, Collections and Files",
+   "area": "programming",
+   "level": 3,
+   "order": 220,
+   "prerequisites": [
+    "python-1"
+   ],
+   "next": [
+    "programming-techniques",
+    "data-structures",
+    "ai-and-machine-learning"
+   ]
+  },
+  {
+   "slug": "algorithms-1",
+   "title": "Searching and Sorting",
+   "full_title": "Algorithms: Searching and Sorting",
+   "area": "thinking",
+   "level": 3,
+   "order": 230,
+   "prerequisites": [
+    "python-1",
+    "everyday-algorithms"
+   ],
+   "next": [
+    "data-structures",
+    "algorithms-2"
+   ]
+  },
+  {
+   "slug": "data-representation",
+   "title": "Data Representation",
+   "full_title": "Data Representation: Numbers, Text, Images and Sound",
+   "area": "data",
+   "level": 3,
+   "order": 240,
+   "prerequisites": [
+    "binary-and-data"
+   ],
+   "next": [
+    "computer-architecture"
+   ]
+  },
+  {
+   "slug": "computer-hardware",
+   "title": "Inside a Computer",
+   "full_title": "Inside a Computer: Processor, Memory and Software",
+   "area": "systems",
+   "level": 3,
+   "order": 250,
+   "prerequisites": [
+    "computers-around-us",
+    "logic-and-decisions"
+   ],
+   "next": [
+    "computer-architecture"
+   ]
+  },
+  {
+   "slug": "web-pages",
+   "title": "Making Web Pages",
+   "full_title": "Making Web Pages: HTML, CSS and JavaScript",
+   "area": "creative",
+   "level": 3,
+   "order": 260,
+   "prerequisites": [
+    "scratch-programming"
+   ],
+   "next": [
+    "software-projects",
+    "networks-advanced"
+   ]
+  },
+  {
+   "slug": "networks-and-security",
+   "title": "Networks and Cyber Security",
+   "full_title": "Networks and Cyber Security",
+   "area": "systems",
+   "level": 3,
+   "order": 270,
+   "prerequisites": [
+    "how-the-internet-works"
+   ],
+   "next": [
+    "networks-advanced"
+   ]
+  },
+  {
+   "slug": "working-with-data",
+   "title": "Working with Data",
+   "full_title": "Working with Data: Spreadsheets, Charts and Python",
+   "area": "data",
+   "level": 3,
+   "order": 280,
+   "prerequisites": [
+    "python-1"
+   ],
+   "next": [
+    "databases-and-sql",
+    "ai-and-machine-learning"
+   ]
+  },
+  {
+   "slug": "ai-basics",
+   "title": "Introducing AI",
+   "full_title": "Introducing Artificial Intelligence",
+   "area": "ai",
+   "level": 3,
+   "order": 290,
+   "prerequisites": [
+    "logic-and-decisions"
+   ],
+   "next": [
+    "ai-and-machine-learning"
+   ]
+  },
+  {
+   "slug": "programming-techniques",
+   "title": "Programming Techniques",
+   "full_title": "Programming Techniques: Recursion, Errors and Testing",
+   "area": "programming",
+   "level": 4,
+   "order": 410,
+   "prerequisites": [
+    "python-2"
+   ],
+   "next": [
+    "object-oriented-programming",
+    "algorithms-2",
+    "software-projects",
+    "data-structures"
+   ]
+  },
+  {
+   "slug": "object-oriented-programming",
+   "title": "Object-Oriented Programming",
+   "full_title": "Object-Oriented Programming",
+   "area": "programming",
+   "level": 4,
+   "order": 420,
+   "prerequisites": [
+    "programming-techniques"
+   ],
+   "next": [
+    "software-projects"
+   ]
+  },
+  {
+   "slug": "data-structures",
+   "title": "Data Structures",
+   "full_title": "Data Structures",
+   "area": "thinking",
+   "level": 4,
+   "order": 430,
+   "prerequisites": [
+    "python-2",
+    "algorithms-1",
+    "programming-techniques"
+   ],
+   "next": [
+    "algorithms-2"
+   ]
+  },
+  {
+   "slug": "algorithms-2",
+   "title": "Algorithms and Complexity",
+   "full_title": "Algorithms and Complexity",
+   "area": "thinking",
+   "level": 4,
+   "order": 440,
+   "prerequisites": [
+    "data-structures",
+    "algorithms-1"
+   ],
+   "next": [
+    "theory-of-computation",
+    "olympiad-problem-solving"
+   ]
+  },
+  {
+   "slug": "theory-of-computation",
+   "title": "Theory of Computation",
+   "full_title": "Theory of Computation: Machines, Languages and Limits",
+   "area": "thinking",
+   "level": 4,
+   "order": 450,
+   "prerequisites": [
+    "algorithms-2"
+   ],
+   "next": []
+  },
+  {
+   "slug": "computer-architecture",
+   "title": "Computer Architecture",
+   "full_title": "Computer Architecture and Systems",
+   "area": "systems",
+   "level": 4,
+   "order": 460,
+   "prerequisites": [
+    "computer-hardware",
+    "data-representation"
+   ],
+   "next": []
+  },
+  {
+   "slug": "networks-advanced",
+   "title": "The Internet in Depth",
+   "full_title": "The Internet in Depth: Protocols, the Web and Security",
+   "area": "systems",
+   "level": 4,
+   "order": 470,
+   "prerequisites": [
+    "networks-and-security"
+   ],
+   "next": []
+  },
+  {
+   "slug": "databases-and-sql",
+   "title": "Databases and SQL",
+   "full_title": "Databases and SQL",
+   "area": "data",
+   "level": 4,
+   "order": 480,
+   "prerequisites": [
+    "working-with-data"
+   ],
+   "next": []
+  },
+  {
+   "slug": "ai-and-machine-learning",
+   "title": "AI and Machine Learning",
+   "full_title": "AI and Machine Learning",
+   "area": "ai",
+   "level": 4,
+   "order": 490,
+   "prerequisites": [
+    "ai-basics",
+    "python-2"
+   ],
+   "next": []
+  },
+  {
+   "slug": "software-projects",
+   "title": "Software Projects",
+   "full_title": "Software Projects: From Idea to Finished Program",
+   "area": "creative",
+   "level": 4,
+   "order": 500,
+   "prerequisites": [
+    "programming-techniques"
+   ],
+   "next": []
+  },
+  {
+   "slug": "computing-and-society",
+   "title": "Computing and Society",
+   "full_title": "Computing and Society: Law, Ethics and Careers",
+   "area": "society",
+   "level": 4,
+   "order": 510,
+   "prerequisites": [
+    "digital-citizenship"
+   ],
+   "next": []
+  },
+  {
+   "slug": "olympiad-problem-solving",
+   "title": "Olympiad Problem Solving",
+   "full_title": "Olympiad Problem Solving",
+   "area": "thinking",
+   "level": 4,
+   "order": 520,
+   "prerequisites": [
+    "algorithms-2"
+   ],
+   "next": []
+  }
+ ]
+}

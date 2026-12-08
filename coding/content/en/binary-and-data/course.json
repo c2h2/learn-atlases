@@ -1,0 +1,181 @@
+{
+  "slug": "binary-and-data",
+  "title": "Binary, Pixels and Codes",
+  "full_title": "Binary, Pixels and Secret Codes",
+  "area": "data",
+  "level": 2,
+  "order": 160,
+  "tagline": "Counting in binary, bits and bytes, letters as numbers, pixels, colour codes, sound, secret codes and compression",
+  "summary": "Find out how a computer stores everything — numbers, words, pictures, colours and sounds — using only 0s and 1s. You count in binary with cards, draw pictures from numbers, mix colours from red, green and blue, send secret messages and squash data so that it takes less space.",
+  "overview": [
+    "Inside a computer there are no letters, no pictures and no music — only millions of tiny switches that are either on or off. We write on as 1 and off as 0, and with long enough rows of 0s and 1s a computer can store a number, a word, a photo, a song or a whole film. This course shows how that is done. Each kind of data has its own clever code, and once you know the codes you can read and write them yourself, with nothing more than paper and a pencil.",
+    "We begin by counting in binary, using cards with 1, 2, 4, 8 and 16 dots that are either face up or face down, and then meet bits and bytes, the units that every file size is measured in. After numbers come letters (each letter has a number, so a word is a list of numbers), pictures made of pixels, colours made by mixing red, green and blue light, and sound turned into a long list of measurements. The last two chapters use the same ideas for fun and for speed: secret codes that hide a message, and compression, which stores the same data in fewer bits.",
+    "Binary is not hard, but it is unfamiliar, and the commonest mistakes come from reading binary as if it were an ordinary number (101 in binary is five, not one hundred and one) or from forgetting which end the small place values are. The dot cards keep this clear, and the chapters give plenty of practice in both directions. The secret codes we use are puzzles; they are fun to crack, but we will see why they would not keep a real secret safe.",
+    "Grown-ups can help by making the dot cards together, sending binary or coded notes back and forth, and zooming right in on a photo to see its pixels. Binary place value links to the place value children learn in school maths: the idea is the same, with twos in place of tens."
+  ],
+  "prerequisites": [
+    "patterns-and-pictures"
+  ],
+  "outcomes": [
+    "Count in binary and convert numbers up to 255 between binary and ordinary (denary) numbers.",
+    "Explain what bits and bytes are and how many different values a given number of bits can show.",
+    "Encode and decode a short message using a table that gives each letter a number.",
+    "Draw a black-and-white picture from a grid of 0s and 1s, and turn a picture into numbers.",
+    "Describe how colours on a screen are mixed from red, green and blue, and read simple colour codes.",
+    "Explain how sound is stored as a list of measurements, and why more measurements give better sound.",
+    "Encrypt and decrypt a message with a Caesar cipher and explain why it is not secure.",
+    "Shorten repeated data with run-length encoding and explain the difference between lossless and lossy compression."
+  ],
+  "chapters": [
+    {
+      "slug": "counting-in-binary",
+      "title": "Counting in binary",
+      "summary": "Counting with dot cards that are on or off, place values of 1, 2, 4, 8 and 16, and converting between binary and ordinary numbers.",
+      "requires": [
+        "patterns-and-pictures/yes-no-questions",
+        "patterns-and-pictures/patterns-and-rules"
+      ]
+    },
+    {
+      "slug": "bits-and-bytes",
+      "title": "Bits and bytes",
+      "summary": "A bit is a single 0 or 1 and a byte is eight bits; how many values a group of bits can show, and the sizes of files and memory.",
+      "requires": [
+        "binary-and-data/counting-in-binary"
+      ]
+    },
+    {
+      "slug": "letters-as-numbers",
+      "title": "Letters as numbers",
+      "summary": "Giving every letter a number, the ASCII code, and how emoji and the world's alphabets fit in with Unicode.",
+      "requires": [
+        "binary-and-data/bits-and-bytes"
+      ]
+    },
+    {
+      "slug": "pixel-pictures",
+      "title": "Pixel pictures",
+      "summary": "Pictures as grids of pixels, black-and-white images as rows of 0s and 1s, and why more pixels give a sharper picture.",
+      "requires": [
+        "binary-and-data/bits-and-bytes",
+        "patterns-and-pictures/pictures-made-of-squares"
+      ]
+    },
+    {
+      "slug": "colour-codes",
+      "title": "Colour codes",
+      "summary": "Mixing screen colours from red, green and blue light, a number from 0 to 255 for each, and how many colours that makes.",
+      "requires": [
+        "binary-and-data/pixel-pictures",
+        "binary-and-data/counting-in-binary"
+      ]
+    },
+    {
+      "slug": "sound-as-numbers",
+      "title": "Sound as numbers",
+      "summary": "Sound as a wave, measuring it many times a second to turn it into numbers, and how this affects quality and file size.",
+      "requires": [
+        "binary-and-data/bits-and-bytes"
+      ]
+    },
+    {
+      "slug": "secret-codes",
+      "title": "Secret codes",
+      "summary": "Codes and ciphers, the Caesar cipher and how to crack it, and why real secrets need much stronger encryption.",
+      "requires": [
+        "binary-and-data/letters-as-numbers"
+      ]
+    },
+    {
+      "slug": "squashing-data",
+      "title": "Squashing data",
+      "summary": "Making files smaller: run-length encoding for pictures, spotting repeated words in text, and lossless versus lossy compression.",
+      "requires": [
+        "binary-and-data/pixel-pictures",
+        "binary-and-data/letters-as-numbers"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1703,
+      "title": "Leibniz explains binary",
+      "detail": "Gottfried Wilhelm Leibniz published an explanation of binary arithmetic, showing how every number can be written with only 0 and 1 and how to add and multiply in binary.",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ]
+    },
+    {
+      "year": 1829,
+      "title": "Braille",
+      "detail": "Louis Braille, blind since childhood, published his system of raised dots for reading by touch. Each letter is a pattern of six dots that are either raised or flat — a two-state code like binary.",
+      "people": [
+        "Louis Braille"
+      ]
+    },
+    {
+      "year": 1844,
+      "title": "Morse code on the telegraph",
+      "detail": "Samuel Morse sent the message 'What hath God wrought' by electric telegraph from Washington to Baltimore, using a code of short and long signals for each letter.",
+      "people": [
+        "Samuel Morse",
+        "Alfred Vail"
+      ]
+    },
+    {
+      "year": 1948,
+      "title": "The bit",
+      "detail": "Claude Shannon's paper 'A Mathematical Theory of Communication' showed how to measure information in binary digits, which he called bits (a word he credited to John Tukey).",
+      "people": [
+        "Claude Shannon",
+        "John Tukey"
+      ]
+    },
+    {
+      "year": 1952,
+      "title": "Huffman coding",
+      "detail": "David Huffman, then a student at MIT, found a way to give common letters short codes and rare letters long ones, so that text takes fewer bits. His method is still part of many compressed file formats.",
+      "people": [
+        "David Huffman"
+      ]
+    },
+    {
+      "year": 1957,
+      "title": "The first digital photo",
+      "detail": "Russell Kirsch and his team scanned a photograph of his baby son into the SEAC computer as a small grid of black and white pixels, one of the first digital images.",
+      "people": [
+        "Russell Kirsch"
+      ]
+    },
+    {
+      "year": 1963,
+      "title": "ASCII",
+      "detail": "The American Standard Code for Information Interchange gave every letter, digit and punctuation mark a number, so that different computers could exchange text. Its numbers are still the first part of Unicode.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free activities that teach binary with dot cards, pictures with pixel grids and compression with text puzzles, all without a computer. For teachers and parents of children aged about 7 to 12."
+    },
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "authors": "Charles Petzold",
+      "year": 1999,
+      "note": "Starts from Morse code and Braille and builds up, step by step, to how a computer stores and processes data. For adults and teenagers who want the full story."
+    },
+    {
+      "title": "The Code Book",
+      "authors": "Simon Singh",
+      "year": 1999,
+      "note": "The history of secret codes from Caesar to modern encryption, told as a series of stories. For adults and keen teenagers; a shorter edition for younger readers also exists."
+    }
+  ],
+  "next": [
+    "data-representation",
+    "working-with-data"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "everyday-algorithms",
+  "title": "Clever Algorithms",
+  "full_title": "Clever Algorithms: Searching, Sorting and Shortest Paths",
+  "area": "thinking",
+  "level": 2,
+  "order": 150,
+  "tagline": "Guessing by halves, searching, sorting cards, sorting networks, shortest routes, counting steps and error-detection magic",
+  "summary": "Discover the clever methods computers use to search, sort, find the shortest way and catch mistakes — and try every one of them yourself with cards, paper and friends. You learn to compare methods by counting their steps, and why a good algorithm can be thousands of times faster than a poor one.",
+  "overview": [
+    "An algorithm is a precise method for doing a job, and some methods are much cleverer than others. If you have to find a word in a dictionary, you do not read every page from the start: you open it in the middle and go left or right. That single idea — throw away half of the possibilities with each question — lets a computer find one name among a million in about twenty steps. This course is about ideas like that: the tricks that make searching, sorting and route-finding fast, and the surprising ways computers check that nothing has gone wrong.",
+    "Each chapter starts with a game or a puzzle you can play without a computer. Guess my number leads to halving; searching a line of hidden cards shows why sorted data is so useful; sorting a hand of cards brings out several different sorting methods; a sorting network drawn in chalk lets six friends sort themselves at once. Then we find the shortest way across a map, learn to count the steps an algorithm takes so that we can compare two methods fairly, and finish with a magic trick in which a hidden extra card reveals which card was flipped — the same idea that protects data on discs and in barcodes.",
+    "What makes this topic hard is that a method has to work every time, not just for the example in front of us, and that \"faster\" needs measuring rather than guessing. So we act algorithms out exactly, step by step, count what we do, and try them on small cases, big cases and awkward cases such as a list that is already sorted.",
+    "Grown-ups can join in the games, which work best with two or more players, and can ask \"Could there be a quicker way?\" and \"How many steps would that take with twice as many cards?\" Most activities need only a pack of playing cards, paper and pencils."
+  ],
+  "prerequisites": [
+    "first-algorithms"
+  ],
+  "outcomes": [
+    "Find a hidden number in as few guesses as possible by halving the range each time, and say why it works.",
+    "Search a line of items one by one, and explain why sorted items can be searched much faster.",
+    "Sort a set of cards using at least two different methods, and describe each method as clear steps.",
+    "Follow a sorting network and explain how several comparisons can happen at the same time.",
+    "Find the shortest route between two places on a map by trying possibilities in a careful order.",
+    "Count the steps an algorithm takes and use the counts to compare two methods for small and large inputs.",
+    "Use a parity check to detect, and sometimes correct, a single mistake in a grid or a code."
+  ],
+  "chapters": [
+    {
+      "slug": "guess-my-number",
+      "title": "Guess my number",
+      "summary": "Playing higher-or-lower, discovering that guessing the middle halves the possibilities, and counting how few guesses we need.",
+      "requires": [
+        "first-algorithms/clear-instructions",
+        "first-algorithms/algorithms-everywhere"
+      ]
+    },
+    {
+      "slug": "searching-a-line",
+      "title": "Searching a line",
+      "summary": "Looking through items one at a time, the best and worst case, and how sorting the items first lets us search by halving.",
+      "requires": [
+        "everyday-algorithms/guess-my-number"
+      ]
+    },
+    {
+      "slug": "sorting-cards",
+      "title": "Sorting cards",
+      "summary": "Putting a hand of cards in order by swapping neighbours, by picking the smallest, and by slotting each card into place, and comparing the methods.",
+      "requires": [
+        "first-algorithms/order-matters",
+        "first-algorithms/repeating-patterns"
+      ]
+    },
+    {
+      "slug": "sorting-networks",
+      "title": "Sorting networks",
+      "summary": "A chalk network on the floor that sorts six people with fixed comparisons, many of them happening at once, and why it always works.",
+      "requires": [
+        "everyday-algorithms/sorting-cards"
+      ]
+    },
+    {
+      "slug": "shortest-way",
+      "title": "The shortest way",
+      "summary": "Maps as dots and lines, finding the shortest route by spreading out from the start, and routes in satnavs and games.",
+      "requires": [
+        "first-algorithms/breaking-it-down"
+      ]
+    },
+    {
+      "slug": "counting-steps",
+      "title": "Counting steps",
+      "summary": "Measuring an algorithm by counting its steps, and seeing how the count grows when the list gets twice or ten times as long.",
+      "requires": [
+        "everyday-algorithms/searching-a-line",
+        "everyday-algorithms/sorting-cards"
+      ]
+    },
+    {
+      "slug": "error-detection-magic",
+      "title": "Error-detection magic",
+      "summary": "A card trick that finds a flipped card with parity, and how check digits on barcodes and books catch mistakes.",
+      "requires": [
+        "first-algorithms/repeating-patterns"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1945,
+      "title": "Merge sort",
+      "detail": "John von Neumann described merge sort, which sorts a list by sorting its two halves and merging them, as an early test program for the stored-program computers then being designed.",
+      "people": [
+        "John von Neumann"
+      ]
+    },
+    {
+      "year": 1946,
+      "title": "Binary search is described",
+      "detail": "In lectures at the Moore School in Philadelphia, John Mauchly described searching a sorted list by halving it, the earliest known description of binary search for computers.",
+      "people": [
+        "John Mauchly"
+      ]
+    },
+    {
+      "year": 1950,
+      "title": "Hamming codes",
+      "detail": "Richard Hamming, frustrated by a computer that stopped whenever it found an error, published codes that use extra check bits to find and correct a single wrong bit automatically.",
+      "people": [
+        "Richard Hamming"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "Dijkstra's shortest path",
+      "detail": "Edsger Dijkstra worked out a method for finding the shortest route between two cities, reportedly in about twenty minutes at a café table in Amsterdam; he published it in 1959 and it still underlies route planners today.",
+      "people": [
+        "Edsger Dijkstra"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "Sorting networks",
+      "detail": "Ken Batcher described sorting networks that compare many pairs of numbers at the same time, an idea used in hardware that has to sort very fast.",
+      "people": [
+        "Ken Batcher"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free classroom activities without computers, including the card-flip magic trick, the sorting network, searching games and sorting with balance scales. For teachers and parents of children aged about 7 to 12."
+    },
+    {
+      "title": "The Power of Computational Thinking: Games, Magic and Puzzles to Help You Become a Computational Thinker",
+      "authors": "Paul Curzon and Peter McOwan",
+      "year": 2017,
+      "note": "Searching, sorting and error detection explained through puzzles and magic tricks, from the team behind cs4fn. For teachers, parents and keen older children."
+    },
+    {
+      "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+      "authors": "Brian Christian and Tom Griffiths",
+      "year": 2016,
+      "note": "How sorting, searching and other algorithms apply to everyday choices, from tidying a sock drawer to choosing a parking space. For adults who want to see the bigger picture."
+    }
+  ],
+  "next": [
+    "algorithms-1"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "turtle-graphics",
+  "title": "Drawing with Code",
+  "full_title": "Drawing with Code: Turtle Graphics",
+  "area": "programming",
+  "level": 2,
+  "order": 130,
+  "tagline": "Forward and turn, angles, regular polygons, nested loops, procedures, pens and colours, stars, spirals and patterns",
+  "summary": "Steer a turtle around the screen with a few lines of Python and draw squares, polygons, stars, spirals and flowers. You discover the rules behind the shapes — why the turns always add up to a full circle — and learn to use loops and procedures to draw a lot with a little code.",
+  "overview": [
+    "A turtle is a little arrow on the screen that carries a pen. You tell it to go forward a number of steps or to turn a number of degrees, and it draws a line wherever it walks. That is all it can do, yet with those two kinds of instruction you can draw almost anything: a house, a snowflake, a star, a spiral or a flower made of a hundred petals. Turtle graphics was invented for children in the 1960s and is still one of the best ways to start writing real code, because every program makes a picture you can check with your own eyes.",
+    "The course builds on the floor robots of stage 1, where you gave a robot moves and quarter turns on a grid. Here the turtle can turn by any angle, so the first chapters are about angles and the rule that a turtle which comes back to where it started, facing the same way, has turned a full 360 degrees. That rule tells us how to draw any regular polygon and, later, any star. Then come repeats inside repeats, procedures — our own new commands such as `square(50)` — pens and colours, and finally patterns that grow from a simple rule.",
+    "The programs are written in Python, using its `turtle` module, and they are kept very short: a handful of lines, typed exactly. This is the first time many children type code rather than snapping blocks, and that brings new kinds of mistake — a missing bracket, a capital letter, a line not indented. These are normal, and each chapter shows the common ones and how the error messages point to them. The other big skill is \"playing turtle\": walking the program yourself, on paper or on the floor, to predict the picture before you run it.",
+    "Grown-ups can help with typing and with reading error messages, and by asking for a prediction before each run: \"What shape do you think this will draw?\" Turtle work also links naturally to school maths — angles, polygons and symmetry — so it is a good place to talk about how the two subjects fit together."
+  ],
+  "prerequisites": [
+    "floor-robots"
+  ],
+  "outcomes": [
+    "Write short Python programs that move a turtle forward and turn it left or right by a given angle.",
+    "Predict the picture a turtle program will draw by playing turtle on paper, and check the prediction by running it.",
+    "Use the rule that a closed path turns through 360 degrees in total to draw any regular polygon with a loop.",
+    "Draw patterns of repeated shapes by putting one loop inside another.",
+    "Define and use procedures with parameters, such as a square or polygon of any size.",
+    "Change the pen's colour, width and position, lift it to move without drawing, and fill shapes with colour.",
+    "Draw stars and spirals by changing angles and lengths, and explain why some angles make stars.",
+    "Read a Python error message to find a typing mistake, and fix it."
+  ],
+  "chapters": [
+    {
+      "slug": "meet-the-turtle",
+      "title": "Meet the turtle",
+      "summary": "Our first Python program: importing the turtle, moving forward and back, turning left and right, and drawing a first line and corner.",
+      "requires": [
+        "floor-robots/left-right-forward",
+        "floor-robots/programming-a-robot"
+      ]
+    },
+    {
+      "slug": "squares-and-angles",
+      "title": "Squares and angles",
+      "summary": "Degrees and turns, drawing squares and rectangles, and how to work out the angle the turtle needs to turn.",
+      "requires": [
+        "turtle-graphics/meet-the-turtle",
+        "floor-robots/quarter-turns"
+      ]
+    },
+    {
+      "slug": "regular-polygons",
+      "title": "Regular polygons",
+      "summary": "Using a loop to draw triangles, pentagons, hexagons and more, and the total turning rule: 360 divided by the number of sides.",
+      "requires": [
+        "turtle-graphics/squares-and-angles",
+        "floor-robots/shortcuts-with-repeat"
+      ]
+    },
+    {
+      "slug": "repeat-inside-repeat",
+      "title": "Repeat inside repeat",
+      "summary": "Nested loops: turning one shape a little at a time to draw a ring, a flower or a pattern of tiles.",
+      "requires": [
+        "turtle-graphics/regular-polygons"
+      ]
+    },
+    {
+      "slug": "procedures",
+      "title": "Procedures",
+      "summary": "Making our own commands with def, giving them parameters such as size and number of sides, and building pictures from them.",
+      "requires": [
+        "turtle-graphics/regular-polygons"
+      ]
+    },
+    {
+      "slug": "pen-and-colour",
+      "title": "Pen and colour",
+      "summary": "Pen up and pen down, moving to a point, pen width, colour names and filling shapes, to draw a scene with several parts.",
+      "requires": [
+        "turtle-graphics/meet-the-turtle",
+        "turtle-graphics/procedures"
+      ]
+    },
+    {
+      "slug": "stars-and-spirals",
+      "title": "Stars and spirals",
+      "summary": "Stars from turns of more than 90 degrees, why some angles close up into a star, and spirals from lines that grow a little longer each time.",
+      "requires": [
+        "turtle-graphics/regular-polygons",
+        "turtle-graphics/repeat-inside-repeat"
+      ]
+    },
+    {
+      "slug": "patterns-from-rules",
+      "title": "Patterns from rules",
+      "summary": "Rich patterns from simple rules: changing a number a little each time round the loop, and combining procedures into larger designs.",
+      "requires": [
+        "turtle-graphics/procedures",
+        "turtle-graphics/pen-and-colour",
+        "turtle-graphics/stars-and-spirals"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1948,
+      "title": "Grey Walter's robot tortoises",
+      "detail": "In Bristol, the neuroscientist William Grey Walter built small wheeled robots, Elmer and Elsie, that wandered about and steered towards light. They were nicknamed tortoises, an early ancestor of the turtle.",
+      "people": [
+        "William Grey Walter"
+      ]
+    },
+    {
+      "year": 1967,
+      "title": "Logo",
+      "detail": "Seymour Papert, Wally Feurzeig and Cynthia Solomon created the Logo programming language for children. Within a few years it gained a turtle — at first a robot on the floor, later a shape on a screen — that drew with commands such as FORWARD 100 and RIGHT 90.",
+      "people": [
+        "Seymour Papert",
+        "Wally Feurzeig",
+        "Cynthia Solomon"
+      ]
+    },
+    {
+      "year": 1980,
+      "title": "Mindstorms",
+      "detail": "Papert's book Mindstorms: Children, Computers, and Powerful Ideas explained 'turtle geometry': children learn about angles and shapes by imagining themselves as the turtle and 'playing turtle'.",
+      "people": [
+        "Seymour Papert"
+      ]
+    },
+    {
+      "year": 1981,
+      "title": "Turtle Geometry",
+      "detail": "Harold Abelson and Andrea diSessa published Turtle Geometry, which showed how much mathematics — from polygons and spirals to curved surfaces — can be explored by programming a turtle.",
+      "people": [
+        "Harold Abelson",
+        "Andrea diSessa"
+      ]
+    },
+    {
+      "year": 1999,
+      "title": "NetLogo",
+      "detail": "Uri Wilensky released NetLogo, in which thousands of turtles follow simple rules at the same time, so that students can model flocks of birds, traffic jams or spreading diseases.",
+      "people": [
+        "Uri Wilensky"
+      ]
+    },
+    {
+      "year": 2008,
+      "title": "A new turtle for Python",
+      "detail": "Python 2.6 and Python 3.0 replaced the old turtle module with an extended one written by Gregor Lingl, the version used in this course, which made turtle graphics a standard part of Python for schools.",
+      "people": [
+        "Gregor Lingl"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "turtle — Turtle graphics (Python documentation)",
+      "authors": "Python Software Foundation",
+      "year": 2025,
+      "note": "The official list of every turtle command, with short examples. A reference for parents and teachers (and curious children) rather than a tutorial."
+    },
+    {
+      "title": "Teach Your Kids to Code: A Parent-Friendly Guide to Python Programming",
+      "authors": "Bryson Payne",
+      "year": 2015,
+      "note": "Starts Python with turtle spirals and shapes and goes on to games. Written for parents and children to work through together, about ages 10 and up."
+    },
+    {
+      "title": "Python for Kids: A Playful Introduction to Programming",
+      "authors": "Jason R. Briggs",
+      "year": 2012,
+      "note": "A friendly first Python book with chapters on drawing with turtles. Suits confident readers of about 10 and over, with help."
+    },
+    {
+      "title": "Mindstorms: Children, Computers, and Powerful Ideas",
+      "authors": "Seymour Papert",
+      "year": 1980,
+      "note": "The classic book behind turtle graphics, about how children learn mathematics by programming. For parents and teachers."
+    },
+    {
+      "title": "Turtle Geometry: The Computer as a Medium for Exploring Mathematics",
+      "authors": "Harold Abelson and Andrea diSessa",
+      "year": 1981,
+      "note": "A university-level exploration of turtle mathematics; a rich source of ideas for teachers and older students who want to go much further."
+    }
+  ],
+  "next": [
+    "python-1"
+  ]
+}

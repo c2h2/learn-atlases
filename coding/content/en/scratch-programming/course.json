@@ -1,0 +1,207 @@
+{
+  "slug": "scratch-programming",
+  "title": "Programming with Scratch",
+  "full_title": "Programming with Scratch: Sprites, Loops and Variables",
+  "area": "programming",
+  "level": 2,
+  "order": 110,
+  "tagline": "Sprites and the stage, events, loops, if–then–else, sensing, variables, broadcasts, lists, clones and debugging",
+  "summary": "Build real programs in Scratch 3.0: sprites that move, talk and react, games that keep score, and stories in which characters send each other messages. Along the way you learn the ideas every programming language shares — events, loops, decisions, variables and lists — and how to find and fix bugs.",
+  "overview": [
+    "Scratch is a programming language made of coloured blocks that snap together like puzzle pieces. Because a block can only fit where it makes sense, you never have to worry about missing brackets or spelling mistakes, and you can put all your attention on the ideas: what should happen, in what order, how many times, and under which conditions. Those ideas are exactly the ones that professional programmers use in Python, JavaScript or any other language, which is why Scratch is such a good place to learn them properly.",
+    "This course follows on from First Block Coding, where you made characters move and tell stories. It starts with a tour of the Scratch editor — the stage, sprites, costumes and the x–y grid — and then adds one big idea per chapter: events that start scripts, loops that repeat, if–then–else to make decisions, sensing blocks that react to the keyboard, the mouse and other sprites, variables that remember a score or a name, broadcasts that let sprites talk to each other, lists that hold many values at once, and clones that make many copies of a sprite. The last chapter is about debugging: how to find out why a program does not do what you expected, and how to fix it calmly.",
+    "Every chapter has scripts written out block by block, so that you can build them yourself and see what happens, and small projects that put the new idea to work. The hardest part of programming is not remembering blocks; it is being exact. A sprite does precisely what the blocks say, in the order they say it, even when that is not what you meant. When something goes wrong, read your script one block at a time and act it out — this is the most useful habit in the whole course.",
+    "Grown-ups can help most by asking questions rather than giving answers: \"What did you expect to happen? What happened instead? Which block made it do that?\" A Scratch account is not needed to work through the course (the offline editor works too); if a child does share projects online, agree together what is safe to put in a project and a username."
+  ],
+  "prerequisites": [
+    "block-coding"
+  ],
+  "outcomes": [
+    "Find your way around the Scratch editor and place sprites on the stage using x and y coordinates.",
+    "Start scripts with events such as the green flag, a key press or a sprite being clicked, and run several scripts at the same time.",
+    "Use repeat, forever and repeat until loops to make a script shorter and to keep something happening.",
+    "Make a sprite decide what to do with if–then and if–then–else blocks and conditions built from sensing blocks.",
+    "Create variables to keep a score, count lives or remember an answer, and change them as the program runs.",
+    "Coordinate several sprites and backdrops with broadcast messages, and store collections of words or numbers in lists.",
+    "Make many copies of a sprite with clones and give each copy its own behaviour.",
+    "Find and fix bugs by predicting what a script should do, watching what it really does and testing one change at a time."
+  ],
+  "chapters": [
+    {
+      "slug": "the-scratch-stage",
+      "title": "The Scratch stage",
+      "summary": "A tour of the Scratch editor: the stage, sprites, costumes and backdrops, and the x–y grid that tells us where everything is.",
+      "requires": [
+        "block-coding/blocks-that-snap",
+        "block-coding/moving-characters"
+      ]
+    },
+    {
+      "slug": "events-and-scripts",
+      "title": "Events and scripts",
+      "summary": "Hat blocks start scripts when the green flag is clicked, a key is pressed or a sprite is clicked, and several scripts can run at once.",
+      "requires": [
+        "scratch-programming/the-scratch-stage",
+        "block-coding/start-with-an-event"
+      ]
+    },
+    {
+      "slug": "loops",
+      "title": "Loops",
+      "summary": "Repeat, forever and repeat until: how loops make scripts shorter, keep a sprite moving and stop when something happens.",
+      "requires": [
+        "scratch-programming/events-and-scripts",
+        "block-coding/repeat-blocks"
+      ]
+    },
+    {
+      "slug": "if-then-else",
+      "title": "If, then, else",
+      "summary": "Conditions that are true or false, and the if–then and if–then–else blocks that let a sprite choose what to do.",
+      "requires": [
+        "scratch-programming/loops"
+      ]
+    },
+    {
+      "slug": "sensing-and-input",
+      "title": "Sensing and input",
+      "summary": "Reacting to keys, the mouse, colours and other sprites, and asking the player a question and using the answer.",
+      "requires": [
+        "scratch-programming/if-then-else"
+      ]
+    },
+    {
+      "slug": "variables",
+      "title": "Variables",
+      "summary": "Making a variable, setting and changing it, showing it on the stage, and using variables for scores, timers and counters.",
+      "requires": [
+        "scratch-programming/loops",
+        "scratch-programming/sensing-and-input"
+      ]
+    },
+    {
+      "slug": "broadcasts",
+      "title": "Broadcasts",
+      "summary": "Sending and receiving messages so that sprites and the stage can take turns, change scenes and tell a story together.",
+      "requires": [
+        "scratch-programming/events-and-scripts",
+        "block-coding/many-characters"
+      ]
+    },
+    {
+      "slug": "lists-in-scratch",
+      "title": "Lists in Scratch",
+      "summary": "Lists that hold many items, adding and removing items, picking one at random, and going through a list item by item.",
+      "requires": [
+        "scratch-programming/variables"
+      ]
+    },
+    {
+      "slug": "clones",
+      "title": "Clones",
+      "summary": "Creating copies of a sprite while the program runs, giving each clone its own job, and deleting clones when they are finished.",
+      "requires": [
+        "scratch-programming/loops",
+        "scratch-programming/variables"
+      ]
+    },
+    {
+      "slug": "debugging-scratch",
+      "title": "Debugging in Scratch",
+      "summary": "Finding out why a script misbehaves: predicting, watching variables, slowing things down, testing one change at a time and asking for help well.",
+      "requires": [
+        "scratch-programming/variables",
+        "scratch-programming/broadcasts",
+        "block-coding/fix-and-improve"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1967,
+      "title": "Logo, a language for children",
+      "detail": "Seymour Papert, Wally Feurzeig and Cynthia Solomon designed Logo so that children could program by giving commands to a 'turtle'. Its idea that children learn by building things they care about is the root of Scratch.",
+      "people": [
+        "Seymour Papert",
+        "Wally Feurzeig",
+        "Cynthia Solomon"
+      ]
+    },
+    {
+      "year": 1980,
+      "title": "Papert's Mindstorms",
+      "detail": "Papert's book Mindstorms: Children, Computers, and Powerful Ideas argued that children should program computers rather than be programmed by them, and inspired a generation of educational programming tools.",
+      "people": [
+        "Seymour Papert"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "LEGO Mindstorms",
+      "detail": "LEGO released the Mindstorms Robotics Invention System, a programmable brick that grew out of research at the MIT Media Lab, where children programmed their models by snapping together picture blocks on screen.",
+      "people": [
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2007,
+      "title": "Scratch is launched",
+      "detail": "The Lifelong Kindergarten group at the MIT Media Lab, led by Mitchel Resnick, released Scratch together with a website where young people could share projects and remix each other's work.",
+      "people": [
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2013,
+      "title": "Scratch 2.0 in the browser",
+      "detail": "Scratch 2.0 moved the editor into the web browser, so that projects could be made and shared online without installing anything, and added the ability to make your own blocks and clones.",
+      "people": []
+    },
+    {
+      "year": 2014,
+      "title": "ScratchJr",
+      "detail": "ScratchJr, a simpler version of Scratch for tablets, was released for children aged about 5 to 7, with picture blocks that join from left to right, so that children can program before they read well.",
+      "people": [
+        "Marina Umaschi Bers",
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "Scratch 3.0",
+      "detail": "Scratch 3.0, the version used in this course, was released in January 2019. It runs on tablets as well as computers and adds extensions such as pen, music, text to speech and the micro:bit.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Scratch (scratch.mit.edu)",
+      "authors": "Scratch Foundation and MIT Media Lab",
+      "year": 2019,
+      "note": "The free Scratch 3.0 editor, with step-by-step tutorials, an offline version and an online community. Children can use it on their own; teachers will find ideas and classroom guides there too."
+    },
+    {
+      "title": "Scratch Programming Playground: Learn to Program by Making Cool Games",
+      "authors": "Al Sweigart",
+      "year": 2016,
+      "note": "Builds complete games in Scratch step by step, explaining each block as it is used. Good for confident readers aged 9 and over and for parents working alongside younger children."
+    },
+    {
+      "title": "Learn to Program with Scratch: A Visual Introduction to Programming with Games, Art, Science, and Math",
+      "authors": "Majed Marji",
+      "year": 2014,
+      "note": "A thorough, chapter-by-chapter introduction to programming ideas through Scratch (written for Scratch 2, but the ideas carry over). Most useful for teachers and older children."
+    },
+    {
+      "title": "Lifelong Kindergarten: Cultivating Creativity through Projects, Passion, Peers, and Play",
+      "authors": "Mitchel Resnick",
+      "year": 2017,
+      "note": "The leader of the Scratch team explains the thinking behind Scratch and how children learn by making things. For parents and teachers."
+    }
+  ],
+  "next": [
+    "animations-and-games",
+    "physical-computing",
+    "python-1"
+  ]
+}

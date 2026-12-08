@@ -1,0 +1,210 @@
+{
+  "slug": "algorithms-2",
+  "title": "Algorithms and Complexity",
+  "full_title": "Algorithms and Complexity",
+  "area": "thinking",
+  "level": 4,
+  "order": 440,
+  "tagline": "Big-O notation, divide and conquer, quicksort, tree traversal, graph search, shortest paths, greedy algorithms, dynamic programming and intractable problems",
+  "summary": "Learn the algorithms at the heart of computer science and how to judge them. You will analyse running time with Big-O, sort with divide and conquer, traverse trees and graphs, find shortest paths, and solve optimisation problems with greedy methods and dynamic programming, and you will meet problems for which no fast algorithm is known.",
+  "overview": [
+    "Searching and Sorting showed that two correct algorithms for the same task can take very different amounts of time. This course turns that observation into a method. Big-O notation describes how the running time of an algorithm grows with the size of its input, and every algorithm in the course is analysed with it. Alongside the analysis come the algorithms themselves, chosen because they recur everywhere: divide and conquer and quicksort, the traversals of trees, breadth-first and depth-first search, Dijkstra's shortest-path algorithm and A*, greedy algorithms, and dynamic programming. Together they cover the algorithms content of A level Computer Science and the 算法与程序设计 content of 高中信息技术, and they are the toolkit for the olympiad course.",
+    "The chapters fall into three groups. The first three are about analysis and sorting: Big-O, the divide-and-conquer pattern with merge sort and binary search revisited as examples, and quicksort, whose average and worst cases differ in an instructive way. The middle three apply the trees and graphs of Data Structures: tree traversals, graph search, and shortest paths in weighted graphs. The last three are about strategies for optimisation problems, where we want the best answer rather than any answer: greedy choices that work when they can be proved safe, dynamic programming that reuses the answers to smaller problems, and finally the problems — such as the travelling salesperson problem — for which no efficient algorithm is known at all.",
+    "Two habits make the difference in this course. The first is to trace every algorithm by hand on a small input before trusting a program, writing down the state of the list, stack, queue or table at each step. The second is to ask, for every algorithm, why it is correct and how its cost grows: correctness arguments here are short (a loop invariant, an induction on the size of the input, an exchange argument for a greedy choice), but they are what separate understanding an algorithm from remembering it. Expect dynamic programming to feel difficult at first; it becomes manageable once you practise stating precisely what each entry of the table means."
+  ],
+  "prerequisites": [
+    "data-structures",
+    "algorithms-1"
+  ],
+  "outcomes": [
+    "Describe the growth of an algorithm's running time with Big-O notation, derive it by counting the steps of loops and recursive calls, and rank common complexity classes from constant to exponential.",
+    "Explain the divide-and-conquer strategy and analyse merge sort and binary search with it.",
+    "Trace quicksort with a given pivot rule and explain why its average case is O(n log n) but its worst case is O(n²).",
+    "Carry out pre-order, in-order and post-order traversals of a binary tree, and breadth-first and depth-first searches of a graph, recording the order in which nodes are visited.",
+    "Find shortest paths in a weighted graph with Dijkstra's algorithm, and explain how A* uses a heuristic to search fewer nodes.",
+    "Recognise when a greedy algorithm gives the best answer and give a counterexample when it does not.",
+    "Solve problems such as coin change, knapsack and longest common subsequence with dynamic programming, stating what each entry of the table means.",
+    "Explain the difference between tractable and intractable problems, and what P, NP and NP-complete mean in outline.",
+    "Choose an appropriate algorithm for a problem and justify the choice by its time and memory requirements."
+  ],
+  "chapters": [
+    {
+      "slug": "big-o-notation",
+      "title": "Big-O notation",
+      "summary": "Measuring how running time and memory grow with input size: counting steps, Big-O and its rules, common classes from O(1) to O(2ⁿ), and best, average and worst cases.",
+      "requires": [
+        "data-structures/arrays-and-lists",
+        "data-structures/hash-tables"
+      ]
+    },
+    {
+      "slug": "divide-and-conquer",
+      "title": "Divide and conquer",
+      "summary": "Splitting a problem into smaller problems of the same kind, solving them recursively and combining the answers, with merge sort, binary search and fast powers as examples.",
+      "requires": [
+        "algorithms-2/big-o-notation"
+      ]
+    },
+    {
+      "slug": "quicksort",
+      "title": "Quicksort",
+      "summary": "Partitioning around a pivot, tracing quicksort step by step, why its average case is O(n log n) and its worst case O(n²), and how the choice of pivot matters.",
+      "requires": [
+        "algorithms-2/divide-and-conquer"
+      ]
+    },
+    {
+      "slug": "tree-traversal",
+      "title": "Tree traversal",
+      "summary": "Pre-order, in-order and post-order traversal of binary trees, recursively and with a stack, level-order traversal with a queue, and uses such as expression trees.",
+      "requires": [
+        "algorithms-2/divide-and-conquer",
+        "data-structures/binary-search-trees",
+        "data-structures/stacks",
+        "data-structures/queues"
+      ]
+    },
+    {
+      "slug": "graph-search",
+      "title": "Graph search",
+      "summary": "Breadth-first search with a queue and depth-first search with a stack or recursion: visiting every vertex, finding routes, counting components and detecting cycles.",
+      "requires": [
+        "algorithms-2/tree-traversal",
+        "data-structures/graphs"
+      ]
+    },
+    {
+      "slug": "shortest-paths",
+      "title": "Shortest paths",
+      "summary": "Dijkstra's algorithm on weighted graphs, traced in a table and implemented with a priority queue, why it fails with negative weights, and the A* algorithm with a heuristic.",
+      "requires": [
+        "algorithms-2/graph-search"
+      ]
+    },
+    {
+      "slug": "greedy-algorithms",
+      "title": "Greedy algorithms",
+      "summary": "Making the best-looking choice at each step: coin change, activity selection and minimum spanning trees, and how to prove a greedy choice safe or find a counterexample.",
+      "requires": [
+        "algorithms-2/big-o-notation",
+        "algorithms-2/shortest-paths"
+      ]
+    },
+    {
+      "slug": "dynamic-programming",
+      "title": "Dynamic programming",
+      "summary": "Reusing the answers to overlapping subproblems: memoisation and tables, Fibonacci numbers, coin change, the knapsack problem and longest common subsequence.",
+      "requires": [
+        "algorithms-2/divide-and-conquer",
+        "algorithms-2/greedy-algorithms"
+      ]
+    },
+    {
+      "slug": "intractable-problems",
+      "title": "Intractable problems",
+      "summary": "Problems with no known fast algorithm: the travelling salesperson problem, exponential growth, the classes P and NP, NP-completeness, and heuristics that give good-enough answers.",
+      "requires": [
+        "algorithms-2/dynamic-programming"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1945,
+      "title": "Merge sort",
+      "detail": "John von Neumann wrote a merge sort program for the EDVAC, one of the first programs designed for a stored-program computer and an early example of divide and conquer.",
+      "people": [
+        "John von Neumann"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "Kruskal's algorithm",
+      "detail": "Joseph Kruskal published a greedy method for the shortest spanning subtree of a graph: repeatedly add the cheapest edge that does not make a cycle.",
+      "people": [
+        "Joseph Kruskal"
+      ]
+    },
+    {
+      "year": 1957,
+      "title": "Dynamic programming",
+      "detail": "Richard Bellman's book Dynamic Programming set out the principle of optimality: an optimal solution is built from optimal solutions to its subproblems.",
+      "people": [
+        "Richard Bellman"
+      ]
+    },
+    {
+      "year": 1959,
+      "title": "Dijkstra's shortest-path algorithm",
+      "detail": "Edsger Dijkstra published \"A note on two problems in connexion with graphs\", giving his algorithm for shortest paths and a method for minimum spanning trees; he later said he had designed the shortest-path algorithm in about twenty minutes, without pencil and paper.",
+      "people": [
+        "Edsger Dijkstra"
+      ]
+    },
+    {
+      "year": 1961,
+      "title": "Quicksort",
+      "detail": "Tony Hoare, who had devised quicksort in 1959 while working on machine translation in Moscow, published it as Algorithm 64 in Communications of the ACM.",
+      "people": [
+        "C. A. R. Hoare"
+      ]
+    },
+    {
+      "year": 1965,
+      "title": "Measuring complexity",
+      "detail": "Juris Hartmanis and Richard Stearns's paper \"On the computational complexity of algorithms\" founded complexity theory, and in the same year Jack Edmonds argued that \"good\" algorithms are those whose running time grows polynomially.",
+      "people": [
+        "Juris Hartmanis",
+        "Richard Stearns",
+        "Jack Edmonds"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "NP-completeness",
+      "detail": "Stephen Cook showed that the satisfiability problem is NP-complete; in 1972 Richard Karp showed that 21 well-known problems are NP-complete too, so a fast algorithm for any one of them would give fast algorithms for all.",
+      "people": [
+        "Stephen Cook",
+        "Richard Karp"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Big-O, Big-Omega and Big-Theta",
+      "detail": "Donald Knuth's note \"Big Omicron and big Omega and big Theta\" fixed the meanings of the three notations that computer scientists now use to describe the growth of running times.",
+      "people": [
+        "Donald Knuth"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Introduction to Algorithms",
+      "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein",
+      "year": 2022,
+      "note": "Fourth edition, known as CLRS. The standard university reference; its chapters on sorting, graph algorithms, dynamic programming and NP-completeness are the extension reading for this course."
+    },
+    {
+      "title": "Algorithms",
+      "authors": "Robert Sedgewick and Kevin Wayne",
+      "year": 2011,
+      "note": "Fourth edition, with a free companion website. Clear pictures of every algorithm at work; the code is in Java, but it reads easily for anyone who knows Python."
+    },
+    {
+      "title": "The Algorithm Design Manual",
+      "authors": "Steven S. Skiena",
+      "year": 2020,
+      "note": "Third edition. Practical advice on recognising which algorithm a problem needs, with war stories from real projects; good for students heading towards contests or university."
+    },
+    {
+      "title": "Algorithm Design",
+      "authors": "Jon Kleinberg and Éva Tardos",
+      "year": 2005,
+      "note": "Especially good on greedy algorithms, dynamic programming and intractability, with careful proofs; for strong students and teachers."
+    }
+  ],
+  "next": [
+    "theory-of-computation",
+    "olympiad-problem-solving"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "floor-robots",
+  "title": "Robots and Directions",
+  "full_title": "Robots, Directions and Grids",
+  "area": "programming",
+  "level": 1,
+  "order": 20,
+  "tagline": "Left and right, grids, planning routes, programming a floor robot, quarter turns, repeat and robot challenges",
+  "summary": "Children steer a friend, a toy and then a programmable floor robot across a grid. They plan routes square by square, enter them as a program, predict where the robot will stop, use repeat to shorten long programs and fix routes that go wrong.",
+  "overview": [
+    "A floor robot is a small programmable toy with arrow buttons: you press a sequence of moves and turns, press go, and it carries them out one by one. It is an ideal first computer to program, because a child can see every instruction happen and can stand exactly where the robot stands. This course follows Instructions and Algorithms and turns its ideas (exact instructions, order and bugs) into programs that a machine carries out.",
+    "It starts with the words for direction (forward, backward, left and right) and with grids, so that children can describe where something is and count squares. Then they plan routes on paper, enter them into a robot and meet the idea that trips up most beginners: a turn happens on the spot, changing the way the robot faces but not the square it is on. The later chapters shorten programs with repeat and finish with challenges (mazes, treasure hunts and going round shapes) that use everything together.",
+    "No robot is needed. A child can be the robot, following arrow cards on a floor grid made of tape or paving slabs, or can move a toy across a grid drawn on squared paper; the lessons give each activity in a form that works without a robot, and any arrow-button floor robot works for the rest. The hardest moment is turning: when the robot faces you, its left is your right. Let children walk the route themselves, turn their body or the paper to match the robot, and say where it will stop before they press go. A wrong route is a bug to find, not a mistake to hide."
+  ],
+  "prerequisites": [
+    "first-algorithms"
+  ],
+  "outcomes": [
+    "Tell left from right, and use forward, backward, turn left and turn right to move a person or a toy.",
+    "Count squares on a grid and describe where something is.",
+    "Plan a route from a start square to a target, going round obstacles, and write it as a list of arrows.",
+    "Enter a sequence of instructions into a floor robot, predict where it will stop and then test it.",
+    "Explain that a quarter turn changes the way the robot faces but not the square it is on.",
+    "Use repeat to make a program shorter, such as 'repeat 4 times: forward 1, turn right' to go all the way round a square.",
+    "Find and fix the bug in a route that does not reach its target.",
+    "Solve robot challenges such as mazes and treasure hunts, and compare two routes to see which is shorter."
+  ],
+  "chapters": [
+    {
+      "slug": "left-right-forward",
+      "title": "Forward, back, left and right",
+      "summary": "We learn which way is left and which is right, and steer a friend or a toy with the words forward, backward, turn left and turn right.",
+      "requires": [
+        "first-algorithms/clear-instructions"
+      ]
+    },
+    {
+      "slug": "grids-and-squares",
+      "title": "Grids and squares",
+      "summary": "A grid is a pattern of squares in rows and columns. We count squares, find things on a grid map and say how to get from one square to another.",
+      "requires": [
+        "floor-robots/left-right-forward"
+      ]
+    },
+    {
+      "slug": "planning-a-route",
+      "title": "Planning a route",
+      "summary": "We plan a way from a start square to a target, step by step, go round things in the way and write the route as a list of arrows.",
+      "requires": [
+        "floor-robots/grids-and-squares",
+        "first-algorithms/order-matters"
+      ]
+    },
+    {
+      "slug": "programming-a-robot",
+      "title": "Programming a floor robot",
+      "summary": "We press the robot's buttons to give it a program, clear its memory, say where it will stop and press go to test our idea.",
+      "requires": [
+        "floor-robots/planning-a-route"
+      ]
+    },
+    {
+      "slug": "quarter-turns",
+      "title": "Turning on the spot",
+      "summary": "A robot turns without leaving its square. We practise quarter, half and whole turns and keep track of which way the robot is facing.",
+      "requires": [
+        "floor-robots/programming-a-robot"
+      ]
+    },
+    {
+      "slug": "shortcuts-with-repeat",
+      "title": "Shortcuts with repeat",
+      "summary": "Long programs often have steps that come again and again. We write them with repeat, and send the robot round a square with only a few instructions.",
+      "requires": [
+        "floor-robots/quarter-turns",
+        "first-algorithms/repeating-patterns"
+      ]
+    },
+    {
+      "slug": "robot-challenges",
+      "title": "Robot challenges",
+      "summary": "Mazes, treasure hunts and delivery jobs that use everything in the course, with routes to compare and bugs to find and fix.",
+      "requires": [
+        "floor-robots/shortcuts-with-repeat",
+        "first-algorithms/finding-and-fixing-bugs"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1949,
+      "title": "Grey Walter's robot tortoises",
+      "detail": "In Bristol, the brain scientist William Grey Walter built two small battery-powered robots, Elmer and Elsie, that wandered across the floor and steered towards light. They showed that a machine following very simple rules could move about in a surprisingly lifelike way.",
+      "people": [
+        "W. Grey Walter"
+      ]
+    },
+    {
+      "year": 1967,
+      "title": "Logo and the turtle",
+      "detail": "Wally Feurzeig, Seymour Papert and Cynthia Solomon designed Logo, a programming language for children. Commands such as FORWARD and RIGHT steered a 'turtle': a robot that crawled across the floor drawing with a pen, and later a little shape on the screen.",
+      "people": [
+        "Wally Feurzeig",
+        "Seymour Papert",
+        "Cynthia Solomon"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "Planning a route for Shakey",
+      "detail": "At the Stanford Research Institute, Peter Hart, Nils Nilsson and Bertram Raphael published the A* method for finding a shortest route, made so that Shakey, one of the first mobile robots, could plan its way around the rooms it worked in. Route planners in maps and games still use ideas from it.",
+      "people": [
+        "Peter Hart",
+        "Nils Nilsson",
+        "Bertram Raphael"
+      ]
+    },
+    {
+      "year": 1979,
+      "title": "Big Trak",
+      "detail": "Milton Bradley sold Big Trak, a toy vehicle with a keypad on its back. Children typed in a list of moves and turns, pressed GO and watched it carry them out: a floor robot in many homes long before floor robots came into classrooms.",
+      "people": []
+    },
+    {
+      "year": 1980,
+      "title": "Mindstorms",
+      "detail": "Seymour Papert's book Mindstorms: Children, Computers, and Powerful Ideas argued that children learn deeply by programming a turtle, and by 'playing turtle': walking the route themselves to work out what to tell it.",
+      "people": [
+        "Seymour Papert"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Mindstorms: Children, Computers, and Powerful Ideas",
+      "authors": "Seymour Papert",
+      "year": 1980,
+      "note": "For grown-ups: the classic book behind turtles, floor robots and learning by programming, and the source of 'playing turtle', which this course uses throughout."
+    },
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free activities without computers, including games in which children give and follow exact instructions; good for teachers looking for robot-free versions of the activities here."
+    },
+    {
+      "title": "Hello Ruby: Adventures in Coding",
+      "authors": "Linda Liukas",
+      "year": 2015,
+      "note": "A story with activities on sequences and repeats that pair well with robot work; read it together at ages 5–7."
+    }
+  ],
+  "next": [
+    "block-coding",
+    "turtle-graphics"
+  ]
+}

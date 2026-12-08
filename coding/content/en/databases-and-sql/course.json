@@ -1,0 +1,180 @@
+{
+  "slug": "databases-and-sql",
+  "title": "Databases and SQL",
+  "full_title": "Databases and SQL",
+  "area": "data",
+  "level": 4,
+  "order": 480,
+  "tagline": "Relational databases, tables and keys, SELECT queries, joins, inserting and updating, entity–relationship design, normalisation, integrity and privacy",
+  "summary": "Learn how organisations store and question large amounts of data. You will design relational databases with keys and relationships, write SQL to query, join and change tables, normalise a design to third normal form, and explain how databases keep data correct, secure and private.",
+  "overview": [
+    "Working with Data kept data in spreadsheets and Python lists, which works well for a few hundred rows that one person looks after. A school's records of students, classes and marks, a shop's stock and orders, or a library's books and loans need something sturdier: a database that stores the data once, keeps it consistent while many people use it at the same time, and answers questions about it quickly. Almost every website and app you use is backed by one. This course teaches relational databases, which store data in linked tables, and SQL, the language used to query and change them. It covers the databases content of GCSE and A level Computer Science and the 数据管理与分析 parts of 高中信息技术.",
+    "The course moves from using a database to designing one. After seeing why databases exist, we meet tables, records, fields and the keys that identify records and link tables together. Most of the middle of the course is SQL: SELECT queries with conditions, sorting and aggregate functions; joins that combine tables; and INSERT, UPDATE and DELETE to change data. Every query is run with SQLite, which is built into Python, so you can try each one on a small sample database and see its result. The last three chapters are about design and responsibility: drawing entity–relationship diagrams, normalising tables to remove repeated data, and keeping data correct, safe from attack and private, as data protection law requires.",
+    "SQL is short and readable, but it is easy to write a query that runs and gives the wrong answer — a join that matches too many rows, or a condition that quietly misses missing values. The habit to build is to predict the result of each query on a small table before running it, and to check row counts. Database design is a matter of judgement as much as rules; the normalisation chapter gives the rules, and the exercises practise the judgement on realistic, fictional data."
+  ],
+  "prerequisites": [
+    "working-with-data"
+  ],
+  "outcomes": [
+    "Explain why databases are used instead of flat files or spreadsheets, including the problems of data redundancy and inconsistency.",
+    "Identify entities, attributes, primary keys, foreign keys and composite keys in a relational database.",
+    "Write SQL SELECT queries with WHERE, ORDER BY, LIKE, aggregate functions and GROUP BY, and predict their results.",
+    "Combine tables with inner joins, and explain what an outer join adds.",
+    "Create tables and change data with CREATE TABLE, INSERT, UPDATE and DELETE, using constraints to keep data valid.",
+    "Design a database from a description using entity–relationship diagrams, resolving many-to-many relationships with a link table.",
+    "Normalise a set of tables to third normal form and explain what problem each step removes.",
+    "Explain how transactions, referential integrity, access control and parameterised queries protect data, and what data protection law requires."
+  ],
+  "chapters": [
+    {
+      "slug": "why-databases",
+      "title": "Why databases?",
+      "summary": "From flat files and spreadsheets to databases: redundancy and inconsistency, what a database management system does, and how databases sit behind websites and apps.",
+      "requires": [
+        "working-with-data/spreadsheets",
+        "working-with-data/data-in-python"
+      ]
+    },
+    {
+      "slug": "tables-and-keys",
+      "title": "Tables and keys",
+      "summary": "Tables, records and fields, data types, primary keys, foreign keys and composite keys, and how keys link tables in a relational database.",
+      "requires": [
+        "databases-and-sql/why-databases"
+      ]
+    },
+    {
+      "slug": "select-queries",
+      "title": "SELECT queries",
+      "summary": "Asking questions in SQL: SELECT, FROM and WHERE, comparison and logical operators, LIKE, ORDER BY, aggregate functions, GROUP BY and HAVING, run in SQLite from Python.",
+      "requires": [
+        "databases-and-sql/tables-and-keys",
+        "working-with-data/asking-questions-of-data"
+      ]
+    },
+    {
+      "slug": "joins",
+      "title": "Joins",
+      "summary": "Combining tables with inner joins on keys, joining three tables, left outer joins and missing matches, and checking that a join returns the rows you expect.",
+      "requires": [
+        "databases-and-sql/select-queries"
+      ]
+    },
+    {
+      "slug": "changing-data",
+      "title": "Changing data",
+      "summary": "CREATE TABLE with constraints, INSERT, UPDATE and DELETE, the danger of a missing WHERE clause, and transactions that commit or roll back.",
+      "requires": [
+        "databases-and-sql/select-queries"
+      ]
+    },
+    {
+      "slug": "database-design",
+      "title": "Database design",
+      "summary": "From a description to tables: entities and relationships, entity–relationship diagrams, one-to-many and many-to-many relationships, and link tables.",
+      "requires": [
+        "databases-and-sql/tables-and-keys",
+        "databases-and-sql/joins"
+      ]
+    },
+    {
+      "slug": "normalisation",
+      "title": "Normalisation",
+      "summary": "Removing repeated data step by step: update, insertion and deletion anomalies, first, second and third normal form, and when to stop.",
+      "requires": [
+        "databases-and-sql/database-design"
+      ]
+    },
+    {
+      "slug": "integrity-and-privacy",
+      "title": "Integrity and privacy",
+      "summary": "Validation, referential integrity and transactions, users and permissions, SQL injection and parameterised queries as the defence, backups, and the principles of data protection law.",
+      "requires": [
+        "databases-and-sql/changing-data",
+        "databases-and-sql/normalisation"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1970,
+      "title": "The relational model",
+      "detail": "Edgar F. Codd, at IBM, published \"A Relational Model of Data for Large Shared Data Banks\", proposing that data be stored as tables of rows and columns and queried without knowing how it is laid out on disk.",
+      "people": [
+        "Edgar F. Codd"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "Normal forms",
+      "detail": "Codd's paper \"Further normalization of the data base relational model\" defined the second and third normal forms used to remove repeated data from a design.",
+      "people": [
+        "Edgar F. Codd"
+      ]
+    },
+    {
+      "year": 1974,
+      "title": "SEQUEL",
+      "detail": "Donald Chamberlin and Raymond Boyce at IBM described SEQUEL, an English-like query language for relational databases; renamed SQL, it became the standard database language.",
+      "people": [
+        "Donald Chamberlin",
+        "Raymond Boyce"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Entity–relationship diagrams",
+      "detail": "Peter Chen's paper \"The Entity-Relationship Model — Toward a Unified View of Data\" introduced the diagrams of entities and relationships still used to design databases.",
+      "people": [
+        "Peter Chen"
+      ]
+    },
+    {
+      "year": 1986,
+      "title": "SQL becomes a standard",
+      "detail": "The American National Standards Institute adopted SQL as a standard in 1986, and ISO followed in 1987, so that queries could be moved between database systems from different makers.",
+      "people": []
+    },
+    {
+      "year": 2000,
+      "title": "SQLite",
+      "detail": "D. Richard Hipp released SQLite, a small database engine that stores a whole database in one file; it is built into Python and into most phones, and is the database used in this course.",
+      "people": [
+        "D. Richard Hipp"
+      ]
+    },
+    {
+      "year": 2018,
+      "title": "The GDPR applies",
+      "detail": "The European Union's General Data Protection Regulation began to apply on 25 May 2018, setting rules on how organisations collect, store and use personal data; the UK passed its Data Protection Act 2018 at the same time.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Learning SQL",
+      "authors": "Alan Beaulieu",
+      "year": 2020,
+      "note": "Third edition. A clear, practical introduction to SQL queries, joins and changing data; good for students who want more practice than the course gives."
+    },
+    {
+      "title": "Head First SQL",
+      "authors": "Lynn Beighley",
+      "year": 2007,
+      "note": "A visual, informal first book on SQL and table design, with plenty of exercises; suits students who like a light touch."
+    },
+    {
+      "title": "Database System Concepts",
+      "authors": "Abraham Silberschatz, Henry F. Korth and S. Sudarshan",
+      "year": 2019,
+      "note": "Seventh edition. The standard university textbook on relational design, SQL, normalisation and transactions; extension reading and a reference for teachers."
+    },
+    {
+      "title": "数据库系统概论",
+      "authors": "王珊, 萨师煊",
+      "year": 2014,
+      "note": "Fifth edition. The standard Chinese university textbook on databases, covering the relational model, SQL and normalisation; useful for students in China."
+    }
+  ],
+  "next": []
+}

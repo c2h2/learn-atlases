@@ -1,0 +1,184 @@
+{
+  "slug": "physical-computing",
+  "title": "Physical Computing",
+  "full_title": "Physical Computing: Lights, Buttons and Sensors",
+  "area": "creative",
+  "level": 2,
+  "order": 180,
+  "tagline": "Microcontrollers, lights and displays, buttons, sensors, sound and music, radio messages and building a gadget",
+  "summary": "Program a small computer you can hold in your hand, such as the BBC micro:bit, to light up, play tunes, respond to buttons and shaking, measure light and temperature, and send radio messages to a friend. You finish by designing and building a gadget of your own.",
+  "overview": [
+    "Most computers in the world do not look like computers at all. They are tiny chips called microcontrollers, hidden inside washing machines, toys, traffic lights and watches, where they read sensors and switch things on and off. Physical computing means programming one of these small computers to sense the real world and do something in it. It is exciting because the result is not just on a screen: a light blinks, a buzzer plays, a gadget reacts when you shake it or when it gets dark.",
+    "The course uses a small, low-cost board with lights, buttons and sensors built in; the examples use the BBC micro:bit, programmed with blocks in Microsoft MakeCode or with the micro:bit extension in Scratch, and the ideas carry over to other boards. It starts with what a microcontroller is and how a program gets onto it, then lights up the LED display, reads buttons, measures light, temperature, movement and direction with sensors, and plays sounds and music. Radio messages let two boards talk to each other, and the last chapter puts everything together to plan, build and test a gadget such as a step counter, a night light or a reaction game.",
+    "The programming ideas are the same as in Scratch — events, loops, if–then–else and variables — but the real world adds new puzzles. A sensor reading jumps about, a button press may be counted twice, and a gadget that works on the desk may not work in a coat pocket. We learn to test with real readings, show values on the display, and change one thing at a time. If no board is available, the on-screen simulator in the editor runs most of the examples.",
+    "Grown-ups can help by keeping kits organised and by talking through safety: the kits in this course run on small batteries or a USB cable and are safe to handle, but batteries must be put in the right way round, never shorted with metal, and never connected to mains electricity. Building a gadget for someone in the family — a reminder light, a game, a doorbell — is a lovely final project."
+  ],
+  "prerequisites": [
+    "scratch-programming"
+  ],
+  "outcomes": [
+    "Explain what a microcontroller is, find examples in everyday objects, and transfer a program onto a board.",
+    "Show pictures, numbers and scrolling text on an LED display, using loops to animate them.",
+    "Program a gadget to react when its buttons are pressed, using events and if–then–else.",
+    "Read sensors for light, temperature, movement and direction, and use their values to make decisions.",
+    "Play notes, tunes and sound effects from a program.",
+    "Send and receive radio messages between two boards to make a simple multiplayer game or messenger.",
+    "Plan, build, test and improve a small gadget that senses something and responds to it.",
+    "Handle the kit and its batteries safely."
+  ],
+  "chapters": [
+    {
+      "slug": "microcontrollers",
+      "title": "Microcontrollers",
+      "summary": "Tiny computers hidden in everyday things, a tour of a micro:bit-style board, and writing a first program and copying it onto the board.",
+      "requires": [
+        "scratch-programming/events-and-scripts"
+      ]
+    },
+    {
+      "slug": "lights-and-displays",
+      "title": "Lights and displays",
+      "summary": "Lighting LEDs one by one, showing icons, numbers and scrolling text, and making animations with loops and pauses.",
+      "requires": [
+        "physical-computing/microcontrollers",
+        "scratch-programming/loops"
+      ]
+    },
+    {
+      "slug": "buttons-and-inputs",
+      "title": "Buttons and inputs",
+      "summary": "Reacting to button presses and touch, pressing two buttons at once, and counting presses with a variable.",
+      "requires": [
+        "physical-computing/lights-and-displays",
+        "scratch-programming/if-then-else",
+        "scratch-programming/variables"
+      ]
+    },
+    {
+      "slug": "sensors",
+      "title": "Sensors",
+      "summary": "Measuring light, temperature, movement and direction, showing sensor readings, and using thresholds to decide what to do.",
+      "requires": [
+        "physical-computing/buttons-and-inputs",
+        "scratch-programming/sensing-and-input"
+      ]
+    },
+    {
+      "slug": "sound-and-music",
+      "title": "Sound and music",
+      "summary": "Playing notes and rests, building a tune from a sequence of notes, and adding sound effects that react to inputs.",
+      "requires": [
+        "physical-computing/microcontrollers",
+        "scratch-programming/loops"
+      ]
+    },
+    {
+      "slug": "radio-messages",
+      "title": "Radio messages",
+      "summary": "Sending numbers and words between boards by radio, choosing a group, and making a two-player game or a classroom messenger.",
+      "requires": [
+        "physical-computing/buttons-and-inputs",
+        "scratch-programming/broadcasts"
+      ]
+    },
+    {
+      "slug": "building-a-gadget",
+      "title": "Building a gadget",
+      "summary": "Designing a gadget for a real purpose, building and testing it step by step, fixing problems and showing it to others.",
+      "requires": [
+        "physical-computing/sensors",
+        "physical-computing/radio-messages",
+        "scratch-programming/debugging-scratch"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1971,
+      "title": "A computer on a chip",
+      "detail": "Intel's 4004, designed by Federico Faggin, Ted Hoff, Stanley Mazor and Masatoshi Shima, put the processor of a computer on a single chip. It was made for a desk calculator, and chips like it soon appeared in all kinds of machines.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Stanley Mazor",
+        "Masatoshi Shima"
+      ]
+    },
+    {
+      "year": 1981,
+      "title": "The BBC Micro",
+      "detail": "The BBC Micro, built by Acorn Computers for the BBC's computer literacy project, went into many British schools. Its sockets for connecting lights, switches and sensors made it popular for early classroom control projects.",
+      "people": [
+        "Sophie Wilson",
+        "Steve Furber"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "LEGO Mindstorms",
+      "detail": "LEGO released Mindstorms, a programmable brick with motors and sensors that grew out of research at the MIT Media Lab, letting children build and program their own robots.",
+      "people": [
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2005,
+      "title": "Arduino",
+      "detail": "A team at the Interaction Design Institute Ivrea in Italy created Arduino, a cheap, open microcontroller board meant for artists, designers and students rather than engineers.",
+      "people": [
+        "Massimo Banzi",
+        "David Cuartielles"
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "Raspberry Pi",
+      "detail": "The Raspberry Pi Foundation launched a credit-card-sized computer costing about 35 US dollars, with pins for connecting electronics, to bring back the hands-on computing of the BBC Micro years.",
+      "people": [
+        "Eben Upton"
+      ]
+    },
+    {
+      "year": 2016,
+      "title": "The BBC micro:bit",
+      "detail": "The BBC and its partners gave a micro:bit to about a million children starting secondary school in the UK: a pocket-sized board with an LED display, two buttons, an accelerometer, a compass and radio.",
+      "people": []
+    },
+    {
+      "year": 2020,
+      "title": "micro:bit V2",
+      "detail": "A new version of the micro:bit added a microphone, a speaker and a touch-sensitive logo, so that gadgets could listen to and make sounds without extra parts.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "micro:bit (microbit.org) and Microsoft MakeCode",
+      "authors": "Micro:bit Educational Foundation; Microsoft",
+      "year": 2016,
+      "note": "Free online editors with a simulator, plus projects and lesson plans for the micro:bit. Children can follow the projects with a little help; teachers will find complete units of work."
+    },
+    {
+      "title": "The Official BBC micro:bit User Guide",
+      "authors": "Gareth Halfacree",
+      "year": 2017,
+      "note": "Explains the board, its sensors and its pins, with projects in blocks, JavaScript and Python. For parents, teachers and older children."
+    },
+    {
+      "title": "Programming the BBC micro:bit: Getting Started with MicroPython",
+      "authors": "Simon Monk",
+      "year": 2017,
+      "note": "For children ready to move from blocks to typed code on the micro:bit, and for adults supporting them."
+    },
+    {
+      "title": "Getting Started with Arduino",
+      "authors": "Massimo Banzi",
+      "year": 2008,
+      "note": "A short introduction by one of Arduino's creators to building circuits and programming a microcontroller. For teenagers and adults who want to go further after the micro:bit."
+    }
+  ],
+  "next": [
+    "computer-hardware",
+    "software-projects"
+  ]
+}

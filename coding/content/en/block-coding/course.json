@@ -1,0 +1,169 @@
+{
+  "slug": "block-coding",
+  "title": "First Block Coding",
+  "full_title": "First Block Coding: Stories and Animations",
+  "area": "programming",
+  "level": 1,
+  "order": 30,
+  "tagline": "Blocks that snap, start events, moving characters, repeat, sounds and speech, several characters, stories and debugging",
+  "summary": "Children make their first programs on a tablet or computer by snapping picture blocks together. They start scripts with events, move characters, use repeat, add sounds and speech, make several characters act at once and build a short animated story, then find and fix what goes wrong.",
+  "overview": [
+    "Block coding lets children who are only starting to read write real programs: each instruction is a picture block, and a program is a row of blocks that snap together. The course uses an app made for this age, such as ScratchJr, but the ideas work in any block-coding tool. It follows Robots and Directions, so children already know that a program is a sequence of instructions that a machine follows exactly; now the machine is a character on a screen.",
+    "The chapters take one idea at a time: blocks that snap together and run in order; an event, such as tapping the green flag, that starts a script; moving and turning a character; repeat blocks; sounds and speech bubbles; and several characters, each with scripts of its own, all running at the same time. The last two chapters bring these together in a short animated story with a beginning, a middle and an end, and in the habit every programmer needs: testing, finding bugs and making things better.",
+    "At this age the screen is the exciting part, and the thinking can get lost in it. Each lesson starts with a plan in words or pictures and asks children to say what the character will do before they tap. The lessons describe block programs in words and as short instruction lists rather than screenshots, so that they can be read aloud. A grown-up can help by sitting alongside, asking 'what do you think will happen?', and letting the child keep hold of the tablet: the fixing is the learning. The course leads on to Scratch Programming at stage 2."
+  ],
+  "prerequisites": [
+    "floor-robots"
+  ],
+  "outcomes": [
+    "Build a short script by snapping blocks together, and say what each block does.",
+    "Start a script with an event, such as tapping the green flag or tapping a character.",
+    "Move and turn a character to reach a chosen place on the screen.",
+    "Use a repeat block instead of the same block many times over.",
+    "Add sounds and speech bubbles, and use wait blocks so that things happen at the right moment.",
+    "Give two or more characters scripts that run at the same time.",
+    "Plan and make a short animated story with a beginning, a middle and an end.",
+    "Test a project, find a bug and fix it, and suggest one way to make it better."
+  ],
+  "chapters": [
+    {
+      "slug": "blocks-that-snap",
+      "title": "Blocks that snap together",
+      "summary": "In block coding each instruction is a block. We snap blocks into a row, run them in order and see that a script is a program, just like a robot's.",
+      "requires": [
+        "floor-robots/programming-a-robot"
+      ]
+    },
+    {
+      "slug": "start-with-an-event",
+      "title": "Starting with an event",
+      "summary": "A script waits until something happens, such as tapping the green flag or tapping a character. We choose how each script starts.",
+      "requires": [
+        "block-coding/blocks-that-snap"
+      ]
+    },
+    {
+      "slug": "moving-characters",
+      "title": "Moving characters",
+      "summary": "We move a character up, down, left and right, turn it and send it back home, counting steps on the screen's grid as we did on the floor.",
+      "requires": [
+        "block-coding/start-with-an-event",
+        "floor-robots/quarter-turns"
+      ]
+    },
+    {
+      "slug": "repeat-blocks",
+      "title": "Repeat blocks",
+      "summary": "A repeat block runs the blocks inside it again and again. We make characters hop, spin and dance with fewer blocks.",
+      "requires": [
+        "block-coding/moving-characters",
+        "floor-robots/shortcuts-with-repeat"
+      ]
+    },
+    {
+      "slug": "sounds-and-speech",
+      "title": "Sounds and speech bubbles",
+      "summary": "Characters can say things in speech bubbles and play sounds we record ourselves. We use wait blocks to get the timing right.",
+      "requires": [
+        "block-coding/start-with-an-event"
+      ]
+    },
+    {
+      "slug": "many-characters",
+      "title": "More than one character",
+      "summary": "Each character has scripts of its own, and they can all run at the same time. We make two characters meet, chat and race.",
+      "requires": [
+        "block-coding/moving-characters"
+      ]
+    },
+    {
+      "slug": "telling-a-story",
+      "title": "Telling a story",
+      "summary": "We plan a short story in pictures, split it into scenes and build it with characters, backgrounds, movement and speech.",
+      "requires": [
+        "block-coding/many-characters",
+        "block-coding/sounds-and-speech",
+        "first-algorithms/breaking-it-down"
+      ]
+    },
+    {
+      "slug": "fix-and-improve",
+      "title": "Fixing and improving",
+      "summary": "We test projects, track down bugs one block at a time, fix them and then make the project better with a friend's ideas.",
+      "requires": [
+        "block-coding/telling-a-story",
+        "first-algorithms/finding-and-fixing-bugs"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1998,
+      "title": "Programming robots with blocks",
+      "detail": "LEGO Mindstorms, named after Seymour Papert's book and based on research at the MIT Media Lab, let children program a model robot by dragging picture blocks on a computer instead of typing code.",
+      "people": []
+    },
+    {
+      "year": 2007,
+      "title": "Scratch",
+      "detail": "The Lifelong Kindergarten group at the MIT Media Lab, led by Mitchel Resnick, launched Scratch: a free block-coding language and online community where children make and share games, stories and animations.",
+      "people": [
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "Blockly",
+      "detail": "Google released Blockly, a free toolkit for building block-coding editors. Many coding websites and apps for children use it for their blocks.",
+      "people": [
+        "Neil Fraser"
+      ]
+    },
+    {
+      "year": 2013,
+      "title": "The first Hour of Code",
+      "detail": "The charity Code.org ran the first Hour of Code in December, during Computer Science Education Week, inviting every pupil to try an hour of programming, mostly with blocks. Millions of children took part.",
+      "people": [
+        "Hadi Partovi"
+      ]
+    },
+    {
+      "year": 2014,
+      "title": "ScratchJr",
+      "detail": "ScratchJr, a free block-coding app for ages 5–7 made by Marina Umaschi Bers's team at Tufts University with the MIT Media Lab and the Playful Invention Company, came out for tablets. Its blocks use pictures instead of words, so children who cannot yet read can program.",
+      "people": [
+        "Marina Umaschi Bers",
+        "Mitchel Resnick"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "Scratch 3.0",
+      "detail": "Scratch 3.0 moved Scratch into the web browser on computers and tablets alike, with larger blocks and extensions for music, drawing with a pen and gadgets such as the micro:bit.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "The Official ScratchJr Book: Help Your Kids Learn to Code",
+      "authors": "Marina Umaschi Bers and Mitchel Resnick",
+      "year": 2015,
+      "note": "Activities that introduce every block step by step, written for parents and teachers of 5–7-year-olds by the app's designers; the best companion to this course if you use ScratchJr."
+    },
+    {
+      "title": "ScratchJr (app and scratchjr.org)",
+      "authors": "DevTech Research Group (Tufts University), Lifelong Kindergarten group (MIT Media Lab) and the Playful Invention Company",
+      "year": 2014,
+      "note": "The free block-coding app this course has in mind; the website describes every block and has activities and teaching materials for adults."
+    },
+    {
+      "title": "Lifelong Kindergarten: Cultivating Creativity through Projects, Passion, Peers, and Play",
+      "authors": "Mitchel Resnick",
+      "year": 2017,
+      "note": "For grown-ups: the ideas behind Scratch and ScratchJr, and why children learn most when they make projects they care about, with friends, through play."
+    }
+  ],
+  "next": [
+    "scratch-programming"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "how-the-internet-works",
+  "title": "The Internet and the Web",
+  "full_title": "How the Internet and the Web Work",
+  "area": "systems",
+  "level": 2,
+  "order": 170,
+  "tagline": "Networks, packets, addresses and routers, the World Wide Web, search engines, email and messages, and judging websites",
+  "summary": "Follow a message on its journey across the internet: chopped into packets, addressed, passed from router to router and put back together at the other end. You learn the difference between the internet and the web, how search engines find pages, how email and messages travel, and how to judge whether a website can be trusted.",
+  "overview": [
+    "When you watch a video or send a message, data races across the world in a fraction of a second, through cables under the sea, wires under the street and radio waves through the air. The internet is the huge network of networks that carries it, and the World Wide Web is one of the things that runs on top of it, alongside email, messaging, games and video calls. This course explains, without needing any equipment, how these systems actually work — and it turns out that the main ideas are ones a child can act out in the classroom with envelopes and a few friends.",
+    "The course follows the path of the data. It starts with what a network is and how computers connect, by cable or by wireless. Then a message is split into packets, each with an address on it, and routers pass the packets along, choosing a way for each one, until they arrive and are put back in order. With that in place we look at the web — web pages, links, browsers and web addresses — at how search engines build an index of billions of pages and decide which to show first, and at how email and messages are delivered. The last chapter brings it back to us as users: how to decide whether something on a website is true.",
+    "The ideas themselves are not difficult, but they are invisible, and several everyday words are used loosely (people say \"the internet\" when they mean the web, or \"Wi-Fi\" when they mean the internet). The course gives each word one clear meaning and uses role play, diagrams and analogies such as the postal service — always pointing out where an analogy stops working.",
+    "Grown-ups can help by talking through what happens when the family's devices go online: where the router is, what a web address looks like, why the internet sometimes goes slow. When judging websites, the most useful thing an adult can model is checking a surprising claim in a second, independent place before believing or sharing it."
+  ],
+  "prerequisites": [
+    "computers-around-us"
+  ],
+  "outcomes": [
+    "Explain what a network is and name the ways devices connect to one, by cable and without wires.",
+    "Describe how a message is split into packets that travel separately and are put back together.",
+    "Explain how addresses and routers get a packet from one computer to another across many networks.",
+    "Tell the difference between the internet and the World Wide Web, and explain what a web page, a link, a browser and a web address are.",
+    "Describe how a search engine collects pages, builds an index and ranks its results, and use search words well.",
+    "Explain how an email or a message travels from sender to receiver through servers.",
+    "Judge whether a website is trustworthy by asking who made it, why, when, and whether other sources agree."
+  ],
+  "chapters": [
+    {
+      "slug": "networks-connect-computers",
+      "title": "Networks connect computers",
+      "summary": "What a network is, cables and wireless connections, home and school networks, and the internet as a network of networks.",
+      "requires": [
+        "computers-around-us/what-is-a-computer",
+        "computers-around-us/input-and-output"
+      ]
+    },
+    {
+      "slug": "packets",
+      "title": "Packets",
+      "summary": "Why a message is chopped into small packets, what each packet carries, and how the pieces are put back in order when they arrive.",
+      "requires": [
+        "how-the-internet-works/networks-connect-computers"
+      ]
+    },
+    {
+      "slug": "addresses-and-routers",
+      "title": "Addresses and routers",
+      "summary": "IP addresses, routers that pass packets from network to network, and names such as example.com that are looked up to find an address.",
+      "requires": [
+        "how-the-internet-works/packets"
+      ]
+    },
+    {
+      "slug": "the-world-wide-web",
+      "title": "The World Wide Web",
+      "summary": "Web pages, links, browsers and servers, the parts of a web address, and how the web differs from the internet.",
+      "requires": [
+        "how-the-internet-works/addresses-and-routers"
+      ]
+    },
+    {
+      "slug": "search-engines",
+      "title": "Search engines",
+      "summary": "How a search engine crawls the web, builds an index and ranks pages, and how to choose good search words and read the results.",
+      "requires": [
+        "how-the-internet-works/the-world-wide-web"
+      ]
+    },
+    {
+      "slug": "email-and-messaging",
+      "title": "Email and messaging",
+      "summary": "Email addresses, mail servers and how a message is delivered, how chat messages differ, and why a sent message is hard to take back.",
+      "requires": [
+        "how-the-internet-works/addresses-and-routers"
+      ]
+    },
+    {
+      "slug": "judging-websites",
+      "title": "Judging websites",
+      "summary": "Who made a page and why, adverts and sponsored results, checking facts in more than one place, and asking an adult when unsure.",
+      "requires": [
+        "how-the-internet-works/the-world-wide-web",
+        "how-the-internet-works/search-engines"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1965,
+      "title": "The idea of packets",
+      "detail": "Donald Davies at the National Physical Laboratory in London proposed sending data in small blocks that he called packets; Paul Baran in the United States had reached a similar idea a few years earlier.",
+      "people": [
+        "Donald Davies",
+        "Paul Baran"
+      ]
+    },
+    {
+      "year": 1969,
+      "title": "The first ARPANET message",
+      "detail": "On 29 October 1969 a computer at UCLA sent a message to one at the Stanford Research Institute over the new ARPANET. The system crashed after the first two letters, so the first message was 'LO'.",
+      "people": [
+        "Leonard Kleinrock",
+        "Charley Kline"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "Email and the @ sign",
+      "detail": "Ray Tomlinson sent email between two computers on the ARPANET and chose the @ sign to separate a person's name from the name of their computer.",
+      "people": [
+        "Ray Tomlinson"
+      ]
+    },
+    {
+      "year": 1974,
+      "title": "Connecting networks together",
+      "detail": "Vint Cerf and Bob Kahn published the design of TCP, a set of rules that lets many different networks join into one 'internetwork' — the internet.",
+      "people": [
+        "Vint Cerf",
+        "Bob Kahn"
+      ]
+    },
+    {
+      "year": 1983,
+      "title": "TCP/IP and domain names",
+      "detail": "On 1 January 1983 the ARPANET switched to the TCP/IP rules still used today, and in the same year Paul Mockapetris designed the Domain Name System, which turns names such as example.com into numeric addresses.",
+      "people": [
+        "Paul Mockapetris"
+      ]
+    },
+    {
+      "year": 1989,
+      "title": "A proposal for the web",
+      "detail": "Tim Berners-Lee, working at CERN near Geneva, wrote a proposal for a system of linked documents that anyone on the internet could read. By the end of 1990 he had built the first web browser and web server.",
+      "people": [
+        "Tim Berners-Lee"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "The web opens to everyone",
+      "detail": "In August 1991 Berners-Lee announced the World Wide Web to the public on the internet, and people outside CERN began to set up web servers of their own.",
+      "people": [
+        "Tim Berners-Lee"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "Ranking pages by links",
+      "detail": "Sergey Brin and Larry Page described a search engine that ranked a page higher when many important pages linked to it, the idea behind PageRank and the Google search engine.",
+      "people": [
+        "Sergey Brin",
+        "Larry Page"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free activities without computers, including a routing game in which children pass messages between them like routers. For teachers and parents of children aged about 7 to 12."
+    },
+    {
+      "title": "Weaving the Web",
+      "authors": "Tim Berners-Lee with Mark Fischetti",
+      "year": 1999,
+      "note": "The inventor of the web tells how and why he made it. For adults and teenagers interested in the story behind the web."
+    },
+    {
+      "title": "Where Wizards Stay Up Late: The Origins of the Internet",
+      "authors": "Katie Hafner and Matthew Lyon",
+      "year": 1996,
+      "note": "A readable history of the ARPANET and the people who built it. For parents and teachers who want the background."
+    },
+    {
+      "title": "Tubes: A Journey to the Center of the Internet",
+      "authors": "Andrew Blum",
+      "year": 2012,
+      "note": "A journalist visits the real buildings, cables and exchanges that make up the internet. Good for adults who want to picture where the data actually goes."
+    }
+  ],
+  "next": [
+    "networks-and-security"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "data-structures",
+  "title": "Data Structures",
+  "full_title": "Data Structures",
+  "area": "thinking",
+  "level": 4,
+  "order": 430,
+  "tagline": "Arrays and lists, records, stacks, queues, linked lists, hash tables, trees, binary search trees and graphs",
+  "summary": "Learn the standard ways of organising data in a program and what each one is good at. You will implement stacks, queues, linked lists, hash tables, trees and graphs in Python, and choose the right structure by comparing the cost of its operations.",
+  "overview": [
+    "A data structure is a way of arranging data in memory so that the operations a program needs are quick and simple. Python's lists and dictionaries are data structures, and so are the stack that keeps track of function calls, the queue of jobs waiting for a printer, the tree of folders on a disk and the graph of roads in a map app. In this course you look inside them: how each is built, how its operations work step by step, and how many steps they take as the data grows. These are the abstract data types of GCSE and A level Computer Science and of the 数据与数据结构 module of 高中信息技术, and they are the foundation of every algorithm in the courses that follow.",
+    "The course starts with the structures you already use — arrays and Python lists, then records and tuples — and asks what really happens when you index, append or insert. It then builds the classic structures one by one, each from simpler parts: stacks and queues (first with Python lists, then more carefully), linked lists made of nodes and pointers, and hash tables, the idea behind Python's dictionaries. The last three chapters move from lines of data to branching shapes: trees, binary search trees that keep data in order, and graphs, which model any network of connections.",
+    "For every structure we separate two questions: what it does (its interface, such as push and pop) and how it does it (its implementation). Keeping these apart is what lets you swap one implementation for a faster one without changing the rest of a program. The hard parts are the pointer-like links between nodes, which are easy to lose track of, and reasoning about cost; drawing boxes and arrows by hand for every operation, and counting the steps, is the most reliable way through both. Trees are described recursively, so a little recursion is introduced where it is needed; Programming Techniques covers it in full."
+  ],
+  "prerequisites": [
+    "python-2",
+    "algorithms-1",
+    "programming-techniques"
+  ],
+  "outcomes": [
+    "Explain the difference between an abstract data type and its implementation, and give the interface of a stack, a queue, a dictionary and a graph.",
+    "Describe how arrays and Python lists are stored, and explain why indexing is fast but inserting at the front is slow.",
+    "Implement stacks and queues in Python, including a circular queue, and use them to solve problems such as checking brackets and simulating a waiting line.",
+    "Build a linked list from nodes and write functions to traverse it, insert into it and delete from it, drawing the pointers before and after each change.",
+    "Explain how a hash table stores and finds keys, what a collision is and how chaining and open addressing deal with it.",
+    "Represent trees and binary search trees in Python, insert and search for values, and explain why a balanced tree is faster than an unbalanced one.",
+    "Represent a graph as an adjacency matrix and as an adjacency list, and choose between them for a given graph.",
+    "Choose a suitable data structure for a task by comparing the Big-O cost of the operations it needs."
+  ],
+  "chapters": [
+    {
+      "slug": "arrays-and-lists",
+      "title": "Arrays and lists",
+      "summary": "Static arrays and Python's dynamic lists, how they sit in memory, two-dimensional arrays, and the cost of indexing, appending and inserting.",
+      "requires": [
+        "python-2/lists-in-depth",
+        "algorithms-1/comparing-algorithms"
+      ]
+    },
+    {
+      "slug": "records-and-tuples",
+      "title": "Records and tuples",
+      "summary": "Grouping related fields into one value with tuples, named tuples, dictionaries and dataclasses, and choosing between mutable and immutable records.",
+      "requires": [
+        "data-structures/arrays-and-lists",
+        "python-2/dictionaries"
+      ]
+    },
+    {
+      "slug": "stacks",
+      "title": "Stacks",
+      "summary": "The last-in, first-out structure: push, pop and peek, implementing a stack with a list, and using one to check brackets, undo actions and evaluate expressions.",
+      "requires": [
+        "data-structures/arrays-and-lists"
+      ]
+    },
+    {
+      "slug": "queues",
+      "title": "Queues",
+      "summary": "The first-in, first-out structure: enqueue and dequeue, linear and circular queues in an array, collections.deque, and priority queues.",
+      "requires": [
+        "data-structures/stacks"
+      ]
+    },
+    {
+      "slug": "linked-lists",
+      "title": "Linked lists",
+      "summary": "Nodes joined by references: traversing, inserting and deleting, drawing the pointers at every step, and comparing linked lists with arrays.",
+      "requires": [
+        "data-structures/records-and-tuples",
+        "data-structures/queues"
+      ]
+    },
+    {
+      "slug": "hash-tables",
+      "title": "Hash tables",
+      "summary": "Hash functions, buckets and collisions, chaining and open addressing, load factor, and how Python dictionaries and sets find a key in about one step.",
+      "requires": [
+        "data-structures/arrays-and-lists",
+        "data-structures/linked-lists",
+        "python-2/dictionaries"
+      ]
+    },
+    {
+      "slug": "trees",
+      "title": "Trees",
+      "summary": "Roots, children, leaves and height, representing a tree with nodes or lists, and using recursion to count, sum and search the nodes of a tree.",
+      "requires": [
+        "data-structures/linked-lists"
+      ]
+    },
+    {
+      "slug": "binary-search-trees",
+      "title": "Binary search trees",
+      "summary": "Keeping data in order in a tree: searching, inserting and deleting, in-order traversal, and why the shape of the tree decides how fast it is.",
+      "requires": [
+        "data-structures/trees",
+        "algorithms-1/binary-search"
+      ]
+    },
+    {
+      "slug": "graphs",
+      "title": "Graphs",
+      "summary": "Vertices and edges, directed and weighted graphs, adjacency matrices and adjacency lists, and modelling maps, networks and timetables as graphs.",
+      "requires": [
+        "data-structures/trees",
+        "data-structures/hash-tables"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1736,
+      "title": "The bridges of Königsberg",
+      "detail": "Leonhard Euler proved that no walk through the city of Königsberg could cross each of its seven bridges exactly once, by reducing the map to land masses and the bridges between them; the argument is counted as the beginning of graph theory.",
+      "people": [
+        "Leonhard Euler"
+      ]
+    },
+    {
+      "year": 1953,
+      "title": "Hashing",
+      "detail": "In an internal IBM memorandum, Hans Peter Luhn proposed putting items into numbered buckets computed from their keys and chaining together items that land in the same bucket, the idea behind hash tables.",
+      "people": [
+        "Hans Peter Luhn"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "Linked lists in IPL",
+      "detail": "Allen Newell, Cliff Shaw and Herbert Simon created the Information Processing Language for their Logic Theorist program, storing data as lists of cells linked by addresses.",
+      "people": [
+        "Allen Newell",
+        "Cliff Shaw",
+        "Herbert Simon"
+      ]
+    },
+    {
+      "year": 1957,
+      "title": "The stack principle",
+      "detail": "Friedrich L. Bauer and Klaus Samelson applied for a patent on using a stack (in German, a Keller, or cellar) to evaluate arithmetic expressions, an idea that went on to shape compilers and the design of ALGOL.",
+      "people": [
+        "Friedrich L. Bauer",
+        "Klaus Samelson"
+      ]
+    },
+    {
+      "year": 1962,
+      "title": "AVL trees",
+      "detail": "Georgy Adelson-Velsky and Evgenii Landis published the first self-balancing binary search tree, which keeps searches fast by rotating nodes whenever one side of the tree becomes too tall.",
+      "people": [
+        "Georgy Adelson-Velsky",
+        "Evgenii Landis"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Algorithms + Data Structures = Programs",
+      "detail": "Niklaus Wirth, designer of Pascal, gave his textbook this title to make the point that the way data is organised matters as much as the steps a program follows.",
+      "people": [
+        "Niklaus Wirth"
+      ]
+    },
+    {
+      "year": 2018,
+      "title": "Ordered dictionaries in Python 3.7",
+      "detail": "Python 3.7 made it part of the language that dictionaries remember the order in which keys were inserted, a guarantee made possible by a more compact hash table layout introduced in Python 3.6.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Problem Solving with Algorithms and Data Structures Using Python",
+      "authors": "Bradley N. Miller and David L. Ranum",
+      "year": 2011,
+      "note": "Second edition; an interactive version is free online. Builds stacks, queues, linked lists, hash tables, trees and graphs in Python at exactly the level of this course."
+    },
+    {
+      "title": "Grokking Algorithms",
+      "authors": "Aditya Y. Bhargava",
+      "year": 2016,
+      "note": "An illustrated, friendly introduction to hash tables, graphs and the algorithms that use them; ideal for students who learn best from pictures."
+    },
+    {
+      "title": "Data Structures and Algorithms in Python",
+      "authors": "Michael T. Goodrich, Roberto Tamassia and Michael H. Goldwasser",
+      "year": 2013,
+      "note": "A full university textbook with careful Python implementations and analysis; for students who want more depth and for teachers."
+    },
+    {
+      "title": "数据结构（C语言版）",
+      "authors": "严蔚敏, 吴伟民",
+      "year": 1997,
+      "note": "The standard Chinese university textbook on data structures, with algorithms in C-like pseudocode; useful for students in China and for olympiad preparation."
+    }
+  ],
+  "next": [
+    "algorithms-2"
+  ]
+}

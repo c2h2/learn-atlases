@@ -1,0 +1,169 @@
+{
+  "slug": "logic-and-decisions",
+  "title": "Logic and Decisions",
+  "full_title": "Logic, Decisions and Flowcharts",
+  "area": "thinking",
+  "level": 2,
+  "order": 140,
+  "tagline": "True and false, if–then, AND, OR and NOT, flowcharts, decision trees, truth tables and logic puzzles",
+  "summary": "Learn how computers make decisions: statements that are true or false, rules of the form \"if this, then that\", and the words AND, OR and NOT that join conditions together. You draw flowcharts and decision trees, fill in truth tables and use them to solve logic puzzles.",
+  "overview": [
+    "Every time a program decides something — whether a password is right, whether a game character has hit a wall, whether it is cold enough to switch the heating on — it asks a question whose answer is either true or false. Logic is the study of those questions and of how to combine them. It sounds grown-up, but children use it all the time: \"If it is raining and we have no umbrella, then we stay in.\" This course makes that everyday reasoning exact, so that it can be written down, checked and turned into a program.",
+    "The course starts from true-or-false statements and simple rules of the form \"if this, then that\", including what happens otherwise. Then it adds AND, OR and NOT, the three words that build bigger conditions from smaller ones, and shows how the everyday meanings of \"and\" and \"or\" can trick us. Two kinds of picture help us plan decisions: flowcharts, which show the steps and choices of an algorithm, and decision trees, which sort things by asking one question after another. Truth tables list every possible case so that nothing is forgotten, and the last chapter uses all these tools on logic puzzles.",
+    "Most of the course works away from the screen, with cards, sorting games, drawing and talking, and with small Scratch examples where a decision appears in a real program. The hard part is being precise: a condition must be true or false with no \"sort of\", and every case must lead somewhere. When a flowchart or a rule goes wrong, the fix is almost always to find a case that was forgotten, so we practise listing every case carefully.",
+    "Grown-ups can help by playing reasoning games — twenty questions, \"Guess who\"-style games, sorting toys by rules — and by asking \"How do you know?\" when a child gives an answer. Logic links with school maths too, especially sorting with Venn and Carroll diagrams."
+  ],
+  "prerequisites": [
+    "first-algorithms"
+  ],
+  "outcomes": [
+    "Decide whether a statement is true or false, and spot sentences that are not true-or-false statements at all.",
+    "Write rules of the form \"if … then … otherwise …\" and follow them to decide what happens in each case.",
+    "Combine conditions with AND, OR and NOT and work out whether the result is true or false.",
+    "Read and draw flowcharts with start and end shapes, steps, decisions and loops.",
+    "Build a decision tree that sorts a set of objects or animals by asking yes/no questions.",
+    "Fill in a truth table that lists every combination of true and false for two conditions.",
+    "Solve logic puzzles by listing the possibilities and crossing out the ones that break a rule."
+  ],
+  "chapters": [
+    {
+      "slug": "true-or-false",
+      "title": "True or false",
+      "summary": "Statements that are either true or false, questions with a yes/no answer, and how computers keep track of true and false.",
+      "requires": [
+        "first-algorithms/choosing-paths"
+      ]
+    },
+    {
+      "slug": "if-this-then-that",
+      "title": "If this, then that",
+      "summary": "Rules with if, then and otherwise, following a rule to decide what happens, and decisions inside programs and machines around us.",
+      "requires": [
+        "logic-and-decisions/true-or-false",
+        "first-algorithms/choosing-paths"
+      ]
+    },
+    {
+      "slug": "and-or-not",
+      "title": "AND, OR and NOT",
+      "summary": "Joining conditions with AND and OR, turning them round with NOT, and how the everyday words \"and\" and \"or\" can mislead us.",
+      "requires": [
+        "logic-and-decisions/true-or-false"
+      ]
+    },
+    {
+      "slug": "flowcharts",
+      "title": "Flowcharts",
+      "summary": "Drawing algorithms as flowcharts with start, step, decision and end shapes, including loops that go round until a condition is met.",
+      "requires": [
+        "logic-and-decisions/if-this-then-that",
+        "first-algorithms/order-matters",
+        "first-algorithms/repeating-patterns"
+      ]
+    },
+    {
+      "slug": "decision-trees",
+      "title": "Decision trees",
+      "summary": "Sorting and identifying things by asking one yes/no question after another, and choosing good questions that split a group well.",
+      "requires": [
+        "logic-and-decisions/if-this-then-that",
+        "logic-and-decisions/flowcharts"
+      ]
+    },
+    {
+      "slug": "truth-tables",
+      "title": "Truth tables",
+      "summary": "Listing every combination of true and false in a table, so that we can check a rule in every case and compare two rules.",
+      "requires": [
+        "logic-and-decisions/and-or-not"
+      ]
+    },
+    {
+      "slug": "logic-puzzles",
+      "title": "Logic puzzles",
+      "summary": "Grid puzzles, truth-tellers and fibbers, and solving puzzles by listing possibilities and ruling out those that break a clue.",
+      "requires": [
+        "logic-and-decisions/and-or-not",
+        "logic-and-decisions/truth-tables"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1854,
+      "title": "Boole's Laws of Thought",
+      "detail": "George Boole, a schoolteacher turned professor in Cork, published An Investigation of the Laws of Thought, which treated true and false like numbers that can be calculated with. Computer scientists call true and false 'Boolean' values after him.",
+      "people": [
+        "George Boole"
+      ]
+    },
+    {
+      "year": 1880,
+      "title": "Venn diagrams",
+      "detail": "John Venn published his method of drawing overlapping circles to show how groups and logical statements fit together, the diagrams now used in schools everywhere.",
+      "people": [
+        "John Venn"
+      ]
+    },
+    {
+      "year": 1896,
+      "title": "Lewis Carroll's Symbolic Logic",
+      "detail": "Charles Dodgson, better known as Lewis Carroll, the author of Alice's Adventures in Wonderland, published Symbolic Logic, full of funny logic puzzles and a square diagram for sorting — the idea behind the Carroll diagram.",
+      "people": [
+        "Lewis Carroll"
+      ]
+    },
+    {
+      "year": 1921,
+      "title": "Truth tables",
+      "detail": "Emil Post and Ludwig Wittgenstein, working separately, both used tables listing every combination of true and false to work out the meaning of logical statements.",
+      "people": [
+        "Emil Post",
+        "Ludwig Wittgenstein"
+      ]
+    },
+    {
+      "year": 1937,
+      "title": "Logic in switches",
+      "detail": "Claude Shannon showed in his master's thesis that circuits of electrical switches follow Boole's logic exactly, so that AND, OR and NOT could be built from switches. Every computer's decisions rest on this idea.",
+      "people": [
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1947,
+      "title": "Flowcharts for programs",
+      "detail": "Herman Goldstine and John von Neumann used flow diagrams to plan programs for an electronic computer, and flowcharts soon became the standard way to draw an algorithm's steps and decisions.",
+      "people": [
+        "Herman Goldstine",
+        "John von Neumann"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free classroom activities that teach computing ideas with cards, string and games instead of computers; several, such as the twenty-guesses game, practise yes/no reasoning. For teachers and parents of children aged about 7 to 12."
+    },
+    {
+      "title": "Hello Ruby: Adventures in Coding",
+      "authors": "Linda Liukas",
+      "year": 2015,
+      "note": "A picture book about a girl who solves problems with step-by-step thinking, with activities on rules, sequences and decisions. Read together with children aged about 5 to 9."
+    },
+    {
+      "title": "What Is the Name of This Book? The Riddle of Dracula and Other Logical Puzzles",
+      "authors": "Raymond Smullyan",
+      "year": 1978,
+      "note": "Classic puzzles about knights who always tell the truth and knaves who always lie. For adults and keen older children; many of the easier puzzles can be retold for younger ones."
+    }
+  ],
+  "next": [
+    "algorithms-1",
+    "ai-basics",
+    "python-1",
+    "computer-hardware"
+  ]
+}

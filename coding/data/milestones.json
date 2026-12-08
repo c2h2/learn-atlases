@@ -1,0 +1,320 @@
+{
+  "_doc": "Field-wide milestones for the timeline (course-specific events live in each course.json). year < 0 means BC.",
+  "milestones": [
+    {
+      "year": -300,
+      "title": "Euclid's algorithm",
+      "detail": "Around 300 BC Euclid's Elements sets out a step-by-step method for the greatest common divisor of two numbers, one of the oldest algorithms still in everyday use.",
+      "people": [
+        "Euclid"
+      ],
+      "area": "thinking"
+    },
+    {
+      "year": 825,
+      "title": "Al-Khwarizmi and the word 'algorithm'",
+      "detail": "Around 825 in Baghdad, al-Khwarizmi writes a book on calculating with Hindu–Arabic numerals. Its Latin translations spread the method in Europe, and his name gives us the word algorithm.",
+      "people": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ],
+      "area": "thinking"
+    },
+    {
+      "year": 1592,
+      "title": "Cheng Dawei's book of abacus methods",
+      "detail": "Cheng Dawei's Suanfa Tongzong (General Source of Computational Methods) gives step-by-step rules for calculating on the suanpan, the Chinese abacus, with rhymes to remember them; it is reprinted for centuries.",
+      "people": [
+        "Cheng Dawei"
+      ],
+      "area": "thinking"
+    },
+    {
+      "year": 1642,
+      "title": "Pascal's calculating machine",
+      "detail": "Blaise Pascal, still a teenager, builds a geared machine that adds and subtracts, carrying from one wheel to the next automatically.",
+      "people": [
+        "Blaise Pascal"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1703,
+      "title": "Leibniz publishes binary arithmetic",
+      "detail": "Gottfried Wilhelm Leibniz publishes his account of counting and calculating with only the digits 0 and 1, the number system every digital computer now uses.",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1804,
+      "title": "The Jacquard loom",
+      "detail": "Joseph Marie Jacquard's loom weaves patterns by following a chain of punched cards, one card for each row: a machine controlled by a changeable, stored list of instructions.",
+      "people": [
+        "Joseph Marie Jacquard"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1837,
+      "title": "Babbage's Analytical Engine",
+      "detail": "Charles Babbage describes the Analytical Engine, a mechanical general-purpose computer with a store for numbers, a 'mill' for arithmetic and punched cards for its program. It is never completed.",
+      "people": [
+        "Charles Babbage"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1843,
+      "title": "Ada Lovelace's notes",
+      "detail": "Ada Lovelace's notes on the Analytical Engine include, in Note G, a step-by-step plan for computing Bernoulli numbers, often called the first published program, and the insight that such a machine could work with symbols such as music as well as numbers.",
+      "people": [
+        "Ada Lovelace",
+        "Charles Babbage"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1854,
+      "title": "Boole's algebra of logic",
+      "detail": "George Boole's The Laws of Thought treats logic as algebra on true and false, the mathematics behind every if statement and every logic gate.",
+      "people": [
+        "George Boole"
+      ],
+      "area": "thinking"
+    },
+    {
+      "year": 1890,
+      "title": "Punched cards count the US census",
+      "detail": "Herman Hollerith's electric tabulating machines read punched cards to count and sort the 1890 United States census far faster than by hand; his company later becomes part of IBM.",
+      "people": [
+        "Herman Hollerith"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1936,
+      "title": "Turing's machines",
+      "detail": "Alan Turing's paper 'On Computable Numbers' describes a simple imaginary machine that can carry out any algorithm, and proves that some problems cannot be solved by any algorithm at all.",
+      "people": [
+        "Alan Turing"
+      ],
+      "area": "thinking"
+    },
+    {
+      "year": 1945,
+      "title": "ENIAC and the stored-program idea",
+      "detail": "ENIAC, one of the first electronic general-purpose computers, is completed in Philadelphia. The same year John von Neumann's report on its successor, EDVAC, describes keeping the program in memory alongside the data, the design almost every computer follows.",
+      "people": [
+        "J. Presper Eckert",
+        "John Mauchly",
+        "John von Neumann"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1948,
+      "title": "Shannon and the bit",
+      "detail": "Claude Shannon's 'A Mathematical Theory of Communication' founds information theory and makes the bit, a single 0 or 1, the unit of information.",
+      "people": [
+        "Claude Shannon"
+      ],
+      "area": "data"
+    },
+    {
+      "year": 1950,
+      "title": "Can machines think?",
+      "detail": "Turing's paper 'Computing Machinery and Intelligence' asks whether machines can think and proposes the imitation game, now called the Turing test.",
+      "people": [
+        "Alan Turing"
+      ],
+      "area": "ai"
+    },
+    {
+      "year": 1952,
+      "title": "Grace Hopper's first compiler",
+      "detail": "Grace Hopper and her team write A-0, one of the first compilers: a program that turns instructions written by people into the machine's own code. Her later work leads to COBOL.",
+      "people": [
+        "Grace Hopper"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1956,
+      "title": "The Dartmouth workshop names AI",
+      "detail": "A summer workshop at Dartmouth College, proposed by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon, launches 'artificial intelligence' as a field of research.",
+      "people": [
+        "John McCarthy",
+        "Marvin Minsky",
+        "Nathaniel Rochester",
+        "Claude Shannon"
+      ],
+      "area": "ai"
+    },
+    {
+      "year": 1964,
+      "title": "BASIC",
+      "detail": "John Kemeny and Thomas Kurtz at Dartmouth College create BASIC so that every student, not only scientists, can write programs; it later becomes the language of the first home and school computers.",
+      "people": [
+        "John Kemeny",
+        "Thomas Kurtz"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1967,
+      "title": "Logo, a language for children",
+      "detail": "Wally Feurzeig, Seymour Papert and Cynthia Solomon design Logo. Children steer a turtle, first a floor robot with a pen and then a shape on the screen, with commands such as FORWARD 50 and RIGHT 90.",
+      "people": [
+        "Wally Feurzeig",
+        "Seymour Papert",
+        "Cynthia Solomon"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1969,
+      "title": "ARPANET",
+      "detail": "The first link of the ARPANET joins computers at UCLA and Stanford; the network grows into the internet.",
+      "people": [
+        "Leonard Kleinrock"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1971,
+      "title": "The microprocessor",
+      "detail": "Intel's 4004 puts a whole processor on one chip, making small, cheap computers possible, from pocket calculators to computers hidden in toys and washing machines.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Masatoshi Shima"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1977,
+      "title": "Personal computers arrive",
+      "detail": "The Apple II, the Commodore PET and the TRS-80 go on sale ready to use, and computers begin to appear in homes and schools.",
+      "people": [
+        "Steve Wozniak"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1981,
+      "title": "The BBC Micro and computers in schools",
+      "detail": "The BBC Micro, built by Acorn for the BBC Computer Literacy Project, goes on sale and spreads through UK schools; a generation learns to program in BBC BASIC.",
+      "people": [
+        "Sophie Wilson",
+        "Steve Furber"
+      ],
+      "area": "society"
+    },
+    {
+      "year": 1983,
+      "title": "The internet switches to TCP/IP",
+      "detail": "On 1 January the ARPANET switches to the TCP/IP protocols designed by Vint Cerf and Bob Kahn, which still carry internet traffic today.",
+      "people": [
+        "Vint Cerf",
+        "Bob Kahn"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1989,
+      "title": "The World Wide Web",
+      "detail": "At CERN, Tim Berners-Lee proposes the World Wide Web; by 1991 his web of pages, links, URLs, HTML and browsers is open to everyone on the internet.",
+      "people": [
+        "Tim Berners-Lee"
+      ],
+      "area": "systems"
+    },
+    {
+      "year": 1991,
+      "title": "Python",
+      "detail": "Guido van Rossum releases Python 0.9.0, a language designed to be easy to read; it becomes one of the most taught programming languages in schools.",
+      "people": [
+        "Guido van Rossum"
+      ],
+      "area": "programming"
+    },
+    {
+      "year": 1997,
+      "title": "Deep Blue beats the world chess champion",
+      "detail": "IBM's Deep Blue defeats Garry Kasparov in a six-game match, the first time a computer beats a reigning world champion under tournament conditions.",
+      "people": [
+        "Garry Kasparov"
+      ],
+      "area": "ai"
+    },
+    {
+      "year": 2007,
+      "title": "Scratch",
+      "detail": "The MIT Media Lab's Lifelong Kindergarten group, led by Mitchel Resnick, launches Scratch, a free block-based language and online community where millions of children make and share games, stories and animations.",
+      "people": [
+        "Mitchel Resnick"
+      ],
+      "area": "creative"
+    },
+    {
+      "year": 2012,
+      "title": "Raspberry Pi",
+      "detail": "The Raspberry Pi, a credit-card-sized computer made to get young people programming, goes on sale at a low price; it becomes a favourite for school projects and gadgets.",
+      "people": [
+        "Eben Upton"
+      ],
+      "area": "creative"
+    },
+    {
+      "year": 2012,
+      "title": "Deep learning learns to see",
+      "detail": "AlexNet, a deep neural network trained on graphics processors, wins the ImageNet image-recognition contest by a wide margin and starts the modern boom in machine learning.",
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ],
+      "area": "ai"
+    },
+    {
+      "year": 2014,
+      "title": "Computing in England's national curriculum",
+      "detail": "England replaces ICT with computing for all pupils aged 5 to 16, so that children are taught algorithms and programming from Key Stage 1.",
+      "people": [],
+      "area": "society"
+    },
+    {
+      "year": 2016,
+      "title": "The BBC micro:bit",
+      "detail": "The BBC gives a pocket-sized programmable board with buttons, LEDs and sensors to UK pupils in Year 7 or its equivalent; the micro:bit goes on to be used in schools around the world.",
+      "people": [],
+      "area": "creative"
+    },
+    {
+      "year": 2016,
+      "title": "AlphaGo",
+      "detail": "DeepMind's AlphaGo, which learned from human games and from playing against itself, beats Lee Sedol, one of the strongest Go players, by four games to one in Seoul.",
+      "people": [
+        "Demis Hassabis",
+        "David Silver",
+        "Lee Sedol"
+      ],
+      "area": "ai"
+    },
+    {
+      "year": 2022,
+      "title": "Chatbots built on large language models",
+      "detail": "OpenAI releases ChatGPT, a chatbot built on a large language model, and within months millions of people, many of them students, use such tools; schools write rules for using them honestly and safely.",
+      "people": [],
+      "area": "ai"
+    },
+    {
+      "year": 2022,
+      "title": "China's compulsory curriculum standard for information technology",
+      "detail": "China's Ministry of Education publishes the compulsory-education curriculum standard for information science and technology (2022 edition), making it a separate subject in compulsory education, taught from the third year of primary school, with algorithms, data, networks and artificial intelligence.",
+      "people": [],
+      "area": "society"
+    }
+  ]
+}

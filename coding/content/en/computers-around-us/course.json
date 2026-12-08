@@ -1,0 +1,144 @@
+{
+  "slug": "computers-around-us",
+  "title": "Computers Around Us",
+  "full_title": "Computers Around Us",
+  "area": "systems",
+  "level": 1,
+  "order": 40,
+  "tagline": "What a computer is, input and output, mouse, keyboard and touch, saving work, hidden computers and looking after devices",
+  "summary": "Children find out what a computer is and spot the many computers around them, from tablets to traffic lights. They learn the words input and output, practise using a mouse, a keyboard and a touch screen, save and open their own work, and look after the devices they share.",
+  "overview": [
+    "Children of five or six use phones, tablets and smart speakers, but they rarely stop to ask what a computer is. This course gives them a simple answer that will last: a computer is a machine that takes in information (input), works on it by following instructions, and gives out results (output). Many computers are hidden inside everyday things such as washing machines, cars, toys and pedestrian crossings.",
+    "The first chapters build the idea of a computer, and of input and output, with sorting and spotting games. The middle chapters are practical: the mouse, the keyboard and the touch screen, with the skills that make school computing go smoothly (pointing, clicking, double-clicking, dragging, tapping, swiping, typing a name, finding the space bar and putting right a mistake), and then saving work with a name so that it can be opened again another day. The last chapters hunt for hidden computers at home and in the street and talk about using devices well: careful handling, taking turns, logging off and knowing when to ask for help.",
+    "The course has no prerequisites and sits alongside the other stage 1 courses; it leads on to How the Internet Works at stage 2 and Computer Hardware at stage 3. Much of it happens away from the screen. A grown-up can help by naming input and output during the day ('the microwave buttons are input, the beep is output'), by letting children save and find their own work instead of doing it for them, and by showing the same careful habits with their own devices."
+  ],
+  "prerequisites": [],
+  "outcomes": [
+    "Explain in simple words what a computer is: a machine that takes in information, follows instructions and gives out results.",
+    "Sort devices into input (such as a keyboard, a microphone or a camera) and output (such as a screen, a speaker or a printer), and notice that a touch screen is both.",
+    "Use a mouse or trackpad to point, click, double-click and drag, and a touch screen to tap, swipe and pinch.",
+    "Type their name and short words on a keyboard, using the shift, space and delete keys.",
+    "Save their work with a sensible name and find and open it again later.",
+    "Find computers hidden inside everyday things, and say what input and output each one uses.",
+    "Look after shared devices and follow class rules for using them, including logging off and asking for help."
+  ],
+  "chapters": [
+    {
+      "slug": "what-is-a-computer",
+      "title": "What is a computer?",
+      "summary": "A computer is a machine that follows instructions to take in information, work on it and give out results. We sort things that are computers from things that are not.",
+      "requires": []
+    },
+    {
+      "slug": "input-and-output",
+      "title": "Input and output",
+      "summary": "Input is how information gets into a computer; output is how results come out. We sort keyboards, cameras, screens and speakers, and play input–output games.",
+      "requires": [
+        "computers-around-us/what-is-a-computer"
+      ]
+    },
+    {
+      "slug": "mouse-keyboard-touch",
+      "title": "Mouse, keyboard and touch",
+      "summary": "We practise pointing, clicking, double-clicking and dragging, tapping, swiping and pinching, and typing our name with capital letters and spaces.",
+      "requires": [
+        "computers-around-us/input-and-output"
+      ]
+    },
+    {
+      "slug": "saving-and-opening",
+      "title": "Saving and opening work",
+      "summary": "Work we save stays on the computer after it is switched off. We give our work a name, save it, and find and open it again the next day.",
+      "requires": [
+        "computers-around-us/mouse-keyboard-touch"
+      ]
+    },
+    {
+      "slug": "hidden-computers",
+      "title": "Hidden computers",
+      "summary": "Many computers have no screen or keyboard at all. We find them in washing machines, toys, cars and traffic lights, and work out their input and output.",
+      "requires": [
+        "computers-around-us/input-and-output"
+      ]
+    },
+    {
+      "slug": "using-devices-well",
+      "title": "Using devices well",
+      "summary": "We learn to carry and clean devices carefully, keep food and drink away, take turns, log off, and ask for help when something does not work.",
+      "requires": [
+        "computers-around-us/mouse-keyboard-touch"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1945,
+      "title": "ENIAC",
+      "detail": "ENIAC, built at the University of Pennsylvania, was one of the first electronic computers. It filled a large room, used about 18,000 glass valves and was set up for each new job by plugging in cables and turning switches.",
+      "people": [
+        "J. Presper Eckert",
+        "John Mauchly"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "The mouse is shown to the world",
+      "detail": "Douglas Engelbart demonstrated a computer system controlled with a mouse, a keyboard and a screen with windows and links, in a presentation later nicknamed 'the mother of all demos'.",
+      "people": [
+        "Douglas Engelbart"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "A computer on a chip",
+      "detail": "Intel's 4004, first made for a Japanese calculator, put the processor, the part of a computer that follows the instructions, on one small chip. Tiny processors like it made it possible to hide computers inside calculators, toys, washing machines and cars.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Masatoshi Shima"
+      ]
+    },
+    {
+      "year": 1981,
+      "title": "The BBC Micro",
+      "detail": "The BBC Micro, made by Acorn for a BBC television series about computers, went on sale. It was soon in thousands of UK schools, where many children used a computer for the first time.",
+      "people": []
+    },
+    {
+      "year": 1984,
+      "title": "Pointing and clicking",
+      "detail": "Apple's Macintosh made the mouse, windows, icons and menus familiar to millions: you pointed and clicked at pictures on the screen instead of typing commands.",
+      "people": []
+    },
+    {
+      "year": 2007,
+      "title": "Phones you touch",
+      "detail": "Apple's iPhone was one of the first phones controlled almost entirely by touching the screen with fingers: tapping, swiping and pinching. Touch screens soon spread to tablets, which many young children now use before they ever use a keyboard.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Hello Ruby: Journey Inside the Computer",
+      "authors": "Linda Liukas",
+      "year": 2017,
+      "note": "Ruby shrinks and travels inside a computer to meet its parts; a picture book with activities, for reading together at ages 5–8."
+    },
+    {
+      "title": "The Way Things Work Now",
+      "authors": "David Macaulay with Neil Ardley",
+      "year": 2016,
+      "note": "A large illustrated book on how machines work, with a section on digital devices; good for browsing with a curious child and for answering grown-ups' own questions."
+    },
+    {
+      "title": "Hello World",
+      "authors": "Raspberry Pi Foundation",
+      "year": 2017,
+      "note": "A free magazine for computing teachers, first published in 2017, with many classroom ideas for the youngest pupils."
+    }
+  ],
+  "next": [
+    "how-the-internet-works",
+    "computer-hardware"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "slug": "first-algorithms",
+  "title": "Instructions and Algorithms",
+  "full_title": "Instructions and Algorithms: Thinking Like a Computer",
+  "area": "thinking",
+  "level": 1,
+  "order": 10,
+  "tagline": "Clear instructions, everyday algorithms, order, bugs, repeats, breaking jobs into parts and simple choices",
+  "summary": "Children learn that an algorithm is a list of steps that says exactly what to do. They follow and write instructions for everyday jobs, put steps in the right order, find and fix mistakes, spot steps that repeat, break big jobs into small ones and make simple choices, mostly away from the screen.",
+  "overview": [
+    "Before children program a computer, they can learn the idea at the heart of all programming: an algorithm, a list of steps that tells someone exactly what to do. Five- to seven-year-olds already follow algorithms all day long (getting dressed, washing their hands, playing a game with rules), and this course helps them notice that, talk about it and write instructions of their own.",
+    "The course is built around activities with the body and everyday objects. Children give instructions to a grown-up who follows them exactly, and who gets things wonderfully wrong when the instructions are vague; they put picture cards of a morning routine in order, find the step that has gone wrong in a sandwich recipe, spot 'do this three times', split 'tidy your room' into small jobs and decide what to do 'if it is raining'. The same five ideas (sequence, debugging, repetition, breaking a problem down and making a choice) come back in every later course: first with floor robots and block coding, then in Scratch and in Python.",
+    "What is hard at this age is precision. Children know what they mean, and it takes practice to see that the person or machine following the steps does not. Playful, exact following is the best teacher. Each lesson is written to be read aloud, with a short note for the grown-up explaining the bigger idea behind each activity. You can help most by following instructions literally, by asking 'what should I do next?' instead of guessing, and by treating every mistake as a bug to hunt for together, not as a failure."
+  ],
+  "prerequisites": [],
+  "outcomes": [
+    "Follow a short list of instructions exactly, one step at a time.",
+    "Give clear spoken or picture instructions for an everyday job, such as making a jam sandwich or drawing a simple shape.",
+    "Explain that an algorithm is a list of steps that tells someone exactly what to do, and find algorithms in everyday life.",
+    "Put the steps of a familiar job in the right order, and say what goes wrong when two steps swap places.",
+    "Spot a mistake (a bug) in a list of steps and fix it.",
+    "Notice steps that repeat and say them in a shorter way, such as 'clap three times'.",
+    "Break a big job into smaller jobs that can be done one at a time.",
+    "Choose between two steps using a simple rule, such as 'if it is raining, put on a coat'."
+  ],
+  "chapters": [
+    {
+      "slug": "clear-instructions",
+      "title": "Clear instructions",
+      "summary": "Why instructions must say exactly what to do: we give a grown-up steps for drawing a face or building a tower and see what happens when a step is vague or missing.",
+      "requires": []
+    },
+    {
+      "slug": "algorithms-everywhere",
+      "title": "Algorithms everywhere",
+      "summary": "An algorithm is a list of steps that tells someone exactly what to do. We find algorithms in recipes, songs, games and getting ready for school.",
+      "requires": [
+        "first-algorithms/clear-instructions"
+      ]
+    },
+    {
+      "slug": "order-matters",
+      "title": "Order matters",
+      "summary": "Steps happen one after another, so their order changes what happens. We put picture cards in order and laugh at socks over shoes.",
+      "requires": [
+        "first-algorithms/algorithms-everywhere"
+      ]
+    },
+    {
+      "slug": "finding-and-fixing-bugs",
+      "title": "Finding and fixing bugs",
+      "summary": "A bug is a mistake in an algorithm: a wrong, missing or extra step, or steps in the wrong order. We test algorithms, find the bug and fix it.",
+      "requires": [
+        "first-algorithms/order-matters"
+      ]
+    },
+    {
+      "slug": "repeating-patterns",
+      "title": "Repeating steps",
+      "summary": "When the same steps happen again and again, we can say 'do this 3 times' instead. We find repeats in dances, songs and patterns.",
+      "requires": [
+        "first-algorithms/algorithms-everywhere"
+      ]
+    },
+    {
+      "slug": "breaking-it-down",
+      "title": "Breaking a job into parts",
+      "summary": "Big jobs are easier when we split them into small ones. We break down tidying a room, planning a party and drawing a house.",
+      "requires": [
+        "first-algorithms/algorithms-everywhere"
+      ]
+    },
+    {
+      "slug": "choosing-paths",
+      "title": "Choosing what to do",
+      "summary": "Some steps depend on a question: if it is raining, take an umbrella; if not, take a sun hat. We follow and write algorithms that make a choice.",
+      "requires": [
+        "first-algorithms/order-matters"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's algorithm",
+      "detail": "Around 300 BC the Greek mathematician Euclid wrote down a step-by-step method for finding the largest number that divides two numbers exactly. It is one of the oldest algorithms still used today.",
+      "people": [
+        "Euclid"
+      ]
+    },
+    {
+      "year": 825,
+      "title": "Where the word 'algorithm' comes from",
+      "detail": "Around 825 the Baghdad scholar Muhammad ibn Musa al-Khwarizmi wrote a book explaining how to calculate with Hindu–Arabic numerals. Later Latin translations began 'Dixit Algorizmi' ('al-Khwarizmi says'), and from his name came the word algorithm.",
+      "people": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ]
+    },
+    {
+      "year": 1804,
+      "title": "The Jacquard loom",
+      "detail": "Joseph Marie Jacquard's loom wove patterned cloth by following a chain of punched cards, one card for each row. To repeat a pattern, the weaver repeated the cards: an early machine that followed a stored list of instructions.",
+      "people": [
+        "Joseph Marie Jacquard"
+      ]
+    },
+    {
+      "year": 1843,
+      "title": "Ada Lovelace's Note G",
+      "detail": "Ada Lovelace published notes on Charles Babbage's planned Analytical Engine. In Note G she set out, step by step and with steps to be repeated, how the engine could work out a series of numbers called the Bernoulli numbers. It is often called the first published computer program.",
+      "people": [
+        "Ada Lovelace",
+        "Charles Babbage"
+      ]
+    },
+    {
+      "year": 1947,
+      "title": "A real bug in the computer",
+      "detail": "Operators of the Harvard Mark II computer found a moth stuck in one of its switches and taped it into their logbook as the 'first actual case of bug being found'. Engineers already called faults bugs; Grace Hopper, who worked with the team, loved telling the story, and it helped make 'debugging' a household word.",
+      "people": [
+        "Grace Hopper"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Hello Ruby: Adventures in Coding",
+      "authors": "Linda Liukas",
+      "year": 2015,
+      "note": "A picture book about a small girl with a big imagination, followed by playful activities on sequences, repeats and breaking problems down. Ideal for a grown-up and a 5–7-year-old to read and do together."
+    },
+    {
+      "title": "How to Code a Sandcastle",
+      "authors": "Josh Funk (illustrated by Sara Palacios)",
+      "year": 2018,
+      "note": "A picture book in which a girl and her robot build a sandcastle with sequences, loops and if-then-else: a gentle first meeting with the words this course uses."
+    },
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free activities that teach computing ideas with cards, string and games instead of computers. Written for teachers and parents; many activities suit 5–7-year-olds with a little adaptation."
+    }
+  ],
+  "next": [
+    "floor-robots",
+    "logic-and-decisions",
+    "everyday-algorithms"
+  ]
+}

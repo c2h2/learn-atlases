@@ -1,0 +1,136 @@
+{
+  "slug": "patterns-and-pictures",
+  "title": "Patterns, Pixels and Sorting",
+  "full_title": "Patterns, Pixels and Sorting Things",
+  "area": "data",
+  "level": 1,
+  "order": 50,
+  "tagline": "Sorting into groups, yes/no questions, patterns and rules, pictures made of squares, pictograms and putting things in order",
+  "summary": "Children sort objects into groups by a rule, sort and guess with yes/no questions, continue and describe patterns, make pictures from squares of colour, collect answers in tally charts and pictograms, and put things in order: the first steps towards how computers store and organise information.",
+  "overview": [
+    "Computers are very good at handling information: sorting it, searching it, counting it and storing pictures. Long before binary and spreadsheets, young children can do the same things with buttons, toys, beads and squared paper, and on the way they meet the ideas that the later data courses build on.",
+    "The course has six short chapters. Children sort objects by colour, shape or size and name the rule for each group; they sort and identify things with a chain of yes/no questions, as in a guessing game; they continue repeating patterns and describe the rule behind them; they colour squares on a grid to make pictures, learning that a picture on a screen is made of tiny squares called pixels and that a picture can be written down as a list of colours; they collect answers in a tally chart and show them in a pictogram; and they put things in order by comparing two at a time.",
+    "This is the data strand of stage 1 and has no prerequisites. It leads on to Binary and Data at stage 2, where pixels, letters and sounds become numbers. The counting and pictogram work overlaps with early school mathematics, which the School Maths Atlas covers in depth; this course concentrates on what computers do with information. A grown-up can help by sorting and ordering everyday things together (the washing, the shopping, the toy box) and by asking, again and again, 'what is your rule?'"
+  ],
+  "prerequisites": [],
+  "outcomes": [
+    "Sort a set of objects into groups and say the rule used for each group.",
+    "Ask yes/no questions that split a set of objects in two, and use a chain of them to identify one object.",
+    "Continue a repeating pattern of colours, shapes or sounds, and describe its rule.",
+    "Make a picture by colouring squares on a grid from a list of instructions, and write a simple picture down as rows of colours.",
+    "Explain that pictures on a screen are made of tiny squares called pixels.",
+    "Collect answers to a question in a tally chart, show them in a pictogram and answer questions about it.",
+    "Put objects or numbers in order by comparing two at a time."
+  ],
+  "chapters": [
+    {
+      "slug": "sorting-into-groups",
+      "title": "Sorting into groups",
+      "summary": "We sort buttons, toys and animals into groups by colour, shape, size or what they can do, and say the rule for each group.",
+      "requires": []
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Yes or no questions",
+      "summary": "A good yes/no question splits a group in two. We play guessing games and build a chain of questions that tells every object apart.",
+      "requires": [
+        "patterns-and-pictures/sorting-into-groups"
+      ]
+    },
+    {
+      "slug": "patterns-and-rules",
+      "title": "Patterns and rules",
+      "summary": "We continue patterns of colours, shapes, sounds and movements, find the part that repeats and describe the rule that makes the pattern.",
+      "requires": []
+    },
+    {
+      "slug": "pictures-made-of-squares",
+      "title": "Pictures made of squares",
+      "summary": "Pictures on a screen are made of tiny squares called pixels. We make pictures by colouring grid squares from instructions and turn our own pictures into rows of colours.",
+      "requires": [
+        "patterns-and-pictures/patterns-and-rules"
+      ]
+    },
+    {
+      "slug": "pictograms-and-counts",
+      "title": "Pictograms and tally charts",
+      "summary": "We ask a question, collect the answers in a tally chart, show them in a pictogram and use it to find out which answer was most popular.",
+      "requires": [
+        "patterns-and-pictures/sorting-into-groups"
+      ]
+    },
+    {
+      "slug": "putting-in-order",
+      "title": "Putting things in order",
+      "summary": "We line up toys from smallest to tallest, numbers from least to most and names in alphabetical order, comparing two things at a time.",
+      "requires": [
+        "patterns-and-pictures/sorting-into-groups"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1735,
+      "title": "Sorting living things",
+      "detail": "Carl Linnaeus published Systema Naturae, which sorted plants, animals and minerals into groups inside groups, each with a clear rule for what belongs. Sorting by clear rules is still how scientists and computers organise information.",
+      "people": [
+        "Carl Linnaeus"
+      ]
+    },
+    {
+      "year": 1786,
+      "title": "The first bar charts",
+      "detail": "William Playfair's Commercial and Political Atlas contained some of the first bar charts and line graphs, turning numbers into pictures that the eye can compare at a glance.",
+      "people": [
+        "William Playfair"
+      ]
+    },
+    {
+      "year": 1858,
+      "title": "Florence Nightingale's rose diagram",
+      "detail": "Florence Nightingale drew a circular chart of coloured wedges showing that many more soldiers in the Crimean War died of diseases that could have been prevented than of their wounds. The picture helped persuade the government to make army hospitals cleaner.",
+      "people": [
+        "Florence Nightingale"
+      ]
+    },
+    {
+      "year": 1890,
+      "title": "Counting a country with punched cards",
+      "detail": "For the 1890 United States census, Herman Hollerith's machines read holes punched in cards, one card for each person, and counted and sorted them, finishing the count far faster than people could by hand. His company later became part of IBM.",
+      "people": [
+        "Herman Hollerith"
+      ]
+    },
+    {
+      "year": 1957,
+      "title": "One of the first digital pictures",
+      "detail": "Russell Kirsch and his team at the US National Bureau of Standards scanned a photograph of his baby son into a computer as a grid of tiny black and white squares: one of the first digital pictures, made of what we now call pixels.",
+      "people": [
+        "Russell Kirsch"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free activities without computers; its 'colour by numbers' activity on how pictures are stored and its sorting games suit this course, adapted for 5–7-year-olds."
+    },
+    {
+      "title": "Hello Ruby: Adventures in Coding",
+      "authors": "Linda Liukas",
+      "year": 2015,
+      "note": "A picture book with activities on patterns, sequences and breaking problems down; read it together at ages 5–7."
+    },
+    {
+      "title": "International Picture Language",
+      "authors": "Otto Neurath",
+      "year": 1936,
+      "note": "For grown-ups curious about where pictograms come from: the short book in which Neurath explained Isotype, his system of picture symbols for showing numbers."
+    }
+  ],
+  "next": [
+    "binary-and-data"
+  ]
+}

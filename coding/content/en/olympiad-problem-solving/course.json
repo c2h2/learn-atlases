@@ -1,0 +1,171 @@
+{
+  "slug": "olympiad-problem-solving",
+  "title": "Olympiad Problem Solving",
+  "full_title": "Olympiad Problem Solving",
+  "area": "thinking",
+  "level": 4,
+  "order": 520,
+  "tagline": "Reading problems and limits, brute force and search, sorting and greedy, prefix sums and two pointers, dynamic programming, graphs, number theory and C++",
+  "summary": "Learn to solve the algorithmic problems set in programming olympiads and contests. You will estimate from the limits which algorithms are fast enough, apply search, greedy methods, prefix sums, dynamic programming, graph algorithms and number theory to unfamiliar problems, and move from Python to C++.",
+  "overview": [
+    "Programming olympiads — the British Informatics Olympiad, the USA Computing Olympiad, China's CSP-J/S and NOI, and the International Olympiad in Informatics — set problems that are short to state and hard to solve. Each gives a task, the format of the input and output, and strict limits on running time and memory; a program is judged automatically on hidden test cases. Solving such problems is the best possible training in the ideas of Algorithms and Complexity: you must recognise which technique a problem needs, adapt it, prove to yourself that it is correct, and check that it is fast enough before writing a line of code. The course is also a good preparation for university interviews and admissions tests in computer science.",
+    "The first chapter teaches how to read a problem: pinning down exactly what is asked, working small examples by hand, and using the limits on input size to estimate which complexity is acceptable. Each later chapter then takes one family of techniques and works through contest-style problems with it: brute force and backtracking search, sorting and greedy methods, prefix sums and two pointers, dynamic programming, graph problems, and the number theory that contests use most (divisibility, primes, the Euclidean algorithm and modular arithmetic). Solutions are written in Python up to the last chapter, which introduces C++ — the language used in most contests — through the same problems, so that the new syntax is the only new thing.",
+    "Contest problems are meant to be difficult, and being stuck is the normal state of a problem solver. The way forward is a routine: solve tiny cases by hand, write a brute-force solution first, look for a pattern or a known technique, and test the fast solution against the brute-force one on random inputs. Every chapter ends with graded problems, from routine to genuinely hard, with full solutions; try each one seriously before reading its solution, and come back to the ones you could not solve a few days later."
+  ],
+  "prerequisites": [
+    "algorithms-2"
+  ],
+  "outcomes": [
+    "Read a contest problem precisely, work small examples by hand, and use the input limits to estimate the time complexity a solution must achieve.",
+    "Write brute-force and backtracking solutions, and use them to test faster solutions on random inputs.",
+    "Solve problems with sorting and greedy methods, and justify a greedy choice with an exchange argument.",
+    "Use prefix sums, difference arrays and the two-pointer technique to answer range questions in linear time.",
+    "Formulate dynamic programming solutions by defining states, transitions and base cases, and implement them iteratively.",
+    "Model problems as graphs and solve them with breadth-first search, depth-first search, Dijkstra's algorithm and union–find.",
+    "Apply divisibility, primes, the sieve of Eratosthenes, the Euclidean algorithm and modular arithmetic, including fast exponentiation.",
+    "Translate Python solutions into C++ using standard input and output, vectors, sorting and the containers of the standard library."
+  ],
+  "chapters": [
+    {
+      "slug": "reading-problems-and-limits",
+      "title": "Reading problems and limits",
+      "summary": "The anatomy of a contest problem, input and output formats, working examples by hand, and using the limits to judge which complexity will pass in time.",
+      "requires": [
+        "algorithms-2/big-o-notation"
+      ]
+    },
+    {
+      "slug": "brute-force-and-search",
+      "title": "Brute force and search",
+      "summary": "Trying every possibility systematically: loops over all candidates, subsets and permutations, recursive backtracking with pruning, and brute force as a checker for faster solutions.",
+      "requires": [
+        "olympiad-problem-solving/reading-problems-and-limits"
+      ]
+    },
+    {
+      "slug": "sorting-and-greedy",
+      "title": "Sorting and greedy",
+      "summary": "Sorting as a first step, sorting by a custom key, binary search on the answer, and greedy algorithms proved correct with exchange arguments.",
+      "requires": [
+        "olympiad-problem-solving/brute-force-and-search",
+        "algorithms-2/greedy-algorithms"
+      ]
+    },
+    {
+      "slug": "prefix-sums-and-two-pointers",
+      "title": "Prefix sums and two pointers",
+      "summary": "Answering range-sum questions in constant time with prefix sums and difference arrays, in one and two dimensions, and the two-pointer and sliding-window techniques.",
+      "requires": [
+        "olympiad-problem-solving/sorting-and-greedy"
+      ]
+    },
+    {
+      "slug": "dynamic-programming-problems",
+      "title": "Dynamic programming problems",
+      "summary": "Designing states and transitions for contest problems: paths on grids, knapsack variants, subsequences, interval problems, and checking time and memory before coding.",
+      "requires": [
+        "olympiad-problem-solving/prefix-sums-and-two-pointers",
+        "algorithms-2/dynamic-programming"
+      ]
+    },
+    {
+      "slug": "graph-problems",
+      "title": "Graph problems",
+      "summary": "Modelling problems as graphs, grid graphs, breadth-first search for shortest moves, depth-first search and components, Dijkstra's algorithm, and union–find.",
+      "requires": [
+        "olympiad-problem-solving/brute-force-and-search",
+        "algorithms-2/graph-search",
+        "algorithms-2/shortest-paths"
+      ]
+    },
+    {
+      "slug": "number-theory-for-contests",
+      "title": "Number theory for contests",
+      "summary": "Divisibility, primes and the sieve of Eratosthenes, the Euclidean algorithm for greatest common divisors, modular arithmetic and fast exponentiation.",
+      "requires": [
+        "olympiad-problem-solving/reading-problems-and-limits",
+        "algorithms-2/divide-and-conquer"
+      ]
+    },
+    {
+      "slug": "from-python-to-cpp",
+      "title": "From Python to C++",
+      "summary": "Why contests use C++, a first C++ program, types and integer overflow, fast input and output, vectors, sort and the standard library containers, with earlier solutions translated line by line.",
+      "requires": [
+        "olympiad-problem-solving/dynamic-programming-problems",
+        "olympiad-problem-solving/graph-problems",
+        "olympiad-problem-solving/number-theory-for-contests"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1640,
+      "title": "Fermat's little theorem",
+      "detail": "In a letter to Bernard Frénicle de Bessy, Pierre de Fermat stated that if p is prime then a to the power p − 1 leaves remainder 1 on division by p, when p does not divide a; the result is used constantly in contest number theory.",
+      "people": [
+        "Pierre de Fermat"
+      ]
+    },
+    {
+      "year": 1977,
+      "title": "The first ICPC World Finals",
+      "detail": "The ACM International Collegiate Programming Contest held its first world finals in 1977, with university teams of three sharing one computer to solve as many problems as possible in a few hours.",
+      "people": []
+    },
+    {
+      "year": 1984,
+      "title": "China's first informatics olympiad",
+      "detail": "China held its first national computer programming competition for school students in 1984, the start of what became the National Olympiad in Informatics (NOI).",
+      "people": []
+    },
+    {
+      "year": 1989,
+      "title": "The first International Olympiad in Informatics",
+      "detail": "The first IOI was held in Pravetz, Bulgaria, under the patronage of UNESCO, with teams of school students from 13 countries.",
+      "people": []
+    },
+    {
+      "year": 1998,
+      "title": "The C++ standard library",
+      "detail": "The first ISO standard for C++ included the Standard Template Library designed by Alexander Stepanov, whose vectors, sorting functions, sets, maps and queues are the everyday tools of contest programmers.",
+      "people": [
+        "Alexander Stepanov",
+        "Meng Lee"
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "CSP-J/S begins",
+      "detail": "The China Computer Federation introduced the CSP-J and CSP-S certification of software programming ability, junior and senior levels, which became the first stage of selection for China's olympiad in informatics.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Guide to Competitive Programming: Learning and Improving Algorithms Through Contests",
+      "authors": "Antti Laaksonen",
+      "year": 2020,
+      "note": "Second edition; an earlier version is free online as the Competitive Programmer's Handbook. A concise, clear tour of the techniques of this course in C++; the best next book."
+    },
+    {
+      "title": "Competitive Programming 3",
+      "authors": "Steven Halim and Felix Halim",
+      "year": 2013,
+      "note": "A large collection of techniques and classified practice problems from online judges, for students who are serious about contests."
+    },
+    {
+      "title": "算法竞赛入门经典（第2版）",
+      "authors": "刘汝佳",
+      "year": 2014,
+      "note": "The classic Chinese introduction to contest programming in C and C++, used widely in preparation for NOIP, CSP and NOI; for students who read Chinese."
+    },
+    {
+      "title": "Programming Challenges",
+      "authors": "Steven S. Skiena and Miguel A. Revilla",
+      "year": 2003,
+      "note": "Problems from the UVa online judge grouped by topic, each with background explanations; a good source of practice once the basic techniques are secure."
+    }
+  ],
+  "next": []
+}

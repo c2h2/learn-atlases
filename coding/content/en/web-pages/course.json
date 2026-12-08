@@ -1,0 +1,199 @@
+{
+  "slug": "web-pages",
+  "title": "Making Web Pages",
+  "full_title": "Making Web Pages",
+  "area": "creative",
+  "level": 3,
+  "order": 260,
+  "tagline": "HTML structure, links and images, CSS styling and layout, forms, JavaScript, events, accessibility and publishing",
+  "summary": "Build your own website from scratch. You will write pages in HTML, style and lay them out with CSS, make them respond to clicks and typing with JavaScript, and check that everyone can use them before you share them.",
+  "overview": [
+    "Every web page you visit is made of three kinds of code working together: HTML says what is on the page and how it is organised, CSS says how it should look, and JavaScript makes it do things. All three are plain text, so you need nothing more than a text editor and a browser to start. Making web pages is one of the most satisfying ways to learn programming, because you see the result at once, you can make something that looks good and is useful, and you can show it to anyone with a browser.",
+    "The course builds a small website chapter by chapter. It starts with what a browser does when it loads a page, then HTML: the skeleton every page needs, headings, paragraphs and lists, and links and images that join pages into a site. Two chapters on CSS cover colours, fonts and classes, and then layout: the box model and flexbox, and pages that work on a phone as well as a laptop. Forms collect what a visitor types. Then JavaScript brings the page to life — first its variables, decisions and loops, which you will recognise from Scratch, then events such as clicks and key presses. The last chapter is about making pages that everyone, including people who use screen readers, can use, and putting a site online.",
+    "Web code is forgiving in an unhelpful way: a browser will usually show something even when the HTML has a mistake, so errors can hide. Build in small steps, check the page in the browser after each change, and learn to use the browser's developer tools to see what it has understood. Keep content and style apart, write alt text as you add each image, and think about who will visit your page. Forms on your practice pages should never ask for real personal information."
+  ],
+  "prerequisites": [
+    "scratch-programming"
+  ],
+  "outcomes": [
+    "Explain how a browser turns HTML, CSS and JavaScript into the page you see.",
+    "Write well-structured HTML pages with headings, paragraphs, lists, links and images.",
+    "Join several pages into a small website using relative links.",
+    "Style pages with CSS using selectors, classes, colours and fonts, keeping style separate from content.",
+    "Lay out a page with the box model and flexbox so that it works on both small and large screens.",
+    "Build forms with labelled inputs and buttons, and explain where the information a form collects goes.",
+    "Write short JavaScript programs that use variables, conditions, loops and functions to change a page.",
+    "Make a page respond to clicks, key presses and form input.",
+    "Check a page for accessibility, add alt text and good contrast, and describe how a site is published and how to respect copyright."
+  ],
+  "chapters": [
+    {
+      "slug": "how-a-web-page-is-made",
+      "title": "How a web page is made",
+      "summary": "What happens when a browser loads a page, how HTML, CSS and JavaScript share the work, and writing a first page in a text editor.",
+      "requires": []
+    },
+    {
+      "slug": "html-structure",
+      "title": "HTML structure",
+      "summary": "Tags and elements, headings, paragraphs and lists, nesting, and the skeleton every HTML page needs.",
+      "requires": [
+        "web-pages/how-a-web-page-is-made"
+      ]
+    },
+    {
+      "slug": "links-and-images",
+      "title": "Links and images",
+      "summary": "Linking pages together, relative and absolute addresses, adding images with alt text, and building a small website of several pages.",
+      "requires": [
+        "web-pages/html-structure"
+      ]
+    },
+    {
+      "slug": "css-styling",
+      "title": "Styling with CSS",
+      "summary": "Selectors, properties and values, colours and fonts, classes, and keeping style in a separate stylesheet.",
+      "requires": [
+        "web-pages/html-structure"
+      ]
+    },
+    {
+      "slug": "page-layout",
+      "title": "Page layout",
+      "summary": "The box model, margins, borders and padding, flexbox for rows and columns, and pages that adapt to phones and laptops.",
+      "requires": [
+        "web-pages/css-styling"
+      ]
+    },
+    {
+      "slug": "forms",
+      "title": "Forms",
+      "summary": "Text boxes, buttons, checkboxes and drop-down menus, labels, simple validation, and what happens to the information a form collects.",
+      "requires": [
+        "web-pages/html-structure"
+      ]
+    },
+    {
+      "slug": "javascript-basics",
+      "title": "JavaScript basics",
+      "summary": "Variables, decisions, loops and functions in JavaScript, compared with Scratch, and changing the text and style of a page from a script.",
+      "requires": [
+        "web-pages/html-structure",
+        "scratch-programming/variables",
+        "scratch-programming/if-then-else"
+      ]
+    },
+    {
+      "slug": "events-and-interaction",
+      "title": "Events and interaction",
+      "summary": "Responding to clicks and key presses, reading what a visitor types into a form, and building a small interactive page such as a quiz.",
+      "requires": [
+        "web-pages/javascript-basics",
+        "web-pages/forms",
+        "scratch-programming/events-and-scripts"
+      ]
+    },
+    {
+      "slug": "publishing-and-accessibility",
+      "title": "Publishing and accessibility",
+      "summary": "Making pages everyone can use, checking contrast, headings and alt text, putting a site online, and respecting copyright and privacy.",
+      "requires": [
+        "web-pages/links-and-images",
+        "web-pages/page-layout"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1989,
+      "title": "A proposal at CERN",
+      "detail": "Tim Berners-Lee, working at the CERN physics laboratory near Geneva, wrote a proposal for an information system of linked documents. By the end of 1990 he had written the first web browser, the first web server and the first pages in HTML.",
+      "people": [
+        "Tim Berners-Lee"
+      ]
+    },
+    {
+      "year": 1993,
+      "title": "The web is opened to everyone",
+      "detail": "CERN put the web's software into the public domain so that anyone could use it without paying, and the Mosaic browser, which showed pictures alongside text, made the web popular far beyond universities.",
+      "people": [
+        "Marc Andreessen",
+        "Eric Bina"
+      ]
+    },
+    {
+      "year": 1994,
+      "title": "The World Wide Web Consortium",
+      "detail": "Tim Berners-Lee founded the World Wide Web Consortium (W3C) to agree open standards for the web. In the same year Håkon Wium Lie proposed Cascading Style Sheets, so that how a page looks could be described separately from its content.",
+      "people": [
+        "Tim Berners-Lee",
+        "Håkon Wium Lie"
+      ]
+    },
+    {
+      "year": 1995,
+      "title": "JavaScript",
+      "detail": "Brendan Eich wrote the first version of JavaScript at Netscape in about ten days, so that web pages could respond to what visitors did. It is now built into every web browser.",
+      "people": [
+        "Brendan Eich"
+      ]
+    },
+    {
+      "year": 1996,
+      "title": "CSS level 1",
+      "detail": "The W3C published CSS level 1 as a recommendation, the first official version of the style language used in this course.",
+      "people": [
+        "Håkon Wium Lie",
+        "Bert Bos"
+      ]
+    },
+    {
+      "year": 1999,
+      "title": "Web accessibility guidelines",
+      "detail": "The W3C published the first Web Content Accessibility Guidelines, setting out how to make pages usable by people who are blind, deaf or have other disabilities — for example by giving every image a text alternative.",
+      "people": []
+    },
+    {
+      "year": 2014,
+      "title": "HTML5",
+      "detail": "HTML5 became a W3C recommendation, adding elements for page structure such as header, nav and footer, and built-in support for video, audio and drawing without plug-ins.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "MDN Web Docs: Learn web development",
+      "authors": "Mozilla and contributors",
+      "year": 2026,
+      "note": "Free, continuously updated online tutorials and reference for HTML, CSS and JavaScript, as consulted in 2026; the place to look up any tag or property used in this course."
+    },
+    {
+      "title": "HTML and CSS: Design and Build Websites",
+      "authors": "Jon Duckett",
+      "year": 2011,
+      "note": "A beautifully laid-out visual guide to HTML and CSS that students can dip into; some details predate modern layout tools such as flexbox, which MDN covers."
+    },
+    {
+      "title": "Get Coding! Learn HTML, CSS and JavaScript and Build a Website, App and Game",
+      "authors": "Young Rewired State",
+      "year": 2016,
+      "note": "A project book written for children of about 9–14 that builds a website step by step; a good companion for the first half of this course."
+    },
+    {
+      "title": "Eloquent JavaScript",
+      "authors": "Marijn Haverbeke",
+      "year": 2024,
+      "note": "Fourth edition, free online. A thorough introduction to programming in JavaScript for strong students who want to go much further than this course."
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "authors": "World Wide Web Consortium (W3C)",
+      "year": 2023,
+      "note": "The international standard for accessible web pages; teachers can use its quick-reference summary to check students' sites."
+    }
+  ],
+  "next": [
+    "software-projects",
+    "networks-advanced"
+  ]
+}

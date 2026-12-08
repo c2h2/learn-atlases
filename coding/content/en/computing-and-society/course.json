@@ -1,0 +1,171 @@
+{
+  "slug": "computing-and-society",
+  "title": "Computing and Society",
+  "full_title": "Computing and Society: Law, Ethics and Careers",
+  "area": "society",
+  "level": 4,
+  "order": 510,
+  "tagline": "Computing law, data and privacy, ethics of technology, environmental impact, automation and work, AI in society, and careers in computing",
+  "summary": "Look at computing from the outside: the laws that govern it, the choices it forces on us and the effects it has on people and the planet. You will explain the main laws on computer misuse, data protection and copyright, weigh ethical and environmental arguments, discuss automation and AI, and explore careers in computing.",
+  "overview": [
+    "Digital Citizenship taught you to protect your own privacy, passwords and wellbeing and to treat others well online. This course widens the view from the individual to society. Computing now shapes how people work, learn, vote, shop and stay healthy, and the people who design and build it make choices that affect millions of others. Every GCSE and A level Computer Science specification asks students to discuss the legal, ethical, cultural and environmental effects of technology, and 高中信息技术 expects students to understand 信息社会责任 — responsibility in an information society. This course gives you the knowledge and the habits of argument to do that well.",
+    "The first two chapters are about law: what is illegal under laws on computer misuse, copyright and data protection, using the UK and Chinese laws as main examples and the EU's GDPR as a widely copied model, and how organisations should collect, store and use personal data. The middle chapters are about judgement: frameworks for thinking through ethical questions in technology, the environmental cost of devices, data centres and e-waste and the ways computing can also reduce harm, and how automation changes jobs. The chapter on AI in society brings these together for the technology that raises the sharpest questions now. The course ends with the many kinds of work that computing offers and the routes into them.",
+    "There is rarely one right answer in this course, but there are better and worse arguments. A good answer identifies the stakeholders, gives evidence and balances benefits against harms rather than only listing them; exam questions on these topics reward exactly that. Laws and technologies change quickly, so facts are dated \"as of 2026\" where they may change, and examples use fictional people and companies. Discuss the questions with others: hearing a view you disagree with, and answering it fairly, is part of the skill being learned."
+  ],
+  "prerequisites": [
+    "digital-citizenship"
+  ],
+  "outcomes": [
+    "Explain what the main laws on computer misuse, copyright and data protection allow and forbid, with examples from the UK and China.",
+    "Describe the principles of data protection and apply them to decide whether a given use of personal data is fair and lawful.",
+    "Analyse an ethical question about technology by identifying stakeholders, benefits and harms, and comparing more than one ethical viewpoint.",
+    "Evaluate the environmental impact of computing across a device's life, from mining and manufacturing to energy use and e-waste, and suggest ways to reduce it.",
+    "Discuss how automation and AI change work and daily life, with evidence on both sides.",
+    "Explain issues raised by AI in society, including bias, accountability, misinformation and surveillance, and the ways laws and developers respond.",
+    "Describe a range of careers in computing, the skills they need and the routes into them."
+  ],
+  "chapters": [
+    {
+      "slug": "computing-law",
+      "title": "Computing law",
+      "summary": "Laws on unauthorised access and computer misuse, copyright, licences and open source, and how cybersecurity law applies, with the UK and China as main examples.",
+      "requires": [
+        "digital-citizenship/copyright-and-credit",
+        "digital-citizenship/strong-passwords"
+      ]
+    },
+    {
+      "slug": "data-and-privacy",
+      "title": "Data and privacy",
+      "summary": "Personal data and the principles of data protection, rights of data subjects, consent, tracking and profiling, and the GDPR and China's Personal Information Protection Law.",
+      "requires": [
+        "computing-and-society/computing-law",
+        "digital-citizenship/digital-footprint",
+        "digital-citizenship/privacy-and-sharing"
+      ]
+    },
+    {
+      "slug": "ethics-of-technology",
+      "title": "Ethics of technology",
+      "summary": "Ways of reasoning about right and wrong — consequences, duties, rights and fairness — applied to case studies, and professional codes of conduct for people who build technology.",
+      "requires": [
+        "digital-citizenship/respect-online"
+      ]
+    },
+    {
+      "slug": "environmental-impact",
+      "title": "Environmental impact",
+      "summary": "The life of a device from raw materials to e-waste, the energy used by data centres and networks, and how computing can also help to monitor and reduce environmental harm.",
+      "requires": [
+        "computing-and-society/ethics-of-technology"
+      ]
+    },
+    {
+      "slug": "automation-and-work",
+      "title": "Automation and work",
+      "summary": "Which tasks computers and robots take over and which they create, effects on jobs, skills and inequality, and the digital divide between people with and without access.",
+      "requires": [
+        "computing-and-society/ethics-of-technology"
+      ]
+    },
+    {
+      "slug": "ai-in-society",
+      "title": "AI in society",
+      "summary": "AI in decisions about people, bias and accountability, deepfakes and misinformation, surveillance, effects on learning and creative work, and how laws are starting to regulate AI.",
+      "requires": [
+        "computing-and-society/data-and-privacy",
+        "computing-and-society/automation-and-work",
+        "digital-citizenship/spotting-scams"
+      ]
+    },
+    {
+      "slug": "careers-in-computing",
+      "title": "Careers in computing",
+      "summary": "The many kinds of computing work, from software engineering and data science to security, design and research, the skills employers value, and routes through university, apprenticeships and competitions.",
+      "requires": [
+        "computing-and-society/automation-and-work"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1950,
+      "title": "The Human Use of Human Beings",
+      "detail": "Norbert Wiener, founder of cybernetics, wrote about the effects automatic machines would have on work and society, one of the first books on what is now called computer ethics.",
+      "people": [
+        "Norbert Wiener"
+      ]
+    },
+    {
+      "year": 1985,
+      "title": "\"What is computer ethics?\"",
+      "detail": "James Moor's paper argued that computers create \"policy vacuums\", new situations that existing rules do not cover, and that computer ethics is the work of deciding how to fill them.",
+      "people": [
+        "James Moor"
+      ]
+    },
+    {
+      "year": 1988,
+      "title": "Copyright, Designs and Patents Act",
+      "detail": "The UK's Copyright, Designs and Patents Act 1988 set out the copyright protection that applies to software, music, images and text, including works shared online.",
+      "people": []
+    },
+    {
+      "year": 1990,
+      "title": "Computer Misuse Act",
+      "detail": "The UK's Computer Misuse Act 1990 made it a crime to access a computer system or data without permission, passed after earlier prosecutions for hacking had failed for lack of a suitable law.",
+      "people": []
+    },
+    {
+      "year": 2017,
+      "title": "China's Cybersecurity Law",
+      "detail": "The Cybersecurity Law of the People's Republic of China came into force on 1 June 2017, setting duties for network operators to protect networks and users' information.",
+      "people": []
+    },
+    {
+      "year": 2018,
+      "title": "The GDPR applies",
+      "detail": "The European Union's General Data Protection Regulation began to apply on 25 May 2018, giving people rights over their personal data; its principles were copied into laws around the world.",
+      "people": []
+    },
+    {
+      "year": 2021,
+      "title": "China's Personal Information Protection Law",
+      "detail": "The Personal Information Protection Law of the People's Republic of China came into force on 1 November 2021, setting rules for collecting and using personal information, with extra protection for children under 14.",
+      "people": []
+    },
+    {
+      "year": 2024,
+      "title": "The EU AI Act",
+      "detail": "The European Union's Artificial Intelligence Act entered into force on 1 August 2024, the first broad law to regulate AI systems according to the risk they pose, with its rules phased in over the following years.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Blown to Bits: Your Life, Liberty, and Happiness After the Digital Explosion",
+      "authors": "Hal Abelson, Ken Ledeen, Harry Lewis and Wendy Seltzer",
+      "year": 2008,
+      "note": "First edition, free online under a Creative Commons licence. Clear chapters on privacy, encryption, copyright and free speech written for students; the best single companion to this course."
+    },
+    {
+      "title": "Weapons of Math Destruction",
+      "authors": "Cathy O'Neil",
+      "year": 2016,
+      "note": "How algorithms used in schools, jobs, credit and policing can harm people unfairly; readable and full of discussion points for the AI and ethics chapters."
+    },
+    {
+      "title": "Hello World: How to Be Human in the Age of the Machine",
+      "authors": "Hannah Fry",
+      "year": 2018,
+      "note": "A balanced, lively look at algorithms in justice, medicine, transport and art, showing both their benefits and their dangers; good for students and for class discussion."
+    },
+    {
+      "title": "Atlas of AI",
+      "authors": "Kate Crawford",
+      "year": 2021,
+      "note": "Follows AI back to the minerals, energy, labour and data it depends on; useful for older students on the environmental and social cost of computing."
+    }
+  ],
+  "next": []
+}

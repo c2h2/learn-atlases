@@ -1,0 +1,214 @@
+{
+  "slug": "programming-techniques",
+  "title": "Programming Techniques",
+  "full_title": "Programming Techniques: Recursion, Errors and Testing",
+  "area": "programming",
+  "level": 4,
+  "order": 410,
+  "tagline": "Structured programming, recursion, exceptions, CSV and JSON, higher-order functions, debugging, testing, code quality and efficiency",
+  "summary": "Move from writing programs that work on a good day to writing programs you can trust. You will structure code into clear functions, think recursively, handle errors and messy input, test and debug systematically, and judge whether a program is fast enough.",
+  "overview": [
+    "By the end of Python: Functions and Data you can write programs of a few dozen lines that use functions, lists, dictionaries and files. This course is about the techniques that let those programs grow without falling apart: structuring a program from small functions with clear jobs, solving problems recursively, reacting sensibly when something goes wrong, reading and writing data in standard formats such as CSV and JSON, passing functions as values, and finding, preventing and fixing bugs. These are the skills that GCSE and A level Computer Science examine under the heading of programming techniques and robust programs, and that 高中信息技术 asks for when students design and implement their own programs.",
+    "The chapters build on one another. Structured programming comes first, because every later technique assumes a program made of well-defined functions. Recursion follows, with the call stack drawn out step by step and an argument by induction that each recursive function is correct. Error handling and data formats deal with the world outside the program — users who type the wrong thing, files that are missing or malformed. Higher-order functions show that functions are values too. The last four chapters are about confidence and craft: debugging strategies, testing and validation, code quality, and measuring and improving efficiency in practice.",
+    "What makes this stage hard is that the programs stop fitting in your head all at once. The answer is not to try harder but to work in a more disciplined way: write down what each function promises before writing its body, trace small cases by hand, test boundary values as well as typical ones, and change one thing at a time when debugging. Every chapter has programs to predict, buggy programs to repair and small programs to write; doing them, rather than only reading the solutions, is what turns the techniques into habits."
+  ],
+  "prerequisites": [
+    "python-2"
+  ],
+  "outcomes": [
+    "Break a problem into functions with clear parameters, return values and documented preconditions, using only sequence, selection and iteration within each one.",
+    "Write recursive functions with correct base cases, trace them with a call stack diagram, and explain by induction why they give the right answer.",
+    "Validate input and handle runtime errors with try, except, else and finally, raising exceptions of suitable types from your own functions.",
+    "Read and write data as CSV and JSON files, and convert between them and Python lists and dictionaries.",
+    "Use functions as values: pass them as arguments, return them from other functions, and write lambda expressions, map, filter and sorted with a key.",
+    "Locate bugs systematically by reading tracebacks, using trace tables and print statements, checking assumptions with assertions and narrowing the search by halving.",
+    "Design test plans with normal, boundary and erroneous data, and automate them with assert statements or pytest.",
+    "Improve the readability and maintainability of code through naming, comments, docstrings, consistent style and refactoring.",
+    "Measure how long a program takes, explain why one version is faster than another, and choose a better data structure or algorithm when it matters."
+  ],
+  "chapters": [
+    {
+      "slug": "structured-programming",
+      "title": "Structured programming",
+      "summary": "Sequence, selection and iteration as the only control structures you need, and top-down design of a program as a set of small functions with clear interfaces.",
+      "requires": [
+        "python-2/functions",
+        "python-2/parameters-and-return",
+        "python-2/scope"
+      ]
+    },
+    {
+      "slug": "recursion",
+      "title": "Recursion",
+      "summary": "Functions that call themselves: base cases, the call stack, tracing recursive calls, proving correctness by induction, and when a loop is the better choice.",
+      "requires": [
+        "programming-techniques/structured-programming"
+      ]
+    },
+    {
+      "slug": "error-handling",
+      "title": "Error handling",
+      "summary": "Validating input, catching exceptions with try and except, raising your own exceptions, and writing programs that fail safely and explain what went wrong.",
+      "requires": [
+        "programming-techniques/structured-programming",
+        "python-2/files"
+      ]
+    },
+    {
+      "slug": "data-formats",
+      "title": "Data formats: CSV and JSON",
+      "summary": "Storing structured data in text files with the csv and json modules, choosing between the two formats, and coping with missing or malformed data.",
+      "requires": [
+        "programming-techniques/error-handling",
+        "python-2/dictionaries",
+        "python-2/files"
+      ]
+    },
+    {
+      "slug": "higher-order-functions",
+      "title": "Higher-order functions",
+      "summary": "Functions as values: passing and returning functions, lambda expressions, map, filter, sorting with a key, and list comprehensions as a compact alternative.",
+      "requires": [
+        "programming-techniques/structured-programming",
+        "python-2/lists-in-depth"
+      ]
+    },
+    {
+      "slug": "debugging-strategies",
+      "title": "Debugging strategies",
+      "summary": "A method for finding bugs: reproduce, read the traceback, form a hypothesis, test it with prints, trace tables, assertions or a debugger, and narrow the search by halving.",
+      "requires": [
+        "programming-techniques/recursion",
+        "programming-techniques/error-handling"
+      ]
+    },
+    {
+      "slug": "testing-and-validation",
+      "title": "Testing and validation",
+      "summary": "Test plans with normal, boundary and erroneous data, automated tests with assert and pytest, and the difference between validating input and verifying a program.",
+      "requires": [
+        "programming-techniques/error-handling",
+        "python-2/testing-your-code"
+      ]
+    },
+    {
+      "slug": "code-quality",
+      "title": "Code quality",
+      "summary": "Writing code other people can read: meaningful names, docstrings and comments, PEP 8 style, avoiding repetition, and refactoring safely with tests in place.",
+      "requires": [
+        "programming-techniques/structured-programming",
+        "programming-techniques/testing-and-validation"
+      ]
+    },
+    {
+      "slug": "efficiency-in-practice",
+      "title": "Efficiency in practice",
+      "summary": "Timing programs, counting operations, spotting nested loops that grow quadratically, and speeding code up with sets, dictionaries, caching and better algorithms.",
+      "requires": [
+        "programming-techniques/recursion",
+        "programming-techniques/higher-order-functions",
+        "python-2/dictionaries"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1947,
+      "title": "The moth in the relay",
+      "detail": "Operators of the Harvard Mark II computer found a moth trapped in a relay and taped it into the logbook as the \"first actual case of bug being found\"; the word bug for a fault was already in use, but the page became the most famous story about debugging.",
+      "people": [
+        "Grace Hopper"
+      ]
+    },
+    {
+      "year": 1960,
+      "title": "Recursion enters programming",
+      "detail": "John McCarthy's paper \"Recursive functions of symbolic expressions and their computation by machine\" described LISP, a language built around recursive functions; ALGOL 60, published the same year, also allowed procedures to call themselves.",
+      "people": [
+        "John McCarthy"
+      ]
+    },
+    {
+      "year": 1966,
+      "title": "The structured program theorem",
+      "detail": "Corrado Böhm and Giuseppe Jacopini showed that any program drawn as a flowchart can be rewritten using only sequence, selection and iteration, the three structures this course builds on.",
+      "people": [
+        "Corrado Böhm",
+        "Giuseppe Jacopini"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "\"Go To Statement Considered Harmful\"",
+      "detail": "Edsger Dijkstra's letter in Communications of the ACM argued that unrestricted jumps make programs hard to understand and check, and helped make structured programming the normal way to write code.",
+      "people": [
+        "Edsger Dijkstra"
+      ]
+    },
+    {
+      "year": 1972,
+      "title": "Modules that hide their decisions",
+      "detail": "David Parnas's paper \"On the criteria to be used in decomposing systems into modules\" argued that each part of a program should hide one design decision from the rest, the idea behind good function and module interfaces.",
+      "people": [
+        "David Parnas"
+      ]
+    },
+    {
+      "year": 1999,
+      "title": "Tests written first",
+      "detail": "Kent Beck's book Extreme Programming Explained popularised writing automated tests before the code they check and running them after every change, practices that grew into test-driven development.",
+      "people": [
+        "Kent Beck"
+      ]
+    },
+    {
+      "year": 2001,
+      "title": "PEP 8, the Python style guide",
+      "detail": "Guido van Rossum and Barry Warsaw published PEP 8, the style guide for Python code, based on the principle that code is read much more often than it is written.",
+      "people": [
+        "Guido van Rossum",
+        "Barry Warsaw"
+      ]
+    },
+    {
+      "year": 2006,
+      "title": "JSON described in RFC 4627",
+      "detail": "Douglas Crockford's RFC 4627 gave a short formal description of JSON, the text format for nested lists and dictionaries that is now the usual way for programs and web services to exchange data.",
+      "people": [
+        "Douglas Crockford"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Think Python: How to Think Like a Computer Scientist",
+      "authors": "Allen B. Downey",
+      "year": 2024,
+      "note": "Third edition, free online. Clear chapters on recursion, debugging and program development that match this course; good for students working on their own."
+    },
+    {
+      "title": "Automate the Boring Stuff with Python",
+      "authors": "Al Sweigart",
+      "year": 2019,
+      "note": "Second edition, free online. Practical programs that read and write CSV and JSON files and handle errors; a source of project ideas for students who like real-world tasks."
+    },
+    {
+      "title": "Python Testing with pytest",
+      "authors": "Brian Okken",
+      "year": 2022,
+      "note": "Second edition. A readable guide to automated testing in Python, for students who want to go beyond assert statements in the testing chapter."
+    },
+    {
+      "title": "The Pragmatic Programmer",
+      "authors": "David Thomas and Andrew Hunt",
+      "year": 2019,
+      "note": "20th anniversary edition. Short essays on debugging, testing, naming and refactoring; worth reading by older students and teachers who want the habits behind the techniques."
+    }
+  ],
+  "next": [
+    "object-oriented-programming",
+    "algorithms-2",
+    "software-projects",
+    "data-structures"
+  ]
+}

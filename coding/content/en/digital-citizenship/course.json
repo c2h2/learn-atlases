@@ -1,0 +1,162 @@
+{
+  "slug": "digital-citizenship",
+  "title": "Digital Citizenship",
+  "full_title": "Digital Citizenship: Privacy, Passwords and Respect",
+  "area": "society",
+  "level": 2,
+  "order": 190,
+  "tagline": "Digital footprints, strong passwords, privacy and sharing, respect online, spotting scams, copyright and credit, and healthy tech habits",
+  "summary": "Learn to look after yourself and other people online: what your digital footprint is, how to make strong passwords, what to keep private, how to be kind and what to do when someone is not, how to spot a scam, how to use other people's work fairly, and how to keep technology a healthy part of your day.",
+  "overview": [
+    "A citizen is a member of a community, with rights and responsibilities. Digital citizenship means being a good member of the online communities we all now belong to — at school, in games, in family chats and on the websites we visit. It is about keeping ourselves safe, but just as much about treating other people well, respecting their privacy and their work, and making sensible choices about how we spend our time. These are skills, not just rules, and like other skills they grow with practice and with talking things through.",
+    "The course builds on Safe Online from stage 1, where children learned that some information is private, that not everything online is true and that a trusted adult can always help. Here the same ideas go deeper, with the reasons behind them. We look at the trail of information everyone leaves online, how passwords protect accounts and how to make strong ones, what is safe to share and with whom, how to disagree respectfully and what to do about unkindness, how to recognise messages that try to trick us, why other people's pictures, music and words belong to them and how to give credit, and how to balance screen time with sleep, play and friends.",
+    "None of this is meant to make the online world sound frightening. Most of the time it is a place to learn, play and make things together. Each chapter gives a reason for every piece of advice, uses made-up examples, and practises what to do through stories and \"what would you do?\" scenarios. The most important rule runs through every chapter: if something online worries you, upsets you or seems wrong, you can always stop and tell a trusted adult, and you will not be in trouble for doing so.",
+    "Grown-ups make the biggest difference here. Talking regularly and calmly about what children do online, agreeing family rules together, and setting an example with your own devices and passwords will do more than any single lesson. Many of the scenarios in this course work well as conversation starters at home."
+  ],
+  "prerequisites": [
+    "safe-online"
+  ],
+  "outcomes": [
+    "Explain what a digital footprint is and think before posting or sharing something.",
+    "Make a strong password that is easy to remember, explain why passwords should not be shared or reused, and know who to ask for help with them.",
+    "Decide what personal information is safe to share, with whom, and change simple privacy settings with an adult.",
+    "Treat others with respect online, recognise unkind behaviour such as cyberbullying, and know how to block, report and tell a trusted adult.",
+    "Spot the signs of a scam or a trick message, such as urgency, prizes or requests for passwords, and know what to do about it.",
+    "Explain that creative work belongs to the person who made it, give credit, and find pictures and music that may be reused.",
+    "Plan a healthy balance of screen time, sleep, activity and time with friends and family."
+  ],
+  "chapters": [
+    {
+      "slug": "digital-footprint",
+      "title": "Your digital footprint",
+      "summary": "The trail of information we leave online, why it can last a long time and be seen by many people, and thinking before posting.",
+      "requires": [
+        "safe-online/what-is-online",
+        "safe-online/private-information"
+      ]
+    },
+    {
+      "slug": "strong-passwords",
+      "title": "Strong passwords",
+      "summary": "What passwords protect, what makes one strong, the three-random-words method, why not to share or reuse them, and extra checks such as a code sent to a phone.",
+      "requires": [
+        "safe-online/private-information"
+      ]
+    },
+    {
+      "slug": "privacy-and-sharing",
+      "title": "Privacy and sharing",
+      "summary": "Personal information, what apps and websites collect, privacy settings, location sharing, and asking before sharing photos of others.",
+      "requires": [
+        "digital-citizenship/digital-footprint",
+        "safe-online/telling-a-trusted-adult"
+      ]
+    },
+    {
+      "slug": "respect-online",
+      "title": "Respect online",
+      "summary": "Being kind when we cannot see faces, disagreeing politely, what cyberbullying is, and how to block, report and get help.",
+      "requires": [
+        "safe-online/being-kind",
+        "safe-online/telling-a-trusted-adult"
+      ]
+    },
+    {
+      "slug": "spotting-scams",
+      "title": "Spotting scams",
+      "summary": "Messages that try to trick us — fake prizes, urgent warnings, requests for passwords — and the checks that catch them.",
+      "requires": [
+        "digital-citizenship/strong-passwords",
+        "safe-online/not-everything-is-true"
+      ]
+    },
+    {
+      "slug": "copyright-and-credit",
+      "title": "Copyright and credit",
+      "summary": "Who owns pictures, music, videos and words, why we ask permission and give credit, and finding work that may be reused.",
+      "requires": [
+        "safe-online/what-is-online"
+      ]
+    },
+    {
+      "slug": "healthy-tech-habits",
+      "title": "Healthy tech habits",
+      "summary": "How technology affects sleep, mood and attention, designs that try to keep us watching, and planning a balanced day.",
+      "requires": [
+        "safe-online/balancing-screen-time"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1710,
+      "title": "The first copyright law",
+      "detail": "Britain's Statute of Anne gave authors, rather than printers, the right to control the copying of their books for a limited time — the start of copyright law.",
+      "people": []
+    },
+    {
+      "year": 1886,
+      "title": "The Berne Convention",
+      "detail": "Countries agreed in Berne, Switzerland, to protect each other's authors' work, so that copyright applies automatically without registering it. Most countries in the world have since joined.",
+      "people": []
+    },
+    {
+      "year": 1961,
+      "title": "Passwords on shared computers",
+      "detail": "The Compatible Time-Sharing System at MIT, led by Fernando Corbató, let many people use one computer at once and gave each user a password to keep their files private — one of the first uses of computer passwords.",
+      "people": [
+        "Fernando Corbató"
+      ]
+    },
+    {
+      "year": 2002,
+      "title": "Creative Commons licences",
+      "detail": "Creative Commons, founded by Lawrence Lessig and others, published free licences that let creators say in advance how their work may be shared and reused, provided the creator is credited.",
+      "people": [
+        "Lawrence Lessig"
+      ]
+    },
+    {
+      "year": 2004,
+      "title": "Safer Internet Day",
+      "detail": "Safer Internet Day was first held in Europe and has since grown into a yearly event in many countries, in which schools talk about using the internet safely and kindly.",
+      "people": []
+    },
+    {
+      "year": 2018,
+      "title": "The GDPR",
+      "detail": "The European Union's General Data Protection Regulation came into force, giving people rights over the personal data that organisations hold about them and giving children's data special protection.",
+      "people": []
+    },
+    {
+      "year": 2021,
+      "title": "Children's rights in the digital world",
+      "detail": "The United Nations Committee on the Rights of the Child adopted General Comment No. 25, which explains how children's rights — to privacy, to information, to play and to protection — apply online.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Education for a Connected World",
+      "authors": "UK Council for Internet Safety",
+      "year": 2020,
+      "note": "A free framework describing what children should know about online life at each age, from self-image to privacy and copyright. For teachers planning lessons and parents wanting a checklist."
+    },
+    {
+      "title": "It's Complicated: The Social Lives of Networked Teens",
+      "authors": "danah boyd",
+      "year": 2014,
+      "note": "A researcher's calm, evidence-based look at how young people really use social media. For parents and teachers who want to understand rather than worry."
+    },
+    {
+      "title": "Parenting for a Digital Future: How Hopes and Fears about Technology Shape Children's Lives",
+      "authors": "Sonia Livingstone and Alicia Blum-Ross",
+      "year": 2020,
+      "note": "Research on how families manage technology, with practical ideas for talking about it at home. For parents and teachers."
+    }
+  ],
+  "next": [
+    "networks-and-security",
+    "computing-and-society"
+  ]
+}

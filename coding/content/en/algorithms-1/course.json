@@ -1,0 +1,190 @@
+{
+  "slug": "algorithms-1",
+  "title": "Searching and Sorting",
+  "full_title": "Searching and Sorting",
+  "area": "thinking",
+  "level": 3,
+  "order": 230,
+  "tagline": "Algorithms, pseudocode and flowcharts, linear and binary search, bubble, insertion and merge sort, and comparing algorithms",
+  "summary": "Learn the classic algorithms for finding and ordering data. You will write them in pseudocode and Python, trace them step by step, count how much work each one does, and choose the right one for a job.",
+  "overview": [
+    "Every day computers search and sort enormous amounts of data: finding a contact on a phone, ranking search results, listing a leaderboard. The methods they use are algorithms — precise step-by-step procedures — and a few of them are so useful that every programmer learns them. In Clever Algorithms you met searching and sorting with cards and guessing games. This course makes those ideas exact: you will write each algorithm in pseudocode, draw it as a flowchart, program it in Python and trace it by hand.",
+    "The course begins with what makes a set of steps an algorithm, and with pseudocode and flowcharts, the two ways programmers describe algorithms without tying them to one language. Then come two searches, linear search and binary search, and three sorts, bubble sort, insertion sort and merge sort, each shown on real lists with the state after every step. The last two chapters step back: how to compare algorithms by counting their steps as the data grows, and how to trace any algorithm — including one you have never seen — with a trace table.",
+    "What makes this subject demanding is precision. An algorithm that works on the example in front of you may fail on an empty list, a list with one item or an item that is not there, and binary search in particular is famous for small mistakes in its boundaries. The habit to build is to trace slowly, one step and one variable at a time, and to test the awkward cases on purpose. You will also start to think about efficiency: why binary search needs only about 20 comparisons to search a million sorted items, and why merge sort leaves bubble sort far behind on large lists."
+  ],
+  "prerequisites": [
+    "python-1",
+    "everyday-algorithms"
+  ],
+  "outcomes": [
+    "Explain what makes a set of steps an algorithm, and describe one using sequence, selection and iteration.",
+    "Write algorithms in pseudocode, draw them as flowcharts, and turn either into a Python program.",
+    "Carry out linear search and binary search by hand and in Python, and explain why binary search needs a sorted list.",
+    "Show the state of a list after each pass of bubble sort and insertion sort, and after each merge in merge sort.",
+    "Count the comparisons an algorithm makes in its best and worst cases, and describe how this grows as the list gets longer.",
+    "Choose a suitable searching or sorting algorithm for a task and give reasons.",
+    "Complete trace tables for unfamiliar algorithms and use them to find and correct errors."
+  ],
+  "chapters": [
+    {
+      "slug": "what-makes-an-algorithm",
+      "title": "What makes an algorithm",
+      "summary": "Inputs, outputs and precise, finite steps; sequence, selection and iteration; and decomposition and abstraction as ways to design algorithms.",
+      "requires": [
+        "python-1/while-loops"
+      ]
+    },
+    {
+      "slug": "pseudocode-and-flowcharts",
+      "title": "Pseudocode and flowcharts",
+      "summary": "Writing algorithms in pseudocode, drawing them with standard flowchart symbols, and turning both into Python.",
+      "requires": [
+        "algorithms-1/what-makes-an-algorithm"
+      ]
+    },
+    {
+      "slug": "linear-search",
+      "title": "Linear search",
+      "summary": "Checking items one at a time until the target is found, in pseudocode and Python, and counting comparisons in the best and worst cases.",
+      "requires": [
+        "algorithms-1/pseudocode-and-flowcharts",
+        "everyday-algorithms/searching-a-line",
+        "python-1/lists"
+      ]
+    },
+    {
+      "slug": "binary-search",
+      "title": "Binary search",
+      "summary": "Halving a sorted list again and again, tracing the low, high and middle positions, and why so few comparisons are needed.",
+      "requires": [
+        "algorithms-1/linear-search",
+        "everyday-algorithms/guess-my-number"
+      ]
+    },
+    {
+      "slug": "bubble-sort",
+      "title": "Bubble sort",
+      "summary": "Comparing and swapping neighbours pass by pass, showing the list after each pass, and stopping early when no swaps are made.",
+      "requires": [
+        "algorithms-1/pseudocode-and-flowcharts",
+        "everyday-algorithms/sorting-cards",
+        "python-1/lists"
+      ]
+    },
+    {
+      "slug": "insertion-sort",
+      "title": "Insertion sort",
+      "summary": "Building a sorted list one item at a time by sliding each new item into place, and why it is quick on lists that are nearly sorted.",
+      "requires": [
+        "algorithms-1/bubble-sort"
+      ]
+    },
+    {
+      "slug": "merge-sort",
+      "title": "Merge sort",
+      "summary": "Splitting a list into halves until each part has one item, merging sorted lists back together, and why divide and conquer wins on long lists.",
+      "requires": [
+        "algorithms-1/insertion-sort",
+        "algorithms-1/binary-search"
+      ]
+    },
+    {
+      "slug": "comparing-algorithms",
+      "title": "Comparing algorithms",
+      "summary": "Counting steps as the input grows, best and worst cases, time and memory, and choosing a search or a sort for the job.",
+      "requires": [
+        "algorithms-1/binary-search",
+        "algorithms-1/merge-sort",
+        "everyday-algorithms/counting-steps"
+      ]
+    },
+    {
+      "slug": "tracing-algorithms",
+      "title": "Tracing algorithms",
+      "summary": "Trace tables for searches, sorts and unfamiliar code, working out what an algorithm does, and finding the error in one that fails.",
+      "requires": [
+        "algorithms-1/comparing-algorithms"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1890,
+      "title": "Punched cards count the US census",
+      "detail": "Herman Hollerith's electric tabulating machines read the 1890 United States census from punched cards, finishing the count far faster than by hand. Machines for sorting cards into order followed, and sorting data became one of the first big jobs for computing machinery.",
+      "people": [
+        "Herman Hollerith"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "Merge sort",
+      "detail": "John von Neumann wrote a merge sort program for the EDVAC, one of the first programs designed for a stored-program computer.",
+      "people": [
+        "John von Neumann"
+      ]
+    },
+    {
+      "year": 1946,
+      "title": "Binary search is described",
+      "detail": "In the Moore School Lectures, the first course on electronic computers, John Mauchly described binary search for a sorted table. It took many more years before a version that worked correctly for every length of list was published.",
+      "people": [
+        "John Mauchly"
+      ]
+    },
+    {
+      "year": 1961,
+      "title": "Quicksort",
+      "detail": "Tony Hoare published Quicksort, another divide-and-conquer sort, which he had invented while working on machine translation. It is still among the fastest sorts in practice and is studied in Algorithms and Complexity.",
+      "people": [
+        "Tony Hoare"
+      ]
+    },
+    {
+      "year": 1973,
+      "title": "Sorting and Searching",
+      "detail": "Donald Knuth published Sorting and Searching, the third volume of The Art of Computer Programming, which collected, analysed and compared the many ways of doing these two jobs.",
+      "people": [
+        "Donald Knuth"
+      ]
+    },
+    {
+      "year": 2006,
+      "title": "A bug in binary search",
+      "detail": "Joshua Bloch reported that the binary search in Java's standard library, used for years, could fail on very large arrays because calculating the middle position overflowed — a reminder that even short, famous algorithms need careful checking.",
+      "people": [
+        "Joshua Bloch"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Classroom activities without computers, including searching games, sorting with balance scales and sorting networks; free from csunplugged.org and useful for teachers introducing each algorithm."
+    },
+    {
+      "title": "Grokking Algorithms",
+      "authors": "Aditya Y. Bhargava",
+      "year": 2016,
+      "note": "A gently illustrated introduction to binary search, sorting, recursion and more, with Python code; readable by keen 13–14-year-olds. Published in Chinese as 《算法图解》."
+    },
+    {
+      "title": "Algorithms Unlocked",
+      "authors": "Thomas H. Cormen",
+      "year": 2013,
+      "note": "A short book by one of the authors of the standard university textbook, explaining searching, sorting and other algorithms without heavy mathematics; for strong students and teachers."
+    },
+    {
+      "title": "Algorithms to Live By: The Computer Science of Human Decisions",
+      "authors": "Brian Christian and Tom Griffiths",
+      "year": 2016,
+      "note": "How ideas from computer science, including sorting and caching, apply to everyday life; an enjoyable read for older students and adults."
+    }
+  ],
+  "next": [
+    "data-structures",
+    "algorithms-2"
+  ]
+}

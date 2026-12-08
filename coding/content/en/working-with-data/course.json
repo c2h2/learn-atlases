@@ -1,0 +1,180 @@
+{
+  "slug": "working-with-data",
+  "title": "Working with Data",
+  "full_title": "Working with Data",
+  "area": "data",
+  "level": 3,
+  "order": 280,
+  "tagline": "Collecting data, spreadsheets, formulas and functions, charts and graphs, cleaning data, data in Python and investigating questions",
+  "summary": "Turn raw data into answers. You will collect data fairly, organise it in a spreadsheet, calculate with formulas, draw charts that tell the truth, clean up messy data, process a data file in Python, and carry out a small investigation of your own.",
+  "overview": [
+    "Data is everywhere: the scores in a class quiz, the readings from a weather station, the number of steps a phone counts, the results of a survey. On its own, data is just a collection of facts; it becomes useful information when someone organises it, calculates with it and asks good questions of it. This course teaches you to do that with the two tools people use most: spreadsheets, which almost every office and school relies on, and Python, which you met in Python: First Programs.",
+    "The course follows the life of a data set. It starts with collecting data — choosing what to measure, designing a fair survey, and keeping personal data private. Then you organise data in a spreadsheet, calculate with formulas and functions such as SUM, AVERAGE and IF, and choose the right chart to show a pattern. A chapter on cleaning data deals with the gaps, typing mistakes and duplicates that real data always has. Then you do the same work in Python, reading a CSV file and calculating from it, and finally you put everything together in an investigation, from a question to an honest conclusion.",
+    "The calculations here are not hard; the thinking is. Is the data good enough to answer the question? Is an average the right summary? Does this chart make a difference look bigger than it is? Does one thing rising at the same time as another mean that one causes the other? Get into the habit of asking where data came from and what might be missing, and of checking a formula's answer against a quick estimate. For the mathematics of averages, probability and statistics, this course links to School Maths Atlas rather than repeating it. All the data sets in the course are made up or openly published, and none is about real individuals."
+  ],
+  "prerequisites": [
+    "python-1"
+  ],
+  "outcomes": [
+    "Explain the difference between data and information, and plan how to collect data fairly to answer a question.",
+    "Organise data in a spreadsheet, and sort and filter it to find what you need.",
+    "Write spreadsheet formulas with cell references and functions such as SUM, AVERAGE, MAX, COUNTIF and IF, and copy them correctly using relative and absolute references.",
+    "Choose a suitable chart for a set of data, label it fully, and spot charts that mislead.",
+    "Find and fix missing, mistyped, duplicated and impossible values, and use validation to stop bad data being entered.",
+    "Read a CSV file in Python and calculate totals, averages, largest and smallest values from it.",
+    "Carry out a small investigation from question to conclusion, and explain why correlation does not prove causation.",
+    "Handle personal data responsibly, collecting only what is needed and keeping it private."
+  ],
+  "chapters": [
+    {
+      "slug": "collecting-data",
+      "title": "Collecting data",
+      "summary": "Data and information, asking a question worth answering, kinds of data, designing a fair survey or measurement, and collecting data responsibly.",
+      "requires": []
+    },
+    {
+      "slug": "spreadsheets",
+      "title": "Spreadsheets",
+      "summary": "Rows, columns and cells, entering and formatting data, and sorting and filtering a table to answer simple questions.",
+      "requires": [
+        "working-with-data/collecting-data"
+      ]
+    },
+    {
+      "slug": "formulas-and-functions",
+      "title": "Formulas and functions",
+      "summary": "Cell references, SUM, AVERAGE, MAX, COUNTIF and IF, and copying formulas with relative and absolute references.",
+      "requires": [
+        "working-with-data/spreadsheets"
+      ]
+    },
+    {
+      "slug": "charts-and-graphs",
+      "title": "Charts and graphs",
+      "summary": "Choosing between bar charts, line graphs, pie charts and scatter graphs, labelling them properly, and spotting charts that mislead.",
+      "requires": [
+        "working-with-data/formulas-and-functions"
+      ]
+    },
+    {
+      "slug": "cleaning-data",
+      "title": "Cleaning data",
+      "summary": "Finding missing values, typing mistakes, duplicates and impossible entries, fixing them carefully, and using validation rules to prevent them.",
+      "requires": [
+        "working-with-data/spreadsheets"
+      ]
+    },
+    {
+      "slug": "data-in-python",
+      "title": "Data in Python",
+      "summary": "Reading a CSV file into lists, calculating totals, averages and extremes, and counting categories with a program.",
+      "requires": [
+        "working-with-data/cleaning-data",
+        "python-1/lists",
+        "python-1/for-loops-and-range"
+      ]
+    },
+    {
+      "slug": "asking-questions-of-data",
+      "title": "Asking questions of data",
+      "summary": "A small investigation from question to conclusion: comparing groups, correlation and causation, and presenting findings honestly.",
+      "requires": [
+        "working-with-data/charts-and-graphs",
+        "working-with-data/data-in-python"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1786,
+      "title": "The first bar charts and line graphs",
+      "detail": "William Playfair's Commercial and Political Atlas used line graphs and a bar chart to show trade figures; in 1801 he also published the first pie chart.",
+      "people": [
+        "William Playfair"
+      ]
+    },
+    {
+      "year": 1854,
+      "title": "The Broad Street cholera map",
+      "detail": "During a cholera outbreak in London, John Snow mapped where the victims had lived and found that they clustered around one water pump in Broad Street — evidence that the disease spread through water.",
+      "people": [
+        "John Snow"
+      ]
+    },
+    {
+      "year": 1858,
+      "title": "Nightingale's diagrams",
+      "detail": "Florence Nightingale used diagrams of her own design to show that far more soldiers in the Crimean War died of preventable disease than of wounds, and used them to persuade the government to improve army hospitals.",
+      "people": [
+        "Florence Nightingale"
+      ]
+    },
+    {
+      "year": 1977,
+      "title": "Exploratory data analysis",
+      "detail": "John Tukey's book Exploratory Data Analysis encouraged people to look at data with simple pictures, such as the box plot, before testing ideas about it.",
+      "people": [
+        "John Tukey"
+      ]
+    },
+    {
+      "year": 1979,
+      "title": "VisiCalc, the first spreadsheet program",
+      "detail": "Dan Bricklin and Bob Frankston released VisiCalc for the Apple II. Being able to change one number and watch every total update made it the reason many businesses first bought a personal computer.",
+      "people": [
+        "Dan Bricklin",
+        "Bob Frankston"
+      ]
+    },
+    {
+      "year": 1985,
+      "title": "Excel",
+      "detail": "Microsoft released Excel, first for the Apple Macintosh. It and the spreadsheet programs that followed it, including free online ones, are now among the most widely used programs in the world.",
+      "people": []
+    },
+    {
+      "year": 2006,
+      "title": "Data brought to life",
+      "detail": "Hans Rosling's talk on world health and wealth, with animated bubble charts from his Gapminder software, showed millions of people that statistics could overturn what they thought they knew about the world.",
+      "people": [
+        "Hans Rosling"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "How to Lie with Statistics",
+      "authors": "Darrell Huff",
+      "year": 1954,
+      "note": "A short, funny classic on misleading averages, samples and charts; still the best introduction to reading data critically, for students and adults."
+    },
+    {
+      "title": "Factfulness",
+      "authors": "Hans Rosling, with Ola Rosling and Anna Rosling Rönnlund",
+      "year": 2018,
+      "note": "How data shows the world is often better than we assume, and the habits of thought that mislead us; readable by older students, with free charts and teaching material at gapminder.org."
+    },
+    {
+      "title": "Information is Beautiful",
+      "authors": "David McCandless",
+      "year": 2009,
+      "note": "A book of striking charts and diagrams on all kinds of subjects; good for browsing and for discussing which designs work and which mislead."
+    },
+    {
+      "title": "The Art of Statistics: Learning from Data",
+      "authors": "David Spiegelhalter",
+      "year": 2019,
+      "note": "A clear guide to asking questions of data and judging the answers, built around real investigations; for strong students and teachers."
+    },
+    {
+      "title": "Automate the Boring Stuff with Python",
+      "authors": "Al Sweigart",
+      "year": 2019,
+      "note": "Second edition, free online. Its chapters on CSV files and spreadsheets show how to process data with Python once the basics of this course are secure."
+    }
+  ],
+  "next": [
+    "databases-and-sql",
+    "ai-and-machine-learning"
+  ]
+}

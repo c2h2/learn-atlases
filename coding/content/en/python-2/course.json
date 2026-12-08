@@ -1,0 +1,191 @@
+{
+  "slug": "python-2",
+  "title": "Python: Functions and Data",
+  "full_title": "Python: Functions and Data",
+  "area": "programming",
+  "level": 3,
+  "order": 220,
+  "tagline": "Functions, parameters and return values, scope, lists, dictionaries, string processing, files, modules and testing",
+  "summary": "Build bigger Python programs out of functions you write yourself. You will organise data in lists and dictionaries, process text, read and write files, use modules such as random, and test your programs so that you can trust them.",
+  "overview": [
+    "In the first Python course your programs were short enough to read from top to bottom. Real programs are longer, and the way programmers keep them under control is to split them into functions: small named pieces that each do one job, can be tested on their own and can be used again and again. This course teaches you to write functions with parameters and return values, and to understand where each variable lives. It also gives you better ways to hold data — lists used in depth, and dictionaries that look things up by name — and the tools to work with text and files.",
+    "The first three chapters are about functions: defining them, passing values in and getting results back, and scope. The middle chapters are about data: lists and lists of lists, dictionaries for counting and looking things up, and string processing, including a cipher to code and decode. Then your programs reach outside themselves, reading and writing files and importing modules such as random and math. The last chapter is about testing: choosing test data, checking results automatically, and making programs that cope with unexpected input.",
+    "The hardest ideas here are the difference between printing a value and returning it, and the way a variable created inside a function is separate from one outside it. Both make sense once you trace programs carefully, so every chapter has trace tables and programs with their exact output. Write your own functions as soon as you can, test each one before using it, and you will find that larger projects — a quiz, a game, a word counter, a gradebook — become a matter of fitting small working pieces together."
+  ],
+  "prerequisites": [
+    "python-1"
+  ],
+  "outcomes": [
+    "Break a problem into functions, each with a clear name and a single job.",
+    "Write functions that take parameters and return values, and explain the difference between returning a value and printing it.",
+    "Explain local and global scope and predict what a program prints when the same name is used inside and outside a function.",
+    "Use list slicing, sorting and methods, and work with lists of lists such as a grid or a table of scores.",
+    "Store and look up data in dictionaries, and use them to count how often things occur.",
+    "Process text with loops and string methods, including splitting, joining, searching and encoding a message with a cipher.",
+    "Read data from a text file and write results to one, handling a missing file without crashing.",
+    "Import modules such as random and math, and use random numbers in games and simulations.",
+    "Test a program with normal, boundary and erroneous data, and write simple automatic tests with assert."
+  ],
+  "chapters": [
+    {
+      "slug": "functions",
+      "title": "Functions",
+      "summary": "Defining your own functions with def, calling them, and why splitting a program into named pieces makes it easier to write, read and fix.",
+      "requires": [
+        "python-1/decisions-with-if",
+        "python-1/for-loops-and-range"
+      ]
+    },
+    {
+      "slug": "parameters-and-return",
+      "title": "Parameters and return values",
+      "summary": "Passing values into a function, getting a result back with return, and the difference between returning a value and printing it.",
+      "requires": [
+        "python-2/functions"
+      ]
+    },
+    {
+      "slug": "scope",
+      "title": "Scope",
+      "summary": "Local and global variables, why a variable made inside a function disappears when the function ends, and passing data in and out instead.",
+      "requires": [
+        "python-2/parameters-and-return"
+      ]
+    },
+    {
+      "slug": "lists-in-depth",
+      "title": "Lists in depth",
+      "summary": "Slicing, sorting and list methods, checking membership with in, lists of lists, and what happens when two names refer to the same list.",
+      "requires": [
+        "python-1/lists",
+        "python-2/parameters-and-return"
+      ]
+    },
+    {
+      "slug": "dictionaries",
+      "title": "Dictionaries",
+      "summary": "Looking values up by key, adding and changing entries, looping over a dictionary, and counting how often things occur.",
+      "requires": [
+        "python-2/lists-in-depth"
+      ]
+    },
+    {
+      "slug": "string-processing",
+      "title": "String processing",
+      "summary": "Looping over characters, split and join, finding and replacing, checking and cleaning text, and coding a Caesar cipher.",
+      "requires": [
+        "python-1/strings",
+        "python-2/lists-in-depth"
+      ]
+    },
+    {
+      "slug": "files",
+      "title": "Files",
+      "summary": "Reading and writing text files, working through a file line by line, and dealing with a missing file using try and except.",
+      "requires": [
+        "python-2/string-processing"
+      ]
+    },
+    {
+      "slug": "modules-and-random",
+      "title": "Modules and random numbers",
+      "summary": "Importing modules, using random for games and simulations, the math module, and putting your own functions in a module.",
+      "requires": [
+        "python-2/parameters-and-return"
+      ]
+    },
+    {
+      "slug": "testing-your-code",
+      "title": "Testing your code",
+      "summary": "Choosing normal, boundary and erroneous test data, checking functions automatically with assert, and validating input so programs do not crash.",
+      "requires": [
+        "python-2/parameters-and-return",
+        "python-1/finding-errors"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1951,
+      "title": "A library of subroutines",
+      "detail": "Maurice Wilkes, David Wheeler and Stanley Gill published The Preparation of Programs for an Electronic Digital Computer, describing the library of reusable subroutines written for the EDSAC computer in Cambridge — the ancestors of the functions and modules you write today.",
+      "people": [
+        "Maurice Wilkes",
+        "David Wheeler",
+        "Stanley Gill"
+      ]
+    },
+    {
+      "year": 1953,
+      "title": "The idea of hashing",
+      "detail": "Hans Peter Luhn at IBM described storing items in numbered buckets chosen by a calculation on the item itself, so that it can be found again without searching. This idea, hashing, is how Python's dictionaries find a key so quickly.",
+      "people": [
+        "Hans Peter Luhn"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "Structured programming",
+      "detail": "Edsger Dijkstra's letter 'Go To Statement Considered Harmful' argued that programs should be built from sequence, selection and loops, in clearly separated pieces, so that people can understand and check them.",
+      "people": [
+        "Edsger Dijkstra"
+      ]
+    },
+    {
+      "year": 1979,
+      "title": "The Art of Software Testing",
+      "detail": "Glenford Myers's book set out how to choose test data deliberately — including values at the edges of what a program should accept — rather than trying a few inputs at random.",
+      "people": [
+        "Glenford Myers"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "Python 0.9.0",
+      "detail": "The first public version of Python already had functions, modules, exceptions and the built-in list, dictionary and string types that this course teaches.",
+      "people": [
+        "Guido van Rossum"
+      ]
+    },
+    {
+      "year": 1998,
+      "title": "The Mersenne Twister",
+      "detail": "Makoto Matsumoto and Takuji Nishimura published the Mersenne Twister, a method for producing long sequences of numbers that behave as if random. Python's random module uses it.",
+      "people": [
+        "Makoto Matsumoto",
+        "Takuji Nishimura"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Think Python: How to Think Like a Computer Scientist",
+      "authors": "Allen B. Downey",
+      "year": 2024,
+      "note": "Third edition, free online. A short, careful book whose chapters on functions, lists, dictionaries and files match this course; best for confident readers of 13 and over."
+    },
+    {
+      "title": "Automate the Boring Stuff with Python",
+      "authors": "Al Sweigart",
+      "year": 2019,
+      "note": "Second edition, free online. Practical programs that work with text, files and folders; a good source of projects once you can write functions."
+    },
+    {
+      "title": "Invent Your Own Computer Games with Python",
+      "authors": "Al Sweigart",
+      "year": 2016,
+      "note": "Fourth edition, free online. Text games built from functions, lists and the random module, such as Hangman and a dragon-cave adventure."
+    },
+    {
+      "title": "Python Crash Course",
+      "authors": "Eric Matthes",
+      "year": 2023,
+      "note": "Third edition. Its chapters on functions, dictionaries, files and testing go a little further than this course and lead into larger projects."
+    }
+  ],
+  "next": [
+    "programming-techniques",
+    "data-structures",
+    "ai-and-machine-learning"
+  ]
+}

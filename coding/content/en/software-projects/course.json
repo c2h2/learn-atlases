@@ -1,0 +1,183 @@
+{
+  "slug": "software-projects",
+  "title": "Software Projects",
+  "full_title": "Software Projects: From Idea to Finished Program",
+  "area": "creative",
+  "level": 4,
+  "order": 500,
+  "tagline": "Development life cycles, requirements and analysis, design, version control with Git, teamwork, testing strategy, evaluation and writing up",
+  "summary": "Learn how to take a project from a vague idea to a finished, tested and documented program. You will analyse a problem and its users, write requirements, design and build in stages, use Git, test against a plan, evaluate the result honestly and write it up, as in an A level NEA or a 高中信息技术 project.",
+  "overview": [
+    "Every earlier course has taught a technique; this one is about putting techniques together to make something real for real users. A software project differs from an exercise in several ways: nobody has fully specified the problem, the program is too large to write in one sitting, it changes as you learn more, other people may need to work on it, and at the end someone has to judge whether it does what was wanted. Professional developers have learned, often the hard way, a set of practices for dealing with this, and this course teaches them at the scale of a school project. It is written with the A level non-exam assessment (NEA) in mind, and fits the project-based learning that 高中信息技术 asks for, but the same methods serve anyone building a game, a website, an app or a gadget.",
+    "The chapters follow the life of a project. The first compares development life cycles — waterfall, iterative, agile and spiral — and when each suits. Requirements and analysis cover talking to users, researching existing solutions and writing measurable success criteria. Design turns these into a structure: decomposition, data design, algorithms in pseudocode, interfaces and a test plan. Version control introduces Git, so that every change is recorded and nothing is lost. Teamwork covers roles, planning and code review. Testing strategy brings together unit, integration, system and acceptance testing. The last two chapters are about evaluating the finished product against the success criteria and writing it all up clearly.",
+    "The commonest reasons school projects go wrong are choosing a problem that is too large, starting to code before the problem is understood, and leaving testing and write-up to the last week. Each chapter therefore asks you to apply its ideas to a project of your own as you go, in small, dated steps, with a running log of decisions and problems. A modest project finished well, with honest evaluation, is worth far more than an ambitious one left half-built."
+  ],
+  "prerequisites": [
+    "programming-techniques"
+  ],
+  "outcomes": [
+    "Compare waterfall, iterative, agile and spiral development and choose a suitable approach for a given project.",
+    "Analyse a problem by identifying its stakeholders, researching existing solutions and writing specific, measurable success criteria.",
+    "Design a solution by decomposing it into modules, choosing data structures, writing key algorithms in pseudocode and sketching the user interface.",
+    "Use Git to record, compare and undo changes, work on branches and merge them, and write useful commit messages.",
+    "Plan work in a team with clear roles, short iterations and code review, and use a shared repository.",
+    "Write and carry out a test strategy that includes unit, integration, system and acceptance testing, with evidence of each.",
+    "Evaluate a finished product against its success criteria, including usability and maintainability, and propose realistic improvements.",
+    "Write up a project clearly and honestly, documenting analysis, design, development, testing and evaluation, and crediting all sources and tools used."
+  ],
+  "chapters": [
+    {
+      "slug": "development-life-cycle",
+      "title": "The development life cycle",
+      "summary": "The stages of a software project, and the waterfall, iterative, agile and spiral approaches compared, with the kinds of project each suits.",
+      "requires": [
+        "programming-techniques/structured-programming"
+      ]
+    },
+    {
+      "slug": "requirements-and-analysis",
+      "title": "Requirements and analysis",
+      "summary": "Choosing a problem of the right size, identifying stakeholders, interviews and surveys, researching existing solutions, and writing measurable success criteria.",
+      "requires": [
+        "software-projects/development-life-cycle"
+      ]
+    },
+    {
+      "slug": "design",
+      "title": "Design",
+      "summary": "Decomposition and structure diagrams, data design, algorithms in pseudocode, user interface sketches, and planning tests before writing code.",
+      "requires": [
+        "software-projects/requirements-and-analysis",
+        "programming-techniques/data-formats"
+      ]
+    },
+    {
+      "slug": "version-control",
+      "title": "Version control with Git",
+      "summary": "Repositories, commits and history, comparing and undoing changes, branches and merging, resolving conflicts, and using a remote repository.",
+      "requires": [
+        "software-projects/development-life-cycle"
+      ]
+    },
+    {
+      "slug": "teamwork",
+      "title": "Teamwork",
+      "summary": "Roles in a software team, planning in short iterations, task boards, code review, pair programming, and communicating clearly and kindly.",
+      "requires": [
+        "software-projects/version-control",
+        "programming-techniques/code-quality"
+      ]
+    },
+    {
+      "slug": "testing-strategy",
+      "title": "Testing strategy",
+      "summary": "Unit, integration, system and acceptance testing, white-box and black-box testing, alpha and beta testing, and recording test evidence for a project.",
+      "requires": [
+        "software-projects/design",
+        "programming-techniques/testing-and-validation"
+      ]
+    },
+    {
+      "slug": "evaluation",
+      "title": "Evaluation",
+      "summary": "Judging a finished product against its success criteria, usability testing with real users, maintainability, limitations, and realistic next steps.",
+      "requires": [
+        "software-projects/testing-strategy"
+      ]
+    },
+    {
+      "slug": "writing-up-a-project",
+      "title": "Writing up a project",
+      "summary": "Structuring a project report, showing development in stages with evidence, writing for an examiner or a client, and crediting sources, libraries and AI tools honestly.",
+      "requires": [
+        "software-projects/evaluation",
+        "software-projects/teamwork"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1968,
+      "title": "The first software engineering conference",
+      "detail": "A NATO conference in Garmisch, Germany, met to discuss the \"software crisis\" of late, unreliable and over-budget projects, and helped establish the term software engineering.",
+      "people": []
+    },
+    {
+      "year": 1970,
+      "title": "Royce's staged process",
+      "detail": "Winston Royce's paper \"Managing the development of large software systems\" drew the sequence of stages later called the waterfall model, though Royce himself warned that a strict one-way sequence was risky and recommended iteration.",
+      "people": [
+        "Winston Royce"
+      ]
+    },
+    {
+      "year": 1972,
+      "title": "The first version control system",
+      "detail": "Marc Rochkind at Bell Labs wrote SCCS, the Source Code Control System, which recorded every change to a file so that earlier versions could be recovered.",
+      "people": [
+        "Marc Rochkind"
+      ]
+    },
+    {
+      "year": 1975,
+      "title": "The Mythical Man-Month",
+      "detail": "Fred Brooks's essays on managing the IBM System/360 software included Brooks's law: adding people to a late software project makes it later.",
+      "people": [
+        "Fred Brooks"
+      ]
+    },
+    {
+      "year": 1988,
+      "title": "The spiral model",
+      "detail": "Barry Boehm's article \"A spiral model of software development and enhancement\" described development as repeated loops of planning, risk analysis, building and evaluation.",
+      "people": [
+        "Barry Boehm"
+      ]
+    },
+    {
+      "year": 2001,
+      "title": "The Agile Manifesto",
+      "detail": "Seventeen developers meeting in Snowbird, Utah, wrote the Manifesto for Agile Software Development, valuing working software, collaboration with customers and responding to change.",
+      "people": [
+        "Kent Beck",
+        "Martin Fowler",
+        "Ward Cunningham"
+      ]
+    },
+    {
+      "year": 2005,
+      "title": "Git",
+      "detail": "Linus Torvalds wrote Git to manage the development of the Linux kernel; its fast branching and merging made it the most widely used version control system.",
+      "people": [
+        "Linus Torvalds"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Pro Git",
+      "authors": "Scott Chacon and Ben Straub",
+      "year": 2014,
+      "note": "Second edition, free online in many languages including Chinese. The complete guide to Git; its first three chapters are all a school project needs."
+    },
+    {
+      "title": "The Mythical Man-Month: Essays on Software Engineering",
+      "authors": "Frederick P. Brooks Jr.",
+      "year": 1995,
+      "note": "Anniversary edition. Short, wise essays on why software projects are hard to plan; still relevant, and readable by older students and teachers."
+    },
+    {
+      "title": "Don't Make Me Think, Revisited",
+      "authors": "Steve Krug",
+      "year": 2014,
+      "note": "Third edition. A short, funny book on usability and how to run a simple test with real users; very useful for the evaluation chapter."
+    },
+    {
+      "title": "Code Complete",
+      "authors": "Steve McConnell",
+      "year": 2004,
+      "note": "Second edition. A large handbook of practical advice on design, construction, testing and debugging; a reference for teachers and keen students."
+    }
+  ],
+  "next": []
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "object-oriented-programming",
+  "title": "Object-Oriented Programming",
+  "full_title": "Object-Oriented Programming",
+  "area": "programming",
+  "level": 4,
+  "order": 420,
+  "tagline": "Classes and objects, attributes and methods, encapsulation, inheritance, polymorphism, composition and class design",
+  "summary": "Learn to model a problem as objects that hold their own data and behaviour. You will write Python classes, use encapsulation, inheritance, polymorphism and composition, draw class diagrams, and build a complete object-oriented program.",
+  "overview": [
+    "So far your programs have kept data in variables, lists and dictionaries and acted on it with separate functions. Object-oriented programming bundles the two together: an object holds its own data (attributes) and the operations that make sense on it (methods), and a class is the blueprint from which objects of one kind are made. A bank account, a sprite in a game, a book in a library catalogue and a node in a network are all naturally described this way. Most large programs, and the libraries you use every day in Python, are built from classes, and the paradigm is part of A level Computer Science and of the 高中信息技术 elective modules.",
+    "The course moves from mechanics to design. The first two chapters show how to define a class in Python, create objects from it, and give them attributes and methods, including special methods such as __init__, __str__ and __eq__. The next four introduce the four ideas that make the paradigm useful: encapsulation (hiding how an object works behind a clear interface), inheritance (a class that extends another), polymorphism (one call that does the right thing for different kinds of object) and composition (objects built from other objects). The last two chapters are about designing a program as a set of cooperating classes, with class diagrams, and then building one from start to finish.",
+    "The syntax of classes takes an afternoon to learn; good design takes much longer. The commonest difficulty is deciding what should be a class, what should be an attribute and which class a method belongs to. Inheritance is also easy to overuse: a class that \"has a\" part is usually better built by composition than by inheriting. Each chapter therefore pairs the new feature with examples of when to use it and when not to, and the final project gives you a chance to make and correct design decisions of your own."
+  ],
+  "prerequisites": [
+    "programming-techniques"
+  ],
+  "outcomes": [
+    "Define classes in Python with an __init__ method, instance attributes and methods, and create and use several objects of the same class.",
+    "Explain the difference between a class and an object, between class and instance attributes, and what self refers to inside a method.",
+    "Use encapsulation to protect an object's data, with private-by-convention attributes, methods that check their input, and properties.",
+    "Write subclasses that inherit from and extend a base class, override methods and call the base version with super().",
+    "Explain polymorphism and use it to write code that works with any object that provides the right methods.",
+    "Choose between inheritance and composition for a given design, and justify the choice.",
+    "Read and draw simple class diagrams showing attributes, methods, inheritance and association.",
+    "Design, implement and test a small object-oriented program from a written specification."
+  ],
+  "chapters": [
+    {
+      "slug": "classes-and-objects",
+      "title": "Classes and objects",
+      "summary": "A class as a blueprint and an object as one thing made from it: defining a class, the __init__ method, creating objects and seeing that each keeps its own data.",
+      "requires": [
+        "programming-techniques/structured-programming"
+      ]
+    },
+    {
+      "slug": "attributes-and-methods",
+      "title": "Attributes and methods",
+      "summary": "Instance and class attributes, methods and self, and special methods such as __str__ and __eq__ that make objects print and compare sensibly.",
+      "requires": [
+        "object-oriented-programming/classes-and-objects"
+      ]
+    },
+    {
+      "slug": "encapsulation",
+      "title": "Encapsulation",
+      "summary": "Keeping an object's data valid by hiding it behind methods: private attributes by convention, getters and setters, properties, and why a clear interface makes code easier to change.",
+      "requires": [
+        "object-oriented-programming/attributes-and-methods",
+        "programming-techniques/error-handling"
+      ]
+    },
+    {
+      "slug": "inheritance",
+      "title": "Inheritance",
+      "summary": "Subclasses that reuse and extend a base class, overriding methods, calling super(), class hierarchies, and the \"is a\" test for when inheritance fits.",
+      "requires": [
+        "object-oriented-programming/attributes-and-methods"
+      ]
+    },
+    {
+      "slug": "polymorphism",
+      "title": "Polymorphism",
+      "summary": "One method call, many behaviours: overriding, duck typing in Python, abstract base classes, and writing code that works with any object that has the right methods.",
+      "requires": [
+        "object-oriented-programming/inheritance"
+      ]
+    },
+    {
+      "slug": "composition",
+      "title": "Composition",
+      "summary": "Building objects from other objects, the \"has a\" relationship, aggregation and composition, and why composition is often a better choice than inheritance.",
+      "requires": [
+        "object-oriented-programming/inheritance"
+      ]
+    },
+    {
+      "slug": "designing-with-classes",
+      "title": "Designing with classes",
+      "summary": "From a description of a problem to a set of classes: finding nouns and verbs, class diagrams, giving each class one responsibility, and judging a design.",
+      "requires": [
+        "object-oriented-programming/encapsulation",
+        "object-oriented-programming/polymorphism",
+        "object-oriented-programming/composition"
+      ]
+    },
+    {
+      "slug": "an-oop-project",
+      "title": "An object-oriented project",
+      "summary": "A complete program built step by step from classes, such as a library loans system, with design, implementation, unit tests for each class and a review of what could be improved.",
+      "requires": [
+        "object-oriented-programming/designing-with-classes",
+        "programming-techniques/testing-and-validation"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1967,
+      "title": "Simula 67",
+      "detail": "Ole-Johan Dahl and Kristen Nygaard at the Norwegian Computing Center designed Simula 67 for writing simulations; it introduced classes, objects, subclasses and virtual methods, the core ideas of object-oriented programming.",
+      "people": [
+        "Ole-Johan Dahl",
+        "Kristen Nygaard"
+      ]
+    },
+    {
+      "year": 1980,
+      "title": "Smalltalk-80",
+      "detail": "At Xerox PARC, Alan Kay's group developed Smalltalk, in which everything is an object and objects work by sending each other messages; the Smalltalk-80 version was the first to be shared widely outside the laboratory.",
+      "people": [
+        "Alan Kay",
+        "Dan Ingalls",
+        "Adele Goldberg"
+      ]
+    },
+    {
+      "year": 1985,
+      "title": "C++",
+      "detail": "Bjarne Stroustrup's C++, which added classes to the C language, was released commercially together with his book The C++ Programming Language, and brought object-oriented programming into mainstream industry.",
+      "people": [
+        "Bjarne Stroustrup"
+      ]
+    },
+    {
+      "year": 1987,
+      "title": "The substitution principle",
+      "detail": "In her keynote \"Data Abstraction and Hierarchy\", Barbara Liskov argued that an object of a subclass should be usable wherever an object of its base class is expected, a test for good inheritance now known as the Liskov substitution principle.",
+      "people": [
+        "Barbara Liskov"
+      ]
+    },
+    {
+      "year": 1994,
+      "title": "Design Patterns",
+      "detail": "Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides catalogued 23 recurring designs for object-oriented programs and advised favouring object composition over class inheritance.",
+      "people": [
+        "Erich Gamma",
+        "Richard Helm",
+        "Ralph Johnson",
+        "John Vlissides"
+      ]
+    },
+    {
+      "year": 1995,
+      "title": "Java",
+      "detail": "Sun Microsystems released Java, a language designed by James Gosling's team in which every piece of code belongs to a class; it became one of the most widely taught object-oriented languages.",
+      "people": [
+        "James Gosling"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Python Crash Course",
+      "authors": "Eric Matthes",
+      "year": 2023,
+      "note": "Third edition. Its chapter on classes is a gentle first introduction, and its game and web projects show classes at work; good for students starting this course."
+    },
+    {
+      "title": "Python Object-Oriented Programming",
+      "authors": "Steven F. Lott and Dusty Phillips",
+      "year": 2021,
+      "note": "Fourth edition. A thorough guide to classes, inheritance, abstract base classes and design patterns in modern Python, for confident students who want to go further."
+    },
+    {
+      "title": "Head First Design Patterns",
+      "authors": "Eric Freeman and Elisabeth Robson",
+      "year": 2020,
+      "note": "Second edition. A visual, informal introduction to object-oriented design and common patterns; examples are in Java but the ideas carry straight over to Python."
+    },
+    {
+      "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "authors": "Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides",
+      "year": 1994,
+      "note": "The original catalogue of patterns, for teachers and for students going on to university; dense, and best read after the Head First book."
+    }
+  ],
+  "next": [
+    "software-projects"
+  ]
+}

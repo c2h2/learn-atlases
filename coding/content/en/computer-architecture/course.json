@@ -1,0 +1,202 @@
+{
+  "slug": "computer-architecture",
+  "title": "Computer Architecture",
+  "full_title": "Computer Architecture and Systems",
+  "area": "systems",
+  "level": 4,
+  "order": 460,
+  "tagline": "Boolean algebra, logic circuits, adders and flip-flops, processor architecture, assembly language, floating point, operating systems and compilers",
+  "summary": "See how a computer is built up from logic gates to a running program. You will simplify Boolean expressions, design adders and memory circuits, follow instructions through a processor, write assembly language, represent real numbers in floating point, and explain how operating systems and compilers work.",
+  "overview": [
+    "Inside a Computer showed the main parts of a computer and what each one does. This course opens them up and shows how they work, layer by layer. At the bottom are logic gates, described by Boolean algebra; from gates we build adders that do arithmetic and flip-flops that remember a bit. Registers, an arithmetic logic unit and a control unit make a processor, whose instructions can be written in assembly language. Above the hardware sit the operating system, which shares the machine between programs, and the translators — assemblers, compilers and interpreters — that turn the code you write into instructions the processor can run. These topics make up the computer systems content of A level Computer Science and go well beyond the hardware and software parts of the 信息系统与社会 module of 高中信息技术.",
+    "The chapters follow the layers from the bottom up. Boolean algebra and logic circuits come first, with truth tables, algebraic laws, Karnaugh maps and De Morgan's laws. Adders and flip-flops show how circuits compute and remember. Processor architecture covers registers, buses, the fetch–decode–execute cycle in detail, pipelining and the differences between RISC and CISC designs. Assembly language uses a small instruction set, such as the Little Man Computer or the AQA assembly language, to write and trace real programs. Floating point extends the binary of Data Representation to real numbers and their rounding errors. The last two chapters move up into software: operating systems in depth (scheduling, memory management, interrupts) and translators and compilers.",
+    "The reward of this course is that the computer stops being a black box: by the end you can follow, in outline, everything that happens between pressing a key and seeing the result. The difficulty is keeping track of which layer you are on, and the amount of precise detail at each one. Work through every truth table, circuit and assembly trace yourself, with a simulator where the chapter suggests one, and keep asking how the layer you are studying is used by the one above it."
+  ],
+  "prerequisites": [
+    "computer-hardware",
+    "data-representation"
+  ],
+  "outcomes": [
+    "Simplify Boolean expressions using Boolean algebra, De Morgan's laws and Karnaugh maps, and check the result with a truth table.",
+    "Design and trace logic circuits from gates, including half adders, full adders and D-type flip-flops.",
+    "Describe the components of a processor and the role of each register during the fetch–decode–execute cycle.",
+    "Explain how clock speed, number of cores, cache and pipelining affect performance, and compare RISC and CISC processors.",
+    "Write and trace short assembly language programs that use loads, stores, arithmetic, comparisons and branches.",
+    "Represent real numbers in normalised floating point, convert between floating point and denary, and explain rounding, precision and range.",
+    "Explain how an operating system schedules processes, manages memory and handles interrupts.",
+    "Compare compilers, interpreters and assemblers, and describe the stages of compilation."
+  ],
+  "chapters": [
+    {
+      "slug": "boolean-algebra",
+      "title": "Boolean algebra",
+      "summary": "Writing logic as algebra: AND, OR, NOT and XOR, the laws of Boolean algebra, De Morgan's laws, and simplifying expressions by algebra and with Karnaugh maps.",
+      "requires": [
+        "computer-hardware/logic-gates"
+      ]
+    },
+    {
+      "slug": "logic-circuits",
+      "title": "Logic circuits",
+      "summary": "From expressions to circuits and back: drawing and tracing combinations of gates, NAND and NOR as universal gates, and designing a circuit from a truth table.",
+      "requires": [
+        "computer-architecture/boolean-algebra"
+      ]
+    },
+    {
+      "slug": "adders-and-flip-flops",
+      "title": "Adders and flip-flops",
+      "summary": "Half adders and full adders that add binary numbers, chaining them to add whole bytes, and D-type flip-flops and registers that store bits in time with a clock.",
+      "requires": [
+        "computer-architecture/logic-circuits",
+        "data-representation/binary-arithmetic"
+      ]
+    },
+    {
+      "slug": "processor-architecture",
+      "title": "Processor architecture",
+      "summary": "Registers, ALU, control unit and buses, the fetch–decode–execute cycle register by register, factors affecting performance, pipelining, and RISC compared with CISC.",
+      "requires": [
+        "computer-architecture/adders-and-flip-flops",
+        "computer-hardware/fetch-decode-execute",
+        "computer-hardware/memory"
+      ]
+    },
+    {
+      "slug": "assembly-language",
+      "title": "Assembly language",
+      "summary": "Machine code and assembly language, opcodes and operands, addressing modes, and writing and tracing programs with loads, stores, arithmetic, comparisons and branches.",
+      "requires": [
+        "computer-architecture/processor-architecture",
+        "data-representation/hexadecimal"
+      ]
+    },
+    {
+      "slug": "floating-point",
+      "title": "Floating point",
+      "summary": "Fixed point and floating point binary, mantissa and exponent, normalisation, converting to and from denary, and the rounding errors, precision and range that follow.",
+      "requires": [
+        "data-representation/negative-numbers",
+        "data-representation/binary-arithmetic"
+      ]
+    },
+    {
+      "slug": "operating-systems-in-depth",
+      "title": "Operating systems in depth",
+      "summary": "Processes and scheduling algorithms, interrupts, memory management with paging and virtual memory, file systems, and how the operating system protects programs from each other.",
+      "requires": [
+        "computer-architecture/processor-architecture",
+        "computer-hardware/operating-systems"
+      ]
+    },
+    {
+      "slug": "translators-and-compilers",
+      "title": "Translators and compilers",
+      "summary": "Assemblers, compilers and interpreters compared, the stages of compilation from lexical analysis to code generation, bytecode and virtual machines, and linkers and libraries.",
+      "requires": [
+        "computer-architecture/assembly-language",
+        "computer-hardware/software-and-languages"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1854,
+      "title": "Boole's Laws of Thought",
+      "detail": "George Boole's book An Investigation of the Laws of Thought treated logic as algebra, with variables that are either true or false, the algebra now used to design every digital circuit.",
+      "people": [
+        "George Boole"
+      ]
+    },
+    {
+      "year": 1938,
+      "title": "Switching circuits as Boolean algebra",
+      "detail": "Claude Shannon's paper \"A Symbolic Analysis of Relay and Switching Circuits\", based on his master's thesis at MIT, showed that circuits of relays could be designed and simplified with Boolean algebra.",
+      "people": [
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "The stored-program design",
+      "detail": "John von Neumann's First Draft of a Report on the EDVAC described a computer that keeps its program in the same memory as its data, the arrangement still used by almost every processor.",
+      "people": [
+        "John von Neumann"
+      ]
+    },
+    {
+      "year": 1949,
+      "title": "EDSAC runs its first program",
+      "detail": "Maurice Wilkes's EDSAC at the University of Cambridge ran its first program in May 1949; its \"initial orders\", written by David Wheeler, translated short mnemonic codes into machine instructions, an early assembler.",
+      "people": [
+        "Maurice Wilkes",
+        "David Wheeler"
+      ]
+    },
+    {
+      "year": 1952,
+      "title": "Hopper's A-0 compiler",
+      "detail": "Grace Hopper wrote the A-0 system for the UNIVAC I, which assembled a program from a library of subroutines; she called it a compiler, and it led to the languages that let people program in words.",
+      "people": [
+        "Grace Hopper"
+      ]
+    },
+    {
+      "year": 1969,
+      "title": "Unix",
+      "detail": "Ken Thompson and Dennis Ritchie began Unix at Bell Labs; rewritten in C in 1973, it became the model for operating systems from Linux and macOS to Android.",
+      "people": [
+        "Ken Thompson",
+        "Dennis Ritchie"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "The Intel 4004",
+      "detail": "Intel's 4004 put a complete 4-bit processor on a single chip, the first commercial microprocessor.",
+      "people": [
+        "Federico Faggin",
+        "Ted Hoff",
+        "Stanley Mazor",
+        "Masatoshi Shima"
+      ]
+    },
+    {
+      "year": 1985,
+      "title": "IEEE 754 and the first ARM processor",
+      "detail": "The IEEE 754 standard, shaped by William Kahan, fixed how computers store and round floating point numbers; the same year, Sophie Wilson and Steve Furber's ARM1, a simple RISC design from Acorn in Cambridge, ran for the first time.",
+      "people": [
+        "William Kahan",
+        "Sophie Wilson",
+        "Steve Furber"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "authors": "Charles Petzold",
+      "year": 2022,
+      "note": "Second edition. Builds a computer in words and pictures, from Morse code and relays to logic gates, adders, memory and a processor; the best companion for this course."
+    },
+    {
+      "title": "The Elements of Computing Systems",
+      "authors": "Noam Nisan and Shimon Schocken",
+      "year": 2021,
+      "note": "Second edition, with the free Nand to Tetris projects and simulators. Students build a whole computer from NAND gates up to an assembler, compiler and operating system."
+    },
+    {
+      "title": "Computer Organization and Design RISC-V Edition: The Hardware/Software Interface",
+      "authors": "David A. Patterson and John L. Hennessy",
+      "year": 2017,
+      "note": "The standard university textbook on processors, pipelining, memory hierarchy and assembly language, for students going further and for teachers."
+    },
+    {
+      "title": "Operating Systems: Three Easy Pieces",
+      "authors": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+      "year": 2018,
+      "note": "Free online. A friendly, conversational university text on processes, scheduling, virtual memory and file systems; extension reading for the operating systems chapter."
+    }
+  ],
+  "next": []
+}

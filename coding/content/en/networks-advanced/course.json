@@ -1,0 +1,191 @@
+{
+  "slug": "networks-advanced",
+  "title": "The Internet in Depth",
+  "full_title": "The Internet in Depth: Protocols, the Web and Security",
+  "area": "systems",
+  "level": 4,
+  "order": 470,
+  "tagline": "The TCP/IP stack, routing, client–server and peer-to-peer, HTTP and the web, public-key encryption, network security and cloud computing",
+  "summary": "Follow data across the internet layer by layer and learn how it is kept safe. You will explain TCP/IP, routing and HTTP in detail, write small networked programs in Python, understand symmetric and public-key encryption, and evaluate how networks and cloud services are secured.",
+  "overview": [
+    "Networks and Cyber Security introduced the parts of a network, the idea of protocols and layers, IP addresses and DNS, and the common threats and defences. This course goes deeper into how the internet actually works. We follow a single request — typing an address into a browser — through every layer: the application protocol HTTP, the transport protocol TCP with its ports, handshakes and acknowledgements, the internet protocol IP and the routers that forward packets across many networks, and the link layer that carries them over a cable or radio. Along the way we see how the web is organised as clients and servers, how encryption with public and private keys makes it safe to shop and bank online, and how cloud computing moves programs and data onto other people's computers. This is the networking content of A level Computer Science and of the 网络基础 elective of 高中信息技术.",
+    "The first four chapters are about moving data: the TCP/IP stack and what each layer adds, routing and how routers learn where to send packets, the client–server and peer-to-peer models, and the web with HTTP requests and responses, status codes and cookies. Small Python programs using sockets and the standard library make these protocols visible. The next two chapters are about keeping data safe: symmetric and asymmetric encryption, hashing, digital signatures and certificates, and how firewalls, proxies, secure protocols and careful programming defend a network. The last chapter weighs the benefits and risks of cloud computing.",
+    "Security is taught here as defence. When a chapter describes a threat — interception, spoofing, denial of service, SQL injection — it explains the idea and, above all, how systems and people protect against it; any experiments run only on your own computer and your own toy programs. The hardest ideas are the layered model, where each layer treats the one below as a service and knows nothing about the ones above, and public-key cryptography, which seems impossible until you see it work with small numbers. Draw the packets, headers and keys for every example; the diagrams carry much of the understanding."
+  ],
+  "prerequisites": [
+    "networks-and-security"
+  ],
+  "outcomes": [
+    "Describe the four layers of the TCP/IP model, the protocols used at each one, and how data is encapsulated as it moves down the stack.",
+    "Explain how TCP provides reliable, ordered delivery over IP, using ports, sequence numbers, acknowledgements and the three-way handshake.",
+    "Explain how routers forward packets using routing tables, and how subnets, network address translation and IPv6 address the shortage of IPv4 addresses.",
+    "Compare client–server and peer-to-peer networks, and write a simple client and server in Python.",
+    "Describe what happens when a browser loads a web page, including DNS lookup, HTTP requests and responses, status codes, cookies and HTTPS.",
+    "Explain symmetric and asymmetric encryption, hashing, digital signatures and certificates, and how TLS combines them.",
+    "Evaluate defences against network threats, including firewalls, proxies, encryption, input validation and keeping software up to date.",
+    "Weigh the benefits and risks of cloud computing for an individual, a school or a business."
+  ],
+  "chapters": [
+    {
+      "slug": "tcp-ip-stack",
+      "title": "The TCP/IP stack",
+      "summary": "The application, transport, internet and link layers, encapsulation and headers, TCP and UDP, ports and sockets, and the three-way handshake.",
+      "requires": [
+        "networks-and-security/protocols-and-layers",
+        "networks-and-security/ip-and-dns"
+      ]
+    },
+    {
+      "slug": "routing",
+      "title": "Routing",
+      "summary": "How packets cross many networks: routing tables, hops, subnet masks, network address translation, IPv4 and IPv6, and how routers share what they know.",
+      "requires": [
+        "networks-advanced/tcp-ip-stack",
+        "networks-and-security/network-hardware"
+      ]
+    },
+    {
+      "slug": "client-server-and-peer-to-peer",
+      "title": "Client–server and peer-to-peer",
+      "summary": "The two models of networked programs compared, with examples, and writing a tiny client and server in Python with sockets.",
+      "requires": [
+        "networks-advanced/tcp-ip-stack"
+      ]
+    },
+    {
+      "slug": "the-web-and-http",
+      "title": "The web and HTTP",
+      "summary": "URLs, DNS lookups, HTTP requests and responses, methods and status codes, headers and cookies, web APIs returning JSON, and what HTTPS adds.",
+      "requires": [
+        "networks-advanced/client-server-and-peer-to-peer",
+        "networks-and-security/ip-and-dns"
+      ]
+    },
+    {
+      "slug": "encryption-and-keys",
+      "title": "Encryption and keys",
+      "summary": "Symmetric and asymmetric encryption, the key exchange problem, public and private keys with small-number examples, hashing, digital signatures, certificates and TLS.",
+      "requires": [
+        "networks-and-security/encryption-basics",
+        "networks-advanced/the-web-and-http"
+      ]
+    },
+    {
+      "slug": "network-security",
+      "title": "Network security",
+      "summary": "Threats to networks explained with their defences: interception, spoofing, denial of service and injection attacks against firewalls, proxies, encryption, validation and patching.",
+      "requires": [
+        "networks-advanced/encryption-and-keys",
+        "networks-and-security/threats",
+        "networks-and-security/defences"
+      ]
+    },
+    {
+      "slug": "cloud-computing",
+      "title": "Cloud computing",
+      "summary": "Running programs and storing data on remote servers: data centres, software, platform and infrastructure as a service, and the benefits, costs and risks of the cloud.",
+      "requires": [
+        "networks-advanced/client-server-and-peer-to-peer",
+        "networks-advanced/network-security"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1969,
+      "title": "The first ARPANET message",
+      "detail": "On 29 October 1969 a computer at UCLA in Leonard Kleinrock's laboratory sent the first message over the ARPANET to the Stanford Research Institute; the system crashed after the first two letters of \"login\".",
+      "people": [
+        "Leonard Kleinrock",
+        "Charley Kline"
+      ]
+    },
+    {
+      "year": 1974,
+      "title": "A protocol for joining networks",
+      "detail": "Vint Cerf and Bob Kahn published \"A Protocol for Packet Network Intercommunication\", the design from which TCP and IP grew.",
+      "people": [
+        "Vint Cerf",
+        "Bob Kahn"
+      ]
+    },
+    {
+      "year": 1976,
+      "title": "Public-key cryptography",
+      "detail": "Whitfield Diffie and Martin Hellman's paper \"New Directions in Cryptography\" showed how two parties can agree on a secret key over a public channel; in 1977 Ron Rivest, Adi Shamir and Leonard Adleman published the RSA system for public-key encryption and signatures.",
+      "people": [
+        "Whitfield Diffie",
+        "Martin Hellman",
+        "Ron Rivest",
+        "Adi Shamir",
+        "Leonard Adleman"
+      ]
+    },
+    {
+      "year": 1983,
+      "title": "The switch to TCP/IP and the DNS",
+      "detail": "On 1 January 1983 the ARPANET changed over to TCP/IP, and later that year Paul Mockapetris published the design of the Domain Name System, which turns names into addresses.",
+      "people": [
+        "Paul Mockapetris"
+      ]
+    },
+    {
+      "year": 1991,
+      "title": "The web goes public",
+      "detail": "Tim Berners-Lee at CERN, who had proposed the World Wide Web in 1989 and written the first server and browser in 1990, made the web available outside CERN in August 1991.",
+      "people": [
+        "Tim Berners-Lee"
+      ]
+    },
+    {
+      "year": 1999,
+      "title": "TLS 1.0",
+      "detail": "The IETF published TLS 1.0, the successor to Netscape's SSL, as the standard protocol for encrypting web and other traffic; it is the S in HTTPS.",
+      "people": [
+        "Tim Dierks",
+        "Christopher Allen"
+      ]
+    },
+    {
+      "year": 2006,
+      "title": "Computing as a rented service",
+      "detail": "Amazon Web Services launched online storage (S3) and rentable virtual servers (EC2), an early large-scale example of what became known as cloud computing.",
+      "people": []
+    },
+    {
+      "year": 2018,
+      "title": "TLS 1.3",
+      "detail": "The IETF published TLS 1.3, which removed old, weak options and shortened the handshake; it is now the usual way browsers and servers set up a secure connection.",
+      "people": [
+        "Eric Rescorla"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Computer Networking: A Top-Down Approach",
+      "authors": "James F. Kurose and Keith W. Ross",
+      "year": 2021,
+      "note": "Eighth edition. The standard university text, which starts from the web and works down the layers exactly as this course does; extension reading for strong students and teachers."
+    },
+    {
+      "title": "Computer Networks",
+      "authors": "Andrew S. Tanenbaum, Nick Feamster and David J. Wetherall",
+      "year": 2021,
+      "note": "Sixth edition. A thorough bottom-up treatment of every layer, widely used in universities; a reference for teachers."
+    },
+    {
+      "title": "The Code Book",
+      "authors": "Simon Singh",
+      "year": 1999,
+      "note": "A gripping history of codes and ciphers from Caesar to public-key cryptography, written for general readers; ideal background for the encryption chapter."
+    },
+    {
+      "title": "Serious Cryptography",
+      "authors": "Jean-Philippe Aumasson",
+      "year": 2017,
+      "note": "A clear modern introduction to how encryption, hashing, signatures and TLS work, without heavy mathematics; for students who want to go beyond the course."
+    }
+  ],
+  "next": []
+}

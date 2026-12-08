@@ -1,0 +1,176 @@
+{
+  "slug": "theory-of-computation",
+  "title": "Theory of Computation",
+  "full_title": "Theory of Computation: Machines, Languages and Limits",
+  "area": "thinking",
+  "level": 4,
+  "order": 450,
+  "tagline": "Abstraction, finite state machines, regular expressions, grammars and BNF, Turing machines, the halting problem and the limits of computation",
+  "summary": "Discover what computers can do in principle, and what no computer can ever do. You will design finite state machines, write regular expressions, describe languages with BNF, program Turing machines, and follow the proof that the halting problem cannot be solved.",
+  "overview": [
+    "Every course so far has asked how to solve a problem with a computer. This one asks a deeper question: what does it mean to compute at all, and are there problems that no program could ever solve, however fast the computer? To answer it, computer scientists replace real machines with simple mathematical models that keep only what matters. A finite state machine has a fixed number of states and changes state as it reads its input; it describes traffic lights, vending machines and the part of a compiler that recognises words. A Turing machine adds an unlimited tape to write on, and turns out to be able to carry out any algorithm at all. These models are part of A level Computer Science, and they are also the gateway to university computer science.",
+    "The course climbs a ladder of models. It begins with abstraction itself — what a model leaves out and why that is useful. Finite state machines come next, drawn as state transition diagrams and tables, with and without output. Regular expressions describe exactly the patterns a finite state machine can recognise, and are used every day for searching and validating text. Grammars written in Backus–Naur form describe richer languages, such as arithmetic expressions with nested brackets and the syntax of programming languages. Turing machines then give a model of all computation, and the last two chapters use it to prove that the halting problem is undecidable and to survey what computers cannot do, or cannot do quickly.",
+    "This is the most abstract course in the atlas, and it rewards working with pencil and paper: draw every machine, run it by hand on several inputs, and try to break it with an input it handles wrongly. The proof that the halting problem cannot be solved is short but subtle; read it slowly, more than once, and try to explain it to someone else. Python is used throughout to simulate the machines, so that every model you design can also be run and tested."
+  ],
+  "prerequisites": [
+    "algorithms-2"
+  ],
+  "outcomes": [
+    "Explain what abstraction is and why computer scientists study simplified models of computers rather than real machines.",
+    "Design finite state machines, with and without output, as state transition diagrams and tables, and trace them on given inputs.",
+    "Write and read regular expressions, and use Python's re module to search and validate text.",
+    "Describe the syntax of a small language with BNF and syntax diagrams, and check whether a string can be derived from a grammar.",
+    "Explain how a Turing machine works, trace one on a tape, and design simple machines such as a binary incrementer.",
+    "Outline the proof that the halting problem is undecidable, and explain what it means for real programs.",
+    "Distinguish problems that are unsolvable, intractable and tractable, with an example of each."
+  ],
+  "chapters": [
+    {
+      "slug": "abstraction-and-models",
+      "title": "Abstraction and models",
+      "summary": "Representational abstraction and abstraction by generalisation, what a model of computation is, and why simple models tell us about every computer.",
+      "requires": [
+        "algorithms-2/big-o-notation"
+      ]
+    },
+    {
+      "slug": "finite-state-machines",
+      "title": "Finite state machines",
+      "summary": "States, transitions and accepting states, state transition diagrams and tables, Mealy machines with output, and simulating a machine in Python.",
+      "requires": [
+        "theory-of-computation/abstraction-and-models",
+        "algorithms-2/graph-search"
+      ]
+    },
+    {
+      "slug": "regular-expressions",
+      "title": "Regular expressions",
+      "summary": "Patterns built from concatenation, alternation and repetition, their link with finite state machines, and searching and validating text with Python's re module.",
+      "requires": [
+        "theory-of-computation/finite-state-machines"
+      ]
+    },
+    {
+      "slug": "grammars-and-bnf",
+      "title": "Grammars and BNF",
+      "summary": "Describing languages with production rules, Backus–Naur form and syntax diagrams, derivations and parse trees, and why nested brackets need more than a regular expression.",
+      "requires": [
+        "theory-of-computation/regular-expressions",
+        "algorithms-2/tree-traversal"
+      ]
+    },
+    {
+      "slug": "turing-machines",
+      "title": "Turing machines",
+      "summary": "A tape, a head and a table of rules: tracing and designing Turing machines, the universal Turing machine, and the Church–Turing thesis.",
+      "requires": [
+        "theory-of-computation/finite-state-machines"
+      ]
+    },
+    {
+      "slug": "the-halting-problem",
+      "title": "The halting problem",
+      "summary": "Why no program can decide, for every program and input, whether it will stop: the proof by contradiction, step by step, and what it means for real software.",
+      "requires": [
+        "theory-of-computation/turing-machines"
+      ]
+    },
+    {
+      "slug": "limits-of-computation",
+      "title": "Limits of computation",
+      "summary": "Undecidable, intractable and tractable problems compared, the P versus NP question, and how physical limits, heuristics and approximation shape what computers do in practice.",
+      "requires": [
+        "theory-of-computation/the-halting-problem",
+        "algorithms-2/intractable-problems"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1931,
+      "title": "Gödel's incompleteness theorems",
+      "detail": "Kurt Gödel proved that any consistent formal system strong enough for arithmetic contains true statements it cannot prove, a first sign that mechanical reasoning has limits.",
+      "people": [
+        "Kurt Gödel"
+      ]
+    },
+    {
+      "year": 1936,
+      "title": "Turing machines and the Entscheidungsproblem",
+      "detail": "Alan Turing's paper \"On computable numbers\" defined his machines, described a universal machine that can imitate any other, and showed that no machine can decide certain questions about the behaviour of every other machine, the result now usually stated as the undecidability of the halting problem; Alonzo Church reached the same conclusion about the Entscheidungsproblem the same year with the lambda calculus.",
+      "people": [
+        "Alan Turing",
+        "Alonzo Church"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "Regular expressions",
+      "detail": "Stephen Kleene's paper \"Representation of events in nerve nets and finite automata\", in the collection Automata Studies, introduced regular expressions and showed that they describe exactly what finite automata can recognise.",
+      "people": [
+        "Stephen Kleene"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "The Chomsky hierarchy begins",
+      "detail": "Noam Chomsky's paper \"Three models for the description of language\" compared finite-state, phrase-structure and transformational grammars, the start of the hierarchy of languages and grammars used in computer science.",
+      "people": [
+        "Noam Chomsky"
+      ]
+    },
+    {
+      "year": 1959,
+      "title": "Finite automata and their decision problems",
+      "detail": "Michael Rabin and Dana Scott's paper introduced nondeterministic finite automata and showed that they recognise the same languages as deterministic ones; the work later earned them the Turing Award.",
+      "people": [
+        "Michael Rabin",
+        "Dana Scott"
+      ]
+    },
+    {
+      "year": 1960,
+      "title": "BNF in the ALGOL 60 report",
+      "detail": "The report on ALGOL 60, edited by Peter Naur, defined the language's syntax with the notation John Backus had proposed in 1959, now called Backus–Naur form.",
+      "people": [
+        "John Backus",
+        "Peter Naur"
+      ]
+    },
+    {
+      "year": 1968,
+      "title": "Regular expressions in software",
+      "detail": "Ken Thompson published a method for turning a regular expression into a program that searches text, and built regular expressions into his text editors; they later spread through Unix tools such as grep.",
+      "people": [
+        "Ken Thompson"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Introduction to the Theory of Computation",
+      "authors": "Michael Sipser",
+      "year": 2012,
+      "note": "Third edition. The clearest university text on automata, computability and complexity; its first chapters and the halting-problem proof are within reach of strong A level students."
+    },
+    {
+      "title": "Introduction to Automata Theory, Languages, and Computation",
+      "authors": "John E. Hopcroft, Rajeev Motwani and Jeffrey D. Ullman",
+      "year": 2006,
+      "note": "Third edition. A more detailed treatment of finite automata, regular expressions and grammars, with many worked examples; a reference for teachers."
+    },
+    {
+      "title": "The Annotated Turing",
+      "authors": "Charles Petzold",
+      "year": 2008,
+      "note": "Turing's 1936 paper read line by line with patient explanations and the history around it; for curious students who want to meet the original."
+    },
+    {
+      "title": "Gödel, Escher, Bach: An Eternal Golden Braid",
+      "authors": "Douglas R. Hofstadter",
+      "year": 1979,
+      "note": "A playful, long book about formal systems, self-reference and minds, mixing dialogues, puzzles and pictures; for readers who enjoy the ideas behind the halting problem."
+    }
+  ],
+  "next": []
+}

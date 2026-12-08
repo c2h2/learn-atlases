@@ -1,0 +1,213 @@
+{
+  "slug": "ai-and-machine-learning",
+  "title": "AI and Machine Learning",
+  "full_title": "AI and Machine Learning",
+  "area": "ai",
+  "level": 4,
+  "order": 490,
+  "tagline": "Learning from data, nearest neighbours, linear regression, decision trees, neural networks, training and testing, language models, ethics and safety",
+  "summary": "Find out how machines learn from data by building simple learners yourself. You will write nearest-neighbour classifiers, fit lines by regression, grow decision trees and train a small neural network in Python, test them fairly, and explain how language models work and where AI can go wrong.",
+  "overview": [
+    "Introducing AI showed what artificial intelligence is, the difference between programming rules and learning from examples, and why AI systems make mistakes. This course opens up the learning itself. A machine learning model is a program with adjustable numbers, and training means choosing those numbers so that the model's answers fit a set of examples. Starting from that one idea, we build the classic methods from scratch in short Python programs: nearest neighbours, which classify a new example by looking at the most similar old ones; linear regression, which fits a straight line by making the errors as small as possible; decision trees, which learn a series of yes-or-no questions; and neural networks, which learn by gradient descent and are the basis of modern image recognition and language models.",
+    "Every method is followed through the same steps: what the model is, how it is trained, how it makes a prediction, and how we know whether it works. That last question gets its own chapter, on training and test data, overfitting, accuracy and confusion matrices, because a model that looks perfect on the examples it learned from can be useless on new ones. The final two chapters turn to the systems in the news: how large language models are trained to predict the next word and what that does and does not explain about their behaviour, and the ethical and safety questions about bias, privacy, misuse and responsibility that every developer and user of AI faces. The Large Language Models atlas (/a/llm/) goes much further for readers who want it.",
+    "The mathematics is kept to what a confident GCSE or A level student knows — distances, straight-line graphs, averages and the idea of a gradient — and each formula is also written as code, so you can check it numerically. The difficult part is less the mathematics than the honest evaluation of results: always keep some data back for testing, always compare with a simple baseline, and always ask who might be affected when a model is wrong. AI tools are useful but fallible; follow your school's rules on using them, and never paste personal information into them."
+  ],
+  "prerequisites": [
+    "ai-basics",
+    "python-2"
+  ],
+  "outcomes": [
+    "Explain supervised, unsupervised and reinforcement learning, and the roles of features, labels, a model and a loss function.",
+    "Implement a k-nearest-neighbours classifier in Python and explain how the choice of k and of distance affects its predictions.",
+    "Fit a straight line to data by least squares and by gradient descent, and use it to make predictions.",
+    "Build a small decision tree by choosing the questions that best split the data, and read off its predictions.",
+    "Describe how a neural network computes its output from weights, biases and activation functions, and how training adjusts the weights.",
+    "Evaluate a model fairly with separate training and test data, accuracy and a confusion matrix, and recognise overfitting.",
+    "Explain in outline how a large language model is trained to predict the next token, and why it can produce fluent but false answers.",
+    "Discuss bias, privacy, transparency and safety in AI systems with examples, and suggest ways to reduce harm."
+  ],
+  "chapters": [
+    {
+      "slug": "how-machines-learn",
+      "title": "How machines learn",
+      "summary": "Learning as adjusting numbers to fit examples: features and labels, models and loss, supervised, unsupervised and reinforcement learning, and the steps of a machine learning project.",
+      "requires": [
+        "ai-basics/rules-versus-learning",
+        "ai-basics/training-a-classifier"
+      ]
+    },
+    {
+      "slug": "nearest-neighbours",
+      "title": "Nearest neighbours",
+      "summary": "Classifying a new example by the labels of the most similar known ones: distance between feature vectors, choosing k, scaling features, and a k-NN classifier in Python.",
+      "requires": [
+        "ai-and-machine-learning/how-machines-learn",
+        "python-2/lists-in-depth"
+      ]
+    },
+    {
+      "slug": "linear-regression",
+      "title": "Linear regression",
+      "summary": "Predicting a number by fitting a straight line: the mean squared error, least squares, gradient descent step by step, and what the slope and intercept tell us.",
+      "requires": [
+        "ai-and-machine-learning/how-machines-learn"
+      ]
+    },
+    {
+      "slug": "decision-trees",
+      "title": "Decision trees",
+      "summary": "Learning a series of yes-or-no questions from data: choosing the best split with Gini impurity, growing and pruning a tree, and why trees are easy to explain.",
+      "requires": [
+        "ai-and-machine-learning/how-machines-learn",
+        "python-2/dictionaries"
+      ]
+    },
+    {
+      "slug": "neural-networks",
+      "title": "Neural networks",
+      "summary": "Artificial neurons with weights, biases and activation functions, layers, training by gradient descent and backpropagation in outline, and a tiny network written in Python.",
+      "requires": [
+        "ai-and-machine-learning/linear-regression",
+        "ai-basics/how-computers-see"
+      ]
+    },
+    {
+      "slug": "training-and-testing",
+      "title": "Training and testing",
+      "summary": "Judging a model honestly: training, validation and test sets, overfitting and underfitting, accuracy, precision and recall, confusion matrices and baselines.",
+      "requires": [
+        "ai-and-machine-learning/nearest-neighbours",
+        "ai-and-machine-learning/decision-trees",
+        "ai-and-machine-learning/neural-networks"
+      ]
+    },
+    {
+      "slug": "language-models",
+      "title": "Language models",
+      "summary": "Predicting the next word: n-gram models, tokens and embeddings, how large language models are trained and fine-tuned, and why they can sound confident and still be wrong.",
+      "requires": [
+        "ai-and-machine-learning/neural-networks",
+        "ai-basics/chatbots-and-language"
+      ]
+    },
+    {
+      "slug": "ai-ethics-and-safety",
+      "title": "AI ethics and safety",
+      "summary": "Bias in data and models, privacy, transparency and accountability, misuse and deepfakes, effects on work, and how developers, users and laws try to make AI safe and fair.",
+      "requires": [
+        "ai-and-machine-learning/training-and-testing",
+        "ai-and-machine-learning/language-models",
+        "ai-basics/ai-mistakes-and-bias",
+        "ai-basics/using-ai-wisely"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1805,
+      "title": "Least squares",
+      "detail": "Adrien-Marie Legendre published the method of least squares for fitting a curve to measurements; Carl Friedrich Gauss, who had used it earlier, published his own account in 1809. It is still the basis of linear regression.",
+      "people": [
+        "Adrien-Marie Legendre",
+        "Carl Friedrich Gauss"
+      ]
+    },
+    {
+      "year": 1950,
+      "title": "\"Computing Machinery and Intelligence\"",
+      "detail": "Alan Turing asked whether machines can think, proposed the imitation game now called the Turing test, and suggested that a machine might be educated like a child rather than programmed in full.",
+      "people": [
+        "Alan Turing"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "The Dartmouth workshop",
+      "detail": "A summer research project at Dartmouth College, proposed by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon, gave the field the name artificial intelligence.",
+      "people": [
+        "John McCarthy",
+        "Marvin Minsky",
+        "Nathaniel Rochester",
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1958,
+      "title": "The perceptron",
+      "detail": "Frank Rosenblatt described the perceptron, an artificial neuron that learns its weights from examples, and built it as a machine that learned to recognise simple shapes.",
+      "people": [
+        "Frank Rosenblatt"
+      ]
+    },
+    {
+      "year": 1959,
+      "title": "Machine learning named",
+      "detail": "Arthur Samuel's paper on a checkers (draughts) program that improved by playing against itself helped give the field the name machine learning.",
+      "people": [
+        "Arthur Samuel"
+      ]
+    },
+    {
+      "year": 1986,
+      "title": "Backpropagation and decision trees",
+      "detail": "David Rumelhart, Geoffrey Hinton and Ronald Williams showed in Nature how backpropagation trains networks with hidden layers; the same year, J. Ross Quinlan published the ID3 algorithm for learning decision trees.",
+      "people": [
+        "David Rumelhart",
+        "Geoffrey Hinton",
+        "Ronald Williams",
+        "J. Ross Quinlan"
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "Deep learning wins ImageNet",
+      "detail": "Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton's deep neural network, trained on graphics processors, won the ImageNet image recognition challenge by a wide margin and started the deep learning boom.",
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ]
+    },
+    {
+      "year": 2017,
+      "title": "The transformer",
+      "detail": "The paper \"Attention Is All You Need\" by Ashish Vaswani and colleagues at Google introduced the transformer, the neural network design on which today's large language models are built.",
+      "people": [
+        "Ashish Vaswani"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Make Your Own Neural Network",
+      "authors": "Tariq Rashid",
+      "year": 2016,
+      "note": "Builds a neural network that reads handwritten digits in Python, explaining every piece of mathematics gently; ideal for the neural networks chapter."
+    },
+    {
+      "title": "The Hundred-Page Machine Learning Book",
+      "authors": "Andriy Burkov",
+      "year": 2019,
+      "note": "A compact overview of the main methods and how to evaluate them; for strong students who want the whole field in one short book."
+    },
+    {
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+      "authors": "Aurélien Géron",
+      "year": 2022,
+      "note": "Third edition. A practical guide to real machine learning projects with standard Python libraries; for students going beyond the from-scratch programs of this course."
+    },
+    {
+      "title": "Hello World: How to Be Human in the Age of the Machine",
+      "authors": "Hannah Fry",
+      "year": 2018,
+      "note": "A lively, balanced look at algorithms and AI in justice, medicine, cars and everyday life; excellent reading for the ethics chapter and for discussion in class."
+    },
+    {
+      "title": "You Look Like a Thing and I Love You",
+      "authors": "Janelle Shane",
+      "year": 2019,
+      "note": "A funny, illustrated account of how and why machine learning goes wrong, full of real experiments; a good antidote to hype for readers of any age."
+    }
+  ],
+  "next": []
+}

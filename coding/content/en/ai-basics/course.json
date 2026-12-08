@@ -1,0 +1,192 @@
+{
+  "slug": "ai-basics",
+  "title": "Introducing AI",
+  "full_title": "Introducing AI",
+  "area": "ai",
+  "level": 3,
+  "order": 290,
+  "tagline": "What AI is, rules versus learning, training a classifier, computer vision, chatbots and language models, mistakes and bias, and using AI wisely",
+  "summary": "Find out what artificial intelligence really is and how it learns. You will compare programs that follow rules with programs that learn from examples, train a simple classifier, explain how image recognition and chatbots work, and judge when AI can be trusted and how to use it honestly and safely.",
+  "overview": [
+    "Artificial intelligence is in the news every day, and it is already part of ordinary life: it suggests the next word as you type, recognises faces in photos, recommends videos, translates languages and answers questions in chatbots. Some of what is said about AI is exciting, some is worrying, and some is simply wrong. This course gives you a clear picture of what today's AI systems are — computer programs that find patterns in large amounts of data — so that you can use them sensibly and think for yourself about the big questions they raise.",
+    "The course starts with what people mean by AI and how it differs from the robots of science fiction. Then comes the central idea: instead of a programmer writing every rule, as you did with decision trees in Logic and Decisions, a machine-learning system works out its own rules from labelled examples. You will train a classifier yourself and measure how often it is right, see how a computer recognises pictures from grids of numbers, and find out how chatbots and large language models produce text by predicting what comes next. The last two chapters are about judgement: why AI systems make mistakes, how biased data leads to unfair results, and how to use AI tools wisely.",
+    "The hardest part of this subject is keeping two things in mind at once. AI tools can be remarkably capable, and they can also be confidently wrong, unfair or invented — and they do not understand the world the way people do. Test claims, including the ones in this course, by trying things and checking the answers. Follow your school's rules on using AI for homework, never paste personal information about yourself or anyone else into an AI tool, and ask a trusted adult if something an AI produces worries you. AI tools change quickly, so anything this course says about particular tools is dated as of 2026; the ideas underneath change much more slowly."
+  ],
+  "prerequisites": [
+    "logic-and-decisions"
+  ],
+  "outcomes": [
+    "Explain what artificial intelligence is, give everyday examples, and tell the difference between today's AI and science-fiction robots.",
+    "Compare programs that follow rules written by people with systems that learn from examples, and say when each approach suits a problem.",
+    "Train and test a simple classifier with labelled examples, and measure how accurate it is on examples it has not seen.",
+    "Explain how a computer can recognise images by finding patterns in grids of pixel values.",
+    "Explain in simple terms how a large language model produces text by predicting the next word, and why that means it can state false things confidently.",
+    "Explain how bias in training data leads to unfair or wrong results, and suggest ways to test for and reduce it.",
+    "Use AI tools honestly and safely: check their answers, follow school rules, protect personal information and recognise generated images and video."
+  ],
+  "chapters": [
+    {
+      "slug": "what-is-ai",
+      "title": "What is AI?",
+      "summary": "What people mean by artificial intelligence, examples in everyday life, and the difference between narrow AI and the robots of science fiction.",
+      "requires": []
+    },
+    {
+      "slug": "rules-versus-learning",
+      "title": "Rules versus learning",
+      "summary": "Programs that follow rules written by people compared with programs that learn patterns from examples, with the same decision tree built both ways.",
+      "requires": [
+        "ai-basics/what-is-ai",
+        "logic-and-decisions/if-this-then-that",
+        "logic-and-decisions/decision-trees"
+      ]
+    },
+    {
+      "slug": "training-a-classifier",
+      "title": "Training a classifier",
+      "summary": "Labelled examples and features, training and testing, and measuring how often a classifier gets new examples right.",
+      "requires": [
+        "ai-basics/rules-versus-learning"
+      ]
+    },
+    {
+      "slug": "how-computers-see",
+      "title": "How computers see",
+      "summary": "Images as grids of numbers, spotting edges and patterns, and how image recognition is trained on many labelled pictures.",
+      "requires": [
+        "ai-basics/training-a-classifier"
+      ]
+    },
+    {
+      "slug": "chatbots-and-language",
+      "title": "Chatbots and language",
+      "summary": "From chatbots that follow scripted rules to large language models that predict the next word, and what that means for trusting their answers.",
+      "requires": [
+        "ai-basics/training-a-classifier"
+      ]
+    },
+    {
+      "slug": "ai-mistakes-and-bias",
+      "title": "AI mistakes and bias",
+      "summary": "Why AI systems get things wrong, how unrepresentative training data leads to unfair results, and how people test for and reduce bias.",
+      "requires": [
+        "ai-basics/how-computers-see",
+        "ai-basics/chatbots-and-language"
+      ]
+    },
+    {
+      "slug": "using-ai-wisely",
+      "title": "Using AI wisely",
+      "summary": "Using AI tools honestly and safely: checking answers, school rules on homework, privacy, deepfakes, and knowing when not to use AI at all.",
+      "requires": [
+        "ai-basics/ai-mistakes-and-bias"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1950,
+      "title": "Can machines think?",
+      "detail": "Alan Turing's paper 'Computing Machinery and Intelligence' proposed the imitation game, now called the Turing test: if a judge chatting by text cannot tell a machine from a person, should we say the machine thinks?",
+      "people": [
+        "Alan Turing"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "The Dartmouth workshop",
+      "detail": "A summer workshop at Dartmouth College, proposed the year before by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon, launched artificial intelligence as a field of research and gave it its name.",
+      "people": [
+        "John McCarthy",
+        "Marvin Minsky",
+        "Nathaniel Rochester",
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1958,
+      "title": "The perceptron",
+      "detail": "Frank Rosenblatt described the perceptron, a simple artificial neuron that learns to classify examples by adjusting its weights when it makes a mistake — an early ancestor of today's neural networks.",
+      "people": [
+        "Frank Rosenblatt"
+      ]
+    },
+    {
+      "year": 1966,
+      "title": "ELIZA",
+      "detail": "Joseph Weizenbaum described ELIZA, a chatbot that imitated a therapist by following simple rules to turn what people typed into questions. He was surprised how readily people believed it understood them.",
+      "people": [
+        "Joseph Weizenbaum"
+      ]
+    },
+    {
+      "year": 1997,
+      "title": "Deep Blue beats the world chess champion",
+      "detail": "IBM's chess computer Deep Blue beat world champion Garry Kasparov in a six-game match. It won mainly by searching through enormous numbers of possible moves, not by learning.",
+      "people": [
+        "Garry Kasparov"
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "Deep learning recognises images",
+      "detail": "A neural network built by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton, trained on more than a million labelled pictures from the ImageNet collection, recognised objects far more accurately than earlier methods and started the boom in deep learning.",
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ]
+    },
+    {
+      "year": 2016,
+      "title": "AlphaGo",
+      "detail": "DeepMind's AlphaGo, which learned partly by playing millions of games against itself, beat the top Go player Lee Sedol by four games to one — a game long thought too hard for computers.",
+      "people": [
+        "Lee Sedol",
+        "Demis Hassabis",
+        "David Silver"
+      ]
+    },
+    {
+      "year": 2022,
+      "title": "Chatbots for everyone",
+      "detail": "OpenAI released ChatGPT, a chatbot built on a large language model, to the public in November 2022. Within months many similar tools appeared, and schools around the world began writing rules for how pupils may use them.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "You Look Like a Thing and I Love You",
+      "authors": "Janelle Shane",
+      "year": 2019,
+      "note": "A funny, illustrated book about how machine learning works and the strange mistakes it makes; ideal for this age group and for adults new to AI."
+    },
+    {
+      "title": "Hello World: Being Human in the Age of Algorithms",
+      "authors": "Hannah Fry",
+      "year": 2018,
+      "note": "Clear stories about algorithms and AI in justice, medicine, cars and shopping, and the questions of fairness they raise; for older students and adults."
+    },
+    {
+      "title": "Machine Learning for Kids",
+      "authors": "Dale Lane",
+      "year": 2021,
+      "note": "Hands-on projects in which children train their own classifiers and use them in Scratch or Python; the companion website is free and widely used in schools."
+    },
+    {
+      "title": "Teachable Machine",
+      "authors": "Google",
+      "year": 2019,
+      "note": "Version 2 of a free web tool for training an image, sound or pose classifier from your own examples in the browser; a quick way to try the training-a-classifier chapter (check your school's rules before uploading pictures)."
+    },
+    {
+      "title": "义务教育信息科技课程标准（2022年版）",
+      "authors": "Ministry of Education of the People's Republic of China",
+      "year": 2022,
+      "note": "China's compulsory-education curriculum standard for information technology, whose stage for grades 7–9 includes a module on artificial intelligence and society; useful for teachers in China planning lessons."
+    }
+  ],
+  "next": [
+    "ai-and-machine-learning"
+  ]
+}

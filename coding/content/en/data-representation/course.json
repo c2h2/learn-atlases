@@ -1,0 +1,193 @@
+{
+  "slug": "data-representation",
+  "title": "Data Representation",
+  "full_title": "Data Representation",
+  "area": "data",
+  "level": 3,
+  "order": 240,
+  "tagline": "Binary and denary, hexadecimal, units of storage, binary arithmetic, negative numbers, characters and Unicode, images, sound and compression",
+  "summary": "Find out how computers store everything as bits. You will convert between binary, denary and hexadecimal, add binary numbers and represent negative ones, explain how text, pictures and sound become numbers, and work out how big a file is and how compression makes it smaller.",
+  "overview": [
+    "Inside a computer, every number, letter, photo, song and video is stored as a pattern of bits — ones and zeros. Data representation is the study of how those patterns are chosen: how a number is written in binary, how a letter becomes a code, how a picture becomes a grid of coloured pixels and how a sound becomes a long list of measurements. In Binary, Pixels and Codes you counted in binary and coloured in pixel pictures. This course makes those ideas exact and adds the ones programmers and computer scientists rely on: hexadecimal, binary arithmetic, negative numbers, Unicode, sampling and compression.",
+    "The first chapters are about numbers and size: converting between binary and denary, using hexadecimal as a short way to write binary, measuring storage in bits, bytes, kilobytes and beyond, adding binary numbers and shifting them, and representing negative numbers with two's complement. The next three show how other kinds of data are turned into numbers — characters through ASCII and Unicode (including Chinese characters and emoji), images through pixels, resolution and colour depth, and sound through sampling. The last chapter shows how compression, both lossless and lossy, shrinks files.",
+    "Most of the work here is careful calculation, and the way to get good at it is practice with checking: convert a number one way, then convert it back. Many mistakes come from mixing up which place value a bit stands for, forgetting that a byte has eight bits, or confusing a kilobyte of 1000 bytes with a kibibyte of 1024 bytes — school syllabuses use both, and this course explains each. You can check almost every answer with a few lines of Python, and the course shows you how."
+  ],
+  "prerequisites": [
+    "binary-and-data"
+  ],
+  "outcomes": [
+    "Convert whole numbers between binary, denary and hexadecimal, and explain why programmers use hexadecimal.",
+    "Add binary numbers, recognise overflow, and use binary shifts to multiply and divide by powers of 2.",
+    "Represent negative whole numbers in two's complement and state the range of values a given number of bits can hold.",
+    "Explain how characters are stored using ASCII and Unicode, and use ord and chr in Python to move between characters and codes.",
+    "Describe how images are stored using pixels, resolution and colour depth, and calculate the size of an image file.",
+    "Describe how sound is sampled, and explain how sample rate and bit depth affect quality and file size.",
+    "Compress data with run-length encoding, and explain the difference between lossless and lossy compression and when each is used.",
+    "Use units from bits to terabytes, explain the difference between kilobytes and kibibytes, and estimate how much storage files need."
+  ],
+  "chapters": [
+    {
+      "slug": "binary-and-denary",
+      "title": "Binary and denary",
+      "summary": "Place value in base 2 and base 10, converting in both directions, and how many different values a given number of bits can hold.",
+      "requires": [
+        "binary-and-data/counting-in-binary",
+        "binary-and-data/bits-and-bytes"
+      ]
+    },
+    {
+      "slug": "hexadecimal",
+      "title": "Hexadecimal",
+      "summary": "Base 16 and its digits 0–F, converting between hexadecimal, binary and denary, and where hex is used, such as colour codes and memory addresses.",
+      "requires": [
+        "data-representation/binary-and-denary"
+      ]
+    },
+    {
+      "slug": "units-of-storage",
+      "title": "Units of storage",
+      "summary": "Bits, nibbles and bytes up to terabytes, kilobytes of 1000 bytes and kibibytes of 1024, and estimating how much storage a collection of files needs.",
+      "requires": [
+        "data-representation/binary-and-denary"
+      ]
+    },
+    {
+      "slug": "binary-arithmetic",
+      "title": "Binary arithmetic",
+      "summary": "Adding binary numbers with carries, what happens when the answer is too big for the bits available, and binary shifts.",
+      "requires": [
+        "data-representation/binary-and-denary"
+      ]
+    },
+    {
+      "slug": "negative-numbers",
+      "title": "Negative numbers",
+      "summary": "Sign and magnitude, two's complement, subtracting by adding a negative, and the range of numbers that 8 bits can hold.",
+      "requires": [
+        "data-representation/binary-arithmetic"
+      ]
+    },
+    {
+      "slug": "characters-and-unicode",
+      "title": "Characters and Unicode",
+      "summary": "Character sets, ASCII codes, Unicode for every writing system including Chinese and emoji, and ord and chr in Python.",
+      "requires": [
+        "data-representation/hexadecimal",
+        "binary-and-data/letters-as-numbers"
+      ]
+    },
+    {
+      "slug": "images",
+      "title": "Images",
+      "summary": "Pixels, resolution and colour depth, RGB colour codes, metadata, and calculating the size of an image file.",
+      "requires": [
+        "data-representation/hexadecimal",
+        "binary-and-data/pixel-pictures",
+        "binary-and-data/colour-codes"
+      ]
+    },
+    {
+      "slug": "sound",
+      "title": "Sound",
+      "summary": "Sampling a sound wave, sample rate and bit depth, and how they affect sound quality and file size.",
+      "requires": [
+        "data-representation/binary-and-denary",
+        "binary-and-data/sound-as-numbers"
+      ]
+    },
+    {
+      "slug": "compression",
+      "title": "Compression",
+      "summary": "Why files are compressed, run-length encoding and other lossless methods, and lossy compression for photos, music and video.",
+      "requires": [
+        "data-representation/images",
+        "data-representation/sound",
+        "binary-and-data/squashing-data"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1703,
+      "title": "Leibniz explains binary arithmetic",
+      "detail": "Gottfried Wilhelm Leibniz published an explanation of arithmetic using only the digits 0 and 1, showing how to add, subtract and multiply in base 2. He also compared it with the broken and unbroken lines of the hexagrams in the ancient Chinese Book of Changes (Yijing).",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ]
+    },
+    {
+      "year": 1948,
+      "title": "The bit",
+      "detail": "Claude Shannon's paper 'A Mathematical Theory of Communication' showed how to measure information and used the word 'bit', short for binary digit, which he credited to his colleague John Tukey.",
+      "people": [
+        "Claude Shannon",
+        "John Tukey"
+      ]
+    },
+    {
+      "year": 1952,
+      "title": "Huffman coding",
+      "detail": "David Huffman, then a student at MIT, published a method that gives common symbols short codes and rare symbols long ones. It is a lossless compression method still used inside ZIP files, PNG images and JPEG photos.",
+      "people": [
+        "David Huffman"
+      ]
+    },
+    {
+      "year": 1963,
+      "title": "ASCII",
+      "detail": "The American Standard Code for Information Interchange was first published, giving codes to English letters, digits, punctuation and control characters so that different machines could exchange text.",
+      "people": []
+    },
+    {
+      "year": 1980,
+      "title": "GB 2312",
+      "detail": "China's national standard GB 2312 gave codes to 6,763 simplified Chinese characters and other symbols, two bytes per character, so that computers in China could store and exchange Chinese text.",
+      "people": []
+    },
+    {
+      "year": 1991,
+      "title": "Unicode 1.0",
+      "detail": "The first version of the Unicode Standard was published, aiming to give every character in every writing system its own number. Unicode now covers Chinese, Arabic, ancient scripts and emoji in one character set.",
+      "people": [
+        "Joe Becker",
+        "Lee Collins",
+        "Mark Davis"
+      ]
+    },
+    {
+      "year": 1992,
+      "title": "The JPEG standard",
+      "detail": "The Joint Photographic Experts Group's standard for compressing photographs was approved. By discarding detail that the eye hardly notices, it made photos small enough to share, and it remains one of the most common image formats.",
+      "people": []
+    },
+    {
+      "year": 1998,
+      "title": "Kibibytes and mebibytes",
+      "detail": "The International Electrotechnical Commission introduced the binary prefixes kibi, mebi and gibi for powers of 1024, so that kilo, mega and giga could keep their usual meanings of 1000, a million and a billion.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "authors": "Charles Petzold",
+      "year": 2022,
+      "note": "Second edition. Starts with Morse code and Braille and builds up to binary, hexadecimal, character codes and how a computer works; a rewarding read for keen students and adults. Published in Chinese as 《编码：隐匿在计算机软硬件背后的语言》."
+    },
+    {
+      "title": "Computer Science Unplugged",
+      "authors": "Tim Bell, Ian H. Witten and Mike Fellows",
+      "year": 2015,
+      "note": "Free classroom activities for binary numbers, image representation, text compression and error detection, done with cards and paper; ideal for teachers starting a topic."
+    },
+    {
+      "title": "How Computers Really Work",
+      "authors": "Matthew Justice",
+      "year": 2020,
+      "note": "A clear, practical book whose early chapters cover binary, hexadecimal, two's complement and text encoding, with small projects; suits older students in this stage and above."
+    }
+  ],
+  "next": [
+    "computer-architecture"
+  ]
+}
