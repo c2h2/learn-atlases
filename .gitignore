@@ -41,3 +41,4 @@ node_modules/
 /videos/**/*.m4a
 /videos/**/*.ttf
 /videos/**/work/
+/school/data/cache/
