@@ -5,59 +5,181 @@
   "area": "olympiad",
   "level": 4,
   "order": 413,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Bijections, double counting, generating functions, inclusion–exclusion, graphs, extremal arguments and monovariants: the combinatorics of national olympiads and a first look at the IMO.",
+  "summary": "Count by matching and by counting twice, solve recurrences with generating functions, sieve with inclusion–exclusion, reason about graphs, and prove existence and termination by looking at the largest, the smallest and quantities that only move one way — then put all the tools together on olympiad problems.",
+  "overview": [
+    "This course continues Olympiad Combinatorics I and takes the subject to the level of national olympiads and the first problems of the International Mathematical Olympiad. The questions still sound simple — how many ways, must it happen, can it go on for ever, what is the largest possible — but the counts are now too big for casework alone, and the arguments must be complete proofs. The course teaches the ideas that strong solvers reach for first: match one set with another, count the same thing in two ways, turn a sequence into an algebraic object, correct an over-count step by step, draw a graph, look at the extreme case, and find a quantity that can only go down.",
+    "The first three chapters are about counting. Bijections and double counting give exact answers without long lists and prove identities in a line. Recurrences and generating functions handle counts that build on smaller counts, such as the Fibonacci and Catalan numbers. Inclusion–exclusion corrects over-counts and gives the classical formulas for derangements and onto functions. The middle chapter introduces graph theory — degrees, trees, Euler's walks and colourings — which is the natural language for many problems about people, networks and maps. The last three chapters are about structure: the extremal principle (consider the largest or the smallest object), monovariants (quantities that only move one way, so a process must stop), and a final chapter that combines everything into a method for attacking unfamiliar problems: small cases, bounds with matching constructions, induction and colourings.",
+    "Each chapter teaches one method at a time and shows it on problems that go from a warm-up to a real olympiad-style question. Try every problem before you read the solution, and afterwards say in one sentence what the key idea was — that sentence is what you will remember in an exam. The exercises are harder than in an ordinary course; many of them ask for proofs, and a proof is only finished when every case is covered. Use small cases freely, write your arguments out in full, and do not be discouraged by getting stuck: being stuck for a while is the normal state of a problem solver."
+  ],
   "prerequisites": [
     "olympiad-combinatorics-1",
     "sequences-and-proof"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Count sets by building bijections with sets that are easier to count, and prove identities by counting the same collection in two ways.",
+    "Set up recurrences for counting problems and solve them with generating functions, including the Fibonacci numbers, Binet's formula and the Catalan numbers.",
+    "Apply the principle of inclusion–exclusion to count numbers with divisibility conditions, derangements, onto functions and bounded solutions of equations.",
+    "Use the language of graphs — degrees, paths, cycles, trees, Euler trails and colourings — and prove the basic theorems about them.",
+    "Prove existence results by considering an extreme object, and prove impossibility by infinite descent.",
+    "Prove that a process must stop by finding a monovariant, and combine monovariants with invariants to describe where it stops.",
+    "Solve 'largest possible' problems by proving a bound and giving a construction that reaches it.",
+    "Attack unfamiliar olympiad problems with small cases, induction, colourings and extremal arguments, and write the solution as a complete proof."
+  ],
   "chapters": [
     {
       "slug": "double-counting",
       "title": "Bijections and double counting",
-      "summary": "Bijections and double counting.",
-      "requires": []
+      "summary": "Counting a set by matching it one-to-one with a set that is easier to count, and proving identities by counting the same collection in two different ways.",
+      "requires": [
+        "olympiad-combinatorics-1/paths-and-pascal",
+        "olympiad-combinatorics-1/counting-techniques"
+      ]
     },
     {
       "slug": "generating-functions",
       "title": "Recursion and generating functions",
-      "summary": "Fibonacci and Catalan numbers.",
-      "requires": []
+      "summary": "Recurrences for counting problems, generating functions as a way to solve them, the Fibonacci numbers with Binet's formula, and the Catalan numbers.",
+      "requires": [
+        "olympiad-combinatorics-2/double-counting",
+        "sequences-and-proof/sigma-notation",
+        "sequences-and-proof/geometric-sequences"
+      ]
     },
     {
       "slug": "inclusion-exclusion",
       "title": "Inclusion–exclusion",
-      "summary": "Derangements and onto functions.",
-      "requires": []
+      "summary": "The principle of inclusion–exclusion for two, three and any number of sets, with derangements, onto functions and bounded solutions of equations.",
+      "requires": [
+        "olympiad-combinatorics-2/double-counting",
+        "probability-and-statistics/venn-diagrams-and-sets"
+      ]
     },
     {
       "slug": "graph-theory",
       "title": "Graph theory",
-      "summary": "Degrees, trees, Euler paths, colourings.",
-      "requires": []
+      "summary": "Graphs, degrees and the handshake lemma, trees and their edges, Euler trails and circuits, and colouring the vertices of a graph.",
+      "requires": [
+        "olympiad-combinatorics-1/invariants",
+        "olympiad-combinatorics-2/double-counting"
+      ]
     },
     {
       "slug": "extremal-principle",
       "title": "The extremal principle",
-      "summary": "Consider the largest or the smallest.",
-      "requires": []
+      "summary": "Considering the largest or the smallest object to prove that something exists, tournaments and kings, and infinite descent.",
+      "requires": [
+        "olympiad-combinatorics-2/graph-theory",
+        "sequences-and-proof/proof-by-contradiction"
+      ]
     },
     {
       "slug": "monovariants",
       "title": "Invariants and monovariants",
-      "summary": "Processes that must stop.",
-      "requires": []
+      "summary": "Quantities that only increase or only decrease, and how they prove that a process must stop and describe where it stops.",
+      "requires": [
+        "olympiad-combinatorics-1/invariants",
+        "olympiad-combinatorics-2/extremal-principle"
+      ]
     },
     {
       "slug": "combinatorics-problem-solving",
       "title": "Solving olympiad combinatorics problems",
-      "summary": "Strategies and worked problems.",
-      "requires": []
+      "summary": "Small cases and their traps, bounds with matching constructions, induction, colourings and averaging, worked on olympiad-style problems.",
+      "requires": [
+        "olympiad-combinatorics-2/graph-theory",
+        "olympiad-combinatorics-2/monovariants",
+        "sequences-and-proof/proof-by-induction"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1202,
+      "title": "Fibonacci's rabbits",
+      "detail": "In his Liber Abaci, Leonardo of Pisa posed a problem about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, …, now named after him.",
+      "people": ["Leonardo of Pisa (Fibonacci)"]
+    },
+    {
+      "year": 1708,
+      "title": "The problem of coincidences",
+      "detail": "Pierre Rémond de Montmort, in his book on games of chance, studied the probability that no card of a shuffled pack lands in its own position — the problem of derangements.",
+      "people": ["Pierre Rémond de Montmort"]
+    },
+    {
+      "year": 1736,
+      "title": "The bridges of Königsberg",
+      "detail": "Leonhard Euler proved that no walk crosses each of the seven bridges of Königsberg exactly once, and found the rule based on odd and even degrees — the beginning of graph theory.",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1751,
+      "title": "Triangulating polygons",
+      "detail": "In a letter to Christian Goldbach, Euler counted the ways of dividing a convex polygon into triangles by diagonals, finding the numbers now called the Catalan numbers.",
+      "people": ["Leonhard Euler", "Christian Goldbach"]
+    },
+    {
+      "year": 1907,
+      "title": "Mantel's theorem",
+      "detail": "Willem Mantel proved that a graph on n vertices with no triangle has at most n²/4 edges, one of the first results of extremal graph theory.",
+      "people": ["Willem Mantel"]
+    },
+    {
+      "year": 1930,
+      "title": "Ramsey theory",
+      "detail": "Frank Ramsey proved that in any large enough structure some regular pattern must appear; the statement that among six people there are three mutual friends or three mutual strangers is its smallest case.",
+      "people": ["Frank P. Ramsey"]
+    },
+    {
+      "year": 1959,
+      "title": "The first International Mathematical Olympiad",
+      "detail": "The first IMO was held in Romania with seven countries taking part. Combinatorics has since become one of its four main subject areas.",
+      "people": []
+    },
+    {
+      "year": 1976,
+      "title": "The four colour theorem",
+      "detail": "Kenneth Appel and Wolfgang Haken proved, with extensive computer checking, that every map in the plane can be coloured with four colours so that neighbouring regions differ.",
+      "people": ["Kenneth Appel", "Wolfgang Haken"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Problem-Solving Strategies",
+      "authors": "Arthur Engel",
+      "year": 1998,
+      "note": "The standard olympiad training book, organised by method, with long chapters on invariants, the extremal principle, the box principle, enumeration and games."
+    },
+    {
+      "title": "Principles and Techniques in Combinatorics",
+      "authors": "Chen Chuan-Chong, Koh Khee-Meng",
+      "year": 1992,
+      "note": "A thorough textbook on counting at olympiad level: bijections, inclusion–exclusion, generating functions and recurrences, with many worked problems."
+    },
+    {
+      "title": "102 Combinatorial Problems",
+      "authors": "Titu Andreescu, Zuming Feng",
+      "year": 2003,
+      "note": "Carefully chosen competition-style problems with full solutions, from introductory to hard."
+    },
+    {
+      "title": "generatingfunctionology",
+      "authors": "Herbert S. Wilf",
+      "year": 1990,
+      "note": "A lively introduction to generating functions for the student who wants to go further than this course."
+    },
+    {
+      "title": "Introduction to Graph Theory",
+      "authors": "Robin J. Wilson",
+      "year": 1972,
+      "note": "A short and readable first book on graphs, including Euler trails, trees and colourings."
+    },
+    {
+      "title": "Proofs from THE BOOK",
+      "authors": "Martin Aigner, Günter M. Ziegler",
+      "year": 1998,
+      "note": "Beautiful proofs from all of mathematics; its combinatorics chapters show double counting and extremal arguments at their best."
+    }
+  ],
   "next": []
 }
