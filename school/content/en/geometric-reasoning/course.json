@@ -5,59 +5,167 @@
   "area": "geometry",
   "level": 3,
   "order": 250,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "From angle facts to proofs: parallel lines, polygons, constructions, loci, congruence, transformations and Pythagoras' theorem.",
+  "summary": "Geometry with reasons: angles at parallel lines and in polygons, exact constructions with ruler and compasses, loci and regions, congruent triangles, the four transformations, and Pythagoras' theorem with a proof and the distance between two points.",
+  "overview": [
+    "This is the course where geometry turns from measuring into reasoning. Instead of reading an angle off a protractor, you will work it out from facts you already know and give a reason for every step: alternate angles are equal, the angles of a triangle add up to 180°, two triangles with the same three sides are congruent. Chains of such reasons are short proofs, and learning to write them is as important as getting the numbers right.",
+    "The course starts with angles at parallel lines and uses them to prove the angle sum of a triangle and of any polygon. Then come exact constructions with only a straight edge and compasses, and loci — sets of points that obey a rule — which those constructions draw. Congruent triangles explain why the constructions work and give the first real geometric proofs. Transformations (reflection, rotation, translation and enlargement) move shapes about while keeping some properties fixed, and the course ends with Pythagoras' theorem: a proof, finding missing sides, and the distance between two points on a grid.",
+    "Every lesson explains why its rules hold, with fully worked examples and interactive figures to drag and explore. Draw a sketch for every problem, mark what you know on it, and write the reason next to each step. A sharp pencil, a ruler and a pair of compasses will make the construction lessons much more enjoyable."
+  ],
   "prerequisites": [
     "angles-and-shapes"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Find missing angles at parallel lines using alternate, corresponding and co-interior angles, and give a reason for each step.",
+    "Prove and use the interior and exterior angle sums of polygons, and solve problems about regular polygons.",
+    "Construct perpendicular bisectors, angle bisectors, perpendiculars and triangles with a ruler and compasses, and explain why the constructions work.",
+    "Describe and draw loci and shade regions that satisfy several conditions.",
+    "Recognise the conditions SSS, SAS, ASA and RHS for congruent triangles and use them in simple proofs.",
+    "Carry out and fully describe reflections, rotations, translations and enlargements, including negative and fractional scale factors.",
+    "Prove Pythagoras' theorem and use it to find missing sides, to test for right angles and to find the distance between two points."
+  ],
   "chapters": [
     {
       "slug": "parallel-lines",
       "title": "Angles and parallel lines",
-      "summary": "Alternate, corresponding and co-interior angles, giving reasons.",
-      "requires": []
+      "summary": "Vertically opposite, alternate, corresponding and co-interior angles at parallel lines, with a reason for every step and a proof that the angles of a triangle add up to 180°.",
+      "requires": [
+        "angles-and-shapes/angle-facts",
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "angles-in-polygons",
       "title": "Angles in polygons",
-      "summary": "Interior and exterior angle sums, regular polygons.",
-      "requires": []
+      "summary": "The interior angle sum (n − 2) × 180° and the exterior angle sum 360° of any polygon, and the angles of regular polygons and tessellations.",
+      "requires": [
+        "geometric-reasoning/parallel-lines",
+        "angles-and-shapes/polygons"
+      ]
     },
     {
       "slug": "constructions",
       "title": "Constructions with ruler and compasses",
-      "summary": "Bisectors, perpendiculars, triangles.",
-      "requires": []
+      "summary": "Exact constructions of triangles, the perpendicular bisector of a line segment, the bisector of an angle and perpendiculars to a line, and why they work.",
+      "requires": [
+        "geometric-reasoning/angles-in-polygons",
+        "angles-and-shapes/circles"
+      ]
     },
     {
       "slug": "loci",
       "title": "Loci",
-      "summary": "Sets of points that obey a rule, regions.",
-      "requires": []
+      "summary": "Loci as sets of points that obey a rule — a fixed distance from a point or a line, equidistant from two points or two lines — and regions defined by several conditions.",
+      "requires": [
+        "geometric-reasoning/constructions"
+      ]
     },
     {
       "slug": "congruence",
       "title": "Congruent triangles",
-      "summary": "SSS, SAS, ASA, RHS and simple proofs.",
-      "requires": []
+      "summary": "Congruent shapes, the four conditions SSS, SAS, ASA and RHS for congruent triangles, and simple proofs that use them.",
+      "requires": [
+        "geometric-reasoning/parallel-lines",
+        "geometric-reasoning/constructions"
+      ]
     },
     {
       "slug": "transformations",
       "title": "Transformations",
-      "summary": "Reflection, rotation, translation and enlargement, describing them fully.",
-      "requires": []
+      "summary": "Reflection, rotation, translation and enlargement on coordinate grids, how to describe each one fully, and what each transformation keeps unchanged.",
+      "requires": [
+        "angles-and-shapes/translation-and-reflection",
+        "sequences-and-graphs/coordinates-and-lines",
+        "geometric-reasoning/congruence"
+      ]
     },
     {
       "slug": "pythagoras",
       "title": "Pythagoras' theorem",
-      "summary": "The theorem, a proof, finding sides, distance between points.",
-      "requires": []
+      "summary": "The theorem a² + b² = c² with a proof, finding missing sides, testing for right angles, Pythagorean triples and the distance between two points.",
+      "requires": [
+        "geometric-reasoning/congruence",
+        "integers-and-powers/powers-and-roots",
+        "measurement/area"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian right-angled triangles",
+      "detail": "The Babylonian clay tablet known as Plimpton 322, written in about 1800 BC, lists pairs of numbers that are sides of right-angled triangles with whole-number sides, such as 119 and 169 (the third side is 120), more than a thousand years before Pythagoras.",
+      "people": []
+    },
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid of Alexandria collected the geometry of his time into the Elements, deducing every result from a few definitions and postulates. Book I contains constructions with straight edge and compasses, the theorems about parallel lines and angles, the congruence of triangles and, as its 47th proposition, Pythagoras' theorem.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": 263,
+      "title": "Liu Hui and the gougu rule",
+      "detail": "In his commentary on The Nine Chapters on the Mathematical Art, Liu Hui explained the gougu rule — the Chinese name for Pythagoras' theorem — by cutting up squares and rearranging the pieces.",
+      "people": ["Liu Hui"]
+    },
+    {
+      "year": 1637,
+      "title": "Coordinates",
+      "detail": "René Descartes' La Géométrie joined algebra and geometry, so that points could be described by numbers and distances calculated with Pythagoras' theorem.",
+      "people": ["René Descartes"]
+    },
+    {
+      "year": 1796,
+      "title": "The regular 17-gon",
+      "detail": "At the age of 18, Carl Friedrich Gauss discovered that a regular polygon with 17 sides can be constructed with straight edge and compasses — the first new constructible regular polygon since the Greeks.",
+      "people": ["Carl Friedrich Gauss"]
+    },
+    {
+      "year": 1837,
+      "title": "Impossible constructions",
+      "detail": "Pierre Wantzel proved that some angles, such as 60°, cannot be trisected with straight edge and compasses alone, and that a cube cannot be doubled, settling problems that had been open since ancient Greece.",
+      "people": ["Pierre Wantzel"]
+    },
+    {
+      "year": 1872,
+      "title": "Geometry as the study of transformations",
+      "detail": "Felix Klein's Erlangen programme described each kind of geometry by its transformations and the properties they leave unchanged — lengths and angles for reflections, rotations and translations, only angles and ratios for enlargements.",
+      "people": ["Felix Klein"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Euclid's Elements (all thirteen books in one volume)",
+      "authors": "Euclid, translated by Thomas L. Heath, edited by Dana Densmore",
+      "year": 2002,
+      "note": "The Green Lion Press edition of Heath's translation; Book I covers parallel lines, congruence, constructions and Pythagoras' theorem."
+    },
+    {
+      "title": "Kiselev's Geometry, Book I: Planimetry",
+      "authors": "A. P. Kiselev, adapted by Alexander Givental",
+      "year": 2006,
+      "note": "A classic Russian school geometry course, careful and complete, with proofs of everything and many exercises."
+    },
+    {
+      "title": "Introduction to Geometry",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "An Art of Problem Solving textbook for keen students, with angle chasing, congruence, Pythagoras and many problems."
+    },
+    {
+      "title": "The Pythagorean Theorem: A 4,000-Year History",
+      "authors": "Eli Maor",
+      "year": 2007,
+      "note": "The story of the theorem from Babylon to Einstein, with many of its proofs."
+    },
+    {
+      "title": "Geometry Revisited",
+      "authors": "H. S. M. Coxeter, S. L. Greitzer",
+      "year": 1967,
+      "note": "A classic for strong students who want to go beyond school geometry, with problems and solutions."
+    }
+  ],
   "next": [
     "trigonometry",
     "similarity-circles-vectors"
