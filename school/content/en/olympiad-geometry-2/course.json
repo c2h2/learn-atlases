@@ -5,60 +5,191 @@
   "area": "olympiad",
   "level": 4,
   "order": 412,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Triangle centres, Ceva and Menelaus, cyclic quadrilaterals, the power of a point, transformations and computation: the geometry of national olympiads and a first step towards the IMO.",
+  "summary": "Learn the classical centres of a triangle and the Euler line, prove concurrency and collinearity with Ceva and Menelaus, recognise and use cyclic quadrilaterals and Ptolemy's theorem, work with the power of a point and radical axes, prove with homotheties, rotations and reflections, compute with trigonometry and coordinates, and put it all together on olympiad problems.",
+  "overview": [
+    "This course continues Olympiad Geometry I at the level of national olympiads such as the British Mathematical Olympiad, the AIME and the Chinese High School Mathematics League, and introduces the ideas used at the International Mathematical Olympiad. Where the first course worked with angles, areas, congruent and similar triangles, this one is about the structures that make olympiad geometry rich: special points of a triangle, lines that meet at one point, points that lie on one line or one circle, and maps of the plane that carry one part of a figure onto another.",
+    "The seven chapters build up a toolkit. We begin with the triangle centres — centroid, circumcentre, incentre, excentres and orthocentre — and the facts that link them: the Euler line, the nine-point circle and the incentre–excentre lemma. Ceva's and Menelaus' theorems turn concurrency and collinearity into products of ratios. The chapter on cyclic quadrilaterals gives the tests for four concyclic points, Ptolemy's theorem, the Simson line and Miquel's theorem; the power of a point leads to radical axes and to Euler's formula for the distance between the circumcentre and the incentre. Then come transformations — homothety, rotation, reflection — as tools of proof, and the computational side: the extended sine rule, area formulas, Stewart's theorem and well-chosen coordinates. The last chapter is about solving problems: drawing figures, special cases, standard configurations, phantom points, and when to compute.",
+    "Each chapter teaches one method at a time and shows it on worked problems that range from a warm-up to a competition-style question; every solution begins with the idea behind it. Draw a large and accurate figure for every problem, try it before reading the solution, and look back afterwards to see which configuration or which transformation made it work. Most exercises at the end of each chapter ask for a proof; hints and complete solutions are always there, but the real progress comes from the time spent on a problem before opening them."
+  ],
   "prerequisites": [
     "olympiad-geometry-1",
     "similarity-circles-vectors",
     "trigonometry"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Locate the centroid, circumcentre, incentre, excentres and orthocentre of a triangle and use their properties, including the Euler line, the nine-point circle and the incentre–excentre lemma.",
+    "Prove that lines are concurrent or points collinear with Ceva's and Menelaus' theorems, and compute the ratios in which cevians cut each other.",
+    "Recognise cyclic quadrilaterals from angle conditions and use them in angle chases, together with Ptolemy's theorem, the Simson line and Miquel's theorem.",
+    "Use the power of a point, radical axes and the radical centre to relate lengths, prove concurrency and derive Euler's formula OI² = R² − 2Rr.",
+    "Prove geometric facts with homotheties, rotations and reflections, including centres of similitude of circles and shortest paths.",
+    "Compute lengths, areas and distances in triangles with the extended sine rule, Heron's and Stewart's formulas, vectors and well-chosen coordinates.",
+    "Plan an attack on an olympiad geometry problem using accurate figures, special cases, standard configurations, phantom points or computation, and write a complete solution."
+  ],
   "chapters": [
     {
       "slug": "triangle-centres",
       "title": "Triangle centres",
-      "summary": "Circumcentre, incentre, centroid, orthocentre, the Euler line.",
-      "requires": []
+      "summary": "The centroid, circumcentre, incentre, excentres and orthocentre, the incentre–excentre lemma, the Euler line and the nine-point circle.",
+      "requires": [
+        "olympiad-geometry-1/circle-problems",
+        "olympiad-geometry-1/similar-triangles",
+        "similarity-circles-vectors/vector-geometry"
+      ]
     },
     {
       "slug": "ceva-and-menelaus",
       "title": "Ceva and Menelaus",
-      "summary": "Concurrency and collinearity.",
-      "requires": []
+      "summary": "The ratio lemma, Ceva's theorem and its trigonometric form for concurrency, Menelaus' theorem for collinearity, and mass points for computing ratios.",
+      "requires": [
+        "olympiad-geometry-2/triangle-centres",
+        "olympiad-geometry-1/area-methods"
+      ]
     },
     {
       "slug": "cyclic-quadrilaterals",
       "title": "Cyclic quadrilaterals",
-      "summary": "Conditions, Ptolemy's theorem.",
-      "requires": []
+      "summary": "Tests for four concyclic points, angle chasing with circles, Ptolemy's theorem, the Simson line and Miquel's theorem.",
+      "requires": [
+        "olympiad-geometry-1/circle-problems",
+        "similarity-circles-vectors/circle-theorems"
+      ]
     },
     {
       "slug": "power-of-a-point",
       "title": "Power of a point",
-      "summary": "Radical axes and the radical centre.",
-      "requires": []
+      "summary": "The power of a point and its converse, radical axes and the radical centre, and Euler's formula OI² = R² − 2Rr.",
+      "requires": [
+        "olympiad-geometry-2/cyclic-quadrilaterals",
+        "olympiad-geometry-2/triangle-centres"
+      ]
     },
     {
       "slug": "transformations-in-proofs",
       "title": "Transformations",
-      "summary": "Homothety, rotation and reflection in proofs.",
-      "requires": []
+      "summary": "Homothety and centres of similitude, rotation, and reflection used in proofs, from the Euler line to shortest paths.",
+      "requires": [
+        "olympiad-geometry-1/congruence-tricks",
+        "geometric-reasoning/transformations",
+        "olympiad-geometry-2/triangle-centres"
+      ]
     },
     {
       "slug": "trig-and-coordinates",
       "title": "Trigonometry and coordinates",
-      "summary": "Computing in geometry.",
-      "requires": []
+      "summary": "The extended sine rule, area formulas, Stewart's theorem, distances between centres, and choosing coordinates well.",
+      "requires": [
+        "trigonometry/sine-and-cosine-rules",
+        "olympiad-geometry-2/triangle-centres",
+        "olympiad-geometry-2/ceva-and-menelaus"
+      ]
     },
     {
       "slug": "geometry-problem-solving",
       "title": "Solving olympiad geometry problems",
-      "summary": "Strategies and worked problems.",
-      "requires": []
+      "summary": "Figures and special cases, standard configurations, phantom points, computing when ideas run out, and writing up a solution.",
+      "requires": [
+        "olympiad-geometry-2/power-of-a-point",
+        "olympiad-geometry-2/transformations-in-proofs",
+        "olympiad-geometry-2/trig-and-coordinates"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid's Elements constructs the inscribed and circumscribed circles of a triangle (Book IV) and proves the theorems on crossing chords and on a tangent and a secant (Book III), which we now call the power of a point.",
+      "people": [
+        "Euclid"
+      ]
+    },
+    {
+      "year": 100,
+      "title": "Menelaus' theorem",
+      "detail": "Menelaus of Alexandria stated his theorem on a line cutting the sides of a triangle in his Sphaerica, a book on triangles drawn on a sphere, written around 100 AD.",
+      "people": [
+        "Menelaus of Alexandria"
+      ]
+    },
+    {
+      "year": 150,
+      "title": "Ptolemy's theorem",
+      "detail": "Claudius Ptolemy proved the theorem on the diagonals of a cyclic quadrilateral in the Almagest and used it to compute a table of chords for astronomy.",
+      "people": [
+        "Claudius Ptolemy"
+      ]
+    },
+    {
+      "year": 1678,
+      "title": "Ceva's theorem",
+      "detail": "Giovanni Ceva published the theorem on concurrent cevians that bears his name; it had been found earlier by the eleventh-century mathematician al-Mu'taman ibn Hud.",
+      "people": [
+        "Giovanni Ceva"
+      ]
+    },
+    {
+      "year": 1746,
+      "title": "Stewart's theorem",
+      "detail": "The Scottish mathematician Matthew Stewart published the theorem relating the length of a cevian to the sides of a triangle.",
+      "people": [
+        "Matthew Stewart"
+      ]
+    },
+    {
+      "year": 1822,
+      "title": "Feuerbach's theorem",
+      "detail": "Karl Wilhelm Feuerbach proved that the nine-point circle of a triangle touches its incircle and its three excircles.",
+      "people": [
+        "Karl Wilhelm Feuerbach"
+      ]
+    },
+    {
+      "year": 1872,
+      "title": "Klein's Erlangen programme",
+      "detail": "Felix Klein proposed describing each geometry by the transformations that preserve its properties, putting rotations, reflections and homotheties at the centre of geometry.",
+      "people": [
+        "Felix Klein"
+      ]
+    },
+    {
+      "year": 1959,
+      "title": "The first IMO",
+      "detail": "The first International Mathematical Olympiad was held in Romania; geometry problems have appeared at every olympiad since.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Geometry Revisited",
+      "authors": "H. S. M. Coxeter, S. L. Greitzer",
+      "year": 1967,
+      "note": "The classic introduction to triangle and circle geometry beyond school: triangle centres, Ceva and Menelaus, cyclic quadrilaterals, the power of a point and transformations."
+    },
+    {
+      "title": "Euclidean Geometry in Mathematical Olympiads",
+      "authors": "Evan Chen",
+      "year": 2016,
+      "note": "The standard modern olympiad geometry textbook; it covers everything in this course and continues with directed angles, inversion, projective geometry and complex and barycentric coordinates."
+    },
+    {
+      "title": "College Geometry",
+      "authors": "Nathan Altshiller-Court",
+      "year": 1952,
+      "note": "A thorough classical treatment of the geometry of the triangle and the circle (second edition), with many exercises."
+    },
+    {
+      "title": "Challenging Problems in Geometry",
+      "authors": "Alfred S. Posamentier, Charles T. Salkind",
+      "year": 1996,
+      "note": "A collection of problems with full solutions, from angle chasing to the classical theorems of this course."
+    },
+    {
+      "title": "Lemmas in Olympiad Geometry",
+      "authors": "Titu Andreescu, Sam Korsky, Cosmin Pohoata",
+      "year": 2016,
+      "note": "A collection of the standard configurations and lemmas used in olympiad geometry, with problems from many competitions."
+    }
+  ],
   "next": []
 }
