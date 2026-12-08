@@ -203,9 +203,9 @@ caption: The cubic $y = ax^3 + bx^2 + cx + d$ starts as $2x^3 + 3x^2 - 11x - 6$,
 Cubic equations arise naturally from volumes, because a volume is a product of three lengths. Exam problems are usually built so that one root can be found by trying small numbers; the factor theorem then decides whether there are any others.
 
 ::: example A box with a given volume {#ex-box}
-A cuboid has a square base of side $x$ cm and a height $3$ cm more than the side of the base. Its volume is $20	ext{ cm}^3$. Show that $x^3 + 3x^2 - 20 = 0$, and prove that $x = 2$ is the only possible length.
+A cuboid has a square base of side $x$ cm and a height $3$ cm more than the side of the base. Its volume is $20\text{ cm}^3$. Show that $x^3 + 3x^2 - 20 = 0$, and prove that $x = 2$ is the only possible length.
 ::: solution
-The volume is $x 	imes x 	imes (x + 3) = x^3 + 3x^2$, so $x^3 + 3x^2 = 20$, that is $x^3 + 3x^2 - 20 = 0$.
+The volume is $x \times x \times (x + 3) = x^3 + 3x^2$, so $x^3 + 3x^2 = 20$, that is $x^3 + 3x^2 - 20 = 0$.
 
 Let $f(x) = x^3 + 3x^2 - 20$. Trying $x = 2$: $f(2) = 8 + 12 - 20 = 0$, so $x - 2$ is a factor. Comparing coefficients in $x^3 + 3x^2 + 0x - 20 = (x - 2)(x^2 + Bx + C)$: the constants give $C = 10$, and the $x^2$ terms give $B - 2 = 3$, so $B = 5$. Hence
 
@@ -213,7 +213,7 @@ $$
 f(x) = (x - 2)(x^2 + 5x + 10).
 $$
 
-The quadratic has discriminant $25 - 40 = -15 < 0$, so it has no real roots. The only real solution is $x = 2$: the box is $2$ cm by $2$ cm by $5$ cm. Check: $2 	imes 2 	imes 5 = 20$. ✓
+The quadratic has discriminant $25 - 40 = -15 < 0$, so it has no real roots. The only real solution is $x = 2$: the box is $2$ cm by $2$ cm by $5$ cm. Check: $2 \times 2 \times 5 = 20$. ✓
 :::
 :::
 
