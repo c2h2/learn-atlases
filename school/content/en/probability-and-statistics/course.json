@@ -5,60 +5,165 @@
   "area": "data",
   "level": 3,
   "order": 270,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Summarising data with averages, spread, tables and scatter graphs, and measuring chance with probabilities from 0 to 1.",
+  "summary": "The first steps in statistics and probability: averages and spread, grouped data, scatter graphs and correlation, the probability scale, listing outcomes, experimental probability and Venn diagrams.",
+  "overview": [
+    "Statistics is the mathematics of making sense of data, and probability is the mathematics of chance. Every day you meet both: an average temperature in a weather report, a survey result in the news, a chance of rain, a game with dice. This course gives you the tools to describe a set of data honestly and to measure how likely an event is, with a reason behind every rule.",
+    "The first three chapters are about data. You will summarise a list of values with an average (mean, median or mode) and a measure of spread (the range), handle large data sets in grouped frequency tables and estimate their mean, and use scatter graphs to see whether two quantities are linked. The last four chapters are about probability: the probability scale from 0 to 1 and equally likely outcomes, listing all the outcomes of two events in a table and counting them with the product rule, estimating probabilities from experiments, and using sets and Venn diagrams to find the probability of one event or another.",
+    "Read each chapter with a pencil and paper, and try the quick checks before you read their answers. The figures let you change data and watch the averages move, drag points on a scatter graph, and run thousands of coin tosses in a second. The exercises go from routine practice to harder reasoning questions, and every one has a full solution."
+  ],
   "prerequisites": [
     "charts-and-averages",
     "ratio-and-proportion"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Calculate the mean, median, mode and range of a data set, and choose the most suitable average for a purpose.",
+    "Work with frequency tables and grouped frequency tables, estimate the mean of grouped data, and draw frequency polygons.",
+    "Draw and interpret scatter graphs, describe correlation, use a line of best fit to make estimates, and explain why correlation does not prove cause.",
+    "Use the probability scale from 0 to 1, calculate probabilities of equally likely outcomes, and use the fact that P(not A) = 1 − P(A).",
+    "List the outcomes of combined events systematically in lists and two-way tables, and count them with the product rule.",
+    "Estimate probabilities by relative frequency, explain why more trials give better estimates, and calculate expected frequencies.",
+    "Describe sets with set notation and Venn diagrams, find unions, intersections and complements, and calculate probabilities from Venn diagrams."
+  ],
   "chapters": [
     {
       "slug": "averages-and-spread",
       "title": "Averages and spread",
-      "summary": "Mean, median, mode and range, choosing an average.",
-      "requires": []
+      "summary": "The mean, median, mode and range of a data set, what each one tells you, and how to choose the right average.",
+      "requires": [
+        "charts-and-averages/the-mean"
+      ]
     },
     {
       "slug": "grouped-data",
       "title": "Grouped data",
-      "summary": "Frequency tables, estimating the mean, frequency polygons.",
-      "requires": []
+      "summary": "Frequency tables and grouped frequency tables, the modal class, estimating the mean from midpoints, and frequency polygons.",
+      "requires": [
+        "probability-and-statistics/averages-and-spread",
+        "charts-and-averages/bar-charts-and-tables"
+      ]
     },
     {
       "slug": "scatter-graphs",
       "title": "Scatter graphs",
-      "summary": "Correlation, lines of best fit, correlation and cause.",
-      "requires": []
+      "summary": "Plotting pairs of data, positive and negative correlation, lines of best fit, estimating from them, and why correlation is not cause.",
+      "requires": [
+        "probability-and-statistics/averages-and-spread",
+        "sequences-and-graphs/gradient-and-intercept"
+      ]
     },
     {
       "slug": "probability-scale",
       "title": "The probability scale",
-      "summary": "Probability from 0 to 1, equally likely outcomes.",
-      "requires": []
+      "summary": "Probability as a number from 0 to 1, equally likely outcomes, and the probability that an event does not happen.",
+      "requires": [
+        "decimals-and-percentages/fractions-decimals-percentages",
+        "fractions/equivalent-fractions"
+      ]
     },
     {
       "slug": "listing-outcomes",
       "title": "Listing outcomes",
-      "summary": "Sample spaces, two-way tables, the product rule for counting.",
-      "requires": []
+      "summary": "Listing outcomes systematically, sample spaces and two-way tables for two events, and the product rule for counting.",
+      "requires": [
+        "probability-and-statistics/probability-scale"
+      ]
     },
     {
       "slug": "experimental-probability",
       "title": "Experimental probability",
-      "summary": "Relative frequency, expected outcomes.",
-      "requires": []
+      "summary": "Relative frequency as an estimate of probability, why more trials give better estimates, fair and biased objects, and expected outcomes.",
+      "requires": [
+        "probability-and-statistics/probability-scale",
+        "ratio-and-proportion/direct-proportion"
+      ]
     },
     {
       "slug": "venn-diagrams-and-sets",
       "title": "Venn diagrams",
-      "summary": "Sets, union and intersection, probability from Venn diagrams.",
-      "requires": []
+      "summary": "Sets and set notation, union, intersection and complement, Venn diagrams with two and three sets, and probabilities from Venn diagrams.",
+      "requires": [
+        "probability-and-statistics/probability-scale",
+        "probability-and-statistics/listing-outcomes"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1654,
+      "title": "Pascal and Fermat on chance",
+      "detail": "In letters to each other, Blaise Pascal and Pierre de Fermat solve the problem of how to divide the stakes fairly in a game of chance that is stopped early, by counting the equally likely ways the game could have ended.",
+      "people": ["Blaise Pascal", "Pierre de Fermat"]
+    },
+    {
+      "year": 1662,
+      "title": "Counting the dead of London",
+      "detail": "John Graunt's Natural and Political Observations upon the Bills of Mortality draws conclusions from weekly records of deaths in London, one of the first studies of statistics about a population.",
+      "people": ["John Graunt"]
+    },
+    {
+      "year": 1713,
+      "title": "The law of large numbers",
+      "detail": "Jacob Bernoulli's Ars Conjectandi, published after his death, proves that over many trials the relative frequency of an event gets close to its probability.",
+      "people": ["Jacob Bernoulli"]
+    },
+    {
+      "year": 1786,
+      "title": "Graphs of data",
+      "detail": "William Playfair's Commercial and Political Atlas shows trade figures in line graphs and a bar chart; in 1801 he also published the first pie charts.",
+      "people": ["William Playfair"]
+    },
+    {
+      "year": 1858,
+      "title": "A diagram that changed hospitals",
+      "detail": "Florence Nightingale uses polar area diagrams to show that far more soldiers in the Crimean War died of preventable disease than of wounds.",
+      "people": ["Florence Nightingale"]
+    },
+    {
+      "year": 1880,
+      "title": "Venn diagrams",
+      "detail": "John Venn publishes the overlapping-circle diagrams for logic and sets that now carry his name.",
+      "people": ["John Venn"]
+    },
+    {
+      "year": 1888,
+      "title": "Correlation",
+      "detail": "Francis Galton, who had studied how the heights of children relate to the heights of their parents, introduces correlation as a measure of how closely two quantities vary together.",
+      "people": ["Francis Galton"]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Art of Statistics: Learning from Data",
+      "authors": "David Spiegelhalter",
+      "year": 2019,
+      "note": "A clear, friendly introduction to statistical thinking, from averages and graphs to correlation and chance, built on real questions."
+    },
+    {
+      "title": "How to Lie with Statistics",
+      "authors": "Darrell Huff",
+      "year": 1954,
+      "note": "A short classic on misleading averages, graphs and samples, still the best warning about how data can deceive."
+    },
+    {
+      "title": "Introduction to Counting & Probability",
+      "authors": "David Patrick",
+      "year": 2005,
+      "note": "Art of Problem Solving textbook on systematic counting and probability, with many challenging problems."
+    },
+    {
+      "title": "The Drunkard's Walk: How Randomness Rules Our Lives",
+      "authors": "Leonard Mlodinow",
+      "year": 2008,
+      "note": "Popular book on chance and probability, its history and the ways our intuition gets it wrong."
+    },
+    {
+      "title": "Naked Statistics: Stripping the Dread from the Data",
+      "authors": "Charles Wheelan",
+      "year": 2013,
+      "note": "An informal tour of the ideas of statistics, including averages, correlation and probability."
+    }
+  ],
   "next": [
     "statistical-inference"
   ]
