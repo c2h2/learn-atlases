@@ -148,9 +148,9 @@
 
 ::: widget venn
 sets: 2
-labels: Has legs; Can fly
-expr: Has legs & Can fly
-caption: 两个重叠的圈。涂上颜色的是中间那块，猫头鹰和蜜蜂就放在这里。在框里输入 Has legs（有腿）：这下整个“有腿”圈都涂上了颜色。再输入 Can fly（会飞）试试。鸭子应该放在哪里？蚯蚓呢？
+labels: 有腿; 会飞
+expr: 有腿 & 会飞
+caption: 两个重叠的圈。涂上颜色的是中间那块，猫头鹰和蜜蜂就放在这里。在框里输入“有腿”：这下整个“有腿”圈都涂上了颜色。再输入“会飞”试试。鸭子应该放在哪里？蚯蚓呢？
 :::
 
 ::: intuition 写给大人

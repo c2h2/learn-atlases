@@ -141,10 +141,10 @@
 它叫“树”，是因为它像树一样分出枝杈，不过是倒过来的，树干在最上面！
 
 ::: widget flowchart
-nodes: s,start,Start; a,io,Input yellow; q1,decision,Is it yellow? | yellow == "yes"; b,io,Input long; q2,decision,Is it long? | long == "yes"; c,io,Input big; q3,decision,Is it bigger than an egg? | big == "yes"; f1,stop,Banana; f2,stop,Lemon; f3,stop,Apple; f4,stop,Grape
-edges: s>a>q1; q1>b,Yes; q1>c,No; b>q2; q2>f1,Yes; q2>f2,No; c>q3; q3>f3,Yes; q3>f4,No
+nodes: s,start,开始; a,io,听回答：黄色吗？ | Input yellow; q1,decision,它是黄色的吗？ | yellow == "yes"; b,io,听回答：长吗？ | Input long; q2,decision,它是长的吗？ | long == "yes"; c,io,听回答：大吗？ | Input big; q3,decision,它比鸡蛋大吗？ | big == "yes"; f1,stop,香蕉; f2,stop,柠檬; f3,stop,苹果; f4,stop,葡萄
+edges: s>a>q1; q1>b,是; q1>c,不是; b>q2; q2>f1,是; q2>f2,不是; c>q3; q3>f3,是; q3>f4,不是
 inputs: no; yes
-caption: 四种水果的问题树（Is it yellow? 是“它是黄色的吗？”，Is it long? 是“它是长的吗？”，Is it bigger than an egg? 是“它比鸡蛋大吗？”）。每个 Input（输入）框是计算机听你回答的地方，回答 yes（是）或者 no（不是）。一步一步走一遍：秘密水果不是黄色的（no），比鸡蛋大（yes）。我们走到了哪种水果？然后把手指放在 Start（开始）上，按柠檬的回答顺着箭头走。每种水果都有自己的一条路，每条路都问两个问题。
+caption: 四种水果的问题树。每个“听回答”框是计算机听你回答的地方，回答 yes（是）或者 no（不是）。一步一步走一遍：秘密水果不是黄色的（no），比鸡蛋大（yes）。我们走到了哪种水果？然后把手指放在“开始”上，按柠檬的回答顺着箭头走。每种水果都有自己的一条路，每条路都问两个问题。
 :::
 
 ::: example 做一棵问题树 {#ex-make}
