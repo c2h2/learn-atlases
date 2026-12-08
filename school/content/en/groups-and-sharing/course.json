@@ -5,59 +5,168 @@
   "area": "number",
   "level": 1,
   "order": 30,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Equal groups, arrays and the first times tables; sharing and grouping, the first steps in dividing.",
+  "summary": "The first ideas of multiplying and dividing: equal groups and the × sign, arrays, the 2, 5 and 10 times tables, doubling and halving, sharing equally and grouping with the ÷ sign, and choosing × or ÷ in a story.",
+  "overview": [
+    "This course is written for a child aged about five to seven reading together with an adult. It grows multiplication and division out of things the child already does: counting in 2s, 5s and 10s, and adding. Three plates with 2 apples on each is 2 + 2 + 2, and now we can also write it as 3 × 2. Six apples shared fairly between 2 children gives each child 3, and now we can write 6 ÷ 2 = 3.",
+    "Multiplying and dividing are at the heart of almost all later arithmetic: times tables, fractions, measuring, money and much more. At this stage the aim is not speed but meaning. A child who can see 3 × 2 as three equal groups, turn an array round to see that 3 × 2 = 2 × 3, and check a sharing with a multiplication has a firm footing for the full times tables and written methods that come next.",
+    "The chapters go in order: equal groups and the × sign, arrays, the 2, 5 and 10 times tables, doubling and halving, then sharing and grouping with the ÷ sign, and finally word problems that ask the child to choose. Read each chapter in small pieces, with real objects on the table: buttons, pasta shapes, toy cars, coins. Let the child move the pictures in the figures, say the numbers out loud and check the answers on the page. Notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
   "prerequisites": [
     "adding-subtracting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Recognise equal groups, write repeated adding such as 5 + 5 + 5 as a multiplication 3 × 5, and work it out.",
+    "Make and describe arrays in rows and columns, and explain with a turned array why 3 × 4 = 4 × 3.",
+    "Recall the 2, 5 and 10 times tables and describe the pattern in each.",
+    "Double numbers up to 50 and halve even numbers up to 100, using tens and ones.",
+    "Share a number of objects equally and write the result with the ÷ sign.",
+    "Find how many groups of a given size can be made, and use a multiplication fact to work out or check a division.",
+    "Read a short story problem, decide whether it needs × or ÷, solve it and check the answer."
+  ],
   "chapters": [
     {
       "slug": "equal-groups",
       "title": "Equal groups",
-      "summary": "Groups of the same size, repeated adding, the × sign.",
-      "requires": []
+      "summary": "Groups of the same size, multiplying as repeated adding, and the × sign.",
+      "requires": [
+        "counting/counting-in-steps",
+        "adding-subtracting/what-adding-means"
+      ]
     },
     {
       "slug": "arrays",
       "title": "Arrays",
-      "summary": "Rows and columns, turning an array round (order does not matter in multiplying).",
-      "requires": []
+      "summary": "Objects in rows and columns, and turning an array round to see that order does not matter in multiplying.",
+      "requires": [
+        "groups-and-sharing/equal-groups"
+      ]
     },
     {
       "slug": "times-tables-2-5-10",
       "title": "The 2, 5 and 10 times tables",
-      "summary": "Patterns in each table, learning the facts.",
-      "requires": []
+      "summary": "The patterns in the 2, 5 and 10 times tables, and ways to learn the facts.",
+      "requires": [
+        "groups-and-sharing/arrays",
+        "counting/counting-in-steps",
+        "counting/odd-and-even"
+      ]
     },
     {
       "slug": "doubling-and-halving",
       "title": "Doubling and halving",
-      "summary": "Doubles of numbers to 50, halves of even numbers.",
-      "requires": []
+      "summary": "Doubles of numbers up to 50 and halves of even numbers, using tens and ones.",
+      "requires": [
+        "groups-and-sharing/times-tables-2-5-10",
+        "counting/tens-and-ones"
+      ]
     },
     {
       "slug": "sharing-equally",
       "title": "Sharing equally",
-      "summary": "Sharing between people, the ÷ sign.",
-      "requires": []
+      "summary": "Sharing objects fairly between people, and writing it with the ÷ sign.",
+      "requires": [
+        "groups-and-sharing/equal-groups",
+        "groups-and-sharing/doubling-and-halving"
+      ]
     },
     {
       "slug": "grouping",
       "title": "Grouping",
-      "summary": "How many groups of a given size, division as the opposite of multiplication.",
-      "requires": []
+      "summary": "Finding how many groups of a given size can be made, and dividing as the opposite of multiplying.",
+      "requires": [
+        "groups-and-sharing/sharing-equally",
+        "groups-and-sharing/times-tables-2-5-10"
+      ]
     },
     {
       "slug": "multiplying-word-problems",
       "title": "Word problems",
-      "summary": "Choosing × or ÷, solving and checking.",
-      "requires": []
+      "summary": "Reading a story, choosing × or ÷, solving and checking the answer.",
+      "requires": [
+        "groups-and-sharing/grouping",
+        "adding-subtracting/word-problems"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian multiplication tables",
+      "detail": "Scribes in ancient Mesopotamia (in what is now Iraq) wrote multiplication tables on clay tablets. Many of these tablets, about 4000 years old, have been found and can still be read.",
+      "people": []
+    },
+    {
+      "year": -1550,
+      "title": "The Rhind papyrus",
+      "detail": "An Egyptian scroll copied by a scribe called Ahmes shows how Egyptians multiplied and divided by doubling numbers again and again and adding the right doubles. It also has problems about sharing loaves of bread fairly between people.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": -305,
+      "title": "A Chinese times table on bamboo",
+      "detail": "Among the Tsinghua bamboo strips, a collection of ancient Chinese writings on bamboo from about 305 BC, is a multiplication table laid out as a grid of rows and columns. It is the oldest known times table that works with tens and ones.",
+      "people": []
+    },
+    {
+      "year": 1202,
+      "title": "Liber Abaci",
+      "detail": "Leonardo of Pisa, known as Fibonacci, published Liber Abaci, which taught European readers to multiply and divide with the ten digits 0 to 9 that came from India through the Arab world.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1631,
+      "title": "The sign ×",
+      "detail": "The English mathematician William Oughtred used the cross × for multiplying in his book Clavis Mathematicae.",
+      "people": [
+        "William Oughtred"
+      ]
+    },
+    {
+      "year": 1659,
+      "title": "The sign ÷",
+      "detail": "The Swiss mathematician Johann Rahn used the sign ÷ for dividing in his algebra book Teutsche Algebra.",
+      "people": [
+        "Johann Rahn"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Doorbell Rang",
+      "authors": "Pat Hutchins",
+      "year": 1986,
+      "note": "A plate of freshly baked treats is shared between more and more children as the doorbell keeps ringing; a gentle story about sharing equally."
+    },
+    {
+      "title": "One Hundred Hungry Ants",
+      "authors": "Elinor J. Pinczes",
+      "year": 1993,
+      "note": "One hundred ants march to a picnic in 1 line, then 2 lines of 50, 4 lines of 25 and so on: arrays and equal groups in a funny rhyme."
+    },
+    {
+      "title": "A Remainder of One",
+      "authors": "Elinor J. Pinczes",
+      "year": 1995,
+      "note": "A beetle keeps being left out when the army of bugs marches in equal lines; good for grouping and what is left over."
+    },
+    {
+      "title": "Two of Everything",
+      "authors": "Lily Toy Hong",
+      "year": 1993,
+      "note": "A Chinese folk tale about a magic pot that doubles whatever falls into it; a lovely way into doubling."
+    },
+    {
+      "title": "Amanda Bean's Amazing Dream",
+      "authors": "Cindy Neuschwander",
+      "year": 1998,
+      "note": "Amanda loves counting things one by one until she finds out how much faster multiplying rows and groups can be."
+    }
+  ],
   "next": [
     "written-methods",
     "halves-and-quarters"
