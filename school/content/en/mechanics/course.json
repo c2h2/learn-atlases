@@ -5,65 +5,189 @@
   "area": "calculus",
   "level": 4,
   "order": 400,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Why things move the way they do: mathematical models of motion, forces and turning effects.",
+  "summary": "Modelling objects as particles and rods, describing motion with displacement, velocity and acceleration, the suvat equations, Newton's laws, friction, moments, projectiles and motion with variable acceleration using calculus.",
+  "overview": [
+    "Mechanics is the part of mathematics that describes how things move and why. A ball thrown across a field, a lift accelerating between floors, a box sliding down a ramp and a plank resting on two supports can all be described by a few quantities — displacement, velocity, acceleration, force and moment — linked by a few laws. Turning a real situation into equations, solving them and asking whether the answer makes sense is called mathematical modelling, and mechanics is where most students first meet it properly.",
+    "The course begins with the language of modelling: SI units and the simplifying assumptions (particles, light inextensible strings, smooth surfaces) that make problems solvable. It then describes motion in a straight line with graphs, derives the five constant-acceleration (suvat) equations and applies them to free fall. Newton's three laws bring forces into the picture: weight, tension, normal reaction, connected particles and pulleys, then friction and inclined planes. Moments deal with objects that could turn rather than slide. The last two chapters put everything together in two dimensions — projectiles, where horizontal and vertical motion are treated separately — and use differentiation and integration when the acceleration is not constant.",
+    "Throughout the course the acceleration due to gravity is taken as g = 9.8 m s⁻², and answers that use it are given to 2 or 3 significant figures. Every lesson proves its main results, shows fully worked exam-style examples and ends with exercises from routine practice to harder modelling questions. Draw a clear diagram with every force marked before writing any equation: in mechanics most mistakes are made before the algebra starts."
+  ],
   "prerequisites": [
     "similarity-circles-vectors",
     "differentiation"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use SI units consistently and state and criticise the modelling assumptions in a mechanics problem.",
+    "Describe motion in a straight line with displacement, velocity and acceleration, and read and draw displacement–time and velocity–time graphs.",
+    "Derive the constant-acceleration equations and use them to solve problems, including vertical motion under gravity.",
+    "Apply Newton's three laws to particles and to connected particles joined by strings and pulleys.",
+    "Model friction with F ≤ μR and solve problems on rough horizontal and inclined planes, resolving forces in two directions.",
+    "Take moments to solve problems on the equilibrium of rigid beams and rods, including problems on the point of tilting.",
+    "Model projectiles by treating horizontal and vertical motion separately, and find time of flight, range, maximum height and the equation of the path.",
+    "Use differentiation and integration to solve kinematics problems with variable acceleration, in one dimension and with vectors."
+  ],
   "chapters": [
     {
       "slug": "units-and-modelling",
       "title": "Modelling in mechanics",
-      "summary": "SI units, particles, light strings, smooth surfaces.",
-      "requires": []
+      "summary": "SI units and derived units, the modelling cycle, and the standard simplifying assumptions: particles, rods, light inextensible strings and smooth surfaces.",
+      "requires": [
+        "ratio-and-proportion/rates-and-compound-measures",
+        "integers-and-powers/standard-form",
+        "similarity-circles-vectors/vectors"
+      ]
     },
     {
       "slug": "kinematics",
       "title": "Motion in a straight line",
-      "summary": "Displacement, velocity, acceleration, graphs.",
-      "requires": []
+      "summary": "Displacement, velocity and acceleration, average and instantaneous rates, and how to read displacement–time and velocity–time graphs.",
+      "requires": [
+        "mechanics/units-and-modelling",
+        "sequences-and-graphs/real-life-graphs"
+      ]
     },
     {
       "slug": "suvat",
       "title": "Constant acceleration",
-      "summary": "The suvat equations, free fall.",
-      "requires": []
+      "summary": "The five suvat equations derived from a velocity–time graph, and their use for motion in a line and for free fall under gravity.",
+      "requires": [
+        "mechanics/kinematics",
+        "quadratics/solving-quadratics"
+      ]
     },
     {
       "slug": "forces-and-newtons-laws",
       "title": "Forces and Newton's laws",
-      "summary": "Weight, tension, normal reaction, F = ma, connected particles.",
-      "requires": []
+      "summary": "Weight, tension, thrust and normal reaction; Newton's three laws and F = ma; lifts, connected particles and pulleys.",
+      "requires": [
+        "mechanics/suvat",
+        "quadratics/simultaneous-equations"
+      ]
     },
     {
       "slug": "friction",
       "title": "Friction",
-      "summary": "The friction model, inclined planes.",
-      "requires": []
+      "summary": "The model F ≤ μR for friction, limiting equilibrium, resolving forces in two directions and motion on rough inclined planes.",
+      "requires": [
+        "mechanics/forces-and-newtons-laws",
+        "trigonometry/right-angled-triangles"
+      ]
     },
     {
       "slug": "moments",
       "title": "Moments",
-      "summary": "Turning effects, equilibrium of beams.",
-      "requires": []
+      "summary": "The moment of a force as its turning effect, the conditions for equilibrium of a rigid body, and problems on beams, see-saws and the point of tilting.",
+      "requires": [
+        "mechanics/forces-and-newtons-laws"
+      ]
     },
     {
       "slug": "projectiles",
       "title": "Projectiles",
-      "summary": "Horizontal and vertical motion, range and maximum height.",
-      "requires": []
+      "summary": "Independent horizontal and vertical motion under gravity, time of flight, range, maximum height and the parabolic path of a projectile.",
+      "requires": [
+        "mechanics/suvat",
+        "trigonometry/trig-identities",
+        "trigonometry/addition-formulae"
+      ]
     },
     {
       "slug": "variable-acceleration",
       "title": "Variable acceleration",
-      "summary": "Calculus in kinematics, vectors in motion.",
-      "requires": []
+      "summary": "Velocity and acceleration as derivatives of displacement, recovering displacement by integration, and motion described with vectors in two dimensions.",
+      "requires": [
+        "mechanics/suvat",
+        "differentiation/stationary-points",
+        "integration/definite-integrals"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -250,
+      "title": "Archimedes and the lever",
+      "detail": "In his work On the Equilibrium of Planes, Archimedes proved the law of the lever — weights balance at distances inversely proportional to their sizes — and located centres of gravity of plane figures. The date is approximate.",
+      "people": [
+        "Archimedes"
+      ]
+    },
+    {
+      "year": 1586,
+      "title": "Stevin's inclined plane",
+      "detail": "Simon Stevin's book on statics explained the equilibrium of weights on inclined planes with his famous picture of a loop of balls draped over a triangle, an early form of resolving forces.",
+      "people": [
+        "Simon Stevin"
+      ]
+    },
+    {
+      "year": 1638,
+      "title": "Galileo's Two New Sciences",
+      "detail": "Galileo Galilei published his analysis of uniformly accelerated motion, showing that a falling body covers distances proportional to the square of the time and that a projectile follows a parabola.",
+      "people": [
+        "Galileo Galilei"
+      ]
+    },
+    {
+      "year": 1687,
+      "title": "Newton's Principia",
+      "detail": "Isaac Newton's Philosophiæ Naturalis Principia Mathematica stated the three laws of motion and the law of universal gravitation, the foundation of classical mechanics.",
+      "people": [
+        "Isaac Newton"
+      ]
+    },
+    {
+      "year": 1699,
+      "title": "Amontons' laws of friction",
+      "detail": "Guillaume Amontons reported to the French Academy of Sciences that friction is proportional to the force pressing the surfaces together and does not depend on the area of contact — ideas Leonardo da Vinci had recorded in his notebooks two centuries earlier.",
+      "people": [
+        "Guillaume Amontons",
+        "Leonardo da Vinci"
+      ]
+    },
+    {
+      "year": 1960,
+      "title": "The International System of Units",
+      "detail": "The General Conference on Weights and Measures adopted the name International System of Units (SI) for the metric system built on the metre, kilogram and second.",
+      "people": []
+    },
+    {
+      "year": 2019,
+      "title": "A new definition of the kilogram",
+      "detail": "The kilogram, until then defined by a metal cylinder kept near Paris, was redefined by fixing the value of the Planck constant, so that all SI base units now rest on constants of nature.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Edexcel AS and A level Mathematics: Statistics & Mechanics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "A-level textbook whose mechanics half covers modelling, kinematics, suvat, forces and Newton's laws with many exercises."
+    },
+    {
+      "title": "An Introduction to Mechanics",
+      "authors": "Daniel Kleppner, Robert Kolenkow",
+      "year": 1973,
+      "note": "A demanding university first-year text for students who want to go beyond A-level mechanics with calculus and vectors."
+    },
+    {
+      "title": "The Feynman Lectures on Physics, Volume I",
+      "authors": "Richard P. Feynman, Robert B. Leighton, Matthew Sands",
+      "year": 1963,
+      "note": "Famous lectures on mechanics and much else, explaining the ideas behind the laws of motion with unusual insight."
+    },
+    {
+      "title": "Dialogues Concerning Two New Sciences",
+      "authors": "Galileo Galilei (translated by Stillman Drake)",
+      "year": 1638,
+      "note": "Galileo's own account of falling bodies and projectiles; Drake's 1974 English translation is readable today."
+    },
+    {
+      "title": "The Principia: Mathematical Principles of Natural Philosophy",
+      "authors": "Isaac Newton (translated by I. Bernard Cohen and Anne Whitman)",
+      "year": 1687,
+      "note": "Newton's laws of motion in his own words; the 1999 translation comes with a long guide for modern readers."
+    }
+  ],
   "next": []
 }
