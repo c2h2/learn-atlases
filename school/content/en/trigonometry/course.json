@@ -5,66 +5,177 @@
   "area": "geometry",
   "level": 4,
   "order": 350,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Angles and lengths tied together: from right-angled triangles to waves, identities and the addition formulae.",
+  "summary": "Sine, cosine and tangent in right-angled triangles, exact values and 3D problems, the sine and cosine rules for any triangle, then the trigonometric functions for any angle: their graphs, radians, identities, equations and the addition and double-angle formulae.",
+  "overview": [
+    "Trigonometry began as the art of measuring what cannot be reached with a tape: the height of a tower, the width of a river, the distance to the Moon. Its key idea is that in right-angled triangles with the same angles, the ratios of the sides are the same, so an angle and one length are enough to work out the others. The three ratios — sine, cosine and tangent — turn angles into numbers and numbers back into angles.",
+    "The course starts with right-angled triangles: SOHCAHTOA, finding sides and angles, angles of elevation and depression, then the exact values that come from the half-square and the half-equilateral triangle and problems in three dimensions. The sine and cosine rules extend the methods to every triangle. In the second half the ratios become functions of any angle, defined with the unit circle: their graphs, measurement in radians, the identities that link them, the solution of trigonometric equations, and finally the addition and double-angle formulae and the form R sin(x + α), which lead straight into calculus.",
+    "Each lesson explains why its rules hold, with proofs from similar triangles, Pythagoras' theorem and the unit circle, and gives several fully worked exam-style examples. Use a calculator in the right mode (degrees or radians), sketch a diagram for every problem, and play with the interactive figures: turning a point round the unit circle is the best way to see why sine and cosine are waves."
+  ],
   "prerequisites": [
     "geometric-reasoning",
     "quadratics"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use sine, cosine and tangent to find missing sides and angles in right-angled triangles, including angles of elevation and depression.",
+    "Recall and derive the exact values of sin, cos and tan of 0°, 30°, 45°, 60° and 90°, and solve problems in three-dimensional shapes.",
+    "Apply the sine rule, the cosine rule and the formula ½ab sin C to any triangle, and recognise the ambiguous case.",
+    "Define sine, cosine and tangent for any angle with the unit circle, and sketch and transform their graphs.",
+    "Measure angles in radians and use them for arc length, sector area and small-angle approximations.",
+    "Prove and use the identities tan θ = sin θ / cos θ, sin²θ + cos²θ = 1 and those for sec, cosec and cot.",
+    "Find all solutions of a trigonometric equation in a given interval.",
+    "Prove and use the addition and double-angle formulae, and write a sin x + b cos x in the form R sin(x + α)."
+  ],
   "chapters": [
     {
       "slug": "right-angled-triangles",
       "title": "Sine, cosine and tangent",
-      "summary": "SOHCAHTOA, finding sides and angles.",
-      "requires": []
+      "summary": "The sides of a right-angled triangle, the ratios sine, cosine and tangent (SOHCAHTOA), and how to use them to find missing sides and angles.",
+      "requires": [
+        "geometric-reasoning/pythagoras",
+        "similarity-circles-vectors/similarity"
+      ]
     },
     {
       "slug": "exact-values",
       "title": "Exact values and 3D problems",
-      "summary": "Special triangles, angles in 3D shapes.",
-      "requires": []
+      "summary": "Exact values of sin, cos and tan for 30°, 45° and 60° from two special triangles, and lengths and angles in cuboids, prisms and pyramids.",
+      "requires": [
+        "trigonometry/right-angled-triangles",
+        "quadratics/surds"
+      ]
     },
     {
       "slug": "sine-and-cosine-rules",
       "title": "Sine and cosine rules",
-      "summary": "Any triangle, area = ½ab sin C, the ambiguous case.",
-      "requires": []
+      "summary": "The sine rule, the cosine rule and the area formula ½ab sin C for any triangle, and the ambiguous case of the sine rule.",
+      "requires": [
+        "trigonometry/right-angled-triangles",
+        "area-and-volume/area-of-polygons"
+      ]
     },
     {
       "slug": "trig-graphs",
       "title": "Graphs of trigonometric functions",
-      "summary": "Sin, cos and tan for any angle, the unit circle.",
-      "requires": []
+      "summary": "Sine, cosine and tangent for any angle defined with the unit circle, their graphs, symmetries and periods, and transformed graphs.",
+      "requires": [
+        "trigonometry/exact-values",
+        "angles-and-shapes/coordinates"
+      ]
     },
     {
       "slug": "radians",
       "title": "Radians",
-      "summary": "Arc length and sector area, small-angle approximations.",
-      "requires": []
+      "summary": "Measuring angles in radians, arc length and sector area, and the small-angle approximations for sin, cos and tan.",
+      "requires": [
+        "trigonometry/trig-graphs",
+        "area-and-volume/circumference-and-area"
+      ]
     },
     {
       "slug": "trig-identities",
       "title": "Trigonometric identities",
-      "summary": "Tan = sin/cos, sin² + cos² = 1, sec, cosec and cot.",
-      "requires": []
+      "summary": "The identities tan θ = sin θ / cos θ and sin²θ + cos²θ = 1, the reciprocal functions sec, cosec and cot, and proving identities.",
+      "requires": [
+        "trigonometry/trig-graphs",
+        "expressions-and-equations/factorising"
+      ]
     },
     {
       "slug": "trig-equations",
       "title": "Solving trigonometric equations",
-      "summary": "All solutions in an interval.",
-      "requires": []
+      "summary": "Principal values and all solutions of a trigonometric equation in an interval, including multiple angles, quadratics in sin or cos and equations that need identities.",
+      "requires": [
+        "trigonometry/trig-identities",
+        "quadratics/solving-quadratics"
+      ]
     },
     {
       "slug": "addition-formulae",
       "title": "Addition and double-angle formulae",
-      "summary": "Sin(A + B), R sin(x + α).",
-      "requires": []
+      "summary": "The formulae for sin(A ± B), cos(A ± B) and tan(A ± B), the double-angle formulae, and writing a sin x + b cos x as R sin(x + α).",
+      "requires": [
+        "trigonometry/trig-identities",
+        "trigonometry/trig-equations"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -150,
+      "title": "Hipparchus' table of chords",
+      "detail": "The Greek astronomer Hipparchus is credited with the first table of chords, giving the length of the chord of a circle for each angle at the centre — the forerunner of the sine table.",
+      "people": ["Hipparchus"]
+    },
+    {
+      "year": 150,
+      "title": "Ptolemy's Almagest",
+      "detail": "Claudius Ptolemy's Almagest contained a table of chords in steps of half a degree and the geometric results, such as Ptolemy's theorem, from which the addition formulae follow.",
+      "people": ["Claudius Ptolemy"]
+    },
+    {
+      "year": 499,
+      "title": "The sine in India",
+      "detail": "Aryabhata's Aryabhatiya used the half-chord, the ancestor of our sine, and gave a table of its values; working with half-chords instead of chords made calculations with right-angled triangles direct.",
+      "people": ["Aryabhata"]
+    },
+    {
+      "year": 1464,
+      "title": "Trigonometry as a subject of its own",
+      "detail": "Regiomontanus wrote De triangulis omnibus, a systematic treatment of plane and spherical triangles, including the sine rule; it was printed in 1533.",
+      "people": ["Regiomontanus"]
+    },
+    {
+      "year": 1595,
+      "title": "The word trigonometry",
+      "detail": "Bartholomaeus Pitiscus used the word trigonometria, 'triangle measurement', as the title of his book on solving triangles.",
+      "people": ["Bartholomaeus Pitiscus"]
+    },
+    {
+      "year": 1748,
+      "title": "Sine and cosine as functions",
+      "detail": "Leonhard Euler's Introductio in analysin infinitorum treated sine and cosine as functions of a number, measured on a circle of radius 1, rather than as lengths in a particular triangle.",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1873,
+      "title": "The word radian",
+      "detail": "The term radian first appeared in print in examination questions set by James Thomson at Queen's College, Belfast; the idea of measuring angles by arc length is much older.",
+      "people": ["James Thomson"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Trigonometric Delights",
+      "authors": "Eli Maor",
+      "year": 1998,
+      "note": "A readable history of trigonometry with the mathematics included, from Egyptian pyramids to Fourier series."
+    },
+    {
+      "title": "Trigonometry",
+      "authors": "I. M. Gelfand, Mark Saul",
+      "year": 2001,
+      "note": "A thoughtful book for strong students that builds the subject from triangles and the unit circle, with many problems."
+    },
+    {
+      "title": "Plane Trigonometry",
+      "authors": "S. L. Loney",
+      "year": 1893,
+      "note": "A classic textbook with a very large collection of exercises on identities, equations and the solution of triangles."
+    },
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "A-level textbook whose trigonometry chapters cover the sine and cosine rules, graphs, identities and equations."
+    },
+    {
+      "title": "The Mathematics of the Heavens and the Earth: The Early History of Trigonometry",
+      "authors": "Glen Van Brummelen",
+      "year": 2009,
+      "note": "A scholarly history of trigonometry from the Greeks through India and the Islamic world to Europe."
+    }
+  ],
   "next": [
     "differentiation"
   ]
