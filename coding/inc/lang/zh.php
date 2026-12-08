@@ -303,6 +303,7 @@ return [
     'Towards artificial intelligence' => '走向人工智能',
     'Living with technology' => '与科技相处',
     'Logic, sets, graphs and numbers' => '逻辑、集合、图与数',
+    'Robots, bits and algorithms' => '机器人、二进制与算法',
     'Number representation' => '数的表示',
     'Graphs and patterns' => '图象与规律',
     'Chance and data' => '可能性与数据',

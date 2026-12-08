@@ -681,6 +681,190 @@
       },
       "example": "set: 1; 2; 3; 4\npairs: 1,1; 2,2; 3,3; 4,4; 1,2; 2,1",
       "zh_desc": "有限集合上的关系，以有向图和 0–1 矩阵表示（点击切换）；检验自反、对称、反对称、传递，显示等价类或传递闭包。"
+    },
+    "gridrobot": {
+      "file": "coding",
+      "title": "Grid robot",
+      "zh": "方格机器人",
+      "desc": "A robot on a grid of squares, like a floor robot. The program is a list of commands: forward, back, turn left, turn right and repeat N [ … ]. Run it, step through it one move at a time, or reset. Walls block the way, stars are collected, and a flag marks the goal. With editor on, buttons add commands to the program.",
+      "zh_desc": "方格上的机器人，就像地板机器人。程序是一串指令：前进、后退、左转、右转，以及重复 N 次 [ … ]。可以运行、一步一步执行或重置。墙会挡路，星星可以收集，旗子标出终点。打开 editor 后，可以用按钮往程序里添加指令。",
+      "params": {
+        "cols": {
+          "type": "int",
+          "default": "6",
+          "desc": "columns, 2–12"
+        },
+        "rows": {
+          "type": "int",
+          "default": "5",
+          "desc": "rows, 2–10"
+        },
+        "start": {
+          "type": "str",
+          "default": "1, rows, E",
+          "desc": "column, row and facing (N, E, S or W) of the robot; column 1 is on the left, row 1 at the top"
+        },
+        "goal": {
+          "type": "str",
+          "desc": "column, row of the goal square (flag)"
+        },
+        "walls": {
+          "type": "list",
+          "desc": "blocked squares, e.g. 3,2; 3,3; 3,4"
+        },
+        "items": {
+          "type": "list",
+          "desc": "squares with a star to collect, e.g. 2,5; 4,1"
+        },
+        "program": {
+          "type": "str",
+          "desc": "the commands, separated by ; or , — forward, forward 3, back, left, right, repeat 4 [forward; right] (short forms fd, bk, lt, rt)"
+        },
+        "editor": {
+          "type": "bool",
+          "desc": "show buttons that add commands (default: true when no program is given)"
+        },
+        "speed": {
+          "type": "int",
+          "default": "2",
+          "desc": "moves per second when running, 1–10"
+        }
+      },
+      "example": "cols: 6\nrows: 5\nstart: 1, 5, E\ngoal: 6, 1\nwalls: 3,3; 3,4; 3,5; 5,1; 5,2\nitems: 4,3\nprogram: forward; left; forward 3; right; forward 2; right; forward; left; forward 2; left; forward 2\neditor: true"
+    },
+    "turtle": {
+      "file": "coding",
+      "title": "Turtle graphics",
+      "zh": "海龟绘图",
+      "desc": "A turtle that runs a list of commands and draws as it moves, one step at a time or all at once: forward, back, left, right (degrees), penup, pendown, color, width, circle, home and repeat N [ … ]. Numbers may use slider variables (forward 100; right 360/n), so moving a slider redraws the picture.",
+      "zh_desc": "海龟按一串指令移动并留下轨迹，可以一步一步画，也可以一次画完：forward、back、left、right（角度）、penup、pendown、color、width、circle、home 和 repeat N [ … ]。数值里可以用滑块变量（forward 100; right 360/n），拖动滑块就会重画。",
+      "params": {
+        "program": {
+          "type": "str",
+          "required": true,
+          "desc": "commands separated by ; — forward 100, right 90, penup, color red, repeat 5 [forward 80; right 144] (short forms fd, bk, lt, rt, pu, pd)"
+        },
+        "sliders": {
+          "type": "sliders",
+          "desc": "variables used in the numbers, e.g. n=6:3:12:1; s=80:20:150:10"
+        },
+        "heading": {
+          "type": "num",
+          "default": "90",
+          "desc": "starting direction in degrees anticlockwise from right: 90 = up (Logo, Scratch-like), 0 = right (Python turtle)"
+        },
+        "size": {
+          "type": "num",
+          "default": "400",
+          "desc": "width of the drawing area in turtle steps; the turtle starts in the middle"
+        },
+        "grid": {
+          "type": "bool",
+          "default": "false",
+          "desc": "draw a light grid through the start point"
+        },
+        "code": {
+          "type": "bool",
+          "default": "true",
+          "desc": "show the program beside the drawing, highlighting the running command"
+        },
+        "speed": {
+          "type": "num",
+          "default": "8",
+          "desc": "steps per second when running"
+        },
+        "drawn": {
+          "type": "bool",
+          "default": "false",
+          "desc": "start with the whole drawing shown"
+        }
+      },
+      "example": "program: repeat n [forward 120; right 360/n]\nsliders: n=5:3:12:1\nspeed: 4\ndrawn: true"
+    },
+    "binary": {
+      "file": "coding",
+      "title": "Binary switches",
+      "zh": "二进制开关",
+      "desc": "A row of bits, each a switch with its place value above it (128, 64, … 1). Shows the number in binary, denary and hexadecimal, and optionally the ASCII character. Buttons add or take away 1 (showing overflow) and, optionally, shift left and right. Signed mode uses two’s complement: the left bit is worth −128.",
+      "zh_desc": "一排二进制位，每一位是一个开关，上方标着位值（128、64……1）。同时显示二进制、十进制和十六进制，也可显示对应的 ASCII 字符。按钮可以加 1 或减 1（会出现溢出），也可以左移、右移。signed 模式使用二进制补码：最左边一位的位值是 −128。",
+      "params": {
+        "bits": {
+          "type": "int",
+          "default": "8",
+          "desc": "number of bits, 1–16"
+        },
+        "value": {
+          "type": "int",
+          "default": "0",
+          "desc": "starting number (negative allowed in signed mode)"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "unsigned",
+            "signed"
+          ],
+          "default": "unsigned"
+        },
+        "hex": {
+          "type": "bool",
+          "default": "true",
+          "desc": "show the hexadecimal value"
+        },
+        "ascii": {
+          "type": "bool",
+          "default": "false",
+          "desc": "show the ASCII character of the number"
+        },
+        "shifts": {
+          "type": "bool",
+          "default": "false",
+          "desc": "show Shift left and Shift right buttons"
+        }
+      },
+      "example": "bits: 8\nvalue: 65\nascii: true"
+    },
+    "pixels": {
+      "file": "coding",
+      "title": "Pixel grid",
+      "zh": "像素网格",
+      "desc": "A small bitmap image. Click a pixel (or use the arrow keys and space) to change its colour. Beside each row are its binary codes, or the row as run lengths (3×0 2×1 …); the size of the image in bits is shown below. With 2 colours each pixel needs 1 bit; with 4 colours, 2 bits.",
+      "zh_desc": "一幅小的位图。点击像素（或用方向键和空格键）改变它的颜色。每一行旁边显示它的二进制编码，或者行程编码（3×0 2×1 ……）；下面显示图像大小（位数）。2 种颜色时每个像素需要 1 位，4 种颜色时需要 2 位。",
+      "params": {
+        "width": {
+          "type": "int",
+          "desc": "pixels across, 1–24 (default: from image, else 8)"
+        },
+        "height": {
+          "type": "int",
+          "desc": "pixels down, 1–24 (default: from image, else 8)"
+        },
+        "palette": {
+          "type": "list",
+          "default": "white; black",
+          "desc": "2–16 colours: names (white, black, red, orange, yellow, green, blue, purple, pink, brown, grey, teal) or #rrggbb; colour 0 first"
+        },
+        "image": {
+          "type": "list",
+          "desc": "rows separated by ;, each a string of palette numbers (0–9, a–f), e.g. 00111100; 01000010"
+        },
+        "view": {
+          "type": "enum",
+          "values": [
+            "bits",
+            "runs",
+            "none"
+          ],
+          "default": "bits",
+          "desc": "what is written beside the rows at the start (none hides it)"
+        },
+        "edit": {
+          "type": "bool",
+          "default": "true",
+          "desc": "pixels can be changed"
+        }
+      },
+      "example": "image: 00111100; 01000010; 10100101; 10000001; 10100101; 10011001; 01000010; 00111100"
     }
   }
 }

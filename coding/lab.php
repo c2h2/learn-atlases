@@ -8,6 +8,7 @@ if ($one !== '' && !isset($cat[$one])) {
     $one = '';
 }
 $GROUPS = [
+    'coding' => 'Robots, bits and algorithms',
     'discrete' => 'Logic, sets, graphs and numbers',
     'numerical' => 'Number representation',
     'calculus' => 'Graphs and patterns',
