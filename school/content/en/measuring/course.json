@@ -5,59 +5,179 @@
   "area": "geometry",
   "level": 1,
   "order": 60,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "How long, how heavy, how much it holds, what time it is, how much it costs and how hot it is: first measuring with real units.",
+  "summary": "The first ideas of measuring: length in centimetres and metres, mass in grams and kilograms, capacity in millilitres and litres, telling the time, the calendar, pounds and pence, and temperature in degrees Celsius.",
+  "overview": [
+    "This course is written for a child aged about five to seven reading together with an adult. Children compare things long before they measure them: this stick is longer, this bag is heavier, this cup holds more. The course starts there, with comparing, and then shows why we need units that everyone agrees on: centimetres and metres, grams and kilograms, millilitres and litres, minutes and hours, pounds and pence, and degrees Celsius.",
+    "Measuring is where numbers meet the real world. Reading a ruler, a scale, a jug, a clock or a thermometer is reading a number line, so these chapters practise counting, counting in steps and adding in a new setting. Time and money are used every day, and a child who can read a clock to five minutes and pay for something with coins has skills to use straight away.",
+    "There are seven chapters: length and height, mass, capacity, telling the time, days, weeks, months and years, money, and temperature. They can be read in order, but time, money and temperature also stand on their own. Measure real things as you read: a ruler and a tape measure, kitchen scales, a measuring jug, a clock with hands, a calendar, a purse of coins and a thermometer. Let the child move the pictures in the figures and check the answers on the page. Notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
   "prerequisites": [
     "counting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Compare lengths, heights, masses and capacities with words such as longer, heavier and holds more, and put things in order.",
+    "Measure a length with a ruler in centimetres, starting from 0, and know that 1 metre is 100 centimetres.",
+    "Read a scale or a measuring jug in grams, kilograms, millilitres and litres, and know that 1 kilogram is 1000 grams and 1 litre is 1000 millilitres.",
+    "Tell the time on a clock with hands to o'clock, half past, quarter past, quarter to and five minutes, and know that an hour has 60 minutes.",
+    "Name the days of the week and the months of the year in order, read a date on a calendar, and know how many days are in a week and in a year.",
+    "Recognise the coins and notes, make an amount in pounds and pence in different ways, and work out change by counting on.",
+    "Read a thermometer in degrees Celsius and say which of two temperatures is hotter or colder."
+  ],
   "chapters": [
     {
       "slug": "length-and-height",
       "title": "Length and height",
-      "summary": "Comparing, measuring in centimetres and metres with a ruler.",
-      "requires": []
+      "summary": "Comparing lengths and heights, and measuring in centimetres and metres with a ruler.",
+      "requires": [
+        "counting/comparing-numbers",
+        "counting/number-line"
+      ]
     },
     {
       "slug": "mass",
       "title": "Mass",
-      "summary": "Heavier and lighter, balance scales, grams and kilograms.",
-      "requires": []
+      "summary": "Heavier and lighter, balance scales, and weighing in grams and kilograms.",
+      "requires": [
+        "measuring/length-and-height",
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "capacity",
       "title": "Capacity and volume",
-      "summary": "Full, empty, millilitres and litres.",
-      "requires": []
+      "summary": "Full, half full and empty, how much a container holds, and measuring in millilitres and litres.",
+      "requires": [
+        "measuring/mass",
+        "halves-and-quarters/halves"
+      ]
     },
     {
       "slug": "telling-the-time",
       "title": "Telling the time",
-      "summary": "O'clock, half past, quarter past and to, five-minute times.",
-      "requires": []
+      "summary": "Reading a clock with hands: o'clock, half past, quarter past and quarter to, and times to five minutes.",
+      "requires": [
+        "counting/counting-in-steps",
+        "halves-and-quarters/fractions-of-time-and-turns"
+      ]
     },
     {
       "slug": "days-months-years",
       "title": "Days, weeks, months and years",
-      "summary": "Calendars, the order of days and months, seconds, minutes and hours.",
-      "requires": []
+      "summary": "The order of the days and months, reading a calendar, and how seconds, minutes, hours, days, weeks and years fit together.",
+      "requires": [
+        "measuring/telling-the-time",
+        "counting/ordinal-numbers"
+      ]
     },
     {
       "slug": "money",
       "title": "Money",
-      "summary": "Coins and notes, pounds and pence (in Chinese yuan and fen), making amounts, change.",
-      "requires": []
+      "summary": "Coins and notes, pounds and pence, making the same amount in different ways, and giving change.",
+      "requires": [
+        "counting/counting-in-steps",
+        "adding-subtracting/subtracting",
+        "adding-subtracting/two-digit-numbers"
+      ]
     },
     {
       "slug": "temperature",
       "title": "Temperature",
-      "summary": "Hot and cold, reading a thermometer in °C.",
-      "requires": []
+      "summary": "Hot and cold, reading a thermometer in degrees Celsius, and comparing temperatures.",
+      "requires": [
+        "counting/number-line",
+        "counting/counting-in-steps"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -2700,
+      "title": "The Egyptian cubit",
+      "detail": "Builders in ancient Egypt measured length in cubits: the length of a forearm, from the elbow to the tip of the middle finger. To make every cubit the same, they kept measuring rods of a fixed length.",
+      "people": []
+    },
+    {
+      "year": -600,
+      "title": "The first coins",
+      "detail": "In Lydia, in what is now Turkey, people began to make coins from a mix of gold and silver, about 2600 years ago. A coin had a fixed value, so it could be counted instead of weighed.",
+      "people": []
+    },
+    {
+      "year": 1024,
+      "title": "Paper money in China",
+      "detail": "In the Song dynasty the Chinese government began to print paper money called jiaozi, in the 1020s. It is the first paper money issued by a government.",
+      "people": []
+    },
+    {
+      "year": 1582,
+      "title": "The Gregorian calendar",
+      "detail": "Pope Gregory XIII introduced the calendar most of the world uses today, with 365 days in most years and 366 days in a leap year.",
+      "people": [
+        "Pope Gregory XIII"
+      ]
+    },
+    {
+      "year": 1656,
+      "title": "The pendulum clock",
+      "detail": "The Dutch scientist Christiaan Huygens built the first pendulum clock. It kept time far better than earlier clocks, and soon clocks could show minutes as well as hours.",
+      "people": [
+        "Christiaan Huygens"
+      ]
+    },
+    {
+      "year": 1742,
+      "title": "The Celsius scale",
+      "detail": "The Swedish astronomer Anders Celsius described a temperature scale with 100 steps between the freezing point and the boiling point of water. His scale was later turned round, so that water freezes at 0 degrees and boils at 100 degrees.",
+      "people": [
+        "Anders Celsius"
+      ]
+    },
+    {
+      "year": 1795,
+      "title": "The metric system",
+      "detail": "France made the metre, the gram and the litre its units of measure. Today almost every country in the world uses these metric units.",
+      "people": []
+    },
+    {
+      "year": 1971,
+      "title": "Decimal money in Britain",
+      "detail": "On 15 February 1971 Britain changed to decimal money: 100 pence make 1 pound. Before that, a pound was 20 shillings and a shilling was 12 pence.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "How Big Is a Foot?",
+      "authors": "Rolf Myller",
+      "year": 1962,
+      "note": "A king orders a bed measured with his own big feet, and a small apprentice builds it with his small feet: a funny story about why we need units that are the same for everyone."
+    },
+    {
+      "title": "Measuring Penny",
+      "authors": "Loreen Leedy",
+      "year": 1997,
+      "note": "Lisa measures her dog Penny in every way she can think of, with standard units and with dog biscuits, for a school project."
+    },
+    {
+      "title": "Inch by Inch",
+      "authors": "Leo Lionni",
+      "year": 1960,
+      "note": "A clever inchworm measures the birds to save himself from being eaten; a classic picture book about measuring length."
+    },
+    {
+      "title": "The Grouchy Ladybug",
+      "authors": "Eric Carle",
+      "year": 1977,
+      "note": "A cross ladybird meets bigger and bigger animals, one every hour, with a clock on each page; good for o'clock times."
+    },
+    {
+      "title": "Pigs Will Be Pigs: Fun with Math and Money",
+      "authors": "Amy Axelrod",
+      "year": 1994,
+      "note": "A hungry pig family searches the house for coins and notes to pay for dinner out; adding up money in a story."
+    }
+  ],
   "next": [
     "measurement"
   ]
