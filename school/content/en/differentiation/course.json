@@ -5,67 +5,184 @@
   "area": "calculus",
   "level": 4,
   "order": 380,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "How steep is a curve at a single point? The derivative measures instantaneous rates of change.",
+  "summary": "From the gradient of a chord to the derivative: first principles, the power, chain, product and quotient rules, derivatives of exponentials, logarithms and trigonometric functions, and their use in tangents, stationary points, optimisation and rates of change.",
+  "overview": [
+    "A straight line has one gradient; a curve has a different steepness at every point. Differentiation is the method that finds that steepness exactly. The idea is to take the gradient of a chord between two points of the curve and let the second point slide towards the first: the chord gradients settle down to a single number, the gradient of the tangent, which is also the instantaneous rate of change of one quantity with respect to another — a speed, a growth rate, a marginal cost.",
+    "The course begins with chords and tangents drawn and calculated by hand, then makes the idea precise as a limit (differentiation from first principles). From the limit come the working rules: the power rule, the rules for sums and constant multiples, and later the chain, product and quotient rules and the derivatives of eˣ, ln x, sin x and cos x. In between, the derivative is put to work: equations of tangents and normals, increasing and decreasing functions, stationary points and the second derivative, and optimisation problems where something is to be made as large or as small as possible. The last chapter differentiates curves that are not given in the form y = f(x) and links rates of change that depend on each other.",
+    "Each lesson proves its rules, shows several fully worked exam-style examples and ends with exercises from routine practice to proofs. Work through the chapters in order, try every example yourself before reading the solution, and use the interactive figures: dragging a chord until it becomes a tangent is the best way to see what a derivative is."
+  ],
   "prerequisites": [
     "functions-and-graphs",
     "exponentials-and-logarithms",
     "trigonometry"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Explain the gradient of a curve at a point as the gradient of its tangent and as the limit of chord gradients.",
+    "Differentiate polynomials and simple powers of x from first principles, using the limit of the difference quotient.",
+    "Differentiate xⁿ for any real n, sums and constant multiples, and find equations of tangents and normals.",
+    "Find and classify stationary points using the first and second derivatives, and identify where a function is increasing, decreasing, convex or concave.",
+    "Set up and solve optimisation problems in context, justifying that the answer is a maximum or a minimum.",
+    "Use the chain, product and quotient rules, and differentiate eˣ, ln x, sin x, cos x and tan x and their combinations.",
+    "Differentiate curves given implicitly or parametrically, and solve problems on connected rates of change."
+  ],
   "chapters": [
     {
       "slug": "gradient-of-a-curve",
       "title": "The gradient of a curve",
-      "summary": "Tangents, rate of change, chords getting closer.",
-      "requires": []
+      "summary": "Tangents as the limit of chords getting closer, the gradient of a curve at a point, and gradient as an instantaneous rate of change.",
+      "requires": [
+        "sequences-and-graphs/gradient-and-intercept",
+        "sequences-and-graphs/real-life-graphs"
+      ]
     },
     {
       "slug": "first-principles",
       "title": "Differentiation from first principles",
-      "summary": "The limit of the chord gradient.",
-      "requires": []
+      "summary": "The derivative defined as the limit of the chord gradient, computed from first principles for powers and other simple functions.",
+      "requires": [
+        "differentiation/gradient-of-a-curve",
+        "sequences-and-proof/binomial-expansion"
+      ]
     },
     {
       "slug": "power-rule",
       "title": "Differentiating powers",
-      "summary": "Xⁿ, sums, tangents and normals.",
-      "requires": []
+      "summary": "The rule for xⁿ, sums and constant multiples, and the equations of tangents and normals.",
+      "requires": [
+        "differentiation/first-principles",
+        "exponentials-and-logarithms/rational-indices",
+        "sequences-and-graphs/parallel-and-perpendicular"
+      ]
     },
     {
       "slug": "stationary-points",
       "title": "Stationary points",
-      "summary": "Maxima, minima, increasing and decreasing functions, second derivative.",
-      "requires": []
+      "summary": "Increasing and decreasing functions, maxima, minima and points of inflection, classified with the first or second derivative.",
+      "requires": [
+        "differentiation/power-rule",
+        "quadratics/quadratic-inequalities"
+      ]
     },
     {
       "slug": "optimisation",
       "title": "Optimisation",
-      "summary": "Largest and smallest values in real problems.",
-      "requires": []
+      "summary": "Modelling real problems with a function of one variable and finding its largest or smallest value.",
+      "requires": [
+        "differentiation/stationary-points"
+      ]
     },
     {
       "slug": "chain-product-quotient",
       "title": "The chain, product and quotient rules",
-      "summary": "Differentiating combinations.",
-      "requires": []
+      "summary": "Differentiating composite functions, products and quotients, and using dy/dx = 1 ÷ dx/dy.",
+      "requires": [
+        "differentiation/power-rule",
+        "functions-and-graphs/functions"
+      ]
     },
     {
       "slug": "exponentials-and-trig",
       "title": "Differentiating eˣ, ln x, sin x and cos x",
-      "summary": "And their combinations.",
-      "requires": []
+      "summary": "The derivatives of eˣ, aˣ, ln x, sin x, cos x and tan x, and their combinations using the chain, product and quotient rules.",
+      "requires": [
+        "differentiation/chain-product-quotient",
+        "exponentials-and-logarithms/e-and-ln",
+        "trigonometry/radians",
+        "trigonometry/addition-formulae"
+      ]
     },
     {
       "slug": "implicit-and-parametric",
       "title": "Implicit and parametric differentiation",
-      "summary": "Curves not of the form y = f(x), connected rates of change.",
-      "requires": []
+      "summary": "Gradients of curves not written as y = f(x), given implicitly or by parameters, and connected rates of change.",
+      "requires": [
+        "differentiation/exponentials-and-trig"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1636,
+      "title": "Fermat's method of maxima and tangents",
+      "detail": "Pierre de Fermat described a method for finding maxima, minima and tangents of curves by comparing a value with a nearby one — an early form of setting a derivative equal to zero.",
+      "people": ["Pierre de Fermat"]
+    },
+    {
+      "year": 1665,
+      "title": "Newton's fluxions",
+      "detail": "Isaac Newton developed his method of fluxions, treating quantities as flowing in time and finding their rates of change; it was published only much later.",
+      "people": ["Isaac Newton"]
+    },
+    {
+      "year": 1684,
+      "title": "Leibniz publishes the differential calculus",
+      "detail": "Gottfried Wilhelm Leibniz published Nova methodus pro maximis et minimis, with the notation dx and dy and rules for differentiating sums, products, quotients and powers.",
+      "people": ["Gottfried Wilhelm Leibniz"]
+    },
+    {
+      "year": 1696,
+      "title": "The first calculus textbook",
+      "detail": "Guillaume de l'Hôpital's Analyse des infiniment petits explained Leibniz's differential calculus for a wide readership.",
+      "people": ["Guillaume de l'Hôpital"]
+    },
+    {
+      "year": 1734,
+      "title": "Berkeley's criticism",
+      "detail": "In The Analyst, George Berkeley attacked the use of infinitely small quantities, calling them \"ghosts of departed quantities\" and pushing mathematicians to find firmer foundations.",
+      "people": ["George Berkeley"]
+    },
+    {
+      "year": 1748,
+      "title": "Functions and the exponential",
+      "detail": "Leonhard Euler's Introductio in analysin infinitorum made the function the central object of analysis and set out the exponential and logarithmic functions and the number e.",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1797,
+      "title": "The prime notation",
+      "detail": "Joseph-Louis Lagrange's Théorie des fonctions analytiques used the notation f′(x) and the name derived function, from which the word derivative comes.",
+      "people": ["Joseph-Louis Lagrange"]
+    },
+    {
+      "year": 1821,
+      "title": "Derivatives built on limits",
+      "detail": "Augustin-Louis Cauchy's Cours d'analyse put limits at the base of calculus; the derivative became the limit of the difference quotient, as it is defined today.",
+      "people": ["Augustin-Louis Cauchy"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Calculus Made Easy",
+      "authors": "Silvanus P. Thompson",
+      "year": 1910,
+      "note": "A friendly classic introduction to differentiation and integration, still in print (later editions revised by Martin Gardner)."
+    },
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "A-level textbook; its differentiation chapters cover first principles, tangents, normals, stationary points and optimisation with many exercises."
+    },
+    {
+      "title": "Cambridge International AS & A Level Mathematics: Pure Mathematics 1",
+      "authors": "Sue Pemberton",
+      "year": 2018,
+      "note": "Coursebook with clear worked examples on differentiation and its applications, including connected rates of change."
+    },
+    {
+      "title": "What Is Mathematics?",
+      "authors": "Richard Courant, Herbert Robbins",
+      "year": 1941,
+      "note": "A classic tour of mathematics whose calculus chapter explains derivatives, limits and maxima and minima with care."
+    },
+    {
+      "title": "Calculus",
+      "authors": "Michael Spivak",
+      "year": 1967,
+      "note": "A rigorous university text for students who want to see every rule of this course proved from the definition of a limit."
+    }
+  ],
   "next": [
     "integration",
     "mechanics"
