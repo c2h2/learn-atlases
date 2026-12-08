@@ -5,54 +5,163 @@
   "area": "fractions",
   "level": 2,
   "order": 150,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Tenths, hundredths and per cent: place value to the right of the point, calculating with decimals, and first steps with ratio and scale.",
+  "summary": "Decimals as tenths and hundredths, comparing, rounding and calculating with them, percentages as \"out of 100\", converting between fractions, decimals and percentages, and ratio as \"for every\" in recipes and scale drawings.",
+  "overview": [
+    "This course is for children aged about seven to eleven, reading on their own or with an adult. It carries place value past the ones column: ten tenths make one, ten hundredths make a tenth, and a decimal point marks where the whole numbers stop. From there the same ideas give percentages, which are simply hundredths with a new name, and ratios, which compare one amount with another.",
+    "Decimals and percentages are everywhere a child looks: prices in pounds and pence, lengths in metres and centimetres, race times, sale signs and the battery on a tablet. A child who sees that 0.5, ½ and 50% are three ways of writing the same amount, who knows why 0.5 is larger than 0.12, and who can find 15% of £40 in their head has the foundation for all the proportional reasoning of secondary school. The course leans on the fractions course, which is best studied first or alongside it.",
+    "The six chapters go in order: tenths and hundredths; comparing and rounding decimals; calculating with decimals; percentages; converting between fractions, decimals and percentages; and ratio and scaling. Each chapter explains a rule and why it works, shows worked examples step by step, and ends with exercises whose answers can be typed in and checked. Coins, a metre stick, a hundred square and a measuring jug make good companions."
+  ],
   "prerequisites": [
     "fractions",
     "place-value"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Read and write decimals with tenths and hundredths, say what each digit is worth, and write them as fractions out of 10 or 100.",
+    "Compare and order decimals by lining up the decimal points, and round decimals to the nearest whole number and to one decimal place.",
+    "Add and subtract decimals in columns, multiply and divide them by 10, 100 and 1000, and multiply and divide decimals by whole numbers.",
+    "Explain per cent as \"out of 100\" and find percentages of amounts, such as 10%, 25% and 35% of a quantity.",
+    "Convert between fractions, decimals and percentages, and use the three forms to compare amounts.",
+    "Describe a ratio as \"for every\", scale recipes up and down, and use the scale of a drawing or map to find real lengths.",
+    "Use decimals, percentages and ratios to solve everyday problems with money and measures, and check the answers by estimating."
+  ],
   "chapters": [
     {
       "slug": "tenths-and-hundredths",
       "title": "Tenths and hundredths",
-      "summary": "Decimals as fractions, decimal place value.",
-      "requires": []
+      "summary": "Decimals as tenths and hundredths of a whole, the decimal point, and the value of each digit to the right of the point.",
+      "requires": [
+        "place-value/multiplying-by-10-100-1000",
+        "fractions/what-is-a-fraction"
+      ]
     },
     {
       "slug": "comparing-and-rounding-decimals",
       "title": "Comparing and rounding decimals",
-      "summary": "Ordering, rounding to whole numbers and one decimal place.",
-      "requires": []
+      "summary": "Comparing and ordering decimals by lining up the decimal points, and rounding to the nearest whole number and to one decimal place.",
+      "requires": [
+        "decimals-and-percentages/tenths-and-hundredths",
+        "place-value/rounding"
+      ]
     },
     {
       "slug": "calculating-with-decimals",
       "title": "Calculating with decimals",
-      "summary": "Adding, subtracting, multiplying and dividing decimals.",
-      "requires": []
+      "summary": "Adding and subtracting decimals in columns, multiplying and dividing by 10, 100 and 1000, and multiplying and dividing decimals by whole numbers.",
+      "requires": [
+        "decimals-and-percentages/tenths-and-hundredths",
+        "written-methods/column-addition",
+        "written-methods/column-subtraction",
+        "written-methods/short-division"
+      ]
     },
     {
       "slug": "percentages",
       "title": "Percentages",
-      "summary": "Per cent as out of 100, percentages of amounts.",
-      "requires": []
+      "summary": "Per cent as \"out of 100\", the hundred square, and finding percentages of amounts by starting from 50%, 10% and 1%.",
+      "requires": [
+        "decimals-and-percentages/tenths-and-hundredths",
+        "fractions/fractions-of-quantities"
+      ]
     },
     {
       "slug": "fractions-decimals-percentages",
       "title": "Fractions, decimals and percentages",
-      "summary": "Converting between the three.",
-      "requires": []
+      "summary": "Converting between fractions, decimals and percentages, the facts worth knowing by heart, and comparing amounts written in different forms.",
+      "requires": [
+        "decimals-and-percentages/percentages",
+        "fractions/equivalent-fractions"
+      ]
     },
     {
       "slug": "first-ratios",
       "title": "Ratio and scaling",
-      "summary": "Ratio as \"for every\", recipes and scale drawings.",
-      "requires": []
+      "summary": "Ratio as \"for every\", scaling recipes up and down, ratios and fractions of the whole, and scale drawings and maps.",
+      "requires": [
+        "decimals-and-percentages/fractions-decimals-percentages",
+        "written-methods/times-tables-to-12"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's theory of ratio",
+      "detail": "Book V of Euclid's Elements sets out a careful theory of ratio and proportion, usually credited to the earlier Greek mathematician Eudoxus.",
+      "people": [
+        "Euclid",
+        "Eudoxus"
+      ]
+    },
+    {
+      "year": 263,
+      "title": "Liu Hui's commentary on The Nine Chapters",
+      "detail": "The Nine Chapters on the Mathematical Art includes a chapter on exchanging grains at fixed rates, worked by proportion. Liu Hui's commentary explains the methods and expresses lengths in units that go down by tenths.",
+      "people": [
+        "Liu Hui"
+      ]
+    },
+    {
+      "year": 1427,
+      "title": "Al-Kashi's Key to Arithmetic",
+      "detail": "The astronomer al-Kashi, working in Samarkand, wrote The Key to Arithmetic, which explains calculating with decimal fractions.",
+      "people": [
+        "Jamshid al-Kashi"
+      ]
+    },
+    {
+      "year": 1585,
+      "title": "Stevin's De Thiende",
+      "detail": "Simon Stevin's booklet De Thiende (The Tenth) showed merchants, surveyors and soldiers how to calculate with tenths, hundredths and thousandths just as with whole numbers, and argued that measures and coins should be divided into tenths.",
+      "people": [
+        "Simon Stevin"
+      ]
+    },
+    {
+      "year": 1795,
+      "title": "The metric system",
+      "detail": "France adopted the metric system, in which units of length, mass and capacity are linked by 10, 100 and 1000, so that measurements can be written as decimals.",
+      "people": []
+    },
+    {
+      "year": 1971,
+      "title": "Decimal pounds and pence",
+      "detail": "On 15 February 1971 the United Kingdom changed to decimal money: one pound became 100 new pence, replacing the old system of 20 shillings of 12 pence each.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Mathematics Explained for Primary Teachers",
+      "authors": "Derek Haylock",
+      "year": 2019,
+      "note": "A clear guide for teachers and parents; its chapters on decimals, percentages and ratio explain the ideas behind the methods in this course."
+    },
+    {
+      "title": "Children's Mathematics 4–15: Learning from Errors and Misconceptions",
+      "authors": "Julie Ryan and Julian Williams",
+      "year": 2007,
+      "note": "Research on the mistakes children make, including the well-known \"longer decimals are bigger\" error; useful for spotting and fixing misconceptions."
+    },
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "A comparison of how teachers in China and the United States understand primary mathematics, with much on place value and fractions."
+    },
+    {
+      "title": "If You Hopped Like a Frog",
+      "authors": "David M. Schwartz, illustrated by James Warhola",
+      "year": 1999,
+      "note": "A picture book about ratio and proportion: what a child could do with the jumping power of a frog or the strength of an ant."
+    },
+    {
+      "title": "Alex's Adventures in Numberland",
+      "authors": "Alex Bellos",
+      "year": 2010,
+      "note": "Popular book about numbers and how people have written and used them; for adults and keen older children."
+    }
+  ],
   "next": [
     "ratio-and-proportion"
   ]
