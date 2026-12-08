@@ -5,59 +5,134 @@
   "area": "algebra",
   "level": 4,
   "order": 320,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Functions as machines, the shapes of their graphs and how to move them, polynomials and the factor theorem, the modulus, circles and partial fractions.",
+  "summary": "The language of functions — domain, range, composites and inverses — and the toolkit for drawing and changing graphs: standard shapes and asymptotes, transformations, cubics and the factor theorem, the modulus function, the equation of a circle and partial fractions.",
+  "overview": [
+    "A function is a rule that turns each input into exactly one output, and its graph is a picture of the whole rule at once. Almost everything in the last years of school mathematics, and in calculus afterwards, is about functions: how fast they change, where they are largest, what area lies under them. This course builds the vocabulary and the pictures that all of that needs.",
+    "The first three chapters are about functions in general. We define domain and range, combine functions into composites and undo them with inverses; then we learn the standard graph shapes — cubics, reciprocals, exponentials — with their asymptotes; then we see how changing the formula moves, stretches and reflects a graph. The next four chapters apply these ideas to particular families: polynomials, where the factor theorem turns sketching a cubic into algebra; the modulus function, whose V-shaped graph makes equations and inequalities with |x| visible; circles, where completing the square and the discriminant meet coordinate geometry; and partial fractions, which split a complicated fraction into simple pieces that calculus can handle.",
+    "Draw a sketch for every question: the graph almost always shows what the answer should look like before the algebra finds it. Move the sliders in the figures and predict what will happen before you do. Then work through the examples line by line and try the exercises without looking at the solutions."
+  ],
   "prerequisites": [
     "quadratics"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use function notation, find the domain and range of a function, and form composite functions such as fg(x).",
+    "Find the inverse of a one-to-one function, state its domain and range, and draw its graph as a reflection in y = x.",
+    "Sketch cubic, reciprocal and exponential graphs, marking intercepts and asymptotes.",
+    "Describe and apply the transformations y = f(x) + a, y = f(x + a), y = af(x), y = f(ax), y = −f(x) and y = f(−x), alone and combined.",
+    "Divide polynomials, use the factor and remainder theorems, and factorise and sketch cubic functions.",
+    "Sketch graphs of y = |f(x)| and y = f(|x|), and solve equations and inequalities involving the modulus.",
+    "Find and use the equation of a circle, including its centre and radius, tangents, and intersections with lines.",
+    "Split rational functions into partial fractions with distinct linear factors and a repeated linear factor."
+  ],
   "chapters": [
     {
       "slug": "functions",
       "title": "Functions",
-      "summary": "Notation, domain and range, composite and inverse functions.",
-      "requires": []
+      "summary": "Function notation, domain and range, one-to-one and many-to-one functions, composite functions and inverse functions.",
+      "requires": ["expressions-and-equations/formulae", "sequences-and-graphs/coordinates-and-lines"]
     },
     {
       "slug": "graph-shapes",
       "title": "Graph shapes",
-      "summary": "Cubic, reciprocal, exponential graphs, asymptotes.",
-      "requires": []
+      "summary": "The shapes of cubic, reciprocal and exponential graphs, their intercepts and their asymptotes.",
+      "requires": ["functions-and-graphs/functions", "quadratics/completing-the-square"]
     },
     {
       "slug": "transformations-of-graphs",
       "title": "Transforming graphs",
-      "summary": "Y = f(x) + a, f(x + a), af(x), f(ax), reflections.",
-      "requires": []
+      "summary": "Translations, stretches and reflections of a graph: y = f(x) + a, f(x + a), af(x), f(ax), −f(x) and f(−x).",
+      "requires": ["functions-and-graphs/graph-shapes", "geometric-reasoning/transformations"]
     },
     {
       "slug": "polynomials",
       "title": "Polynomials",
-      "summary": "Division, the factor theorem, sketching cubics.",
-      "requires": []
+      "summary": "Dividing polynomials, the factor and remainder theorems, and factorising and sketching cubics.",
+      "requires": ["quadratics/factorising-quadratics", "functions-and-graphs/graph-shapes"]
     },
     {
       "slug": "modulus",
       "title": "The modulus function",
-      "summary": "|x|, graphs and equations.",
-      "requires": []
+      "summary": "The modulus |x|, the graphs of y = |f(x)| and y = f(|x|), and equations and inequalities with a modulus.",
+      "requires": ["functions-and-graphs/functions", "functions-and-graphs/transformations-of-graphs"]
     },
     {
       "slug": "circles-and-coordinate-geometry",
       "title": "Coordinate geometry of circles",
-      "summary": "Equation of a circle, tangents, intersections.",
-      "requires": []
+      "summary": "The equation of a circle, finding its centre and radius, tangents and chords, and where a line meets a circle.",
+      "requires": ["quadratics/completing-the-square", "quadratics/the-discriminant", "sequences-and-graphs/parallel-and-perpendicular"]
     },
     {
       "slug": "partial-fractions",
       "title": "Partial fractions",
-      "summary": "Splitting a rational function into simple parts.",
-      "requires": []
+      "summary": "Splitting a rational function into simple fractions with linear denominators, including a repeated factor and improper fractions.",
+      "requires": ["functions-and-graphs/polynomials", "quadratics/algebraic-fractions"]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -200,
+      "title": "Apollonius's Conics",
+      "detail": "Apollonius of Perga writes the Conics, a systematic study of the circle, ellipse, parabola and hyperbola as sections of a cone — the curves whose equations coordinate geometry later describes.",
+      "people": ["Apollonius of Perga"]
+    },
+    {
+      "year": 1637,
+      "title": "Coordinates and the factor theorem",
+      "detail": "In La Géométrie Descartes describes curves by equations in x and y, joining algebra and geometry, and states that if a is a root of a polynomial equation then the polynomial is divisible by x − a.",
+      "people": ["René Descartes"]
+    },
+    {
+      "year": 1692,
+      "title": "The word \"function\"",
+      "detail": "Leibniz uses the Latin word functio in the 1690s for quantities connected with a curve, such as its tangent and its ordinate; the word slowly takes on its modern meaning.",
+      "people": ["Gottfried Wilhelm Leibniz"]
+    },
+    {
+      "year": 1748,
+      "title": "Euler's Introductio",
+      "detail": "Euler's Introductio in analysin infinitorum makes the function the central object of analysis, defining it as an analytic expression in a variable; he had already used the notation f(x).",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1837,
+      "title": "Dirichlet's general function",
+      "detail": "Dirichlet describes a function as any rule that assigns to each x a single value y, whether or not it is given by one formula — essentially the definition used today.",
+      "people": ["Peter Gustav Lejeune Dirichlet"]
+    },
+    {
+      "year": 1841,
+      "title": "The modulus bars",
+      "detail": "Weierstrass introduces the notation |x| for the absolute value of a number.",
+      "people": ["Karl Weierstrass"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "The standard A-level textbook; its chapters on graphs, transformations, the factor theorem and circles match the first half of this course."
+    },
+    {
+      "title": "Edexcel A level Mathematics: Pure Mathematics Year 2",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "The second-year textbook, with chapters on functions, the modulus, inverses and partial fractions."
+    },
+    {
+      "title": "Functions and Graphs",
+      "authors": "I. M. Gelfand, E. G. Glagoleva, E. E. Shnol",
+      "year": 1990,
+      "note": "A short classic from Gelfand's correspondence school: how to read and draw graphs of functions by thinking, not plotting points."
+    },
+    {
+      "title": "Intermediate Algebra",
+      "authors": "Richard Rusczyk, Mathew Crawford",
+      "year": 2008,
+      "note": "Art of Problem Solving textbook covering functions, polynomials, the factor theorem and conics with many harder problems."
+    }
+  ],
   "next": [
     "exponentials-and-logarithms",
     "differentiation"
