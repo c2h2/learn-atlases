@@ -17,9 +17,9 @@
 
 ::: widget venn
 sets: 2
-labels: Football; Swimming
-expr: Football & Swimming
-caption: 图中Football表示足球，Swimming表示游泳。涂色的重叠部分是两样都喜欢的3个孩子。输入`Football | Swimming`，涂出至少喜欢一样的所有孩子；输入`(Football | Swimming)'`，涂出两样都不喜欢的孩子。
+labels: 足球; 游泳
+expr: 足球 & 游泳
+caption: 涂色的重叠部分是两样都喜欢的3个孩子。输入`足球 | 游泳`，涂出至少喜欢一样的所有孩子；输入`(足球 | 游泳)'`，涂出两样都不喜欢的孩子。
 :::
 
 ::: theorem 两组有重叠 {#thm-two}
@@ -112,9 +112,9 @@ $$ {#eq-three}
 
 ::: widget venn
 sets: 3
-labels: Art; Music; Sport
-expr: Art & Music & Sport
-caption: 三个兴趣小组：Art表示美术，Music表示音乐，Sport表示体育。涂色的中间部分是三个小组都参加的孩子。试试`Art & Music`，看看同时参加美术和音乐的所有孩子——注意它包括中间部分。试试`Art - (Music | Sport)`，看看只参加美术的孩子。
+labels: 美术; 音乐; 体育
+expr: 美术 & 音乐 & 体育
+caption: 三个兴趣小组：美术、音乐和体育。涂色的中间部分是三个小组都参加的孩子。试试`美术 & 音乐`，看看同时参加美术和音乐的所有孩子——注意它包括中间部分。试试`美术 - (音乐 | 体育)`，看看只参加美术的孩子。
 :::
 
 ::: example 三个兴趣小组 {#ex-clubs}
