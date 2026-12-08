@@ -273,13 +273,13 @@ You chose 4
 :::
 :::
 
-Because `low` and `high` are parameters, one function serves for an age (0 to 120), a menu choice (1 to 4) or a level (1 to 10). The tracer cannot run `def` or `try`, but it can show the range-check part of the idea on its own:
+Because `low` and `high` are parameters, one function serves for an age (0 to 120), a menu choice (1 to 4) or a level (1 to 10). The tracer cannot run `try`, so the figure leaves out the type check and runs the range-check part of `get_number` on its own, called for a level from 1 to 10:
 
 ::: widget tracer
-code: n = int(input("Level (1-10): ")) | while n < 1 or n > 10: |     print("Please choose from 1 to 10") |     n = int(input("Level (1-10): ")) | print("Starting level", n)
+code: def get_number(prompt, low, high): |     n = int(input(prompt)) |     while n < low or n > high: |         print("Please choose from", low, "to", high) |         n = int(input(prompt)) |     return n | | level = get_number("Level (1-10): ", 1, 10) | print("Starting level", level)
 inputs: 0; 11; 10
 table: changes
-caption: A range check with a `while` loop, fed the inputs 0, 11 and 10 — boundary test data. Step through and watch the condition: 0 and 11 are rejected, 10 is accepted. If the condition were written `n < 1 or n >= 10`, which input would wrongly be rejected?
+caption: A range check with a `while` loop inside a function, fed the inputs 0, 11 and 10 — boundary test data. The call sets `low` to 1 and `high` to 10; the Call stack panel shows them next to `n`. Step through and watch the condition: 0 and 11 are rejected, 10 is accepted and returned. If the condition were written `n < low or n >= high`, which input would wrongly be rejected?
 :::
 
 ::: quiz

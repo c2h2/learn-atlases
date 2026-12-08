@@ -346,13 +346,12 @@ At the moment `price` is running, there are three frames:
 :::
 :::
 
-You can step through the same sequence of calls in the figure: each `push` is a function being called, and each `pop` is a function returning.
+You can step through the same program in the figure. Each call is a step of its own, and the Call stack panel lists the frames, newest on top, each with its own local variables.
 
-::: widget stackqueue
-kind: stack
-capacity: 5
-ops: push main; push order_cost; push price; pop; pop; pop
-caption: The call stack of the shop program. Step through: the main program's frame goes in first, then `order_cost` is called, then `price`. The last frame pushed is the first popped — `price` finishes before `order_cost`, which finishes before the program ends. Every local variable lives in one of these frames and disappears with it.
+::: widget tracer
+code: def price(item): |     if item == "pen": |         return 1.5 |     return 0.8 | | def order_cost(item, quantity): |     each = price(item) |     return each * quantity | | bill = order_cost("pen", 4) | print(bill)
+table: changes
+caption: The call stack of the shop program. Step through: the main program's frame is at the bottom, then `order_cost` is called, then `price`. While `price` runs, the stack is at its fullest: three frames, with an `item` in two of them — compare it with the table in [[#ex-frames]]. The last frame pushed is the first popped: `price` returns 1.5 before `order_cost` has set `each`, and `order_cost` returns 6.0 before `bill` is set. Every local variable lives in one of these frames and disappears with it.
 :::
 
 When an error happens inside a function, Python's traceback is a printout of the call stack at that moment: you saw it in [[#ex-unbound]], with the main program's line first and the line inside `add_point` below it. Reading a traceback from top to bottom follows the calls from the outside in.

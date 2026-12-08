@@ -493,12 +493,12 @@ Output:
 :::
 :::
 
-When the body of a function is only a few lines, it can help to picture what the program would look like with each call replaced by the body it runs. The program in [[#ex-trace]] behaves exactly like `print("***")`, `print("*o*")`, `print("***")`. Here is the menu program of [[#ex-menu-loop]] written out that way, without a function, so you can step through it.
+When the body of a function is only a few lines, it can help to picture what the program would look like with each call replaced by the body it runs. The program in [[#ex-trace]] behaves exactly like `print("***")`, `print("*o*")`, `print("***")`. The figure runs that program exactly as written, so you can check the table above step by step.
 
 ::: widget tracer
-code: for turn in range(3): |     print("Turn", turn + 1) |     print("1. Play") |     print("2. Scores") |     print("3. Quit")
+code: def stars(): |     print("***") | | def frame(): |     stars() |     print("*o*") |     stars() | | frame()
 table: changes
-caption: The menu program with the body of `show_menu` written straight into the loop. Step through it and watch `turn` go 0, 1, 2 while the output grows by four lines each time round. With the function, Python does the same work — it just jumps to the three `print` lines instead of having them written here. Which version would you rather change if a fourth menu option were added?
+caption: The program of [[#ex-trace]], with the same line numbers. Steps 1 and 2 only define `stars` and `frame`; nothing is printed until line 9 calls `frame()`. Watch the Call stack panel: it grows to `frame` with `stars` on top while a star line is printed, and shrinks back when `stars` returns. After the first return `frame` carries on with line 6; after the second it has nothing left to do, so it returns too and the program ends.
 :::
 
 ::: history

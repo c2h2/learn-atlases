@@ -448,6 +448,12 @@ The function keeps "the biggest so far" in `biggest` and updates it whenever it 
 :::
 :::
 
+::: widget tracer
+code: def largest(a, b, c): |     biggest = a |     if b > biggest: |         biggest = b |     if c > biggest: |         biggest = c |     return biggest | | top = largest(7, 12, 9) | print(top)
+table: changes
+caption: The program of [[#ex-trace]], with the same line numbers. Step through and compare each step with the table: the call on line 9 sets the three parameters, the Call stack panel shows the frame of `largest` with its local variables, and `return` hands 12 back to line 9, where it becomes `top`. Then the frame is gone — `a`, `b`, `c` and `biggest` no longer exist. Change the arguments in your head to `largest(7, 5, 9)`: which `if` lines would be true?
+:::
+
 ::: quiz
 Which of these lines use the value returned by `area(3, 4)` (from [[#ex-area]]) correctly to print `"Big room"` when the area is more than 10? Choose all that work.
 - [x] `if area(3, 4) > 10: print("Big room")`

@@ -256,6 +256,13 @@ Output:
 :::
 :::
 
+::: widget tracer
+code: votes = ["space", "jungle", "space", "pirates", "jungle", "space"] | counts = {} | for theme in votes: |     if theme in counts: |         counts[theme] = counts[theme] + 1 |     else: |         counts[theme] = 1 | print(counts)
+vars: theme; counts
+table: changes
+caption: The vote counter of [[#ex-votes]], one line at a time. Each time round, line 4 asks whether `theme` is already a key: a new theme goes through the `else` and is added with the count 1, a theme seen before has its count increased. Check each row of the trace table against the table in the example. Why do the keys stay in the order space, jungle, pirates?
+:::
+
 The `if`–`else` can be shortened with `get`: `counts[theme] = counts.get(theme, 0) + 1` means "take the count so far, or 0 if this theme is new, and add 1". Both versions do the same thing; use whichever you find clearer.
 
 ::: example How often is each letter used? {#ex-letters}
@@ -286,7 +293,7 @@ Looping over a string gives one character at a time. `sorted(counts)` gives the 
 :::
 :::
 
-When the things being counted are small whole numbers — dice scores from 1 to 6, say — a plain list of counters also works, using the number as the index. The figure steps through that version. A dictionary does the same job for **any** kind of key: words, names, colours.
+When the things being counted are small whole numbers — dice scores from 1 to 6, say — a plain list of counters also works, using the number as the index. The second figure steps through that version. A dictionary does the same job for **any** kind of key: words, names, colours.
 
 ::: widget tracer
 code: rolls = [3, 6, 2, 6, 6, 1, 3] | counts = [0, 0, 0, 0, 0, 0, 0] | for r in rolls: |     counts[r] = counts[r] + 1 | for face in range(1, 7): |     print(face, counts[face])
