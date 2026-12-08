@@ -180,7 +180,7 @@ y: -11, 11
 equal: true
 points: 3,4; 4,3; 5,0; 0,5; -3,4; -4,-3; 4,-3; 0,-5
 labels: upper half of the circle; lower half of the circle
-caption: By [[#eq-distance]], the points at distance $r$ from the origin satisfy $x^2 + y^2 = r^2$, so they form a circle. With $r = 5$ the circle passes through the marked grid points such as $(3, 4)$, because $3^2 + 4^2 = 5^2$. Try $r = 10$ and $r = 6.5$, which also pass through grid points (from the triples $(6, 8, 10)$ and $(2.5, 6, 6.5)$).
+caption: By [[#eq-distance]], the points at distance $r$ from the origin satisfy $x^2 + y^2 = r^2$, so they form a circle. With $r = 5$ the circle passes through the marked grid points such as $(3, 4)$, because $3^2 + 4^2 = 5^2$. Try $r = 10$: it also passes through grid points, such as $(6, 8)$, from the triple $(6, 8, 10)$. Then try $r = 6.5$: the circle misses every grid point, because $6.5^2 = 42.25$ is not a whole number.
 :::
 
 ::: quiz
