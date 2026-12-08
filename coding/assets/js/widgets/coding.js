@@ -628,7 +628,7 @@
       const near0 = (v) => (Math.abs(v) < 1e-9 ? 0 : v);
       const parts = [MA.ui.kv(T('Steps'), kk + ' / ' + segs.length), MA.ui.kv('x', MA.fmt(near0(st.x), 4)), MA.ui.kv('y', MA.fmt(near0(st.y), 4)),
         MA.ui.kv(T('Heading'), MA.fmt(near0(hd), 4) + '°'), MA.ui.kv(T('Pen'), st.pen ? T('down') : T('up'))];
-      code.vars.forEach((q, i) => parts.push(MA.ui.kv(q, st.v[i] === undefined ? '–' : MA.fmt(near0(st.v[i]), 4))));
+      code.vars.forEach((q, i) => parts.push(MA.ui.kv(q + ' =', st.v[i] === undefined ? '–' : MA.fmt(near0(st.v[i]), 4))));
       info.set(...parts);
     }
     let spd = clamp(C.num(cfg.speed, 8), 1, 60);
