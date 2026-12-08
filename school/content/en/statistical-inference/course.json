@@ -5,59 +5,173 @@
   "area": "data",
   "level": 4,
   "order": 370,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Conditional probability, the binomial and normal distributions, sampling, and testing claims with data.",
+  "summary": "From tree diagrams and box plots to the binomial and normal distributions, and on to the central question of statistics: when is the evidence in a sample strong enough to reject a claim about the whole population?",
+  "overview": [
+    "This course turns the probability and statistics you already know into tools for drawing conclusions. A doctor reading a test result, a factory checking a batch, a scientist deciding whether a new fertiliser works and a pollster predicting an election all face the same problem: they see only part of the picture — one test, one sample, one experiment — and must say something reliable about the whole. Probability models describe what samples are likely to look like; statistical inference runs that reasoning backwards, from the sample to the population.",
+    "The first three chapters build the foundations. Conditional probability and tree diagrams handle events that depend on each other, including the surprising arithmetic of medical tests. Cumulative frequency graphs, box plots and histograms summarise and compare large data sets with quartiles and frequency density. Sampling explains how to choose a sample that represents a population and how bias creeps in. The middle chapters introduce the two most important probability distributions: the binomial distribution, which counts successes in repeated trials, and the normal distribution, the bell curve that describes heights, measurement errors and averages of many observations. The last two chapters put everything together: hypothesis tests decide whether data give significant evidence against a claim, and correlation and regression measure and model the link between two variables, with a test of whether a correlation is real.",
+    "Each chapter gives precise definitions, proves its rules where the proofs are within reach, and works through exam-style examples step by step. The figures let you run a Galton board, watch sample means pile up into a bell curve, shade areas under distributions and drag points to move a regression line. Work through the quick checks before reading their answers, and use a calculator with statistical functions for the exercises; every exercise has a full solution."
+  ],
   "prerequisites": [
     "probability-and-statistics",
     "quadratics"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Calculate conditional probabilities from tree diagrams, two-way tables and Venn diagrams, test events for independence and reverse a tree diagram to find P(A | B) from P(B | A).",
+    "Find the median, quartiles and interquartile range of raw and grouped data, draw and interpret cumulative frequency graphs, box plots and histograms with unequal class widths, and compare distributions.",
+    "Distinguish populations from samples, describe random, systematic, stratified, quota and opportunity sampling, calculate stratified sample sizes and recognise sources of bias.",
+    "Recognise situations modelled by the binomial distribution B(n, p), calculate individual and cumulative probabilities, and use the mean np and variance np(1 − p).",
+    "Use the normal distribution N(μ, σ²): standardise, find probabilities and inverse probabilities with a calculator or tables, find unknown means and standard deviations, and approximate a binomial distribution with a continuity correction.",
+    "Carry out binomial and normal hypothesis tests: state hypotheses, choose one- or two-tailed tests, find critical regions and p-values, and write conclusions in context.",
+    "Calculate and interpret the least-squares regression line and the product moment correlation coefficient, explain why −1 ≤ r ≤ 1, and test whether a correlation is significant."
+  ],
   "chapters": [
     {
       "slug": "conditional-probability",
       "title": "Conditional probability",
-      "summary": "Tree diagrams, independence, P(A | B).",
-      "requires": []
+      "summary": "Tree diagrams with and without replacement, the multiplication rule, conditional probability P(A | B) from tables and Venn diagrams, independence, and reversing a tree to interpret test results.",
+      "requires": [
+        "probability-and-statistics/listing-outcomes",
+        "probability-and-statistics/venn-diagrams-and-sets"
+      ]
     },
     {
       "slug": "cumulative-frequency-and-box-plots",
       "title": "Cumulative frequency, box plots and histograms",
-      "summary": "Quartiles, interquartile range, frequency density.",
-      "requires": []
+      "summary": "Quartiles and the interquartile range, outliers, box plots for comparing data sets, cumulative frequency graphs for grouped data, and histograms with unequal class widths drawn with frequency density.",
+      "requires": [
+        "probability-and-statistics/averages-and-spread",
+        "probability-and-statistics/grouped-data"
+      ]
     },
     {
       "slug": "sampling",
       "title": "Sampling",
-      "summary": "Populations and samples, sampling methods, bias.",
-      "requires": []
+      "summary": "Populations, censuses and samples, simple random, systematic, stratified, cluster, quota and opportunity sampling, sources of bias, and how sample means vary from sample to sample.",
+      "requires": [
+        "probability-and-statistics/experimental-probability",
+        "probability-and-statistics/averages-and-spread"
+      ]
     },
     {
       "slug": "binomial-distribution",
       "title": "The binomial distribution",
-      "summary": "Counting successes, probabilities, mean.",
-      "requires": []
+      "summary": "Discrete random variables and expectation, the conditions for a binomial model, the formula for P(X = r), cumulative probabilities, and the mean np and variance np(1 − p).",
+      "requires": [
+        "statistical-inference/conditional-probability",
+        "sequences-and-proof/binomial-expansion"
+      ]
     },
     {
       "slug": "normal-distribution",
       "title": "The normal distribution",
-      "summary": "The bell curve, standardising, using tables or a calculator.",
-      "requires": []
+      "summary": "Continuous distributions and the bell curve, the 68–95–99.7 rule, standardising to Z, probabilities and inverse probabilities from a calculator or tables, finding unknown parameters, and approximating the binomial.",
+      "requires": [
+        "statistical-inference/binomial-distribution",
+        "statistical-inference/cumulative-frequency-and-box-plots"
+      ]
     },
     {
       "slug": "hypothesis-testing",
       "title": "Hypothesis testing",
-      "summary": "Null and alternative hypotheses, significance level, binomial and normal tests.",
-      "requires": []
+      "summary": "Null and alternative hypotheses, significance levels, one- and two-tailed tests, critical regions and p-values, binomial tests for a proportion and normal tests for a mean.",
+      "requires": [
+        "statistical-inference/binomial-distribution",
+        "statistical-inference/normal-distribution",
+        "statistical-inference/sampling"
+      ]
     },
     {
       "slug": "correlation-and-regression",
       "title": "Correlation and regression",
-      "summary": "The regression line, the correlation coefficient, testing correlation.",
-      "requires": []
+      "summary": "The least-squares regression line, interpreting its gradient and intercept, the product moment correlation coefficient and why it lies between −1 and 1, and testing whether a correlation is significant.",
+      "requires": [
+        "probability-and-statistics/scatter-graphs",
+        "statistical-inference/hypothesis-testing"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1710,
+      "title": "An early significance test",
+      "detail": "John Arbuthnot notes that more boys than girls were christened in London in each of 82 consecutive years, and argues that if boys and girls were equally likely this would have probability (1/2)^82 — far too small to be chance.",
+      "people": ["John Arbuthnot"]
+    },
+    {
+      "year": 1713,
+      "title": "Ars Conjectandi",
+      "detail": "Jacob Bernoulli's book, published after his death, studies repeated independent trials with two outcomes — the setting of the binomial distribution — and proves the first law of large numbers.",
+      "people": ["Jacob Bernoulli"]
+    },
+    {
+      "year": 1733,
+      "title": "The bell curve appears",
+      "detail": "Abraham de Moivre shows that binomial probabilities for a large number of trials are approximated by the curve now called the normal distribution.",
+      "people": ["Abraham de Moivre"]
+    },
+    {
+      "year": 1763,
+      "title": "Bayes's essay",
+      "detail": "Thomas Bayes's essay on reasoning backwards from observed events to their causes is published after his death by Richard Price; it contains the idea behind Bayes' theorem.",
+      "people": ["Thomas Bayes", "Richard Price"]
+    },
+    {
+      "year": 1805,
+      "title": "Least squares",
+      "detail": "Adrien-Marie Legendre publishes the method of least squares for fitting a curve to observations; Carl Friedrich Gauss publishes his own account in 1809, linking it to the normal distribution of errors.",
+      "people": ["Adrien-Marie Legendre", "Carl Friedrich Gauss"]
+    },
+    {
+      "year": 1896,
+      "title": "The correlation coefficient",
+      "detail": "Building on Francis Galton's work on regression and correlation, Karl Pearson sets out the product moment correlation coefficient used today.",
+      "people": ["Francis Galton", "Karl Pearson"]
+    },
+    {
+      "year": 1925,
+      "title": "Statistical Methods for Research Workers",
+      "detail": "Ronald Fisher's book brings significance tests and p-values to working scientists and popularises the 5% significance level.",
+      "people": ["Ronald Fisher"]
+    },
+    {
+      "year": 1933,
+      "title": "Null and alternative hypotheses",
+      "detail": "Jerzy Neyman and Egon Pearson set out the theory of testing a null hypothesis against an alternative, with the two types of error and critical regions.",
+      "people": ["Jerzy Neyman", "Egon Pearson"]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Art of Statistics: Learning from Data",
+      "authors": "David Spiegelhalter",
+      "year": 2019,
+      "note": "A clear guide to statistical thinking, with careful chapters on probability, sampling, regression and hypothesis testing built on real questions."
+    },
+    {
+      "title": "Statistics",
+      "authors": "David Freedman, Robert Pisani and Roger Purves",
+      "year": 1978,
+      "note": "A classic introductory textbook that explains sampling, the normal curve, regression and tests of significance with very little algebra and a lot of insight."
+    },
+    {
+      "title": "The Lady Tasting Tea: How Statistics Revolutionized Science in the Twentieth Century",
+      "authors": "David Salsburg",
+      "year": 2001,
+      "note": "The story of Fisher, Pearson, Neyman and the other people who created modern statistical inference."
+    },
+    {
+      "title": "The Cartoon Guide to Statistics",
+      "authors": "Larry Gonick and Woollcott Smith",
+      "year": 1993,
+      "note": "A light but accurate illustrated tour of probability, distributions, sampling, confidence and tests."
+    },
+    {
+      "title": "How to Lie with Statistics",
+      "authors": "Darrell Huff",
+      "year": 1954,
+      "note": "A short classic on biased samples, misleading averages and deceptive graphs."
+    }
+  ],
   "next": []
 }
