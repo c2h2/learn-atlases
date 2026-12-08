@@ -5,60 +5,175 @@
   "area": "number",
   "level": 3,
   "order": 210,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Negative numbers, prime factors, powers, roots, standard form and the art of a good approximation.",
+  "summary": "The number skills that algebra is built on: calculating with negative numbers, HCF and LCM from prime factors, powers and roots and the laws of indices, standard form for huge and tiny numbers, and rounding, estimating and error intervals.",
+  "overview": [
+    "This course takes the whole numbers you already know and stretches them in three directions. Downwards, below zero, to the negative integers, with rules for adding, subtracting, multiplying and dividing them that are not arbitrary but forced on us by the patterns of ordinary arithmetic. Inwards, into the structure of numbers: every whole number is built from primes in exactly one way, and that one fact gives quick methods for the highest common factor and lowest common multiple. And upwards, to powers: squares, cubes, roots and the index laws that make powers easy to handle — including the surprising but sensible meanings of a zero or negative index.",
+    "Powers of ten lead to standard form, the way scientists write the mass of the Earth and the width of an atom on one line. The last two chapters are about honesty with numbers: rounding to decimal places and significant figures, estimating a calculation before trusting a calculator, and saying exactly how far a rounded measurement could be from the true value with upper and lower bounds.",
+    "Each chapter explains why its rules work, so you can rebuild a rule you have forgotten instead of guessing. Read the worked examples with a pencil in hand, try the quick checks before reading their answers, and play with the figures: the patterns in them are the reasons behind the rules. The exercises go from routine practice to puzzles and short proofs; all of them have full solutions."
+  ],
   "prerequisites": [
     "factors-and-primes",
     "place-value"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Add, subtract, multiply and divide positive and negative integers, and explain why a negative times a negative is positive.",
+    "Write any whole number as a product of primes in index form and use it to find the HCF and LCM of two or three numbers.",
+    "Solve problems about sharing into equal groups and events that repeat, choosing correctly between HCF and LCM.",
+    "Calculate squares, cubes, square roots and cube roots, and estimate roots that are not whole numbers.",
+    "Use the index laws for multiplying, dividing and raising powers, and explain the meaning of zero and negative indices.",
+    "Write numbers in standard form and multiply, divide, add and subtract numbers given in standard form.",
+    "Round to a given number of decimal places or significant figures and estimate the answer to a calculation.",
+    "Find the upper and lower bounds of rounded or truncated values and write error intervals with inequalities."
+  ],
   "chapters": [
     {
       "slug": "negative-number-arithmetic",
       "title": "Calculating with negative numbers",
-      "summary": "Adding, subtracting, multiplying and dividing integers.",
-      "requires": []
+      "summary": "Adding, subtracting, multiplying and dividing integers, and why two negatives multiply to a positive.",
+      "requires": [
+        "place-value/negative-numbers",
+        "written-methods/order-of-operations"
+      ]
     },
     {
       "slug": "hcf-and-lcm",
       "title": "HCF and LCM",
-      "summary": "Prime factorisation, Venn diagrams of prime factors, uses.",
-      "requires": []
+      "summary": "Prime factorisation in index form, Venn diagrams of prime factors, and using the HCF and LCM to solve problems.",
+      "requires": [
+        "factors-and-primes/prime-factors",
+        "factors-and-primes/factors",
+        "factors-and-primes/multiples"
+      ]
     },
     {
       "slug": "powers-and-roots",
       "title": "Powers and roots",
-      "summary": "Squares, cubes, square and cube roots, estimating roots.",
-      "requires": []
+      "summary": "Squares, cubes and higher powers, square and cube roots, and estimating roots that are not whole numbers.",
+      "requires": [
+        "factors-and-primes/square-and-cube-numbers",
+        "integers-and-powers/negative-number-arithmetic"
+      ]
     },
     {
       "slug": "index-laws",
       "title": "Index laws",
-      "summary": "Multiplying and dividing powers, powers of powers, zero and negative indices.",
-      "requires": []
+      "summary": "Multiplying and dividing powers, powers of powers, and what zero and negative indices mean.",
+      "requires": [
+        "integers-and-powers/powers-and-roots",
+        "integers-and-powers/hcf-and-lcm"
+      ]
     },
     {
       "slug": "standard-form",
       "title": "Standard form",
-      "summary": "Very large and very small numbers, calculating in standard form.",
-      "requires": []
+      "summary": "Writing very large and very small numbers as A × 10ⁿ and calculating with them.",
+      "requires": [
+        "integers-and-powers/index-laws",
+        "place-value/multiplying-by-10-100-1000"
+      ]
     },
     {
       "slug": "rounding-and-estimation",
       "title": "Significant figures and estimation",
-      "summary": "Rounding to significant figures and decimal places, estimating calculations.",
-      "requires": []
+      "summary": "Rounding to decimal places and significant figures, and estimating the answer to a calculation.",
+      "requires": [
+        "place-value/rounding",
+        "decimals-and-percentages/comparing-and-rounding-decimals",
+        "integers-and-powers/standard-form"
+      ]
     },
     {
       "slug": "bounds",
       "title": "Error intervals",
-      "summary": "Upper and lower bounds of rounded and truncated values.",
-      "requires": []
+      "summary": "Upper and lower bounds of rounded and truncated values, error intervals, and bounds of simple calculations.",
+      "requires": [
+        "integers-and-powers/rounding-and-estimation"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid's Elements describes how to find the greatest common measure of two numbers by repeated subtraction (now called the Euclidean algorithm) and proves that there are infinitely many primes.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": -250,
+      "title": "The Sand Reckoner",
+      "detail": "Archimedes invents a system for naming enormous numbers and uses it to estimate how many grains of sand would fill the universe — an early piece of thinking in powers of ten.",
+      "people": ["Archimedes"]
+    },
+    {
+      "year": 263,
+      "title": "Red and black counting rods",
+      "detail": "Liu Hui's commentary on The Nine Chapters on the Mathematical Art explains calculation with positive and negative numbers, shown by red and black counting rods.",
+      "people": ["Liu Hui"]
+    },
+    {
+      "year": 628,
+      "title": "Rules for negative numbers and zero",
+      "detail": "Brahmagupta's Brahmasphutasiddhanta states rules for adding, subtracting and multiplying 'fortunes' (positive numbers), 'debts' (negative numbers) and zero.",
+      "people": ["Brahmagupta"]
+    },
+    {
+      "year": 1484,
+      "title": "Zero and negative exponents",
+      "detail": "Nicolas Chuquet's Triparty en la science des nombres uses exponents for powers of the unknown, including zero and negative exponents.",
+      "people": ["Nicolas Chuquet"]
+    },
+    {
+      "year": 1585,
+      "title": "Decimal fractions",
+      "detail": "Simon Stevin's booklet De Thiende (The Tenth) argues for calculating with decimal fractions, which makes rounding to decimal places part of everyday arithmetic.",
+      "people": ["Simon Stevin"]
+    },
+    {
+      "year": 1637,
+      "title": "Raised numbers for powers",
+      "detail": "René Descartes' La Géométrie writes powers with a small raised number, as in x³, the notation we still use.",
+      "people": ["René Descartes"]
+    },
+    {
+      "year": 1801,
+      "title": "Unique prime factorisation",
+      "detail": "Carl Friedrich Gauss's Disquisitiones Arithmeticae gives the first clear proof that every whole number greater than 1 factorises into primes in only one way.",
+      "people": ["Carl Friedrich Gauss"]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Number Devil: A Mathematical Adventure",
+      "authors": "Hans Magnus Enzensberger",
+      "year": 1997,
+      "note": "A story in which a boy meets prime numbers, powers, roots and patterns in dreams; a gentle and funny companion to this course."
+    },
+    {
+      "title": "Alex's Adventures in Numberland",
+      "authors": "Alex Bellos",
+      "year": 2010,
+      "note": "Popular book about numbers around the world, with chapters on place value, zero and the history of calculation."
+    },
+    {
+      "title": "Prealgebra",
+      "authors": "Richard Rusczyk, David Patrick, Ravi Boppana",
+      "year": 2011,
+      "note": "Art of Problem Solving textbook; thorough chapters on integers, exponents, primes, HCF and LCM with many challenging problems."
+    },
+    {
+      "title": "How to Solve It",
+      "authors": "George Pólya",
+      "year": 1945,
+      "note": "The classic guide to problem solving: understand the problem, make a plan, carry it out, look back."
+    },
+    {
+      "title": "Humble Pi: A Comedy of Maths Errors",
+      "authors": "Matt Parker",
+      "year": 2019,
+      "note": "Real stories of what goes wrong when numbers are rounded, truncated or estimated carelessly."
+    }
+  ],
   "next": [
     "expressions-and-equations",
     "sequences-and-proof"
