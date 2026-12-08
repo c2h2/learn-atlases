@@ -67,7 +67,7 @@ $$
 The factor $a^x$ does not depend on $h$. The other factor, $\dfrac{a^h - 1}{h}$, is the gradient of the chord from $x = 0$ to $x = h$ — and as $h \to 0$ it tends to the gradient at $0$, which is $k_a$. So the gradient at $x$ is $a^x k_a$.
 :::
 
-So every exponential function has a gradient proportional to its own value: the higher the curve, the steeper it climbs, which is exactly what "growing in proportion to its size" means. The constant of proportionality $k_a$ depends on the base, and it equals $1$ exactly when $a = e$. (Showing that the base with $k_a = 1$ is the same number as the limit [[#eq-e]] needs a little more calculus; it is taken up in [[differentiation/exponentials-and-trig]].) Hence:
+So every exponential function has a gradient proportional to its own value: the higher the curve, the steeper it climbs, which is exactly what "growing in proportion to its size" means. The constant of proportionality $k_a$ depends on the base, and it equals $1$ exactly when $a = e$. (That the base with $k_a = 1$ is the same number as the limit [[#eq-e]] is a fact school courses take on trust: proving it needs the careful theory of limits met in a first university calculus course. [[differentiation/exponentials-and-trig]] uses it in the same way.) Hence:
 
 $$
 \text{the gradient of } y = e^x \text{ at every point equals } e^x.
