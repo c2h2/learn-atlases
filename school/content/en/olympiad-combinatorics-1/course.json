@@ -5,60 +5,177 @@
   "area": "olympiad",
   "level": 3,
   "order": 283,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Counting without listing, the pigeonhole principle, invariants, winning strategies and probability puzzles: the first tools of competition combinatorics.",
+  "summary": "Count arrangements and selections with permutations, combinations and clever techniques, read Pascal's triangle as a map of paths, prove existence with the pigeonhole principle, show impossibility with invariants, find winning strategies in games and solve probability puzzles with counting and expected value.",
+  "overview": [
+    "Combinatorics is the mathematics of arrangements: how many ways something can be done, whether something must happen, whether something can ever happen, and who wins a game. Its problems are often stated in a single sentence about people at a party, coins on a table or squares on a chessboard, and need no formulas beyond multiplication. What they need is a good idea — a way of counting that avoids listing, a clever choice of boxes, a quantity that never changes. That is why combinatorics is the part of competition mathematics where a young student with no special knowledge can match an expert.",
+    "The seven chapters build the toolkit step by step. We start with permutations and combinations, the two basic counts, and then learn the techniques that make harder counts manageable: counting the complement, splitting into cases, gluing objects together, and sharing out identical objects with stars and bars. Pascal's triangle connects these counts with paths on a grid. The middle of the course turns from 'how many?' to 'must it happen?' and 'can it happen?': the pigeonhole principle proves that something must exist, and invariants — parity, colourings, remainders — prove that something is impossible. The last two chapters apply all of this to games, where we look for winning strategies by working backwards and by symmetry, and to probability puzzles, where counting meets chance and expected value.",
+    "Each chapter teaches one method at a time and shows it on problems that go from a warm-up to a real competition-style question. Read the worked problems with a pencil: try each one before reading the solution, and afterwards ask what the key idea was. Small cases are your best friend — when a count or a pattern is unclear, try it with 3 or 4 objects first and list everything. The exercises at the end of each chapter are harder than in an ordinary course, and the last ones are often proofs. Getting stuck is normal; a hint and a full solution are always there."
+  ],
   "prerequisites": [
     "olympiad-counting-logic",
     "probability-and-statistics"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Count arrangements and selections with factorials, permutations and combinations, deciding each time whether order matters.",
+    "Use complementary counting, casework, gluing and gaps, and stars and bars to solve counting problems that cannot be listed by hand.",
+    "Count lattice paths, build and use Pascal's triangle, and prove identities about binomial coefficients by counting the same thing in two ways.",
+    "Apply the pigeonhole principle in its general form, choosing the pigeons and the boxes cleverly to prove that something must exist.",
+    "Prove that a process can never reach a given position by finding an invariant: a parity, a colouring or a remainder that never changes.",
+    "Find winning strategies in two-player games by working backwards from the end and by symmetry, and explain why they work.",
+    "Solve probability puzzles by counting equally likely outcomes, using the complement, and calculating expected values with linearity.",
+    "Write a clear, complete combinatorial argument that explains why every case is counted exactly once."
+  ],
   "chapters": [
     {
       "slug": "permutations-and-combinations",
       "title": "Permutations and combinations",
-      "summary": "N!, nCr, with and without order.",
-      "requires": []
+      "summary": "Factorials, arrangements in which order matters, selections in which it does not, and arrangements of letters with repeats.",
+      "requires": [
+        "olympiad-counting-logic/arrangements",
+        "probability-and-statistics/listing-outcomes"
+      ]
     },
     {
       "slug": "counting-techniques",
       "title": "Counting techniques",
-      "summary": "Complementary counting, casework.",
-      "requires": []
+      "summary": "Complementary counting, splitting into cases, gluing and gaps for objects that must or must not sit together, and stars and bars for sharing identical objects.",
+      "requires": [
+        "olympiad-combinatorics-1/permutations-and-combinations",
+        "olympiad-counting-logic/overlaps"
+      ]
     },
     {
       "slug": "paths-and-pascal",
       "title": "Paths and Pascal's triangle",
-      "summary": "Lattice paths, binomial coefficients.",
-      "requires": []
+      "summary": "Counting shortest paths on a grid, Pascal's triangle and its rule, row sums, the hockey stick identity and the binomial coefficients in (1 + x)ⁿ.",
+      "requires": [
+        "olympiad-combinatorics-1/permutations-and-combinations"
+      ]
     },
     {
       "slug": "pigeonhole-principle",
       "title": "The pigeonhole principle",
-      "summary": "The general form and harder uses.",
-      "requires": []
+      "summary": "The pigeonhole principle and its general form, and how to choose pigeons and boxes in problems about numbers, points and friendships.",
+      "requires": [
+        "olympiad-counting-logic/pigeonhole",
+        "olympiad-combinatorics-1/counting-techniques"
+      ]
     },
     {
       "slug": "invariants",
       "title": "Invariants",
-      "summary": "What never changes: colouring and parity arguments.",
-      "requires": []
+      "summary": "Quantities that never change — parity, colourings, remainders and sums — and how they prove that a position can never be reached.",
+      "requires": [
+        "olympiad-combinatorics-1/pigeonhole-principle"
+      ]
     },
     {
       "slug": "games",
       "title": "Games and winning strategies",
-      "summary": "Working backwards, symmetry strategies.",
-      "requires": []
+      "summary": "Winning and losing positions, working backwards from the end, symmetry strategies and strategy stealing in two-player games.",
+      "requires": [
+        "olympiad-combinatorics-1/invariants"
+      ]
     },
     {
       "slug": "probability-puzzles",
       "title": "Probability puzzles",
-      "summary": "Equally likely outcomes, expected value.",
-      "requires": []
+      "summary": "Probability by counting equally likely outcomes, the complement rule, surprising puzzles and expected value with its linearity.",
+      "requires": [
+        "olympiad-combinatorics-1/counting-techniques",
+        "probability-and-statistics/probability-scale"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1150,
+      "title": "Rules for combinations in the Lilavati",
+      "detail": "The Indian mathematician Bhaskara II, in the arithmetic book known as the Lilavati, gave rules for counting permutations and combinations, with examples such as the number of ways of choosing flavours.",
+      "people": ["Bhaskara II"]
+    },
+    {
+      "year": 1261,
+      "title": "The triangle in China",
+      "detail": "Yang Hui printed the triangle of binomial coefficients in his commentary on the Nine Chapters, attributing it to the eleventh-century mathematician Jia Xian. In China it is still called Yang Hui's triangle.",
+      "people": ["Yang Hui", "Jia Xian"]
+    },
+    {
+      "year": 1654,
+      "title": "Pascal and Fermat on chance",
+      "detail": "In letters to each other, Blaise Pascal and Pierre de Fermat solved the problem of how to divide the stakes fairly when a game of chance is stopped early, laying the foundations of probability theory.",
+      "people": ["Blaise Pascal", "Pierre de Fermat"]
+    },
+    {
+      "year": 1657,
+      "title": "Expected value",
+      "detail": "Christiaan Huygens published a short book on reasoning in games of chance, the first printed work on probability, built around the value of a game — what we now call its expected value.",
+      "people": ["Christiaan Huygens"]
+    },
+    {
+      "year": 1665,
+      "title": "Pascal's Treatise on the arithmetical triangle",
+      "detail": "Pascal's treatise on the arithmetical triangle, written around 1654, was published after his death. It proved many properties of the triangle and used them for combinations and probability.",
+      "people": ["Blaise Pascal"]
+    },
+    {
+      "year": 1713,
+      "title": "Ars Conjectandi",
+      "detail": "Jacob Bernoulli's Ars Conjectandi, published after his death, gave a systematic treatment of permutations and combinations and proved the first law of large numbers.",
+      "people": ["Jacob Bernoulli"]
+    },
+    {
+      "year": 1834,
+      "title": "The drawer principle",
+      "detail": "Peter Gustav Lejeune Dirichlet used the pigeonhole principle in number theory; in German it is still called the Schubfachprinzip, the drawer principle, and in many languages it carries his name.",
+      "people": ["Peter Gustav Lejeune Dirichlet"]
+    },
+    {
+      "year": 1901,
+      "title": "The theory of Nim",
+      "detail": "Charles Bouton published a complete analysis of the game of Nim, showing how to decide who wins from any position — one of the first mathematical theories of a game.",
+      "people": ["Charles L. Bouton"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin, Ilia Itenberg",
+      "year": 1996,
+      "note": "Problems and short lessons from Russian mathematics circles for ages 11–14, with excellent chapters on combinatorics, the pigeonhole principle, invariants and games."
+    },
+    {
+      "title": "Introduction to Counting & Probability",
+      "authors": "David Patrick",
+      "year": 2005,
+      "note": "A problem-based textbook from Art of Problem Solving covering permutations, combinations, Pascal's triangle, complementary counting and probability at exactly this level."
+    },
+    {
+      "title": "Problem-Solving Strategies",
+      "authors": "Arthur Engel",
+      "year": 1998,
+      "note": "A large collection of olympiad problems sorted by method, with famous chapters on the invariance principle, the box principle and games; the next step after this course."
+    },
+    {
+      "title": "The Art and Craft of Problem Solving",
+      "authors": "Paul Zeitz",
+      "year": 1999,
+      "note": "A guide to the strategies of problem solving, with chapters on counting, the pigeonhole principle and invariants."
+    },
+    {
+      "title": "A Path to Combinatorics for Undergraduates: Counting Strategies",
+      "authors": "Titu Andreescu, Zuming Feng",
+      "year": 2004,
+      "note": "Counting techniques developed through many competition problems; for strong students who have finished this course."
+    },
+    {
+      "title": "Winning Ways for Your Mathematical Plays",
+      "authors": "Elwyn Berlekamp, John H. Conway, Richard K. Guy",
+      "year": 1982,
+      "note": "The classic work on the mathematics of games, full of games to play and analyse."
+    }
+  ],
   "next": [
     "olympiad-combinatorics-2"
   ]
