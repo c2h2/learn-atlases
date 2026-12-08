@@ -120,12 +120,12 @@ Inserting at the front moves all $4$ elements; inserting in the middle moves $2$
 :::
 :::
 
-The figure runs the same idea one line at a time. Watch the trace table: the value in each slot is copied to the slot on its right, starting from the end, and only then is the front slot overwritten.
+The figure runs the program of [[#ex-insert-moves]] one line at a time. Watch the trace table: the value in each slot is copied to the slot on its right, starting from the end, and only then is the slot at `index` overwritten.
 
 ::: widget tracer
-code: xs = [12, 25, 31, 47, 0] | n = 4 | new = 5 | i = n | while i > 0: |     xs[i] = xs[i - 1] |     i = i - 1 | xs[0] = new | n = n + 1 | print(xs)
-vars: i; xs; n
-caption: Inserting 5 at the front of an array that holds four values (the 0 at the end is the spare slot). Step through and count how many times the line xs[i] = xs[i - 1] runs. Then imagine the array held 1000 values. Can you see why the loop must count downwards from n rather than upwards from 0?
+code: def insert_at(xs, n, index, item): |     """Insert item at position index of an array holding n items; return moves.""" |     moves = 0 |     i = n |     while i > index: |         xs[i] = xs[i - 1] |         moves += 1 |         i -= 1 |     xs[index] = item |     return moves | | marks = [12, 25, 31, 47, None, None] | print(insert_at(marks, 4, 0, 5), marks) | marks = [12, 25, 31, 47, None, None] | print(insert_at(marks, 4, 2, 28), marks) | marks = [12, 25, 31, 47, None, None] | print(insert_at(marks, 4, 4, 50), marks)
+vars: i; xs; moves
+caption: The three insertions of [[#ex-insert-moves]] (the comment on line 6 left out). Step through the first call, which inserts 5 at the front, and count how many times the line xs[i] = xs[i - 1] runs. In the Call stack panel, `marks` in the main program changes with `xs`: they are two names for the same list, so the function shifts the caller's array in place. The second call moves only two elements and the third none. Then imagine the array held 1000 values. Can you see why the loop must count downwards from n rather than upwards from index?
 :::
 
 ## Python lists are dynamic arrays

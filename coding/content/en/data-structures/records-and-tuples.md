@@ -314,10 +314,10 @@ As a rule of thumb: start with a dataclass for a record type you will use in man
 
 Most real data is a collection of records of one type: a class list, a library catalogue, a table of fixtures. In Python that is a list of records, and the parallel-array bug from the start of the chapter disappears, because each record carries all its fields with it wherever it moves.
 
-Before the full program, here is the core idea on a small scale, with each record stored as a two-element list `[name, mark]` (the program tracer below cannot run classes, so it uses lists). Watch how `best` refers to a whole record, so the name and the mark can never come apart.
+Before the full program, here is the core idea on a small scale, with each record stored as a plain tuple `(name, mark)` (the program tracer below cannot run classes, so it uses tuples). Watch how `best` refers to a whole record, so the name and the mark can never come apart.
 
 ::: widget tracer
-code: pupils = [["Ava", 62], ["Ben", 48], ["Chloe", 75], ["Dev", 55]] | best = pupils[0] | for p in pupils: |     if p[1] > best[1]: |         best = p | print(best[0], best[1])
+code: pupils = [("Ava", 62), ("Ben", 48), ("Chloe", 75), ("Dev", 55)] | best = pupils[0] | for p in pupils: |     if p[1] > best[1]: |         best = p | print(best[0], best[1])
 vars: p; best
 caption: Finding the record with the highest mark. Step through and watch best: it changes from Ava's record to Chloe's, and the comparison on line 4 only ever looks at field 1, the mark. Why is it enough to start with best = pupils[0] instead of a mark of 0? (Think about a test in which every mark is negative.)
 :::

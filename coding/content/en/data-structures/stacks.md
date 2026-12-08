@@ -263,12 +263,12 @@ Output:
 
 The three unbalanced strings fail for the three different reasons in the algorithm: `([)]` has a wrong kind of bracket (the `)` meets `[` on top), `((x)` leaves an opener on the stack, and `x)(` meets a closer with an empty stack. Each character is pushed and popped at most once, so the algorithm is $O(n)$ for a text of $n$ characters.
 
-The figure runs the same algorithm line by line on a short text that is *not* balanced. Watch the stack grow and shrink, and predict which check will catch the error.
+The figure runs the same function line by line on a short text that is *not* balanced. Watch the stack grow and shrink, and predict which check will catch the error.
 
 ::: widget tracer
-code: text = "[(x)]{" | stack = [] | ok = True | for ch in text: |     if ch in "([{": |         stack.append(ch) |     elif ch in ")]}": |         if len(stack) == 0: |             ok = False |         else: |             top = stack.pop() |             if top + ch != "()" and top + ch != "[]" and top + ch != "{}": |                 ok = False | if len(stack) > 0: |     ok = False | print(ok)
-vars: ch; stack; top; ok
-caption: Bracket matching on "[(x)]{". The stack holds the openers still waiting to be closed. Every closer pops one opener and checks that the two form a pair. Which line finally sets ok to False here? Change nothing, but think: what would happen with "[(x])"?
+code: PAIRS = {")": "(", "]": "[", "}": "{"} | | def balanced(text): |     stack = [] |     for ch in text: |         if ch in "([{": |             stack.append(ch) |         elif ch in ")]}": |             if not stack: |                 return False |             if stack.pop() != PAIRS[ch]: |                 return False |     return not stack | | print(balanced("[(x)]{"))
+vars: ch; stack
+caption: The function `balanced` from above (without its comments), called on "[(x)]{". The stack holds the openers still waiting to be closed. Every closer pops one opener and compares it with `PAIRS[ch]`, the opener that belongs to it. Which line finally makes the function return False here? Change nothing, but think: what would happen with "[(x])"?
 :::
 
 ## Evaluating postfix expressions
