@@ -5,59 +5,176 @@
   "area": "olympiad",
   "level": 4,
   "order": 410,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Inverses, Fermat and Euler, the Chinese remainder theorem, Pell's equation, prime powers and quadratic residues: the number theory of national olympiads.",
+  "summary": "The second course in competition number theory: arithmetic modulo n, Fermat's little theorem, Euler's theorem and orders, the Chinese remainder theorem, Diophantine equations solved by parametrisation and infinite descent, the exact power of a prime in factorials and in differences of powers, quadratic residues and Wilson's theorem, and a toolkit of strategies for full olympiad problems.",
+  "overview": [
+    "This course takes the remainders, primes and equations of the first number theory course and turns them into the machinery used in national olympiads and at the start of IMO preparation. The questions get sharper. Not just \"what is the remainder of $2^{100}$ modulo 7?\" but \"for which $n$ does $n$ divide $2^n - 1$?\"; not just \"does this equation have a solution?\" but \"find all of them, and prove there are no more\". The answers rely on a handful of theorems that every olympiad student knows by heart: Fermat's little theorem, Euler's theorem, the Chinese remainder theorem, Legendre's formula, the lifting-the-exponent lemma, Wilson's theorem and Euler's criterion.",
+    "The seven chapters are ordered so that each one uses the previous ones. We start with arithmetic modulo n as a number system of its own: inverses, linear congruences and fast powers. Then come Fermat's little theorem and Euler's theorem with the totient function and the order of an element; the Chinese remainder theorem, which solves several congruences at once and splits a problem modulo n into problems modulo prime powers; Diophantine equations, with all Pythagorean triples, Pell's equation and the method of infinite descent; the exact power of a prime that divides a factorial, a binomial coefficient or a difference of powers; and quadratic residues, which decide which numbers are squares modulo a prime. The last chapter brings everything together on full problems and discusses how to choose a method.",
+    "Every theorem is proved, because in olympiad number theory the proofs are the methods: the argument behind Fermat's little theorem, for example, is used again and again in problems. Each section shows a method on two or three worked problems, from a warm-up to a competition-style question. Try each problem before reading its solution, and afterwards write down in one sentence what the key idea was. The exercises are harder than in an ordinary course and most of the last ones are proofs; a hint and a full solution are always given, but the time you spend stuck before reading them is where the learning happens."
+  ],
   "prerequisites": [
     "olympiad-number-theory-1",
     "sequences-and-proof"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Find inverses modulo n with Euclid's algorithm, solve linear congruences completely and compute large powers modulo n by repeated squaring.",
+    "Prove and apply Fermat's little theorem and Euler's theorem, compute Euler's totient function and use the order of an element to answer questions about powers.",
+    "Solve systems of congruences with the Chinese remainder theorem, including systems whose moduli are not coprime, and use it to construct numbers with given properties.",
+    "Find all Pythagorean triples, generate the solutions of Pell's equation and prove that equations have no solutions by infinite descent.",
+    "Compute the exact power of a prime dividing a factorial, a binomial coefficient or a difference of powers with Legendre's formula, Kummer's theorem and the lifting-the-exponent lemma.",
+    "Decide which numbers are squares modulo a prime using Euler's criterion, and prove and use Wilson's theorem.",
+    "Choose a strategy for an unfamiliar number theory problem and write a complete, rigorous solution."
+  ],
   "chapters": [
     {
       "slug": "modular-arithmetic",
       "title": "Modular arithmetic",
-      "summary": "Inverses, linear congruences.",
-      "requires": []
+      "summary": "Residue classes, inverses found with Euclid's algorithm, all solutions of a linear congruence, and fast powers by repeated squaring.",
+      "requires": [
+        "olympiad-number-theory-1/congruences",
+        "olympiad-number-theory-1/gcd-and-euclid"
+      ]
     },
     {
       "slug": "fermat-and-euler",
       "title": "Fermat's little theorem and Euler's theorem",
-      "summary": "Orders, the totient function.",
-      "requires": []
+      "summary": "Why a^(p−1) ≡ 1 modulo a prime p, Euler's totient function and its generalisation to any modulus, and the order of an element.",
+      "requires": [
+        "olympiad-number-theory-2/modular-arithmetic",
+        "olympiad-number-theory-1/primes-and-divisors"
+      ]
     },
     {
       "slug": "chinese-remainder-theorem",
       "title": "The Chinese remainder theorem",
-      "summary": "Systems of congruences (孙子定理).",
-      "requires": []
+      "summary": "Solving several congruences at once (孙子定理), moduli that are not coprime, and splitting a problem modulo n into prime powers.",
+      "requires": [
+        "olympiad-number-theory-2/modular-arithmetic",
+        "olympiad-number-theory-2/fermat-and-euler"
+      ]
     },
     {
       "slug": "diophantine-equations",
       "title": "Diophantine equations",
-      "summary": "Pythagorean triples, Pell-type equations, infinite descent.",
-      "requires": []
+      "summary": "All Pythagorean triples, Pell's equation x² − dy² = 1, and proving that equations have no solutions by infinite descent.",
+      "requires": [
+        "olympiad-number-theory-1/integer-equations",
+        "olympiad-number-theory-2/modular-arithmetic",
+        "sequences-and-proof/proof-by-contradiction"
+      ]
     },
     {
       "slug": "prime-powers",
       "title": "Prime powers in factorials",
-      "summary": "Legendre's formula, lifting the exponent.",
-      "requires": []
+      "summary": "The exact power of a prime in n! and in binomial coefficients (Legendre's formula and Kummer's theorem), and the lifting-the-exponent lemma.",
+      "requires": [
+        "olympiad-number-theory-1/primes-and-divisors",
+        "olympiad-number-theory-1/digits-and-bases",
+        "olympiad-number-theory-2/fermat-and-euler"
+      ]
     },
     {
       "slug": "quadratic-residues",
       "title": "Quadratic residues",
-      "summary": "Squares modulo p, Wilson's theorem.",
-      "requires": []
+      "summary": "Which numbers are squares modulo a prime, Euler's criterion, when −1 is a square, and Wilson's theorem.",
+      "requires": [
+        "olympiad-number-theory-2/fermat-and-euler",
+        "olympiad-number-theory-1/parity-and-squares"
+      ]
     },
     {
       "slug": "nt-problem-solving",
       "title": "Solving olympiad number theory problems",
-      "summary": "Strategies and worked problems.",
-      "requires": []
+      "summary": "Strategies for unfamiliar problems — small cases, the right modulus, the smallest prime divisor, size arguments and Vieta jumping — on full worked problems.",
+      "requires": [
+        "olympiad-number-theory-2/chinese-remainder-theorem",
+        "olympiad-number-theory-2/diophantine-equations",
+        "olympiad-number-theory-2/prime-powers",
+        "olympiad-number-theory-2/quadratic-residues"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 628,
+      "title": "Brahmagupta's composition",
+      "detail": "In the Brāhmasphuṭasiddhānta, Brahmagupta showed how to combine two solutions of an equation of the form Nx² + k = y² into a new one, which lets one solution of x² − Ny² = 1 produce infinitely many.",
+      "people": ["Brahmagupta"]
+    },
+    {
+      "year": 1247,
+      "title": "Qin Jiushao's general method",
+      "detail": "Qin Jiushao's Mathematical Treatise in Nine Sections (数书九章) gave the \"great extension\" method (大衍求一术) for solving systems of remainder conditions in general, extending the single problem of the much earlier Sunzi Suanjing.",
+      "people": ["Qin Jiushao"]
+    },
+    {
+      "year": 1640,
+      "title": "Fermat's little theorem",
+      "detail": "In a letter to Frénicle de Bessy, Pierre de Fermat stated that a prime p divides a^(p−1) − 1 whenever p does not divide a, without giving a proof.",
+      "people": ["Pierre de Fermat"]
+    },
+    {
+      "year": 1657,
+      "title": "Fermat's challenge on x² − Ny² = 1",
+      "detail": "Fermat challenged other mathematicians, including William Brouncker and John Wallis in England, to solve x² − Ny² = 1 in whole numbers; Brouncker found a general method. Euler later attributed the equation to John Pell by mistake, and the name stuck.",
+      "people": ["Pierre de Fermat", "William Brouncker", "John Wallis"]
+    },
+    {
+      "year": 1763,
+      "title": "Euler's theorem",
+      "detail": "Leonhard Euler, who had already published proofs of Fermat's little theorem, generalised it to every modulus n using the number of integers up to n that are coprime to n — the function now called Euler's totient φ(n).",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1770,
+      "title": "Wilson's theorem",
+      "detail": "Edward Waring published the statement that (p − 1)! + 1 is divisible by every prime p, crediting his student John Wilson; neither had a proof. Joseph-Louis Lagrange gave the first proof in 1771.",
+      "people": ["Edward Waring", "John Wilson", "Joseph-Louis Lagrange"]
+    },
+    {
+      "year": 1801,
+      "title": "Disquisitiones Arithmeticae",
+      "detail": "Carl Friedrich Gauss's book set out the theory of congruences, quadratic residues and primitive roots, and contained his proof of the law of quadratic reciprocity.",
+      "people": ["Carl Friedrich Gauss"]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Higher Arithmetic",
+      "authors": "H. Davenport",
+      "year": 1952,
+      "note": "A short, beautifully written introduction to number theory: congruences, quadratic residues, Pell's equation and continued fractions."
+    },
+    {
+      "title": "104 Number Theory Problems: From the Training of the USA IMO Team",
+      "authors": "Titu Andreescu, Dorin Andrica, Zuming Feng",
+      "year": 2007,
+      "note": "A compact theory section on exactly the topics of this course, followed by graded problems with full solutions."
+    },
+    {
+      "title": "An Introduction to Diophantine Equations",
+      "authors": "Titu Andreescu, Dorin Andrica, Ion Cucurezeanu",
+      "year": 2010,
+      "note": "Methods for equations in integers — factorising, modular arithmetic, descent, Pell's equation — with many olympiad problems."
+    },
+    {
+      "title": "Problem-Solving Strategies",
+      "authors": "Arthur Engel",
+      "year": 1998,
+      "note": "A classic training book for olympiad students; its number theory chapter is a rich source of practice problems."
+    },
+    {
+      "title": "An Introduction to the Theory of Numbers",
+      "authors": "Ivan Niven, Herbert S. Zuckerman, Hugh L. Montgomery",
+      "year": 1991,
+      "note": "A thorough university textbook (fifth edition) that proves everything in this course and goes much further."
+    },
+    {
+      "title": "A Classical Introduction to Modern Number Theory",
+      "authors": "Kenneth Ireland, Michael Rosen",
+      "year": 1982,
+      "note": "For readers who want to see where congruences and quadratic residues lead in university mathematics."
+    }
+  ],
   "next": []
 }
