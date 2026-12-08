@@ -239,7 +239,7 @@ Or use the shortcut: $(x + 1) \times 4 - 1 = 31$, so $(x + 1) \times 4 = 32$, $x
 :::
 
 ::: exercise {#exr-triangle-back level=3 check="8"}
-With the operation $a \triangle b$ from the exercise above ("add $b$ numbers in a row, starting at $a$"), find $x$ when $x \triangle 6 = 63$.
+With the operation $a \triangle b$ from an earlier exercise ("add $b$ numbers in a row, starting at $a$"), find $x$ when $x \triangle 6 = 63$.
 ::: hint
 The six numbers are $x, x + 1, \dots, x + 5$. Use Gauss's pairing from [[olympiad-calculation/gauss-sums]], or compare with $0 + 1 + 2 + 3 + 4 + 5$.
 :::
