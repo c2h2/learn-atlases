@@ -253,18 +253,18 @@ The passing marks are $72, 55, 91, 47$, with mean $66.25$; Asha and Dara are abo
 :::
 :::
 
-Step through the original and the refactored logic (written without functions, which the tracer does not run) and compare.
+Step through the original and the refactored program and compare.
 
 ::: widget tracer
-code: marks = [72, 38, 55, 91, 47] | t = 0 | c = 0 | for x in marks: |     if x >= 40: |         t = t + x |         c = c + 1 | a = t / c | r = [] | for x in marks: |     if x >= 40: |         if x > a: |             r.append(x) | print(r)
+code: def f(l): |     t = 0 |     c = 0 |     for x in l: |         if x[1] >= 40: |             t = t + x[1] |             c = c + 1 |     if c > 0: |         a = t / c |     else: |         a = 0 |     r = [] |     for x in l: |         if x[1] >= 40: |             if x[1] > a: |                 r.append(x[0]) |     return r | | print(f([("Asha", 72), ("Ben", 38), ("Chen", 55), ("Dara", 91), ("Eli", 47)]))
 vars: x; t; c; a; r
-caption: The original logic, on the marks only. Every variable name is a single letter, and the pass test `x >= 40` appears twice. Watch `a` become 66.25 and `r` collect 72 and 91. Then step through the refactored version below: the same output, and the trace table is readable without a key.
+caption: The original function `f` from the start of the chapter. Every variable name is a single letter, and the pass test `x[1] >= 40` appears twice. Watch `a` become 66.25 and `r` collect "Asha" and "Dara". Then step through the refactored version below: the same output, and the trace table is readable without a key.
 :::
 
 ::: widget tracer
-code: PASS_MARK = 40 | marks = [72, 38, 55, 91, 47] | passes = [] | for mark in marks: |     if mark >= PASS_MARK: |         passes.append(mark) | average = sum(passes) / len(passes) | above = [] | for mark in passes: |     if mark > average: |         above.append(mark) | print(above)
-vars: mark; passes; average; above
-caption: The refactored logic. The passes are collected once, so the second loop needs no pass test; the names say what each value means. Both programs print [72, 91]. Same behaviour, different structure: that is refactoring.
+code: PASS_MARK = 40 | | def passed(results): |     """Return the (name, mark) pairs whose mark is at least PASS_MARK.""" |     return [(name, mark) for name, mark in results if mark >= PASS_MARK] | | def mean_mark(results): |     """Return the mean mark of a list of (name, mark) pairs; 0 if it is empty.""" |     if not results: |         return 0 |     return sum(mark for name, mark in results) / len(results) | | def above_average_passes(results): |     """Return the names of students who passed with a mark above the passing average.""" |     passes = passed(results) |     average = mean_mark(passes) |     return [name for name, mark in passes if mark > average] | | print(above_average_passes([("Asha", 72), ("Ben", 38), ("Chen", 55), ("Dara", 91), ("Eli", 47)])) | print(above_average_passes([]), above_average_passes([("Ben", 38)]))
+vars: passes; average; results
+caption: The refactored program of [[#ex-refactor]]. Watch the Call stack panel: `above_average_passes` calls `passed` and then `mean_mark`, each with its own `results`, and each comprehension is a single step. The pass test is written once, and the names say what each value means. The last line runs the two edge-case tests: `mean_mark` takes its `if not results` branch and returns 0 instead of dividing by zero. Both programs print ['Asha', 'Dara']. Same behaviour, different structure: that is refactoring.
 :::
 
 ## Code smells {#sec-smells}

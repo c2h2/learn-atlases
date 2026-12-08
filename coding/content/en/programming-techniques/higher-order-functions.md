@@ -93,6 +93,12 @@ Inside `apply_to_all`, the parameter `f` holds whatever function was passed, and
 :::
 :::
 
+::: widget tracer
+code: def apply_to_all(f, xs): |     """Return a new list holding f(x) for each x in xs.""" |     result = [] |     for x in xs: |         result.append(f(x)) |     return result | | def double(x): |     return x * 2 | | print(apply_to_all(double, [3, 1, 4])) | print(apply_to_all(len, ["map", "filter", "sorted"])) | print(apply_to_all(str.upper, ["a", "bc"]))
+vars: x; result
+caption: The program of [[#ex-apply-to-all]]. Look at the first call: `apply_to_all(<function double>, [3, 1, 4])` — the function itself is handed over, not a number. Each time line 5 runs `f(x)`, `double` is called and its frame appears on top of the Call stack, then returns its answer to `append`. In the second and third calls `f` is the built-in `len` or `str.upper`: line 5 is the same, but the work is done inside Python, in a single step.
+:::
+
 Functions stored in a dictionary give a neat replacement for a long `if`/`elif` chain, called a **dispatch table**: look the function up by a key, then call it.
 
 ::: example A calculator with a dispatch table {#ex-dispatch}

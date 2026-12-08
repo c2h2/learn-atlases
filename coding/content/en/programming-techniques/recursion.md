@@ -108,12 +108,11 @@ factorial(3) returns 6
 
 The output has two halves. On the way **down** (the *winding* phase), each call makes a smaller call and waits; four frames pile up. On the way **up** (the *unwinding* phase), the base case returns $1$, and each waiting call finishes its multiplication in turn: $1 \times 1 = 1$, $2 \times 1 = 2$, $3 \times 2 = 6$. The multiplications happen in the opposite order to the calls — last in, first out.
 
-::: widget stackqueue
-kind: stack
-capacity: 6
-ops: push factorial(3); push factorial(2); push factorial(1); push factorial(0); pop; pop; pop; pop
-values: factorial(3); factorial(2); factorial(1); factorial(0)
-caption: The call stack while `factorial(3)` runs. Each push is a call that starts and must wait; each pop is a call that returns its value to the frame below it. Step through and match each step to a line of the printed output above. The stack is highest — four frames — at the moment the base case runs.
+::: widget tracer
+code: def factorial(n, depth=0): |     pad = "    " * depth |     print(pad + "factorial(" + str(n) + ") called") |     if n == 0: |         result = 1 |     else: |         result = n * factorial(n - 1, depth + 1) |     print(pad + "factorial(" + str(n) + ") returns " + str(result)) |     return result | | factorial(3)
+vars: n; depth; result
+table: changes
+caption: The program above, run by the tracer. Watch the Call stack panel: each call of `factorial` pushes a new frame with its own `n`, and the calls on line 7 wait with no `result` yet. The stack is highest — four `factorial` frames above the main program — when the base case runs. Then each `return` pops the top frame and hands its value to line 7 of the frame below, which finishes its multiplication. Match each step to a line of the printed output.
 :::
 
 ::: example A call stack diagram {#ex-stack-diagram}
