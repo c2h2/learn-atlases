@@ -5,59 +5,158 @@
   "area": "number",
   "level": 1,
   "order": 20,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Putting together and taking away: adding and subtracting numbers to 100.",
+  "summary": "Children learn what adding and subtracting mean, learn number bonds to 10 and 20, see how adding and subtracting undo each other, and use number lines and tens and ones to add and subtract numbers to 100 and solve story problems.",
+  "overview": [
+    "This course is written for a child aged about five to seven reading with a parent or teacher. It starts with what adding means: putting two groups together and counting how many there are, or counting on from a number. Then it builds the facts every child uses again and again: the number bonds that make 10 and 20. Subtraction comes next, in its two everyday meanings: taking some away, and finding the difference between two numbers. The chapter on fact families shows that adding and subtracting are two sides of the same idea.",
+    "The last three chapters use these facts to work with bigger numbers. The number line turns adding and subtracting into hops, first in ones and then in tens, with a clever stop at the next 10 on the way. Two-digit numbers are split into tens and ones and added part by part. The final chapter puts everything to work on short story problems: reading carefully, deciding whether to add or subtract, and checking the answer.",
+    "Read each lesson together, a little at a time. Use real things wherever you can: buttons, toy cars, pasta shapes, fingers. Let the child move the pictures in the figures and say out loud what they see. Short, frequent practice of number bonds (a few minutes a day) helps far more than long sessions. Every exercise has a full answer, and most can be checked by typing in a number."
+  ],
   "prerequisites": [
     "counting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Add two small numbers by putting groups together and by counting on from the bigger number.",
+    "Read and write number sentences with the +, − and = signs, and explain what the = sign means.",
+    "Recall the number bonds to 10 and use them to find the bonds to 20 and to add quickly.",
+    "Subtract by taking away and by finding the difference, and choose the easier way for a problem.",
+    "Write the four facts of a fact family and use them to find a missing number.",
+    "Add and subtract on a number line with hops of ones and tens, bridging through 10.",
+    "Add and subtract two-digit numbers by working with tens and ones, and add three numbers in a clever order.",
+    "Solve one-step story problems by choosing to add or subtract, and check the answer."
+  ],
   "chapters": [
     {
       "slug": "what-adding-means",
       "title": "What adding means",
-      "summary": "Putting together and counting on, the + and = signs, adding zero.",
-      "requires": []
+      "summary": "Adding as putting two groups together and as counting on, the + and = signs, and what happens when we add zero.",
+      "requires": [
+        "counting/counting-to-20"
+      ]
     },
     {
       "slug": "number-bonds",
       "title": "Number bonds",
-      "summary": "Pairs that make 10 and 20, using bonds to add quickly.",
-      "requires": []
+      "summary": "The pairs of numbers that make 10 and 20, and how knowing them helps us add quickly.",
+      "requires": [
+        "adding-subtracting/what-adding-means"
+      ]
     },
     {
       "slug": "subtracting",
       "title": "Taking away and finding the difference",
-      "summary": "Subtraction as take-away and as difference, the − sign.",
-      "requires": []
+      "summary": "Subtraction as taking away and as finding the difference between two numbers, and the − sign.",
+      "requires": [
+        "adding-subtracting/what-adding-means",
+        "counting/comparing-numbers"
+      ]
     },
     {
       "slug": "fact-families",
       "title": "Fact families",
-      "summary": "Addition and subtraction undo each other, order in addition, missing-number problems.",
-      "requires": []
+      "summary": "How adding and subtracting undo each other, why the order of adding does not matter, and how to find a missing number.",
+      "requires": [
+        "adding-subtracting/number-bonds",
+        "adding-subtracting/subtracting"
+      ]
     },
     {
       "slug": "adding-on-the-number-line",
       "title": "Adding and subtracting on a number line",
-      "summary": "Hops of ones and tens, bridging through 10.",
-      "requires": []
+      "summary": "Adding and subtracting with hops of ones and tens on a number line, and bridging through 10.",
+      "requires": [
+        "counting/number-line",
+        "adding-subtracting/number-bonds",
+        "adding-subtracting/subtracting"
+      ]
     },
     {
       "slug": "two-digit-numbers",
       "title": "Adding and subtracting two-digit numbers",
-      "summary": "Tens and ones separately, adding three numbers.",
-      "requires": []
+      "summary": "Adding and subtracting two-digit numbers by working with the tens and the ones separately, and adding three numbers.",
+      "requires": [
+        "counting/tens-and-ones",
+        "adding-subtracting/adding-on-the-number-line"
+      ]
     },
     {
       "slug": "word-problems",
       "title": "Word problems",
-      "summary": "Reading a story, choosing add or subtract, checking an answer.",
-      "requires": []
+      "summary": "Reading a short story, choosing whether to add or subtract, working it out and checking the answer.",
+      "requires": [
+        "adding-subtracting/fact-families",
+        "adding-subtracting/two-digit-numbers"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "The Rhind papyrus",
+      "detail": "The Egyptian scribe Ahmes copies a book of arithmetic problems, now called the Rhind Mathematical Papyrus. In Egyptian hieroglyphs, numbers were written with separate signs for ones, tens and hundreds, so adding meant putting the signs together and swapping ten of one sign for one of the next.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": 628,
+      "title": "Rules for zero",
+      "detail": "The Indian mathematician Brahmagupta writes down rules for calculating with zero, including that adding zero to a number leaves the number unchanged.",
+      "people": [
+        "Brahmagupta"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Liber Abaci",
+      "detail": "Leonardo of Pisa, known as Fibonacci, publishes Liber Abaci, which shows European readers how to calculate with the Hindu–Arabic digits 0 to 9 that we use today.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1489,
+      "title": "The + and − signs in print",
+      "detail": "Johannes Widmann's arithmetic book for merchants, printed in Leipzig, is the first printed book known to use the signs + and −.",
+      "people": [
+        "Johannes Widmann"
+      ]
+    },
+    {
+      "year": 1557,
+      "title": "The equals sign",
+      "detail": "Robert Recorde invents the = sign in his book The Whetstone of Witte, choosing two parallel lines because no two things can be more equal.",
+      "people": [
+        "Robert Recorde"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "For teachers and parents: how a deep understanding of subtraction with regrouping and other basic topics helps children learn."
+    },
+    {
+      "title": "Mathematical Mindsets",
+      "authors": "Jo Boaler",
+      "year": 2016,
+      "note": "For parents and teachers: number sense, flexible ways of adding, and why speed drills are not the goal."
+    },
+    {
+      "title": "Elevator Magic",
+      "authors": "Stuart J. Murphy",
+      "year": 1997,
+      "note": "A picture book from the MathStart series: subtracting floors on a lift ride."
+    },
+    {
+      "title": "The I Hate Mathematics! Book",
+      "authors": "Marilyn Burns",
+      "year": 1975,
+      "note": "Playful number puzzles and activities to do at home."
+    }
+  ],
   "next": [
     "groups-and-sharing",
     "written-methods"
