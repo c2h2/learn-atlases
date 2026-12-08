@@ -53,6 +53,8 @@ $T = [
     'English Language Atlas' => '英语图谱',
     'Quant Trading Atlas' => '量化交易图谱',
     'European History Atlas' => '欧洲史图谱',
+    'School Maths Atlas' => '中小学数学图谱',
+    'School mathematics from Year 1 to the end of school (ages 5–18): counting and calculation, fractions and ratio, algebra and functions, geometry and measurement, statistics and probability, calculus and mechanics, with an Olympiad track of competition mathematics at every stage. Every English lesson is written; the Chinese translation is in progress.' => '从一年级到高中毕业（5–18 岁）的中小学数学：数与运算、分数与比、代数与函数、图形与度量、统计与概率、微积分与力学，每个学段还有一条奥数（竞赛数学）路线。全部英文课文已经写好，中文译文正在编写中。',
     'European history in depth: evidence and argument, Greece and Rome, medieval Europe, the reformations, states and empires, revolutions, industry and nations, the world wars, and Europe since 1945. For study, not a national myth. Every lesson is written, in English and Chinese.' => '深入讲解欧洲史：证据与论证、希腊与罗马、中世纪欧洲、宗教改革、国家与帝国、革命、工业与民族、两次世界大战，以及1945年以来的欧洲。供学习，不是民族神话。全部课文均已写成，有中文和英文两种版本。',
     'Systematic trading research: market data, performance and risk, trend, mean reversion and momentum, portfolio construction, orders and execution, backtesting and walk-forward validation. For education, not investment advice. Every lesson is written, in English and Chinese.' => '系统化交易研究：市场数据、绩效与风险、趋势、均值回归与动量、组合构建、订单与执行、回测与前推验证。仅供教育学习，不构成投资建议。全部课文均已写成，有中文和英文两种版本。',
     'English for learners, especially Chinese speakers, from level A1 to C2: pronunciation, vocabulary and grammar, reading and writing up to academic papers, listening and speaking, the history and varieties of English, and English–Chinese translation. Every lesson is written, in English and Chinese.' => '面向英语学习者、尤其是以中文为母语者的英语课程，从 A1 到 C2 级：语音、词汇与语法，直至学术论文的阅读与写作，听说，英语的历史与变体，以及英汉互译。全部课文均已写成，有中文和英文两种版本。',
@@ -97,7 +99,7 @@ foreach (glob(__DIR__ . '/medicine/content/en/*/*.md') ?: [] as $f) {
 }
 // curriculum skeletons: course and chapter counts, and how many English lessons are on disk
 $sk = [];
-foreach (['llm', 'chemistry', 'cs', 'biology', 'mechanical', 'economics', 'earth', 'english', 'quant', 'europe'] as $dir) {
+foreach (['llm', 'chemistry', 'cs', 'biology', 'mechanical', 'economics', 'earth', 'english', 'quant', 'europe', 'school'] as $dir) {
     $src = 'en';
     $sk[$dir] = ['courses' => 0, 'chapters' => 0, 'written' => count(glob(__DIR__ . "/$dir/content/$src/*/*.md") ?: [])];
     foreach (glob(__DIR__ . "/$dir/content/en/*/course.json") ?: [] as $f) {
@@ -157,6 +159,16 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
       <h2><?= $h($t('Maths Atlas')) ?></h2>
       <p><?= $h($t('University mathematics in depth: logic and proof, calculus and analysis, linear and abstract algebra, probability and statistics, differential equations, complex analysis, topology and geometry. Definitions, theorems with proofs, worked examples, interactive figures and exercises with full solutions.')) ?></p>
       <dl><div><dt><?= $mCourses ?></dt><dd><?= $h($t('courses')) ?></dd></div><div><dt><?= $mChapters ?></dt><dd><?= $h($t('chapters')) ?></dd></div><div><dt><?= $mFigures ?></dt><dd><?= $h($t('interactive figures')) ?></dd></div></dl>
+      <span class="open"><?= $h($t('Open')) ?> →</span>
+    </a>
+    <a class="card" href="school/<?= $L ?>">
+      <svg class="motif" viewBox="0 0 300 70" aria-hidden="true">
+        <path d="M16 58 H284" class="curve"/>
+        <?= $skDots([[30, 58], [70, 48], [110, 40], [150, 32], [190, 26], [230, 20], [270, 14]], 6) ?>
+      </svg>
+      <h2><?= $h($t('School Maths Atlas')) ?></h2>
+      <p><?= $h($t('School mathematics from Year 1 to the end of school (ages 5–18): counting and calculation, fractions and ratio, algebra and functions, geometry and measurement, statistics and probability, calculus and mechanics, with an Olympiad track of competition mathematics at every stage. Every English lesson is written; the Chinese translation is in progress.')) ?></p>
+      <?= $skStats('school') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
     <a class="card" href="physics/<?= $L ?>">
