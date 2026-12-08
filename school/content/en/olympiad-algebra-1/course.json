@@ -5,59 +5,173 @@
   "area": "olympiad",
   "level": 3,
   "order": 281,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Identities, clever equations, absolute values, first inequalities and telescoping sums: the first tools of competition algebra.",
+  "summary": "Use algebraic identities to calculate and factorise, solve equations with substitution and symmetry, handle absolute values, prove inequalities from squares and AM–GM, add up sequences by telescoping, and model word problems with equations.",
+  "overview": [
+    "Competition algebra is not about long calculations. It is about seeing a structure — a difference of squares hidden in a sum, a symmetric system that is really a quadratic, a sum whose terms cancel in pairs — and using it to turn a hard-looking problem into a short one. This course takes the algebra you know from school (expanding brackets, factorising, solving linear and quadratic equations) and shows how to use it with that kind of insight, and how to write the reasons down as a proof.",
+    "The seven chapters build one toolkit. We start with the identities that appear everywhere: squares and cubes of sums, the difference of squares, and some clever factorisations. Then come equations that yield to a trick — substitution, symmetry, adding the equations of a system; absolute values and distances on the number line; the first inequalities, all of which grow from one fact: a square is never negative; sequences and sums, where telescoping makes long sums collapse; word problems that need a careful choice of unknown; and finally the properties of straight lines and parabolas that competitions like to test.",
+    "Each chapter teaches one method at a time and shows it on problems that go from a warm-up to a real competition-style question. Read the worked problems with a pencil: try each one before reading the solution, and when you read the solution, ask what the key idea was. The exercises at the end are harder than in an ordinary course, and the last ones are often proofs. Getting stuck is normal; a hint and a full solution are always there."
+  ],
   "prerequisites": [
     "expressions-and-equations"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use the identities for squares and cubes of sums, the difference of squares and the sum and difference of cubes to calculate quickly and to factorise.",
+    "Solve equations and systems by substitution, by using symmetry and by combining the equations cleverly.",
+    "Solve equations and inequalities with absolute values, both by cases and by thinking of distances on the number line.",
+    "Prove inequalities using the fact that squares are never negative, and use AM–GM for two numbers to find largest and smallest values.",
+    "Add arithmetic and geometric sequences, and evaluate sums and products by telescoping.",
+    "Set up and solve equations for harder word problems about ages, speeds, work, mixtures and digits.",
+    "Use the gradient, the vertex and the symmetry of lines and parabolas to solve competition problems.",
+    "Write a clear, complete argument for an algebra problem, checking every case and every solution."
+  ],
   "chapters": [
     {
       "slug": "algebraic-identities",
       "title": "Useful identities",
-      "summary": "Squares of sums, difference of squares, sums of cubes, clever factorising.",
-      "requires": []
+      "summary": "Squares of sums, the difference of squares, sums and differences of cubes, and clever factorisations used for quick calculation and proofs.",
+      "requires": [
+        "expressions-and-equations/expanding-brackets",
+        "expressions-and-equations/factorising"
+      ]
     },
     {
       "slug": "clever-equations",
       "title": "Equations with tricks",
-      "summary": "Substitution, symmetry, systems of equations.",
-      "requires": []
+      "summary": "Solving equations by substitution and systems by symmetry, by the sum and product of the unknowns, and by adding or multiplying the equations.",
+      "requires": [
+        "olympiad-algebra-1/algebraic-identities",
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "absolute-value",
       "title": "Absolute value",
-      "summary": "Equations and inequalities with |x|, distance on the number line.",
-      "requires": []
+      "summary": "The absolute value as distance on the number line, and equations and inequalities with |x| solved by cases and by distances.",
+      "requires": [
+        "expressions-and-equations/inequalities",
+        "olympiad-algebra-1/clever-equations"
+      ]
     },
     {
       "slug": "first-inequalities",
       "title": "First inequalities",
-      "summary": "Squares are never negative, AM–GM for two numbers.",
-      "requires": []
+      "summary": "Proving inequalities from the fact that squares are never negative, and AM–GM for two numbers with its use for largest and smallest values.",
+      "requires": [
+        "olympiad-algebra-1/algebraic-identities",
+        "expressions-and-equations/inequalities"
+      ]
     },
     {
       "slug": "telescoping-sums",
       "title": "Sequences and sums",
-      "summary": "Telescoping sums, arithmetic and geometric patterns.",
-      "requires": []
+      "summary": "Sums of arithmetic and geometric sequences, and telescoping sums and products in which almost everything cancels.",
+      "requires": [
+        "olympiad-algebra-1/algebraic-identities",
+        "sequences-and-graphs/sequences"
+      ]
     },
     {
       "slug": "algebra-word-problems",
       "title": "Word problems with algebra",
-      "summary": "Setting up equations for harder problems.",
-      "requires": []
+      "summary": "Choosing unknowns and setting up equations for harder problems about ages, digits, speeds, work, mixtures and clocks.",
+      "requires": [
+        "olympiad-algebra-1/clever-equations",
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "competition-graphs",
       "title": "Lines and parabolas in competitions",
-      "summary": "Properties of linear and quadratic functions.",
-      "requires": []
+      "summary": "Gradients and intercepts of lines, the vertex and axis of symmetry of a parabola, intersections and tangency, and largest and smallest values.",
+      "requires": [
+        "olympiad-algebra-1/first-inequalities",
+        "sequences-and-graphs/gradient-and-intercept"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian algebra",
+      "detail": "Clay tablets from the Old Babylonian period contain problems that we would write as quadratic equations and systems, such as finding the sides of a rectangle from its area and the sum of its sides, solved by steps equivalent to completing the square.",
+      "people": []
+    },
+    {
+      "year": -300,
+      "title": "Euclid's geometric algebra",
+      "detail": "Book II of Euclid's Elements states identities such as (a + b)² = a² + b² + 2ab as facts about squares and rectangles, with geometric proofs.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": 250,
+      "title": "Diophantus' Arithmetica",
+      "detail": "Diophantus of Alexandria, probably in the third century AD, wrote the Arithmetica, a collection of problems solved with an early symbolic notation for an unknown and its powers.",
+      "people": ["Diophantus"]
+    },
+    {
+      "year": 820,
+      "title": "Al-jabr",
+      "detail": "Muhammad ibn Musa al-Khwarizmi wrote his book on calculation by al-jabr (restoring) and al-muqabala (balancing), which gave algebra its name and solved linear and quadratic equations systematically.",
+      "people": ["Muhammad ibn Musa al-Khwarizmi"]
+    },
+    {
+      "year": 1591,
+      "title": "Letters for numbers",
+      "detail": "François Viète used letters both for unknown quantities and for given ones, so that a whole family of equations could be solved at once.",
+      "people": ["François Viète"]
+    },
+    {
+      "year": 1631,
+      "title": "The symbols < and >",
+      "detail": "The inequality signs < and > appeared in Thomas Harriot's book on algebra, Artis analyticae praxis, published ten years after his death.",
+      "people": ["Thomas Harriot"]
+    },
+    {
+      "year": 1637,
+      "title": "Equations become curves",
+      "detail": "In La Géométrie, René Descartes described curves by equations in two unknowns, joining algebra and geometry; lines and parabolas became graphs of equations.",
+      "people": ["René Descartes"]
+    },
+    {
+      "year": 1821,
+      "title": "AM–GM for any number of terms",
+      "detail": "In his Cours d'analyse, Augustin-Louis Cauchy proved that the arithmetic mean of any number of non-negative numbers is at least their geometric mean, starting from the case of two numbers.",
+      "people": ["Augustin-Louis Cauchy"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin, Ilia Itenberg",
+      "year": 1996,
+      "note": "Problems and short lessons from Russian mathematics circles for ages 11–14, with chapters on inequalities and on solving problems with algebra."
+    },
+    {
+      "title": "Algebra",
+      "authors": "I. M. Gelfand, A. Shen",
+      "year": 1993,
+      "note": "A short, playful book by a great mathematician that treats school algebra with real insight; many of its problems fit this course."
+    },
+    {
+      "title": "Introduction to Algebra",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "A problem-based textbook from Art of Problem Solving covering everything in this course, with many competition-style exercises."
+    },
+    {
+      "title": "The Art and Craft of Problem Solving",
+      "authors": "Paul Zeitz",
+      "year": 1999,
+      "note": "A guide to the strategies of problem solving, with chapters on algebra, telescoping and inequalities."
+    },
+    {
+      "title": "Problem-Solving Strategies",
+      "authors": "Arthur Engel",
+      "year": 1998,
+      "note": "A large collection of olympiad problems sorted by method, including inequalities and sequences; the next step after this course."
+    }
+  ],
   "next": [
     "olympiad-algebra-2"
   ]
