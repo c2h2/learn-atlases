@@ -40,6 +40,7 @@ How a local type is wired up:
 | `fsm` | a finite state machine as circles and arrows (vending machine, turnstile, string matcher), fed one symbol at a time by buttons or a fixed input; accepting states, accept / reject, stuck on a missing arrow | `states`, `start`, `accept`, `transitions`, `input`, `buttons` | theory-of-computation |
 | `knn` | points of 2–3 groups (given, or seeded clusters), a new point to drag; its k nearest neighbours vote; optional decision regions; groups differ by shape and colour | `points`, `labels`, `classes`, `n`, `seed`, `k`, `query`, `region`, `xlabel`, `ylabel` | ai-basics, ai-and-machine-learning |
 | `packets` | a message cut into numbered packets crossing a small router network by seeded routes and link times, arriving out of order and reassembled; optionally one is lost and resent | `message`, `size`, `lose`, `seed` | how-the-internet-works, networks-and-security |
+| `flowchart` | a flowchart with standard shapes (rounded start/stop, process rectangle, input/output parallelogram, decision diamond, subroutine), laid out top to bottom by itself; loops are routed up the side; decision arrows labelled; optional run mode steps through it, highlighting the current box and arrow, working out conditions and assignments and showing variables, inputs used and output | `nodes`, `edges`, `run`, `inputs`, `vars`, `maxsteps`, `speed` | — |
 
 The tracer's interpreter runs a subset of Python 3:
 
@@ -75,6 +76,29 @@ generators (`yield`), the walrus `:=`, triple-quoted strings. Function objects a
 variable lists. Run-time errors (`NameError`, `UnboundLocalError`, `ZeroDivisionError`, `IndexError`,
 `KeyError`, `TypeError`, `ValueError`, `AttributeError`, `AssertionError`, `RecursionError`) appear at
 the line that caused them.
+
+The flowchart:
+
+- **Boxes** `id,kind,label` separated by `;`: kinds `start`, `stop` (also `end`, `terminator`), `process`,
+  `io` (also `input`, `output`), `decision`, `subroutine`. Everything after the second comma is the label
+  (spaces and commas allowed); a `|` in it separates the shown label from the code to run.
+- **Arrows** `from>to` or `from>to,label`; `a>b>c` is a chain; with no `edges` the boxes are joined in order.
+  Only a decision may have two arrows out.
+- **Layout:** a depth-first search from the first terminator marks the arrows that go back to a box still
+  being explored (loops); the rest are layered by longest path, long arrows get a waypoint per layer, each
+  box sits under the box it was reached from, and the first arrow listed out of a decision goes straight
+  down while the other leaves from a side corner. Loop arrows run up a lane on the side with fewer boxes
+  in the way and enter the target from the side (a box looping to itself re-enters at the top).
+- **Run mode** (`run`, on by default when `inputs` or `vars` is given) uses the tracer's interpreter
+  (`pyParse`/`pyRun` with a shared variable map — no `eval`): a process box runs its label as one Python
+  statement (`x = x + 1`, `a, b = b, a`); an io box `Input a, b` (also Read / Enter / Get / 输入 / 读入) takes the
+  next values from `inputs` (numbers become numbers), `Output expr` (also Print / Display / Show / Write /
+  输出 / 打印 / 显示) prints; a decision evaluates its label without a trailing `?` / `吗？` / leading `Is`;
+  its true arrow is the one labelled Yes / True / Y / 是 / 对 (or the other of a No / False / 否 arrow, else the first).
+  Pseudocode `←`, `≥ ≤ ≠ × ÷`, `AND OR NOT TRUE FALSE MOD DIV` and Chinese quotes and brackets are converted
+  outside strings, and in a decision a single `=` means `==`. A label the figure cannot run is an error
+  when the figure is drawn; run-time errors (NameError …), running out of input and `maxsteps` stop the run with a
+  message at that box.
 
 Rules: no network access, no user code execution with `eval`; every figure is deterministic or
 seeded; text labels come from parameters so the Chinese lesson can translate them.

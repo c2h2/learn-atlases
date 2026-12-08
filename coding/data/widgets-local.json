@@ -545,6 +545,46 @@
         }
       },
       "example": "message: MEET ME AT THE PARK\nsize: 4\nlose: 3"
+    },
+    "flowchart": {
+      "file": "coding",
+      "title": "Flowchart",
+      "zh": "流程图",
+      "desc": "A flowchart drawn with the standard shapes: rounded terminators (Start, Stop), rectangles for processes, parallelograms for input and output, diamonds for decisions, and arrows between them. The boxes are laid out top to bottom by themselves; an arrow that goes back up (a loop) is drawn up the side. Arrows out of a decision carry labels such as Yes and No. With run on, the reader steps through the flowchart: the current box lights up, conditions and assignments are worked out, and the variables, inputs used and output are shown.",
+      "zh_desc": "用标准图形画出的流程图：圆角的起止框（开始、结束）、表示处理的矩形、表示输入输出的平行四边形、表示判断的菱形，以及它们之间的箭头。方框会自动从上到下排好；往回指的箭头（循环）沿侧边画回上方。从判断框出来的箭头带有“是”“否”之类的标签。打开 run 后，读者可以一步一步地走完流程图：当前的方框会高亮，条件和赋值会被算出来，并显示变量、已用的输入和输出。",
+      "params": {
+        "nodes": {
+          "type": "list",
+          "desc": "the boxes, separated by ;, each id,kind,label — kind is start or stop (rounded terminator), process (rectangle), io (parallelogram), decision (diamond) or subroutine; the label may contain spaces and commas. In run mode the label is also the code (x = x + 1, Input age, Output total, age >= 12?); when it is not, put the code after | (Is it raining? | rain == 1). Pseudocode ← ≥ ≤ ≠ AND OR NOT are understood"
+        },
+        "edges": {
+          "type": "list",
+          "desc": "the arrows, separated by ;, each from>to or from>to,label (e.g. s>a; d>y,Yes; d>e,No); a>b>c is a chain. Arrows out of a decision need labels; the first one listed goes straight down. Default: the boxes in order"
+        },
+        "run": {
+          "type": "bool",
+          "desc": "step through the flowchart, showing variables and output (default: true when inputs or vars is given)"
+        },
+        "inputs": {
+          "type": "list",
+          "desc": "values read by input boxes in turn, separated by ; (whole numbers and decimals become numbers)"
+        },
+        "vars": {
+          "type": "list",
+          "desc": "starting values, e.g. total = 0; n = 5"
+        },
+        "maxsteps": {
+          "type": "int",
+          "default": "200",
+          "desc": "stop a run after this many boxes (10–1000), for loops that never end"
+        },
+        "speed": {
+          "type": "num",
+          "default": "1.5",
+          "desc": "boxes per second when running, 0.5–10"
+        }
+      },
+      "example": "nodes: s,start,Start; a,io,Input n; b,process,total = 0; c,process,i = 1; d,decision,i <= n?; e,process,total = total + i; f,process,i = i + 1; g,io,Output total; h,stop,Stop\nedges: s>a>b>c>d; d>e,Yes; e>f; f>d; d>g,No; g>h\ninputs: 4\nrun: true"
     }
   }
 }

@@ -1,5 +1,5 @@
 /* School Coding Atlas — figures made for this atlas.
-   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm, knn, packets.
+   gridrobot, turtle, binary, pixels, sorter, searcher, gates, tracer, caesar, stackqueue, fsm, knn, packets, flowchart.
    Keys and defaults: data/widgets.json (merged from data/widgets-local.json by tools/mkatlas.py).
    Every visible string goes through MA.t; the Chinese text is in inc/lang/zh-figures-local.php.
    No network, no eval: programs in parameters are parsed and run by the small interpreters below. */
@@ -1713,15 +1713,16 @@
     if (a === '^') return fill.repeat(Math.floor(pad / 2)) + pre + body + fill.repeat(pad - Math.floor(pad / 2));
     return fill.repeat(pad) + pre + body;
   }
-  function pyRun(prog, inputs, maxSteps, maxDepth) {
+  /** env (optional, used by flowchart): { vars: Map } kept between runs; inputs is then a queue shared between runs. */
+  function pyRun(prog, inputs, maxSteps, maxDepth, env) {
     maxDepth = maxDepth || 50;
-    const G = { name: '', label: null, vars: new Map(), locals: null, globals: null, parent: null };
+    const G = { name: '', label: null, vars: env ? env.vars : new Map(), locals: null, globals: null, parent: null };
     const stack = [G];
     const cur = () => stack[stack.length - 1];
     let depth = 0;
     const steps = [];
     let out = '';
-    const inQ = inputs.slice();
+    const inQ = env ? inputs : inputs.slice();
     let stopped = false;
     const STOP = {};
     const snapF = (f) => { const m = new Map(); f.vars.forEach((v, k) => { if (!(v instanceof PyFn)) m.set(k, pyRepr(v)); }); return m; };
@@ -2919,5 +2920,376 @@
       const i = MA.ui.info(st);
       i.set(MA.ui.kv(T('Packets'), String(chunks.length)), MA.ui.kv(T('Characters per packet'), String(size)), T('The number on a link is the time it takes to cross it.'));
     }
+  });
+
+  // ------------------------------------------------------------------ flowchart
+  const FC_KINDS = { start: 'term', stop: 'term', end: 'term', terminator: 'term', process: 'process', io: 'io', input: 'io', output: 'io', decision: 'decision', subroutine: 'sub' };
+  const FC_YES = /^(yes|y|true|t|是|对|真|✓)$/i, FC_NO = /^(no|n|false|f|否|不|不是|假|✗)$/i;
+  /** Text width estimate for a 14px label (CJK characters are wider). */
+  function fcWidth(s) { let w = 0; for (const ch of s) w += ch.codePointAt(0) >= 0x2e80 ? 14.2 : /[A-Z0-9mw]/.test(ch) ? 9 : /[il.,:;'|! ]/.test(ch) ? 4.2 : 7.6; return w; }
+  function fcWrap(s, maxW) {
+    const lines = [];
+    let cur = '';
+    const pieces = s.match(/[⺀-￿]|[^\s⺀-￿]+|\s+/g) || [];
+    pieces.forEach((pc) => {
+      if (/^\s+$/.test(pc)) { if (cur) cur += ' '; return; }
+      const tryS = cur + pc;
+      if (cur && fcWidth(tryS.trim()) > maxW) { lines.push(cur.trim()); cur = pc; } else cur = tryS;
+    });
+    if (cur.trim()) lines.push(cur.trim());
+    return lines.length ? lines : [''];
+  }
+  /** Pseudocode and Chinese punctuation to the Python the tracer runs; string literals are left alone. */
+  function fcPy(src, cond) {
+    let out = '', q = '';
+    let seg = '';
+    const flush = () => {
+      let t = seg.replace(/←/g, '=').replace(/≥/g, '>=').replace(/≤/g, '<=').replace(/≠/g, '!=').replace(/×/g, '*').replace(/÷/g, '/')
+        .replace(/（/g, '(').replace(/）/g, ')').replace(/，/g, ',').replace(/：/g, ':')
+        .replace(/\bAND\b/g, 'and').replace(/\bOR\b/g, 'or').replace(/\bNOT\b/g, 'not').replace(/\bTRUE\b/g, 'True').replace(/\bFALSE\b/g, 'False')
+        .replace(/\bMOD\b/g, '%').replace(/\bDIV\b/g, '//');
+      if (cond) t = t.replace(/(^|[^=<>!])=(?!=)/g, '$1==');
+      out += t; seg = '';
+    };
+    for (const ch0 of src) {
+      const ch = ch0 === '“' || ch0 === '”' ? '"' : ch0 === '‘' || ch0 === '’' ? "'" : ch0;
+      if (q) { out += ch; if (ch === q) q = ''; } else if (ch === '"' || ch === "'") { flush(); q = ch; out += ch; } else seg += ch;
+    }
+    flush();
+    return out.trim();
+  }
+  MA.widget('flowchart', (stage, cfg) => {
+    setup(stage, cfg);
+    // ---- parse
+    const nodes = [], byId = new Map();
+    C.list(C.str(cfg.nodes, 's,start,Start; a,io,Input age; d,decision,age >= 12?; y,io,Output "You can ride"; n,io,Output "Too young"; e,stop,Stop')).forEach((q) => {
+      const m = /^\s*([A-Za-z0-9_]+)\s*,\s*([A-Za-z]+)\s*,(.*)$/.exec(q);
+      if (!m) throw new Error('a box must be id,kind,label — got ' + q);
+      const kind = FC_KINDS[m[2].toLowerCase()];
+      if (!kind) throw new Error('unknown kind ' + m[2] + ' (start, stop, process, io, decision, subroutine)');
+      if (byId.has(m[1])) throw new Error('two boxes with id ' + m[1]);
+      const bar = m[3].indexOf('|');
+      const label = (bar >= 0 ? m[3].slice(0, bar) : m[3]).trim();
+      const code = bar >= 0 ? m[3].slice(bar + 1).trim() : null;
+      byId.set(m[1], nodes.length);
+      nodes.push({ i: nodes.length, id: m[1], kind, label, code, ins: [], outs: [] });
+    });
+    if (nodes.length < 1 || nodes.length > 30) throw new Error('1–30 boxes');
+    const edges = [];
+    const addEdge = (a, b, lab) => {
+      if (!byId.has(a)) throw new Error('edges: unknown box ' + a);
+      if (!byId.has(b)) throw new Error('edges: unknown box ' + b);
+      const e = { i: edges.length, from: byId.get(a), to: byId.get(b), label: lab };
+      edges.push(e);
+      nodes[e.from].outs.push(e);
+      nodes[e.to].ins.push(e);
+    };
+    const eSrc = C.list(cfg.edges);
+    if (eSrc.length) eSrc.forEach((q) => {
+      const c = q.indexOf(',');
+      const chain = (c >= 0 ? q.slice(0, c) : q).split(/-?>/).map((x) => x.trim());
+      const lab = c >= 0 ? q.slice(c + 1).trim() : '';
+      if (chain.length < 2 || chain.some((x) => !x)) throw new Error('an arrow must be from>to or from>to,label — got ' + q);
+      for (let j = 0; j + 1 < chain.length; j++) addEdge(chain[j], chain[j + 1], lab);
+    });
+    else for (let j = 0; j + 1 < nodes.length; j++) addEdge(nodes[j].id, nodes[j + 1].id, '');
+    nodes.forEach((n) => {
+      if (n.kind === 'decision' ? n.outs.length > 2 : n.outs.length > 1) throw new Error('box ' + n.id + ': ' + (n.kind === 'decision' ? 'a decision has at most two arrows out' : 'only a decision may have more than one arrow out'));
+    });
+    const root = Math.max(0, nodes.findIndex((n) => n.kind === 'term'));
+
+    // ---- layout: depth-first search finds the loops (arrows back up); the rest is layered top to bottom
+    const state = new Array(nodes.length).fill(0), pre = new Array(nodes.length).fill(-1), parentE = new Array(nodes.length).fill(null), post = [];
+    let preN = 0;
+    function dfs(u) {
+      state[u] = 1; pre[u] = preN++;
+      nodes[u].outs.forEach((e) => {
+        if (state[e.to] === 1) e.back = true;
+        else if (state[e.to] === 0) { parentE[e.to] = e; dfs(e.to); }
+      });
+      state[u] = 2; post.push(u);
+    }
+    dfs(root);
+    nodes.forEach((n) => { if (!state[n.i]) dfs(n.i); });
+    const layer = new Array(nodes.length).fill(0);
+    post.slice().reverse().forEach((u) => nodes[u].outs.forEach((e) => { if (!e.back) layer[e.to] = Math.max(layer[e.to], layer[u] + 1); }));
+    const nL = Math.max(...layer) + 1;
+    // boxes: size from the wrapped label
+    const LH = 18, SL = 14;
+    nodes.forEach((n) => {
+      n.lines = fcWrap(n.label, n.kind === 'decision' ? 130 : 170);
+      const tw = Math.max(...n.lines.map(fcWidth)), th = n.lines.length * LH;
+      if (n.kind === 'decision') {
+        const b = th / 2 + 20, a = (tw / 2 + 8) / (1 - th / 2 / b);
+        n.w = Math.max(2 * a, 96); n.h = 2 * b;
+      } else {
+        n.h = th + 24;
+        n.w = Math.max(tw + 30 + (n.kind === 'io' ? 2 * SL : 0) + (n.kind === 'sub' ? 16 : 0), n.kind === 'term' ? 84 : 96);
+      }
+      n.side = n.kind === 'io' ? n.w / 2 - SL / 2 : n.w / 2; // half-width at the middle height
+      n.layer = layer[n.i];
+    });
+    // long arrows pass through invisible points, one per layer they cross
+    const items = nodes.slice(); // real boxes and the invisible points
+    edges.forEach((e) => {
+      e.path = [nodes[e.from]];
+      if (!e.back) for (let l = layer[e.from] + 1; l < layer[e.to]; l++) {
+        const d = { dummy: true, w: 12, h: 0, side: 6, layer: l, edge: e, key: pre[e.to] };
+        items.push(d); e.path.push(d);
+      }
+      e.path.push(nodes[e.to]);
+    });
+    nodes.forEach((n) => { n.key = pre[n.i]; });
+    const anchor = (it) => {
+      if (it.dummy) { const p = it.edge.path; return p[p.indexOf(it) - 1]; }
+      const pe = parentE[it.i];
+      if (!pe || pe.back) return null;
+      return pe.path[pe.path.length - 2];
+    };
+    const rows = [];
+    for (let l = 0; l < nL; l++) rows.push(items.filter((it) => it.layer === l));
+    const GAPX = 34, GAPY = 46;
+    rows.forEach((row) => {
+      row.forEach((it) => { const a = anchor(it); it.want = a ? a.x : 0; });
+      row.sort((p, q) => p.want - q.want || p.key - q.key);
+      let prev = null;
+      row.forEach((it) => { it.x = prev ? Math.max(it.want, prev.x + prev.w / 2 + it.w / 2 + (prev.dummy || it.dummy ? GAPX / 2 : GAPX)) : it.want; prev = it; });
+    });
+    let yTop = 0;
+    const rowTop = [], rowBot = [];
+    rows.forEach((row, l) => {
+      const h = Math.max(30, ...row.map((it) => it.h));
+      rowTop[l] = yTop; rowBot[l] = yTop + h;
+      row.forEach((it) => { it.y = yTop + h / 2; });
+      yTop += h + GAPY;
+    });
+    // ports: which side an arrow leaves from
+    const used = nodes.map(() => ({ L: false, R: false }));
+    nodes.forEach((n) => {
+      const fw = n.outs.filter((e) => !e.back).map((e) => ({ e, dx: e.path[1].x - n.x }));
+      fw.sort((p, q) => Math.abs(p.dx) - Math.abs(q.dx));
+      fw.forEach((f, j) => {
+        if (j === 0 || Math.abs(f.dx) < n.side + 4) f.e.port = 'B';
+        else { f.e.port = f.dx < 0 ? 'L' : 'R'; used[n.i][f.e.port] = true; }
+      });
+    });
+    const backs = edges.filter((e) => e.back).sort((p, q) => (layer[p.from] - layer[p.to]) - (layer[q.from] - layer[q.to]));
+    const lanes = { L: [], R: [] };
+    backs.forEach((e) => {
+      const u = nodes[e.from], v = nodes[e.to];
+      const cnt = (sd) => [u, v].reduce((s, n) => s + rows[n.layer].filter((it) => it !== n && (sd === 'L' ? it.x < n.x : it.x > n.x)).length, 0);
+      const free = (sd) => !used[u.i][sd] && !used[v.i][sd];
+      let sd = cnt('L') <= cnt('R') ? 'L' : 'R';
+      if (!free(sd) && free(sd === 'L' ? 'R' : 'L')) sd = sd === 'L' ? 'R' : 'L';
+      e.port = sd;
+      const span = items.filter((it) => it.layer >= v.layer && it.layer <= u.layer);
+      const room = 26 + (e.label ? fcWidth(e.label) * 0.86 + 8 : 0);
+      let x = sd === 'L' ? Math.min(...span.map((it) => it.x - it.side)) - room : Math.max(...span.map((it) => it.x + it.side)) + room;
+      lanes[sd].forEach((o) => { if (!(o.lo > u.layer || o.hi < v.layer)) x = sd === 'L' ? Math.min(x, o.x - 14) : Math.max(x, o.x + 14); });
+      lanes[sd].push({ lo: v.layer, hi: u.layer, x });
+      e.lane = x;
+    });
+    // arrow routes
+    edges.forEach((e) => {
+      const u = nodes[e.from], v = nodes[e.to], pts = [];
+      const sgn = e.port === 'L' ? -1 : 1;
+      if (e.back) {
+        if (u === v) pts.push([u.x + sgn * u.side, u.y], [e.lane, u.y], [e.lane, u.y - u.h / 2 - 14], [u.x, u.y - u.h / 2 - 14], [u.x, u.y - u.h / 2]); // back into the top
+        else pts.push([u.x + sgn * u.side, u.y], [e.lane, u.y], [e.lane, v.y], [v.x + sgn * v.side, v.y]);
+        e.labAt = [u.x + sgn * (u.side + 6), u.y - 10, sgn < 0 ? 'end' : 'start'];
+      } else {
+        const p = e.path;
+        if (e.port === 'B') { pts.push([u.x, u.y + u.h / 2]); e.labAt = [u.x + 6, u.y + u.h / 2 + 11, 'start']; }
+        else { pts.push([u.x + sgn * u.side, u.y], [p[1].x, u.y]); e.labAt = [u.x + sgn * (u.side + 6), u.y - 10, sgn < 0 ? 'end' : 'start']; }
+        for (let j = 1; j < p.length; j++) {
+          const a = pts[pts.length - 1], b = p[j], l = b.layer;
+          const top = b.dummy ? rowTop[l] : b.y - b.h / 2;
+          if (Math.abs(a[0] - b.x) > 0.5) { const my = rowTop[l] - GAPY / 2; pts.push([a[0], my], [b.x, my]); }
+          pts.push([b.x, top]);
+          if (b.dummy) pts.push([b.x, rowBot[l]]);
+        }
+      }
+      e.pts = pts.filter((q, j) => j === 0 || Math.abs(q[0] - pts[j - 1][0]) + Math.abs(q[1] - pts[j - 1][1]) > 0.1);
+    });
+    // bounds
+    let x0 = Infinity, x1 = -Infinity;
+    items.forEach((it) => { x0 = Math.min(x0, it.x - it.w / 2); x1 = Math.max(x1, it.x + it.w / 2); });
+    edges.forEach((e) => {
+      e.pts.forEach((q) => { x0 = Math.min(x0, q[0]); x1 = Math.max(x1, q[0]); });
+      if (e.label) { const lw = fcWidth(e.label) * 0.86 + 4; if (e.labAt[2] === 'end') x0 = Math.min(x0, e.labAt[0] - lw); else x1 = Math.max(x1, e.labAt[0] + lw); }
+    });
+    const M = 14, W = Math.ceil(x1 - x0 + 2 * M), H = Math.ceil(yTop - GAPY + 2 * M), dx = M - x0;
+    const describe = T('Flowchart') + P(': ') + nodes.map((n) => n.label).join(P(', '));
+
+    // ---- run mode: step through, with a small Python subset (the tracer's interpreter)
+    const runMode = C.bool(cfg.run, C.has(cfg.inputs) || C.has(cfg.vars));
+    const inputs = C.list(cfg.inputs);
+    let frames = null, stopped = false;
+    if (runMode) {
+      const compile = (src, n) => {
+        try { return pyParse([src]); } catch (x) { throw new Error('box ' + n.id + ': cannot run “' + src + '” — ' + String(x.message).replace(/^line 1: /, '') + ' (put the code after |)'); }
+      };
+      const IN = /^(?:input|read|enter|get|输入|读入)\s*(.*)$/i, OUT = /^(?:output|print|display|show|write|say|输出|打印|显示)\s*(.*)$/i;
+      nodes.forEach((n) => {
+        if (n.kind === 'term') return;
+        let src = n.code !== null ? n.code : n.label;
+        if (n.kind === 'decision') {
+          if (n.outs.length !== 2) throw new Error('box ' + n.id + ': a decision needs two arrows out to run');
+          if (n.code === null) src = src.replace(/\s*[?？]\s*$/, '').replace(/\s*吗$/, '').replace(/^(?:is|if|does)\s+/i, '').replace(/^是否\s*/, '');
+          n.prog = compile('__fc__ = (' + fcPy(src, true) + ')', n);
+          n.src = fcPy(src, true);
+          const y = n.outs.findIndex((e) => FC_YES.test(e.label)), no = n.outs.findIndex((e) => FC_NO.test(e.label));
+          n.yes = y >= 0 ? n.outs[y] : no >= 0 ? n.outs[1 - no] : n.outs[0];
+          n.no = n.outs[n.outs[0] === n.yes ? 1 : 0];
+          return;
+        }
+        const im = IN.exec(src.trim()), om = OUT.exec(src.trim());
+        if (im && !/[=(]/.test(im[1])) {
+          n.reads = im[1].split(/[,，]|\s+and\s+/).map((x) => x.trim()).filter(Boolean);
+          if (!n.reads.length || n.reads.some((x) => !/^[A-Za-z_]\w*$/.test(x))) throw new Error('box ' + n.id + ': “' + src + '” must name the variables to read, e.g. Input age (or put the code after |)');
+        } else if (om && om[1]) {
+          n.src = fcPy(om[1]);
+          n.prog = compile('print(' + n.src + ')', n);
+          n.prints = true;
+        } else {
+          n.src = fcPy(src);
+          n.prog = compile(n.src, n);
+        }
+      });
+      const env = { vars: new Map() };
+      const queue = inputs.slice();
+      let out = '';
+      const snapV = () => { const m = new Map(); env.vars.forEach((v, k) => { if (!k.startsWith('__') && !(v instanceof PyFn) && !(v instanceof PyBi)) m.set(k, pyRepr(v)); }); return m; };
+      const exec1 = (prog) => {
+        const r = pyRun(prog, queue, 1000, 50, env);
+        const last = r.steps[r.steps.length - 1];
+        if (last) out += last.out;
+        if (last && last.err) throw new PyErr(last.err);
+      };
+      const toVal = (s) => {
+        if (/^[-+]?\d+$/.test(s) && Number.isSafeInteger(+s)) return +s;
+        if (/^[-+]?(\d+\.\d*|\.\d+|\d+)(e[-+]?\d+)?$/i.test(s)) return new PyF(+s);
+        const q = /^(["'])(.*)\1$/.exec(s);
+        return q ? q[2] : s;
+      };
+      C.list(cfg.vars).forEach((src) => {
+        try { exec1(pyParse([fcPy(src)])); } catch (x) { throw new Error('vars: cannot run “' + src + '” — ' + String(x.message).replace(/^line 1: /, '')); }
+      });
+      const maxSteps = clamp(C.int(cfg.maxsteps, 200), 10, 1000);
+      frames = [{ node: -1, edge: -1, vars: snapV(), out: '', used: 0, note: '' }];
+      let cur = root, via = -1;
+      for (;;) {
+        if (frames.length > maxSteps) { stopped = true; break; }
+        const n = nodes[cur];
+        const before = snapV();
+        let note = '', err = '', next = null;
+        try {
+          if (n.kind === 'term') note = n.outs.length ? T('%s: the flowchart begins here.', n.label) : T('%s: the flowchart has finished.', n.label);
+          else if (n.reads) {
+            const got = n.reads.map((v) => {
+              if (!queue.length) throw new PyErr(T('No more input: the lesson gives no more values.'));
+              const val = toVal(queue.shift());
+              env.vars.set(v, val);
+              return v + ' = ' + pyRepr(val);
+            });
+            note = T('Input: %s', got.join(', '));
+          } else if (n.kind === 'decision') {
+            exec1(n.prog);
+            const v = truthy(env.vars.get('__fc__'));
+            env.vars.delete('__fc__');
+            next = v ? n.yes : n.no;
+            note = T('%s is %s, so follow the “%s” arrow.', n.src, v ? 'True' : 'False', next.label || (v ? T('Yes') : T('No')));
+          } else {
+            const o0 = out.length;
+            exec1(n.prog);
+            if (n.prints) note = T('Output: %s', out.slice(o0).replace(/\n$/, ''));
+            else {
+              const now = snapV(), ch = [];
+              now.forEach((v, k) => { if (before.get(k) !== v) ch.push(k + ' = ' + v); });
+              note = n.src + (ch.length && ch.join(', ') !== n.src ? ' → ' + ch.join(', ') : '');
+            }
+          }
+        } catch (x) {
+          if (!(x instanceof PyErr)) throw x;
+          err = x.message;
+        }
+        if (!err && !next && n.outs.length) next = n.outs[0];
+        if (!err && !next && n.kind !== 'term') note += (note ? MA.sep : '') + T('No arrow leads out of this box, so the run stops.');
+        frames.push({ node: cur, edge: via, vars: snapV(), out, used: inputs.length - queue.length, note, err, end: !next || !!err });
+        if (err || !next) break;
+        cur = next.to; via = next.i;
+      }
+    }
+
+    // ---- draw
+    let svgParent = stage, side = null;
+    if (runMode) {
+      const split = el('div', { class: 'cw-split' });
+      stage.append(split);
+      svgParent = el('div', { style: `flex:1 1 ${clamp(W, 300, 620)}px;min-width:0` });
+      split.append(svgParent);
+      side = panel(split, T('Variables'));
+      side.style.flex = '0 1 230px';
+    }
+    const box = svgBox(svgParent, W, H, describe, W);
+    const shape = (g, n, on, bad) => {
+      const x = n.x + dx, y = n.y + M, w = n.w, h = n.h;
+      const st = `fill:${bad ? 'var(--bad-wash)' : on ? 'var(--accent-wash)' : 'var(--paper)'};stroke:${bad ? 'var(--bad)' : on ? 'var(--accent)' : 'var(--ink)'};stroke-width:${on || bad ? 3 : 1.6};stroke-linejoin:round`;
+      if (n.kind === 'decision') add(g, 'path', { d: `M${r2(x)},${r2(y - h / 2)}L${r2(x + w / 2)},${r2(y)}L${r2(x)},${r2(y + h / 2)}L${r2(x - w / 2)},${r2(y)}Z`, style: st });
+      else if (n.kind === 'io') add(g, 'path', { d: `M${r2(x - w / 2 + SL)},${r2(y - h / 2)}H${r2(x + w / 2)}L${r2(x + w / 2 - SL)},${r2(y + h / 2)}H${r2(x - w / 2)}Z`, style: st });
+      else {
+        add(g, 'rect', { x: r2(x - w / 2), y: r2(y - h / 2), width: r2(w), height: r2(h), rx: n.kind === 'term' ? r2(h / 2) : 3, style: st });
+        if (n.kind === 'sub') [-1, 1].forEach((s) => add(g, 'path', { d: `M${r2(x + s * (w / 2 - 8))},${r2(y - h / 2)}V${r2(y + h / 2)}`, style: 'stroke:var(--ink);stroke-width:1.4' }));
+      }
+      n.lines.forEach((ln, j) => txt(g, x, y + (j - (n.lines.length - 1) / 2) * LH, ln, { size: 14, weight: n.kind === 'term' ? 700 : 600 }));
+    };
+    const arrow = (g, e, hot) => {
+      const col = hot ? 'var(--accent)' : 'var(--ink-2)';
+      const pts = e.pts.map((q) => [q[0] + dx, q[1] + M]);
+      const [ax, ay] = pts[pts.length - 2] || pts[0], [bx, by] = pts[pts.length - 1];
+      const ang = Math.atan2(by - ay, bx - ax), A = 9, B = 4.5;
+      const end = [bx - 6 * Math.cos(ang), by - 6 * Math.sin(ang)];
+      add(g, 'path', { d: 'M' + pts.slice(0, -1).concat([end]).map((q) => r2(q[0]) + ',' + r2(q[1])).join('L'), style: `fill:none;stroke:${col};stroke-width:${hot ? 3 : 1.6};stroke-linejoin:round` });
+      add(g, 'path', { d: `M${r2(bx)},${r2(by)}L${r2(bx - A * Math.cos(ang) + B * Math.sin(ang))},${r2(by - A * Math.sin(ang) - B * Math.cos(ang))}L${r2(bx - A * Math.cos(ang) - B * Math.sin(ang))},${r2(by - A * Math.sin(ang) + B * Math.cos(ang))}Z`, style: 'fill:' + col });
+      if (e.label) txt(g, e.labAt[0] + dx, e.labAt[1] + M, e.label, { size: 12, anchor: e.labAt[2], color: hot ? 'var(--accent-ink)' : 'var(--ink-2)', weight: 700, halo: true });
+    };
+    function draw(f) {
+      const svg = box.svg;
+      svg.replaceChildren();
+      const gE = add(svg, 'g', {}), gH = add(svg, 'g', {}), gN = add(svg, 'g', {});
+      edges.forEach((e) => arrow(f && f.edge === e.i ? gH : gE, e, f && f.edge === e.i));
+      nodes.forEach((n) => shape(gN, n, f && f.node === n.i, f && f.node === n.i && !!f.err));
+    }
+    if (!runMode) { draw(null); return; }
+
+    const vt = el('table', { class: 'cw-tbl' });
+    side.append(vt);
+    let inRow = null;
+    if (inputs.length) { inRow = el('div', { class: 'cw-mono' }); side.append(el('div', { class: 'cw-h', style: 'margin-top:12px', text: T('Input') }), inRow); }
+    const outBox = el('pre', { class: 'cw-out', 'aria-label': T('Output') });
+    side.append(el('div', { class: 'cw-h', style: 'margin-top:12px', text: T('Output') }), outBox);
+    const note = el('div', { class: 'cw-panel cw-msg', 'aria-live': 'polite' });
+    stage.append(note);
+    const bar = MA.ui.bar(stage);
+    const order = [];
+    frames.forEach((f) => f.vars.forEach((_, k) => { if (!order.includes(k)) order.push(k); }));
+    const speed = clamp(C.num(cfg.speed, 1.5), 0.5, 10);
+    function show(k) {
+      const f = frames[k], prev = k > 0 ? frames[k - 1].vars : f.vars;
+      draw(k > 0 ? f : null);
+      vt.replaceChildren(el('tr', {}, el('th', { text: T('Name') }), el('th', { text: T('Value') })));
+      order.forEach((nm) => { if (f.vars.has(nm)) vt.append(el('tr', {}, el('td', { text: nm }), el('td', { class: prev.get(nm) !== f.vars.get(nm) ? 'ch' : null, text: f.vars.get(nm) }))); });
+      if (!f.vars.size) vt.append(el('tr', {}, el('td', { colspan: 2, style: 'font-family:var(--font);color:var(--ink-3)', text: T('none yet') })));
+      if (inRow) inRow.replaceChildren(...inputs.map((v, j) => el('span', { style: `display:inline-block;padding:1px 8px;margin:2px;border-radius:6px;border:1px solid var(--rule-2);${j < f.used ? 'background:var(--accent-wash);color:var(--ink-3)' : ''}`, text: v })));
+      outBox.textContent = f.out;
+      const last = k === frames.length - 1;
+      note.classList.toggle('bad', !!f.err);
+      note.classList.toggle('good', last && !f.err && !stopped);
+      if (k === 0) note.textContent = T('Press Step to start at the first box.');
+      else if (f.err) note.textContent = T('Box “%s”: %s', nodes[f.node].label, f.err);
+      else if (last && stopped) note.textContent = f.note + MA.sep + T('Stopped after %d steps: does the loop ever end?', k);
+      else note.textContent = f.note;
+    }
+    player(bar, { count: () => frames.length - 1, show, delay: () => 1000 / speed }).go(0);
   });
 })();

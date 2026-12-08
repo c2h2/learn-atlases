@@ -182,7 +182,8 @@
   "stackqueue",
   "fsm",
   "knn",
-  "packets"
+  "packets",
+  "flowchart"
  ],
  "lab_groups": {
   "discrete": "Logic, sets, graphs and numbers",

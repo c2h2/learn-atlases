@@ -249,4 +249,17 @@ return [
     'Packets' => '分组数',
     'Characters per packet' => '每个分组的字符数',
     'The number on a link is the time it takes to cross it.' => '链路上的数字表示通过这条链路所需的时间。',
+    // flowchart
+    'Flowchart' => '流程图',
+    '%s: the flowchart begins here.' => '%s：流程图从这里开始。',
+    '%s: the flowchart has finished.' => '%s：流程图结束了。',
+    'No more input: the lesson gives no more values.' => '没有更多输入了：本课没有给出更多的值。',
+    'Input: %s' => '输入：%s',
+    'Output: %s' => '输出：%s',
+    '%s is %s, so follow the “%s” arrow.' => '%s 的值是 %s，所以沿“%s”箭头走。',
+    'Yes' => '是',
+    'No' => '否',
+    'No arrow leads out of this box, so the run stops.' => '没有箭头从这个框出去，所以运行停止。',
+    'Press Step to start at the first box.' => '按“单步”从第一个框开始。',
+    'Box “%s”: %s' => '框“%s”：%s',
 ];

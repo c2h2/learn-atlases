@@ -216,11 +216,15 @@ and examples in `data/widgets.json` and on the Lab page; `tools/WIDGET_GUIDE.md`
 | `fsm` | state machines: turnstile, vending machine, pattern matchers | `states` (`S0=even; S1=odd`), `start`, `accept`, `transitions` (`S0,1,S1; …`), `input` (`1011` or `coin push`), `buttons` |
 | `knn` | classifying by nearest neighbours, the effect of k | `points` (`x,y,group`, 0–10) or `labels` + `classes` + `n` + `seed`, `k`, `query`, `region`, `xlabel`, `ylabel` |
 | `packets` | packet switching, out-of-order arrival, reassembly, resending | `message`, `size`, `lose`, `seed` |
+| `flowchart` | flowcharts (terminator, process, input/output, decision, subroutine), tracing one by hand, loops drawn as flowcharts | `nodes` (`s,start,Start; a,io,Input age; d,decision,age >= 12?; y,io,Output "Yes"; e,stop,Stop`), `edges` (`s>a>d; d>y,Yes; d>e,No; y>e`), `run` (step through), `inputs`, `vars` (`total = 0; n = 5`), `maxsteps` |
 
 All text a reader sees in these figures comes either from the interface (translated
 automatically) or from your keys: in a Chinese lesson translate `title`, `labels`, word `list`s and
 messages in `text`/`code` strings (`print("你好")` is fine), but keep commands (`forward`, `repeat`),
-Python keywords and gate names in English. Every value is one line: a `tracer` program is written
+Python keywords and gate names in English. In a `flowchart`, translate box labels and arrow labels
+(`d>y,是`) but keep box ids, kinds and variable names; a run-mode label is also the code it runs, so
+`Input age` may become `输入 age` and `Output total` `输出 total`, and a label that is not code keeps
+its code after `|` (`d,decision,下雨了吗？| rain == 1`). Every value is one line: a `tracer` program is written
 `code: total = 0 | for i in range(1, 5): |     total = total + i | print(total)` (four spaces of
 indent after `| `). The tracer runs only the small Python subset listed in `data/widgets.json`
 (no `def`, no slices, no f-strings) — check the program in the Lab before using it.
