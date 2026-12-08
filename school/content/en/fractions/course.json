@@ -5,66 +5,170 @@
   "area": "fractions",
   "level": 2,
   "order": 140,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Parts of a whole as numbers: what a fraction means, equivalent fractions, comparing, mixed numbers, and adding, subtracting, multiplying and dividing fractions.",
+  "summary": "Numerators and denominators, unit fractions and fractions on the number line, equivalent fractions and simplifying, comparing and ordering, mixed numbers and improper fractions, the four operations with fractions, and finding a fraction of an amount or the whole from a part.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. It takes the halves, quarters and thirds met in the early years and turns them into a full system of numbers. A fraction is a number of equal parts of a whole: the bottom number says how many equal parts the whole is cut into, the top number says how many of them we take. From that one idea the course builds equivalent fractions (the same amount written in different ways), comparing and ordering fractions, mixed numbers such as two and a quarter, and then the four operations: adding, subtracting, multiplying and dividing fractions. The last chapter uses all of this to find a fraction of an amount of money, length or time, and to work back from a part to the whole.",
+    "Fractions are one of the most important ideas in primary mathematics and one of the most often misunderstood. Decimals, percentages, ratio, probability and much of algebra rest on them. Children who learn fraction rules as tricks to memorise (\"flip and multiply\", \"what you do to the bottom you do to the top\") often mix them up later. So every rule in this course comes with a picture that shows why it works: a fraction wall for equivalent fractions, a number line for comparing and adding, a cut rectangle for multiplying, and counting how many pieces fit for dividing.",
+    "The chapters go in order, and each one uses the ones before it. Equivalent fractions, in the second chapter, are the key to everything after it, so it is worth spending extra time there. Use the figures: change the top and bottom numbers of a fraction bar, tap a piece of the fraction wall to see its equal partners, drag a point along a number line. Paper strips for folding and a set of fraction pieces help a lot at home. Notes for parents and teachers suggest how to practise and point out the mistakes children make most often."
+  ],
   "prerequisites": [
     "halves-and-quarters",
     "written-methods"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Explain what the numerator and the denominator of a fraction mean, and show a fraction as part of a shape, part of a group and a point on a number line.",
+    "Find equivalent fractions with a fraction wall and by multiplying or dividing the numerator and denominator by the same number, and simplify a fraction to its simplest form.",
+    "Compare and order fractions with the same denominator, with the same numerator, and by changing them to a common denominator.",
+    "Convert between mixed numbers and improper fractions, and place both on a number line.",
+    "Add and subtract fractions and mixed numbers with the same and with different denominators.",
+    "Multiply a fraction by a whole number and by another fraction, and explain the answer with a picture.",
+    "Divide a fraction by a whole number and a whole number or fraction by a fraction, and explain why dividing by a fraction is the same as multiplying by its reciprocal.",
+    "Find a fraction of an amount, and find the whole amount when a fraction of it is known."
+  ],
   "chapters": [
     {
       "slug": "what-is-a-fraction",
       "title": "What a fraction is",
-      "summary": "Numerator and denominator, unit fractions, fractions on a number line.",
-      "requires": []
+      "summary": "A fraction as equal parts of a whole: the numerator and the denominator, unit fractions, fractions of a group, and fractions on a number line.",
+      "requires": [
+        "halves-and-quarters/thirds",
+        "halves-and-quarters/fractions-of-amounts"
+      ]
     },
     {
       "slug": "equivalent-fractions",
       "title": "Equivalent fractions",
-      "summary": "The fraction wall, simplifying.",
-      "requires": []
+      "summary": "Different fractions for the same amount: the fraction wall, multiplying and dividing the top and bottom by the same number, and simplifying a fraction.",
+      "requires": [
+        "fractions/what-is-a-fraction",
+        "written-methods/times-tables-to-12"
+      ]
     },
     {
       "slug": "comparing-fractions",
       "title": "Comparing and ordering fractions",
-      "summary": "Same denominator, same numerator, common denominators.",
-      "requires": []
+      "summary": "Which fraction is bigger: fractions with the same denominator, with the same numerator, and changing to a common denominator.",
+      "requires": [
+        "fractions/equivalent-fractions"
+      ]
     },
     {
       "slug": "mixed-numbers",
       "title": "Mixed numbers and improper fractions",
-      "summary": "Converting between them.",
-      "requires": []
+      "summary": "Fractions bigger than one, written as improper fractions and as mixed numbers, and converting between them.",
+      "requires": [
+        "fractions/what-is-a-fraction",
+        "written-methods/short-division"
+      ]
     },
     {
       "slug": "adding-and-subtracting-fractions",
       "title": "Adding and subtracting fractions",
-      "summary": "Same and different denominators, mixed numbers.",
-      "requires": []
+      "summary": "Adding and subtracting fractions with the same denominator, with different denominators, and with mixed numbers.",
+      "requires": [
+        "fractions/equivalent-fractions",
+        "fractions/mixed-numbers"
+      ]
     },
     {
       "slug": "multiplying-fractions",
       "title": "Multiplying fractions",
-      "summary": "By whole numbers and by fractions.",
-      "requires": []
+      "summary": "Multiplying a fraction by a whole number and by another fraction, with pictures that show why the rule works.",
+      "requires": [
+        "fractions/adding-and-subtracting-fractions"
+      ]
     },
     {
       "slug": "dividing-fractions",
       "title": "Dividing fractions",
-      "summary": "By whole numbers, and why \"flip and multiply\" works.",
-      "requires": []
+      "summary": "Dividing a fraction by a whole number, dividing by a fraction, and why \"flip and multiply\" works.",
+      "requires": [
+        "fractions/multiplying-fractions"
+      ]
     },
     {
       "slug": "fractions-of-quantities",
       "title": "Fractions of amounts",
-      "summary": "Finding a fraction of a quantity, and the whole from a part.",
-      "requires": []
+      "summary": "Finding a fraction of an amount of money, length, mass or time, and finding the whole amount from a part.",
+      "requires": [
+        "fractions/multiplying-fractions",
+        "written-methods/short-division"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian fractions in sixtieths",
+      "detail": "Scribes in ancient Mesopotamia counted in sixties and wrote fractions as sixtieths, on clay tablets. We still do the same with time: a minute is one sixtieth of an hour.",
+      "people": []
+    },
+    {
+      "year": -1550,
+      "title": "The Rhind papyrus",
+      "detail": "An Egyptian scribe called Ahmes copied a scroll of maths problems that is now in the British Museum. Egyptians wrote fractions as sums of unit fractions such as one third plus one fifteenth, and the papyrus has a table of these for dividing 2 by odd numbers.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": 100,
+      "title": "The Nine Chapters",
+      "detail": "The Chinese book The Nine Chapters on the Mathematical Art, put together by about this time, gives rules for simplifying, comparing, adding, subtracting, multiplying and dividing fractions, much as children learn them today.",
+      "people": []
+    },
+    {
+      "year": 628,
+      "title": "Brahmagupta's rules for fractions",
+      "detail": "The Indian mathematician Brahmagupta wrote rules for calculating with fractions. Indian mathematicians wrote a fraction with one number above the other, the form we use now, though without a line between them.",
+      "people": [
+        "Brahmagupta"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "The fraction bar in Liber Abaci",
+      "detail": "Leonardo of Pisa, known as Fibonacci, used the line between the top and bottom numbers in his book Liber Abaci, which spread the Hindu–Arabic way of writing numbers and fractions in Europe. Arab mathematicians had used the line before him.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1585,
+      "title": "Decimal fractions",
+      "detail": "The Flemish mathematician Simon Stevin wrote a short book, De Thiende (The Tenth), showing how to calculate with tenths, hundredths and thousandths instead of ordinary fractions. This led to the decimals we use today.",
+      "people": [
+        "Simon Stevin"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "A friendly guide for parents to the methods children learn in primary school, with a clear section on fractions."
+    },
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "For teachers: a famous study comparing teachers in China and the United States, including how they explain dividing by a fraction."
+    },
+    {
+      "title": "Elementary Mathematics for Teachers",
+      "authors": "Thomas H. Parker and Scott J. Baldridge",
+      "year": 2004,
+      "note": "For teachers and keen parents: the mathematics behind primary school arithmetic, with careful chapters on fractions and the number line."
+    },
+    {
+      "title": "Fractions in Disguise",
+      "authors": "Edward Einhorn",
+      "year": 2014,
+      "note": "A picture-book adventure in which a collector of fractions tracks down a stolen fraction by simplifying."
+    }
+  ],
   "next": [
     "decimals-and-percentages",
     "ratio-and-proportion"
