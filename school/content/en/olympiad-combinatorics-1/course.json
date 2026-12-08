@@ -1,0 +1,65 @@
+{
+  "slug": "olympiad-combinatorics-1",
+  "title": "Olympiad Combinatorics I",
+  "full_title": "Olympiad Combinatorics I: Counting, Pigeonholes and Invariants",
+  "area": "olympiad",
+  "level": 3,
+  "order": 283,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "olympiad-counting-logic",
+    "probability-and-statistics"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "permutations-and-combinations",
+      "title": "Permutations and combinations",
+      "summary": "N!, nCr, with and without order.",
+      "requires": []
+    },
+    {
+      "slug": "counting-techniques",
+      "title": "Counting techniques",
+      "summary": "Complementary counting, casework.",
+      "requires": []
+    },
+    {
+      "slug": "paths-and-pascal",
+      "title": "Paths and Pascal's triangle",
+      "summary": "Lattice paths, binomial coefficients.",
+      "requires": []
+    },
+    {
+      "slug": "pigeonhole-principle",
+      "title": "The pigeonhole principle",
+      "summary": "The general form and harder uses.",
+      "requires": []
+    },
+    {
+      "slug": "invariants",
+      "title": "Invariants",
+      "summary": "What never changes: colouring and parity arguments.",
+      "requires": []
+    },
+    {
+      "slug": "games",
+      "title": "Games and winning strategies",
+      "summary": "Working backwards, symmetry strategies.",
+      "requires": []
+    },
+    {
+      "slug": "probability-puzzles",
+      "title": "Probability puzzles",
+      "summary": "Equally likely outcomes, expected value.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-combinatorics-2"
+  ]
+}

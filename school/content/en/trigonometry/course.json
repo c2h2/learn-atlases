@@ -1,0 +1,71 @@
+{
+  "slug": "trigonometry",
+  "title": "Trigonometry",
+  "full_title": "Trigonometry",
+  "area": "geometry",
+  "level": 4,
+  "order": 350,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "geometric-reasoning",
+    "quadratics"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "right-angled-triangles",
+      "title": "Sine, cosine and tangent",
+      "summary": "SOHCAHTOA, finding sides and angles.",
+      "requires": []
+    },
+    {
+      "slug": "exact-values",
+      "title": "Exact values and 3D problems",
+      "summary": "Special triangles, angles in 3D shapes.",
+      "requires": []
+    },
+    {
+      "slug": "sine-and-cosine-rules",
+      "title": "Sine and cosine rules",
+      "summary": "Any triangle, area = ½ab sin C, the ambiguous case.",
+      "requires": []
+    },
+    {
+      "slug": "trig-graphs",
+      "title": "Graphs of trigonometric functions",
+      "summary": "Sin, cos and tan for any angle, the unit circle.",
+      "requires": []
+    },
+    {
+      "slug": "radians",
+      "title": "Radians",
+      "summary": "Arc length and sector area, small-angle approximations.",
+      "requires": []
+    },
+    {
+      "slug": "trig-identities",
+      "title": "Trigonometric identities",
+      "summary": "Tan = sin/cos, sin² + cos² = 1, sec, cosec and cot.",
+      "requires": []
+    },
+    {
+      "slug": "trig-equations",
+      "title": "Solving trigonometric equations",
+      "summary": "All solutions in an interval.",
+      "requires": []
+    },
+    {
+      "slug": "addition-formulae",
+      "title": "Addition and double-angle formulae",
+      "summary": "Sin(A + B), R sin(x + α).",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "differentiation"
+  ]
+}

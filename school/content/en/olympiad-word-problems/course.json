@@ -1,0 +1,71 @@
+{
+  "slug": "olympiad-word-problems",
+  "title": "Classic Word Problems",
+  "full_title": "Olympiad: Classic Word Problems",
+  "area": "olympiad",
+  "level": 2,
+  "order": 197,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "written-methods",
+    "fractions"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "sum-and-difference",
+      "title": "Sum and difference",
+      "summary": "Two numbers from their sum and difference (和差问题).",
+      "requires": []
+    },
+    {
+      "slug": "sum-and-multiple",
+      "title": "Sum and multiple, difference and multiple",
+      "summary": "Bar models (和倍、差倍问题).",
+      "requires": []
+    },
+    {
+      "slug": "chickens-and-rabbits",
+      "title": "Chickens and rabbits",
+      "summary": "The assumption method (鸡兔同笼).",
+      "requires": []
+    },
+    {
+      "slug": "tree-planting",
+      "title": "Trees, posts and gaps",
+      "summary": "Counting intervals (植树问题).",
+      "requires": []
+    },
+    {
+      "slug": "age-problems",
+      "title": "Age problems",
+      "summary": "The difference in ages never changes (年龄问题).",
+      "requires": []
+    },
+    {
+      "slug": "surplus-and-shortage",
+      "title": "Surplus and shortage",
+      "summary": "Sharing with some left over or some missing (盈亏问题).",
+      "requires": []
+    },
+    {
+      "slug": "journeys",
+      "title": "Journeys",
+      "summary": "Meeting and chasing, distance = speed × time (行程问题).",
+      "requires": []
+    },
+    {
+      "slug": "working-together",
+      "title": "Working together",
+      "summary": "Jobs done at different rates (工程问题).",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-algebra-1"
+  ]
+}

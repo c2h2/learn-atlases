@@ -1,0 +1,58 @@
+{
+  "slug": "factors-and-primes",
+  "title": "Factors and Primes",
+  "full_title": "Factors, Multiples and Primes",
+  "area": "number",
+  "level": 2,
+  "order": 130,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "written-methods"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "multiples",
+      "title": "Multiples",
+      "summary": "Multiples of a number, common multiples.",
+      "requires": []
+    },
+    {
+      "slug": "factors",
+      "title": "Factors",
+      "summary": "Factor pairs, common factors.",
+      "requires": []
+    },
+    {
+      "slug": "divisibility",
+      "title": "Divisibility rules",
+      "summary": "Tests for 2, 3, 4, 5, 6, 9 and 10, and why they work.",
+      "requires": []
+    },
+    {
+      "slug": "prime-numbers",
+      "title": "Prime numbers",
+      "summary": "Primes and composites, the sieve of Eratosthenes, primes to 100.",
+      "requires": []
+    },
+    {
+      "slug": "square-and-cube-numbers",
+      "title": "Square and cube numbers",
+      "summary": "Squares, cubes, ² and ³ notation.",
+      "requires": []
+    },
+    {
+      "slug": "prime-factors",
+      "title": "Prime factors",
+      "summary": "Breaking a number into primes, factor trees.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "integers-and-powers"
+  ]
+}

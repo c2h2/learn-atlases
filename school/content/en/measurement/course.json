@@ -1,0 +1,65 @@
+{
+  "slug": "measurement",
+  "title": "Measurement",
+  "full_title": "Length, Area, Volume and Time",
+  "area": "geometry",
+  "level": 2,
+  "order": 180,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "measuring",
+    "written-methods"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "units-and-converting",
+      "title": "Units and converting",
+      "summary": "Metric units of length, mass and capacity, converting, a few imperial units.",
+      "requires": []
+    },
+    {
+      "slug": "perimeter",
+      "title": "Perimeter",
+      "summary": "The distance around a shape, rectilinear shapes.",
+      "requires": []
+    },
+    {
+      "slug": "area",
+      "title": "Area",
+      "summary": "Counting squares, rectangles, triangles and parallelograms.",
+      "requires": []
+    },
+    {
+      "slug": "volume",
+      "title": "Volume",
+      "summary": "Counting cubes, cuboids, cm³ and m³.",
+      "requires": []
+    },
+    {
+      "slug": "time-and-timetables",
+      "title": "Time and timetables",
+      "summary": "12- and 24-hour clocks, durations, timetables.",
+      "requires": []
+    },
+    {
+      "slug": "money-problems",
+      "title": "Money problems",
+      "summary": "Calculating with money, best buys, change.",
+      "requires": []
+    },
+    {
+      "slug": "measurement-problems",
+      "title": "Measurement problems",
+      "summary": "Multi-step problems mixing units.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "area-and-volume"
+  ]
+}

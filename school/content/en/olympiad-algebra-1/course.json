@@ -1,0 +1,64 @@
+{
+  "slug": "olympiad-algebra-1",
+  "title": "Olympiad Algebra I",
+  "full_title": "Olympiad Algebra I: Identities, Equations and Inequalities",
+  "area": "olympiad",
+  "level": 3,
+  "order": 281,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "expressions-and-equations"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "algebraic-identities",
+      "title": "Useful identities",
+      "summary": "Squares of sums, difference of squares, sums of cubes, clever factorising.",
+      "requires": []
+    },
+    {
+      "slug": "clever-equations",
+      "title": "Equations with tricks",
+      "summary": "Substitution, symmetry, systems of equations.",
+      "requires": []
+    },
+    {
+      "slug": "absolute-value",
+      "title": "Absolute value",
+      "summary": "Equations and inequalities with |x|, distance on the number line.",
+      "requires": []
+    },
+    {
+      "slug": "first-inequalities",
+      "title": "First inequalities",
+      "summary": "Squares are never negative, AM–GM for two numbers.",
+      "requires": []
+    },
+    {
+      "slug": "telescoping-sums",
+      "title": "Sequences and sums",
+      "summary": "Telescoping sums, arithmetic and geometric patterns.",
+      "requires": []
+    },
+    {
+      "slug": "algebra-word-problems",
+      "title": "Word problems with algebra",
+      "summary": "Setting up equations for harder problems.",
+      "requires": []
+    },
+    {
+      "slug": "competition-graphs",
+      "title": "Lines and parabolas in competitions",
+      "summary": "Properties of linear and quadratic functions.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-algebra-2"
+  ]
+}

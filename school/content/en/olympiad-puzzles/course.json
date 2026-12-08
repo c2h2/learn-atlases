@@ -1,0 +1,66 @@
+{
+  "slug": "olympiad-puzzles",
+  "title": "Maths Puzzles",
+  "full_title": "Maths Puzzles and Problem Solving",
+  "area": "olympiad",
+  "level": 1,
+  "order": 80,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "counting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "counting-cleverly",
+      "title": "Counting cleverly",
+      "summary": "Counting in groups, counting objects in pictures without missing any or counting one twice.",
+      "requires": []
+    },
+    {
+      "slug": "spot-the-pattern",
+      "title": "Spot the pattern",
+      "summary": "Number and shape patterns, what comes next and why.",
+      "requires": []
+    },
+    {
+      "slug": "number-puzzles",
+      "title": "Number puzzles",
+      "summary": "Missing digits, number pyramids, simple magic squares.",
+      "requires": []
+    },
+    {
+      "slug": "counting-shapes",
+      "title": "How many shapes?",
+      "summary": "Counting triangles and squares in a picture, systematically.",
+      "requires": []
+    },
+    {
+      "slug": "logic-puzzles",
+      "title": "Logic puzzles",
+      "summary": "Who is who, true and false statements, ordering by clues.",
+      "requires": []
+    },
+    {
+      "slug": "matchsticks-and-cutting",
+      "title": "Matchsticks, folding and cutting",
+      "summary": "Move a stick, cut a shape into equal parts.",
+      "requires": []
+    },
+    {
+      "slug": "picture-problems",
+      "title": "Draw a picture",
+      "summary": "Queues, stairs, ages: diagrams that solve word problems.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-calculation",
+    "olympiad-word-problems",
+    "olympiad-counting-logic"
+  ]
+}

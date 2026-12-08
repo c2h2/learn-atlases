@@ -1,0 +1,66 @@
+{
+  "slug": "olympiad-counting-logic",
+  "title": "Counting, Logic and Geometry Puzzles",
+  "full_title": "Olympiad: Counting, Logic and Geometry Puzzles",
+  "area": "olympiad",
+  "level": 2,
+  "order": 198,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "written-methods",
+    "angles-and-shapes"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "ways-of-counting",
+      "title": "Ways of counting",
+      "summary": "The addition and multiplication principles, tree diagrams.",
+      "requires": []
+    },
+    {
+      "slug": "arrangements",
+      "title": "Arrangements and choices",
+      "summary": "Orders, handshakes, choosing teams.",
+      "requires": []
+    },
+    {
+      "slug": "overlaps",
+      "title": "Overlaps",
+      "summary": "Counting with Venn diagrams, inclusion–exclusion for two and three sets.",
+      "requires": []
+    },
+    {
+      "slug": "pigeonhole",
+      "title": "The pigeonhole principle",
+      "summary": "At least two in one box.",
+      "requires": []
+    },
+    {
+      "slug": "logical-reasoning",
+      "title": "Logical reasoning",
+      "summary": "Knights and knaves, tables of possibilities.",
+      "requires": []
+    },
+    {
+      "slug": "area-puzzles",
+      "title": "Area puzzles",
+      "summary": "Cutting and rearranging, equal-area triangles, shaded regions.",
+      "requires": []
+    },
+    {
+      "slug": "cubes-and-views",
+      "title": "Cubes and views",
+      "summary": "Counting cubes, front, side and top views, painted cubes.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-combinatorics-1",
+    "olympiad-geometry-1"
+  ]
+}

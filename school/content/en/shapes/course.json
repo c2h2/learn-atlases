@@ -1,0 +1,56 @@
+{
+  "slug": "shapes",
+  "title": "Shapes and Patterns",
+  "full_title": "Shapes, Patterns and Position",
+  "area": "geometry",
+  "level": 1,
+  "order": 50,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "flat-shapes",
+      "title": "Flat shapes",
+      "summary": "Circles, triangles, squares, rectangles, pentagons, hexagons; counting sides and corners.",
+      "requires": []
+    },
+    {
+      "slug": "solid-shapes",
+      "title": "Solid shapes",
+      "summary": "Cubes, cuboids, spheres, cones, cylinders, pyramids; faces, edges and corners.",
+      "requires": []
+    },
+    {
+      "slug": "sorting-shapes",
+      "title": "Sorting shapes",
+      "summary": "Sorting by properties, shapes in the world around us.",
+      "requires": []
+    },
+    {
+      "slug": "symmetry",
+      "title": "Lines of symmetry",
+      "summary": "Folding shapes in half, mirror lines.",
+      "requires": []
+    },
+    {
+      "slug": "patterns",
+      "title": "Patterns",
+      "summary": "Repeating patterns of shapes and colours, what comes next.",
+      "requires": []
+    },
+    {
+      "slug": "position-and-direction",
+      "title": "Position and direction",
+      "summary": "Left and right, above and below, turns (whole, half, quarter, clockwise).",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "angles-and-shapes"
+  ]
+}

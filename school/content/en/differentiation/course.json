@@ -1,0 +1,73 @@
+{
+  "slug": "differentiation",
+  "title": "Differentiation",
+  "full_title": "Differentiation",
+  "area": "calculus",
+  "level": 4,
+  "order": 380,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "functions-and-graphs",
+    "exponentials-and-logarithms",
+    "trigonometry"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "gradient-of-a-curve",
+      "title": "The gradient of a curve",
+      "summary": "Tangents, rate of change, chords getting closer.",
+      "requires": []
+    },
+    {
+      "slug": "first-principles",
+      "title": "Differentiation from first principles",
+      "summary": "The limit of the chord gradient.",
+      "requires": []
+    },
+    {
+      "slug": "power-rule",
+      "title": "Differentiating powers",
+      "summary": "Xⁿ, sums, tangents and normals.",
+      "requires": []
+    },
+    {
+      "slug": "stationary-points",
+      "title": "Stationary points",
+      "summary": "Maxima, minima, increasing and decreasing functions, second derivative.",
+      "requires": []
+    },
+    {
+      "slug": "optimisation",
+      "title": "Optimisation",
+      "summary": "Largest and smallest values in real problems.",
+      "requires": []
+    },
+    {
+      "slug": "chain-product-quotient",
+      "title": "The chain, product and quotient rules",
+      "summary": "Differentiating combinations.",
+      "requires": []
+    },
+    {
+      "slug": "exponentials-and-trig",
+      "title": "Differentiating eˣ, ln x, sin x and cos x",
+      "summary": "And their combinations.",
+      "requires": []
+    },
+    {
+      "slug": "implicit-and-parametric",
+      "title": "Implicit and parametric differentiation",
+      "summary": "Curves not of the form y = f(x), connected rates of change.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "integration",
+    "mechanics"
+  ]
+}

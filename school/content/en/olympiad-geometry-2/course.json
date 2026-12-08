@@ -1,0 +1,64 @@
+{
+  "slug": "olympiad-geometry-2",
+  "title": "Olympiad Geometry II",
+  "full_title": "Olympiad Geometry II: Circles, Concurrency and Transformations",
+  "area": "olympiad",
+  "level": 4,
+  "order": 412,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "olympiad-geometry-1",
+    "similarity-circles-vectors",
+    "trigonometry"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "triangle-centres",
+      "title": "Triangle centres",
+      "summary": "Circumcentre, incentre, centroid, orthocentre, the Euler line.",
+      "requires": []
+    },
+    {
+      "slug": "ceva-and-menelaus",
+      "title": "Ceva and Menelaus",
+      "summary": "Concurrency and collinearity.",
+      "requires": []
+    },
+    {
+      "slug": "cyclic-quadrilaterals",
+      "title": "Cyclic quadrilaterals",
+      "summary": "Conditions, Ptolemy's theorem.",
+      "requires": []
+    },
+    {
+      "slug": "power-of-a-point",
+      "title": "Power of a point",
+      "summary": "Radical axes and the radical centre.",
+      "requires": []
+    },
+    {
+      "slug": "transformations-in-proofs",
+      "title": "Transformations",
+      "summary": "Homothety, rotation and reflection in proofs.",
+      "requires": []
+    },
+    {
+      "slug": "trig-and-coordinates",
+      "title": "Trigonometry and coordinates",
+      "summary": "Computing in geometry.",
+      "requires": []
+    },
+    {
+      "slug": "geometry-problem-solving",
+      "title": "Solving olympiad geometry problems",
+      "summary": "Strategies and worked problems.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

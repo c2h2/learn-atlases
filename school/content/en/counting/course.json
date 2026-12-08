@@ -1,0 +1,63 @@
+{
+  "slug": "counting",
+  "title": "Counting and Numbers",
+  "full_title": "Counting and Numbers to 100",
+  "area": "number",
+  "level": 1,
+  "order": 10,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "counting-to-20",
+      "title": "Counting to 20",
+      "summary": "One number for each object, the last number says how many, zero, counting on and back.",
+      "requires": []
+    },
+    {
+      "slug": "tens-and-ones",
+      "title": "Tens and ones",
+      "summary": "Numbers to 100 as tens and ones, reading and writing numbers in digits and words.",
+      "requires": []
+    },
+    {
+      "slug": "comparing-numbers",
+      "title": "Comparing and ordering",
+      "summary": "More, fewer, the same; greater than and less than with < and >; ordering numbers.",
+      "requires": []
+    },
+    {
+      "slug": "number-line",
+      "title": "The number line",
+      "summary": "Numbers in order on a line, finding a number between two others, one more and one less, ten more and ten less.",
+      "requires": []
+    },
+    {
+      "slug": "counting-in-steps",
+      "title": "Counting in steps",
+      "summary": "Counting in 2s, 5s and 10s (and 3s), skip counting forwards and backwards.",
+      "requires": []
+    },
+    {
+      "slug": "odd-and-even",
+      "title": "Odd and even",
+      "summary": "Pairs, odd and even numbers, patterns in the last digit.",
+      "requires": []
+    },
+    {
+      "slug": "ordinal-numbers",
+      "title": "First, second, third",
+      "summary": "Ordinal numbers, position in a line, estimating how many.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "adding-subtracting",
+    "place-value"
+  ]
+}

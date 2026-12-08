@@ -1,0 +1,64 @@
+{
+  "slug": "measuring",
+  "title": "Measuring and Money",
+  "full_title": "Measuring, Time and Money",
+  "area": "geometry",
+  "level": 1,
+  "order": 60,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "counting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "length-and-height",
+      "title": "Length and height",
+      "summary": "Comparing, measuring in centimetres and metres with a ruler.",
+      "requires": []
+    },
+    {
+      "slug": "mass",
+      "title": "Mass",
+      "summary": "Heavier and lighter, balance scales, grams and kilograms.",
+      "requires": []
+    },
+    {
+      "slug": "capacity",
+      "title": "Capacity and volume",
+      "summary": "Full, empty, millilitres and litres.",
+      "requires": []
+    },
+    {
+      "slug": "telling-the-time",
+      "title": "Telling the time",
+      "summary": "O'clock, half past, quarter past and to, five-minute times.",
+      "requires": []
+    },
+    {
+      "slug": "days-months-years",
+      "title": "Days, weeks, months and years",
+      "summary": "Calendars, the order of days and months, seconds, minutes and hours.",
+      "requires": []
+    },
+    {
+      "slug": "money",
+      "title": "Money",
+      "summary": "Coins and notes, pounds and pence (in Chinese yuan and fen), making amounts, change.",
+      "requires": []
+    },
+    {
+      "slug": "temperature",
+      "title": "Temperature",
+      "summary": "Hot and cold, reading a thermometer in °C.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "measurement"
+  ]
+}

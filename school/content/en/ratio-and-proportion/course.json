@@ -1,0 +1,65 @@
+{
+  "slug": "ratio-and-proportion",
+  "title": "Ratio and Proportion",
+  "full_title": "Ratio, Proportion and Percentage Change",
+  "area": "fractions",
+  "level": 3,
+  "order": 240,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "decimals-and-percentages"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "ratio",
+      "title": "Ratio",
+      "summary": "Simplifying ratios, ratios as fractions, unit ratios.",
+      "requires": []
+    },
+    {
+      "slug": "sharing-in-a-ratio",
+      "title": "Sharing in a ratio",
+      "summary": "Dividing a quantity, ratio problems.",
+      "requires": []
+    },
+    {
+      "slug": "direct-proportion",
+      "title": "Direct proportion",
+      "summary": "The unitary method, graphs through the origin, best buys.",
+      "requires": []
+    },
+    {
+      "slug": "inverse-proportion",
+      "title": "Inverse proportion",
+      "summary": "When one goes up the other goes down, y = k/x.",
+      "requires": []
+    },
+    {
+      "slug": "percentage-change",
+      "title": "Percentage change",
+      "summary": "Increase and decrease, multipliers, reverse percentages.",
+      "requires": []
+    },
+    {
+      "slug": "compound-interest",
+      "title": "Simple and compound interest",
+      "summary": "Growth and depreciation, repeated percentage change.",
+      "requires": []
+    },
+    {
+      "slug": "rates-and-compound-measures",
+      "title": "Speed and other rates",
+      "summary": "Speed, density, pressure, unit conversions.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "similarity-circles-vectors",
+    "exponentials-and-logarithms"
+  ]
+}

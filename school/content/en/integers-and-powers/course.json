@@ -1,0 +1,66 @@
+{
+  "slug": "integers-and-powers",
+  "title": "Integers and Powers",
+  "full_title": "Integers, Powers and Roots",
+  "area": "number",
+  "level": 3,
+  "order": 210,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "factors-and-primes",
+    "place-value"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "negative-number-arithmetic",
+      "title": "Calculating with negative numbers",
+      "summary": "Adding, subtracting, multiplying and dividing integers.",
+      "requires": []
+    },
+    {
+      "slug": "hcf-and-lcm",
+      "title": "HCF and LCM",
+      "summary": "Prime factorisation, Venn diagrams of prime factors, uses.",
+      "requires": []
+    },
+    {
+      "slug": "powers-and-roots",
+      "title": "Powers and roots",
+      "summary": "Squares, cubes, square and cube roots, estimating roots.",
+      "requires": []
+    },
+    {
+      "slug": "index-laws",
+      "title": "Index laws",
+      "summary": "Multiplying and dividing powers, powers of powers, zero and negative indices.",
+      "requires": []
+    },
+    {
+      "slug": "standard-form",
+      "title": "Standard form",
+      "summary": "Very large and very small numbers, calculating in standard form.",
+      "requires": []
+    },
+    {
+      "slug": "rounding-and-estimation",
+      "title": "Significant figures and estimation",
+      "summary": "Rounding to significant figures and decimal places, estimating calculations.",
+      "requires": []
+    },
+    {
+      "slug": "bounds",
+      "title": "Error intervals",
+      "summary": "Upper and lower bounds of rounded and truncated values.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "expressions-and-equations",
+    "sequences-and-proof"
+  ]
+}

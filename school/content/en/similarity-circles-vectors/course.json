@@ -1,0 +1,59 @@
+{
+  "slug": "similarity-circles-vectors",
+  "title": "Similarity, Circles and Vectors",
+  "full_title": "Similarity, Circle Theorems and Vectors",
+  "area": "geometry",
+  "level": 4,
+  "order": 360,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "geometric-reasoning",
+    "ratio-and-proportion"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "similarity",
+      "title": "Similar shapes",
+      "summary": "Scale factor, enlargement, area and volume scale factors.",
+      "requires": []
+    },
+    {
+      "slug": "circle-theorems",
+      "title": "Circle theorems",
+      "summary": "Angles in circles, tangents and chords, with proofs.",
+      "requires": []
+    },
+    {
+      "slug": "geometric-proof",
+      "title": "Geometric proof",
+      "summary": "Writing a proof with reasons, using congruence and similarity.",
+      "requires": []
+    },
+    {
+      "slug": "vectors",
+      "title": "Vectors",
+      "summary": "Column vectors, adding and scaling, magnitude and direction.",
+      "requires": []
+    },
+    {
+      "slug": "vector-geometry",
+      "title": "Vector geometry",
+      "summary": "Proving lines are parallel or points collinear.",
+      "requires": []
+    },
+    {
+      "slug": "vectors-in-3d",
+      "title": "Vectors in three dimensions",
+      "summary": "I, j, k, distance, position vectors.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "mechanics"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "statistical-inference",
+  "title": "Probability and Inference",
+  "full_title": "Probability, Distributions and Statistical Inference",
+  "area": "data",
+  "level": 4,
+  "order": 370,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "probability-and-statistics",
+    "quadratics"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "conditional-probability",
+      "title": "Conditional probability",
+      "summary": "Tree diagrams, independence, P(A | B).",
+      "requires": []
+    },
+    {
+      "slug": "cumulative-frequency-and-box-plots",
+      "title": "Cumulative frequency, box plots and histograms",
+      "summary": "Quartiles, interquartile range, frequency density.",
+      "requires": []
+    },
+    {
+      "slug": "sampling",
+      "title": "Sampling",
+      "summary": "Populations and samples, sampling methods, bias.",
+      "requires": []
+    },
+    {
+      "slug": "binomial-distribution",
+      "title": "The binomial distribution",
+      "summary": "Counting successes, probabilities, mean.",
+      "requires": []
+    },
+    {
+      "slug": "normal-distribution",
+      "title": "The normal distribution",
+      "summary": "The bell curve, standardising, using tables or a calculator.",
+      "requires": []
+    },
+    {
+      "slug": "hypothesis-testing",
+      "title": "Hypothesis testing",
+      "summary": "Null and alternative hypotheses, significance level, binomial and normal tests.",
+      "requires": []
+    },
+    {
+      "slug": "correlation-and-regression",
+      "title": "Correlation and regression",
+      "summary": "The regression line, the correlation coefficient, testing correlation.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

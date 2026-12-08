@@ -1,0 +1,64 @@
+{
+  "slug": "olympiad-geometry-1",
+  "title": "Olympiad Geometry I",
+  "full_title": "Olympiad Geometry I: Angles, Areas and Congruence",
+  "area": "olympiad",
+  "level": 3,
+  "order": 282,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "geometric-reasoning"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "angle-chasing",
+      "title": "Angle chasing",
+      "summary": "Finding angles step by step, with a reason for each.",
+      "requires": []
+    },
+    {
+      "slug": "triangle-facts",
+      "title": "Triangle facts",
+      "summary": "The triangle inequality, isosceles triangles, the exterior angle.",
+      "requires": []
+    },
+    {
+      "slug": "area-methods",
+      "title": "Area methods",
+      "summary": "Equal bases and heights, ratios of areas.",
+      "requires": []
+    },
+    {
+      "slug": "congruence-tricks",
+      "title": "Congruence in competitions",
+      "summary": "Auxiliary lines, rotating a triangle.",
+      "requires": []
+    },
+    {
+      "slug": "pythagoras-problems",
+      "title": "Pythagoras problems",
+      "summary": "Integer triples, distances, folding.",
+      "requires": []
+    },
+    {
+      "slug": "similar-triangles",
+      "title": "Similar triangles",
+      "summary": "Ratios, parallel lines, the angle bisector theorem.",
+      "requires": []
+    },
+    {
+      "slug": "circle-problems",
+      "title": "Circles in competitions",
+      "summary": "Angles in circles, tangents, inscribed and circumscribed circles.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-geometry-2"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "fractions",
+  "title": "Fractions",
+  "full_title": "Fractions",
+  "area": "fractions",
+  "level": 2,
+  "order": 140,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "halves-and-quarters",
+    "written-methods"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "what-is-a-fraction",
+      "title": "What a fraction is",
+      "summary": "Numerator and denominator, unit fractions, fractions on a number line.",
+      "requires": []
+    },
+    {
+      "slug": "equivalent-fractions",
+      "title": "Equivalent fractions",
+      "summary": "The fraction wall, simplifying.",
+      "requires": []
+    },
+    {
+      "slug": "comparing-fractions",
+      "title": "Comparing and ordering fractions",
+      "summary": "Same denominator, same numerator, common denominators.",
+      "requires": []
+    },
+    {
+      "slug": "mixed-numbers",
+      "title": "Mixed numbers and improper fractions",
+      "summary": "Converting between them.",
+      "requires": []
+    },
+    {
+      "slug": "adding-and-subtracting-fractions",
+      "title": "Adding and subtracting fractions",
+      "summary": "Same and different denominators, mixed numbers.",
+      "requires": []
+    },
+    {
+      "slug": "multiplying-fractions",
+      "title": "Multiplying fractions",
+      "summary": "By whole numbers and by fractions.",
+      "requires": []
+    },
+    {
+      "slug": "dividing-fractions",
+      "title": "Dividing fractions",
+      "summary": "By whole numbers, and why \"flip and multiply\" works.",
+      "requires": []
+    },
+    {
+      "slug": "fractions-of-quantities",
+      "title": "Fractions of amounts",
+      "summary": "Finding a fraction of a quantity, and the whole from a part.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "decimals-and-percentages",
+    "ratio-and-proportion"
+  ]
+}

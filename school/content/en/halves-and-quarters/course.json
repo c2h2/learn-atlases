@@ -1,0 +1,58 @@
+{
+  "slug": "halves-and-quarters",
+  "title": "Halves and Quarters",
+  "full_title": "Halves, Quarters and Thirds",
+  "area": "fractions",
+  "level": 1,
+  "order": 40,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "groups-and-sharing"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "equal-parts",
+      "title": "Equal parts",
+      "summary": "A whole cut into equal parts, which cuts are fair.",
+      "requires": []
+    },
+    {
+      "slug": "halves",
+      "title": "Halves",
+      "summary": "Half of a shape, half of a group of objects, ½.",
+      "requires": []
+    },
+    {
+      "slug": "quarters",
+      "title": "Quarters",
+      "summary": "Quarters of shapes and groups, ¼ and ¾, two quarters make a half.",
+      "requires": []
+    },
+    {
+      "slug": "thirds",
+      "title": "Thirds",
+      "summary": "⅓ and ⅔ of shapes and groups.",
+      "requires": []
+    },
+    {
+      "slug": "fractions-of-amounts",
+      "title": "Fractions of numbers",
+      "summary": "Half, quarter and third of a number, fractions on a number line.",
+      "requires": []
+    },
+    {
+      "slug": "fractions-of-time-and-turns",
+      "title": "Fractions in everyday life",
+      "summary": "Half past and quarter past, half and quarter turns, half a cup.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "fractions"
+  ]
+}

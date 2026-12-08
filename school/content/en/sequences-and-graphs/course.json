@@ -1,0 +1,59 @@
+{
+  "slug": "sequences-and-graphs",
+  "title": "Sequences and Graphs",
+  "full_title": "Sequences and Straight-Line Graphs",
+  "area": "algebra",
+  "level": 3,
+  "order": 230,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "expressions-and-equations"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "sequences",
+      "title": "Sequences",
+      "summary": "Term-to-term rules, the nth term of a linear sequence, special sequences.",
+      "requires": []
+    },
+    {
+      "slug": "coordinates-and-lines",
+      "title": "Coordinates and lines",
+      "summary": "Horizontal and vertical lines, midpoints, plotting y = 2x + 1.",
+      "requires": []
+    },
+    {
+      "slug": "gradient-and-intercept",
+      "title": "Gradient and intercept",
+      "summary": "Y = mx + c, finding the equation of a line.",
+      "requires": []
+    },
+    {
+      "slug": "parallel-and-perpendicular",
+      "title": "Parallel and perpendicular lines",
+      "summary": "Gradients, lines through two points.",
+      "requires": []
+    },
+    {
+      "slug": "real-life-graphs",
+      "title": "Real-life graphs",
+      "summary": "Distance–time graphs, conversion graphs, rates of change.",
+      "requires": []
+    },
+    {
+      "slug": "solving-with-graphs",
+      "title": "Solving equations with graphs",
+      "summary": "Where two lines meet, simultaneous equations graphically.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "quadratics",
+    "functions-and-graphs"
+  ]
+}

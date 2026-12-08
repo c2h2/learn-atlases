@@ -1,0 +1,63 @@
+{
+  "slug": "olympiad-combinatorics-2",
+  "title": "Olympiad Combinatorics II",
+  "full_title": "Olympiad Combinatorics II: Graphs, Extremal Arguments and Games",
+  "area": "olympiad",
+  "level": 4,
+  "order": 413,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "olympiad-combinatorics-1",
+    "sequences-and-proof"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "double-counting",
+      "title": "Bijections and double counting",
+      "summary": "Bijections and double counting.",
+      "requires": []
+    },
+    {
+      "slug": "generating-functions",
+      "title": "Recursion and generating functions",
+      "summary": "Fibonacci and Catalan numbers.",
+      "requires": []
+    },
+    {
+      "slug": "inclusion-exclusion",
+      "title": "Inclusion–exclusion",
+      "summary": "Derangements and onto functions.",
+      "requires": []
+    },
+    {
+      "slug": "graph-theory",
+      "title": "Graph theory",
+      "summary": "Degrees, trees, Euler paths, colourings.",
+      "requires": []
+    },
+    {
+      "slug": "extremal-principle",
+      "title": "The extremal principle",
+      "summary": "Consider the largest or the smallest.",
+      "requires": []
+    },
+    {
+      "slug": "monovariants",
+      "title": "Invariants and monovariants",
+      "summary": "Processes that must stop.",
+      "requires": []
+    },
+    {
+      "slug": "combinatorics-problem-solving",
+      "title": "Solving olympiad combinatorics problems",
+      "summary": "Strategies and worked problems.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

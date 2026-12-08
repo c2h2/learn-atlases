@@ -1,0 +1,71 @@
+{
+  "slug": "quadratics",
+  "title": "Quadratics",
+  "full_title": "Quadratics, Surds and Simultaneous Equations",
+  "area": "algebra",
+  "level": 4,
+  "order": 310,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "expressions-and-equations",
+    "sequences-and-graphs"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "surds",
+      "title": "Surds",
+      "summary": "Simplifying, multiplying, rationalising denominators.",
+      "requires": []
+    },
+    {
+      "slug": "factorising-quadratics",
+      "title": "Factorising quadratics",
+      "summary": "X² + bx + c, ax² + bx + c, difference of two squares.",
+      "requires": []
+    },
+    {
+      "slug": "solving-quadratics",
+      "title": "Solving quadratic equations",
+      "summary": "By factorising, by the formula.",
+      "requires": []
+    },
+    {
+      "slug": "completing-the-square",
+      "title": "Completing the square",
+      "summary": "Turning points, deriving the quadratic formula.",
+      "requires": []
+    },
+    {
+      "slug": "the-discriminant",
+      "title": "The discriminant",
+      "summary": "How many roots, graphs of quadratics.",
+      "requires": []
+    },
+    {
+      "slug": "simultaneous-equations",
+      "title": "Simultaneous equations",
+      "summary": "Elimination and substitution, one linear and one quadratic.",
+      "requires": []
+    },
+    {
+      "slug": "quadratic-inequalities",
+      "title": "Quadratic inequalities",
+      "summary": "Solving with a sketch, set notation.",
+      "requires": []
+    },
+    {
+      "slug": "algebraic-fractions",
+      "title": "Algebraic fractions",
+      "summary": "Simplifying, adding, solving equations with fractions.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "functions-and-graphs"
+  ]
+}

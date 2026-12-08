@@ -1,0 +1,64 @@
+{
+  "slug": "integration",
+  "title": "Integration",
+  "full_title": "Integration",
+  "area": "calculus",
+  "level": 4,
+  "order": 390,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "differentiation"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "antiderivatives",
+      "title": "Integration as reverse differentiation",
+      "summary": "Indefinite integrals, the constant.",
+      "requires": []
+    },
+    {
+      "slug": "definite-integrals",
+      "title": "Definite integrals and area",
+      "summary": "Area under a curve, signed area.",
+      "requires": []
+    },
+    {
+      "slug": "area-between-curves",
+      "title": "Area between curves",
+      "summary": "And the trapezium rule.",
+      "requires": []
+    },
+    {
+      "slug": "integration-by-substitution",
+      "title": "Integration by substitution",
+      "summary": "Reversing the chain rule.",
+      "requires": []
+    },
+    {
+      "slug": "integration-by-parts",
+      "title": "Integration by parts",
+      "summary": "Reversing the product rule.",
+      "requires": []
+    },
+    {
+      "slug": "standard-integrals",
+      "title": "More integrals",
+      "summary": "Trigonometric and exponential integrals, partial fractions.",
+      "requires": []
+    },
+    {
+      "slug": "differential-equations",
+      "title": "Differential equations",
+      "summary": "Separating variables, modelling growth and cooling.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "mechanics"
+  ]
+}

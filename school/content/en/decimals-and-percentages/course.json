@@ -1,0 +1,59 @@
+{
+  "slug": "decimals-and-percentages",
+  "title": "Decimals and Percentages",
+  "full_title": "Decimals, Percentages and First Ratios",
+  "area": "fractions",
+  "level": 2,
+  "order": 150,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "fractions",
+    "place-value"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "tenths-and-hundredths",
+      "title": "Tenths and hundredths",
+      "summary": "Decimals as fractions, decimal place value.",
+      "requires": []
+    },
+    {
+      "slug": "comparing-and-rounding-decimals",
+      "title": "Comparing and rounding decimals",
+      "summary": "Ordering, rounding to whole numbers and one decimal place.",
+      "requires": []
+    },
+    {
+      "slug": "calculating-with-decimals",
+      "title": "Calculating with decimals",
+      "summary": "Adding, subtracting, multiplying and dividing decimals.",
+      "requires": []
+    },
+    {
+      "slug": "percentages",
+      "title": "Percentages",
+      "summary": "Per cent as out of 100, percentages of amounts.",
+      "requires": []
+    },
+    {
+      "slug": "fractions-decimals-percentages",
+      "title": "Fractions, decimals and percentages",
+      "summary": "Converting between the three.",
+      "requires": []
+    },
+    {
+      "slug": "first-ratios",
+      "title": "Ratio and scaling",
+      "summary": "Ratio as \"for every\", recipes and scale drawings.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "ratio-and-proportion"
+  ]
+}

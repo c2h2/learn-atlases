@@ -1,0 +1,52 @@
+{
+  "slug": "early-algebra",
+  "title": "Patterns and Early Algebra",
+  "full_title": "Patterns, Missing Numbers and Early Algebra",
+  "area": "algebra",
+  "level": 2,
+  "order": 160,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "written-methods"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "number-patterns",
+      "title": "Number patterns",
+      "summary": "Sequences that grow by the same amount, describing a rule.",
+      "requires": []
+    },
+    {
+      "slug": "missing-numbers",
+      "title": "Missing numbers",
+      "summary": "Boxes and letters for unknown numbers, the balance idea.",
+      "requires": []
+    },
+    {
+      "slug": "formulas-in-words",
+      "title": "Formulas",
+      "summary": "Rules in words and in letters, substituting numbers.",
+      "requires": []
+    },
+    {
+      "slug": "simple-equations",
+      "title": "Simple equations",
+      "summary": "Solving one-step and two-step equations.",
+      "requires": []
+    },
+    {
+      "slug": "two-unknowns",
+      "title": "Two unknowns",
+      "summary": "Finding pairs of numbers that fit, listing possibilities systematically.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "expressions-and-equations"
+  ]
+}

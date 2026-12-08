@@ -1,0 +1,66 @@
+{
+  "slug": "olympiad-calculation",
+  "title": "Clever Calculation",
+  "full_title": "Olympiad: Clever Calculation and Number Puzzles",
+  "area": "olympiad",
+  "level": 2,
+  "order": 196,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "written-methods",
+    "olympiad-puzzles"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "clever-adding",
+      "title": "Clever adding and subtracting",
+      "summary": "Making tens and hundreds, regrouping, compensating (凑整).",
+      "requires": []
+    },
+    {
+      "slug": "clever-multiplying",
+      "title": "Clever multiplying and dividing",
+      "summary": "25 × 4, 125 × 8, the distributive law, 99 × n.",
+      "requires": []
+    },
+    {
+      "slug": "gauss-sums",
+      "title": "Adding a long list",
+      "summary": "The Gauss trick, sums of arithmetic sequences.",
+      "requires": []
+    },
+    {
+      "slug": "digit-puzzles",
+      "title": "Digit puzzles",
+      "summary": "Cryptarithms and missing-digit calculations (竖式谜).",
+      "requires": []
+    },
+    {
+      "slug": "magic-squares",
+      "title": "Magic squares and number grids",
+      "summary": "3 × 3 magic squares, number triangles (数阵图).",
+      "requires": []
+    },
+    {
+      "slug": "remainders",
+      "title": "Remainders and cycles",
+      "summary": "Remainders, repeating patterns (days of the week, last digits).",
+      "requires": []
+    },
+    {
+      "slug": "new-operations",
+      "title": "Made-up operations",
+      "summary": "Defining a new operation and calculating with it (定义新运算).",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-number-theory-1",
+    "olympiad-algebra-1"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "sequences-and-proof",
+  "title": "Sequences, Series and Proof",
+  "full_title": "Sequences, Series, Binomial Expansion and Proof",
+  "area": "number",
+  "level": 4,
+  "order": 340,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "integers-and-powers",
+    "quadratics"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "arithmetic-sequences",
+      "title": "Arithmetic sequences and series",
+      "summary": "Nth term, sum of n terms.",
+      "requires": []
+    },
+    {
+      "slug": "geometric-sequences",
+      "title": "Geometric sequences and series",
+      "summary": "Nth term, sum, sum to infinity.",
+      "requires": []
+    },
+    {
+      "slug": "sigma-notation",
+      "title": "Sigma notation and recurrences",
+      "summary": "∑, sequences defined by recurrence, increasing, decreasing and periodic sequences.",
+      "requires": []
+    },
+    {
+      "slug": "binomial-expansion",
+      "title": "The binomial expansion",
+      "summary": "Pascal's triangle, combinations, (a + b)ⁿ.",
+      "requires": []
+    },
+    {
+      "slug": "proof",
+      "title": "Proof",
+      "summary": "Deduction, proof by exhaustion, counter-examples.",
+      "requires": []
+    },
+    {
+      "slug": "proof-by-contradiction",
+      "title": "Proof by contradiction",
+      "summary": "√2 is irrational, infinitely many primes.",
+      "requires": []
+    },
+    {
+      "slug": "proof-by-induction",
+      "title": "Proof by induction",
+      "summary": "The domino idea, sums and divisibility.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "integration"
+  ]
+}

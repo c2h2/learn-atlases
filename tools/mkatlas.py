@@ -10,11 +10,12 @@ README.md and tools/*.md are only created when missing (course.json as a stub wi
 Re-running it pulls later Maths Atlas engine fixes into the atlas without touching its content, so
 engine changes for these atlases belong here (or in maths/), not in the generated copies, which a
 re-run replaces. MA_SKELETON keeps its current value; a new atlas starts as a skeleton.
-Used for: llm, chemistry, cs, biology, mechanical, economics, earth, english, chinese, quant.
+Used for: llm, chemistry, cs, biology, mechanical, economics, earth, english, chinese, quant, europe, school.
 
 Optional spec keys: "sources" (the about page's sources paragraph), "levels" (names for levels 1–4
 instead of Year 1–4), "labels" (what theorem and proof blocks are called, with the pages that
-name them) and "default_lang" ("zh": Chinese unless the browser asks for English first); each
+name them), "min_words" (four word-count targets, one per level, instead of 2,500 for every
+lesson) and "default_lang" ("zh": Chinese unless the browser asks for English first); each
 English string comes with a "_zh" twin or an [English, Chinese] pair.
 """
 import json
@@ -133,6 +134,9 @@ def validate(spec):
         lv = spec['levels']
         if len(lv['labels']) != 4 or len(lv['labels_zh']) != 4 or not all(lv.get(k) for k in ('filter', 'filter_zh', 'any', 'any_zh')):
             die(f"{spec['slug']}: levels needs 4 labels, 4 labels_zh, filter(_zh) and any(_zh)")
+    mw = spec.get('min_words')
+    if mw is not None and (len(mw) != 4 or not all(isinstance(n, int) and n > 0 for n in mw)):
+        die(f"{spec['slug']}: min_words needs 4 positive integers, one per level")
     if spec.get('default_lang', 'en') not in ('en', 'zh'):
         die(f"{spec['slug']}: default_lang must be en or zh")
     if 'labels' in spec:
@@ -295,6 +299,14 @@ def build(spec_path):
         zh_extra.update(zip(lv['labels'], lv['labels_zh']))
         zh_extra[lv['filter']] = lv['filter_zh']
         zh_extra[lv['any']] = lv['any_zh']
+
+    mw = spec.get('min_words')
+    if mw:
+        # younger readers get shorter lessons: the word-count target depends on the course's level
+        edit(dst, 'tools/check.php', lambda t: sub(t, "                foreach ($targets as $k => $min) {\n",
+                                                    "                foreach ($targets as $k => $min) {\n"
+                                                    f"                    if ($k === 'words') {{ $min = [1 => {mw[0]}, 2 => {mw[1]}, 3 => {mw[2]}, 4 => {mw[3]}][$c['level']] ?? $min; }}\n",
+                                                    where('tools/check.php')))
 
     lb = spec.get('labels')
     if lb:

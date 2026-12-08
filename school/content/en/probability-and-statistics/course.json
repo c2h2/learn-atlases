@@ -1,0 +1,65 @@
+{
+  "slug": "probability-and-statistics",
+  "title": "Probability and Statistics",
+  "full_title": "Probability and Statistics",
+  "area": "data",
+  "level": 3,
+  "order": 270,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "charts-and-averages",
+    "ratio-and-proportion"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "averages-and-spread",
+      "title": "Averages and spread",
+      "summary": "Mean, median, mode and range, choosing an average.",
+      "requires": []
+    },
+    {
+      "slug": "grouped-data",
+      "title": "Grouped data",
+      "summary": "Frequency tables, estimating the mean, frequency polygons.",
+      "requires": []
+    },
+    {
+      "slug": "scatter-graphs",
+      "title": "Scatter graphs",
+      "summary": "Correlation, lines of best fit, correlation and cause.",
+      "requires": []
+    },
+    {
+      "slug": "probability-scale",
+      "title": "The probability scale",
+      "summary": "Probability from 0 to 1, equally likely outcomes.",
+      "requires": []
+    },
+    {
+      "slug": "listing-outcomes",
+      "title": "Listing outcomes",
+      "summary": "Sample spaces, two-way tables, the product rule for counting.",
+      "requires": []
+    },
+    {
+      "slug": "experimental-probability",
+      "title": "Experimental probability",
+      "summary": "Relative frequency, expected outcomes.",
+      "requires": []
+    },
+    {
+      "slug": "venn-diagrams-and-sets",
+      "title": "Venn diagrams",
+      "summary": "Sets, union and intersection, probability from Venn diagrams.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "statistical-inference"
+  ]
+}

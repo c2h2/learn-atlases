@@ -1,0 +1,52 @@
+{
+  "slug": "sorting",
+  "title": "Sorting and Pictograms",
+  "full_title": "Sorting, Tallies and Pictograms",
+  "area": "data",
+  "level": 1,
+  "order": 70,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "counting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "sorting-things",
+      "title": "Sorting things",
+      "summary": "Sorting into groups, sorting by two properties, Venn and Carroll diagrams.",
+      "requires": []
+    },
+    {
+      "slug": "tally-charts",
+      "title": "Tally charts",
+      "summary": "Counting with tally marks in fives (and with 正 in Chinese), tables of counts.",
+      "requires": []
+    },
+    {
+      "slug": "pictograms",
+      "title": "Pictograms",
+      "summary": "Reading and drawing pictograms, a key where one picture stands for 2, 5 or 10.",
+      "requires": []
+    },
+    {
+      "slug": "block-diagrams",
+      "title": "Block diagrams",
+      "summary": "Blocks and simple bar charts, comparing totals.",
+      "requires": []
+    },
+    {
+      "slug": "asking-questions",
+      "title": "Asking questions with data",
+      "summary": "Planning a class survey, answering how many more and how many altogether.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "charts-and-averages"
+  ]
+}

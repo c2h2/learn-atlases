@@ -1,0 +1,63 @@
+{
+  "slug": "olympiad-number-theory-2",
+  "title": "Olympiad Number Theory II",
+  "full_title": "Olympiad Number Theory II: Congruences and Diophantine Equations",
+  "area": "olympiad",
+  "level": 4,
+  "order": 410,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "olympiad-number-theory-1",
+    "sequences-and-proof"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "modular-arithmetic",
+      "title": "Modular arithmetic",
+      "summary": "Inverses, linear congruences.",
+      "requires": []
+    },
+    {
+      "slug": "fermat-and-euler",
+      "title": "Fermat's little theorem and Euler's theorem",
+      "summary": "Orders, the totient function.",
+      "requires": []
+    },
+    {
+      "slug": "chinese-remainder-theorem",
+      "title": "The Chinese remainder theorem",
+      "summary": "Systems of congruences (孙子定理).",
+      "requires": []
+    },
+    {
+      "slug": "diophantine-equations",
+      "title": "Diophantine equations",
+      "summary": "Pythagorean triples, Pell-type equations, infinite descent.",
+      "requires": []
+    },
+    {
+      "slug": "prime-powers",
+      "title": "Prime powers in factorials",
+      "summary": "Legendre's formula, lifting the exponent.",
+      "requires": []
+    },
+    {
+      "slug": "quadratic-residues",
+      "title": "Quadratic residues",
+      "summary": "Squares modulo p, Wilson's theorem.",
+      "requires": []
+    },
+    {
+      "slug": "nt-problem-solving",
+      "title": "Solving olympiad number theory problems",
+      "summary": "Strategies and worked problems.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

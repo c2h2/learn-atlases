@@ -1,0 +1,63 @@
+{
+  "slug": "olympiad-algebra-2",
+  "title": "Olympiad Algebra II",
+  "full_title": "Olympiad Algebra II: Polynomials, Inequalities and Functional Equations",
+  "area": "olympiad",
+  "level": 4,
+  "order": 411,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "olympiad-algebra-1",
+    "functions-and-graphs"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "polynomials-and-roots",
+      "title": "Polynomials and roots",
+      "summary": "Vieta's formulas, integer and rational roots.",
+      "requires": []
+    },
+    {
+      "slug": "classical-inequalities",
+      "title": "Classical inequalities",
+      "summary": "AM–GM, Cauchy–Schwarz, rearrangement.",
+      "requires": []
+    },
+    {
+      "slug": "inequality-techniques",
+      "title": "Inequality techniques",
+      "summary": "Sums of squares, substitution, homogenising, Jensen.",
+      "requires": []
+    },
+    {
+      "slug": "functional-equations",
+      "title": "Functional equations",
+      "summary": "Substitution, injectivity, Cauchy's equation.",
+      "requires": []
+    },
+    {
+      "slug": "recurrences",
+      "title": "Sequences and recurrences",
+      "summary": "Linear recurrences, the characteristic equation.",
+      "requires": []
+    },
+    {
+      "slug": "complex-numbers-and-roots-of-unity",
+      "title": "Complex numbers and roots of unity",
+      "summary": "And their uses in problems.",
+      "requires": []
+    },
+    {
+      "slug": "algebra-problem-solving",
+      "title": "Solving olympiad algebra problems",
+      "summary": "Strategies and worked problems.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

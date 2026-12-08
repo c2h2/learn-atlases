@@ -1,0 +1,79 @@
+{
+  "slug": "written-methods",
+  "title": "Mental and Written Calculation",
+  "full_title": "Mental and Written Calculation",
+  "area": "number",
+  "level": 2,
+  "order": 120,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "adding-subtracting",
+    "groups-and-sharing",
+    "place-value"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "mental-strategies",
+      "title": "Mental strategies",
+      "summary": "Partitioning, compensating, near doubles, using known facts.",
+      "requires": []
+    },
+    {
+      "slug": "column-addition",
+      "title": "Column addition",
+      "summary": "Lining up digits, carrying.",
+      "requires": []
+    },
+    {
+      "slug": "column-subtraction",
+      "title": "Column subtraction",
+      "summary": "Exchanging (borrowing), checking with addition.",
+      "requires": []
+    },
+    {
+      "slug": "times-tables-to-12",
+      "title": "Times tables to 12 × 12",
+      "summary": "Patterns, the multiplication square, commutativity.",
+      "requires": []
+    },
+    {
+      "slug": "short-multiplication",
+      "title": "Short multiplication",
+      "summary": "Multiplying by a one-digit number, the distributive law in action.",
+      "requires": []
+    },
+    {
+      "slug": "long-multiplication",
+      "title": "Long multiplication",
+      "summary": "Multiplying by two- and three-digit numbers, the grid method.",
+      "requires": []
+    },
+    {
+      "slug": "short-division",
+      "title": "Short division",
+      "summary": "Dividing by a one-digit number, remainders and what they mean.",
+      "requires": []
+    },
+    {
+      "slug": "long-division",
+      "title": "Long division",
+      "summary": "Dividing by two-digit numbers, remainders as fractions and decimals.",
+      "requires": []
+    },
+    {
+      "slug": "order-of-operations",
+      "title": "Order of operations",
+      "summary": "Brackets first, then × and ÷, then + and −.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "factors-and-primes",
+    "fractions"
+  ]
+}

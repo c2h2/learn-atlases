@@ -1,0 +1,65 @@
+{
+  "slug": "area-and-volume",
+  "title": "Area and Volume",
+  "full_title": "Area, Volume and Circles",
+  "area": "geometry",
+  "level": 3,
+  "order": 260,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "measurement",
+    "geometric-reasoning"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "area-of-polygons",
+      "title": "Area of triangles, parallelograms and trapezia",
+      "summary": "Why the formulas work, compound shapes.",
+      "requires": []
+    },
+    {
+      "slug": "circumference-and-area",
+      "title": "Circles",
+      "summary": "Π, circumference and area, arcs and sectors.",
+      "requires": []
+    },
+    {
+      "slug": "prisms-and-cylinders",
+      "title": "Volume of prisms and cylinders",
+      "summary": "Cross-section times length.",
+      "requires": []
+    },
+    {
+      "slug": "surface-area",
+      "title": "Surface area",
+      "summary": "Nets, prisms and cylinders.",
+      "requires": []
+    },
+    {
+      "slug": "pyramids-cones-spheres",
+      "title": "Pyramids, cones and spheres",
+      "summary": "Volume and surface area formulas.",
+      "requires": []
+    },
+    {
+      "slug": "scale-and-bearings",
+      "title": "Scale drawings and bearings",
+      "summary": "Maps, scale factors, three-figure bearings.",
+      "requires": []
+    },
+    {
+      "slug": "units-of-area-and-volume",
+      "title": "Converting units of area and volume",
+      "summary": "Why 1 m² = 10 000 cm².",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "trigonometry"
+  ]
+}

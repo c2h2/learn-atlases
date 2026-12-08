@@ -1,0 +1,66 @@
+{
+  "slug": "expressions-and-equations",
+  "title": "Expressions and Equations",
+  "full_title": "Expressions, Equations and Inequalities",
+  "area": "algebra",
+  "level": 3,
+  "order": 220,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "early-algebra",
+    "integers-and-powers"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "algebraic-notation",
+      "title": "Letters for numbers",
+      "summary": "Expressions, terms, coefficients, substitution.",
+      "requires": []
+    },
+    {
+      "slug": "simplifying",
+      "title": "Simplifying expressions",
+      "summary": "Collecting like terms, multiplying terms.",
+      "requires": []
+    },
+    {
+      "slug": "expanding-brackets",
+      "title": "Expanding brackets",
+      "summary": "Single brackets, two brackets.",
+      "requires": []
+    },
+    {
+      "slug": "factorising",
+      "title": "Factorising",
+      "summary": "Common factors, the reverse of expanding.",
+      "requires": []
+    },
+    {
+      "slug": "linear-equations",
+      "title": "Linear equations",
+      "summary": "Balancing, unknowns on both sides, equations with brackets and fractions.",
+      "requires": []
+    },
+    {
+      "slug": "formulae",
+      "title": "Formulae",
+      "summary": "Writing, using and rearranging formulae.",
+      "requires": []
+    },
+    {
+      "slug": "inequalities",
+      "title": "Inequalities",
+      "summary": "The symbols, number lines, solving linear inequalities.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "sequences-and-graphs",
+    "quadratics"
+  ]
+}

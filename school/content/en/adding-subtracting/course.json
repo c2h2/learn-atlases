@@ -1,0 +1,65 @@
+{
+  "slug": "adding-subtracting",
+  "title": "Adding and Subtracting",
+  "full_title": "Adding and Subtracting",
+  "area": "number",
+  "level": 1,
+  "order": 20,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "counting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "what-adding-means",
+      "title": "What adding means",
+      "summary": "Putting together and counting on, the + and = signs, adding zero.",
+      "requires": []
+    },
+    {
+      "slug": "number-bonds",
+      "title": "Number bonds",
+      "summary": "Pairs that make 10 and 20, using bonds to add quickly.",
+      "requires": []
+    },
+    {
+      "slug": "subtracting",
+      "title": "Taking away and finding the difference",
+      "summary": "Subtraction as take-away and as difference, the − sign.",
+      "requires": []
+    },
+    {
+      "slug": "fact-families",
+      "title": "Fact families",
+      "summary": "Addition and subtraction undo each other, order in addition, missing-number problems.",
+      "requires": []
+    },
+    {
+      "slug": "adding-on-the-number-line",
+      "title": "Adding and subtracting on a number line",
+      "summary": "Hops of ones and tens, bridging through 10.",
+      "requires": []
+    },
+    {
+      "slug": "two-digit-numbers",
+      "title": "Adding and subtracting two-digit numbers",
+      "summary": "Tens and ones separately, adding three numbers.",
+      "requires": []
+    },
+    {
+      "slug": "word-problems",
+      "title": "Word problems",
+      "summary": "Reading a story, choosing add or subtract, checking an answer.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "groups-and-sharing",
+    "written-methods"
+  ]
+}

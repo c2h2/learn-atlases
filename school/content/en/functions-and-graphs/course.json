@@ -1,0 +1,65 @@
+{
+  "slug": "functions-and-graphs",
+  "title": "Functions and Graphs",
+  "full_title": "Functions, Graphs and Polynomials",
+  "area": "algebra",
+  "level": 4,
+  "order": 320,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "quadratics"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "functions",
+      "title": "Functions",
+      "summary": "Notation, domain and range, composite and inverse functions.",
+      "requires": []
+    },
+    {
+      "slug": "graph-shapes",
+      "title": "Graph shapes",
+      "summary": "Cubic, reciprocal, exponential graphs, asymptotes.",
+      "requires": []
+    },
+    {
+      "slug": "transformations-of-graphs",
+      "title": "Transforming graphs",
+      "summary": "Y = f(x) + a, f(x + a), af(x), f(ax), reflections.",
+      "requires": []
+    },
+    {
+      "slug": "polynomials",
+      "title": "Polynomials",
+      "summary": "Division, the factor theorem, sketching cubics.",
+      "requires": []
+    },
+    {
+      "slug": "modulus",
+      "title": "The modulus function",
+      "summary": "|x|, graphs and equations.",
+      "requires": []
+    },
+    {
+      "slug": "circles-and-coordinate-geometry",
+      "title": "Coordinate geometry of circles",
+      "summary": "Equation of a circle, tangents, intersections.",
+      "requires": []
+    },
+    {
+      "slug": "partial-fractions",
+      "title": "Partial fractions",
+      "summary": "Splitting a rational function into simple parts.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "exponentials-and-logarithms",
+    "differentiation"
+  ]
+}

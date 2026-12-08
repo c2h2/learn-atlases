@@ -1,0 +1,65 @@
+{
+  "slug": "olympiad-number-theory-1",
+  "title": "Olympiad Number Theory I",
+  "full_title": "Olympiad Number Theory I: Divisibility, Remainders and Digits",
+  "area": "olympiad",
+  "level": 3,
+  "order": 280,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "integers-and-powers",
+    "olympiad-calculation"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "divisibility-proofs",
+      "title": "Divisibility",
+      "summary": "Rules for 7, 11 and 13, and proofs of the rules.",
+      "requires": []
+    },
+    {
+      "slug": "primes-and-divisors",
+      "title": "Primes and divisors",
+      "summary": "Unique factorisation, the number and sum of divisors.",
+      "requires": []
+    },
+    {
+      "slug": "gcd-and-euclid",
+      "title": "GCD and Euclid's algorithm",
+      "summary": "Bézout's identity, ax + by = c in integers.",
+      "requires": []
+    },
+    {
+      "slug": "congruences",
+      "title": "Remainders and congruences",
+      "summary": "Arithmetic mod n, last digits, remainders of large powers.",
+      "requires": []
+    },
+    {
+      "slug": "digits-and-bases",
+      "title": "Digits and number bases",
+      "summary": "Digit sums, binary and other bases.",
+      "requires": []
+    },
+    {
+      "slug": "parity-and-squares",
+      "title": "Parity and perfect squares",
+      "summary": "Odd and even arguments, squares mod 3, 4 and 8.",
+      "requires": []
+    },
+    {
+      "slug": "integer-equations",
+      "title": "Equations in whole numbers",
+      "summary": "Factorising to find integer solutions.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "olympiad-number-theory-2"
+  ]
+}

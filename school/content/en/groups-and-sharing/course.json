@@ -1,0 +1,65 @@
+{
+  "slug": "groups-and-sharing",
+  "title": "Groups and Sharing",
+  "full_title": "Groups and Sharing: First Multiplication and Division",
+  "area": "number",
+  "level": 1,
+  "order": 30,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "adding-subtracting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "equal-groups",
+      "title": "Equal groups",
+      "summary": "Groups of the same size, repeated adding, the × sign.",
+      "requires": []
+    },
+    {
+      "slug": "arrays",
+      "title": "Arrays",
+      "summary": "Rows and columns, turning an array round (order does not matter in multiplying).",
+      "requires": []
+    },
+    {
+      "slug": "times-tables-2-5-10",
+      "title": "The 2, 5 and 10 times tables",
+      "summary": "Patterns in each table, learning the facts.",
+      "requires": []
+    },
+    {
+      "slug": "doubling-and-halving",
+      "title": "Doubling and halving",
+      "summary": "Doubles of numbers to 50, halves of even numbers.",
+      "requires": []
+    },
+    {
+      "slug": "sharing-equally",
+      "title": "Sharing equally",
+      "summary": "Sharing between people, the ÷ sign.",
+      "requires": []
+    },
+    {
+      "slug": "grouping",
+      "title": "Grouping",
+      "summary": "How many groups of a given size, division as the opposite of multiplication.",
+      "requires": []
+    },
+    {
+      "slug": "multiplying-word-problems",
+      "title": "Word problems",
+      "summary": "Choosing × or ÷, solving and checking.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "written-methods",
+    "halves-and-quarters"
+  ]
+}

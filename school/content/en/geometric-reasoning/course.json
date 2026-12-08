@@ -1,0 +1,65 @@
+{
+  "slug": "geometric-reasoning",
+  "title": "Geometric Reasoning",
+  "full_title": "Angles, Constructions and Pythagoras",
+  "area": "geometry",
+  "level": 3,
+  "order": 250,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "angles-and-shapes"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "parallel-lines",
+      "title": "Angles and parallel lines",
+      "summary": "Alternate, corresponding and co-interior angles, giving reasons.",
+      "requires": []
+    },
+    {
+      "slug": "angles-in-polygons",
+      "title": "Angles in polygons",
+      "summary": "Interior and exterior angle sums, regular polygons.",
+      "requires": []
+    },
+    {
+      "slug": "constructions",
+      "title": "Constructions with ruler and compasses",
+      "summary": "Bisectors, perpendiculars, triangles.",
+      "requires": []
+    },
+    {
+      "slug": "loci",
+      "title": "Loci",
+      "summary": "Sets of points that obey a rule, regions.",
+      "requires": []
+    },
+    {
+      "slug": "congruence",
+      "title": "Congruent triangles",
+      "summary": "SSS, SAS, ASA, RHS and simple proofs.",
+      "requires": []
+    },
+    {
+      "slug": "transformations",
+      "title": "Transformations",
+      "summary": "Reflection, rotation, translation and enlargement, describing them fully.",
+      "requires": []
+    },
+    {
+      "slug": "pythagoras",
+      "title": "Pythagoras' theorem",
+      "summary": "The theorem, a proof, finding sides, distance between points.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "trigonometry",
+    "similarity-circles-vectors"
+  ]
+}

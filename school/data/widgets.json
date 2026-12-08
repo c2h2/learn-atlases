@@ -1,0 +1,696 @@
+{
+  "_doc": "Catalogue of interactive figure types. Authors write ':::widget <type>' blocks with 'key: value' lines; tools/build.js validates them against this file. Param types: expr (expression in 'vars', plus slider names), exprs (';'-separated exprs), cexpr (complex expression in z), num (number or constant expression like pi/2), int, bool, range ('min, max'), enum (one of 'values'), str, list (';'-separated strings), points ('x,y; x,y'), sliders ('a=1:-3:3:0.1; b=…' = value:min:max[:step]), matrix ('a,b; c,d' rows separated by ';'). Every type also accepts 'title' (str) and 'caption' (inline markup, shown under the figure).",
+  "types": {
+    "plot": {
+      "file": "calculus",
+      "title": "Function plotter",
+      "zh": "函数绘图",
+      "desc": "Graphs of one or more functions of x with optional parameter sliders, shading, marked points and a draggable tangent.",
+      "params": {
+        "f": {
+          "type": "exprs",
+          "vars": [
+            "x"
+          ],
+          "required": true,
+          "desc": "functions of x separated by ';' (sliders' names may appear)"
+        },
+        "x": {
+          "type": "range",
+          "default": "-5, 5"
+        },
+        "y": {
+          "type": "range",
+          "desc": "default: fitted to the graphs"
+        },
+        "sliders": {
+          "type": "sliders"
+        },
+        "labels": {
+          "type": "list",
+          "desc": "legend labels (TeX allowed), one per function"
+        },
+        "points": {
+          "type": "points",
+          "desc": "marked points"
+        },
+        "shade": {
+          "type": "range",
+          "desc": "shade under the first function between these x values"
+        },
+        "between": {
+          "type": "bool",
+          "default": "false",
+          "desc": "with shade: fill between the first two functions instead"
+        },
+        "tangent": {
+          "type": "num",
+          "desc": "x0: draggable tangent line to the first function"
+        },
+        "hlines": {
+          "type": "list"
+        },
+        "vlines": {
+          "type": "list"
+        },
+        "equal": {
+          "type": "bool",
+          "default": "false"
+        },
+        "piticks": {
+          "type": "bool",
+          "default": "false"
+        }
+      },
+      "example": "f: sin(a*x); a*x\nsliders: a=1:0.2:3\nx: -2pi, 2pi\npiticks: true",
+      "zh_desc": "一个或多个关于 x 的函数图像，可加参数滑块、阴影、标记点和可拖动的切线。"
+    },
+    "parametric": {
+      "file": "calculus",
+      "title": "Parametric and polar curves",
+      "zh": "参数曲线与极坐标曲线",
+      "desc": "Curve (fx(t), fy(t)) or polar r(t) traced by a moving point, with velocity vector.",
+      "params": {
+        "fx": {
+          "type": "expr",
+          "vars": [
+            "t"
+          ]
+        },
+        "fy": {
+          "type": "expr",
+          "vars": [
+            "t"
+          ]
+        },
+        "r": {
+          "type": "expr",
+          "vars": [
+            "t"
+          ],
+          "desc": "polar curve r(θ) with θ = t (instead of fx, fy)"
+        },
+        "t": {
+          "type": "range",
+          "default": "0, 2pi"
+        },
+        "x": {
+          "type": "range"
+        },
+        "y": {
+          "type": "range"
+        },
+        "sliders": {
+          "type": "sliders"
+        },
+        "trace": {
+          "type": "bool",
+          "default": "true",
+          "desc": "show the moving point, its velocity and a t slider"
+        },
+        "equal": {
+          "type": "bool",
+          "default": "true"
+        }
+      },
+      "example": "r: 1 + cos(t)\nt: 0, 2pi",
+      "zh_desc": "由动点描出的参数曲线 (x(t), y(t)) 或极坐标曲线 r(t)，并显示速度向量。"
+    },
+    "secant": {
+      "file": "calculus",
+      "title": "Secant to tangent",
+      "zh": "割线到切线",
+      "desc": "Secant through (x0, f(x0)) and (x0+h, f(x0+h)); slide h to 0 to see the derivative.",
+      "params": {
+        "f": {
+          "type": "expr",
+          "vars": [
+            "x"
+          ],
+          "required": true
+        },
+        "x0": {
+          "type": "num",
+          "default": "1"
+        },
+        "h": {
+          "type": "num",
+          "default": "1"
+        },
+        "x": {
+          "type": "range"
+        },
+        "y": {
+          "type": "range"
+        }
+      },
+      "example": "f: x^2\nx0: 1\nh: 1.5",
+      "zh_desc": "过 (x₀, f(x₀)) 与 (x₀+h, f(x₀+h)) 的割线；把 h 滑向 0 即可看到导数。"
+    },
+    "riemann": {
+      "file": "calculus",
+      "title": "Riemann sums",
+      "zh": "黎曼和",
+      "desc": "Rectangles (or trapezoids / Simpson parabolas) approximating the integral of f on [a, b]; slider for n; compares with the exact value.",
+      "params": {
+        "f": {
+          "type": "expr",
+          "vars": [
+            "x"
+          ],
+          "required": true
+        },
+        "a": {
+          "type": "num",
+          "default": "0"
+        },
+        "b": {
+          "type": "num",
+          "default": "1"
+        },
+        "n": {
+          "type": "int",
+          "default": "6"
+        },
+        "method": {
+          "type": "enum",
+          "values": [
+            "left",
+            "right",
+            "mid",
+            "trap",
+            "simpson",
+            "upper",
+            "lower"
+          ],
+          "default": "left"
+        },
+        "x": {
+          "type": "range"
+        },
+        "y": {
+          "type": "range"
+        }
+      },
+      "example": "f: sin(x) + 1\na: 0\nb: pi\nn: 6\nmethod: mid",
+      "zh_desc": "用矩形（或梯形、辛普森抛物线）近似 f 在 [a, b] 上的积分；可调节 n，并与精确值比较。"
+    },
+    "sequence": {
+      "file": "calculus",
+      "title": "Sequences and series",
+      "zh": "数列与级数",
+      "desc": "Terms a_n and/or partial sums S_n; optional ε-band around a limit showing the N from the definition of convergence.",
+      "params": {
+        "a": {
+          "type": "expr",
+          "vars": [
+            "n"
+          ],
+          "required": true
+        },
+        "N": {
+          "type": "int",
+          "default": "30"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "terms",
+            "sums",
+            "both"
+          ],
+          "default": "terms"
+        },
+        "limit": {
+          "type": "num"
+        },
+        "epsilon": {
+          "type": "num",
+          "desc": "initial ε (adds an ε slider)"
+        },
+        "start": {
+          "type": "int",
+          "default": "1"
+        },
+        "sliders": {
+          "type": "sliders"
+        },
+        "y": {
+          "type": "range"
+        }
+      },
+      "example": "a: (-1)^(n+1)/n\nmode: both\nlimit: ln(2)",
+      "zh_desc": "数列的项 aₙ 和/或部分和 Sₙ；可在极限附近画出 ε 带，显示收敛定义中的 N。"
+    },
+    "unitcircle": {
+      "file": "calculus",
+      "title": "Unit circle and trigonometric graphs",
+      "zh": "单位圆与三角函数图像",
+      "desc": "Angle θ on the unit circle linked to the graphs of sin, cos and tan.",
+      "params": {
+        "angle": {
+          "type": "num",
+          "default": "pi/6"
+        },
+        "show": {
+          "type": "enum",
+          "values": [
+            "sin",
+            "cos",
+            "tan",
+            "all"
+          ],
+          "default": "all"
+        }
+      },
+      "example": "angle: pi/3",
+      "zh_desc": "单位圆上的角 θ 与 sin、cos、tan 的图像联动。"
+    },
+    "transform2d": {
+      "file": "linalg",
+      "title": "Linear maps of the plane",
+      "zh": "平面线性变换",
+      "desc": "The grid, unit square and a vector under the matrix A; editable entries, determinant as area, eigenvectors, animation from the identity.",
+      "params": {
+        "matrix": {
+          "type": "matrix",
+          "default": "1,1; 0,1"
+        },
+        "editable": {
+          "type": "bool",
+          "default": "true"
+        },
+        "eigen": {
+          "type": "bool",
+          "default": "false"
+        },
+        "vector": {
+          "type": "points",
+          "desc": "a draggable vector 'x,y'"
+        },
+        "animate": {
+          "type": "bool",
+          "default": "true"
+        },
+        "range": {
+          "type": "num",
+          "default": "4",
+          "desc": "half-width of the view"
+        }
+      },
+      "example": "matrix: 2,1; 1,2\neigen: true",
+      "zh_desc": "矩阵 A 作用下的网格、单位正方形和向量；可编辑矩阵元素，行列式即面积，显示特征向量，并从单位矩阵连续变换。"
+    },
+    "projection": {
+      "file": "linalg",
+      "title": "Projection and Gram–Schmidt",
+      "zh": "投影与格拉姆-施密特正交化",
+      "desc": "Draggable vectors u, v: the projection of v onto u, the orthogonal part, and the Gram–Schmidt basis.",
+      "params": {
+        "u": {
+          "type": "points",
+          "default": "3,1"
+        },
+        "v": {
+          "type": "points",
+          "default": "1,2"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "projection",
+            "gram-schmidt"
+          ],
+          "default": "projection"
+        }
+      },
+      "example": "u: 3,1\nv: 1,2",
+      "zh_desc": "可拖动的向量 u、v：v 在 u 上的投影、正交分量以及格拉姆-施密特正交基。"
+    },
+    "distribution": {
+      "file": "prob",
+      "title": "Probability distributions",
+      "zh": "概率分布",
+      "desc": "PMF/PDF and CDF of a named distribution with parameter sliders, P(a ≤ X ≤ b) shaded, mean ± sd, and an optional normal approximation.",
+      "params": {
+        "dist": {
+          "type": "enum",
+          "values": [
+            "binomial",
+            "poisson",
+            "geometric",
+            "negbinomial",
+            "hypergeometric",
+            "discreteuniform",
+            "normal",
+            "exponential",
+            "uniform",
+            "gamma",
+            "beta",
+            "t",
+            "chisq",
+            "lognormal",
+            "cauchy",
+            "f"
+          ],
+          "required": true
+        },
+        "params": {
+          "type": "str",
+          "desc": "initial parameters, e.g. 'n=10, p=0.3' or 'mu=0, sigma=1'"
+        },
+        "a": {
+          "type": "num"
+        },
+        "b": {
+          "type": "num"
+        },
+        "cdf": {
+          "type": "bool",
+          "default": "false"
+        },
+        "normal": {
+          "type": "bool",
+          "default": "false",
+          "desc": "overlay the normal approximation"
+        }
+      },
+      "example": "dist: binomial\nparams: n=20, p=0.3\na: 4\nb: 8\nnormal: true",
+      "zh_desc": "常见分布的概率质量函数/密度函数和分布函数，带参数滑块、P(a ≤ X ≤ b) 阴影、均值 ± 标准差，可叠加正态近似。"
+    },
+    "clt": {
+      "file": "prob",
+      "title": "Central limit theorem",
+      "zh": "中心极限定理",
+      "desc": "Histogram of many sample means from a chosen population for sample size n, against the normal curve predicted by the CLT.",
+      "params": {
+        "dist": {
+          "type": "enum",
+          "values": [
+            "uniform",
+            "exponential",
+            "bernoulli",
+            "die",
+            "skewed",
+            "bimodal"
+          ],
+          "default": "exponential"
+        },
+        "n": {
+          "type": "int",
+          "default": "5"
+        },
+        "samples": {
+          "type": "int",
+          "default": "2000"
+        }
+      },
+      "example": "dist: exponential\nn: 10",
+      "zh_desc": "从选定总体中抽取大量样本的样本均值直方图，与中心极限定理预测的正态曲线比较。"
+    },
+    "lln": {
+      "file": "prob",
+      "title": "Law of large numbers",
+      "zh": "大数定律",
+      "desc": "Running averages of independent trials (coin, die or Bernoulli(p)) converging to the mean, several runs at once.",
+      "params": {
+        "experiment": {
+          "type": "enum",
+          "values": [
+            "coin",
+            "die",
+            "bernoulli"
+          ],
+          "default": "coin"
+        },
+        "p": {
+          "type": "num",
+          "default": "0.3"
+        },
+        "trials": {
+          "type": "int",
+          "default": "1000"
+        },
+        "runs": {
+          "type": "int",
+          "default": "5"
+        }
+      },
+      "example": "experiment: die\ntrials: 2000",
+      "zh_desc": "独立试验（掷硬币、掷骰子或伯努利(p)）的累计平均值收敛到期望，可同时运行多组。"
+    },
+    "montecarlo": {
+      "file": "prob",
+      "title": "Monte Carlo estimation",
+      "zh": "蒙特卡洛估计",
+      "desc": "Random points estimate π or ∫ f; the estimate and its error shrink like 1/√n.",
+      "params": {
+        "mode": {
+          "type": "enum",
+          "values": [
+            "pi",
+            "integral"
+          ],
+          "default": "pi"
+        },
+        "f": {
+          "type": "expr",
+          "vars": [
+            "x"
+          ]
+        },
+        "a": {
+          "type": "num",
+          "default": "0"
+        },
+        "b": {
+          "type": "num",
+          "default": "1"
+        },
+        "n": {
+          "type": "int",
+          "default": "1000"
+        }
+      },
+      "example": "mode: pi",
+      "zh_desc": "用随机点估计 π 或 ∫f；估计值的误差按 1/√n 缩小。"
+    },
+    "galton": {
+      "file": "prob",
+      "title": "Galton board",
+      "zh": "高尔顿板",
+      "desc": "Balls bouncing through rows of pins pile up in a binomial histogram that approaches the normal curve.",
+      "params": {
+        "rows": {
+          "type": "int",
+          "default": "10"
+        },
+        "balls": {
+          "type": "int",
+          "default": "300"
+        },
+        "p": {
+          "type": "num",
+          "default": "0.5"
+        }
+      },
+      "example": "rows: 12",
+      "zh_desc": "小球穿过一排排钉子落入格子，堆积成二项分布直方图，并逐渐接近正态曲线。"
+    },
+    "hypothesis": {
+      "file": "prob",
+      "title": "Hypothesis tests and power",
+      "zh": "假设检验与功效",
+      "desc": "Null and alternative sampling distributions of a z or t statistic: rejection region, α, β, power and the p-value of an observed value.",
+      "params": {
+        "test": {
+          "type": "enum",
+          "values": [
+            "z",
+            "t"
+          ],
+          "default": "z"
+        },
+        "tail": {
+          "type": "enum",
+          "values": [
+            "two",
+            "right",
+            "left"
+          ],
+          "default": "two"
+        },
+        "alpha": {
+          "type": "num",
+          "default": "0.05"
+        },
+        "effect": {
+          "type": "num",
+          "default": "0.5",
+          "desc": "true effect size in standard deviations (Cohen's d)"
+        },
+        "n": {
+          "type": "int",
+          "default": "20"
+        },
+        "observed": {
+          "type": "num",
+          "desc": "observed test statistic"
+        }
+      },
+      "example": "test: z\ntail: right\nalpha: 0.05\neffect: 0.5\nn: 25",
+      "zh_desc": "z 或 t 统计量在原假设和备择假设下的抽样分布：拒绝域、α、β、功效以及观测值的 p 值。"
+    },
+    "regression": {
+      "file": "prob",
+      "title": "Least squares regression",
+      "zh": "最小二乘回归",
+      "desc": "Draggable data points with the least-squares line (or polynomial), residuals, the fitted equation and R².",
+      "params": {
+        "points": {
+          "type": "points",
+          "default": "1,2; 2,2.8; 3,3.1; 4,4.5; 5,4.9; 6,6.3"
+        },
+        "degree": {
+          "type": "int",
+          "default": "1"
+        },
+        "residuals": {
+          "type": "bool",
+          "default": "true"
+        },
+        "x": {
+          "type": "range"
+        },
+        "y": {
+          "type": "range"
+        }
+      },
+      "example": "points: 0,1; 1,1.8; 2,3.2; 3,3.9; 4,5.2\ndegree: 1",
+      "zh_desc": "可拖动的数据点及其最小二乘直线（或多项式）、残差、拟合方程和 R²。"
+    },
+    "venn": {
+      "file": "discrete",
+      "title": "Venn diagrams",
+      "zh": "维恩图",
+      "desc": "Two or three sets; the regions of a set expression (∪ ∩ \\ ′ or | & - ') are shaded; type a new expression.",
+      "params": {
+        "sets": {
+          "type": "int",
+          "default": "3"
+        },
+        "expr": {
+          "type": "str",
+          "default": "A & (B | C)"
+        },
+        "labels": {
+          "type": "list",
+          "default": "A; B; C"
+        }
+      },
+      "example": "sets: 2\nexpr: (A | B)'",
+      "zh_desc": "两个或三个集合；对集合表达式（∪ ∩ \\ ′）对应的区域着色，也可输入新的表达式。"
+    },
+    "sieve": {
+      "file": "discrete",
+      "title": "Primes",
+      "zh": "素数",
+      "desc": "Sieve of Eratosthenes animation, the Ulam spiral, or π(x) against x/ln x and Li(x).",
+      "params": {
+        "mode": {
+          "type": "enum",
+          "values": [
+            "sieve",
+            "ulam",
+            "count"
+          ],
+          "default": "sieve"
+        },
+        "n": {
+          "type": "int",
+          "default": "120"
+        }
+      },
+      "example": "mode: sieve\nn: 100",
+      "zh_desc": "埃拉托斯特尼筛法动画、乌拉姆螺旋，或 π(x) 与 x/ln x、Li(x) 的比较。"
+    },
+    "modular": {
+      "file": "discrete",
+      "title": "Modular arithmetic",
+      "zh": "模运算",
+      "desc": "Clock arithmetic, addition / multiplication tables mod n, powers mod n (orders, primitive roots) and inverses.",
+      "params": {
+        "n": {
+          "type": "int",
+          "default": "12"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "clock",
+            "add",
+            "multiply",
+            "powers",
+            "inverses"
+          ],
+          "default": "multiply"
+        },
+        "a": {
+          "type": "int",
+          "default": "3"
+        }
+      },
+      "example": "n: 7\nmode: powers",
+      "zh_desc": "时钟算术、模 n 的加法/乘法表、模 n 的幂（阶与原根）以及逆元。"
+    },
+    "euclid": {
+      "file": "discrete",
+      "title": "Euclid's algorithm and the CRT",
+      "zh": "欧几里得算法与中国剩余定理",
+      "desc": "The (extended) Euclidean algorithm as a table and as squares tiling a rectangle; or a system of congruences solved by the Chinese remainder theorem.",
+      "params": {
+        "a": {
+          "type": "int",
+          "default": "252"
+        },
+        "b": {
+          "type": "int",
+          "default": "198"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "gcd",
+            "extended",
+            "crt"
+          ],
+          "default": "extended"
+        },
+        "system": {
+          "type": "list",
+          "desc": "for crt: 'a mod m' items, e.g. '2 mod 3; 3 mod 5; 2 mod 7'"
+        }
+      },
+      "example": "a: 240\nb: 46\nmode: extended",
+      "zh_desc": "（扩展）欧几里得算法的步骤表及用正方形铺满矩形的图示；或用中国剩余定理求解同余方程组。"
+    },
+    "pascal": {
+      "file": "discrete",
+      "title": "Pascal's triangle",
+      "zh": "帕斯卡三角形",
+      "desc": "Pascal's triangle with entries coloured by residue mod m (Sierpiński patterns) and hover identities.",
+      "params": {
+        "rows": {
+          "type": "int",
+          "default": "16"
+        },
+        "mod": {
+          "type": "int",
+          "default": "2"
+        }
+      },
+      "example": "rows: 32\nmod: 2",
+      "zh_desc": "按模 m 余数着色的帕斯卡三角形（谢尔宾斯基图案），悬停显示组合数恒等式。"
+    }
+  }
+}

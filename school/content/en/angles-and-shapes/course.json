@@ -1,0 +1,64 @@
+{
+  "slug": "angles-and-shapes",
+  "title": "Angles and Shapes",
+  "full_title": "Angles, Shapes and Coordinates",
+  "area": "geometry",
+  "level": 2,
+  "order": 170,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "shapes"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "angles-and-turns",
+      "title": "Angles and turns",
+      "summary": "Right angles, acute, obtuse and reflex angles, measuring with a protractor.",
+      "requires": []
+    },
+    {
+      "slug": "angle-facts",
+      "title": "Angle facts",
+      "summary": "Angles on a line, around a point, vertically opposite, in a triangle.",
+      "requires": []
+    },
+    {
+      "slug": "polygons",
+      "title": "Polygons",
+      "summary": "Triangles and quadrilaterals by properties, regular and irregular polygons.",
+      "requires": []
+    },
+    {
+      "slug": "circles",
+      "title": "Circles",
+      "summary": "Centre, radius, diameter, circumference.",
+      "requires": []
+    },
+    {
+      "slug": "3d-shapes-and-nets",
+      "title": "3D shapes and nets",
+      "summary": "Faces, edges, vertices, nets of cubes and prisms.",
+      "requires": []
+    },
+    {
+      "slug": "coordinates",
+      "title": "Coordinates",
+      "summary": "The coordinate grid, plotting points in four quadrants.",
+      "requires": []
+    },
+    {
+      "slug": "translation-and-reflection",
+      "title": "Translation and reflection",
+      "summary": "Moving and reflecting shapes on a grid.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "geometric-reasoning"
+  ]
+}

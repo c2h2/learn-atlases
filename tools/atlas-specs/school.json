@@ -1,0 +1,949 @@
+{
+ "slug": "school",
+ "name": "School Maths Atlas",
+ "name_zh": "中小学数学图谱",
+ "card_name": "School Maths Atlas",
+ "card_name_zh": "中小学数学图谱",
+ "desc": "A friendly, interactive course in school mathematics from Year 1 to the end of school (ages 5–18), in English and Chinese: counting and calculation, fractions and ratio, algebra, geometry, measurement, statistics and probability, and calculus and mechanics before university — with an Olympiad track of puzzles and competition mathematics at every stage.",
+ "desc_zh": "一套亲切、可交互的中小学数学课程，从一年级一直到高中毕业（5–18 岁），提供中英文版本：数数与计算、分数与比、代数、几何、度量、统计与概率，以及进入大学前的微积分与力学；每个学段还有一条奥数路线，收录趣味题与竞赛数学。",
+ "lede": "School mathematics from the first year of school to the last, for children, teenagers and the adults who help them — counting and calculating, fractions and ratio, algebra, geometry, measurement, statistics and probability, and the calculus and mechanics studied before university. Beside the basic courses runs an Olympiad track — puzzles, clever calculation, classic word problems and competition number theory, algebra, geometry and combinatorics — for children who want more. Courses are arranged in four stages by age, and every lesson is written in English and Chinese, with pictures to play with, worked examples and practice questions with answers.",
+ "lede_zh": "从入学第一年到中学最后一年的数学，写给孩子、少年，以及帮助他们学习的大人——数数与计算、分数与比、代数、几何、度量、统计与概率，以及大学之前要学的微积分与力学。在基础课程之外还有一条奥数路线——趣味题、巧算、经典应用题，以及竞赛中的数论、代数、几何与组合——供想多学一些的孩子选读。课程按年龄分为四个学段，每一课都有中英文版本，配有可以动手操作的图、详细的例题和附答案的练习。",
+ "foot": "a free, friendly and interactive course in school mathematics from Year 1 to the end of school, in English and Chinese.",
+ "foot_zh": "一套免费、亲切、可交互的中小学数学课程，从一年级到高中毕业，提供中英文版本。",
+ "about_lede": "School Maths Atlas is a free course in the mathematics taught at school, from first counting at age five to the calculus, statistics and mechanics studied before university. Young children can read it with a parent or teacher; older students can learn from it on their own, alongside lessons and textbooks.",
+ "about_lede_zh": "中小学数学图谱是一套免费的课程，涵盖学校里教的数学：从五岁时第一次数数，到上大学前学习的微积分、统计与力学。年幼的孩子可以和家长或老师一起读；年龄大一些的学生可以配合课堂和课本自学。",
+ "timeline_desc": "From tally marks and the first written numbers to zero, algebra, coordinates and calculus: where school mathematics came from.",
+ "timeline_desc_zh": "从计数刻痕和最早的数字，到零、代数、坐标与微积分：中小学数学从何而来。",
+ "timeline_title": "Timeline of school mathematics",
+ "timeline_title_zh": "中小学数学时间线",
+ "timeline_lede": "Where the ideas of school mathematics came from: tally marks and number systems, place value and zero, fractions, geometry and proof, algebra, coordinates, probability and calculus. Coloured dots show the area; links lead to the course where the idea is taught.",
+ "timeline_lede_zh": "中小学数学中的思想从何而来：计数刻痕与记数系统、位值与零、分数、几何与证明、代数、坐标、概率与微积分。彩色圆点表示所属领域；链接指向讲授该内容的课程。",
+ "card_desc": "School mathematics from Year 1 to the end of school (ages 5–18), in English and Chinese: counting and calculation, fractions and ratio, algebra and functions, geometry and trigonometry, measurement, statistics and probability, and calculus and mechanics before university, plus an Olympiad track of competition mathematics at every stage.",
+ "card_desc_zh": "从一年级到高中毕业（5–18 岁）的中小学数学，提供中英文版本：数数与计算、分数与比、代数与函数、几何与三角、度量、统计与概率，以及大学之前的微积分与力学，另有贯穿各学段的奥数（竞赛数学）路线。",
+ "sources": "The lessons are original texts that follow the content of common school curricula — the English National Curriculum, GCSE and A-level, and the Chinese compulsory-education and senior-high-school standards — with the usual names and notation; the Olympiad courses follow the topics of the UK Mathematics Trust and Mathematical Olympiad competitions and of Chinese 奥数 and 数学联赛 training. Each course page suggests books for further practice. Every worked answer was checked by direct calculation.",
+ "sources_zh": "课文均为原创，内容依据常见的中小学课程标准——英国国家课程、GCSE 与 A-level，以及中国义务教育和普通高中数学课程标准——并采用通行的名称和记号；奥数课程依据英国数学信托（UKMT）与数学奥林匹克竞赛，以及国内奥数和数学联赛培训的常见内容。每门课程页面都推荐了延伸练习的书目。每道例题和练习的答案都经过直接计算核对。",
+ "levels": {
+  "labels": [
+   "Ages 5–7",
+   "Ages 7–11",
+   "Ages 11–14",
+   "Ages 14–18"
+  ],
+  "labels_zh": [
+   "小学低年级",
+   "小学中高年级",
+   "初中",
+   "高中"
+  ],
+  "filter": "Stage",
+  "filter_zh": "学段",
+  "any": "Any stage",
+  "any_zh": "全部学段"
+ },
+ "labels": {
+  "theorem": [
+   "Rule",
+   "法则"
+  ],
+  "theorems": [
+   "Rules",
+   "法则"
+  ],
+  "proof": [
+   "Why it works",
+   "道理"
+  ],
+  "end_proof": [
+   "End of explanation",
+   "说明完毕"
+  ],
+  "page": [
+   "Definitions and rules",
+   "定义与法则"
+  ],
+  "page_desc": [
+   "Every definition and rule in the atlas, with its statement and a link to the lesson.",
+   "图谱中的每一条定义和法则，附有表述和指向相应课文的链接。"
+  ],
+  "page_lede": [
+   "Every numbered definition and rule in the atlas with its exact statement. Follow a link to read why it works, the examples around it and the exercises that use it.",
+   "图谱中每一条带编号的定义和法则及其准确表述。点击链接即可阅读其中的道理、相关例题以及用到它的练习。"
+  ],
+  "about_definition": [
+   "Clear definitions of the words and ideas we use, numbered so they can be referred to.",
+   "对所用词语和概念的清楚定义，带有编号，便于引用。"
+  ],
+  "about_theorem": [
+   "Rules and facts, each followed by an explanation of why it works, at a level that suits the stage.",
+   "法则与结论，每一条后面都有适合该学段水平的道理说明。"
+  ],
+  "about_example": [
+   "Worked examples with every step shown.",
+   "详细的例题，每一步都写出来。"
+  ],
+  "about_intuition": [
+   "The picture behind the rule.",
+   "法则背后的直观图景。"
+  ],
+  "report": [
+   "If you find an error, please report it on %s, noting the chapter and the number of the rule, example or exercise.",
+   "如果你发现错误，请在 %s 上报告，并注明章节以及法则、例题或练习的编号。"
+  ]
+ },
+ "brand": "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"1\" style=\"fill:var(--a-number)\"/><rect x=\"13\" y=\"3\" width=\"8\" height=\"8\" rx=\"1\" style=\"fill:var(--a-fractions)\"/><circle cx=\"29\" cy=\"7\" r=\"4\" style=\"fill:var(--a-geometry)\"/><path d=\"M3 15h32\" style=\"fill:none;stroke:var(--rule-2);stroke-width:1.5\"/>",
+ "areas": [
+  {
+   "key": "number",
+   "palette": "foundations",
+   "label": "Number and calculation",
+   "blurb": "Counting, place value, the four operations, factors and primes, powers, and sequences.",
+   "label_zh": "数与运算",
+   "blurb_zh": "数数、位值、四则运算、因数与质数、乘方，以及数列。"
+  },
+  {
+   "key": "fractions",
+   "palette": "discrete",
+   "label": "Fractions, ratio and proportion",
+   "blurb": "Parts of a whole: fractions, decimals and percentages, ratio, proportion and rates.",
+   "label_zh": "分数、比与比例",
+   "blurb_zh": "整体的一部分：分数、小数与百分数，比、比例与比率。"
+  },
+  {
+   "key": "algebra",
+   "palette": "algebra",
+   "label": "Algebra and functions",
+   "blurb": "From missing numbers to equations, graphs, quadratics, functions, exponentials and logarithms.",
+   "label_zh": "代数与函数",
+   "blurb_zh": "从填空求数到方程、图象、二次式、函数、指数与对数。"
+  },
+  {
+   "key": "geometry",
+   "palette": "geometry",
+   "label": "Geometry and measurement",
+   "blurb": "Shapes, angles and symmetry; length, time, money, area and volume; Pythagoras, similarity, circles, vectors and trigonometry.",
+   "label_zh": "图形与度量",
+   "blurb_zh": "图形、角与对称；长度、时间、货币、面积与体积；勾股定理、相似、圆、向量与三角。"
+  },
+  {
+   "key": "olympiad",
+   "palette": "applied",
+   "label": "Olympiad and problem solving",
+   "blurb": "Puzzles and competition mathematics, from clever counting and classic word problems to olympiad number theory, algebra, geometry and combinatorics.",
+   "label_zh": "奥数与解题",
+   "blurb_zh": "趣味题与竞赛数学：从巧算、经典应用题，到奥林匹克数论、代数、几何与组合。"
+  },
+  {
+   "key": "data",
+   "palette": "probability",
+   "label": "Statistics and probability",
+   "blurb": "Sorting and charts, averages, chance, and drawing conclusions from data.",
+   "label_zh": "统计与概率",
+   "blurb_zh": "分类与统计图、平均数、可能性，以及根据数据得出结论。"
+  },
+  {
+   "key": "calculus",
+   "palette": "analysis",
+   "label": "Calculus and mechanics",
+   "blurb": "Rates of change, areas under curves, and the motion of objects under forces.",
+   "label_zh": "微积分与力学",
+   "blurb_zh": "变化率、曲线下的面积，以及物体在力作用下的运动。"
+  }
+ ],
+ "widgets": [
+  "plot",
+  "secant",
+  "riemann",
+  "sequence",
+  "unitcircle",
+  "parametric",
+  "venn",
+  "sieve",
+  "modular",
+  "euclid",
+  "pascal",
+  "distribution",
+  "galton",
+  "lln",
+  "montecarlo",
+  "hypothesis",
+  "regression",
+  "clt",
+  "transform2d",
+  "projection"
+ ],
+ "lab_groups": {
+  "calculus": "Graphs and curves",
+  "linalg": "Transformations and vectors",
+  "discrete": "Numbers, sets and patterns",
+  "prob": "Chance and data"
+ },
+ "lab_groups_zh": {
+  "calculus": "函数图象与曲线",
+  "linalg": "变换与向量",
+  "discrete": "数、集合与规律",
+  "prob": "可能性与数据"
+ },
+ "paths": {
+  "number": [
+   "Number from counting to proof",
+   [
+    "counting",
+    "adding-subtracting",
+    "groups-and-sharing",
+    "place-value",
+    "written-methods",
+    "factors-and-primes",
+    "integers-and-powers",
+    "sequences-and-proof"
+   ]
+  ],
+  "fractions": [
+   "Fractions to proportion",
+   [
+    "halves-and-quarters",
+    "fractions",
+    "decimals-and-percentages",
+    "ratio-and-proportion",
+    "exponentials-and-logarithms"
+   ]
+  ],
+  "algebra": [
+   "Algebra to calculus",
+   [
+    "early-algebra",
+    "expressions-and-equations",
+    "sequences-and-graphs",
+    "quadratics",
+    "functions-and-graphs",
+    "differentiation",
+    "integration"
+   ]
+  ],
+  "shape": [
+   "Shape, space and measure",
+   [
+    "shapes",
+    "measuring",
+    "angles-and-shapes",
+    "measurement",
+    "geometric-reasoning",
+    "area-and-volume",
+    "trigonometry",
+    "similarity-circles-vectors"
+   ]
+  ],
+  "data": [
+   "Data and chance",
+   [
+    "sorting",
+    "charts-and-averages",
+    "probability-and-statistics",
+    "statistical-inference"
+   ]
+  ],
+  "olympiad": [
+   "The Olympiad track",
+   [
+    "olympiad-puzzles",
+    "olympiad-calculation",
+    "olympiad-word-problems",
+    "olympiad-counting-logic",
+    "olympiad-number-theory-1",
+    "olympiad-algebra-1",
+    "olympiad-geometry-1",
+    "olympiad-combinatorics-1",
+    "olympiad-number-theory-2",
+    "olympiad-algebra-2",
+    "olympiad-geometry-2",
+    "olympiad-combinatorics-2"
+   ]
+  ],
+  "mechanics": [
+   "Towards mechanics",
+   [
+    "trigonometry",
+    "similarity-circles-vectors",
+    "differentiation",
+    "integration",
+    "mechanics"
+   ]
+  ]
+ },
+ "paths_zh": {
+  "number": "从数数到证明",
+  "fractions": "从分数到比例",
+  "algebra": "从代数到微积分",
+  "shape": "图形、空间与度量",
+  "data": "数据与可能性",
+  "mechanics": "走向力学",
+  "olympiad": "奥数进阶之路"
+ },
+ "min_words": [
+  700,
+  1200,
+  2000,
+  2500
+ ],
+ "courses": [
+  {
+   "slug": "counting",
+   "title": "Counting and Numbers",
+   "full_title": "Counting and Numbers to 100",
+   "area": "number",
+   "level": 1,
+   "order": 10,
+   "prerequisites": [],
+   "next": [
+    "adding-subtracting",
+    "place-value"
+   ]
+  },
+  {
+   "slug": "adding-subtracting",
+   "title": "Adding and Subtracting",
+   "full_title": "Adding and Subtracting",
+   "area": "number",
+   "level": 1,
+   "order": 20,
+   "prerequisites": [
+    "counting"
+   ],
+   "next": [
+    "groups-and-sharing",
+    "written-methods"
+   ]
+  },
+  {
+   "slug": "groups-and-sharing",
+   "title": "Groups and Sharing",
+   "full_title": "Groups and Sharing: First Multiplication and Division",
+   "area": "number",
+   "level": 1,
+   "order": 30,
+   "prerequisites": [
+    "adding-subtracting"
+   ],
+   "next": [
+    "written-methods",
+    "halves-and-quarters"
+   ]
+  },
+  {
+   "slug": "halves-and-quarters",
+   "title": "Halves and Quarters",
+   "full_title": "Halves, Quarters and Thirds",
+   "area": "fractions",
+   "level": 1,
+   "order": 40,
+   "prerequisites": [
+    "groups-and-sharing"
+   ],
+   "next": [
+    "fractions"
+   ]
+  },
+  {
+   "slug": "shapes",
+   "title": "Shapes and Patterns",
+   "full_title": "Shapes, Patterns and Position",
+   "area": "geometry",
+   "level": 1,
+   "order": 50,
+   "prerequisites": [],
+   "next": [
+    "angles-and-shapes"
+   ]
+  },
+  {
+   "slug": "measuring",
+   "title": "Measuring and Money",
+   "full_title": "Measuring, Time and Money",
+   "area": "geometry",
+   "level": 1,
+   "order": 60,
+   "prerequisites": [
+    "counting"
+   ],
+   "next": [
+    "measurement"
+   ]
+  },
+  {
+   "slug": "sorting",
+   "title": "Sorting and Pictograms",
+   "full_title": "Sorting, Tallies and Pictograms",
+   "area": "data",
+   "level": 1,
+   "order": 70,
+   "prerequisites": [
+    "counting"
+   ],
+   "next": [
+    "charts-and-averages"
+   ]
+  },
+  {
+   "slug": "place-value",
+   "title": "Place Value",
+   "full_title": "Place Value and Big Numbers",
+   "area": "number",
+   "level": 2,
+   "order": 110,
+   "prerequisites": [
+    "counting"
+   ],
+   "next": [
+    "written-methods",
+    "decimals-and-percentages",
+    "integers-and-powers"
+   ]
+  },
+  {
+   "slug": "written-methods",
+   "title": "Mental and Written Calculation",
+   "full_title": "Mental and Written Calculation",
+   "area": "number",
+   "level": 2,
+   "order": 120,
+   "prerequisites": [
+    "adding-subtracting",
+    "groups-and-sharing",
+    "place-value"
+   ],
+   "next": [
+    "factors-and-primes",
+    "fractions"
+   ]
+  },
+  {
+   "slug": "factors-and-primes",
+   "title": "Factors and Primes",
+   "full_title": "Factors, Multiples and Primes",
+   "area": "number",
+   "level": 2,
+   "order": 130,
+   "prerequisites": [
+    "written-methods"
+   ],
+   "next": [
+    "integers-and-powers"
+   ]
+  },
+  {
+   "slug": "fractions",
+   "title": "Fractions",
+   "full_title": "Fractions",
+   "area": "fractions",
+   "level": 2,
+   "order": 140,
+   "prerequisites": [
+    "halves-and-quarters",
+    "written-methods"
+   ],
+   "next": [
+    "decimals-and-percentages",
+    "ratio-and-proportion"
+   ]
+  },
+  {
+   "slug": "decimals-and-percentages",
+   "title": "Decimals and Percentages",
+   "full_title": "Decimals, Percentages and First Ratios",
+   "area": "fractions",
+   "level": 2,
+   "order": 150,
+   "prerequisites": [
+    "fractions",
+    "place-value"
+   ],
+   "next": [
+    "ratio-and-proportion"
+   ]
+  },
+  {
+   "slug": "early-algebra",
+   "title": "Patterns and Early Algebra",
+   "full_title": "Patterns, Missing Numbers and Early Algebra",
+   "area": "algebra",
+   "level": 2,
+   "order": 160,
+   "prerequisites": [
+    "written-methods"
+   ],
+   "next": [
+    "expressions-and-equations"
+   ]
+  },
+  {
+   "slug": "angles-and-shapes",
+   "title": "Angles and Shapes",
+   "full_title": "Angles, Shapes and Coordinates",
+   "area": "geometry",
+   "level": 2,
+   "order": 170,
+   "prerequisites": [
+    "shapes"
+   ],
+   "next": [
+    "geometric-reasoning"
+   ]
+  },
+  {
+   "slug": "measurement",
+   "title": "Measurement",
+   "full_title": "Length, Area, Volume and Time",
+   "area": "geometry",
+   "level": 2,
+   "order": 180,
+   "prerequisites": [
+    "measuring",
+    "written-methods"
+   ],
+   "next": [
+    "area-and-volume"
+   ]
+  },
+  {
+   "slug": "charts-and-averages",
+   "title": "Charts and Averages",
+   "full_title": "Tables, Charts and Averages",
+   "area": "data",
+   "level": 2,
+   "order": 190,
+   "prerequisites": [
+    "sorting"
+   ],
+   "next": [
+    "probability-and-statistics"
+   ]
+  },
+  {
+   "slug": "integers-and-powers",
+   "title": "Integers and Powers",
+   "full_title": "Integers, Powers and Roots",
+   "area": "number",
+   "level": 3,
+   "order": 210,
+   "prerequisites": [
+    "factors-and-primes",
+    "place-value"
+   ],
+   "next": [
+    "expressions-and-equations",
+    "sequences-and-proof"
+   ]
+  },
+  {
+   "slug": "expressions-and-equations",
+   "title": "Expressions and Equations",
+   "full_title": "Expressions, Equations and Inequalities",
+   "area": "algebra",
+   "level": 3,
+   "order": 220,
+   "prerequisites": [
+    "early-algebra",
+    "integers-and-powers"
+   ],
+   "next": [
+    "sequences-and-graphs",
+    "quadratics"
+   ]
+  },
+  {
+   "slug": "sequences-and-graphs",
+   "title": "Sequences and Graphs",
+   "full_title": "Sequences and Straight-Line Graphs",
+   "area": "algebra",
+   "level": 3,
+   "order": 230,
+   "prerequisites": [
+    "expressions-and-equations"
+   ],
+   "next": [
+    "quadratics",
+    "functions-and-graphs"
+   ]
+  },
+  {
+   "slug": "ratio-and-proportion",
+   "title": "Ratio and Proportion",
+   "full_title": "Ratio, Proportion and Percentage Change",
+   "area": "fractions",
+   "level": 3,
+   "order": 240,
+   "prerequisites": [
+    "decimals-and-percentages"
+   ],
+   "next": [
+    "similarity-circles-vectors",
+    "exponentials-and-logarithms"
+   ]
+  },
+  {
+   "slug": "geometric-reasoning",
+   "title": "Geometric Reasoning",
+   "full_title": "Angles, Constructions and Pythagoras",
+   "area": "geometry",
+   "level": 3,
+   "order": 250,
+   "prerequisites": [
+    "angles-and-shapes"
+   ],
+   "next": [
+    "trigonometry",
+    "similarity-circles-vectors"
+   ]
+  },
+  {
+   "slug": "area-and-volume",
+   "title": "Area and Volume",
+   "full_title": "Area, Volume and Circles",
+   "area": "geometry",
+   "level": 3,
+   "order": 260,
+   "prerequisites": [
+    "measurement",
+    "geometric-reasoning"
+   ],
+   "next": [
+    "trigonometry"
+   ]
+  },
+  {
+   "slug": "probability-and-statistics",
+   "title": "Probability and Statistics",
+   "full_title": "Probability and Statistics",
+   "area": "data",
+   "level": 3,
+   "order": 270,
+   "prerequisites": [
+    "charts-and-averages",
+    "ratio-and-proportion"
+   ],
+   "next": [
+    "statistical-inference"
+   ]
+  },
+  {
+   "slug": "quadratics",
+   "title": "Quadratics",
+   "full_title": "Quadratics, Surds and Simultaneous Equations",
+   "area": "algebra",
+   "level": 4,
+   "order": 310,
+   "prerequisites": [
+    "expressions-and-equations",
+    "sequences-and-graphs"
+   ],
+   "next": [
+    "functions-and-graphs"
+   ]
+  },
+  {
+   "slug": "functions-and-graphs",
+   "title": "Functions and Graphs",
+   "full_title": "Functions, Graphs and Polynomials",
+   "area": "algebra",
+   "level": 4,
+   "order": 320,
+   "prerequisites": [
+    "quadratics"
+   ],
+   "next": [
+    "exponentials-and-logarithms",
+    "differentiation"
+   ]
+  },
+  {
+   "slug": "exponentials-and-logarithms",
+   "title": "Exponentials and Logarithms",
+   "full_title": "Exponentials and Logarithms",
+   "area": "algebra",
+   "level": 4,
+   "order": 330,
+   "prerequisites": [
+    "functions-and-graphs",
+    "ratio-and-proportion"
+   ],
+   "next": [
+    "differentiation"
+   ]
+  },
+  {
+   "slug": "sequences-and-proof",
+   "title": "Sequences, Series and Proof",
+   "full_title": "Sequences, Series, Binomial Expansion and Proof",
+   "area": "number",
+   "level": 4,
+   "order": 340,
+   "prerequisites": [
+    "integers-and-powers",
+    "quadratics"
+   ],
+   "next": [
+    "integration"
+   ]
+  },
+  {
+   "slug": "trigonometry",
+   "title": "Trigonometry",
+   "full_title": "Trigonometry",
+   "area": "geometry",
+   "level": 4,
+   "order": 350,
+   "prerequisites": [
+    "geometric-reasoning",
+    "quadratics"
+   ],
+   "next": [
+    "differentiation"
+   ]
+  },
+  {
+   "slug": "similarity-circles-vectors",
+   "title": "Similarity, Circles and Vectors",
+   "full_title": "Similarity, Circle Theorems and Vectors",
+   "area": "geometry",
+   "level": 4,
+   "order": 360,
+   "prerequisites": [
+    "geometric-reasoning",
+    "ratio-and-proportion"
+   ],
+   "next": [
+    "mechanics"
+   ]
+  },
+  {
+   "slug": "statistical-inference",
+   "title": "Probability and Inference",
+   "full_title": "Probability, Distributions and Statistical Inference",
+   "area": "data",
+   "level": 4,
+   "order": 370,
+   "prerequisites": [
+    "probability-and-statistics",
+    "quadratics"
+   ],
+   "next": []
+  },
+  {
+   "slug": "differentiation",
+   "title": "Differentiation",
+   "full_title": "Differentiation",
+   "area": "calculus",
+   "level": 4,
+   "order": 380,
+   "prerequisites": [
+    "functions-and-graphs",
+    "exponentials-and-logarithms",
+    "trigonometry"
+   ],
+   "next": [
+    "integration",
+    "mechanics"
+   ]
+  },
+  {
+   "slug": "integration",
+   "title": "Integration",
+   "full_title": "Integration",
+   "area": "calculus",
+   "level": 4,
+   "order": 390,
+   "prerequisites": [
+    "differentiation"
+   ],
+   "next": [
+    "mechanics"
+   ]
+  },
+  {
+   "slug": "mechanics",
+   "title": "Mechanics",
+   "full_title": "Mechanics: Motion and Forces",
+   "area": "calculus",
+   "level": 4,
+   "order": 400,
+   "prerequisites": [
+    "similarity-circles-vectors",
+    "differentiation"
+   ],
+   "next": []
+  },
+  {
+   "slug": "olympiad-puzzles",
+   "title": "Maths Puzzles",
+   "full_title": "Maths Puzzles and Problem Solving",
+   "area": "olympiad",
+   "level": 1,
+   "order": 80,
+   "prerequisites": [
+    "counting"
+   ],
+   "next": [
+    "olympiad-calculation",
+    "olympiad-word-problems",
+    "olympiad-counting-logic"
+   ]
+  },
+  {
+   "slug": "olympiad-calculation",
+   "title": "Clever Calculation",
+   "full_title": "Olympiad: Clever Calculation and Number Puzzles",
+   "area": "olympiad",
+   "level": 2,
+   "order": 196,
+   "prerequisites": [
+    "written-methods",
+    "olympiad-puzzles"
+   ],
+   "next": [
+    "olympiad-number-theory-1",
+    "olympiad-algebra-1"
+   ]
+  },
+  {
+   "slug": "olympiad-word-problems",
+   "title": "Classic Word Problems",
+   "full_title": "Olympiad: Classic Word Problems",
+   "area": "olympiad",
+   "level": 2,
+   "order": 197,
+   "prerequisites": [
+    "written-methods",
+    "fractions"
+   ],
+   "next": [
+    "olympiad-algebra-1"
+   ]
+  },
+  {
+   "slug": "olympiad-counting-logic",
+   "title": "Counting, Logic and Geometry Puzzles",
+   "full_title": "Olympiad: Counting, Logic and Geometry Puzzles",
+   "area": "olympiad",
+   "level": 2,
+   "order": 198,
+   "prerequisites": [
+    "written-methods",
+    "angles-and-shapes"
+   ],
+   "next": [
+    "olympiad-combinatorics-1",
+    "olympiad-geometry-1"
+   ]
+  },
+  {
+   "slug": "olympiad-number-theory-1",
+   "title": "Olympiad Number Theory I",
+   "full_title": "Olympiad Number Theory I: Divisibility, Remainders and Digits",
+   "area": "olympiad",
+   "level": 3,
+   "order": 280,
+   "prerequisites": [
+    "integers-and-powers",
+    "olympiad-calculation"
+   ],
+   "next": [
+    "olympiad-number-theory-2"
+   ]
+  },
+  {
+   "slug": "olympiad-algebra-1",
+   "title": "Olympiad Algebra I",
+   "full_title": "Olympiad Algebra I: Identities, Equations and Inequalities",
+   "area": "olympiad",
+   "level": 3,
+   "order": 281,
+   "prerequisites": [
+    "expressions-and-equations"
+   ],
+   "next": [
+    "olympiad-algebra-2"
+   ]
+  },
+  {
+   "slug": "olympiad-geometry-1",
+   "title": "Olympiad Geometry I",
+   "full_title": "Olympiad Geometry I: Angles, Areas and Congruence",
+   "area": "olympiad",
+   "level": 3,
+   "order": 282,
+   "prerequisites": [
+    "geometric-reasoning"
+   ],
+   "next": [
+    "olympiad-geometry-2"
+   ]
+  },
+  {
+   "slug": "olympiad-combinatorics-1",
+   "title": "Olympiad Combinatorics I",
+   "full_title": "Olympiad Combinatorics I: Counting, Pigeonholes and Invariants",
+   "area": "olympiad",
+   "level": 3,
+   "order": 283,
+   "prerequisites": [
+    "olympiad-counting-logic",
+    "probability-and-statistics"
+   ],
+   "next": [
+    "olympiad-combinatorics-2"
+   ]
+  },
+  {
+   "slug": "olympiad-number-theory-2",
+   "title": "Olympiad Number Theory II",
+   "full_title": "Olympiad Number Theory II: Congruences and Diophantine Equations",
+   "area": "olympiad",
+   "level": 4,
+   "order": 410,
+   "prerequisites": [
+    "olympiad-number-theory-1",
+    "sequences-and-proof"
+   ],
+   "next": []
+  },
+  {
+   "slug": "olympiad-algebra-2",
+   "title": "Olympiad Algebra II",
+   "full_title": "Olympiad Algebra II: Polynomials, Inequalities and Functional Equations",
+   "area": "olympiad",
+   "level": 4,
+   "order": 411,
+   "prerequisites": [
+    "olympiad-algebra-1",
+    "functions-and-graphs"
+   ],
+   "next": []
+  },
+  {
+   "slug": "olympiad-geometry-2",
+   "title": "Olympiad Geometry II",
+   "full_title": "Olympiad Geometry II: Circles, Concurrency and Transformations",
+   "area": "olympiad",
+   "level": 4,
+   "order": 412,
+   "prerequisites": [
+    "olympiad-geometry-1",
+    "similarity-circles-vectors",
+    "trigonometry"
+   ],
+   "next": []
+  },
+  {
+   "slug": "olympiad-combinatorics-2",
+   "title": "Olympiad Combinatorics II",
+   "full_title": "Olympiad Combinatorics II: Graphs, Extremal Arguments and Games",
+   "area": "olympiad",
+   "level": 4,
+   "order": 413,
+   "prerequisites": [
+    "olympiad-combinatorics-1",
+    "sequences-and-proof"
+   ],
+   "next": []
+  }
+ ]
+}

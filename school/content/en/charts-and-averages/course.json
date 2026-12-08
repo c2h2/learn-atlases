@@ -1,0 +1,52 @@
+{
+  "slug": "charts-and-averages",
+  "title": "Charts and Averages",
+  "full_title": "Tables, Charts and Averages",
+  "area": "data",
+  "level": 2,
+  "order": 190,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "sorting"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "bar-charts-and-tables",
+      "title": "Bar charts and tables",
+      "summary": "Reading scales, two-way tables.",
+      "requires": []
+    },
+    {
+      "slug": "line-graphs",
+      "title": "Line graphs",
+      "summary": "Data that changes over time, reading between points.",
+      "requires": []
+    },
+    {
+      "slug": "pie-charts",
+      "title": "Pie charts",
+      "summary": "Sectors as fractions of the whole, reading and drawing.",
+      "requires": []
+    },
+    {
+      "slug": "the-mean",
+      "title": "The mean",
+      "summary": "The average as sharing equally, computing and using the mean.",
+      "requires": []
+    },
+    {
+      "slug": "interpreting-data",
+      "title": "Interpreting data",
+      "summary": "Misleading charts, answering questions from data.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "probability-and-statistics"
+  ]
+}

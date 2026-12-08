@@ -1,0 +1,69 @@
+{
+  "slug": "mechanics",
+  "title": "Mechanics",
+  "full_title": "Mechanics: Motion and Forces",
+  "area": "calculus",
+  "level": 4,
+  "order": 400,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "similarity-circles-vectors",
+    "differentiation"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "units-and-modelling",
+      "title": "Modelling in mechanics",
+      "summary": "SI units, particles, light strings, smooth surfaces.",
+      "requires": []
+    },
+    {
+      "slug": "kinematics",
+      "title": "Motion in a straight line",
+      "summary": "Displacement, velocity, acceleration, graphs.",
+      "requires": []
+    },
+    {
+      "slug": "suvat",
+      "title": "Constant acceleration",
+      "summary": "The suvat equations, free fall.",
+      "requires": []
+    },
+    {
+      "slug": "forces-and-newtons-laws",
+      "title": "Forces and Newton's laws",
+      "summary": "Weight, tension, normal reaction, F = ma, connected particles.",
+      "requires": []
+    },
+    {
+      "slug": "friction",
+      "title": "Friction",
+      "summary": "The friction model, inclined planes.",
+      "requires": []
+    },
+    {
+      "slug": "moments",
+      "title": "Moments",
+      "summary": "Turning effects, equilibrium of beams.",
+      "requires": []
+    },
+    {
+      "slug": "projectiles",
+      "title": "Projectiles",
+      "summary": "Horizontal and vertical motion, range and maximum height.",
+      "requires": []
+    },
+    {
+      "slug": "variable-acceleration",
+      "title": "Variable acceleration",
+      "summary": "Calculus in kinematics, vectors in motion.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": []
+}

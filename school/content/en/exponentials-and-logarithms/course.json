@@ -1,0 +1,59 @@
+{
+  "slug": "exponentials-and-logarithms",
+  "title": "Exponentials and Logarithms",
+  "full_title": "Exponentials and Logarithms",
+  "area": "algebra",
+  "level": 4,
+  "order": 330,
+  "tagline": "",
+  "summary": "",
+  "overview": [],
+  "prerequisites": [
+    "functions-and-graphs",
+    "ratio-and-proportion"
+  ],
+  "outcomes": [],
+  "chapters": [
+    {
+      "slug": "rational-indices",
+      "title": "Fractional and negative indices",
+      "summary": "Roots as powers, laws of indices.",
+      "requires": []
+    },
+    {
+      "slug": "exponential-growth",
+      "title": "Exponential growth and decay",
+      "summary": "Repeated multiplication, graphs.",
+      "requires": []
+    },
+    {
+      "slug": "logarithms",
+      "title": "Logarithms",
+      "summary": "The inverse of a power, log base 10.",
+      "requires": []
+    },
+    {
+      "slug": "laws-of-logarithms",
+      "title": "Laws of logarithms",
+      "summary": "Product, quotient and power laws, change of base.",
+      "requires": []
+    },
+    {
+      "slug": "e-and-ln",
+      "title": "e and the natural logarithm",
+      "summary": "Continuous growth, the number e.",
+      "requires": []
+    },
+    {
+      "slug": "exponential-equations",
+      "title": "Solving exponential equations",
+      "summary": "Using logs, modelling with logs, straight-line graphs of logs.",
+      "requires": []
+    }
+  ],
+  "history": [],
+  "references": [],
+  "next": [
+    "differentiation"
+  ]
+}
