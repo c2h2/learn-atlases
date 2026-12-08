@@ -177,7 +177,10 @@
   "array",
   "polygon",
   "angle",
-  "chart"
+  "chart",
+  "graph",
+  "markov",
+  "cobweb"
  ],
  "lab_groups": {
   "calculus": "Graphs and curves",

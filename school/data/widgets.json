@@ -242,6 +242,45 @@
       "example": "a: (-1)^(n+1)/n\nmode: both\nlimit: ln(2)",
       "zh_desc": "数列的项 aₙ 和/或部分和 Sₙ；可在极限附近画出 ε 带，显示收敛定义中的 N。"
     },
+    "cobweb": {
+      "file": "calculus",
+      "title": "Iteration and cobweb plot",
+      "zh": "迭代与蛛网图",
+      "desc": "Cobweb diagram for x_{n+1} = g(x_n) with the orbit; optional bifurcation diagram over a slider parameter.",
+      "params": {
+        "g": {
+          "type": "expr",
+          "vars": [
+            "x"
+          ],
+          "required": true
+        },
+        "x0": {
+          "type": "num",
+          "default": "0.2"
+        },
+        "steps": {
+          "type": "int",
+          "default": "30"
+        },
+        "sliders": {
+          "type": "sliders"
+        },
+        "bifurcation": {
+          "type": "str",
+          "desc": "name of a slider parameter: add a bifurcation diagram over its range"
+        },
+        "x": {
+          "type": "range",
+          "default": "0, 1"
+        },
+        "y": {
+          "type": "range"
+        }
+      },
+      "example": "g: r*x*(1-x)\nsliders: r=2.8:1:4:0.01\nx0: 0.2\nbifurcation: r",
+      "zh_desc": "xₙ₊₁ = g(xₙ) 的蛛网图及其轨道；可选按滑块参数绘制分岔图。"
+    },
     "unitcircle": {
       "file": "calculus",
       "title": "Unit circle and trigonometric graphs",
@@ -497,6 +536,32 @@
       "example": "rows: 12",
       "zh_desc": "小球穿过一排排钉子落入格子，堆积成二项分布直方图，并逐渐接近正态曲线。"
     },
+    "markov": {
+      "file": "prob",
+      "title": "Markov chains",
+      "zh": "马尔可夫链",
+      "desc": "State diagram of a Markov chain, a simulated walk, the distribution after n steps and the stationary distribution.",
+      "params": {
+        "matrix": {
+          "type": "matrix",
+          "required": true,
+          "desc": "transition matrix, rows sum to 1"
+        },
+        "states": {
+          "type": "list"
+        },
+        "start": {
+          "type": "int",
+          "default": "0"
+        },
+        "steps": {
+          "type": "int",
+          "default": "20"
+        }
+      },
+      "example": "matrix: 0.9,0.1; 0.5,0.5\nstates: Sunny; Rainy",
+      "zh_desc": "马尔可夫链的状态图、随机游走模拟、n 步后的分布以及平稳分布。"
+    },
     "hypothesis": {
       "file": "prob",
       "title": "Hypothesis tests and power",
@@ -568,6 +633,44 @@
       },
       "example": "points: 0,1; 1,1.8; 2,3.2; 3,3.9; 4,5.2\ndegree: 1",
       "zh_desc": "可拖动的数据点及其最小二乘直线（或多项式）、残差、拟合方程和 R²。"
+    },
+    "graph": {
+      "file": "discrete",
+      "title": "Graphs and graph algorithms",
+      "zh": "图与图算法",
+      "desc": "A draggable graph and a step-by-step algorithm: BFS, DFS, Dijkstra, Prim, Kruskal, topological sort, Euler circuit or greedy colouring.",
+      "params": {
+        "nodes": {
+          "type": "list",
+          "required": true,
+          "desc": "node names; optional positions as 'A@1,2'"
+        },
+        "edges": {
+          "type": "list",
+          "required": true,
+          "desc": "'A-B' or 'A-B:3' (weight); 'A>B' for a directed edge"
+        },
+        "algorithm": {
+          "type": "enum",
+          "values": [
+            "none",
+            "bfs",
+            "dfs",
+            "dijkstra",
+            "prim",
+            "kruskal",
+            "topo",
+            "euler",
+            "colour"
+          ],
+          "default": "none"
+        },
+        "start": {
+          "type": "str"
+        }
+      },
+      "example": "nodes: A; B; C; D; E\nedges: A-B:4; A-C:1; C-B:2; B-D:1; C-D:5; D-E:3\nalgorithm: dijkstra\nstart: A",
+      "zh_desc": "可拖动的图及逐步演示的算法：广度优先、深度优先、迪杰斯特拉、普里姆、克鲁斯卡尔、拓扑排序、欧拉回路或贪心着色。"
     },
     "venn": {
       "file": "discrete",
