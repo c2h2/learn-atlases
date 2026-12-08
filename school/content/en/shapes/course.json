@@ -5,51 +5,153 @@
   "area": "geometry",
   "level": 1,
   "order": 50,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
-  "prerequisites": [],
-  "outcomes": [],
+  "tagline": "Naming flat and solid shapes, sorting them, folding them in half, making patterns and finding the way: left, right and turns.",
+  "summary": "A first course in geometry: flat shapes and their sides and corners, solid shapes and their faces, edges and corners, sorting shapes by what they look like, lines of symmetry, repeating patterns, and words for position, direction and turning.",
+  "overview": [
+    "This course is a child's first meeting with geometry, written for a child aged about five to seven reading together with an adult. It starts with the shapes children already see every day: the circle of a plate, the rectangle of a door, the triangle of a slice of toast, the cube of a toy block and the sphere of a ball. Children learn the names of these shapes and, more importantly, how to tell them apart by counting sides and corners, faces and edges.",
+    "Shapes are the start of a whole branch of mathematics. A child who can say why a square is a square (four straight sides of the same length and four square corners), who can fold a shape to test for a mirror line, who can spot the part of a pattern that repeats and who can follow directions such as \"turn a quarter turn clockwise, then go forward 3 steps\" is ready for angles, polygons, coordinates and reflections later on. The chapter on patterns also prepares for number patterns and early algebra.",
+    "Each chapter is short and is best read in small pieces with real things to hand: building blocks, boxes and tins from the kitchen, paper to fold and cut, beads or coloured pencils for patterns, and a toy to steer around the floor. Let the child change the pictures in the figures and say what they see. The quick checks and exercises all have answers, and most can be typed in and checked on the page. Notes for parents and teachers suggest games and point out the mistakes children usually make."
+  ],
+  "prerequisites": [
+    "counting"
+  ],
+  "outcomes": [
+    "Name circles, triangles, squares, rectangles, pentagons and hexagons, and count their sides and corners.",
+    "Name cubes, cuboids, spheres, cones, cylinders and pyramids, and count their faces, edges and corners.",
+    "Describe a shape by its properties, sort a set of shapes by a rule, and find shapes in the world around us.",
+    "Find lines of symmetry by folding and say whether a shape or picture is symmetrical.",
+    "Find the part of a repeating pattern that repeats, say what comes next and work out what comes at a later place.",
+    "Describe where things are with words such as left, right, above, below, between, in front of and behind.",
+    "Make whole, half and quarter turns, clockwise and anticlockwise, and follow and give simple directions."
+  ],
   "chapters": [
     {
       "slug": "flat-shapes",
       "title": "Flat shapes",
-      "summary": "Circles, triangles, squares, rectangles, pentagons, hexagons; counting sides and corners.",
-      "requires": []
+      "summary": "Circles, triangles, squares, rectangles, pentagons and hexagons, and counting their sides and corners.",
+      "requires": [
+        "counting/counting-to-20"
+      ]
     },
     {
       "slug": "solid-shapes",
       "title": "Solid shapes",
-      "summary": "Cubes, cuboids, spheres, cones, cylinders, pyramids; faces, edges and corners.",
-      "requires": []
+      "summary": "Cubes, cuboids, spheres, cones, cylinders and pyramids, and counting their faces, edges and corners.",
+      "requires": [
+        "shapes/flat-shapes"
+      ]
     },
     {
       "slug": "sorting-shapes",
       "title": "Sorting shapes",
-      "summary": "Sorting by properties, shapes in the world around us.",
-      "requires": []
+      "summary": "Sorting shapes by their properties, and finding shapes in the world around us.",
+      "requires": [
+        "shapes/flat-shapes",
+        "shapes/solid-shapes"
+      ]
     },
     {
       "slug": "symmetry",
       "title": "Lines of symmetry",
-      "summary": "Folding shapes in half, mirror lines.",
-      "requires": []
+      "summary": "Folding shapes in half so the two halves match, and finding mirror lines.",
+      "requires": [
+        "shapes/flat-shapes",
+        "halves-and-quarters/halves"
+      ]
     },
     {
       "slug": "patterns",
       "title": "Patterns",
-      "summary": "Repeating patterns of shapes and colours, what comes next.",
-      "requires": []
+      "summary": "Repeating patterns of shapes and colours, finding the part that repeats, and working out what comes next.",
+      "requires": [
+        "shapes/flat-shapes",
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "position-and-direction",
       "title": "Position and direction",
-      "summary": "Left and right, above and below, turns (whole, half, quarter, clockwise).",
-      "requires": []
+      "summary": "Left and right, above and below, and whole, half and quarter turns, clockwise and anticlockwise.",
+      "requires": [
+        "counting/ordinal-numbers",
+        "halves-and-quarters/fractions-of-time-and-turns"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -2560,
+      "title": "The Great Pyramid of Giza",
+      "detail": "The Great Pyramid was built in Egypt as a tomb for the king Khufu. Its base is a square and its four sloping faces are triangles. For thousands of years it was the tallest building in the world.",
+      "people": [
+        "Khufu"
+      ]
+    },
+    {
+      "year": -360,
+      "title": "Plato's five solids",
+      "detail": "The Greek thinker Plato wrote about five special solid shapes whose faces are all the same regular flat shape, among them the cube. They are still called the Platonic solids.",
+      "people": [
+        "Plato"
+      ]
+    },
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid, who worked in Alexandria in Egypt, wrote the Elements, a book that starts from points and lines and builds up triangles, squares, circles and solid shapes step by step. It was used to teach geometry for more than two thousand years.",
+      "people": [
+        "Euclid"
+      ]
+    },
+    {
+      "year": 1088,
+      "title": "The magnetic compass",
+      "detail": "The Chinese scholar Shen Kuo described a magnetised needle that points north and south, in his book Dream Pool Essays. Compasses later helped sailors find their direction far out at sea.",
+      "people": [
+        "Shen Kuo"
+      ]
+    },
+    {
+      "year": 1837,
+      "title": "Froebel's gifts",
+      "detail": "Friedrich Froebel opened a school for young children in Germany, soon called a kindergarten. Children played with his wooden \"gifts\": balls, cubes, cylinders and flat tiles to sort, stack and make patterns with.",
+      "people": [
+        "Friedrich Froebel"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Greedy Triangle",
+      "authors": "Marilyn Burns",
+      "year": 1994,
+      "note": "A triangle keeps asking for one more side and one more corner, becoming a square, a pentagon, a hexagon and more; a story that fits the flat shapes chapter."
+    },
+    {
+      "title": "Shapes, Shapes, Shapes",
+      "authors": "Tana Hoban",
+      "year": 1986,
+      "note": "Photographs of a city full of circles, rectangles, triangles and more, with no words: a book for finding and naming shapes together."
+    },
+    {
+      "title": "Cubes, Cones, Cylinders, & Spheres",
+      "authors": "Tana Hoban",
+      "year": 2000,
+      "note": "Photographs of solid shapes in everyday life, from ice-cream cones to chimneys; good to read with the solid shapes chapter."
+    },
+    {
+      "title": "Mouse Shapes",
+      "authors": "Ellen Stoll Walsh",
+      "year": 2007,
+      "note": "Three mice build pictures out of squares, triangles, circles and other shapes; invites children to make their own shape pictures."
+    },
+    {
+      "title": "Rosie's Walk",
+      "authors": "Pat Hutchins",
+      "year": 1968,
+      "note": "A hen walks across the farmyard, around the pond, over the haystack and under the beehives: a classic picture book of position words."
+    }
+  ],
   "next": [
     "angles-and-shapes"
   ]
