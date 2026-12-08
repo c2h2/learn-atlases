@@ -196,9 +196,44 @@ types: `plot`, `sequence`, `truthtable` (logic), `venn` (sorting into groups), `
 `mapping`, `graph` (networks, routes, BFS/DFS/Dijkstra step by step, trees), `permutation`,
 `pascal`, `modular` (clock arithmetic, ciphers), `euclid`, `sieve`, `floatline` (floating point),
 `markov`, `montecarlo`, `distribution`, `regression`, `bayes`, `transform2d` (moving sprites:
-translate, rotate, scale) and `gradientdescent` (how a model learns). Figures made for this atlas —
-grid robot, turtle, binary switches, pixel grid, sorting and searching step by step, logic gates,
-and others — are planned in `tools/WIDGET_GUIDE.md`; use a type only once it is in the catalogue.
+translate, rotate, scale) and `gradientdescent` (how a model learns).
+
+Figures made for this atlas (implemented in `assets/js/widgets/coding.js`; full key lists, defaults
+and examples in `data/widgets.json` and on the Lab page; `tools/WIDGET_GUIDE.md` has the details):
+
+| type | use it for | main keys |
+|---|---|---|
+| `gridrobot` | floor robots, sequences, loops, debugging a route | `cols`, `rows`, `start` (col, row, N/E/S/W; row 1 at the top), `goal`, `walls`, `items` (stars), `program` (`forward 2; left; repeat 4 [forward; right]`), `editor` (buttons that add commands) |
+| `turtle` | turtle graphics, repeat, angles of polygons, variables | `program` (`repeat n [forward 100; right 360/n]`, also `penup`, `pendown`, `color red`, `width 3`, `circle 50`, `home`), `sliders` (`n=5:3:12:1`), `heading` (90 = up, 0 = right as in Python turtle), `grid`, `drawn` |
+| `binary` | bits, place value, denary/hex, ASCII, overflow, shifts, two's complement | `bits`, `value`, `mode` (unsigned / signed), `hex`, `ascii`, `shifts` |
+| `pixels` | bitmaps, colour depth, file size, run-length encoding | `image` (`00111100; 01000010; …`, digits index the palette), `palette` (`white; black` or up to 16 colours), `width`, `height`, `view` (bits / runs / none), `edit` |
+| `sorter` | bubble, insertion, selection, merge and quick sort, counting comparisons and swaps | `list`, `algorithm`, `choose`, `speed`, `seed` |
+| `searcher` | linear versus binary search; numbers or words | `list` (in order for binary search), `target`, `method` (both / linear / binary) |
+| `gates` | AND, OR, NOT, XOR, NAND, NOR with switches, lamps and truth table; small circuits | `gate` (one gate, reader can switch), `circuit` (`halfadder`, `fulladder` or `S = A XOR B; C = A AND B`), `labels` (`A=Door open; Q=Alarm`), `inputs`, `outputs`, `on`, `table` |
+| `tracer` | tracing a short Python program line by line with variables, output and a trace table | `code` (lines separated by ` \| `; after the `\|` and one space, further spaces indent), `inputs` (values for `input()`), `vars`, `table` (changes / full / none), `maxsteps` |
+| `caesar` | shift ciphers, encrypting/decrypting, brute force | `text`, `shift`, `mode` (encrypt / decrypt), `brute`, `input` |
+
+All text a reader sees in these figures comes either from the interface (translated
+automatically) or from your keys: in a Chinese lesson translate `title`, `labels`, word `list`s and
+messages in `text`/`code` strings (`print("你好")` is fine), but keep commands (`forward`, `repeat`),
+Python keywords and gate names in English. Every value is one line: a `tracer` program is written
+`code: total = 0 | for i in range(1, 5): |     total = total + i | print(total)` (four spaces of
+indent after `| `). The tracer runs only the small Python subset listed in `data/widgets.json`
+(no `def`, no slices, no f-strings) — check the program in the Lab before using it.
+
+Example:
+
+```text
+:::widget gridrobot
+cols: 5
+rows: 4
+start: 1, 4, E
+goal: 5, 1
+walls: 3,3; 3,4
+program: forward; left; forward 3; right; forward 3
+caption: Step through the program. Which command would you change to reach the flag?
+:::
+```
 
 ## 7. Check your work
 
