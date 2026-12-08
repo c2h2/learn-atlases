@@ -5,60 +5,166 @@
   "area": "algebra",
   "level": 3,
   "order": 220,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Letters for numbers: writing, simplifying, expanding and factorising expressions, and solving equations and inequalities.",
+  "summary": "The core skills of algebra: what expressions mean, how to simplify, expand and factorise them, how to solve linear equations by balancing, how to use and rearrange formulae, and how to solve linear inequalities.",
+  "overview": [
+    "Algebra is arithmetic with a memory. When we write $n + 3$ instead of $5 + 3$ we are saying something about every number at once, and when we solve an equation we find a number we did not know from facts we did. This course turns the letter-and-box puzzles of earlier years into a dependable set of tools. It starts with the language — expressions, terms, coefficients and substitution — and then learns the three moves that change the look of an expression without changing its value: collecting like terms, expanding brackets and factorising.",
+    "The second half of the course uses those tools to answer questions. Linear equations are solved by keeping both sides in balance, even when the unknown appears on both sides, inside brackets or in fractions. Formulae connect quantities in science and everyday life, and rearranging a formula is the same balancing done with letters instead of numbers. Inequalities finish the course: they look like equations, behave almost like equations, and have one important difference that the last chapter explains.",
+    "Every rule in the course comes with a reason — usually the distributive law, or the fact that doing the same thing to both sides keeps a balance level. Work through the examples with a pencil, check every answer by substituting it back, and try the quick checks before reading their solutions. The figures let you change numbers and watch an expression, an equation or an inequality respond. The exercises run from routine practice to puzzles and short proofs, all with full solutions."
+  ],
   "prerequisites": [
     "early-algebra",
     "integers-and-powers"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Write expressions using algebraic notation, name their terms and coefficients, and substitute positive and negative numbers into them.",
+    "Simplify expressions by collecting like terms and by multiplying and dividing terms using the index laws.",
+    "Expand a single bracket and the product of two brackets, and explain each step with the distributive law.",
+    "Factorise expressions by taking out the highest common factor, and check a factorisation by expanding it again.",
+    "Solve linear equations, including those with the unknown on both sides, with brackets and with fractions, and check the solution.",
+    "Write formulae from descriptions, substitute into them and rearrange them to change the subject.",
+    "Solve linear inequalities, show the solution on a number line, and explain why multiplying by a negative number reverses the sign."
+  ],
   "chapters": [
     {
       "slug": "algebraic-notation",
       "title": "Letters for numbers",
-      "summary": "Expressions, terms, coefficients, substitution.",
-      "requires": []
+      "summary": "Expressions, terms and coefficients, the conventions of algebraic notation, and substituting numbers into expressions.",
+      "requires": [
+        "early-algebra/formulas-in-words",
+        "written-methods/order-of-operations",
+        "integers-and-powers/negative-number-arithmetic"
+      ]
     },
     {
       "slug": "simplifying",
       "title": "Simplifying expressions",
-      "summary": "Collecting like terms, multiplying terms.",
-      "requires": []
+      "summary": "Collecting like terms, and multiplying and dividing terms with the index laws.",
+      "requires": [
+        "expressions-and-equations/algebraic-notation",
+        "integers-and-powers/index-laws"
+      ]
     },
     {
       "slug": "expanding-brackets",
       "title": "Expanding brackets",
-      "summary": "Single brackets, two brackets.",
-      "requires": []
+      "summary": "Multiplying out a single bracket and the product of two brackets with the distributive law.",
+      "requires": [
+        "expressions-and-equations/simplifying"
+      ]
     },
     {
       "slug": "factorising",
       "title": "Factorising",
-      "summary": "Common factors, the reverse of expanding.",
-      "requires": []
+      "summary": "Taking out common factors to write an expression as a product: the reverse of expanding.",
+      "requires": [
+        "expressions-and-equations/expanding-brackets",
+        "integers-and-powers/hcf-and-lcm"
+      ]
     },
     {
       "slug": "linear-equations",
       "title": "Linear equations",
-      "summary": "Balancing, unknowns on both sides, equations with brackets and fractions.",
-      "requires": []
+      "summary": "Solving equations by balancing, with the unknown on both sides, with brackets and with fractions.",
+      "requires": [
+        "early-algebra/simple-equations",
+        "expressions-and-equations/expanding-brackets"
+      ]
     },
     {
       "slug": "formulae",
       "title": "Formulae",
-      "summary": "Writing, using and rearranging formulae.",
-      "requires": []
+      "summary": "Writing formulae from words, substituting into them and rearranging them to change the subject.",
+      "requires": [
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "inequalities",
       "title": "Inequalities",
-      "summary": "The symbols, number lines, solving linear inequalities.",
-      "requires": []
+      "summary": "The inequality symbols, showing inequalities on a number line, and solving linear inequalities.",
+      "requires": [
+        "expressions-and-equations/linear-equations",
+        "place-value/negative-numbers"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "The Rhind papyrus",
+      "detail": "The Egyptian scribe Ahmes copies a collection of problems that includes 'aha' problems — finding an unknown quantity from a description such as 'a quantity and its seventh added together give 19' — solved by guessing a convenient value and correcting it.",
+      "people": ["Ahmes"]
+    },
+    {
+      "year": 628,
+      "title": "Brahmagupta's rules",
+      "detail": "Brahmagupta's Brahmasphutasiddhanta gives rules for solving equations with an unknown, together with rules for calculating with negative numbers and zero.",
+      "people": ["Brahmagupta"]
+    },
+    {
+      "year": 820,
+      "title": "Al-jabr and al-muqabala",
+      "detail": "Muhammad ibn Musa al-Khwarizmi writes his book on calculation by restoring (al-jabr) and balancing (al-muqabala) in Baghdad; the word 'algebra' comes from its title.",
+      "people": ["Muhammad ibn Musa al-Khwarizmi"]
+    },
+    {
+      "year": 1557,
+      "title": "The equals sign",
+      "detail": "Robert Recorde's The Whetstone of Witte introduces the sign = for 'is equal to', choosing two parallel lines because no two things can be more equal.",
+      "people": ["Robert Recorde"]
+    },
+    {
+      "year": 1591,
+      "title": "Letters for known and unknown numbers",
+      "detail": "François Viète uses letters both for unknown quantities (vowels) and for given quantities (consonants), so that a whole family of problems can be solved at once.",
+      "people": ["François Viète"]
+    },
+    {
+      "year": 1631,
+      "title": "The symbols < and >",
+      "detail": "Thomas Harriot's Artis analyticae praxis, published ten years after his death, uses the symbols < and > for 'less than' and 'greater than'.",
+      "people": ["Thomas Harriot"]
+    },
+    {
+      "year": 1637,
+      "title": "x, y and z",
+      "detail": "René Descartes' La Géométrie uses letters at the end of the alphabet (x, y, z) for unknowns and letters at the start (a, b, c) for known quantities — the habit we still follow.",
+      "people": ["René Descartes"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Algebra",
+      "authors": "Israel M. Gelfand, Alexander Shen",
+      "year": 1993,
+      "note": "A short, deep book written for school students by a great mathematician; explains why the rules of algebra work, with many problems."
+    },
+    {
+      "title": "Introduction to Algebra",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "Art of Problem Solving textbook with thorough chapters on expressions, linear equations, inequalities and word problems, and many challenging exercises."
+    },
+    {
+      "title": "Unknown Quantity: A Real and Imaginary History of Algebra",
+      "authors": "John Derbyshire",
+      "year": 2006,
+      "note": "A readable history of algebra from Babylon and Egypt through al-Khwarizmi, Viète and Descartes to modern times."
+    },
+    {
+      "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+      "authors": "Steven Strogatz",
+      "year": 2012,
+      "note": "Short, lively essays; the chapters on algebra show what letters, equations and formulae are for."
+    },
+    {
+      "title": "How to Solve It",
+      "authors": "George Pólya",
+      "year": 1945,
+      "note": "The classic guide to problem solving, with advice on turning a word problem into an equation."
+    }
+  ],
   "next": [
     "sequences-and-graphs",
     "quadratics"
