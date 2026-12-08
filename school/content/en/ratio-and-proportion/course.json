@@ -5,59 +5,169 @@
   "area": "fractions",
   "level": 3,
   "order": 240,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Comparing quantities, sharing fairly, scaling up and down, percentage change, interest and rates such as speed and density.",
+  "summary": "How quantities compare and change together: ratios and sharing in a ratio, direct and inverse proportion, percentage increase and decrease with multipliers, simple and compound interest, and compound measures such as speed, density and pressure.",
+  "overview": [
+    "A great deal of everyday mathematics is about comparing quantities and about how one quantity changes when another does. A recipe for four has to be scaled for six; a prize has to be shared fairly between people who paid different amounts; a sale takes 30% off a price; savings grow by a percentage every year; a car covers a distance at some speed. This course gives you a small set of ideas that handle all of these: the ratio, the multiplier and the rate.",
+    "The first two chapters are about ratio: what $a : b$ means, how to simplify it, how it connects to fractions, and how to share an amount in a given ratio. The next two are about proportion: when two quantities grow together at a fixed rate (direct proportion, with a straight-line graph through the origin), and when one grows as the other shrinks so that their product stays the same (inverse proportion). Then come percentages: increasing and decreasing with a single multiplier, finding the original amount before a change, and repeating a change year after year, which is how compound interest and depreciation work. The last chapter treats speed, density and pressure as rates and shows how to convert their units.",
+    "Each chapter explains why its methods work, so you can rebuild a method you have forgotten from the idea behind it rather than from a memorised recipe. Work through the examples with a pencil, try the quick checks before reading their answers, and use the figures to see how a slider for a rate or a percentage changes the whole picture. The exercises go from routine practice to harder problems and short explanations, all with full solutions."
+  ],
   "prerequisites": [
     "decimals-and-percentages"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Write and simplify ratios, including ratios with units, decimals and fractions, and convert between ratios and fractions.",
+    "Share a quantity in a given ratio, and solve ratio problems where one share, the difference between shares or a change in the ratio is known.",
+    "Recognise direct proportion from a description, a table or a graph, and solve problems with the unitary method and with y = kx.",
+    "Recognise inverse proportion, explain why the product of the two quantities is constant, and solve problems with y = k/x.",
+    "Increase and decrease amounts by a percentage using a multiplier, find a percentage change, and find the original amount by reverse percentages.",
+    "Calculate simple and compound interest, growth and depreciation, and explain why repeated percentage changes multiply.",
+    "Calculate speed, density and pressure, rearrange their formulae, and convert between units of compound measures."
+  ],
   "chapters": [
     {
       "slug": "ratio",
       "title": "Ratio",
-      "summary": "Simplifying ratios, ratios as fractions, unit ratios.",
-      "requires": []
+      "summary": "What a ratio means, simplifying ratios, the link between ratios and fractions, and unit ratios of the form 1 : n.",
+      "requires": [
+        "decimals-and-percentages/first-ratios",
+        "fractions/equivalent-fractions",
+        "integers-and-powers/hcf-and-lcm"
+      ]
     },
     {
       "slug": "sharing-in-a-ratio",
       "title": "Sharing in a ratio",
-      "summary": "Dividing a quantity, ratio problems.",
-      "requires": []
+      "summary": "Dividing a quantity in a given ratio, and ratio problems where one share, the difference or a change is known.",
+      "requires": [
+        "ratio-and-proportion/ratio",
+        "fractions/fractions-of-quantities"
+      ]
     },
     {
       "slug": "direct-proportion",
       "title": "Direct proportion",
-      "summary": "The unitary method, graphs through the origin, best buys.",
-      "requires": []
+      "summary": "Quantities that grow at a fixed rate: the unitary method, y = kx, straight-line graphs through the origin and best buys.",
+      "requires": [
+        "ratio-and-proportion/ratio",
+        "measurement/money-problems",
+        "sequences-and-graphs/gradient-and-intercept"
+      ]
     },
     {
       "slug": "inverse-proportion",
       "title": "Inverse proportion",
-      "summary": "When one goes up the other goes down, y = k/x.",
-      "requires": []
+      "summary": "When one quantity goes up the other goes down so that their product stays the same: y = k/x and its graph.",
+      "requires": [
+        "ratio-and-proportion/direct-proportion"
+      ]
     },
     {
       "slug": "percentage-change",
       "title": "Percentage change",
-      "summary": "Increase and decrease, multipliers, reverse percentages.",
-      "requires": []
+      "summary": "Percentage increase and decrease with multipliers, finding a percentage change, reverse percentages and successive changes.",
+      "requires": [
+        "decimals-and-percentages/percentages",
+        "decimals-and-percentages/fractions-decimals-percentages",
+        "ratio-and-proportion/direct-proportion"
+      ]
     },
     {
       "slug": "compound-interest",
       "title": "Simple and compound interest",
-      "summary": "Growth and depreciation, repeated percentage change.",
-      "requires": []
+      "summary": "Simple and compound interest, growth and depreciation, and repeated percentage change as a power of a multiplier.",
+      "requires": [
+        "ratio-and-proportion/percentage-change",
+        "integers-and-powers/powers-and-roots"
+      ]
     },
     {
       "slug": "rates-and-compound-measures",
       "title": "Speed and other rates",
-      "summary": "Speed, density, pressure, unit conversions.",
-      "requires": []
+      "summary": "Rates and compound measures: speed, density and pressure, their formulae and converting their units.",
+      "requires": [
+        "ratio-and-proportion/direct-proportion",
+        "measurement/units-and-converting",
+        "expressions-and-equations/formulae"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "A theory of proportion",
+      "detail": "Book V of Euclid's Elements sets out a general theory of ratio and proportion that works for lengths as well as whole numbers; it is usually credited to the earlier mathematician Eudoxus.",
+      "people": ["Euclid", "Eudoxus"]
+    },
+    {
+      "year": 263,
+      "title": "Sharing in proportion in The Nine Chapters",
+      "detail": "Liu Hui's commentary on The Nine Chapters on the Mathematical Art explains its methods for exchanging grains at fixed rates and for sharing amounts in proportion, the problems of its second and third chapters.",
+      "people": ["Liu Hui"]
+    },
+    {
+      "year": 499,
+      "title": "The rule of three",
+      "detail": "Aryabhata's Aryabhatiya states the rule of three: given that a quantity A goes with B, find what goes with C — the method behind every direct proportion problem.",
+      "people": ["Aryabhata"]
+    },
+    {
+      "year": 1202,
+      "title": "Commercial arithmetic in Europe",
+      "detail": "Fibonacci's Liber Abaci teaches merchants the rule of three, exchange of currencies and the sharing of profits between partners in proportion to what each invested.",
+      "people": ["Leonardo of Pisa (Fibonacci)"]
+    },
+    {
+      "year": 1638,
+      "title": "Speed as a ratio",
+      "detail": "Galileo's Two New Sciences treats uniform motion through ratios of distances and times, laying the ground for speed as a rate.",
+      "people": ["Galileo Galilei"]
+    },
+    {
+      "year": 1662,
+      "title": "Boyle's law",
+      "detail": "Robert Boyle publishes experiments showing that, for a fixed amount of air at a steady temperature, the pressure is inversely proportional to the volume.",
+      "people": ["Robert Boyle"]
+    },
+    {
+      "year": 1683,
+      "title": "Compounding more and more often",
+      "detail": "Jacob Bernoulli asks what happens to compound interest when it is added more and more often, a question whose answer leads to the number e.",
+      "people": ["Jacob Bernoulli"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Prealgebra",
+      "authors": "Richard Rusczyk, David Patrick, Ravi Boppana",
+      "year": 2011,
+      "note": "Art of Problem Solving textbook with thorough chapters on ratios, rates and percentages and many challenging problems."
+    },
+    {
+      "title": "The Tiger That Isn't: Seeing Through a World of Numbers",
+      "authors": "Michael Blastland, Andrew Dilnot",
+      "year": 2007,
+      "note": "How to read the numbers in the news: percentages, rates, averages and comparisons that mislead."
+    },
+    {
+      "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+      "authors": "Steven Strogatz",
+      "year": 2012,
+      "note": "Short, lively essays on the ideas of school mathematics, including proportion and growth."
+    },
+    {
+      "title": "How to Solve It",
+      "authors": "George Pólya",
+      "year": 1945,
+      "note": "The classic guide to problem solving: understand the problem, make a plan, carry it out, look back."
+    },
+    {
+      "title": "Alex's Adventures in Numberland",
+      "authors": "Alex Bellos",
+      "year": 2010,
+      "note": "Popular book about numbers around the world, with chapters on the history of calculation and on growth."
+    }
+  ],
   "next": [
     "similarity-circles-vectors",
     "exponentials-and-logarithms"
