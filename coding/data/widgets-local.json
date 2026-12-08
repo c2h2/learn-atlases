@@ -184,6 +184,128 @@
         }
       },
       "example": "image: 00111100; 01000010; 10100101; 10000001; 10100101; 10011001; 01000010; 00111100"
+    },
+    "sorter": {
+      "file": "coding",
+      "title": "Sorting step by step",
+      "zh": "排序演示",
+      "desc": "A list drawn as bars, sorted one step at a time by bubble sort, insertion sort, selection sort, merge sort or quicksort. Each step says what is compared and moved; counters show the comparisons and swaps (moves for merge sort). Shuffle (seeded, so the same each time), reverse or restore the list, and compare the algorithms on it.",
+      "zh_desc": "把一个列表画成柱条，用冒泡排序、插入排序、选择排序、归并排序或快速排序一步一步排好。每一步都说明比较了什么、移动了什么；计数器显示比较次数和交换次数（归并排序为移动次数）。可以打乱（有固定种子，每次结果相同）、倒序或恢复列表，在同一个列表上比较不同算法。",
+      "params": {
+        "list": {
+          "type": "list",
+          "default": "5; 2; 8; 1; 9; 3; 7; 4",
+          "desc": "2–16 numbers from 0 to 999"
+        },
+        "algorithm": {
+          "type": "enum",
+          "values": [
+            "bubble",
+            "insertion",
+            "selection",
+            "merge",
+            "quick"
+          ],
+          "default": "bubble"
+        },
+        "choose": {
+          "type": "bool",
+          "default": "true",
+          "desc": "show buttons to switch algorithm"
+        },
+        "speed": {
+          "type": "num",
+          "default": "3",
+          "desc": "steps per second when running"
+        },
+        "seed": {
+          "type": "int",
+          "default": "1",
+          "desc": "seed for the Shuffle button"
+        }
+      },
+      "example": "list: 6; 3; 9; 1; 7; 4; 8; 2\nalgorithm: insertion"
+    },
+    "searcher": {
+      "file": "coding",
+      "title": "Linear and binary search",
+      "zh": "顺序查找与二分查找",
+      "desc": "A list searched for a target, step by step: linear search checks the items from the start, binary search looks at the middle of what is left and throws away half. Both run side by side so the numbers of checks can be compared. The items may be numbers or words (in alphabetical order for binary search).",
+      "zh_desc": "一步一步在列表中查找目标：顺序查找从头开始逐个检查，二分查找每次看剩下部分的中间一项，然后丢掉一半。两种方法并排运行，可以比较检查的次数。列表项可以是数，也可以是单词（二分查找时要按字母顺序排列）。",
+      "params": {
+        "list": {
+          "type": "list",
+          "default": "3; 7; 12; 18; 23; 31; 38; 45; 52; 60; 67; 74; 81; 88; 95",
+          "desc": "2–32 items, numbers or words; smallest first unless method is linear"
+        },
+        "target": {
+          "type": "str",
+          "desc": "the item to look for (may be missing from the list); the reader can change it"
+        },
+        "method": {
+          "type": "enum",
+          "values": [
+            "both",
+            "linear",
+            "binary"
+          ],
+          "default": "both"
+        }
+      },
+      "example": "list: 3; 7; 12; 18; 23; 31; 38; 45; 52; 60; 67; 74; 81; 88; 95\ntarget: 67"
+    },
+    "gates": {
+      "file": "coding",
+      "title": "Logic gates",
+      "zh": "逻辑门",
+      "desc": "Logic gates with input switches and output lamps: tap a switch to change it and watch the signal go through. One gate at a time (AND, OR, NOT, XOR, NAND, NOR) or a small circuit such as the half adder, written one gate per line. The truth table lists every combination; tap a row to set the switches.",
+      "zh_desc": "带输入开关和输出灯的逻辑门：点击开关改变输入，看信号如何通过。可以一次看一个门（AND、OR、NOT、XOR、NAND、NOR），也可以看由几个门组成的小电路，例如半加器（每行写一个门）。真值表列出所有组合；点击某一行即可把开关设成这一行。",
+      "params": {
+        "gate": {
+          "type": "enum",
+          "values": [
+            "and",
+            "or",
+            "not",
+            "xor",
+            "nand",
+            "nor",
+            "xnor"
+          ],
+          "default": "and",
+          "desc": "the single gate shown when there is no circuit"
+        },
+        "circuit": {
+          "type": "str",
+          "desc": "halfadder, fulladder, or gates separated by ;, e.g. S = A XOR B; C = A AND B (also NOT, NAND, NOR, XNOR); names not defined are switches"
+        },
+        "inputs": {
+          "type": "list",
+          "desc": "order of the switches, e.g. A; B; Cin (default: order of first use)"
+        },
+        "outputs": {
+          "type": "list",
+          "desc": "which gates get a lamp (default: gates not used by another gate)"
+        },
+        "labels": {
+          "type": "list",
+          "desc": "display names, e.g. A=Door open; B=Key turned; Q=Alarm"
+        },
+        "on": {
+          "type": "list",
+          "desc": "switches that start on, e.g. A"
+        },
+        "choose": {
+          "type": "bool",
+          "desc": "show buttons to change the gate (default: true when there is no circuit)"
+        },
+        "table": {
+          "type": "bool",
+          "default": "true",
+          "desc": "show the truth table"
+        }
+      },
+      "example": "circuit: halfadder\nlabels: S=Sum; C=Carry\non: A"
     }
   }
 }

@@ -670,4 +670,459 @@
     }
     draw();
   });
+  // ------------------------------------------------------------------ seeded random numbers
+  function rng(seed) {
+    let a = (seed >>> 0) || 1;
+    return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+
+  // ------------------------------------------------------------------ sorter
+  const SORTS = ['bubble', 'insertion', 'selection', 'merge', 'quick'];
+  const SORT_NAMES = { bubble: 'Bubble sort', insertion: 'Insertion sort', selection: 'Selection sort', merge: 'Merge sort', quick: 'Quicksort' };
+  /** All frames of one sort: {a, mark: {i: role}, done: [bool], range, wall, msg, cmp, swp} */
+  function sortFrames(alg, input) {
+    const a = input.slice(), n = a.length, done = new Array(n).fill(false);
+    let cmp = 0, swp = 0;
+    const F = [];
+    const rec = (msg, mark = {}, extra = {}) => F.push(Object.assign({ a: a.slice(), mark, done: done.slice(), msg, cmp, swp, range: null, wall: null }, extra));
+    const sw = (i, j) => { const t = a[i]; a[i] = a[j]; a[j] = t; swp++; };
+    rec(T('Press Step to start.'));
+    if (alg === 'bubble') {
+      for (let p = 0; p < n - 1; p++) {
+        let any = false;
+        for (let j = 0; j < n - 1 - p; j++) {
+          cmp++;
+          const big = a[j] > a[j + 1];
+          rec(big ? T('Compare %s and %s: %s is bigger, so swap them.', a[j], a[j + 1], a[j]) : T('Compare %s and %s: they are in order.', a[j], a[j + 1]), { [j]: 'cmp', [j + 1]: 'cmp' });
+          if (big) { sw(j, j + 1); any = true; rec(T('Swapped.'), { [j]: 'swap', [j + 1]: 'swap' }); }
+        }
+        done[n - 1 - p] = true;
+        if (!any) { done.fill(true); rec(T('No swaps in this pass, so the list is sorted.')); break; }
+        rec(T('End of pass %d: %s has bubbled to its place.', p + 1, a[n - 1 - p]));
+      }
+    } else if (alg === 'insertion') {
+      done[0] = true;
+      for (let i = 1; i < n; i++) {
+        rec(T('Insert %s into the sorted part on the left.', a[i]), { [i]: 'key' }, { wall: i });
+        let j = i;
+        while (j > 0) {
+          cmp++;
+          if (a[j - 1] > a[j]) {
+            rec(T('Compare %s and %s: %s is bigger, so swap them.', a[j - 1], a[j], a[j - 1]), { [j - 1]: 'cmp', [j]: 'key' }, { wall: i + 1 });
+            sw(j - 1, j);
+            rec(T('Swapped.'), { [j - 1]: 'key', [j]: 'swap' }, { wall: i + 1 });
+            j--;
+          } else {
+            rec(T('Compare %s and %s: they are in order.', a[j - 1], a[j]), { [j - 1]: 'cmp', [j]: 'key' }, { wall: i + 1 });
+            break;
+          }
+        }
+        for (let q = 0; q <= i; q++) done[q] = q <= i;
+      }
+      done.fill(true);
+    } else if (alg === 'selection') {
+      for (let i = 0; i < n - 1; i++) {
+        let m = i;
+        rec(T('Find the smallest item from position %d on.', i + 1), { [i]: 'key' }, { wall: i });
+        for (let j = i + 1; j < n; j++) {
+          cmp++;
+          const smaller = a[j] < a[m];
+          rec(smaller ? T('%s is smaller than %s: it is the smallest so far.', a[j], a[m]) : T('%s is not smaller than %s.', a[j], a[m]), { [m]: 'key', [j]: 'cmp' }, { wall: i });
+          if (smaller) m = j;
+        }
+        if (m !== i) { sw(i, m); rec(T('Swap the smallest, %s, into position %d.', a[i], i + 1), { [i]: 'swap', [m]: 'swap' }, { wall: i }); }
+        else rec(T('%s is already in position %d.', a[i], i + 1), { [i]: 'swap' }, { wall: i });
+        done[i] = true;
+      }
+      done.fill(true);
+    } else if (alg === 'merge') {
+      (function ms(lo, hi) {
+        if (hi <= lo) return;
+        const mid = (lo + hi) >> 1;
+        ms(lo, mid);
+        ms(mid + 1, hi);
+        const L = a.slice(lo, mid + 1), R = a.slice(mid + 1, hi + 1);
+        let i = 0, j = 0, k = lo;
+        rec(T('Merge the two sorted halves %s and %s.', L.join(' '), R.join(' ')), {}, { range: [lo, hi] });
+        const lay = () => { const rest = L.slice(i).concat(R.slice(j)); for (let q = 0; q < rest.length; q++) a[k + q] = rest[q]; };
+        while (i < L.length && j < R.length) {
+          cmp++;
+          const pl = k, pr = k + (L.length - i);
+          const takeL = L[i] <= R[j];
+          rec(T('Compare %s and %s: take %s.', L[i], R[j], takeL ? L[i] : R[j]), { [pl]: 'cmp', [pr]: 'cmp' }, { range: [lo, hi] });
+          const v = takeL ? L[i++] : R[j++];
+          a[k++] = v;
+          swp++;
+          lay();
+          rec(T('%s goes next.', v), { [k - 1]: 'swap' }, { range: [lo, hi] });
+        }
+        swp += (L.length - i) + (R.length - j);
+        i = L.length; j = R.length; lay();
+        if (lo === 0 && hi === n - 1) done.fill(true);
+        rec(T('Merged: %s.', a.slice(lo, hi + 1).join(' ')), {}, { range: [lo, hi] });
+      })(0, n - 1);
+    } else if (alg === 'quick') {
+      (function qs(lo, hi) {
+        if (lo > hi) return;
+        if (lo === hi) { done[lo] = true; rec(T('%s is on its own, so it is in place.', a[lo]), {}, { range: [lo, hi] }); return; }
+        const pv = a[hi];
+        rec(T('Pivot: %s (the last item). Smaller items go to its left.', pv), { [hi]: 'pivot' }, { range: [lo, hi] });
+        let i = lo;
+        for (let j = lo; j < hi; j++) {
+          cmp++;
+          const small = a[j] < pv;
+          rec(small ? T('%s is smaller than the pivot: move it to the left part.', a[j]) : T('%s is not smaller than the pivot: leave it.', a[j]), { [j]: 'cmp', [hi]: 'pivot' }, { range: [lo, hi], wall: i });
+          if (small) { if (i !== j) { sw(i, j); rec(T('Swapped.'), { [i]: 'swap', [j]: 'swap', [hi]: 'pivot' }, { range: [lo, hi], wall: i }); } i++; }
+        }
+        if (i !== hi) sw(i, hi);
+        done[i] = true;
+        rec(T('Put the pivot %s between the parts: it is now in its final place.', pv), { [i]: 'pivot' }, { range: [lo, hi] });
+        qs(lo, i - 1);
+        qs(i + 1, hi);
+      })(0, n - 1);
+      done.fill(true);
+    }
+    rec(T('Sorted!'), {}, { done: new Array(n).fill(true) });
+    return F;
+  }
+  MA.widget('sorter', (stage, cfg) => {
+    setup(stage, cfg);
+    let alg = C.str(cfg.algorithm, 'bubble');
+    if (!SORTS.includes(alg)) throw new Error('algorithm must be one of ' + SORTS.join(', '));
+    const start = C.list(C.str(cfg.list, '5; 2; 8; 1; 9; 3; 7; 4')).map((q) => { const v = C.num(q); if (!(v >= 0 && v <= 999)) throw new Error('list items must be numbers 0–999'); return v; });
+    if (start.length < 2 || start.length > 16) throw new Error('the list needs 2–16 items');
+    const choose = C.bool(cfg.choose, true);
+    const random = rng(C.int(cfg.seed, 1));
+    let list = start.slice();
+    let frames = [];
+    const W = 620, H = 250, pad = 16;
+    const box = svgBox(stage, W, H, T('Sorting bars'), 640);
+    const msg = el('div', { class: 'cw-panel cw-msg', 'aria-live': 'polite' });
+    stage.append(msg);
+    const bar = MA.ui.bar(stage);
+    const bar2 = MA.ui.bar(stage);
+    const info = MA.ui.info(stage);
+    const COL = { cmp: 'var(--series-2)', swap: 'var(--bad)', key: 'var(--series-4)', pivot: 'var(--series-4)' };
+    function draw(k) {
+      const f = frames[k];
+      box.svg.replaceChildren();
+      const n = f.a.length, bw = (W - 2 * pad) / n, mx = Math.max(...f.a, 1);
+      if (f.range) add(box.svg, 'rect', { x: pad + f.range[0] * bw - 3, y: 4, width: (f.range[1] - f.range[0] + 1) * bw + 6, height: H - 8, rx: 8, style: 'fill:var(--accent-wash);stroke:none' });
+      f.a.forEach((v, i) => {
+        const h = 18 + (H - 66) * v / mx, x = pad + i * bw + 3, y = H - 26 - h;
+        const role = f.mark[i];
+        const out = f.range && (i < f.range[0] || i > f.range[1]);
+        const col = role ? COL[role] : f.done[i] ? 'var(--good)' : 'var(--series-1)';
+        add(box.svg, 'rect', { x: r2(x), y: r2(y), width: r2(bw - 6), height: r2(h), rx: 4, style: `fill:${col};opacity:${out ? 0.3 : role || f.done[i] ? 1 : 0.75}` });
+        txt(box.svg, x + (bw - 6) / 2, y - 10, String(v), { size: n > 12 ? 12 : 15, color: 'var(--ink)', weight: role ? 800 : 600 });
+        txt(box.svg, x + (bw - 6) / 2, H - 13, String(i + 1), { size: 11, color: 'var(--ink-3)', weight: 500 });
+      });
+      if (f.wall !== null && f.wall > 0 && f.wall < n) {
+        const x = pad + f.wall * bw;
+        add(box.svg, 'line', { x1: x, y1: 10, x2: x, y2: H - 24, style: 'stroke:var(--ink);stroke-width:2;stroke-dasharray:5 4' });
+      }
+      msg.textContent = f.msg;
+      msg.classList.toggle('good', k === frames.length - 1);
+      info.set(MA.ui.kv(T('Step@@count'), k + ' / ' + (frames.length - 1)), MA.ui.kv(T('Comparisons'), String(f.cmp)), MA.ui.kv(alg === 'merge' ? T('Moves') : T('Swaps'), String(f.swp)));
+    }
+    function rebuild() { frames = sortFrames(alg, list); pl.restart(); }
+    let spd = clamp(C.num(cfg.speed, 3), 1, 20);
+    const pl = player(bar, { count: () => frames.length - 1, show: draw, delay: () => 1000 / spd });
+    MA.ui.slider(bar, { label: T('Speed'), min: 1, max: 20, step: 1, value: spd, fmt: (v) => String(v), onInput: (v) => { spd = v; } });
+    if (choose) MA.ui.seg(bar2, { options: SORTS.map((s) => [s, T(SORT_NAMES[s])]), value: alg, onChange: (v) => { alg = v; rebuild(); } });
+    MA.ui.button(bar2, { label: T('Shuffle'), onClick: () => {
+      for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); const t = list[i]; list[i] = list[j]; list[j] = t; }
+      rebuild();
+    } });
+    MA.ui.button(bar2, { label: T('Reversed'), onClick: () => { list = start.slice().sort((x, y) => y - x); rebuild(); } });
+    MA.ui.button(bar2, { label: T('Original list'), onClick: () => { list = start.slice(); rebuild(); } });
+    MA.ui.legend(stage, [{ label: T('compared'), color: COL.cmp, swatch: true }, { label: alg === 'merge' ? T('moved') : T('swapped'), color: COL.swap, swatch: true },
+      { label: T('pivot / item being placed'), color: COL.key, swatch: true }, { label: T('in its final place'), color: 'var(--good)', swatch: true }]);
+    rebuild();
+  });
+
+  // ------------------------------------------------------------------ searcher
+  MA.widget('searcher', (stage, cfg) => {
+    setup(stage, cfg);
+    const raw = C.list(C.str(cfg.list, '3; 7; 12; 18; 23; 31; 38; 45; 52; 60; 67; 74; 81; 88; 95'));
+    if (raw.length < 2 || raw.length > 32) throw new Error('the list needs 2–32 items');
+    const numeric = raw.every((q) => /^-?\d+(\.\d+)?$/.test(q));
+    const items = numeric ? raw.map(Number) : raw;
+    const method = C.str(cfg.method, 'both');
+    if (!['both', 'linear', 'binary'].includes(method)) throw new Error('method must be both, linear or binary');
+    const sorted = items.every((v, i) => i === 0 || items[i - 1] <= v);
+    if (method !== 'linear' && !sorted) throw new Error('binary search needs the list in order (smallest first)');
+    const conv = (q) => (numeric ? Number(q) : String(q));
+    let target = conv(C.str(cfg.target, String(items[Math.floor(items.length * 0.6)])));
+    if (numeric && !Number.isFinite(target)) throw new Error('target must be a number');
+    const sayV = (v) => (numeric ? String(v).replace('-', '−') : '“' + v + '”');
+    function linear() {
+      const F = [{ cur: -1, seen: 0, msg: T('Linear search checks the items one by one from the start.') }];
+      for (let i = 0; i < items.length; i++) {
+        if (items[i] === target) { F.push({ cur: i, seen: i + 1, found: true, msg: T('Item %d is %s: found after %d checks.', i + 1, sayV(items[i]), i + 1) }); return F; }
+        F.push({ cur: i, seen: i + 1, msg: T('Item %d is %s, not %s.', i + 1, sayV(items[i]), sayV(target)) });
+      }
+      F.push({ cur: -1, seen: items.length, end: true, msg: T('Not in the list: all %d items checked.', items.length) });
+      return F;
+    }
+    function binary() {
+      let lo = 0, hi = items.length - 1, c = 0;
+      const F = [{ lo, hi, mid: -1, c, msg: T('Binary search looks at the middle item and throws away half the list.') }];
+      while (lo <= hi) {
+        const mid = (lo + hi) >> 1;
+        c++;
+        const v = items[mid];
+        if (v === target) { F.push({ lo, hi, mid, c, found: true, msg: T('Middle item %d is %s: found after %d checks.', mid + 1, sayV(v), c) }); return F; }
+        if (v < target) { F.push({ lo, hi, mid, c, msg: T('Middle item %d is %s, smaller than %s: keep the right half.', mid + 1, sayV(v), sayV(target)) }); lo = mid + 1; }
+        else { F.push({ lo, hi, mid, c, msg: T('Middle item %d is %s, bigger than %s: keep the left half.', mid + 1, sayV(v), sayV(target)) }); hi = mid - 1; }
+      }
+      F.push({ lo, hi, mid: -1, c, end: true, msg: T('Nothing left to search: not in the list after %d checks.', c) });
+      return F;
+    }
+    const n = items.length;
+    const cw = Math.min(56, Math.floor(600 / n)), W = n * cw + 24;
+    const showL = method !== 'binary', showB = method !== 'linear';
+    const rowsH = 74;
+    const H = (showL ? rowsH : 0) + (showB ? rowsH : 0) + 8;
+    const box = svgBox(stage, W, H, T('Searching a list'), Math.min(760, W * 1.3));
+    const msgs = el('div', { class: 'cw-panel', 'aria-live': 'polite' });
+    stage.append(msgs);
+    const bar = MA.ui.bar(stage);
+    const info = MA.ui.info(stage);
+    let LF = [], BF = [];
+    const fs = cw < 34 ? (numeric ? 11 : 9) : 15;
+    function cellRow(y0, title, paint) {
+      txt(box.svg, 12, y0 + 10, title, { anchor: 'start', size: 12, color: 'var(--ink-2)', weight: 700 });
+      items.forEach((v, i) => {
+        const x = 12 + i * cw, st = paint(i);
+        add(box.svg, 'rect', { x: x + 2, y: y0 + 22, width: cw - 4, height: 34, rx: 6, style: `fill:${st.fill};stroke:${st.stroke || 'var(--rule-2)'};stroke-width:${st.stroke ? 2.5 : 1};opacity:${st.dim ? 0.35 : 1}` });
+        txt(box.svg, x + cw / 2, y0 + 39, String(v).length * fs * 0.6 > cw - 6 ? String(v).slice(0, Math.max(1, Math.floor((cw - 6) / (fs * 0.6)))) : String(v), { size: fs, color: st.ink || 'var(--ink)', weight: 600 });
+        txt(box.svg, x + cw / 2, y0 + 66, String(i + 1), { size: 10, color: 'var(--ink-3)', weight: 500 });
+        if (st.tag) txt(box.svg, x + cw / 2, y0 + 15, st.tag, { size: 10, color: 'var(--accent-ink)', weight: 700 });
+      });
+    }
+    function draw(k) {
+      box.svg.replaceChildren();
+      const parts = [];
+      let y = 4;
+      msgs.replaceChildren();
+      if (showL) {
+        const f = LF[Math.min(k, LF.length - 1)];
+        cellRow(y, T('Linear search'), (i) => {
+          if (i === f.cur) return f.found ? { fill: 'var(--good)', ink: 'var(--plot-bg)', stroke: 'var(--good)' } : { fill: 'var(--series-2)', ink: 'var(--plot-bg)', stroke: 'var(--series-2)' };
+          if (i < f.seen) return { fill: 'var(--paper)', dim: true };
+          return { fill: 'var(--paper)' };
+        });
+        y += rowsH;
+        parts.push(MA.ui.kv(T('Linear search'), T('%d checks', f.seen)));
+        msgs.append(el('div', { class: 'cw-msg' + (f.found ? ' good' : f.end ? ' bad' : '') }, (method === 'both' ? T('Linear') + P(': ') : '') + f.msg));
+      }
+      if (showB) {
+        const f = BF[Math.min(k, BF.length - 1)];
+        cellRow(y, T('Binary search'), (i) => {
+          if (i === f.mid) return f.found ? { fill: 'var(--good)', ink: 'var(--plot-bg)', stroke: 'var(--good)', tag: T('mid') } : { fill: 'var(--series-2)', ink: 'var(--plot-bg)', stroke: 'var(--series-2)', tag: T('mid') };
+          if (i < f.lo || i > f.hi) return { fill: 'var(--paper)', dim: true };
+          return { fill: 'var(--accent-wash)', tag: i === f.lo && i === f.hi ? T('low') + '=' + T('high') : i === f.lo ? T('low') : i === f.hi ? T('high') : '' };
+        });
+        parts.push(MA.ui.kv(T('Binary search'), T('%d checks', f.c)));
+        msgs.append(el('div', { class: 'cw-msg' + (f.found ? ' good' : f.end ? ' bad' : '') }, (method === 'both' ? T('Binary@@search') + P(': ') : '') + f.msg));
+      }
+      info.set(MA.ui.kv(T('Looking for'), numeric ? String(target) : target), ...parts);
+    }
+    function rebuild() { LF = showL ? linear() : []; BF = showB ? binary() : []; pl.restart(); }
+    const pl = player(bar, { count: () => Math.max(LF.length, BF.length) - 1, show: draw, delay: () => 900 });
+    const opts = Array.from(new Set(items.concat([target]))).sort((x, y) => (x < y ? -1 : x > y ? 1 : 0));
+    MA.ui.select(bar, { label: T('Target'), options: opts.map((v) => [String(v), String(v) + (items.includes(v) ? '' : ' (' + T('not in the list') + ')')]), value: String(target), onChange: (v) => { target = conv(v); rebuild(); } });
+    rebuild();
+  });
+
+  // ------------------------------------------------------------------ gates
+  const GATE_OPS = {
+    AND: (a, b) => a & b, OR: (a, b) => a | b, XOR: (a, b) => a ^ b,
+    NAND: (a, b) => 1 - (a & b), NOR: (a, b) => 1 - (a | b), XNOR: (a, b) => 1 - (a ^ b), NOT: (a) => 1 - a,
+  };
+  const GATE_PRESETS = {
+    halfadder: 'S = A XOR B; C = A AND B',
+    fulladder: 'X = A XOR B; S = X XOR Cin; Y = A AND B; Z = X AND Cin; Cout = Y OR Z',
+  };
+  /** Gate outline (left edge at x=0, centre y=0): {d, extra, bubble, out, inset}. */
+  function gateShape(op) {
+    const AND = 'M0,-20H24A20,20 0 0 1 24,20H0Z';
+    const OR = (s) => `M${s},-20Q${s + 28},-20 ${s + 48},0Q${s + 28},20 ${s},20Q${s + 10},0 ${s},-20Z`;
+    switch (op) {
+      case 'AND': return { d: AND, out: 44, inset: 0 };
+      case 'NAND': return { d: AND, bubble: 49, out: 54, inset: 0 };
+      case 'OR': return { d: OR(0), out: 48, inset: 4 };
+      case 'NOR': return { d: OR(0), bubble: 53, out: 58, inset: 4 };
+      case 'XOR': return { d: OR(8), extra: 'M0,-20Q10,0 0,20', out: 56, inset: 4 };
+      case 'XNOR': return { d: OR(8), extra: 'M0,-20Q10,0 0,20', bubble: 61, out: 66, inset: 4 };
+      default: return { d: 'M0,-17L32,0L0,17Z', bubble: 37, out: 42, inset: 0 };
+    }
+  }
+  MA.widget('gates', (stage, cfg) => {
+    setup(stage, cfg);
+    let single = C.str(cfg.gate, 'and').toUpperCase();
+    const circuitSrc = C.str(cfg.circuit, '');
+    const choose = C.bool(cfg.choose, !circuitSrc);
+    const showTable = C.bool(cfg.table, true);
+    const labels = {};
+    C.list(cfg.labels).forEach((q) => { const m = /^([A-Za-z_]\w*)\s*=\s*(.+)$/.exec(q); if (!m) throw new Error('labels must look like A=Switch 1; S=Sum'); labels[m[1]] = m[2].trim(); });
+    const on0 = new Set(C.list(cfg.on));
+    const nameOf = (x) => labels[x] || x;
+    let net, inputs, outputs, vals;
+    function parse(src) {
+      const gates = [], defined = new Map(), used = [];
+      String(src).split(/[;\n]/).map((q) => q.trim()).filter(Boolean).forEach((line) => {
+        let m = /^([A-Za-z_]\w*)\s*=\s*(.+)$/.exec(line);
+        if (!m) throw new Error('a gate must look like S = A XOR B or N = NOT A: ' + line);
+        const out = m[1], rhs = m[2].trim();
+        let g;
+        if ((m = /^NOT\s+([A-Za-z_]\w*)$/i.exec(rhs))) g = { out, op: 'NOT', args: [m[1]] };
+        else if ((m = /^([A-Za-z_]\w*)\s+(AND|OR|XOR|NAND|NOR|XNOR)\s+([A-Za-z_]\w*)$/i.exec(rhs))) g = { out, op: m[2].toUpperCase(), args: [m[1], m[3]] };
+        else throw new Error('use one gate per line: X = A AND B (AND, OR, XOR, NAND, NOR, XNOR) or X = NOT A — got ' + line);
+        if (defined.has(out)) throw new Error(out + ' is defined twice');
+        defined.set(out, g);
+        gates.push(g);
+        g.args.forEach((a) => used.push(a));
+      });
+      if (!gates.length) throw new Error('the circuit has no gates');
+      const ins = C.list(cfg.inputs).length ? C.list(cfg.inputs) : Array.from(new Set(used.filter((a) => !defined.has(a))));
+      if (ins.length > 6) throw new Error('at most 6 inputs');
+      used.forEach((a) => { if (!defined.has(a) && !ins.includes(a)) throw new Error('unknown input ' + a); });
+      // depth (with cycle check)
+      const depth = new Map(ins.map((x) => [x, 0]));
+      const visiting = new Set();
+      const dep = (x) => {
+        if (depth.has(x)) return depth.get(x);
+        if (visiting.has(x)) throw new Error('the circuit has a loop at ' + x);
+        visiting.add(x);
+        const g = defined.get(x);
+        const d = 1 + Math.max(...g.args.map(dep));
+        depth.set(x, d);
+        return d;
+      };
+      gates.forEach((g) => dep(g.out));
+      const outs = C.list(cfg.outputs).length ? C.list(cfg.outputs) : gates.map((g) => g.out).filter((x) => !used.includes(x));
+      outs.forEach((o) => { if (!defined.has(o)) throw new Error('output ' + o + ' is not a gate'); });
+      const order = gates.slice().sort((p, q) => depth.get(p.out) - depth.get(q.out));
+      return { gates: order, defined, ins, outs, depth };
+    }
+    function evaluate(inv) {
+      const v = Object.assign({}, inv);
+      net.gates.forEach((g) => { v[g.out] = GATE_OPS[g.op](...g.args.map((a) => v[a])); });
+      return v;
+    }
+    const box = svgBox(stage, 400, 200, T('Logic circuit'), 720);
+    const eqs = el('div', { class: 'cw-panel cw-mono', 'aria-live': 'polite', style: 'display:flex;flex-wrap:wrap;gap:4px 24px' });
+    stage.append(eqs);
+    let tbox = null;
+    if (showTable) tbox = panel(stage, T('Truth table'));
+    const bar = choose ? MA.ui.bar(stage) : null;
+    if (choose) MA.ui.seg(bar, { label: T('Gate'), options: ['AND', 'OR', 'NOT', 'XOR', 'NAND', 'NOR'].map((g) => [g, g]), value: single, onChange: (g) => { single = g; build(); } });
+    let pos = {};
+    function build() {
+      const src = circuitSrc ? (GATE_PRESETS[circuitSrc.toLowerCase()] || circuitSrc) : (single === 'NOT' ? 'Q = NOT A' : 'Q = A ' + single + ' B');
+      if (!circuitSrc && !GATE_OPS[single]) throw new Error('gate must be and, or, not, xor, nand, nor or xnor');
+      net = parse(src);
+      inputs = net.ins;
+      outputs = net.outs;
+      const keep = vals || {};
+      vals = {};
+      inputs.forEach((x) => { vals[x] = x in keep ? keep[x] : on0.has(x) ? 1 : 0; });
+      // layout
+      const maxD = Math.max(...net.gates.map((g) => net.depth.get(g.out)));
+      const colW = 130, x0 = 24 + Math.max(...inputs.map((x) => nameOf(x).length)) * 7;
+      pos = {};
+      const rowH = 78;
+      const cols = [];
+      for (let d = 1; d <= maxD; d++) cols.push(net.gates.filter((g) => net.depth.get(g.out) === d));
+      const tallest = Math.max(inputs.length, ...cols.map((c) => c.length));
+      const H = Math.max(150, tallest * rowH + 30);
+      inputs.forEach((x, i) => { pos[x] = { x: x0, y: H / 2 + (i - (inputs.length - 1) / 2) * Math.min(rowH, (H - 40) / Math.max(1, inputs.length - 1 || 1)) }; });
+      cols.forEach((c, di) => {
+        c.forEach((g) => { g._y = g.args.reduce((s, a) => s + pos[a].y, 0) / g.args.length; });
+        c.sort((p, q) => p._y - q._y);
+        c.forEach((g, i) => { pos[g.out] = { x: x0 + 70 + di * colW, y: c.length === 1 ? g._y : H / 2 + (i - (c.length - 1) / 2) * rowH, g }; });
+        // keep gates apart
+        for (let i = 1; i < c.length; i++) { const a = pos[c[i - 1].out], b = pos[c[i].out]; if (b.y - a.y < 60) b.y = a.y + 60; }
+      });
+      const lampX = x0 + 70 + maxD * colW - 20;
+      const W = lampX + 40 + Math.max(...outputs.map((o) => nameOf(o).length)) * 8 + 20;
+      box.size(W, H);
+      box.svg.style.maxWidth = Math.min(760, W * 1.5) + 'px';
+      box.lampX = lampX;
+      draw();
+    }
+    function draw() {
+      const act = document.activeElement;
+      const fk = act && stage.contains(act) ? act.getAttribute('data-fk') : null;
+      const v = evaluate(vals);
+      const svg = box.svg;
+      svg.replaceChildren();
+      const gW = add(svg, 'g', {}), gG = add(svg, 'g', {});
+      const wire = (x1, y1, x2, y2, on) => {
+        const mx = (x1 + x2) / 2;
+        add(gW, 'path', { d: `M${r2(x1)},${r2(y1)}C${r2(mx)},${r2(y1)} ${r2(mx)},${r2(y2)} ${r2(x2)},${r2(y2)}`, style: `fill:none;stroke:${on ? 'var(--series-2)' : 'var(--ink-3)'};stroke-width:${on ? 3.5 : 2}` });
+      };
+      const outPt = (x) => { const p = pos[x]; return p.g ? [p.x + gateShape(p.g.op).out, p.y] : [p.x + 46, p.y]; };
+      net.gates.forEach((g) => {
+        const p = pos[g.out], sh = gateShape(g.op);
+        const args = g.args.slice().sort((a, b) => pos[a].y - pos[b].y);
+        args.forEach((a, i) => {
+          const py = p.y + (args.length === 1 ? 0 : i ? 11 : -11);
+          const [sx, sy] = outPt(a);
+          wire(sx, sy, p.x + sh.inset, py, v[a]);
+        });
+        const gg = add(gG, 'g', { transform: `translate(${r2(p.x)},${r2(p.y)})` });
+        add(gg, 'path', { d: sh.d, style: 'fill:var(--paper);stroke:var(--ink);stroke-width:2' });
+        if (sh.extra) add(gg, 'path', { d: sh.extra, style: 'fill:none;stroke:var(--ink);stroke-width:2' });
+        if (sh.bubble) add(gg, 'circle', { cx: sh.bubble, cy: 0, r: 5, style: 'fill:var(--paper);stroke:var(--ink);stroke-width:2' });
+        txt(gg, g.op === 'NOT' ? 12 : (g.op.includes('OR') && g.op !== 'NOR' && g.op !== 'OR') || g.op === 'XNOR' ? 30 : 22, 0, g.op, { size: g.op.length > 3 ? 8.5 : 10, color: 'var(--ink-2)', weight: 700 });
+        txt(gg, sh.out + 8, -11, g.out, { size: 11, color: 'var(--ink-3)', anchor: 'start', weight: 600 });
+      });
+      outputs.forEach((o) => {
+        const [sx, sy] = outPt(o);
+        const lx = box.lampX + 14;
+        add(gW, 'path', { d: `M${r2(sx)},${r2(sy)}H${r2(lx)}`, style: `fill:none;stroke:${v[o] ? 'var(--series-2)' : 'var(--ink-3)'};stroke-width:${v[o] ? 3.5 : 2}` });
+        if (v[o]) add(gG, 'circle', { cx: lx, cy: sy, r: 22, style: 'fill:#f5b820;opacity:.25' });
+        add(gG, 'circle', { cx: lx, cy: sy, r: 14, style: `fill:${v[o] ? '#f5b820' : 'var(--paper)'};stroke:${v[o] ? '#b07800' : 'var(--ink-3)'};stroke-width:2` });
+        txt(gG, lx, sy, String(v[o]), { size: 12, color: v[o] ? '#3a2800' : 'var(--ink-3)', weight: 800 });
+        txt(gG, lx + 22, sy, nameOf(o), { size: 14, anchor: 'start', weight: 700 });
+      });
+      inputs.forEach((x) => {
+        const p = pos[x], on = vals[x];
+        const g = add(gG, 'g', { transform: `translate(${r2(p.x)},${r2(p.y)})` });
+        add(g, 'rect', { class: 'ring', x: 0, y: -14, width: 46, height: 28, rx: 14, style: `fill:${on ? 'var(--series-2)' : 'var(--paper)'};stroke:${on ? 'var(--series-2)' : 'var(--ink-3)'};stroke-width:2` });
+        add(g, 'circle', { cx: on ? 32 : 14, cy: 0, r: 10, style: 'fill:' + (on ? 'var(--plot-bg)' : 'var(--ink-3)') });
+        txt(g, on ? 13 : 33, 0, String(on), { size: 11, color: on ? 'var(--plot-bg)' : 'var(--ink-3)', weight: 800 });
+        txt(g, -8, 0, nameOf(x), { size: 14, anchor: 'end', weight: 700 });
+        tappable(g, T('Switch %s', nameOf(x)), () => { vals[x] = 1 - vals[x]; draw(); }, { role: 'switch' });
+        g.setAttribute('aria-checked', String(!!on));
+        g.setAttribute('data-fk', 'in-' + x);
+      });
+      // equations
+      eqs.replaceChildren(...net.gates.map((g) => el('span', { text: g.out + ' = ' + (g.op === 'NOT' ? 'NOT ' + g.args[0] : g.args[0] + ' ' + g.op + ' ' + g.args[1]) + ' = ' + v[g.out] })));
+      if (tbox) {
+        const tbl = el('table', { class: 'cw-tbl', style: 'width:auto' });
+        tbl.append(el('tr', {}, ...inputs.map((x) => el('th', { text: nameOf(x) })), ...outputs.map((o) => el('th', { text: nameOf(o), style: 'padding-left:14px' }))));
+        const n = inputs.length;
+        for (let r = 0; r < 2 ** n; r++) {
+          const iv = {};
+          inputs.forEach((x, i) => { iv[x] = (r >> (n - 1 - i)) & 1; });
+          const ov = evaluate(iv);
+          const cur = inputs.every((x) => iv[x] === vals[x]);
+          const tr = el('tr', { class: cur ? 'on' : null, tabindex: '0', 'data-fk': 'row-' + r, 'aria-label': T('Set the switches to this row') },
+            ...inputs.map((x) => el('td', { text: String(iv[x]) })), ...outputs.map((o) => el('td', { text: String(ov[o]), style: 'padding-left:14px;font-weight:700' })));
+          const pick = () => { Object.assign(vals, iv); draw(); };
+          tr.addEventListener('click', pick);
+          tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+          tbl.append(tr);
+        }
+        const sc = el('div', { class: 'cw-scroll' }, tbl);
+        tbox.replaceChildren(el('div', { class: 'cw-h', text: T('Truth table') }), sc);
+      }
+      if (fk) { const back = stage.querySelector('[data-fk="' + fk + '"]'); if (back) back.focus(); }
+    }
+    build();
+  });
 })();
