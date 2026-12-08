@@ -5,59 +5,169 @@
   "area": "olympiad",
   "level": 3,
   "order": 282,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Angle chasing, triangle facts, area tricks, congruence and rotation, Pythagoras, similar triangles and circles: the first tools of competition geometry.",
+  "summary": "Find angles with a reason for every step, use the triangle inequality and isosceles triangles, compare areas instead of lengths, prove things with congruent triangles and rotations, solve problems with Pythagoras and similar triangles, and use the angle and tangent facts of circles.",
+  "overview": [
+    "Competition geometry is not about measuring. A problem gives a figure and a few facts, and asks for an angle, a length or a proof; the answer comes from seeing which facts connect — two parallel lines, an isosceles triangle hidden in the picture, two triangles of equal area, a triangle that turns into another one when you rotate it. This course takes the geometry you know from school (angles on lines and in triangles, congruence, Pythagoras' theorem, areas of triangles) and shows how to use it with that kind of insight, and how to write down a solution in which every step has a reason.",
+    "The seven chapters build one toolkit. We start with angle chasing: finding angles one at a time, each with a reason. Then come the basic facts about triangles — isosceles triangles, the exterior angle and the triangle inequality; area methods, where triangles with the same height or the same base give ratios for free; congruence, with the two great tricks of competition geometry, the auxiliary line and the rotated triangle; Pythagoras' theorem with integer triples, distances on boxes and paper folding; similar triangles, parallel lines and the angle bisector theorem; and finally circles: angles in circles, tangents, and the inscribed and circumscribed circles of a triangle.",
+    "Each chapter teaches one method at a time and shows it on problems that go from a warm-up to a real competition-style question. Geometry needs a pencil: draw a large, accurate figure for every problem before reading the solution, mark the equal sides and angles you know, and try the problem yourself first. When you read a solution, ask what the key idea was — which line was added, which triangle was rotated. The exercises at the end of each chapter are harder than in an ordinary course, and several of them ask for a proof. Getting stuck is normal; a hint and a full solution are always there."
+  ],
   "prerequisites": [
     "geometric-reasoning"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Find unknown angles in figures with parallel lines, triangles and polygons, giving a reason for every step.",
+    "Use the properties of isosceles triangles, the exterior angle theorem and the triangle inequality, including for shortest-path problems.",
+    "Compare and calculate areas using equal bases and equal heights, and use areas to find lengths and ratios.",
+    "Prove facts with congruent triangles, by drawing auxiliary lines and by rotating part of a figure.",
+    "Solve problems with Pythagoras' theorem: integer triples, distances in the plane and on boxes, and folded paper.",
+    "Use similar triangles, the intercept theorem and the angle bisector theorem to find lengths and ratios.",
+    "Use angles in circles, tangents, cyclic quadrilaterals and the inscribed and circumscribed circles of a triangle.",
+    "Write a clear, complete solution to a geometry problem, with a figure and a reason for each step."
+  ],
   "chapters": [
     {
       "slug": "angle-chasing",
       "title": "Angle chasing",
-      "summary": "Finding angles step by step, with a reason for each.",
-      "requires": []
+      "summary": "Finding angles step by step, with a reason for each: parallel lines, triangles and polygons, bent lines between parallels, and naming an unknown angle.",
+      "requires": [
+        "geometric-reasoning/parallel-lines",
+        "geometric-reasoning/angles-in-polygons"
+      ]
     },
     {
       "slug": "triangle-facts",
       "title": "Triangle facts",
-      "summary": "The triangle inequality, isosceles triangles, the exterior angle.",
-      "requires": []
+      "summary": "Isosceles triangles and their converse, the exterior angle theorem, the longer side opposite the larger angle, and the triangle inequality with shortest paths.",
+      "requires": [
+        "olympiad-geometry-1/angle-chasing",
+        "geometric-reasoning/congruence"
+      ]
     },
     {
       "slug": "area-methods",
       "title": "Area methods",
-      "summary": "Equal bases and heights, ratios of areas.",
-      "requires": []
+      "summary": "Triangles with equal bases and heights, ratios of areas from ratios of lengths, and areas used to find lengths and prove facts.",
+      "requires": [
+        "olympiad-geometry-1/triangle-facts",
+        "area-and-volume/area-of-polygons"
+      ]
     },
     {
       "slug": "congruence-tricks",
       "title": "Congruence in competitions",
-      "summary": "Auxiliary lines, rotating a triangle.",
-      "requires": []
+      "summary": "The congruence tests used in proofs, auxiliary lines such as doubling a median, and rotating a triangle to bring distant pieces together.",
+      "requires": [
+        "olympiad-geometry-1/triangle-facts",
+        "geometric-reasoning/congruence",
+        "geometric-reasoning/transformations"
+      ]
     },
     {
       "slug": "pythagoras-problems",
       "title": "Pythagoras problems",
-      "summary": "Integer triples, distances, folding.",
-      "requires": []
+      "summary": "The theorem and its converse, integer triples and how to make them, distances in the plane and on the surface of a box, and folding paper.",
+      "requires": [
+        "geometric-reasoning/pythagoras",
+        "olympiad-geometry-1/congruence-tricks"
+      ]
     },
     {
       "slug": "similar-triangles",
       "title": "Similar triangles",
-      "summary": "Ratios, parallel lines, the angle bisector theorem.",
-      "requires": []
+      "summary": "Similarity tests, ratios cut off by parallel lines, the midpoint theorem, the angle bisector theorem and areas of similar triangles.",
+      "requires": [
+        "olympiad-geometry-1/area-methods",
+        "similarity-circles-vectors/similarity"
+      ]
     },
     {
       "slug": "circle-problems",
       "title": "Circles in competitions",
-      "summary": "Angles in circles, tangents, inscribed and circumscribed circles.",
-      "requires": []
+      "summary": "Inscribed and central angles, cyclic quadrilaterals, tangents and equal tangent lengths, and the inscribed and circumscribed circles of a triangle.",
+      "requires": [
+        "olympiad-geometry-1/triangle-facts",
+        "olympiad-geometry-1/pythagoras-problems",
+        "similarity-circles-vectors/circle-theorems"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian triples",
+      "detail": "The Babylonian clay tablet known as Plimpton 322, written around 1800 BC, lists pairs of numbers that belong to right-angled triangles with whole-number sides, such as 119 and 169 (with 120 as the third side).",
+      "people": []
+    },
+    {
+      "year": -600,
+      "title": "Thales and the first proofs",
+      "detail": "Greek tradition credits Thales of Miletus with the first geometric proofs, including the fact that the angle in a semicircle is a right angle and that the base angles of an isosceles triangle are equal.",
+      "people": ["Thales of Miletus"]
+    },
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid collected the geometry of his time into the thirteen books of the Elements, proving every result from a few axioms. Book I contains the congruence tests, the triangle inequality, the angle sum of a triangle and Pythagoras' theorem.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": 60,
+      "title": "Heron and the shortest path",
+      "detail": "Heron of Alexandria, who worked in the first century AD, explained the law of reflection of light by showing that the reflected path between two points is the shortest one that touches the mirror, and gave a formula for the area of a triangle from its three sides.",
+      "people": ["Heron of Alexandria"]
+    },
+    {
+      "year": 263,
+      "title": "Liu Hui's commentary",
+      "detail": "Liu Hui wrote his commentary on The Nine Chapters on the Mathematical Art, explaining and proving its methods; its chapter on right-angled triangles (gougu) contains many problems solved with what we call Pythagoras' theorem.",
+      "people": ["Liu Hui"]
+    },
+    {
+      "year": 1899,
+      "title": "Morley's theorem",
+      "detail": "Frank Morley discovered that the angle trisectors of any triangle meet in pairs at the corners of an equilateral triangle — a surprise showing that new facts about triangles could still be found.",
+      "people": ["Frank Morley"]
+    },
+    {
+      "year": 1959,
+      "title": "The first International Mathematical Olympiad",
+      "detail": "The first International Mathematical Olympiad was held in Romania with seven countries taking part; geometry problems have been part of every olympiad since.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin, Ilia Itenberg",
+      "year": 1996,
+      "note": "Problems and short lessons from Russian mathematics circles for ages 11–14, including geometry problems and the triangle inequality."
+    },
+    {
+      "title": "Introduction to Geometry",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "A problem-based textbook from Art of Problem Solving covering everything in this course, with many competition-style exercises."
+    },
+    {
+      "title": "Kiselev's Geometry. Book I: Planimetry",
+      "authors": "A. P. Kiselev, adapted by Alexander Givental",
+      "year": 2006,
+      "note": "An English adaptation of the classic Russian school geometry textbook: careful proofs of all the basic facts about triangles, parallel lines, similarity and circles."
+    },
+    {
+      "title": "Geometry Revisited",
+      "authors": "H. S. M. Coxeter, S. L. Greitzer",
+      "year": 1967,
+      "note": "A classic tour of triangle and circle geometry beyond school; the natural next book after this course."
+    },
+    {
+      "title": "Euclidean Geometry in Mathematical Olympiads",
+      "authors": "Evan Chen",
+      "year": 2016,
+      "note": "A modern olympiad geometry textbook, starting with angle chasing and circles; for students who want to go on to national and international olympiads."
+    }
+  ],
   "next": [
     "olympiad-geometry-2"
   ]
