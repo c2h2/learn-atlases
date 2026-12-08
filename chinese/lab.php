@@ -17,7 +17,7 @@ $GROUPS = [
 function lab_cfg(string $text): array
 {
     $cfg = [];
-    foreach (preg_split('/\R/', $text) as $l) {
+    foreach (preg_split('/\R/u', $text) as $l) {
         if (preg_match('/^\s*([A-Za-z_][\w-]*)\s*:\s?(.*)$/', $l, $m)) {
             $cfg[$m[1]] = trim($m[2]);
         }
