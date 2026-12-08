@@ -253,10 +253,10 @@ Step by step: $78 \cdot 58 = 4524 = 44 \cdot 101 + 80$, so $\equiv 80$; $80 \cdo
 :::
 
 ::: widget modular
-n: 101
+n: 41
 mode: powers
 a: 5
-caption: Powers of $5$ modulo $101$. The sequence $5, 25, 24, \dots$ eventually returns to $1$ and then repeats. Change $a$ and $n$ and look for the length of the cycle: in [[olympiad-number-theory-2/fermat-and-euler]] we prove that, for a prime $n$, the cycle length always divides $n - 1$.
+caption: Powers of $5$ modulo $41$. The sequence $5, 25, 2, 10, \dots$ returns to $1$ after $20$ steps and then repeats, and $20$ divides $41 - 1 = 40$. Change $a$ and $n$ and look for the length of the cycle: in [[olympiad-number-theory-2/fermat-and-euler]] we prove that, for a prime $n$, the cycle length always divides $n - 1$.
 :::
 
 ::: application Check digits
