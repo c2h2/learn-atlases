@@ -5,54 +5,163 @@
   "area": "geometry",
   "level": 4,
   "order": 360,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Geometry with reasons: similar shapes, the circle theorems, written proofs, and vectors in two and three dimensions.",
+  "summary": "Similar shapes and their length, area and volume scale factors, the circle theorems with their proofs, how to write a geometric proof, and vectors: column vectors, magnitude and direction, vector proofs of parallel lines and collinear points, and vectors in three dimensions.",
+  "overview": [
+    "This course is about the geometry that you can prove. Similar shapes are enlargements of one another: their angles are equal and their lengths are in one fixed ratio, and once you know the scale factor for lengths you know it for areas and volumes too. The circle theorems describe the surprising regularity of angles drawn in a circle — the angle in a semicircle is always a right angle, opposite angles of a cyclic quadrilateral always add up to 180° — and every one of them can be proved from facts about triangles you already know.",
+    "The first three lessons build the tools of classical geometry: similarity, the circle theorems, and the craft of writing a proof in which every statement has a reason, using congruent and similar triangles. The second half introduces vectors, quantities with both size and direction. Column vectors can be added, scaled and measured; written in terms of two base vectors they turn geometric questions — are these lines parallel? do these three points lie on a line? — into short calculations. The last lesson takes vectors into three dimensions with the unit vectors i, j and k, the step that leads to mechanics and to the vectors of university mathematics.",
+    "Every rule comes with a reason, and every lesson has fully worked exam-style examples. Draw a large, clear diagram for every problem, mark what you know on it, and write a reason beside each step. Use the interactive figures to test a theorem on many shapes before you read its proof: seeing that a fact always holds makes the proof much easier to follow."
+  ],
   "prerequisites": [
     "geometric-reasoning",
     "ratio-and-proportion"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Decide whether two shapes are similar, find the scale factor, and use it to calculate missing lengths and angles.",
+    "Use the conditions for similar triangles, and the facts that areas scale by k² and volumes by k³ when lengths scale by k.",
+    "State, prove and apply the circle theorems about angles, chords and tangents, giving a reason for every step.",
+    "Write a clear geometric proof using angle facts, congruent triangles and similar triangles, and recognise the converse of a theorem.",
+    "Add, subtract and scale column vectors, and find the magnitude and direction of a vector.",
+    "Use vectors to prove that lines are parallel, that points are collinear, and to find the ratio in which lines divide each other.",
+    "Work with vectors in three dimensions in column form and with i, j and k, and find distances between points and angles between a vector and the axes."
+  ],
   "chapters": [
     {
       "slug": "similarity",
       "title": "Similar shapes",
-      "summary": "Scale factor, enlargement, area and volume scale factors.",
-      "requires": []
+      "summary": "Similar shapes and the scale factor, the conditions for similar triangles, and the rule that areas scale by k² and volumes by k³.",
+      "requires": [
+        "geometric-reasoning/transformations",
+        "geometric-reasoning/congruence",
+        "ratio-and-proportion/ratio"
+      ]
     },
     {
       "slug": "circle-theorems",
       "title": "Circle theorems",
-      "summary": "Angles in circles, tangents and chords, with proofs.",
-      "requires": []
+      "summary": "The angle at the centre, the angle in a semicircle, angles in the same segment, cyclic quadrilaterals, chords, tangents and the alternate segment theorem, each with a proof.",
+      "requires": [
+        "geometric-reasoning/parallel-lines",
+        "geometric-reasoning/congruence",
+        "angles-and-shapes/circles"
+      ]
     },
     {
       "slug": "geometric-proof",
       "title": "Geometric proof",
-      "summary": "Writing a proof with reasons, using congruence and similarity.",
-      "requires": []
+      "summary": "How to write a geometric proof with a reason for every step, proofs with congruent and similar triangles, the midpoint theorem, intersecting chords and converses.",
+      "requires": [
+        "similarity-circles-vectors/similarity",
+        "similarity-circles-vectors/circle-theorems",
+        "geometric-reasoning/congruence"
+      ]
     },
     {
       "slug": "vectors",
       "title": "Vectors",
-      "summary": "Column vectors, adding and scaling, magnitude and direction.",
-      "requires": []
+      "summary": "Column vectors, adding, subtracting and scaling them, parallel vectors, magnitude and direction, unit vectors and position vectors.",
+      "requires": [
+        "geometric-reasoning/pythagoras",
+        "geometric-reasoning/transformations",
+        "trigonometry/right-angled-triangles"
+      ]
     },
     {
       "slug": "vector-geometry",
       "title": "Vector geometry",
-      "summary": "Proving lines are parallel or points collinear.",
-      "requires": []
+      "summary": "Writing vectors along paths in a diagram, points that divide a line in a ratio, and proofs that lines are parallel, points are collinear or lines cut each other in a given ratio.",
+      "requires": [
+        "similarity-circles-vectors/vectors",
+        "ratio-and-proportion/ratio"
+      ]
     },
     {
       "slug": "vectors-in-3d",
       "title": "Vectors in three dimensions",
-      "summary": "I, j, k, distance, position vectors.",
-      "requires": []
+      "summary": "Coordinates and vectors in three dimensions, the unit vectors i, j and k, magnitude and distance, position vectors, and the angles a vector makes with the axes.",
+      "requires": [
+        "similarity-circles-vectors/vectors",
+        "similarity-circles-vectors/vector-geometry",
+        "trigonometry/exact-values"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -600,
+      "title": "Thales and the first geometric proofs",
+      "detail": "Later Greek writers credit Thales of Miletus with the first proofs in geometry, among them the fact that the angle in a semicircle is a right angle, and with measuring the height of a pyramid by comparing shadows.",
+      "people": ["Thales of Miletus"]
+    },
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "Euclid collected the geometry of his time into the Elements, building every result from a few axioms. Book III contains the circle theorems, including the angle at the centre and the angle in a semicircle, and Book VI the theory of similar figures.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": 1638,
+      "title": "The square–cube law",
+      "detail": "In his Two New Sciences Galileo Galilei explained that when a body is scaled up, its volume and weight grow faster than the cross-section of its bones, so animals and structures cannot simply be enlarged without limit.",
+      "people": ["Galileo Galilei"]
+    },
+    {
+      "year": 1843,
+      "title": "Hamilton's i, j and k",
+      "detail": "William Rowan Hamilton discovered the quaternions, numbers built from 1 and three units i, j, k, and carved their rule into a bridge in Dublin. The letters i, j and k for the unit vectors of space come from his work.",
+      "people": ["William Rowan Hamilton"]
+    },
+    {
+      "year": 1844,
+      "title": "Grassmann's calculus of extension",
+      "detail": "Hermann Grassmann published his Ausdehnungslehre, a general theory of adding and scaling directed quantities in any number of dimensions; it was little read at the time but is now seen as a foundation of linear algebra.",
+      "people": ["Hermann Grassmann"]
+    },
+    {
+      "year": 1899,
+      "title": "Hilbert's axioms of geometry",
+      "detail": "David Hilbert's Foundations of Geometry gave a complete list of axioms for Euclidean geometry, filling gaps in Euclid's reasoning so that every proof could be checked step by step.",
+      "people": ["David Hilbert"]
+    },
+    {
+      "year": 1901,
+      "title": "Vector analysis as we write it",
+      "detail": "Vector Analysis, written by Edwin Bidwell Wilson from the lectures of Josiah Willard Gibbs, set out the vector notation used in physics and engineering today; Oliver Heaviside developed similar methods independently for electromagnetism.",
+      "people": ["Josiah Willard Gibbs", "Edwin Bidwell Wilson", "Oliver Heaviside"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Kiselev's Geometry, Book I: Planimetry",
+      "authors": "A. P. Kiselev, adapted by Alexander Givental",
+      "year": 2006,
+      "note": "The classic Russian school geometry text in English: similarity, circles and proofs set out with great clarity."
+    },
+    {
+      "title": "Introduction to Geometry",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "A problem-based book for strong students, with long chapters on similar triangles, circles and writing proofs."
+    },
+    {
+      "title": "Geometry Revisited",
+      "authors": "H. S. M. Coxeter, S. L. Greitzer",
+      "year": 1967,
+      "note": "A beautiful next step after the circle theorems, from cyclic quadrilaterals to transformations."
+    },
+    {
+      "title": "The Thirteen Books of Euclid's Elements",
+      "authors": "Thomas L. Heath (translator)",
+      "year": 1908,
+      "note": "The standard English translation with commentary; Books III and VI contain the circle theorems and similar figures."
+    },
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "A-level textbook with chapters on vectors in two dimensions and their use in geometric problems."
+    }
+  ],
   "next": [
     "mechanics"
   ]
