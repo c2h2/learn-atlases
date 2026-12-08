@@ -5,59 +5,182 @@
   "area": "olympiad",
   "level": 4,
   "order": 411,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Polynomials and their roots, the classical inequalities, functional equations, recurrences and roots of unity: the algebra of national olympiads and a first step towards the IMO.",
+  "summary": "Use Vieta's formulas and the rational root theorem, prove inequalities with AM–GM, Cauchy–Schwarz, rearrangement and Jensen, solve functional equations and linear recurrences, and use complex numbers and roots of unity — then put the tools together on full olympiad problems.",
+  "overview": [
+    "This course is about the algebra that appears in national olympiads and in the first rounds of international ones. Its topics are few — polynomials, inequalities, functional equations, sequences, complex numbers — but each comes with a small set of powerful ideas: the relations between the roots and the coefficients of a polynomial, the famous inequalities between means, the trick of substituting clever values into an equation that holds for every number, the characteristic equation of a recurrence, and the roots of unity, which turn questions about counting and trigonometry into questions about polynomials.",
+    "The seven chapters follow one another. We start with polynomials and their roots, because almost everything else leans on them. Two chapters on inequalities follow: first the classical inequalities (AM–GM for any number of terms, Cauchy–Schwarz, rearrangement), then the techniques for using them (sums of squares, substitution, homogenising, Jensen's inequality). Then come functional equations, sequences defined by recurrences, and complex numbers with the roots of unity. The last chapter puts everything together: how to attack an unfamiliar problem, which tool to reach for, and how to write a complete solution.",
+    "Each chapter teaches one method at a time and shows it on problems that run from a warm-up to a real olympiad-style question. The course follows Olympiad Algebra I and assumes A-level (高中) algebra: quadratics, polynomials, sequences and proof by induction. Work through the problems with a pencil before reading the solutions, and read each solution for its idea, not just its steps. The exercises are hard on purpose; most of the last ones are proofs, and a good written proof is as much the goal as the answer."
+  ],
   "prerequisites": [
     "olympiad-algebra-1",
     "functions-and-graphs"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use the remainder and factor theorems, Vieta's formulas and the rational root theorem to find and study the roots of polynomials without solving them.",
+    "Prove inequalities with AM–GM for any number of terms, the Cauchy–Schwarz inequality and the rearrangement inequality, and find when equality holds.",
+    "Choose a technique for a harder inequality: a sum of squares, a substitution, homogenising, or Jensen's inequality for convex functions.",
+    "Solve functional equations by substituting well-chosen values, by using injectivity and surjectivity, and by reducing them to Cauchy's equation.",
+    "Solve linear recurrences with the characteristic equation, and set up recurrences to count arrangements.",
+    "Calculate with complex numbers in Cartesian and polar form, use De Moivre's theorem, and use roots of unity to evaluate sums, products and remainders.",
+    "Attack an unfamiliar algebra problem by experimenting, spotting symmetry and choosing a tool, and write a complete solution that checks every case and the equality case."
+  ],
   "chapters": [
     {
       "slug": "polynomials-and-roots",
       "title": "Polynomials and roots",
-      "summary": "Vieta's formulas, integer and rational roots.",
-      "requires": []
+      "summary": "The remainder and factor theorems, Vieta's formulas linking roots and coefficients, power sums of roots, and integer and rational roots of polynomials with integer coefficients.",
+      "requires": [
+        "functions-and-graphs/polynomials",
+        "quadratics/the-discriminant",
+        "olympiad-algebra-1/algebraic-identities"
+      ]
     },
     {
       "slug": "classical-inequalities",
       "title": "Classical inequalities",
-      "summary": "AM–GM, Cauchy–Schwarz, rearrangement.",
-      "requires": []
+      "summary": "AM–GM for any number of terms, the Cauchy–Schwarz inequality and its Engel form, and the rearrangement inequality, with the equality cases.",
+      "requires": [
+        "olympiad-algebra-1/first-inequalities",
+        "sequences-and-proof/proof-by-induction"
+      ]
     },
     {
       "slug": "inequality-techniques",
       "title": "Inequality techniques",
-      "summary": "Sums of squares, substitution, homogenising, Jensen.",
-      "requires": []
+      "summary": "Proving inequalities by writing them as sums of squares, by substitution (including the Ravi substitution for triangles), by homogenising, and with Jensen's inequality for convex functions.",
+      "requires": [
+        "olympiad-algebra-2/classical-inequalities",
+        "differentiation/stationary-points"
+      ]
     },
     {
       "slug": "functional-equations",
       "title": "Functional equations",
-      "summary": "Substitution, injectivity, Cauchy's equation.",
-      "requires": []
+      "summary": "Finding all functions that satisfy an equation by substituting special values, by using injectivity and surjectivity, and by reducing to Cauchy's equation f(x + y) = f(x) + f(y).",
+      "requires": [
+        "functions-and-graphs/functions",
+        "sequences-and-proof/proof-by-induction"
+      ]
     },
     {
       "slug": "recurrences",
       "title": "Sequences and recurrences",
-      "summary": "Linear recurrences, the characteristic equation.",
-      "requires": []
+      "summary": "First-order and second-order linear recurrences, the characteristic equation, Fibonacci numbers, and recurrences for counting and for sequences that repeat.",
+      "requires": [
+        "sequences-and-proof/geometric-sequences",
+        "sequences-and-proof/proof-by-induction",
+        "olympiad-algebra-2/polynomials-and-roots"
+      ]
     },
     {
       "slug": "complex-numbers-and-roots-of-unity",
       "title": "Complex numbers and roots of unity",
-      "summary": "And their uses in problems.",
-      "requires": []
+      "summary": "Complex numbers in Cartesian and polar form, De Moivre's theorem, the n-th roots of unity, and their uses for sums of binomial coefficients, products, remainders and trigonometry.",
+      "requires": [
+        "olympiad-algebra-2/polynomials-and-roots",
+        "trigonometry/addition-formulae"
+      ]
     },
     {
       "slug": "algebra-problem-solving",
       "title": "Solving olympiad algebra problems",
-      "summary": "Strategies and worked problems.",
-      "requires": []
+      "summary": "Strategies for unfamiliar problems — experimenting with small cases, using symmetry and symmetric functions, comparing with a tangent line, comparing coefficients — and writing a complete solution.",
+      "requires": [
+        "olympiad-algebra-2/polynomials-and-roots",
+        "olympiad-algebra-2/inequality-techniques",
+        "olympiad-algebra-2/functional-equations",
+        "olympiad-algebra-2/recurrences"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1202,
+      "title": "Fibonacci's rabbits",
+      "detail": "Leonardo of Pisa's Liber Abaci included a problem about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, …, now named after him — the most famous recurrence of all.",
+      "people": ["Leonardo of Pisa (Fibonacci)"]
+    },
+    {
+      "year": 1545,
+      "title": "Solving the cubic",
+      "detail": "Gerolamo Cardano's Ars Magna published formulas for the roots of cubic and quartic equations. The cubic formula sometimes needs square roots of negative numbers even when all three roots are real, which forced mathematicians to take complex numbers seriously.",
+      "people": ["Gerolamo Cardano"]
+    },
+    {
+      "year": 1572,
+      "title": "Calculating with complex numbers",
+      "detail": "Rafael Bombelli's Algebra gave rules for adding and multiplying square roots of negative numbers and used them to find real roots of cubics through Cardano's formula.",
+      "people": ["Rafael Bombelli"]
+    },
+    {
+      "year": 1629,
+      "title": "Roots and coefficients",
+      "detail": "Albert Girard's Invention nouvelle en l'algèbre stated the relations between the roots and the coefficients of a polynomial of any degree, extending work of François Viète, and suggested that an equation of degree n has n roots if impossible (complex) ones are counted.",
+      "people": ["Albert Girard", "François Viète"]
+    },
+    {
+      "year": 1748,
+      "title": "Euler's formula",
+      "detail": "In his Introductio in analysin infinitorum Leonhard Euler connected the exponential function with sine and cosine, giving the polar form of complex numbers that makes roots of unity easy to handle.",
+      "people": ["Leonhard Euler"]
+    },
+    {
+      "year": 1799,
+      "title": "The fundamental theorem of algebra",
+      "detail": "Carl Friedrich Gauss's doctoral thesis gave a proof that every polynomial with real coefficients factorises into linear and quadratic factors, so every polynomial equation has a complex root.",
+      "people": ["Carl Friedrich Gauss"]
+    },
+    {
+      "year": 1821,
+      "title": "Cauchy's Cours d'analyse",
+      "detail": "Augustin-Louis Cauchy's textbook proved the AM–GM inequality for any number of terms and the inequality now named after Cauchy and Schwarz for sums, and found all continuous solutions of the functional equation f(x + y) = f(x) + f(y).",
+      "people": ["Augustin-Louis Cauchy"]
+    },
+    {
+      "year": 1959,
+      "title": "The first International Mathematical Olympiad",
+      "detail": "The first IMO was held in Romania with seven countries taking part. It has been held every year since, except 1980, and algebra — inequalities, functional equations, polynomials — is one of its four main areas.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Problem-Solving Strategies",
+      "authors": "Arthur Engel",
+      "year": 1998,
+      "note": "A large collection of olympiad problems sorted by method, with chapters on inequalities, functional equations, polynomials and sequences."
+    },
+    {
+      "title": "The Cauchy–Schwarz Master Class",
+      "authors": "J. Michael Steele",
+      "year": 2004,
+      "note": "An introduction to the art of mathematical inequalities, built around Cauchy–Schwarz, AM–GM, convexity and rearrangement, with full solutions."
+    },
+    {
+      "title": "Inequalities",
+      "authors": "G. H. Hardy, J. E. Littlewood, G. Pólya",
+      "year": 1934,
+      "note": "The classic research monograph on inequalities; demanding, but the place where the rearrangement inequality and many others were first collected."
+    },
+    {
+      "title": "Complex Numbers from A to … Z",
+      "authors": "Titu Andreescu, Dorin Andrica",
+      "year": 2006,
+      "note": "Complex numbers for olympiad students: polar form, roots of unity and their uses in algebra, geometry and combinatorics."
+    },
+    {
+      "title": "Mathematical Olympiad Challenges",
+      "authors": "Titu Andreescu, Răzvan Gelca",
+      "year": 2000,
+      "note": "Short themed sections with olympiad problems and solutions, including polynomials, inequalities, functional equations and recurrences."
+    },
+    {
+      "title": "The Art and Craft of Problem Solving",
+      "authors": "Paul Zeitz",
+      "year": 1999,
+      "note": "A guide to the strategies of problem solving with good chapters on algebra, polynomials and inequalities; useful for the last chapter of this course."
+    }
+  ],
   "next": []
 }
