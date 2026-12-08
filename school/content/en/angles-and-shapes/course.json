@@ -5,59 +5,190 @@
   "area": "geometry",
   "level": 2,
   "order": 170,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Turning, measuring and describing shapes: angles in degrees, angle facts, polygons, circles, solid shapes and their nets, coordinates, translations and reflections.",
+  "summary": "Angles as amounts of turn measured in degrees with a protractor, the facts about angles on a line, around a point and in a triangle, the properties of triangles, quadrilaterals and other polygons, the parts of a circle, faces, edges, vertices and nets of solid shapes, coordinates in four quadrants, and moving and reflecting shapes on a grid.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. It takes the flat and solid shapes met in the early years and starts to measure and reason about them. The first two chapters are about angles: an angle is an amount of turn, measured in degrees, with 360 degrees in a whole turn. Children learn to name acute, right, obtuse and reflex angles, to measure and draw them with a protractor, and to use a few simple facts (angles on a straight line make 180 degrees, angles in a triangle make 180 degrees) to work out angles they cannot see. The next three chapters describe shapes by their properties: polygons, circles, and three-dimensional shapes with their faces, edges, vertices and nets. The last two chapters put shapes on a coordinate grid and move them by translation and reflection.",
+    "Geometry is where many children first meet mathematical reasoning: not just calculating an answer, but explaining why it must be true. Every rule in the course comes with a short explanation children can check for themselves, often with paper, scissors and a ruler: tear the corners off a paper triangle and they fit together on a straight line; fold an isosceles triangle and its two base angles match. These habits of checking and explaining prepare children for the geometry of secondary school, where angle facts are used in longer chains of reasoning.",
+    "The chapters go roughly in order, but the coordinate chapters can be read once the first chapter is done. Use the figures: drag the arm of an angle and watch the protractor, drag the corners of a triangle and see that the angles still add to 180 degrees, count the lines of symmetry of regular polygons, and move points on a grid. At home, a protractor, a pair of compasses, squared paper and some card for making nets are all that is needed. Notes for parents and teachers in each chapter suggest activities and point out the mistakes children make most often."
+  ],
   "prerequisites": [
     "shapes"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Describe an angle as an amount of turn, know that a whole turn is 360 degrees, and name acute, right, obtuse, straight and reflex angles.",
+    "Measure and draw angles to the nearest degree with a protractor, including reflex angles.",
+    "Use the facts that angles on a straight line add to 180 degrees, angles around a point add to 360 degrees, vertically opposite angles are equal and the angles of a triangle add to 180 degrees to find missing angles.",
+    "Name and sort triangles, quadrilaterals and other polygons by their sides, angles, parallel sides and lines of symmetry, and tell regular from irregular polygons.",
+    "Name the centre, radius, diameter and circumference of a circle, use the fact that the diameter is twice the radius, and estimate a circumference as a little more than three times the diameter.",
+    "Count the faces, edges and vertices of prisms and pyramids, and recognise and draw nets of cubes, cuboids and prisms.",
+    "Read and plot points in all four quadrants of a coordinate grid, and use coordinates to find missing corners of shapes.",
+    "Translate and reflect shapes on a grid and describe what happens to the coordinates of their corners."
+  ],
   "chapters": [
     {
       "slug": "angles-and-turns",
       "title": "Angles and turns",
-      "summary": "Right angles, acute, obtuse and reflex angles, measuring with a protractor.",
-      "requires": []
+      "summary": "Angles as amounts of turn in degrees: right, acute, obtuse, straight and reflex angles, turning on a compass, and measuring and drawing angles with a protractor.",
+      "requires": [
+        "halves-and-quarters/fractions-of-time-and-turns",
+        "shapes/flat-shapes"
+      ]
     },
     {
       "slug": "angle-facts",
       "title": "Angle facts",
-      "summary": "Angles on a line, around a point, vertically opposite, in a triangle.",
-      "requires": []
+      "summary": "Angles on a straight line add to 180°, angles around a point add to 360°, vertically opposite angles are equal and the angles in a triangle add to 180°, used to find missing angles.",
+      "requires": [
+        "angles-and-shapes/angles-and-turns"
+      ]
     },
     {
       "slug": "polygons",
       "title": "Polygons",
-      "summary": "Triangles and quadrilaterals by properties, regular and irregular polygons.",
-      "requires": []
+      "summary": "Triangles and quadrilaterals sorted by their sides, angles and parallel sides, regular and irregular polygons, and their lines of symmetry.",
+      "requires": [
+        "angles-and-shapes/angle-facts",
+        "shapes/sorting-shapes",
+        "shapes/symmetry"
+      ]
     },
     {
       "slug": "circles",
       "title": "Circles",
-      "summary": "Centre, radius, diameter, circumference.",
-      "requires": []
+      "summary": "The centre, radius, diameter and circumference of a circle, drawing circles with compasses, the diameter as twice the radius, and the circumference as a little more than three diameters.",
+      "requires": [
+        "angles-and-shapes/angles-and-turns",
+        "decimals-and-percentages/calculating-with-decimals"
+      ]
     },
     {
       "slug": "3d-shapes-and-nets",
       "title": "3D shapes and nets",
-      "summary": "Faces, edges, vertices, nets of cubes and prisms.",
-      "requires": []
+      "summary": "Faces, edges and vertices of cubes, cuboids, prisms and pyramids, and nets that fold up into cubes and prisms.",
+      "requires": [
+        "shapes/solid-shapes",
+        "angles-and-shapes/polygons"
+      ]
     },
     {
       "slug": "coordinates",
       "title": "Coordinates",
-      "summary": "The coordinate grid, plotting points in four quadrants.",
-      "requires": []
+      "summary": "The coordinate grid with its axes and origin, reading and plotting points in all four quadrants, and finding missing corners and lengths of shapes from coordinates.",
+      "requires": [
+        "shapes/position-and-direction",
+        "place-value/negative-numbers"
+      ]
     },
     {
       "slug": "translation-and-reflection",
       "title": "Translation and reflection",
-      "summary": "Moving and reflecting shapes on a grid.",
-      "requires": []
+      "summary": "Sliding shapes across a grid by a translation and flipping them in a mirror line, and what happens to the coordinates of their corners.",
+      "requires": [
+        "angles-and-shapes/coordinates",
+        "shapes/symmetry"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -300,
+      "title": "Euclid's Elements",
+      "detail": "The Greek mathematician Euclid, working in Alexandria, wrote the Elements, a set of thirteen books of geometry. It proves that vertically opposite angles are equal and that the three angles of a triangle add up to two right angles, and it ends with the five regular solids.",
+      "people": [
+        "Euclid"
+      ]
+    },
+    {
+      "year": -250,
+      "title": "Archimedes measures the circle",
+      "detail": "Archimedes of Syracuse drew polygons with 96 sides inside and outside a circle and showed that the circumference is between 3 10/71 and 3 1/7 times the diameter.",
+      "people": [
+        "Archimedes"
+      ]
+    },
+    {
+      "year": 480,
+      "title": "Zu Chongzhi's value of π",
+      "detail": "In the fifth century the Chinese mathematician Zu Chongzhi found that the circumference of a circle is between 3.1415926 and 3.1415927 times its diameter, the most accurate value known anywhere for nearly a thousand years. He also gave the easy approximation 355/113.",
+      "people": [
+        "Zu Chongzhi"
+      ]
+    },
+    {
+      "year": 1525,
+      "title": "Dürer's nets",
+      "detail": "The German artist Albrecht Dürer published a book on measuring and drawing that showed solid shapes unfolded flat into nets, ready to be cut out and folded up.",
+      "people": [
+        "Albrecht Dürer"
+      ]
+    },
+    {
+      "year": 1637,
+      "title": "Descartes joins numbers and pictures",
+      "detail": "The French philosopher and mathematician René Descartes published La Géométrie, which described points and curves with numbers. The coordinate grid is called the Cartesian grid after him.",
+      "people": [
+        "René Descartes"
+      ]
+    },
+    {
+      "year": 1706,
+      "title": "The symbol π",
+      "detail": "The Welsh mathematician William Jones used the Greek letter π for the ratio of the circumference of a circle to its diameter. Leonhard Euler's books later made the symbol popular.",
+      "people": [
+        "William Jones",
+        "Leonhard Euler"
+      ]
+    },
+    {
+      "year": 1750,
+      "title": "Euler's rule for faces, edges and vertices",
+      "detail": "In a letter to Christian Goldbach, Leonhard Euler described the rule that for shapes such as cubes, prisms and pyramids the number of faces plus the number of vertices is two more than the number of edges.",
+      "people": [
+        "Leonhard Euler"
+      ]
+    },
+    {
+      "year": 1796,
+      "title": "A regular polygon with 17 sides",
+      "detail": "The young Carl Friedrich Gauss showed that a regular polygon with 17 sides can be drawn with only a straight edge and compasses, something nobody had known since the time of Euclid.",
+      "people": [
+        "Carl Friedrich Gauss"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "A friendly guide for parents to the maths children learn in primary school, including angles, shapes and coordinates."
+    },
+    {
+      "title": "Elementary Mathematics for Teachers",
+      "authors": "Thomas H. Parker and Scott J. Baldridge",
+      "year": 2004,
+      "note": "For teachers and keen parents: the mathematics behind primary school arithmetic and geometry, with careful chapters on angles and the angle facts."
+    },
+    {
+      "title": "The Greedy Triangle",
+      "authors": "Marilyn Burns",
+      "year": 1994,
+      "note": "A picture book about a triangle that keeps asking for one more side and one more angle, turning into a quadrilateral, a pentagon and beyond."
+    },
+    {
+      "title": "Sir Cumference and the First Round Table",
+      "authors": "Cindy Neuschwander",
+      "year": 1997,
+      "note": "A story book in which the knights Sir Cumference, Lady Di of Ameter and their son Radius search for the best shape of table."
+    },
+    {
+      "title": "Flatland: A Romance of Many Dimensions",
+      "authors": "Edwin A. Abbott",
+      "year": 1884,
+      "note": "For older readers: a classic story told by a square who lives in a flat world of polygons and is visited by a sphere."
+    }
+  ],
   "next": [
     "geometric-reasoning"
   ]
