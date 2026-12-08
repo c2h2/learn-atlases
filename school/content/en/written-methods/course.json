@@ -5,73 +5,189 @@
   "area": "number",
   "level": 2,
   "order": 120,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Clever ways to calculate in your head, the times tables to 12 × 12, and the column methods for adding, subtracting, multiplying and dividing big numbers.",
+  "summary": "Mental strategies for adding and subtracting, column addition and subtraction with carrying and exchanging, the times tables to 12 × 12, short and long multiplication, short and long division with remainders, and the order of operations.",
+  "overview": [
+    "This course is written for children aged about seven to eleven, reading on their own or with an adult. It starts with calculating in the head: splitting numbers into tens and ones, rounding to a friendly number and adjusting, using doubles and facts the child already knows. Then it builds the written methods that work for numbers of any size: column addition and subtraction, short and long multiplication, short and long division. The last chapter explains the order in which a calculation with several operations is worked out.",
+    "Every written method in this course rests on one idea: place value. Carrying in addition and exchanging in subtraction are the same swap, 10 ones for 1 ten. Short and long multiplication are the distributive law, multiplying the tens and the ones separately and adding the parts. Division asks how many times one number fits into another, a place at a time. When a child understands why a method works, the method is easier to remember and mistakes are easier to spot. So each chapter shows the method step by step, then explains with pictures why it works, and always checks an answer another way: by estimating, or by undoing the calculation.",
+    "The chapters go in order, and each one uses the ones before it; the times tables chapter is the engine for everything from short multiplication onwards. Work through each chapter with pencil and squared paper, one digit in each square, so the columns stay straight. Use the figures: build numbers with place-value blocks, exchange a ten for ones, split an array in two. Notes for parents and teachers suggest how to practise at home and point out the mistakes children make most often."
+  ],
   "prerequisites": [
     "adding-subtracting",
     "groups-and-sharing",
     "place-value"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Add and subtract two- and three-digit numbers in the head by partitioning, compensating, using near doubles and using known facts.",
+    "Add and subtract whole numbers with up to four or five digits by the column methods, carrying and exchanging where needed, and check the answer with the inverse operation.",
+    "Recall the multiplication facts up to 12 × 12 and use patterns, doubling and the commutative law to work out any fact that is forgotten.",
+    "Multiply numbers with up to four digits by a one-digit number with short multiplication, and explain each step with the distributive law.",
+    "Multiply by a two- or three-digit number with the grid method and with long multiplication, including the placeholder zero.",
+    "Divide by a one-digit number with short division and by a two-digit number with long division, and interpret a remainder in a story as a whole number, a fraction or a decimal.",
+    "Estimate the answer to a calculation before working it out, and use the estimate to spot mistakes.",
+    "Work out calculations with several operations in the right order: brackets first, then multiplying and dividing, then adding and subtracting."
+  ],
   "chapters": [
     {
       "slug": "mental-strategies",
       "title": "Mental strategies",
-      "summary": "Partitioning, compensating, near doubles, using known facts.",
-      "requires": []
+      "summary": "Adding and subtracting in the head by partitioning, compensating, using near doubles and using facts you already know.",
+      "requires": [
+        "place-value/hundreds-tens-ones",
+        "adding-subtracting/two-digit-numbers",
+        "groups-and-sharing/doubling-and-halving"
+      ]
     },
     {
       "slug": "column-addition",
       "title": "Column addition",
-      "summary": "Lining up digits, carrying.",
-      "requires": []
+      "summary": "Adding big numbers by lining up the digits in columns and carrying when a column makes ten or more.",
+      "requires": [
+        "written-methods/mental-strategies",
+        "place-value/hundreds-tens-ones"
+      ]
     },
     {
       "slug": "column-subtraction",
       "title": "Column subtraction",
-      "summary": "Exchanging (borrowing), checking with addition.",
-      "requires": []
+      "summary": "Subtracting in columns, exchanging a ten for ten ones (borrowing) when a digit is too small, and checking with addition.",
+      "requires": [
+        "written-methods/column-addition"
+      ]
     },
     {
       "slug": "times-tables-to-12",
       "title": "Times tables to 12 × 12",
-      "summary": "Patterns, the multiplication square, commutativity.",
-      "requires": []
+      "summary": "All the times tables up to 12 × 12, the patterns in them, the multiplication square, and why a × b = b × a.",
+      "requires": [
+        "groups-and-sharing/times-tables-2-5-10",
+        "groups-and-sharing/arrays",
+        "groups-and-sharing/doubling-and-halving"
+      ]
     },
     {
       "slug": "short-multiplication",
       "title": "Short multiplication",
-      "summary": "Multiplying by a one-digit number, the distributive law in action.",
-      "requires": []
+      "summary": "Multiplying a number by a one-digit number in columns, carrying, and the distributive law that makes it work.",
+      "requires": [
+        "written-methods/times-tables-to-12",
+        "written-methods/column-addition"
+      ]
     },
     {
       "slug": "long-multiplication",
       "title": "Long multiplication",
-      "summary": "Multiplying by two- and three-digit numbers, the grid method.",
-      "requires": []
+      "summary": "Multiplying by two- and three-digit numbers with the grid method and with long multiplication, and the placeholder zero.",
+      "requires": [
+        "written-methods/short-multiplication",
+        "place-value/multiplying-by-10-100-1000"
+      ]
     },
     {
       "slug": "short-division",
       "title": "Short division",
-      "summary": "Dividing by a one-digit number, remainders and what they mean.",
-      "requires": []
+      "summary": "Dividing by a one-digit number with the bus stop method, remainders, and what a remainder means in a story.",
+      "requires": [
+        "written-methods/times-tables-to-12",
+        "groups-and-sharing/grouping",
+        "written-methods/column-subtraction"
+      ]
     },
     {
       "slug": "long-division",
       "title": "Long division",
-      "summary": "Dividing by two-digit numbers, remainders as fractions and decimals.",
-      "requires": []
+      "summary": "Dividing by a two-digit number with long division and chunking, and writing a remainder as a fraction or a decimal.",
+      "requires": [
+        "written-methods/short-division",
+        "written-methods/long-multiplication"
+      ]
     },
     {
       "slug": "order-of-operations",
       "title": "Order of operations",
-      "summary": "Brackets first, then × and ÷, then + and −.",
-      "requires": []
+      "summary": "Which part of a calculation to do first: brackets, then multiplying and dividing, then adding and subtracting, working from left to right.",
+      "requires": [
+        "written-methods/short-multiplication",
+        "written-methods/short-division"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian multiplication tables",
+      "detail": "Scribes in ancient Mesopotamia wrote multiplication tables on clay tablets. Many of these tablets, around 4000 years old, have been found and can still be read.",
+      "people": []
+    },
+    {
+      "year": -305,
+      "title": "A times table on bamboo strips",
+      "detail": "The Tsinghua bamboo strips, ancient Chinese writings from about 305 BC, include a multiplication table laid out as a grid. It is the oldest known times table in base ten.",
+      "people": []
+    },
+    {
+      "year": 825,
+      "title": "Al-Khwarizmi on Indian numerals",
+      "detail": "The Persian scholar al-Khwarizmi, working in Baghdad, wrote a book explaining how to calculate with the Indian numerals and place value. Its Latin translations spread these methods in Europe.",
+      "people": [
+        "Muhammad ibn Musa al-Khwarizmi"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Liber Abaci",
+      "detail": "Leonardo of Pisa, known as Fibonacci, published Liber Abaci, which taught merchants in Europe to add, subtract, multiply and divide with the digits 0 to 9 instead of Roman numerals and counting boards.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1478,
+      "title": "The Treviso Arithmetic",
+      "detail": "A book printed in Treviso, in Italy, is the oldest known printed arithmetic book with a date. It shows written methods for adding, subtracting, multiplying and dividing, including the lattice method of multiplying.",
+      "people": []
+    },
+    {
+      "year": 1617,
+      "title": "Napier's bones",
+      "detail": "The Scottish mathematician John Napier described a set of rods with the times tables written on them, which turn long multiplications into additions. They became known as Napier's bones.",
+      "people": [
+        "John Napier"
+      ]
+    },
+    {
+      "year": 1971,
+      "title": "Decimal money in Britain",
+      "detail": "On 15 February 1971 Britain changed to decimal money, with 100 pence in a pound. Before that there were 12 pence in a shilling and 20 shillings in a pound, one reason British children learned the 12 times table.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Maths for Mums and Dads",
+      "authors": "Rob Eastaway and Mike Askew",
+      "year": 2010,
+      "note": "A friendly guide for parents to the methods children learn in primary school, from number bonds and the grid method to long division."
+    },
+    {
+      "title": "Knowing and Teaching Elementary Mathematics",
+      "authors": "Liping Ma",
+      "year": 1999,
+      "note": "For teachers: a famous study comparing how teachers in China and the United States understand subtraction with regrouping and multi-digit multiplication."
+    },
+    {
+      "title": "The Number Devil",
+      "authors": "Hans Magnus Enzensberger",
+      "year": 1998,
+      "note": "A boy who hates maths meets a devil who shows him in his dreams how surprising and playful numbers are."
+    },
+    {
+      "title": "Math Curse",
+      "authors": "Jon Scieszka and Lane Smith",
+      "year": 1995,
+      "note": "A funny picture book in which a girl suddenly sees a calculation in everything that happens during her day."
+    }
+  ],
   "next": [
     "factors-and-primes",
     "fractions"
