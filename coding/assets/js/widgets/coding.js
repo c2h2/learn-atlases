@@ -154,9 +154,15 @@
         if (!m) throw new Error('cannot read the commands at “' + s.slice(i, i + 12) + '”');
         i += m[0].length;
         const word = m[0].toLowerCase();
-        let j = i;
-        while (j < s.length && !/[;,[\]\n]/.test(s[j])) j++;
-        const arg = s.slice(i, j).trim();
+        // the value runs to the next ; , [ ] or line end; a comma inside ( ) belongs to it: goto(100, 50)
+        let j = i, par = 0;
+        while (j < s.length && !/[;[\]\n]/.test(s[j]) && !(s[j] === ',' && par === 0)) {
+          if (s[j] === '(') par++;
+          else if (s[j] === ')') par = Math.max(0, par - 1);
+          j++;
+        }
+        let arg = s.slice(i, j).trim();
+        if (/^\(\s*\)$/.test(arg)) arg = '';   // penup() is penup
         i = j;
         if (word === 'repeat' || word === '重复') {
           if (!arg) throw new Error('repeat needs a number: repeat 4 [ … ]');
@@ -400,27 +406,170 @@
     if (/^#[0-9a-f]{3}([0-9a-f]{3})?$/.test(t)) return t;
     throw new Error('unknown colour “' + s + '” (use red, orange, yellow, green, blue, purple, pink, brown, grey, black, white, teal or #rrggbb)');
   }
+  const TURTLE_ALIAS = { forward: 'forward', fd: 'forward', back: 'back', backward: 'back', bk: 'back', left: 'left', lt: 'left', right: 'right', rt: 'right',
+    penup: 'penup', pu: 'penup', up: 'penup', pendown: 'pendown', pd: 'pendown', down: 'pendown',
+    color: 'color', colour: 'color', pencolor: 'pencolor', pencolour: 'pencolor', fillcolor: 'fillcolor', fillcolour: 'fillcolor',
+    width: 'width', pensize: 'width', circle: 'circle', home: 'home',
+    goto: 'goto', setpos: 'goto', setposition: 'goto', setx: 'setx', sety: 'sety', setheading: 'setheading', seth: 'setheading',
+    begin_fill: 'begin_fill', beginfill: 'begin_fill', end_fill: 'end_fill', endfill: 'end_fill', set: 'set', add: 'add' };
+  const TURTLE_BARE = ['penup', 'pendown', 'home', 'begin_fill', 'end_fill'];
+  /** "(a, b)", "a, b" or "a b" -> ['a', 'b']. Between spaces, an operator keeps an expression together: "x + 10 y" -> ['x + 10', 'y']. */
+  function splitArgs(arg) {
+    let s = String(arg).trim();
+    const wrapped = (t) => { let d = 0; for (let i = 0; i < t.length; i++) { if (t[i] === '(') d++; else if (t[i] === ')' && --d === 0) return i === t.length - 1; } return false; };
+    if (s[0] === '(' && wrapped(s)) s = s.slice(1, -1).trim();
+    const cut = (sep) => {
+      const out = [];
+      let d = 0, cur = '';
+      for (const c of s) {
+        if (c === '(') d++; else if (c === ')') d--;
+        if (d === 0 && sep(c)) { out.push(cur.trim()); cur = ''; } else cur += c;
+      }
+      out.push(cur.trim());
+      return out;
+    };
+    const parts = cut((c) => c === ',');
+    if (parts.length > 1) return parts;
+    const out = [];
+    cut((c) => /\s/.test(c)).filter(Boolean).forEach((t) => {
+      const last = out[out.length - 1];
+      if (last !== undefined && (/[-+*/^(]$/.test(last) || /^[+*/^)]/.test(t) || /^[-+*/^]$/.test(t))) out[out.length - 1] = last + ' ' + t;
+      else out.push(t);
+    });
+    return out;
+  }
+  /** Parse and check a turtle program. Numbers are expressions in the slider names and the names given values by set. */
+  function turtleCompile(src, sliderNames) {
+    const prog = parseCommands(src, TURTLE_ALIAS, (k) => (TURTLE_BARE.includes(k) ? 'none' : 'req'));
+    const vars = [];
+    const walk = (list, fn) => list.forEach((n) => { fn(n); if (n.body) walk(n.body, fn); });
+    walk(prog, (n) => {
+      if (n.k !== 'set' && n.k !== 'add') return;
+      const m = /^([A-Za-z_]\w*)\s*(?:=\s*|\s+)(\S.*)$/.exec(n.arg);
+      if (!m) throw new Error(n.k + ' needs a name and a number, like ' + n.k + ' n 5');
+      let taken = true;
+      try { MA.expr.parse(m[1], { vars: [] }); } catch (e) { taken = /parenthes/.test(e.message); }
+      if (taken) throw new Error('“' + m[1] + '” is a maths word, so it cannot be a variable name');
+      n.v = m[1];
+      n.rest = m[2];
+      if (!vars.includes(m[1]) && !sliderNames.includes(m[1])) vars.push(m[1]);
+    });
+    const names = sliderNames.concat(vars);
+    const ex = (s) => C.expr(s, names);
+    const count = (n, parts, lo, hi, how) => { if (parts.length < lo || parts.length > hi) throw new Error(n.k + ' ' + n.arg + ': write ' + how); return parts; };
+    const oneColour = (n) => colourOf(count(n, splitArgs(n.arg), 1, 1, n.k + ' red')[0]);
+    walk(prog, (n) => {
+      switch (n.k) {
+        case 'set': case 'add': n.f = [ex(n.rest)]; break;
+        case 'goto': n.f = count(n, splitArgs(n.arg), 2, 2, 'goto x y (or goto(x, y))').map(ex); break;
+        case 'circle': n.f = count(n, splitArgs(n.arg), 1, 3, 'circle radius, circle radius extent or circle radius extent steps').map(ex); break;
+        case 'color': n.cols = count(n, splitArgs(n.arg), 1, 2, 'color pen or color pen fill').map((c) => colourOf(c)); break;
+        case 'pencolor': n.cols = [oneColour(n)]; break;
+        case 'fillcolor': n.cols = [oneColour(n)]; break;
+        default: if (n.arg) n.f = [ex(n.arg)];
+      }
+    });
+    return { prog, vars };
+  }
+  /** Run a compiled program with slider values. segs[i] is one step: {id, seg: [x0, y0, x1, y1, colour, width] | null, fill?: {pts, col, at}};
+   *  states[i] is the turtle after i steps. Coordinates and headings as in Python's turtle: (0, 0) in the middle, y up,
+   *  heading in degrees anticlockwise from east. A fill is the polygon of every point the turtle moved to between begin_fill
+   *  and end_fill (pen up or down), painted below the lines drawn since begin_fill (at = first such step), like Tk. */
+  function turtleRun(code, vals, head0) {
+    const segs = [], states = [];
+    const scope = Object.assign({}, vals);
+    const st = { x: 0, y: 0, h: head0, pen: true, col: 'var(--ink)', fcol: 'var(--ink)', w: 3 };
+    let fill = null;
+    const snap = () => {
+      const s = { x: st.x, y: st.y, h: st.h, pen: st.pen };
+      if (code.vars.length) s.v = code.vars.map((q) => scope[q]);
+      return s;
+    };
+    states.push(snap());
+    const num = (n, i = 0) => {
+      const v = n.f[i].f(scope);
+      if (!Number.isFinite(v)) {
+        const miss = code.vars.find((q) => scope[q] === undefined && new RegExp('\\b' + q + '\\b').test(n.f[i].src));
+        throw new Error(miss ? '“' + miss + '” is used before it has a value (set ' + miss + ' …)' : '“' + n.f[i].src + '” is not a number');
+      }
+      return v;
+    };
+    const push = (id, seg, extra) => {
+      segs.push(Object.assign({ id, seg }, extra));
+      states.push(snap());
+      if (segs.length > 3000) throw new Error('the drawing has more than 3000 steps');
+    };
+    const to = (id, x, y) => {
+      const x0 = st.x, y0 = st.y;
+      st.x = x; st.y = y;
+      if (fill) fill.pts.push([x, y]);
+      push(id, st.pen ? [x0, y0, x, y, st.col, st.w] : null);
+    };
+    const move = (id, d) => to(id, st.x + d * Math.cos(st.h * Math.PI / 180), st.y + d * Math.sin(st.h * Math.PI / 180));
+    const turned = () => { states[states.length - 1].h = st.h; };
+    (function w(list) {
+      list.forEach((n) => {
+        switch (n.k) {
+          case 'repeat': { const t = Math.round(num(n)); if (!(t >= 0 && t <= 360)) throw new Error('repeat count must be 0–360'); for (let i = 0; i < t; i++) w(n.body); break; }
+          case 'forward': move(n.id, num(n)); break;
+          case 'back': move(n.id, -num(n)); break;
+          case 'left': st.h += num(n); push(n.id, null); break;
+          case 'right': st.h -= num(n); push(n.id, null); break;
+          case 'setheading': st.h = num(n); push(n.id, null); break;
+          case 'penup': st.pen = false; push(n.id, null); break;
+          case 'pendown': st.pen = true; push(n.id, null); break;
+          case 'color': st.col = n.cols[0]; st.fcol = n.cols[n.cols.length - 1]; push(n.id, null); break;
+          case 'pencolor': st.col = n.cols[0]; push(n.id, null); break;
+          case 'fillcolor': st.fcol = n.cols[0]; push(n.id, null); break;
+          case 'width': st.w = clamp(num(n), 0.5, 20); push(n.id, null); break;
+          case 'home': st.h = head0; to(n.id, 0, 0); break;
+          case 'goto': { const x = num(n, 0), y = num(n, 1); to(n.id, x, y); break; }
+          case 'setx': to(n.id, num(n), st.y); break;
+          case 'sety': to(n.id, st.x, num(n)); break;
+          case 'set': scope[n.v] = num(n); push(n.id, null); break;
+          case 'add': {
+            if (scope[n.v] === undefined) throw new Error('“' + n.v + '” is used before it has a value (set ' + n.v + ' …)');
+            scope[n.v] += num(n); push(n.id, null); break;
+          }
+          case 'begin_fill':
+            if (!fill) fill = { at: segs.length, pts: [] };
+            fill.pts = [[st.x, st.y]];
+            push(n.id, null);
+            break;
+          case 'end_fill': {
+            const f = fill && fill.pts.length > 2 ? { pts: fill.pts, col: st.fcol, at: fill.at } : null;
+            fill = null;
+            push(n.id, null, f ? { fill: f } : null);
+            break;
+          }
+          case 'circle': {
+            // as Python's turtle: a regular polygon of steps sides, centre radius to the left; extent in degrees
+            const r = num(n, 0), ext = n.f.length > 1 ? num(n, 1) : 360;
+            const steps = n.f.length > 2 ? Math.round(num(n, 2)) : 1 + Math.floor(Math.min(11 + Math.abs(r) / 6, 59) * Math.abs(ext) / 360);
+            if (!(steps >= 1 && steps <= 360)) throw new Error('circle steps must be 1–360');
+            let wd = ext / steps, w2 = wd / 2, l = 2 * r * Math.sin(w2 * Math.PI / 180);
+            if (r < 0) { l = -l; wd = -wd; w2 = -w2; }
+            st.h += w2;
+            for (let i = 0; i < steps; i++) { move(n.id, l); st.h += wd; turned(); }
+            st.h -= w2;
+            turned();
+            break;
+          }
+          default: break;
+        }
+      });
+    })(code.prog);
+    return { segs, states };
+  }
   MA.widget('turtle', (stage, cfg) => {
     setup(stage, cfg);
-    const alias = { forward: 'forward', fd: 'forward', back: 'back', backward: 'back', bk: 'back', left: 'left', lt: 'left', right: 'right', rt: 'right',
-      penup: 'penup', pu: 'penup', up: 'penup', pendown: 'pendown', pd: 'pendown', down: 'pendown',
-      color: 'color', colour: 'color', pencolor: 'color', pencolour: 'color', width: 'width', pensize: 'width', circle: 'circle', home: 'home' };
-    const argKind = (k) => (['penup', 'pendown', 'home'].includes(k) ? 'none' : 'req');
-    const prog = parseCommands(C.str(cfg.program, 'repeat 4 [forward 100; right 90]'), alias, argKind);
     const specs = C.sliders(cfg.sliders);
-    const names = specs.map((s) => s.name);
+    const code = turtleCompile(C.str(cfg.program, 'repeat 4 [forward 100; right 90]'), specs.map((s) => s.name));
+    const prog = code.prog;
     const size = clamp(C.num(cfg.size, 400), 50, 4000);
     const head0 = C.num(cfg.heading, 90);
     const showGrid = C.bool(cfg.grid, false);
     const showCode = C.bool(cfg.code, true);
-    const compiled = new Map();
-    (function w(list) {
-      list.forEach((n) => {
-        if (n.k !== 'color' && n.arg) compiled.set(n.id, C.expr(n.arg, names));
-        if (n.k === 'color') colourOf(n.arg);
-        if (n.body) w(n.body);
-      });
-    })(prog);
     const vals = {};
     specs.forEach((s) => { vals[s.name] = s.value; });
 
@@ -457,55 +606,30 @@
     const info = MA.ui.info(stage);
 
     let segs = [], states = [];
-    function build() {
-      segs = [];
-      let st = { x: 0, y: 0, h: head0, pen: true, col: 'var(--ink)', w: 3 };
-      states = [Object.assign({}, st)];
-      const val = (n) => { const v = compiled.get(n.id).f(vals); if (!Number.isFinite(v)) throw new Error('“' + n.arg + '” is not a number'); return v; };
-      const push = (id, seg) => { segs.push({ id, seg }); states.push(Object.assign({}, st)); if (segs.length > 3000) throw new Error('the drawing has more than 3000 steps'); };
-      const move = (id, d) => {
-        const x0 = st.x, y0 = st.y;
-        st.x += d * Math.cos(st.h * Math.PI / 180);
-        st.y += d * Math.sin(st.h * Math.PI / 180);
-        push(id, st.pen ? [x0, y0, st.x, st.y, st.col, st.w] : null);
-      };
-      (function w(list2) {
-        list2.forEach((n) => {
-          switch (n.k) {
-            case 'repeat': { const t = Math.round(val(n)); if (!(t >= 0 && t <= 360)) throw new Error('repeat count must be 0–360'); for (let i = 0; i < t; i++) w(n.body); break; }
-            case 'forward': move(n.id, val(n)); break;
-            case 'back': move(n.id, -val(n)); break;
-            case 'left': st.h += val(n); push(n.id, null); break;
-            case 'right': st.h -= val(n); push(n.id, null); break;
-            case 'penup': st.pen = false; push(n.id, null); break;
-            case 'pendown': st.pen = true; push(n.id, null); break;
-            case 'color': st.col = colourOf(n.arg); push(n.id, null); break;
-            case 'width': st.w = clamp(val(n), 0.5, 20); push(n.id, null); break;
-            case 'home': { const x0 = st.x, y0 = st.y; st.x = 0; st.y = 0; st.h = head0; push(n.id, st.pen ? [x0, y0, 0, 0, st.col, st.w] : null); break; }
-            case 'circle': {
-              const r = val(n), nseg = 36, len = 2 * Math.PI * Math.abs(r) / nseg, turn = (r >= 0 ? 1 : -1) * 360 / nseg;
-              for (let i = 0; i < nseg; i++) { st.h += turn / 2; move(n.id, len); st.h += turn / 2; states[states.length - 1].h = st.h; }
-              break;
-            }
-            default: break;
-          }
-        });
-      })(prog);
-    }
-    let shown = 0;
+    function build() { ({ segs, states } = turtleRun(code, vals, head0)); }
+    let shown = 0, nodes = [];
     function draw(kk) {
-      if (kk < shown) { gInk.replaceChildren(); shown = 0; }
+      if (kk < shown) { gInk.replaceChildren(); shown = 0; nodes = []; }
       for (; shown < kk; shown++) {
-        const s = segs[shown].seg;
-        if (s) add(gInk, 'line', { x1: X(s[0]), y1: Y(s[1]), x2: X(s[2]), y2: Y(s[3]), style: `stroke:${s[4]};stroke-width:${s[5]}` });
+        const e = segs[shown], s = e.seg;
+        let node = null;
+        if (s) node = add(gInk, 'line', { x1: X(s[0]), y1: Y(s[1]), x2: X(s[2]), y2: Y(s[3]), style: `stroke:${s[4]};stroke-width:${s[5]}` });
+        else if (e.fill) {
+          node = add(gInk, 'polygon', { points: e.fill.pts.map(([x, y]) => X(x) + ',' + Y(y)).join(' '), style: `fill:${e.fill.col};stroke:none;fill-rule:evenodd` });
+          for (let i = e.fill.at; i < shown; i++) if (nodes[i]) { gInk.insertBefore(node, nodes[i]); break; }
+        }
+        nodes[shown] = node;
       }
       const st = states[kk];
       tur.setAttribute('transform', `translate(${X(st.x)},${Y(st.y)}) rotate(${r2(-st.h)})`);
       tur.style.opacity = st.pen ? 1 : 0.55;
       if (list) { const id = kk > 0 ? segs[kk - 1].id : -1; list.mark((i) => lines[i].id === id && !lines[i].close); }
       const hd = ((st.h % 360) + 360) % 360;
-      info.set(MA.ui.kv(T('Steps'), kk + ' / ' + segs.length), MA.ui.kv('x', MA.fmt(Math.abs(st.x) < 1e-9 ? 0 : st.x, 4)), MA.ui.kv('y', MA.fmt(Math.abs(st.y) < 1e-9 ? 0 : st.y, 4)),
-        MA.ui.kv(T('Heading'), MA.fmt(hd, 4) + '°'), MA.ui.kv(T('Pen'), st.pen ? T('down') : T('up')));
+      const near0 = (v) => (Math.abs(v) < 1e-9 ? 0 : v);
+      const parts = [MA.ui.kv(T('Steps'), kk + ' / ' + segs.length), MA.ui.kv('x', MA.fmt(near0(st.x), 4)), MA.ui.kv('y', MA.fmt(near0(st.y), 4)),
+        MA.ui.kv(T('Heading'), MA.fmt(near0(hd), 4) + '°'), MA.ui.kv(T('Pen'), st.pen ? T('down') : T('up'))];
+      code.vars.forEach((q, i) => parts.push(MA.ui.kv(q, st.v[i] === undefined ? '–' : MA.fmt(near0(st.v[i]), 4))));
+      info.set(...parts);
     }
     let spd = clamp(C.num(cfg.speed, 8), 1, 60);
     const pl = player(bar, { count: () => segs.length, show: draw, delay: () => 1000 / spd, back: false });

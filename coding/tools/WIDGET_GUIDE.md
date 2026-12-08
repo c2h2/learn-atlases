@@ -28,7 +28,7 @@ How a local type is wired up:
 | type | what it shows | keys | used in |
 |---|---|---|---|
 | `gridrobot` | a robot on a grid running forward / back / left / right / repeat N [ … ]; run, step, step back, reset; walls, stars to collect, a goal flag; optional buttons that add commands (and undo / clear) | `cols`, `rows`, `start`, `goal`, `walls`, `items`, `program`, `editor`, `speed` | floor-robots, first-algorithms, block-coding |
-| `turtle` | a turtle running forward, back, left, right, penup, pendown, color, width, circle, home and repeat; draws step by step or all at once; numbers may use slider variables | `program`, `sliders`, `heading`, `size`, `grid`, `code`, `speed`, `drawn` | turtle-graphics, block-coding |
+| `turtle` | a turtle running forward, back, left, right, penup, pendown, goto, setx, sety, setheading, home, color / pencolor / fillcolor, width, circle, begin_fill / end_fill, repeat and variables (`set`, `add`); draws step by step or all at once; numbers are expressions of sliders and variables (details below) | `program`, `sliders`, `heading`, `size`, `grid`, `code`, `speed`, `drawn` | turtle-graphics, block-coding |
 | `binary` | a row of bit switches with place values; binary, denary, hex and ASCII character; +1 / −1 with overflow; shifts; signed (two's complement) mode | `bits`, `value`, `mode`, `hex`, `ascii`, `shifts` | binary-and-data, data-representation |
 | `pixels` | a pixel grid editor (click, or arrow keys and space); 2–16 colour palette; bit codes or run lengths beside each row; size in bits and bytes | `image`, `palette`, `width`, `height`, `view`, `edit` | patterns-and-pictures, binary-and-data, data-representation |
 | `sorter` | bubble, insertion, selection, merge and quick sort on bars, step by step with a sentence per step; comparisons and swaps (moves for merge sort); seeded shuffle, reverse, restore | `list`, `algorithm`, `choose`, `speed`, `seed` | everyday-algorithms, algorithms-1, algorithms-2 |
@@ -41,6 +41,30 @@ How a local type is wired up:
 | `knn` | points of 2–3 groups (given, or seeded clusters), a new point to drag; its k nearest neighbours vote; optional decision regions; groups differ by shape and colour | `points`, `labels`, `classes`, `n`, `seed`, `k`, `query`, `region`, `xlabel`, `ylabel` | ai-basics, ai-and-machine-learning |
 | `packets` | a message cut into numbered packets crossing a small router network by seeded routes and link times, arriving out of order and reassembled; optionally one is lost and resent | `message`, `size`, `lose`, `seed` | how-the-internet-works, networks-and-security |
 | `flowchart` | a flowchart with standard shapes (rounded start/stop, process rectangle, input/output parallelogram, decision diamond, subroutine), laid out top to bottom by itself; loops are routed up the side; decision arrows labelled; optional run mode steps through it, highlighting the current box and arrow, working out conditions and assignments and showing variables, inputs used and output | `nodes`, `edges`, `run`, `inputs`, `vars`, `maxsteps`, `speed` | — |
+
+The turtle's commands (one per `;`, Python-style brackets allowed: `forward(100)`, `penup()`, `goto(-50, 80)`):
+
+- **Geometry is Python's turtle (standard mode):** (0, 0) in the middle, x right, y up; headings in degrees
+  anticlockwise from east. The `heading` key only sets the start (default 90 = up; write `heading: 0` to match
+  a Python program). `setheading a` (`seth`) is absolute in the same measure (0 = right, 90 = up) whatever the
+  start; `home` goes to (0, 0) and the start heading, drawing if the pen is down.
+- **Moving:** `forward`/`back`, `left`/`right`, `goto x y` (also `goto(x, y)`, `setpos`), `setx`, `sety` — `goto`
+  draws if the pen is down and does not turn. Two numbers are separated by a comma or a space; inside one number
+  write no spaces or put them round an operator (`goto x + 10 -20` is x + 10 and −20).
+- **Circles** as `t.circle`: `circle r`, `circle r extent`, `circle r extent steps`; centre r to the turtle's left
+  (right if r < 0), a regular polygon of `1 + int(min(11 + |r|/6, 59) × |extent|/360)` sides unless steps is given.
+- **Colour:** `color c` sets pen and fill (as Python), `color pen fill` both, `pencolor`, `fillcolor`; names red,
+  orange, yellow, green, blue, purple, pink, brown, grey, black, white, teal or `#rrggbb`. `width` (`pensize`).
+- **Fill:** `begin_fill` … `end_fill` fills the polygon of every point the turtle moved to in between (pen up or
+  down, circles included) with the fill colour current at `end_fill`, using the even-odd rule like Tk (the middle of a
+  five-pointed star stays empty). The fill lies above everything drawn before `begin_fill` and below the lines drawn
+  after it, as in Python.
+- **Variables:** `set n 5` (also `set n = 5`) gives n a value; `add n 5` adds to it (`add n -4` takes away;
+  `set s s*1.1` for other rules). Any number can be an expression of sliders and variables, with the Maths Atlas
+  expression language (no `eval`): `forward n`, `right 360/s`, `repeat k*2 [ … ]`. A variable used before `set` is an
+  error; maths names (`pi`, `e`, `sin` …) cannot be variables. Variables are shown under the drawing as they change,
+  e.g. a growing spiral: `set length 8; repeat 20 [forward length; right 90; add length 8]`.
+- Limits: repeat counts 0–360, at most 3000 steps per drawing.
 
 The tracer's interpreter runs a subset of Python 3:
 

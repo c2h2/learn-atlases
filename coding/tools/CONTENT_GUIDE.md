@@ -204,7 +204,7 @@ and examples in `data/widgets.json` and on the Lab page; `tools/WIDGET_GUIDE.md`
 | type | use it for | main keys |
 |---|---|---|
 | `gridrobot` | floor robots, sequences, loops, debugging a route | `cols`, `rows`, `start` (col, row, N/E/S/W; row 1 at the top), `goal`, `walls`, `items` (stars), `program` (`forward 2; left; repeat 4 [forward; right]`), `editor` (buttons that add commands) |
-| `turtle` | turtle graphics, repeat, angles of polygons, variables | `program` (`repeat n [forward 100; right 360/n]`, also `penup`, `pendown`, `color red`, `width 3`, `circle 50`, `home`), `sliders` (`n=5:3:12:1`), `heading` (90 = up, 0 = right as in Python turtle), `grid`, `drawn` |
+| `turtle` | turtle graphics, repeat, angles of polygons, variables | `program` (`repeat n [forward 100; right 360/n]`, also `penup`, `pendown`, `goto -40 -110`, `setheading 90`, `color black yellow` (pen, fill), `begin_fill` … `end_fill`, `width 3`, `circle 50`, `home`, variables `set n 5` / `add n 5` for growing spirals), `sliders` (`n=5:3:12:1`), `heading` (90 = up, 0 = right as in Python turtle), `grid`, `drawn` |
 | `binary` | bits, place value, denary/hex, ASCII, overflow, shifts, two's complement | `bits`, `value`, `mode` (unsigned / signed), `hex`, `ascii`, `shifts` |
 | `pixels` | bitmaps, colour depth, file size, run-length encoding | `image` (`00111100; 01000010; …`, digits index the palette), `palette` (`white; black` or up to 16 colours), `width`, `height`, `view` (bits / runs / none), `edit` |
 | `sorter` | bubble, insertion, selection, merge and quick sort, counting comparisons and swaps | `list`, `algorithm`, `choose`, `speed`, `seed` |

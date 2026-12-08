@@ -55,13 +55,13 @@
       "file": "coding",
       "title": "Turtle graphics",
       "zh": "海龟绘图",
-      "desc": "A turtle that runs a list of commands and draws as it moves, one step at a time or all at once: forward, back, left, right (degrees), penup, pendown, color, width, circle, home and repeat N [ … ]. Numbers may use slider variables (forward 100; right 360/n), so moving a slider redraws the picture.",
-      "zh_desc": "海龟按一串指令移动并留下轨迹，可以一步一步画，也可以一次画完：forward、back、left、right（角度）、penup、pendown、color、width、circle、home 和 repeat N [ … ]。数值里可以用滑块变量（forward 100; right 360/n），拖动滑块就会重画。",
+      "desc": "A turtle that runs a list of commands and draws as it moves, one step at a time or all at once: forward, back, left, right (degrees), penup, pendown, goto x y, setx, sety, setheading, home, color, pencolor, fillcolor, width, circle (radius, extent, steps, as in Python), begin_fill / end_fill, repeat N [ … ], and variables (set n 5; add n 5). Numbers may be expressions in variables and sliders (forward n; right 360/s), so loops can grow spirals and moving a slider redraws the picture. Coordinates as in Python's turtle: (0, 0) in the middle, y up.",
+      "zh_desc": "海龟按一串指令移动并留下轨迹，可以一步一步画，也可以一次画完：forward、back、left、right（角度）、penup、pendown、goto x y、setx、sety、setheading、home、color、pencolor、fillcolor、width、circle（半径、角度、边数，与 Python 相同）、begin_fill / end_fill、repeat N [ … ]，以及变量（set n 5；add n 5）。数值可以是由变量和滑块组成的表达式（forward n；right 360/s），所以循环能画出不断变大的螺旋，拖动滑块就会重画。坐标与 Python 的 turtle 相同：(0, 0) 在中间，y 向上。",
       "params": {
         "program": {
           "type": "str",
           "required": true,
-          "desc": "commands separated by ; — forward 100, right 90, penup, color red, repeat 5 [forward 80; right 144] (short forms fd, bk, lt, rt, pu, pd)"
+          "desc": "commands separated by ; — forward 100, right 90, penup, goto -50 80 (or goto(-50, 80)), setheading 90, color red, color black yellow (pen, fill), fillcolor yellow, begin_fill … end_fill, circle 50 (circle r extent steps), set n 5, add n 5, repeat 5 [forward n; right 144] (short forms fd, bk, lt, rt, pu, pd, seth, setpos; Python-style brackets such as forward(100) and penup() also work). Numbers may be expressions of sliders and variables: forward n*2, right 360/s. A variable must be set before it is used."
         },
         "sliders": {
           "type": "sliders",
@@ -70,7 +70,7 @@
         "heading": {
           "type": "num",
           "default": "90",
-          "desc": "starting direction in degrees anticlockwise from right: 90 = up (Logo, Scratch-like), 0 = right (Python turtle)"
+          "desc": "starting direction in degrees anticlockwise from right: 90 = up (Logo, Scratch-like), 0 = right (Python turtle). setheading always uses the same measure as Python's turtle (0 = right, 90 = up), whatever the start; home goes back to (0, 0) and this starting direction"
         },
         "size": {
           "type": "num",
@@ -98,7 +98,7 @@
           "desc": "start with the whole drawing shown"
         }
       },
-      "example": "program: repeat n [forward 120; right 360/n]\nsliders: n=5:3:12:1\nspeed: 4\ndrawn: true"
+      "example": "program: color black yellow; begin_fill; repeat n [forward 100; right 360/n]; end_fill; penup; goto -120 -120; pendown; color purple; set s 4; repeat 24 [forward s; left 90; add s 4]\nsliders: n=5:3:12:1\nheading: 0\nspeed: 12\ndrawn: true"
     },
     "binary": {
       "file": "coding",
