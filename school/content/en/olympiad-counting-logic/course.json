@@ -5,60 +5,178 @@
   "area": "olympiad",
   "level": 2,
   "order": 198,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Count without listing, reason like a detective and see shapes cleverly: the first big ideas of competition maths.",
+  "summary": "Counting with the addition and multiplication principles, arrangements and handshakes, overlaps and Venn diagrams, the pigeonhole principle, knights and knaves, area puzzles and cubes seen from every side.",
+  "overview": [
+    "This course is for curious children aged about seven to eleven who enjoy puzzles, and for the adult who helps them. Every chapter opens with a puzzle: how many outfits can you make from three T-shirts and two pairs of shorts, how many handshakes happen at a party, why must two of thirteen children have birthdays in the same month, who is telling the truth on the island of knights and knaves? Each puzzle leads to one big idea that mathematicians use again and again.",
+    "The ideas are the foundations of competition mathematics: the addition and multiplication principles, counting arrangements and choices, inclusion–exclusion, the pigeonhole principle, careful case-by-case reasoning, cutting and rearranging areas, and seeing solids from different sides. They also train the habits that matter most in any problem: make a plan, try every case, check the answer against every clue. The stage 3 Olympiad courses on combinatorics and geometry build directly on them.",
+    "The chapters can be read in order, but the last two (area and cubes) stand on their own. Each main section teaches one method on two or three problems, from a warm-up to a real competition-style puzzle; the exercises at the end grow harder, with hints and full solutions that explain the idea. Work with paper, coloured pencils and, for the last chapter, a box of building cubes. Let the child try every problem before reading the solution, and ask them to explain their answer aloud."
+  ],
   "prerequisites": [
     "written-methods",
     "angles-and-shapes"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Use the addition and multiplication principles and tree diagrams to count choices without listing them all.",
+    "Count arrangements in a row, prize orders, handshakes and teams, and decide whether order matters.",
+    "Count with overlapping groups using Venn diagrams and inclusion–exclusion for two and three sets.",
+    "Explain the pigeonhole principle and use worst-case thinking to find how many objects guarantee a match.",
+    "Solve knights-and-knaves puzzles and logic grids by testing every case and looking for contradictions.",
+    "Find areas by cutting and rearranging, by equal bases and heights, and by subtracting unshaded parts.",
+    "Count cubes in a stack, read front, side and top views, and count the faces of a painted cube.",
+    "Explain a solution clearly and check it against every condition of the problem."
+  ],
   "chapters": [
     {
       "slug": "ways-of-counting",
       "title": "Ways of counting",
-      "summary": "The addition and multiplication principles, tree diagrams.",
-      "requires": []
+      "summary": "The addition principle for 'this or that', the multiplication principle for 'this and then that', and tree diagrams that show every choice.",
+      "requires": [
+        "written-methods/times-tables-to-12",
+        "olympiad-puzzles/counting-cleverly"
+      ]
     },
     {
       "slug": "arrangements",
       "title": "Arrangements and choices",
-      "summary": "Orders, handshakes, choosing teams.",
-      "requires": []
+      "summary": "Putting things in order, first, second and third prizes, handshakes, and choosing a team when order does not matter.",
+      "requires": [
+        "olympiad-counting-logic/ways-of-counting"
+      ]
     },
     {
       "slug": "overlaps",
       "title": "Overlaps",
-      "summary": "Counting with Venn diagrams, inclusion–exclusion for two and three sets.",
-      "requires": []
+      "summary": "Counting with Venn diagrams: inclusion–exclusion for two and three overlapping groups, and finding the overlap.",
+      "requires": [
+        "olympiad-counting-logic/ways-of-counting",
+        "sorting/sorting-things"
+      ]
     },
     {
       "slug": "pigeonhole",
       "title": "The pigeonhole principle",
-      "summary": "At least two in one box.",
-      "requires": []
+      "summary": "More pigeons than boxes means two share a box: worst-case thinking, the general form and choosing clever boxes.",
+      "requires": [
+        "olympiad-counting-logic/ways-of-counting"
+      ]
     },
     {
       "slug": "logical-reasoning",
       "title": "Logical reasoning",
-      "summary": "Knights and knaves, tables of possibilities.",
-      "requires": []
+      "summary": "Knights who always tell the truth and knaves who always lie, testing every case, logic grids and ordering by clues.",
+      "requires": [
+        "olympiad-puzzles/logic-puzzles"
+      ]
     },
     {
       "slug": "area-puzzles",
       "title": "Area puzzles",
-      "summary": "Cutting and rearranging, equal-area triangles, shaded regions.",
-      "requires": []
+      "summary": "Cutting and rearranging, triangles as half a rectangle, equal-area triangles and shaded regions.",
+      "requires": [
+        "measurement/area"
+      ]
     },
     {
       "slug": "cubes-and-views",
       "title": "Cubes and views",
-      "summary": "Counting cubes, front, side and top views, painted cubes.",
-      "requires": []
+      "summary": "Counting cubes in stacks by layers, front, side and top views, and painted cubes cut into small cubes.",
+      "requires": [
+        "measurement/volume",
+        "angles-and-shapes/3d-shapes-and-nets"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 263,
+      "title": "Cutting and putting back",
+      "detail": "Liu Hui wrote his commentary on The Nine Chapters on the Mathematical Art. He explained areas by cutting a shape into pieces and moving them, without changing the total area: the out-in complementary principle (出入相补).",
+      "people": [
+        "Liu Hui"
+      ]
+    },
+    {
+      "year": 1150,
+      "title": "Counting choices in Lilavati",
+      "detail": "The Indian mathematician Bhaskara II wrote Lilavati, a book of arithmetic with many puzzles. It includes rules for counting how many ways there are to choose some things from a group.",
+      "people": [
+        "Bhaskara II"
+      ]
+    },
+    {
+      "year": 1666,
+      "title": "The art of combinations",
+      "detail": "The young Gottfried Wilhelm Leibniz published Dissertatio de arte combinatoria, a work on counting arrangements and combinations.",
+      "people": [
+        "Gottfried Wilhelm Leibniz"
+      ]
+    },
+    {
+      "year": 1880,
+      "title": "Venn diagrams",
+      "detail": "The English logician John Venn published the overlapping-circle diagrams for showing sets and reasoning that are now named after him.",
+      "people": [
+        "John Venn"
+      ]
+    },
+    {
+      "year": 1933,
+      "title": "The Soma cube",
+      "detail": "The Danish inventor and poet Piet Hein designed the Soma cube: seven pieces made of small cubes that fit together to make a 3 × 3 × 3 cube.",
+      "people": [
+        "Piet Hein"
+      ]
+    },
+    {
+      "year": 1974,
+      "title": "Rubik's cube",
+      "detail": "The Hungarian architect and teacher Ernő Rubik made the first version of his twisting cube puzzle, a 3 × 3 × 3 cube whose layers turn.",
+      "people": [
+        "Ernő Rubik"
+      ]
+    },
+    {
+      "year": 1978,
+      "title": "Knights and knaves",
+      "detail": "The logician Raymond Smullyan published What Is the Name of This Book?, full of puzzles about an island of knights who always tell the truth and knaves who always lie.",
+      "people": [
+        "Raymond Smullyan"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin and Ilia Itenberg",
+      "year": 1996,
+      "note": "For the adult: classic problems and teaching ideas from Russian maths circles, with chapters on combinatorics, the pigeonhole principle and logic."
+    },
+    {
+      "title": "Math Olympiad Contest Problems for Elementary and Middle Schools",
+      "authors": "George Lenchner",
+      "year": 1997,
+      "note": "Hundreds of competition-style problems for children of this age, with solutions and strategies."
+    },
+    {
+      "title": "What Is the Name of This Book?",
+      "authors": "Raymond Smullyan",
+      "year": 1978,
+      "note": "The classic book of knights and knaves and other logic puzzles; good to read together with an older child."
+    },
+    {
+      "title": "Aha! Insight",
+      "authors": "Martin Gardner",
+      "year": 1978,
+      "note": "Illustrated puzzles about counting, logic and shapes, each solved by a single clever idea."
+    },
+    {
+      "title": "How to Solve It",
+      "authors": "George Pólya",
+      "year": 1945,
+      "note": "For the adult: the famous short guide to problem solving — understand the problem, make a plan, carry it out, look back."
+    }
+  ],
   "next": [
     "olympiad-combinatorics-1",
     "olympiad-geometry-1"
