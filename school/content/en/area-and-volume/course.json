@@ -5,60 +5,171 @@
   "area": "geometry",
   "level": 3,
   "order": 260,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "How much space a shape covers or fills: areas of polygons and circles, volumes and surface areas of solids, scale drawings, bearings and converting units.",
+  "summary": "The formulas for the areas of triangles, parallelograms, trapezia and circles and the volumes and surface areas of prisms, cylinders, pyramids, cones and spheres, each with a reason why it works, followed by scale drawings, bearings and converting units of area and volume.",
+  "overview": [
+    "How much paint covers a wall, how much water fills a tank, how much card makes a box, how far apart two towns are on a map? These everyday questions are all about measuring space. This course gives you the formulas for the areas of flat shapes and the volumes and surface areas of solids, and, just as importantly, explains where every formula comes from: most of them follow from the area of a rectangle by cutting shapes up and rearranging the pieces.",
+    "The course starts with triangles, parallelograms and trapezia and with compound shapes made from them. Then comes the circle, the number π and the area of a circle, with arcs and sectors. Volume follows: prisms and cylinders, whose volume is the area of the cross-section times the length, and the surface areas of the same solids found from their nets. Pyramids, cones and spheres complete the set of solids, with Archimedes' beautiful discovery about the sphere and the cylinder. The last two lessons use length, area and volume in the real world: scale drawings, maps and three-figure bearings, and converting between units such as square metres and square centimetres, where many people go wrong.",
+    "Each lesson explains why its rules hold, with fully worked examples, interactive figures and exercises with full solutions. Draw a sketch for every problem, write the formula before you substitute, keep π in your working until the end and always give units: cm for lengths, cm² for areas and cm³ for volumes."
+  ],
   "prerequisites": [
     "measurement",
     "geometric-reasoning"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Explain and use the formulas for the areas of rectangles, triangles, parallelograms and trapezia, and find the areas of compound shapes.",
+    "Calculate the circumference and area of a circle and the lengths of arcs and areas of sectors, giving answers in terms of π or rounded.",
+    "Find the volumes of prisms and cylinders as cross-section area times length, and solve problems about capacity.",
+    "Draw nets and calculate the surface areas of cuboids, prisms and cylinders.",
+    "Use the formulas for the volumes and surface areas of pyramids, cones and spheres, and explain where they come from.",
+    "Read and make scale drawings and maps, and measure and use three-figure bearings, including back bearings.",
+    "Convert between units of area and of volume and capacity, and explain why the conversion factors are squared and cubed."
+  ],
   "chapters": [
     {
       "slug": "area-of-polygons",
       "title": "Area of triangles, parallelograms and trapezia",
-      "summary": "Why the formulas work, compound shapes.",
-      "requires": []
+      "summary": "The area formulas for rectangles, parallelograms, triangles and trapezia, why each one works by cutting and rearranging, and the areas of compound shapes.",
+      "requires": [
+        "measurement/area",
+        "angles-and-shapes/polygons",
+        "expressions-and-equations/formulae"
+      ]
     },
     {
       "slug": "circumference-and-area",
       "title": "Circles",
-      "summary": "Π, circumference and area, arcs and sectors.",
-      "requires": []
+      "summary": "The number π, the circumference and area of a circle and why the formulas hold, answers in terms of π, and the lengths of arcs and areas of sectors.",
+      "requires": [
+        "angles-and-shapes/circles",
+        "area-and-volume/area-of-polygons"
+      ]
     },
     {
       "slug": "prisms-and-cylinders",
       "title": "Volume of prisms and cylinders",
-      "summary": "Cross-section times length.",
-      "requires": []
+      "summary": "Volume as cubes counted in layers, the volume of a cuboid, of any prism as cross-section times length and of a cylinder, and capacity in millilitres and litres.",
+      "requires": [
+        "measurement/volume",
+        "area-and-volume/area-of-polygons",
+        "area-and-volume/circumference-and-area"
+      ]
     },
     {
       "slug": "surface-area",
       "title": "Surface area",
-      "summary": "Nets, prisms and cylinders.",
-      "requires": []
+      "summary": "Nets of solids and the surface areas of cubes, cuboids, prisms and cylinders, with the curved surface of a cylinder unrolled into a rectangle.",
+      "requires": [
+        "angles-and-shapes/3d-shapes-and-nets",
+        "area-and-volume/prisms-and-cylinders"
+      ]
     },
     {
       "slug": "pyramids-cones-spheres",
       "title": "Pyramids, cones and spheres",
-      "summary": "Volume and surface area formulas.",
-      "requires": []
+      "summary": "The volumes of pyramids, cones and spheres, the surface areas of cones and spheres, and the reasons behind the one-third and the four-thirds in the formulas.",
+      "requires": [
+        "area-and-volume/surface-area",
+        "geometric-reasoning/pythagoras"
+      ]
     },
     {
       "slug": "scale-and-bearings",
       "title": "Scale drawings and bearings",
-      "summary": "Maps, scale factors, three-figure bearings.",
-      "requires": []
+      "summary": "Scale drawings and map scales written as ratios, finding real and map distances, three-figure bearings and back bearings.",
+      "requires": [
+        "ratio-and-proportion/ratio",
+        "geometric-reasoning/parallel-lines",
+        "angles-and-shapes/angles-and-turns"
+      ]
     },
     {
       "slug": "units-of-area-and-volume",
       "title": "Converting units of area and volume",
-      "summary": "Why 1 m² = 10 000 cm².",
-      "requires": []
+      "summary": "Why 1 m² = 10 000 cm² and 1 m³ = 1 000 000 cm³, converting areas, volumes and capacities, hectares, and areas on maps.",
+      "requires": [
+        "measurement/units-and-converting",
+        "area-and-volume/prisms-and-cylinders",
+        "integers-and-powers/powers-and-roots"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1650,
+      "title": "The Rhind papyrus",
+      "detail": "The Egyptian scribe Ahmes copied a collection of mathematical problems, now called the Rhind papyrus, in about 1650 BC. It finds the area of a circular field by squaring 8/9 of its diameter, which amounts to taking π to be about 3.16.",
+      "people": ["Ahmes"]
+    },
+    {
+      "year": -250,
+      "title": "Archimedes on the circle and the sphere",
+      "detail": "Archimedes of Syracuse proved that the area of a circle equals that of a right-angled triangle with the radius and the circumference as its shorter sides, showed with polygons of 96 sides that π lies between 3 10/71 and 3 1/7, and proved that a sphere has two-thirds of the volume and of the surface area of the cylinder that just contains it.",
+      "people": ["Archimedes"]
+    },
+    {
+      "year": 263,
+      "title": "Liu Hui's commentary",
+      "detail": "Liu Hui wrote a commentary on The Nine Chapters on the Mathematical Art, whose first chapter gives rules for the areas of fields of many shapes. He explained the rules by cutting and rearranging, and approximated π with regular polygons inscribed in a circle.",
+      "people": ["Liu Hui"]
+    },
+    {
+      "year": 480,
+      "title": "Zu Chongzhi's value of π",
+      "detail": "Zu Chongzhi found that π lies between 3.1415926 and 3.1415927 and gave the fraction 355/113 as a close approximation, a value not improved on for nearly a thousand years.",
+      "people": ["Zu Chongzhi"]
+    },
+    {
+      "year": 1525,
+      "title": "Nets of solids",
+      "detail": "Albrecht Dürer's book on measurement with compasses and ruler, Underweysung der Messung, showed solids unfolded into flat nets that can be cut out and folded up.",
+      "people": ["Albrecht Dürer"]
+    },
+    {
+      "year": 1635,
+      "title": "Cavalieri's principle",
+      "detail": "Bonaventura Cavalieri published his method of indivisibles: two solids whose cross-sections at every height have equal areas have equal volumes. The same principle had been used in China by Zu Geng, the son of Zu Chongzhi, to find the volume of a sphere.",
+      "people": ["Bonaventura Cavalieri", "Zu Geng"]
+    },
+    {
+      "year": 1795,
+      "title": "The metric system",
+      "detail": "France introduced the metric system, with units of area and volume built from the metre, among them the are (100 m², so a hectare is 10 000 m²) and the litre, the volume of a cube of side 10 cm.",
+      "people": []
+    }
+  ],
+  "references": [
+    {
+      "title": "Measurement",
+      "authors": "Paul Lockhart",
+      "year": 2012,
+      "note": "A lively book that explains why the formulas for areas and volumes are true, with problems to think about rather than drill."
+    },
+    {
+      "title": "A History of Pi",
+      "authors": "Petr Beckmann",
+      "year": 1971,
+      "note": "The story of π from the Egyptians and Archimedes to computers, readable by a keen student."
+    },
+    {
+      "title": "The Works of Archimedes",
+      "authors": "Archimedes, edited by T. L. Heath",
+      "year": 1897,
+      "note": "Heath's English edition, including Measurement of a Circle and On the Sphere and Cylinder."
+    },
+    {
+      "title": "Kiselev's Geometry, Book II: Stereometry",
+      "authors": "A. P. Kiselev, adapted by Alexander Givental",
+      "year": 2008,
+      "note": "A classic Russian school course on solid geometry, with careful proofs of the volume and surface area formulas."
+    },
+    {
+      "title": "Introduction to Geometry",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "An Art of Problem Solving textbook for keen students, with chapters on area, circles and three-dimensional shapes and many problems."
+    }
+  ],
   "next": [
     "trigonometry"
   ]
