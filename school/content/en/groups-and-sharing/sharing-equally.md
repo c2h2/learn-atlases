@@ -193,7 +193,7 @@ Deal them: after 4 given each has 1, after 8 each has 2, after 12 each has 3, af
 :::
 :::
 
-::: exercise {#exr-more-people level=3 check="2"}
+::: exercise {#exr-more-people level=3 check="1"}
 12 strawberries are shared between 3 children. Then a fourth child arrives, and the 12 strawberries are shared again between all 4. How many fewer strawberries does each child get now?
 ::: hint
 Work out $12 \div 3$ and $12 \div 4$ first.
