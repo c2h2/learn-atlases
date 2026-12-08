@@ -5,54 +5,162 @@
   "area": "algebra",
   "level": 4,
   "order": 330,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Fractional and negative powers, exponential growth and decay, logarithms, the number e and the equations that link them.",
+  "summary": "Powers with any rational index, the exponential functions that model growth and decay, logarithms as the inverse of powers and their laws, the number e and the natural logarithm, and the use of logs to solve equations and to turn curved data into straight lines.",
+  "overview": [
+    "An exponential is a quantity that is multiplied by the same factor over every equal step of time: money earning compound interest, a population of bacteria doubling every hour, a radioactive sample losing half its mass every few years, a car losing a fixed percentage of its value. A logarithm answers the opposite question — how many times must we multiply by this factor to reach that number? Together they describe growth and decay everywhere in science, finance and computing, and they are the language of the A-level calculus that follows.",
+    "The course starts by giving meaning to powers such as 8^(2/3) and 2^(−3), so that the laws of indices work for every rational index. Then it studies exponential functions, their graphs and their use in growth and decay models. Logarithms are introduced as the inverse of exponentials, first with base 10, and their three laws are proved from the laws of indices. The fifth chapter meets the special number e ≈ 2.718 and the natural logarithm ln, which make continuous growth simple. The last chapter puts everything to work: solving exponential equations and inequalities, fitting models to data, and straightening curved graphs by taking logs.",
+    "Every rule in the course comes from the laws of indices, so make sure those are secure before you start, and come back to them whenever a step looks mysterious. Work through each example with a calculator beside you and check the answers numerically — logarithms are easy to misuse and easy to check. Drag the sliders in the graphs: watching the curve y = a^x change as a passes 1, or seeing a log graph appear as the mirror image of an exponential, makes the algebra much easier to remember."
+  ],
   "prerequisites": [
     "functions-and-graphs",
     "ratio-and-proportion"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Evaluate and simplify expressions with zero, negative and fractional indices, and write roots and reciprocals as powers.",
+    "Sketch the graphs of y = a^x and y = e^x and their transformations, and recognise exponential growth and decay.",
+    "Set up and use exponential models such as compound interest, depreciation and half-life, and interpret their parameters.",
+    "Convert between index form and logarithm form, and evaluate logarithms to any base, including base 10.",
+    "Prove and use the product, quotient and power laws of logarithms and the change-of-base rule.",
+    "Explain where the number e comes from, use the natural logarithm as the inverse of e^x, and work with models of the form A e^(kt).",
+    "Solve exponential and logarithmic equations and inequalities, including equations that reduce to quadratics.",
+    "Use logarithms to turn the relationships y = ax^n and y = ab^x into straight lines and estimate their constants from data."
+  ],
   "chapters": [
     {
       "slug": "rational-indices",
       "title": "Fractional and negative indices",
-      "summary": "Roots as powers, laws of indices.",
-      "requires": []
+      "summary": "What a power with a zero, negative or fractional index means — roots and reciprocals written as powers — and the laws of indices for every rational index.",
+      "requires": [
+        "integers-and-powers/index-laws",
+        "quadratics/surds"
+      ]
     },
     {
       "slug": "exponential-growth",
       "title": "Exponential growth and decay",
-      "summary": "Repeated multiplication, graphs.",
-      "requires": []
+      "summary": "Exponential functions y = a^x and their graphs, and models of growth and decay by repeated multiplication: compound interest, depreciation and half-life.",
+      "requires": [
+        "exponentials-and-logarithms/rational-indices",
+        "ratio-and-proportion/compound-interest",
+        "functions-and-graphs/graph-shapes"
+      ]
     },
     {
       "slug": "logarithms",
       "title": "Logarithms",
-      "summary": "The inverse of a power, log base 10.",
-      "requires": []
+      "summary": "The logarithm as the inverse of a power, converting between index and log form, the graph of y = log_a x, and logarithms to base 10.",
+      "requires": [
+        "exponentials-and-logarithms/exponential-growth",
+        "functions-and-graphs/functions"
+      ]
     },
     {
       "slug": "laws-of-logarithms",
       "title": "Laws of logarithms",
-      "summary": "Product, quotient and power laws, change of base.",
-      "requires": []
+      "summary": "The product, quotient and power laws of logarithms proved from the laws of indices, the change-of-base rule, and their use to simplify and solve.",
+      "requires": [
+        "exponentials-and-logarithms/logarithms",
+        "exponentials-and-logarithms/rational-indices"
+      ]
     },
     {
       "slug": "e-and-ln",
       "title": "e and the natural logarithm",
-      "summary": "Continuous growth, the number e.",
-      "requires": []
+      "summary": "Continuous growth and the number e, the exponential function e^x, the natural logarithm ln x as its inverse, and models of the form A e^(kt).",
+      "requires": [
+        "exponentials-and-logarithms/laws-of-logarithms",
+        "exponentials-and-logarithms/exponential-growth"
+      ]
     },
     {
       "slug": "exponential-equations",
       "title": "Solving exponential equations",
-      "summary": "Using logs, modelling with logs, straight-line graphs of logs.",
-      "requires": []
+      "summary": "Solving exponential equations and inequalities with logs, building models from data, and turning y = ax^n and y = ab^x into straight-line graphs of logs.",
+      "requires": [
+        "exponentials-and-logarithms/laws-of-logarithms",
+        "exponentials-and-logarithms/e-and-ln",
+        "sequences-and-graphs/gradient-and-intercept"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 1544,
+      "title": "Stifel compares two sequences",
+      "detail": "In his Arithmetica integra Michael Stifel set the powers of 2 beside their exponents and noticed that multiplying the powers corresponds to adding the exponents. He extended the table to negative exponents — an idea behind both the laws of indices and logarithms.",
+      "people": [
+        "Michael Stifel"
+      ]
+    },
+    {
+      "year": 1614,
+      "title": "Napier's logarithms",
+      "detail": "John Napier published Mirifici logarithmorum canonis descriptio (Description of the wonderful canon of logarithms), with tables that turned multiplication into addition. His logarithms were not yet to base 10, but the idea spread across Europe within a few years.",
+      "people": [
+        "John Napier"
+      ]
+    },
+    {
+      "year": 1624,
+      "title": "Briggs's common logarithms",
+      "detail": "After discussions with Napier, Henry Briggs proposed logarithms with log 1 = 0 and log 10 = 1 — the base-10 logarithms still on calculators. His Arithmetica logarithmica of 1624 gave the logarithms of the whole numbers 1–20,000 and 90,000–100,000 to 14 decimal places.",
+      "people": [
+        "Henry Briggs"
+      ]
+    },
+    {
+      "year": 1656,
+      "title": "Fractional and negative indices",
+      "detail": "John Wallis's Arithmetica infinitorum worked with negative and fractional indices, treating 1/x as x to the power −1 and the square root of x as x to the power 1/2. Newton used this notation for his binomial series in the 1660s and 1670s.",
+      "people": [
+        "John Wallis",
+        "Isaac Newton"
+      ]
+    },
+    {
+      "year": 1683,
+      "title": "Bernoulli's compound interest problem",
+      "detail": "Jacob Bernoulli asked what happens to a sum earning interest when it is compounded more and more often, and showed that the amount (1 + 1/n)^n stays between 2 and 3 as n grows. The limit is the number now called e.",
+      "people": [
+        "Jacob Bernoulli"
+      ]
+    },
+    {
+      "year": 1748,
+      "title": "Euler's Introductio",
+      "detail": "Leonhard Euler's Introductio in analysin infinitorum treated exponentials and logarithms as functions, defined the logarithm as the inverse of an exponential, used the letter e for the base of natural logarithms and gave its value to many decimal places.",
+      "people": [
+        "Leonhard Euler"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "The standard A-level textbook; its chapter on exponentials and logarithms covers every topic of this course with graded exercises and exam questions."
+    },
+    {
+      "title": "e: The Story of a Number",
+      "authors": "Eli Maor",
+      "year": 1994,
+      "note": "A readable history of e, from compound interest and Napier's logarithms to calculus, with the mathematics explained along the way."
+    },
+    {
+      "title": "Intermediate Algebra",
+      "authors": "Richard Rusczyk, Mathew Crawford",
+      "year": 2008,
+      "note": "Art of Problem Solving textbook with a thorough chapter on exponentials and logarithms and many challenging problems."
+    },
+    {
+      "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+      "authors": "Steven Strogatz",
+      "year": 2012,
+      "note": "Short essays on mathematical ideas for the general reader, including a friendly chapter on logarithms."
+    }
+  ],
   "next": [
     "differentiation"
   ]
