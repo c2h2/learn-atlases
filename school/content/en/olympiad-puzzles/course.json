@@ -5,59 +5,185 @@
   "area": "olympiad",
   "level": 1,
   "order": 80,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Playful puzzles for young problem solvers: clever counting, patterns, number puzzles, logic and pictures that solve problems.",
+  "summary": "The first course of the Olympiad track: counting cleverly, spotting patterns, number pyramids and magic squares, counting shapes in a picture, logic puzzles, matchstick and cutting puzzles, and drawing a picture to solve a word problem.",
+  "overview": [
+    "This course is for a curious child aged about five to seven and the adult who reads with them. Every chapter starts with a puzzle: how many grapes are in the bunch, what comes next, which box hides the marble, how many triangles hide in the picture. The puzzles are small, but each one teaches a real way of thinking that mathematicians use: count in a careful order, look for the rule, try every case, draw a picture.",
+    "Puzzles matter because they teach a child what to do when they do not know what to do. In ordinary sums the method is given; in a puzzle the child has to find it. That builds patience, care and confidence, and it is the start of the problem solving that the later Olympiad courses grow from: clever calculation, classic word problems, counting and logic.",
+    "Each chapter shows one idea on a few puzzles, from a warm-up to a harder one, and ends with exercises that have hints and full answers. Read a section at a time, with paper, counters or matchsticks on the table. Let the child try before you show the answer, and praise good tries and careful checking as much as right answers. Notes for parents and teachers suggest games and the mistakes to expect."
+  ],
   "prerequisites": [
     "counting"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Count objects in a picture without missing any or counting one twice, using rows, groups and ticks.",
+    "Spot the rule in a number or shape pattern, use it to say what comes next, and explain why.",
+    "Solve missing-number puzzles, number pyramids and simple 3 × 3 magic squares.",
+    "Count all the triangles, squares or rectangles in a picture by sorting them by size.",
+    "Solve logic puzzles about who is who, true and false signs, and putting things in order from clues.",
+    "Solve matchstick, folding and cutting puzzles, and explain why a stick cut 3 times makes 4 pieces.",
+    "Draw a simple picture to solve problems about queues, gaps between trees, stairs and ages.",
+    "Explain an answer in words and check it against every clue of the puzzle."
+  ],
   "chapters": [
     {
       "slug": "counting-cleverly",
       "title": "Counting cleverly",
-      "summary": "Counting in groups, counting objects in pictures without missing any or counting one twice.",
-      "requires": []
+      "summary": "Counting in groups and rows, making tens, and counting objects in a picture without missing any or counting one twice.",
+      "requires": [
+        "counting/counting-in-steps"
+      ]
     },
     {
       "slug": "spot-the-pattern",
       "title": "Spot the pattern",
-      "summary": "Number and shape patterns, what comes next and why.",
-      "requires": []
+      "summary": "Number and shape patterns: finding the rule, saying what comes next and explaining why.",
+      "requires": [
+        "olympiad-puzzles/counting-cleverly",
+        "shapes/patterns"
+      ]
     },
     {
       "slug": "number-puzzles",
       "title": "Number puzzles",
-      "summary": "Missing digits, number pyramids, simple magic squares.",
-      "requires": []
+      "summary": "Missing numbers and digits, number pyramids and simple 3 × 3 magic squares.",
+      "requires": [
+        "olympiad-puzzles/spot-the-pattern"
+      ]
     },
     {
       "slug": "counting-shapes",
       "title": "How many shapes?",
-      "summary": "Counting triangles and squares in a picture, systematically.",
-      "requires": []
+      "summary": "Counting all the triangles, squares and rectangles in a picture, systematically, by size.",
+      "requires": [
+        "olympiad-puzzles/counting-cleverly",
+        "shapes/flat-shapes"
+      ]
     },
     {
       "slug": "logic-puzzles",
       "title": "Logic puzzles",
-      "summary": "Who is who, true and false statements, ordering by clues.",
-      "requires": []
+      "summary": "Who is who, true and false statements, and putting things in order from clues.",
+      "requires": [
+        "olympiad-puzzles/number-puzzles"
+      ]
     },
     {
       "slug": "matchsticks-and-cutting",
       "title": "Matchsticks, folding and cutting",
-      "summary": "Move a stick, cut a shape into equal parts.",
-      "requires": []
+      "summary": "Making and changing shapes with sticks, folding and cutting paper, and cutting a shape into equal parts.",
+      "requires": [
+        "olympiad-puzzles/counting-shapes"
+      ]
     },
     {
       "slug": "picture-problems",
       "title": "Draw a picture",
-      "summary": "Queues, stairs, ages: diagrams that solve word problems.",
-      "requires": []
+      "summary": "Queues, trees in a row, stairs, a climbing snail and ages: simple drawings that solve word problems.",
+      "requires": [
+        "olympiad-puzzles/logic-puzzles",
+        "olympiad-puzzles/matchsticks-and-cutting"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1550,
+      "title": "Houses, cats and mice",
+      "detail": "The Rhind papyrus, an Egyptian book of maths problems copied by a scribe called Ahmes, includes a list of 7 houses, 7 cats in each house, 7 mice for each cat and so on: one of the oldest known puzzles about counting in groups.",
+      "people": [
+        "Ahmes"
+      ]
+    },
+    {
+      "year": 800,
+      "title": "Puzzles to sharpen the young",
+      "detail": "A collection of puzzles in Latin, linked to the English scholar Alcuin of York, includes the famous river crossing with a wolf, a goat and cabbages that may not be left alone together.",
+      "people": [
+        "Alcuin of York"
+      ]
+    },
+    {
+      "year": 1202,
+      "title": "Fibonacci's rabbits",
+      "detail": "In his book Liber Abaci, Leonardo of Pisa, known as Fibonacci, asked how many pairs of rabbits there would be month by month. The answer is the pattern 1, 1, 2, 3, 5, 8, 13, …, where each number is the sum of the two before.",
+      "people": [
+        "Fibonacci"
+      ]
+    },
+    {
+      "year": 1514,
+      "title": "A magic square in a picture",
+      "detail": "The German artist Albrecht Dürer put a 4 × 4 magic square into his engraving Melencolia I. The two middle numbers of its bottom row are 15 and 14, the year he made it.",
+      "people": [
+        "Albrecht Dürer"
+      ]
+    },
+    {
+      "year": 1736,
+      "title": "The bridges of Königsberg",
+      "detail": "Leonhard Euler showed that nobody can walk through the city of Königsberg crossing each of its seven bridges exactly once. Only the pieces of land and the bridges between them matter, so the puzzle can be drawn as dots and lines.",
+      "people": [
+        "Leonhard Euler"
+      ]
+    },
+    {
+      "year": 1886,
+      "title": "The Game of Logic",
+      "detail": "Lewis Carroll, the author of Alice's Adventures in Wonderland, published The Game of Logic, a book that teaches reasoning with a board and counters.",
+      "people": [
+        "Lewis Carroll"
+      ]
+    },
+    {
+      "year": 1945,
+      "title": "How to Solve It",
+      "detail": "George Pólya published How to Solve It, a short book about solving problems: understand the problem, make a plan, carry it out, and look back to check.",
+      "people": [
+        "George Pólya"
+      ]
+    },
+    {
+      "year": 1956,
+      "title": "Mathematical Games",
+      "detail": "Martin Gardner began his Mathematical Games column in the magazine Scientific American. He wrote it for about 25 years and shared puzzles with readers all over the world.",
+      "people": [
+        "Martin Gardner"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "The Grapes of Math",
+      "authors": "Greg Tang, illustrated by Harry Briggs",
+      "year": 2001,
+      "note": "Rhyming picture puzzles that ask the child to count objects quickly by spotting clever groups; a perfect partner for the first chapter."
+    },
+    {
+      "title": "Anno's Math Games",
+      "authors": "Mitsumasa Anno",
+      "year": 1987,
+      "note": "Two little characters explore sorting, ordering, comparing and puzzles in gentle picture games."
+    },
+    {
+      "title": "Math Curse",
+      "authors": "Jon Scieszka and Lane Smith",
+      "year": 1995,
+      "note": "A funny picture book in which everything in a child's day turns into a maths problem; good for talking about puzzles in everyday life."
+    },
+    {
+      "title": "Mathematical Circles (Russian Experience)",
+      "authors": "Dmitri Fomin, Sergey Genkin and Ilia Itenberg",
+      "year": 1996,
+      "note": "For the adult: a classic collection of problems and teaching ideas from Russian maths circles, many of which can be simplified for young children."
+    },
+    {
+      "title": "Amusements in Mathematics",
+      "authors": "Henry Ernest Dudeney",
+      "year": 1917,
+      "note": "For the adult: hundreds of classic puzzles about numbers, shapes, cutting and logic by a great English puzzle maker."
+    }
+  ],
   "next": [
     "olympiad-calculation",
     "olympiad-word-problems",
