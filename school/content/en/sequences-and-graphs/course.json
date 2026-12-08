@@ -5,53 +5,145 @@
   "area": "algebra",
   "level": 3,
   "order": 230,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Patterns that grow by steps, and the straight lines that draw them: sequences, coordinates, gradients and graphs.",
+  "summary": "From term-to-term rules and the nth term of a linear sequence to straight-line graphs: plotting lines, gradient and intercept, parallel and perpendicular lines, graphs of real situations, and solving equations by finding where lines meet.",
+  "overview": [
+    "A linear sequence such as $3, 5, 7, 9, \\ldots$ grows by the same step every time. Plot its terms against their positions and the points lie on a straight line; write the rule for the $n$th term, $2n + 1$, and you have the equation of that line. This course follows that connection. It starts with sequences — term-to-term rules, position-to-term rules and special sequences such as square, triangular and Fibonacci numbers — and then moves onto the coordinate grid, where equations become pictures.",
+    "The middle chapters build the language of straight lines. Horizontal and vertical lines have the simplest equations; every other straight line can be written $y = mx + c$, where the gradient $m$ says how steep it is and the intercept $c$ says where it crosses the $y$-axis. From two points you can find the equation of the line through them, and from gradients alone you can tell when two lines are parallel or meet at right angles. The last two chapters put the ideas to work: graphs of journeys, conversions and rates of change, and solving equations — including two equations at once — by reading off where lines cross.",
+    "Each rule comes with a reason, usually a short argument with similar steps or similar triangles. Draw your own sketches as you read, use the figures to move lines and watch their equations change, and check every answer by substituting it back. The exercises at the end of each chapter run from routine practice to reasoning questions, all with full solutions."
+  ],
   "prerequisites": [
     "expressions-and-equations"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Continue sequences from a term-to-term rule, generate terms from a position-to-term rule, and recognise square, cube, triangular and Fibonacci-type sequences.",
+    "Find and use the nth term of a linear sequence, and decide whether a given number is a term of it.",
+    "Plot points and lines in all four quadrants, write the equations of horizontal and vertical lines, and find the midpoint of a line segment.",
+    "Find the gradient of a line from a graph or from two points, and explain the meaning of m and c in y = mx + c.",
+    "Find the equation of a line from its gradient and a point, or from two points, and rearrange equations into the form y = mx + c.",
+    "Use gradients to recognise parallel and perpendicular lines and to find their equations.",
+    "Draw and interpret distance–time graphs, conversion graphs and other real-life graphs, and explain gradient as a rate of change.",
+    "Solve linear equations and pairs of simultaneous equations graphically, and explain why the solution is where the lines meet."
+  ],
   "chapters": [
     {
       "slug": "sequences",
       "title": "Sequences",
-      "summary": "Term-to-term rules, the nth term of a linear sequence, special sequences.",
-      "requires": []
+      "summary": "Term-to-term and position-to-term rules, the nth term of a linear sequence, and special sequences such as square, triangular and Fibonacci numbers.",
+      "requires": [
+        "early-algebra/number-patterns",
+        "expressions-and-equations/algebraic-notation"
+      ]
     },
     {
       "slug": "coordinates-and-lines",
       "title": "Coordinates and lines",
-      "summary": "Horizontal and vertical lines, midpoints, plotting y = 2x + 1.",
-      "requires": []
+      "summary": "Points in four quadrants, horizontal and vertical lines, midpoints of segments, and plotting lines such as y = 2x + 1 from a table of values.",
+      "requires": [
+        "angles-and-shapes/coordinates",
+        "expressions-and-equations/algebraic-notation"
+      ]
     },
     {
       "slug": "gradient-and-intercept",
       "title": "Gradient and intercept",
-      "summary": "Y = mx + c, finding the equation of a line.",
-      "requires": []
+      "summary": "Gradient as rise over run, the meaning of m and c in y = mx + c, and finding the equation of a line from a point and a gradient or from two points.",
+      "requires": [
+        "sequences-and-graphs/coordinates-and-lines",
+        "expressions-and-equations/linear-equations"
+      ]
     },
     {
       "slug": "parallel-and-perpendicular",
       "title": "Parallel and perpendicular lines",
-      "summary": "Gradients, lines through two points.",
-      "requires": []
+      "summary": "Parallel lines have equal gradients, perpendicular gradients multiply to −1, and how to find the equations of such lines through given points.",
+      "requires": [
+        "sequences-and-graphs/gradient-and-intercept"
+      ]
     },
     {
       "slug": "real-life-graphs",
       "title": "Real-life graphs",
-      "summary": "Distance–time graphs, conversion graphs, rates of change.",
-      "requires": []
+      "summary": "Distance–time graphs, conversion graphs and other graphs of real situations, with the gradient read as a rate of change.",
+      "requires": [
+        "sequences-and-graphs/gradient-and-intercept",
+        "measurement/units-and-converting"
+      ]
     },
     {
       "slug": "solving-with-graphs",
       "title": "Solving equations with graphs",
-      "summary": "Where two lines meet, simultaneous equations graphically.",
-      "requires": []
+      "summary": "Solving an equation by finding where two lines meet, and solving pairs of simultaneous linear equations graphically.",
+      "requires": [
+        "sequences-and-graphs/gradient-and-intercept",
+        "expressions-and-equations/linear-equations"
+      ]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": 100,
+      "title": "Figurate numbers",
+      "detail": "Nicomachus of Gerasa's Introduction to Arithmetic describes triangular, square and other polygonal numbers — sequences built from dots arranged in shapes, an idea that goes back to the Pythagoreans.",
+      "people": ["Nicomachus of Gerasa"]
+    },
+    {
+      "year": 1202,
+      "title": "Fibonacci's rabbits",
+      "detail": "Leonardo of Pisa, later called Fibonacci, includes in his Liber Abaci a problem about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, …, in which each term is the sum of the two before.",
+      "people": ["Leonardo of Pisa (Fibonacci)"]
+    },
+    {
+      "year": 1637,
+      "title": "Coordinate geometry",
+      "detail": "René Descartes' La Géométrie, an appendix to his Discourse on Method, shows how to describe curves by equations between two quantities, the idea behind the coordinate grid. Pierre de Fermat worked out similar ideas independently at about the same time.",
+      "people": ["René Descartes", "Pierre de Fermat"]
+    },
+    {
+      "year": 1786,
+      "title": "Graphs of data",
+      "detail": "William Playfair's The Commercial and Political Atlas uses line graphs to show how trade and prices changed over time, one of the first uses of graphs to display real data.",
+      "people": ["William Playfair"]
+    },
+    {
+      "year": 1973,
+      "title": "A catalogue of sequences",
+      "detail": "Neil Sloane publishes A Handbook of Integer Sequences; his collection later grew into the On-Line Encyclopedia of Integer Sequences, which lists hundreds of thousands of sequences.",
+      "people": ["Neil Sloane"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Functions and Graphs",
+      "authors": "I. M. Gelfand, E. G. Glagoleva, E. E. Shnol",
+      "year": 1969,
+      "note": "A short book written for school students on drawing and reading graphs, starting from straight lines; an English translation is published by Birkhäuser and Dover."
+    },
+    {
+      "title": "Introduction to Algebra",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "Art of Problem Solving textbook with chapters on graphing lines, slopes and systems of linear equations, and many challenging problems."
+    },
+    {
+      "title": "The Book of Numbers",
+      "authors": "John H. Conway, Richard K. Guy",
+      "year": 1996,
+      "note": "A richly illustrated tour of number patterns: figurate numbers, Fibonacci numbers and many other famous sequences."
+    },
+    {
+      "title": "The Visual Display of Quantitative Information",
+      "authors": "Edward R. Tufte",
+      "year": 1983,
+      "note": "A classic on how graphs show data well or badly, with Playfair's early graphs among its examples."
+    },
+    {
+      "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+      "authors": "Steven Strogatz",
+      "year": 2012,
+      "note": "Short, lively essays; several explain what graphs, slopes and patterns are for."
+    }
+  ],
   "next": [
     "quadratics",
     "functions-and-graphs"
