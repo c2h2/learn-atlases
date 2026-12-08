@@ -5,66 +5,141 @@
   "area": "algebra",
   "level": 4,
   "order": 310,
-  "tagline": "",
-  "summary": "",
-  "overview": [],
+  "tagline": "Surds, factorising, the quadratic formula, completing the square and the discriminant — the algebra behind every parabola.",
+  "summary": "The core algebra of the last school years: exact roots with surds, three ways to solve a quadratic equation, what the discriminant says about its graph, simultaneous equations with a curve and a line, quadratic inequalities and algebraic fractions.",
+  "overview": [
+    "A quadratic is an expression with an x² in it, and its graph is a parabola: the path of a thrown ball, the shape of a satellite dish, the curve of the profit of a firm against its price. Quadratic equations are the first equations that cannot be solved by undoing one operation at a time, and the methods invented for them — factorising, completing the square and the quadratic formula — are among the oldest pieces of algebra, going back almost four thousand years.",
+    "The course starts with surds, because the roots of most quadratics are irrational and exact answers need square roots written in simplest form. Then come factorising and the three methods of solving. Completing the square shows where the formula comes from and where the parabola turns; the discriminant tells how many roots there are before solving. The last three chapters use these tools: a line meeting a curve (simultaneous equations), the parts of the number line where a quadratic is positive (inequalities), and fractions whose numerator and denominator are polynomials.",
+    "Every chapter mixes reasons with practice. Read the rules and why they work, follow the worked examples line by line, then try the quick checks and the exercises without looking at the solutions. Drag the sliders in the graphs: seeing a parabola move as you change a coefficient is the fastest way to understand what the algebra says."
+  ],
   "prerequisites": [
     "expressions-and-equations",
     "sequences-and-graphs"
   ],
-  "outcomes": [],
+  "outcomes": [
+    "Simplify surds, multiply and divide them, and rationalise denominators of the form √b and a + √b.",
+    "Factorise quadratics of the form x² + bx + c and ax² + bx + c, including the difference of two squares.",
+    "Solve quadratic equations by factorising, by completing the square and with the quadratic formula, giving exact answers in surd form.",
+    "Write a quadratic in completed-square form, read off its turning point and line of symmetry, and derive the quadratic formula.",
+    "Use the discriminant to decide how many real roots a quadratic has and how its graph meets the x-axis.",
+    "Solve pairs of simultaneous equations by elimination and substitution, including one linear and one quadratic equation, and interpret the solutions as intersection points.",
+    "Solve quadratic inequalities with a sketch and write the answers in inequality and set notation.",
+    "Simplify, add, subtract, multiply and divide algebraic fractions, and solve equations that contain them."
+  ],
   "chapters": [
     {
       "slug": "surds",
       "title": "Surds",
-      "summary": "Simplifying, multiplying, rationalising denominators.",
-      "requires": []
+      "summary": "Exact square roots: simplifying surds, multiplying and dividing them, and rationalising denominators.",
+      "requires": ["integers-and-powers/powers-and-roots"]
     },
     {
       "slug": "factorising-quadratics",
       "title": "Factorising quadratics",
-      "summary": "X² + bx + c, ax² + bx + c, difference of two squares.",
-      "requires": []
+      "summary": "Writing x² + bx + c and ax² + bx + c as a product of two brackets, and the difference of two squares.",
+      "requires": ["expressions-and-equations/expanding-brackets", "expressions-and-equations/factorising"]
     },
     {
       "slug": "solving-quadratics",
       "title": "Solving quadratic equations",
-      "summary": "By factorising, by the formula.",
-      "requires": []
+      "summary": "Solving quadratic equations by factorising and with the quadratic formula, and using them in problems.",
+      "requires": ["quadratics/factorising-quadratics", "quadratics/surds"]
     },
     {
       "slug": "completing-the-square",
       "title": "Completing the square",
-      "summary": "Turning points, deriving the quadratic formula.",
-      "requires": []
+      "summary": "Writing a quadratic as a(x + p)² + q, finding the turning point of its graph, and deriving the quadratic formula.",
+      "requires": ["quadratics/solving-quadratics"]
     },
     {
       "slug": "the-discriminant",
       "title": "The discriminant",
-      "summary": "How many roots, graphs of quadratics.",
-      "requires": []
+      "summary": "How b² − 4ac decides the number of real roots, and how it shows on the graph of a quadratic.",
+      "requires": ["quadratics/completing-the-square"]
     },
     {
       "slug": "simultaneous-equations",
       "title": "Simultaneous equations",
-      "summary": "Elimination and substitution, one linear and one quadratic.",
-      "requires": []
+      "summary": "Solving pairs of equations by elimination and substitution, including one linear and one quadratic equation.",
+      "requires": ["quadratics/solving-quadratics", "expressions-and-equations/linear-equations"]
     },
     {
       "slug": "quadratic-inequalities",
       "title": "Quadratic inequalities",
-      "summary": "Solving with a sketch, set notation.",
-      "requires": []
+      "summary": "Solving quadratic inequalities with a sketch of the parabola and writing the answer in set notation.",
+      "requires": ["quadratics/the-discriminant", "expressions-and-equations/inequalities"]
     },
     {
       "slug": "algebraic-fractions",
       "title": "Algebraic fractions",
-      "summary": "Simplifying, adding, solving equations with fractions.",
-      "requires": []
+      "summary": "Simplifying, adding, subtracting, multiplying and dividing algebraic fractions, and solving equations that contain them.",
+      "requires": ["quadratics/factorising-quadratics", "quadratics/solving-quadratics"]
     }
   ],
-  "history": [],
-  "references": [],
+  "history": [
+    {
+      "year": -1800,
+      "title": "Babylonian quadratic problems",
+      "detail": "Old Babylonian clay tablets from around 1800–1600 BC set problems about the side of a square and the sides of a rectangle that we would write as quadratic equations, and solve them with a step-by-step recipe equivalent to completing the square.",
+      "people": []
+    },
+    {
+      "year": -300,
+      "title": "Euclid's geometric algebra",
+      "detail": "Book II of Euclid's Elements proves, with rectangles and squares, identities such as (a + b)² = a² + 2ab + b², and Book X studies incommensurable lengths — the ancestors of surds.",
+      "people": ["Euclid"]
+    },
+    {
+      "year": 628,
+      "title": "Brahmagupta's rule",
+      "detail": "In the Brāhmasphuṭasiddhānta Brahmagupta states a rule in words for solving a quadratic equation, equivalent to the quadratic formula for one root, and gives rules for calculating with negative numbers and zero.",
+      "people": ["Brahmagupta"]
+    },
+    {
+      "year": 820,
+      "title": "Al-Khwarizmi's al-jabr",
+      "detail": "Al-Khwarizmi's book on calculation by al-jabr and al-muqabala sorts quadratic equations into standard types and solves them by completing a square drawn as a picture. The word \"algebra\" comes from its title.",
+      "people": ["Muhammad ibn Musa al-Khwarizmi"]
+    },
+    {
+      "year": 1145,
+      "title": "Algebra reaches Latin Europe",
+      "detail": "Robert of Chester translates al-Khwarizmi's algebra into Latin, bringing the methods for quadratic equations to European scholars.",
+      "people": ["Robert of Chester"]
+    },
+    {
+      "year": 1637,
+      "title": "Modern notation",
+      "detail": "Descartes's La Géométrie writes unknowns as x, y, z, known quantities as a, b, c and powers as x², the notation still used for quadratics today, and links equations with curves.",
+      "people": ["René Descartes"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Edexcel AS and A level Mathematics: Pure Mathematics Year 1/AS",
+      "authors": "Greg Attwood et al.",
+      "year": 2017,
+      "note": "The standard A-level textbook; its early chapters cover surds, quadratics, simultaneous equations and inequalities with many graded exercises."
+    },
+    {
+      "title": "Algebra",
+      "authors": "I. M. Gelfand, A. Shen",
+      "year": 1993,
+      "note": "A short, deep book for strong students: factorising, quadratic equations and inequalities explained with care and wit."
+    },
+    {
+      "title": "Introduction to Algebra",
+      "authors": "Richard Rusczyk",
+      "year": 2007,
+      "note": "Art of Problem Solving textbook with long chapters on quadratics and many problems from easy to competition level."
+    },
+    {
+      "title": "Unknown Quantity: A Real and Imaginary History of Algebra",
+      "authors": "John Derbyshire",
+      "year": 2006,
+      "note": "A readable history of algebra from the Babylonians to modern times, including the story of quadratic equations."
+    }
+  ],
   "next": [
     "functions-and-graphs"
   ]
