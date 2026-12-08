@@ -212,6 +212,10 @@ and examples in `data/widgets.json` and on the Lab page; `tools/WIDGET_GUIDE.md`
 | `gates` | AND, OR, NOT, XOR, NAND, NOR with switches, lamps and truth table; small circuits | `gate` (one gate, reader can switch), `circuit` (`halfadder`, `fulladder` or `S = A XOR B; C = A AND B`), `labels` (`A=Door open; Q=Alarm`), `inputs`, `outputs`, `on`, `table` |
 | `tracer` | tracing a short Python program line by line with variables, output and a trace table | `code` (lines separated by ` \| `; after the `\|` and one space, further spaces indent), `inputs` (values for `input()`), `vars`, `table` (changes / full / none), `maxsteps` |
 | `caesar` | shift ciphers, encrypting/decrypting, brute force | `text`, `shift`, `mode` (encrypt / decrypt), `brute`, `input` |
+| `stackqueue` | stacks and queues, LIFO / FIFO, overflow | `kind` (both / stack / queue), `items`, `values`, `capacity`, `ops` (`push 5; pop; enqueue X; dequeue; peek`) |
+| `fsm` | state machines: turnstile, vending machine, pattern matchers | `states` (`S0=even; S1=odd`), `start`, `accept`, `transitions` (`S0,1,S1; …`), `input` (`1011` or `coin push`), `buttons` |
+| `knn` | classifying by nearest neighbours, the effect of k | `points` (`x,y,group`, 0–10) or `labels` + `classes` + `n` + `seed`, `k`, `query`, `region`, `xlabel`, `ylabel` |
+| `packets` | packet switching, out-of-order arrival, reassembly, resending | `message`, `size`, `lose`, `seed` |
 
 All text a reader sees in these figures comes either from the interface (translated
 automatically) or from your keys: in a Chinese lesson translate `title`, `labels`, word `list`s and

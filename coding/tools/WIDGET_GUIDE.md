@@ -1,11 +1,11 @@
-# School Coding Atlas — figures for this atlas (plan)
+# School Coding Atlas — figures for this atlas
 
 Shared figure types come from the Maths Atlas engine (`data/widgets.json`, refreshed by
 `tools/mkatlas.py`). Types that belong only to this atlas are declared in
 `data/widgets-local.json` (each with `file`, `title`, `zh`, `params`) and implemented in
-`assets/js/widgets/coding.js`; a refresh keeps them. A type is usable in lessons only once it is in
-the catalogue, works in both languages, and passes `node tools/labcheck.js`.
-
+`assets/js/widgets/coding.js`; a refresh keeps them only if the spec lists them (see below). A
+type is usable in lessons only once it is in the catalogue, works in both languages, and passes
+`node tools/labcheck.js`.
 
 How a local type is wired up:
 
@@ -36,6 +36,10 @@ How a local type is wired up:
 | `gates` | one gate with a gate chooser, or a small circuit (half adder, full adder, or one gate per line); switches, wires that light up, lamps, the equations and a truth table whose rows set the switches | `gate`, `circuit`, `inputs`, `outputs`, `labels`, `on`, `choose`, `table` | logic-and-decisions, computer-hardware, computer-architecture |
 | `tracer` | a fixed Python program stepped line by line: highlighted line, condition / loop-variable notes, variables, output, trace table; errors reported like Python | `code`, `inputs`, `vars`, `table`, `maxsteps` | python-1, python-2, programming-techniques |
 | `caesar` | a cipher wheel; encrypt / decrypt a message with a shift slider; all 25 shifts for brute force | `text`, `shift`, `mode`, `brute`, `input` | binary-and-data, networks-and-security |
+| `stackqueue` | a stack and a queue side by side (or one of them): push / pop, enqueue / dequeue, peek, overflow and underflow; or a fixed list of operations stepped through | `kind`, `items`, `values`, `capacity`, `ops` | data-structures |
+| `fsm` | a finite state machine as circles and arrows (vending machine, turnstile, string matcher), fed one symbol at a time by buttons or a fixed input; accepting states, accept / reject, stuck on a missing arrow | `states`, `start`, `accept`, `transitions`, `input`, `buttons` | theory-of-computation |
+| `knn` | points of 2–3 groups (given, or seeded clusters), a new point to drag; its k nearest neighbours vote; optional decision regions; groups differ by shape and colour | `points`, `labels`, `classes`, `n`, `seed`, `k`, `query`, `region`, `xlabel`, `ylabel` | ai-basics, ai-and-machine-learning |
+| `packets` | a message cut into numbered packets crossing a small router network by seeded routes and link times, arriving out of order and reassembled; optionally one is lost and resent | `message`, `size`, `lose`, `seed` | how-the-internet-works, networks-and-security |
 
 The tracer's interpreter runs: assignment (also `a, b = b, a` and `xs[i] = v`), `+= -= *= /= //= %=`,
 int, float, str, bool, list and None values, `+ - * / // % **`, comparisons (chained too), `and or
@@ -45,15 +49,6 @@ not in`, `if / elif / else`, `while`, `for … in range(…)` / a list / a strin
 `insert`, `upper`, `lower`. Not supported: `def`, `return`, slices, f-strings, dictionaries,
 `import`. Run-time errors (`NameError`, `ZeroDivisionError`, `IndexError`, `TypeError`,
 `ValueError`) appear at the line that caused them.
-
-## Still planned
-
-| type | what it shows | used in |
-|---|---|---|
-| `packets` | a message split into numbered packets travelling different routes and reassembled | how-the-internet-works, networks-and-security |
-| `stackqueue` | push / pop and enqueue / dequeue on a stack and a queue | data-structures |
-| `fsm` | a finite state machine (vending machine, turnstile, string matcher) fed one input at a time | theory-of-computation |
-| `knn` | points of two classes, drag a new point and see its k nearest neighbours vote | ai-basics, ai-and-machine-learning |
 
 Rules: no network access, no user code execution with `eval`; every figure is deterministic or
 seeded; text labels come from parameters so the Chinese lesson can translate them.
