@@ -22,9 +22,9 @@ content/zh/<course>/course.json    Chinese overlay (tools/TRANSLATION_GUIDE_ZH.m
 content/zh/<course>/<chapter>.md   Chinese lesson, same block structure as the English one
 ```
 
-**Both languages are part of the lesson.** A chapter is finished only when the English and the
-Chinese files exist and both pass the check. Write the English lesson, then its Chinese version
-(following `tools/TRANSLATION_GUIDE_ZH.md`), before going on to the next chapter.
+**English first.** The English lessons are written first; the Chinese versions are translated
+from them afterwards, following `tools/TRANSLATION_GUIDE_ZH.md`. Write the English so it localises
+easily (metric units, money in £ and p with sensible amounts).
 
 ## 2. course.json
 
