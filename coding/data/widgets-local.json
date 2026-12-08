@@ -306,6 +306,82 @@
         }
       },
       "example": "circuit: halfadder\nlabels: S=Sum; C=Carry\non: A"
+    },
+    "tracer": {
+      "file": "coding",
+      "title": "Program tracer",
+      "zh": "程序跟踪",
+      "desc": "A short Python program run one line at a time. The current line is highlighted; the variables, the output and a trace table (one row per step) update as it goes, and if, while and for lines show the condition or the loop variable. The program is fixed by the lesson and run by a small built-in interpreter (variables, numbers, strings, lists, if / elif / else, while, for … in range, print, input and a few functions), so mistakes such as a NameError or ZeroDivisionError show as Python would report them.",
+      "zh_desc": "一行一行地运行一段简短的 Python 程序。当前行会高亮显示；变量、输出和跟踪表（每步一行）随之更新，if、while、for 行会显示条件的值或循环变量。程序由课文给定，由一个小型内置解释器运行（支持变量、数、字符串、列表、if / elif / else、while、for … in range、print、input 和若干函数），因此 NameError、ZeroDivisionError 等错误会像 Python 一样报告出来。",
+      "params": {
+        "code": {
+          "type": "str",
+          "required": true,
+          "desc": "the program, lines separated by | (one space after | is dropped; further spaces indent), e.g. x = 3 | while x > 0: |     print(x) |     x = x - 1"
+        },
+        "inputs": {
+          "type": "list",
+          "desc": "values typed in for each input() call, in order, e.g. 7; Sam"
+        },
+        "vars": {
+          "type": "list",
+          "desc": "variables shown, in this order (default: all, in order of first use)"
+        },
+        "table": {
+          "type": "enum",
+          "values": [
+            "changes",
+            "full",
+            "none"
+          ],
+          "default": "changes",
+          "desc": "trace table: write a value only when it changes, write every value, or no table"
+        },
+        "maxsteps": {
+          "type": "int",
+          "default": "200",
+          "desc": "stop after this many steps (10–2000), to show a loop that never ends"
+        }
+      },
+      "example": "code: total = 0 | for i in range(1, 5): |     total = total + i |     print(i, total) | print(\"Done\")"
+    },
+    "caesar": {
+      "file": "coding",
+      "title": "Caesar cipher",
+      "zh": "凯撒密码",
+      "desc": "A cipher wheel: the outer ring is the plain alphabet and the inner ring the shifted one. Choose the shift, type a message, and encrypt or decrypt it; letters keep their case and other characters are unchanged. Try all shifts lists all 25 possible decryptions, which is how a Caesar cipher is broken by brute force.",
+      "zh_desc": "密码轮：外圈是明文字母表，内圈是移位后的字母表。选择移位数，输入信息，进行加密或解密；字母保持大小写，其他字符不变。“尝试所有移位”会列出全部 25 种可能的解密结果，这就是用穷举法破解凯撒密码的方法。",
+      "params": {
+        "text": {
+          "type": "str",
+          "default": "HELLO WORLD",
+          "desc": "the message at the start"
+        },
+        "shift": {
+          "type": "int",
+          "default": "3",
+          "desc": "0–25"
+        },
+        "mode": {
+          "type": "enum",
+          "values": [
+            "encrypt",
+            "decrypt"
+          ],
+          "default": "encrypt"
+        },
+        "brute": {
+          "type": "bool",
+          "default": "false",
+          "desc": "start with the list of all shifts shown"
+        },
+        "input": {
+          "type": "bool",
+          "default": "true",
+          "desc": "let the reader type a message"
+        }
+      },
+      "example": "text: Meet me at noon\nshift: 3"
     }
   }
 }

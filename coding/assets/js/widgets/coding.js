@@ -44,6 +44,9 @@
       '.cw-tbl tr[tabindex]{cursor:pointer}',
       '.cw-tbl tr[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}',
       '.cw-scroll{max-height:16em;overflow:auto}',
+      '.cw-code,.cw-out,.cw-mono,.cw-tbl td,.cw input{font-variant-ligatures:none}',
+      '.cw-tbl td{white-space:nowrap}',
+      '.cw-scroll .cw-tbl th{position:sticky;top:0;background:var(--sheet);z-index:1}',
       '.cw-msg{font-weight:600}',
       '.cw-msg.good{color:var(--good)}',
       '.cw-msg.bad{color:var(--bad)}',
@@ -1124,5 +1127,615 @@
       if (fk) { const back = stage.querySelector('[data-fk="' + fk + '"]'); if (back) back.focus(); }
     }
     build();
+  });
+  // ------------------------------------------------------------------ tracer: a tiny interpreter for a small part of Python
+  // Supported: assignment (also a, b = b, a and x[i] = v), += -= *= /= //= %=, int / float / str / bool / list values,
+  // + - * / // % **, comparisons, and / or / not, in, if / elif / else, while, for … in range(…) or a list or string,
+  // break, continue, pass, print, input, len, str, int, float, abs, min, max, round, sum, range, list, ord, chr,
+  // .append .pop .upper .lower. Programs come from the lesson; nothing is passed to eval.
+  class PyErr extends Error {}
+  class PyF { constructor(v) { this.v = v; } }
+  const BREAK = { brk: 1 }, CONT = { cont: 1 };
+  function pyLex(src) {
+    const toks = [];
+    let i = 0;
+    const OPS = ['//=', '**', '//', '==', '!=', '<=', '>=', '+=', '-=', '*=', '/=', '%=', '+', '-', '*', '/', '%', '<', '>', '=', '(', ')', '[', ']', ',', ':', '.'];
+    while (i < src.length) {
+      const c = src[i];
+      if (c === ' ' || c === '\t') { i++; continue; }
+      if (c === '#') break;
+      const rest = src.slice(i);
+      let m;
+      if ((m = /^(\d+\.\d*|\.\d+|\d+)([eE][-+]?\d+)?/.exec(rest))) { toks.push({ t: 'num', v: Number(m[0]), f: /[.eE]/.test(m[0]) }); i += m[0].length; continue; }
+      if ((m = /^[A-Za-z_]\w*/.exec(rest))) { toks.push({ t: 'name', v: m[0] }); i += m[0].length; continue; }
+      if (c === '"' || c === "'") {
+        let j = i + 1, s = '';
+        while (j < src.length && src[j] !== c) {
+          if (src[j] === '\\' && j + 1 < src.length) { const e = src[j + 1]; s += e === 'n' ? '\n' : e === 't' ? '\t' : e; j += 2; } else s += src[j++];
+        }
+        if (j >= src.length) throw new PyErr('SyntaxError: a string is not closed');
+        toks.push({ t: 'str', v: s });
+        i = j + 1;
+        continue;
+      }
+      const op = OPS.find((o) => rest.startsWith(o));
+      if (!op) throw new PyErr('SyntaxError: unexpected “' + c + '”');
+      toks.push({ t: 'op', v: op });
+      i += op.length;
+    }
+    return toks;
+  }
+  function pyParseExpr(toks) {
+    let p = 0;
+    const peek = () => toks[p];
+    const isOp = (v) => toks[p] && toks[p].t === 'op' && toks[p].v === v;
+    const isKw = (v) => toks[p] && toks[p].t === 'name' && toks[p].v === v;
+    const need = (v) => { if (!isOp(v)) throw new PyErr('SyntaxError: expected “' + v + '”'); p++; };
+    function or() { let a = and(); while (isKw('or')) { p++; a = { t: 'or', a, b: and() }; } return a; }
+    function and() { let a = not(); while (isKw('and')) { p++; a = { t: 'and', a, b: not() }; } return a; }
+    function not() { if (isKw('not')) { p++; return { t: 'not', a: not() }; } return cmp(); }
+    function cmp() {
+      const xs = [sum()], ops = [];
+      for (;;) {
+        const tk = peek();
+        if (tk && tk.t === 'op' && ['==', '!=', '<', '>', '<=', '>='].includes(tk.v)) { p++; ops.push(tk.v); }
+        else if (isKw('in')) { p++; ops.push('in'); }
+        else if (isKw('not') && toks[p + 1] && toks[p + 1].v === 'in') { p += 2; ops.push('not in'); }
+        else break;
+        xs.push(sum());
+      }
+      return ops.length ? { t: 'cmp', ops, xs } : xs[0];
+    }
+    function sum() { let a = prod(); while (isOp('+') || isOp('-')) { const op = toks[p++].v; a = { t: 'bin', op, a, b: prod() }; } return a; }
+    function prod() { let a = unary(); while (isOp('*') || isOp('/') || isOp('//') || isOp('%')) { const op = toks[p++].v; a = { t: 'bin', op, a, b: unary() }; } return a; }
+    function unary() { if (isOp('-') || isOp('+')) { const op = toks[p++].v; return { t: 'un', op, a: unary() }; } return power(); }
+    function power() { const a = postfix(); if (isOp('**')) { p++; return { t: 'bin', op: '**', a, b: unary() }; } return a; }
+    function postfix() {
+      let a = atom();
+      for (;;) {
+        if (isOp('(')) {
+          p++;
+          const args = [], kw = {};
+          while (!isOp(')')) {
+            if (toks[p] && toks[p].t === 'name' && toks[p + 1] && toks[p + 1].t === 'op' && toks[p + 1].v === '=') { const k = toks[p].v; p += 2; kw[k] = or(); }
+            else args.push(or());
+            if (!isOp(')')) need(',');
+          }
+          p++;
+          a = { t: 'call', f: a, args, kw };
+        } else if (isOp('[')) { p++; const i = or(); need(']'); a = { t: 'idx', a, i }; }
+        else if (isOp('.')) { p++; const tk = toks[p++]; if (!tk || tk.t !== 'name') throw new PyErr('SyntaxError: expected a method name after .'); a = { t: 'attr', a, n: tk.v }; }
+        else return a;
+      }
+    }
+    function atom() {
+      const tk = toks[p++];
+      if (!tk) throw new PyErr('SyntaxError: the line ends too soon');
+      if (tk.t === 'num') return { t: 'num', v: tk.v, f: tk.f };
+      if (tk.t === 'str') return { t: 'str', v: tk.v };
+      if (tk.t === 'name') {
+        if (tk.v === 'True') return { t: 'const', v: true };
+        if (tk.v === 'False') return { t: 'const', v: false };
+        if (tk.v === 'None') return { t: 'const', v: null };
+        if (['if', 'elif', 'else', 'while', 'for', 'in', 'and', 'or', 'not', 'break', 'continue', 'pass', 'def', 'return', 'import', 'lambda', 'class'].includes(tk.v)) throw new PyErr('SyntaxError: “' + tk.v + '” cannot be used here');
+        return { t: 'name', n: tk.v };
+      }
+      if (tk.v === '(') { const e = or(); if (isOp(',')) { const items = [e]; while (isOp(',')) { p++; if (isOp(')')) break; items.push(or()); } need(')'); return { t: 'tuple', items }; } need(')'); return e; }
+      if (tk.v === '[') { const items = []; while (!isOp(']')) { items.push(or()); if (!isOp(']')) need(','); } p++; return { t: 'list', items }; }
+      throw new PyErr('SyntaxError: unexpected “' + tk.v + '”');
+    }
+    return {
+      list() { const items = [or()]; while (isOp(',')) { p++; items.push(or()); } return items.length === 1 ? items[0] : { t: 'tuple', items }; },
+      expr: or,
+      end() { if (p < toks.length) throw new PyErr('SyntaxError: unexpected “' + toks[p].v + '”'); },
+      get pos() { return p; },
+    };
+  }
+  /** Source lines -> statement tree. Each statement: {ln, k, …}. */
+  function pyParse(lines) {
+    const L = [];
+    lines.forEach((text, i) => {
+      const body = text.replace(/\s+$/, '');
+      if (!body.trim() || body.trim().startsWith('#')) return;
+      const ind = /^ */.exec(body)[0].length;
+      if (/^\s*\t/.test(body)) throw new Error('line ' + (i + 1) + ': use spaces, not tabs, to indent');
+      L.push({ ln: i, ind, text: body.trim() });
+    });
+    let q = 0;
+    function stmt(l) {
+      const err = (e) => { throw new Error('line ' + (l.ln + 1) + ': ' + e.message); };
+      try {
+        const toks = pyLex(l.text);
+        const head = toks[0];
+        const kw = head && head.t === 'name' ? head.v : '';
+        if (['if', 'elif', 'while'].includes(kw)) {
+          const last = toks[toks.length - 1];
+          if (!last || last.v !== ':') throw new PyErr('SyntaxError: ' + kw + ' needs a colon at the end');
+          const P2 = pyParseExpr(toks.slice(1, -1));
+          const cond = P2.expr(); P2.end();
+          return { ln: l.ln, k: kw, cond, src: l.text.replace(/^\w+\s*/, '').replace(/:\s*(#.*)?$/, '').trim() };
+        }
+        if (kw === 'else') { if (toks.length !== 2 || toks[1].v !== ':') throw new PyErr('SyntaxError: write else:'); return { ln: l.ln, k: 'else' }; }
+        if (kw === 'for') {
+          const last = toks[toks.length - 1];
+          if (!last || last.v !== ':') throw new PyErr('SyntaxError: for needs a colon at the end');
+          if (!toks[1] || toks[1].t !== 'name' || !toks[2] || toks[2].v !== 'in') throw new PyErr('SyntaxError: write for name in …:');
+          const P2 = pyParseExpr(toks.slice(3, -1));
+          const it = P2.expr(); P2.end();
+          return { ln: l.ln, k: 'for', v: toks[1].v, it };
+        }
+        if (['break', 'continue', 'pass'].includes(kw) && toks.length === 1) return { ln: l.ln, k: kw };
+        if (['def', 'return', 'import', 'class', 'try', 'with', 'from', 'lambda'].includes(kw)) throw new PyErr('this figure does not run “' + kw + '”');
+        // assignment?
+        let depth = 0, eq = -1;
+        toks.forEach((tk, j) => {
+          if (tk.t !== 'op') return;
+          if ('([' .includes(tk.v)) depth++;
+          else if (')]'.includes(tk.v)) depth--;
+          else if (depth === 0 && eq < 0 && ['=', '+=', '-=', '*=', '/=', '//=', '%='].includes(tk.v)) eq = j;
+        });
+        if (eq > 0) {
+          const op = toks[eq].v;
+          const R = pyParseExpr(toks.slice(eq + 1));
+          const value = R.list(); R.end();
+          const Lp = pyParseExpr(toks.slice(0, eq));
+          const target = Lp.list(); Lp.end();
+          const ok = (t) => t.t === 'name' || t.t === 'idx';
+          if (!(ok(target) || (target.t === 'tuple' && op === '=' && target.items.every((x) => x.t === 'name')))) throw new PyErr('SyntaxError: cannot assign to this');
+          return { ln: l.ln, k: 'assign', op, target, value };
+        }
+        const P2 = pyParseExpr(toks);
+        const e = P2.expr(); P2.end();
+        return { ln: l.ln, k: 'expr', e };
+      } catch (e) { if (e instanceof PyErr) err(e); throw e; }
+    }
+    function block(ind) {
+      const out = [];
+      while (q < L.length) {
+        const l = L[q];
+        if (l.ind < ind) break;
+        if (l.ind > ind) throw new Error('line ' + (l.ln + 1) + ': unexpected indent');
+        q++;
+        const s = stmt(l);
+        if (['if', 'elif', 'else', 'while', 'for'].includes(s.k)) {
+          if (q >= L.length || L[q].ind <= ind) throw new Error('line ' + (l.ln + 1) + ': the lines inside ' + s.k + ' must be indented');
+          s.body = block(L[q].ind);
+        }
+        if (s.k === 'elif' || s.k === 'else') {
+          const prev = out[out.length - 1];
+          let tail = prev && prev.k === 'if' ? prev : null;
+          while (tail && tail.orelse) tail = tail.orelse.k === 'elif' ? tail.orelse : null;
+          if (!prev || prev.k !== 'if' || !tail) throw new Error('line ' + (l.ln + 1) + ': ' + s.k + ' without if');
+          tail.orelse = s;
+          continue;
+        }
+        out.push(s);
+      }
+      return out;
+    }
+    const prog = block(0);
+    if (q < L.length) throw new Error('line ' + (L[q].ln + 1) + ': unexpected indent');
+    return prog;
+  }
+  function pyRepr(v, inner) {
+    if (v === null || v === undefined) return 'None';
+    if (v === true) return 'True';
+    if (v === false) return 'False';
+    if (v instanceof PyF) return Number.isInteger(v.v) && Math.abs(v.v) < 1e16 ? v.v + '.0' : v.v === Infinity ? 'inf' : v.v === -Infinity ? '-inf' : String(v.v);
+    if (typeof v === 'number') return String(v);
+    if (typeof v === 'string') return inner === false ? v : v.includes("'") && !v.includes('"') ? '"' + v + '"' : "'" + v.replace(/'/g, "\\'").replace(/\n/g, '\\n') + "'";
+    if (Array.isArray(v)) return (v.tuple ? '(' : '[') + v.map((x) => pyRepr(x)).join(', ') + (v.tuple ? (v.length === 1 ? ',)' : ')') : ']');
+    return String(v);
+  }
+  const pyStr = (v) => (typeof v === 'string' ? v : pyRepr(v));
+  function pyType(v) {
+    if (v === null || v === undefined) return 'NoneType';
+    if (typeof v === 'boolean') return 'bool';
+    if (v instanceof PyF) return 'float';
+    if (typeof v === 'number') return 'int';
+    if (typeof v === 'string') return 'str';
+    return Array.isArray(v) ? 'list' : 'object';
+  }
+  const isNum = (v) => typeof v === 'number' || typeof v === 'boolean' || v instanceof PyF;
+  const nv = (v) => (v instanceof PyF ? v.v : +v);
+  const mk = (x, f) => { if (f) return new PyF(x); if (!Number.isSafeInteger(x)) throw new PyErr('OverflowError: the number is too big for this figure'); return x; };
+  function truthy(v) { if (v instanceof PyF) return v.v !== 0; if (Array.isArray(v) || typeof v === 'string') return v.length > 0; return !!v; }
+  function pyEq(a, b) {
+    if (isNum(a) && isNum(b)) return nv(a) === nv(b);
+    if (Array.isArray(a) && Array.isArray(b)) return a.length === b.length && a.every((x, i) => pyEq(x, b[i]));
+    return a === b;
+  }
+  function pyRun(prog, inputs, maxSteps) {
+    const env = new Map();
+    const steps = [];
+    let out = '';
+    const inQ = inputs.slice();
+    let stopped = false;
+    const STOP = {};
+    const snap = () => { const m = new Map(); env.forEach((v, k) => m.set(k, pyRepr(v))); return m; };
+    const rec = (ln, note, err) => { steps.push({ ln, vars: snap(), out, note: note || '', err: err || '' }); if (steps.length >= maxSteps && !err) { stopped = true; throw STOP; } };
+    const TE = (m) => new PyErr('TypeError: ' + m);
+    function bin(op, a, b) {
+      if (op === '+') {
+        if (isNum(a) && isNum(b)) return mk(nv(a) + nv(b), a instanceof PyF || b instanceof PyF);
+        if (typeof a === 'string' && typeof b === 'string') { if (a.length + b.length > 10000) throw new PyErr('MemoryError: the string is too long for this figure'); return a + b; }
+        if (Array.isArray(a) && Array.isArray(b)) return a.concat(b);
+        throw TE("can't add " + pyType(a) + ' and ' + pyType(b));
+      }
+      if (op === '*') {
+        if (isNum(a) && isNum(b)) return mk(nv(a) * nv(b), a instanceof PyF || b instanceof PyF);
+        const rep = (s, n) => { if (n * s.length > 10000) throw new PyErr('MemoryError: too long for this figure'); return n > 0 ? s : null; };
+        if (typeof a === 'string' && typeof b === 'number') return rep(a, b) ? a.repeat(b) : '';
+        if (typeof b === 'string' && typeof a === 'number') return rep(b, a) ? b.repeat(a) : '';
+        if (Array.isArray(a) && typeof b === 'number') { rep(a, b); let r = []; for (let i = 0; i < b; i++) r = r.concat(a); return r; }
+        throw TE("can't multiply " + pyType(a) + ' by ' + pyType(b));
+      }
+      if (!isNum(a) || !isNum(b)) throw TE('unsupported operand types for ' + op + ': ' + pyType(a) + ' and ' + pyType(b));
+      const x = nv(a), y = nv(b), f = a instanceof PyF || b instanceof PyF;
+      switch (op) {
+        case '-': return mk(x - y, f);
+        case '/': if (y === 0) throw new PyErr('ZeroDivisionError: division by zero'); return new PyF(x / y);
+        case '//': if (y === 0) throw new PyErr('ZeroDivisionError: integer division by zero'); return mk(Math.floor(x / y), f);
+        case '%': if (y === 0) throw new PyErr('ZeroDivisionError: modulo by zero'); return mk(x - y * Math.floor(x / y), f);
+        case '**': if (!f && y >= 0) return mk(Math.pow(x, y), false); return new PyF(Math.pow(x, y));
+        default: throw TE('unknown operator ' + op);
+      }
+    }
+    function compare(op, a, b) {
+      switch (op) {
+        case '==': return pyEq(a, b);
+        case '!=': return !pyEq(a, b);
+        case 'in': case 'not in': {
+          let r;
+          if (typeof b === 'string') { if (typeof a !== 'string') throw TE("'in <string>' needs a string on the left"); r = b.includes(a); }
+          else if (Array.isArray(b)) r = b.some((x) => pyEq(x, a));
+          else throw TE("argument of type '" + pyType(b) + "' is not iterable");
+          return op === 'in' ? r : !r;
+        }
+        default: {
+          let x, y;
+          if (isNum(a) && isNum(b)) { x = nv(a); y = nv(b); } else if (typeof a === 'string' && typeof b === 'string') { x = a; y = b; } else throw TE("'" + op + "' not supported between " + pyType(a) + ' and ' + pyType(b));
+          return op === '<' ? x < y : op === '>' ? x > y : op === '<=' ? x <= y : x >= y;
+        }
+      }
+    }
+    const toInt = (v) => { if (!isNum(v)) throw TE('expected a number, got ' + pyType(v)); const x = nv(v); if (x !== Math.floor(x)) throw TE("'float' object cannot be interpreted as an integer"); return x; };
+    function index(seq, i) {
+      if (!(typeof seq === 'string' || Array.isArray(seq))) throw TE("'" + pyType(seq) + "' object is not subscriptable");
+      let k = toInt(i);
+      if (k < 0) k += seq.length;
+      if (k < 0 || k >= seq.length) throw new PyErr('IndexError: ' + (typeof seq === 'string' ? 'string' : 'list') + ' index out of range');
+      return k;
+    }
+    function range(args) {
+      const a = args.map(toInt);
+      let [s, e, st] = a.length === 1 ? [0, a[0], 1] : [a[0], a[1], a.length > 2 ? a[2] : 1];
+      if (st === 0) throw new PyErr('ValueError: range() step must not be zero');
+      const r = [];
+      for (let x = s; st > 0 ? x < e : x > e; x += st) { r.push(x); if (r.length > 10000) throw new PyErr('MemoryError: the range is too long for this figure'); }
+      return r;
+    }
+    const BUILTIN = {
+      print(args, kw) { const sep = 'sep' in kw ? pyStr(kw.sep) : ' ', end = 'end' in kw ? pyStr(kw.end) : '\n'; out += args.map(pyStr).join(sep) + end; return null; },
+      input(args) {
+        if (args.length) out += pyStr(args[0]);
+        if (!inQ.length) throw new PyErr('EOFError: no more input (the lesson gives no more values)');
+        const v = inQ.shift();
+        out += v + '\n';
+        return v;
+      },
+      len(args) { const s = args[0]; if (typeof s === 'string' || Array.isArray(s)) return s.length; throw TE("object of type '" + pyType(s) + "' has no len()"); },
+      str(args) { return args.length ? pyStr(args[0]) : ''; },
+      int(args) {
+        const v = args[0];
+        if (typeof v === 'string') { if (!/^\s*[-+]?\d+\s*$/.test(v)) throw new PyErr("ValueError: invalid literal for int(): " + pyRepr(v)); return parseInt(v, 10); }
+        if (!isNum(v)) throw TE('int() needs a number or a string');
+        return Math.trunc(nv(v));
+      },
+      float(args) {
+        const v = args[0];
+        if (typeof v === 'string') { const x = Number(v.trim()); if (!v.trim() || !Number.isFinite(x)) throw new PyErr('ValueError: could not convert string to float: ' + pyRepr(v)); return new PyF(x); }
+        if (!isNum(v)) throw TE('float() needs a number or a string');
+        return new PyF(nv(v));
+      },
+      abs(args) { const v = args[0]; if (!isNum(v)) throw TE('bad operand for abs()'); return mk(Math.abs(nv(v)), v instanceof PyF); },
+      round(args) {
+        const v = args[0], d = args.length > 1 ? toInt(args[1]) : null;
+        if (!isNum(v)) throw TE('round() needs a number');
+        const x = nv(v), k = Math.pow(10, d || 0), y = x * k, fl = Math.floor(y), diff = y - fl;
+        const r = (diff > 0.5 || (diff === 0.5 && fl % 2 !== 0) ? fl + 1 : fl) / k; // round half to even, like Python
+        return d === null ? r : new PyF(r);
+      },
+      min(args) { const xs = args.length === 1 && Array.isArray(args[0]) ? args[0] : args; if (!xs.length) throw new PyErr('ValueError: min() of an empty list'); return xs.reduce((m, x) => (compare('<', x, m) ? x : m)); },
+      max(args) { const xs = args.length === 1 && Array.isArray(args[0]) ? args[0] : args; if (!xs.length) throw new PyErr('ValueError: max() of an empty list'); return xs.reduce((m, x) => (compare('>', x, m) ? x : m)); },
+      sum(args) { if (!Array.isArray(args[0])) throw TE('sum() needs a list'); return args[0].reduce((s, x) => bin('+', s, x), 0); },
+      range(args) { return range(args); },
+      list(args) { const v = args[0]; if (v === undefined) return []; if (typeof v === 'string') return v.split(''); if (Array.isArray(v)) return v.slice(); throw TE('list() needs a list or a string'); },
+      ord(args) { if (typeof args[0] !== 'string' || args[0].length !== 1) throw TE('ord() expected a character'); return args[0].codePointAt(0); },
+      chr(args) { const n = toInt(args[0]); if (n < 0 || n > 0x10ffff) throw new PyErr('ValueError: chr() arg not in range'); return String.fromCodePoint(n); },
+      bool(args) { return truthy(args[0]); },
+    };
+    function method(obj, name, args) {
+      if (Array.isArray(obj)) {
+        if (name === 'append') { if (obj.length >= 10000) throw new PyErr('MemoryError: the list is too long for this figure'); obj.push(args[0]); return null; }
+        if (name === 'pop') { if (!obj.length) throw new PyErr('IndexError: pop from empty list'); if (args.length) { const k = index(obj, args[0]); return obj.splice(k, 1)[0]; } return obj.pop(); }
+        if (name === 'insert') { let k = toInt(args[0]); if (k < 0) k = Math.max(0, k + obj.length); obj.splice(Math.min(k, obj.length), 0, args[1]); return null; }
+      }
+      if (typeof obj === 'string') {
+        if (name === 'upper') return obj.toUpperCase();
+        if (name === 'lower') return obj.toLowerCase();
+      }
+      throw new PyErr("AttributeError: '" + pyType(obj) + "' object has no attribute '" + name + "' in this figure");
+    }
+    function ev(e) {
+      switch (e.t) {
+        case 'num': return e.f ? new PyF(e.v) : e.v;
+        case 'str': return e.v;
+        case 'const': return e.v;
+        case 'name': if (!env.has(e.n)) { if (BUILTIN[e.n]) throw TE(e.n + ' is a function: call it with ( )'); throw new PyErr("NameError: name '" + e.n + "' is not defined"); } return env.get(e.n);
+        case 'list': return e.items.map(ev);
+        case 'tuple': { const r = e.items.map(ev); r.tuple = true; return r; }
+        case 'un': { const v = ev(e.a); if (!isNum(v)) throw TE('bad operand type for unary ' + e.op + ': ' + pyType(v)); return e.op === '-' ? mk(-nv(v), v instanceof PyF) : mk(nv(v), v instanceof PyF); }
+        case 'bin': return bin(e.op, ev(e.a), ev(e.b));
+        case 'and': { const a = ev(e.a); return truthy(a) ? ev(e.b) : a; }
+        case 'or': { const a = ev(e.a); return truthy(a) ? a : ev(e.b); }
+        case 'not': return !truthy(ev(e.a));
+        case 'cmp': {
+          let a = ev(e.xs[0]);
+          for (let i = 0; i < e.ops.length; i++) { const b = ev(e.xs[i + 1]); if (!compare(e.ops[i], a, b)) return false; a = b; }
+          return true;
+        }
+        case 'idx': { const s = ev(e.a); return s[index(s, ev(e.i))]; }
+        case 'call': {
+          const args = e.args.map(ev), kw = {};
+          Object.keys(e.kw).forEach((k) => { kw[k] = ev(e.kw[k]); });
+          if (e.f.t === 'attr') return method(ev(e.f.a), e.f.n, args);
+          if (e.f.t === 'name' && BUILTIN[e.f.n] && !env.has(e.f.n)) return BUILTIN[e.f.n](args, kw);
+          throw TE((e.f.t === 'name' ? "'" + e.f.n + "'" : 'this') + ' is not a function this figure knows');
+        }
+        case 'attr': throw new PyErr('this figure only calls methods, e.g. names.append(x)');
+        default: throw new PyErr('cannot run this expression');
+      }
+    }
+    function assign(t, v) {
+      if (t.t === 'name') env.set(t.n, v);
+      else if (t.t === 'idx') { const s = ev(t.a); if (!Array.isArray(s)) throw TE("'" + pyType(s) + "' object does not support item assignment"); s[index(s, ev(t.i))] = v; }
+    }
+    const condNote = (src, v) => src + ' → ' + pyRepr(v);
+    let curLn = -1;
+    function exec(list) {
+      for (const s of list) {
+        curLn = s.ln;
+        switch (s.k) {
+          case 'assign': {
+            let v = ev(s.value);
+            if (s.op !== '=') v = bin(s.op.slice(0, -1), ev(s.target), v);
+            if (s.target.t === 'tuple') {
+              if (!Array.isArray(v) || v.length !== s.target.items.length) throw new PyErr('ValueError: wrong number of values to unpack');
+              s.target.items.forEach((t, i) => assign(t, v[i]));
+            } else assign(s.target, Array.isArray(v) && v.tuple && s.target.t === 'name' ? v : v);
+            rec(s.ln);
+            break;
+          }
+          case 'expr': ev(s.e); rec(s.ln); break;
+          case 'pass': rec(s.ln); break;
+          case 'break': rec(s.ln); throw BREAK;
+          case 'continue': rec(s.ln); throw CONT;
+          case 'if': {
+            let b = s;
+            for (;;) {
+              if (b.k === 'else') { exec(b.body); break; }
+              curLn = b.ln;
+              const c = truthy(ev(b.cond));
+              rec(b.ln, condNote(b.src, c));
+              if (c) { exec(b.body); break; }
+              if (!b.orelse) break;
+              b = b.orelse;
+            }
+            break;
+          }
+          case 'while': {
+            for (;;) {
+              curLn = s.ln;
+              const c = truthy(ev(s.cond));
+              rec(s.ln, condNote(s.src, c));
+              if (!c) break;
+              try { exec(s.body); } catch (x) { if (x === BREAK) break; if (x === CONT) continue; throw x; }
+            }
+            break;
+          }
+          case 'for': {
+            const it = ev(s.it);
+            if (!(Array.isArray(it) || typeof it === 'string')) throw TE("'" + pyType(it) + "' object is not iterable");
+            const items = typeof it === 'string' ? it.split('') : it.slice();
+            let broke = false;
+            for (const x of items) {
+              env.set(s.v, x);
+              rec(s.ln, s.v + ' = ' + pyRepr(x));
+              try { exec(s.body); } catch (y) { if (y === BREAK) { broke = true; break; } if (y === CONT) continue; throw y; }
+            }
+            if (!broke) rec(s.ln, T('no more items: the loop ends'));
+            break;
+          }
+          default: break;
+        }
+      }
+    }
+    try { exec(prog); }
+    catch (e) {
+      if (e === STOP) { /* step limit */ }
+      else if (e instanceof PyErr) {
+        steps.push({ ln: curLn, vars: snap(), out, note: '', err: e.message });
+      } else if (e === BREAK || e === CONT) { steps.push({ ln: -1, vars: snap(), out, note: '', err: 'SyntaxError: break or continue outside a loop' }); }
+      else throw e;
+    }
+    return { steps, stopped };
+  }
+
+  MA.widget('tracer', (stage, cfg) => {
+    setup(stage, cfg);
+    const src = C.str(cfg.code, 'total = 0 | for i in range(1, 5): |     total = total + i |     print(i, total) | print("Done")');
+    // split on | outside quotes
+    const lines = [];
+    { let cur = '', qch = '';
+      for (const ch of src) {
+        if (qch) { if (ch === qch) qch = ''; cur += ch; } else if (ch === '"' || ch === "'") { qch = ch; cur += ch; } else if (ch === '|') { lines.push(cur); cur = ''; } else cur += ch;
+      }
+      lines.push(cur); }
+    const code = lines.map((l, i) => (i > 0 && l.startsWith(' ') ? l.slice(1) : l).replace(/\s+$/, ''));
+    while (code.length && !code[code.length - 1].trim()) code.pop();
+    const prog = pyParse(code);
+    const inputs = C.list(cfg.inputs);
+    const maxSteps = clamp(C.int(cfg.maxsteps, 200), 10, 2000);
+    const tableMode = C.str(cfg.table, 'changes');
+    if (!['changes', 'full', 'none'].includes(tableMode)) throw new Error('table must be changes, full or none');
+    const run = pyRun(prog, inputs, maxSteps);
+    const steps = run.steps;
+    const order = [];
+    C.list(cfg.vars).forEach((v) => order.push(v));
+    if (!order.length) steps.forEach((s) => s.vars.forEach((_, k) => { if (!order.includes(k)) order.push(k); }));
+    const hasOut = steps.some((s) => s.out);
+
+    const split = el('div', { class: 'cw-split' });
+    stage.append(split);
+    const left = panel(split, T('Program'));
+    left.style.flex = '1 1 300px';
+    const lb = el('div', { style: 'overflow-x:auto' });
+    left.append(lb);
+    const list = codeList(lb);
+    list.set(code.map((t) => ({ text: t || ' ' })), true);
+    const right = panel(split, T('Variables'));
+    right.style.flex = '0 1 240px';
+    const vt = el('table', { class: 'cw-tbl' });
+    right.append(vt);
+    const outBox = el('pre', { class: 'cw-out', 'aria-label': T('Output') });
+    if (hasOut) right.append(el('div', { class: 'cw-h', style: 'margin-top:12px', text: T('Output') }), outBox);
+    const note = el('div', { class: 'cw-panel cw-msg', 'aria-live': 'polite' });
+    stage.append(note);
+    const bar = MA.ui.bar(stage);
+    let tWrap = null, tt = null;
+    if (tableMode !== 'none') {
+      const tp = panel(stage, T('Trace table'));
+      tWrap = el('div', { class: 'cw-scroll', style: 'overflow-x:auto' });
+      tt = el('table', { class: 'cw-tbl' });
+      tWrap.append(tt);
+      tp.append(tWrap);
+    }
+    function show(k) {
+      const s = k > 0 ? steps[k - 1] : null;
+      list.mark((i) => !!s && s.ln === i, s && s.err ? 'bad' : 'on');
+      const prev = k > 1 ? steps[k - 2].vars : new Map();
+      vt.replaceChildren(el('tr', {}, el('th', { text: T('Name') }), el('th', { text: T('Value') })));
+      const vars = s ? s.vars : new Map();
+      order.forEach((n) => {
+        if (!vars.has(n)) return;
+        const ch = prev.get(n) !== vars.get(n);
+        vt.append(el('tr', {}, el('td', { text: n }), el('td', { class: ch ? 'ch' : null, text: vars.get(n) })));
+      });
+      if (!vars.size) vt.append(el('tr', {}, el('td', { colspan: 2, style: 'font-family:var(--font);color:var(--ink-3)', text: T('none yet') })));
+      outBox.textContent = s ? s.out : '';
+      note.classList.toggle('bad', !!(s && s.err));
+      note.classList.toggle('good', k === steps.length && !(s && s.err));
+      if (!s) note.textContent = T('Press Step to run the first line.');
+      else if (s.err) note.textContent = (s.ln >= 0 ? T('Line %d', s.ln + 1) + P(': ') : '') + s.err;
+      else if (k === steps.length) note.textContent = run.stopped ? T('Stopped after %d steps: does the loop ever end?', steps.length) : (s.note ? T('Line %d', s.ln + 1) + P(': ') + s.note + MA.sep : '') + T('The program has finished.');
+      else note.textContent = T('Line %d', s.ln + 1) + (s.note ? P(': ') + s.note : '');
+      if (tt) {
+        tt.replaceChildren(el('tr', {}, el('th', { text: T('Line') }), ...order.map((n) => el('th', { class: 'cw-mono', text: n })), hasOut ? el('th', { text: T('Output') }) : null));
+        for (let j = 0; j < k; j++) {
+          const st = steps[j], pv = j > 0 ? steps[j - 1] : null;
+          const printed = st.out.slice(pv ? pv.out.length : 0).replace(/\n$/, '');
+          tt.append(el('tr', { class: j === k - 1 ? 'on' : null }, el('td', { text: st.ln >= 0 ? String(st.ln + 1) : '' }),
+            ...order.map((n) => {
+              const v = st.vars.get(n), was = pv ? pv.vars.get(n) : undefined;
+              return el('td', { text: v === undefined ? '' : tableMode === 'changes' && v === was ? '' : v });
+            }),
+            hasOut ? el('td', { style: 'white-space:pre', text: st.err ? st.err : printed }) : null));
+        }
+        tWrap.scrollTop = tWrap.scrollHeight;
+      }
+    }
+    player(bar, { count: () => steps.length, show, delay: () => 800 }).go(0);
+  });
+
+  // ------------------------------------------------------------------ caesar
+  MA.widget('caesar', (stage, cfg) => {
+    setup(stage, cfg);
+    let text = C.str(cfg.text, 'HELLO WORLD');
+    let shift = ((C.int(cfg.shift, 3) % 26) + 26) % 26;
+    let mode = C.str(cfg.mode, 'encrypt');
+    if (!['encrypt', 'decrypt'].includes(mode)) throw new Error('mode must be encrypt or decrypt');
+    let brute = C.bool(cfg.brute, false);
+    const AB = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    const conv = (s, k) => s.replace(/[A-Za-z]/g, (ch) => {
+      const up = ch <= 'Z', b = up ? 65 : 97;
+      return String.fromCharCode(b + (((ch.charCodeAt(0) - b + k) % 26) + 26) % 26);
+    });
+    const split = el('div', { class: 'cw-split' });
+    stage.append(split);
+    const left = el('div');
+    left.style.flex = '0 1 300px';
+    split.append(left);
+    const box = svgBox(left, 300, 300, T('Cipher wheel'), 320);
+    const right = panel(split, '');
+    const bar = MA.ui.bar(stage);
+    const bar2 = MA.ui.bar(stage);
+    let bruteBox = null;
+    MA.ui.seg(bar, { options: [['encrypt', T('Encrypt')], ['decrypt', T('Decrypt')]], value: mode, onChange: (v) => { mode = v; draw(); } });
+    const sl = MA.ui.slider(bar, { label: T('Shift'), min: 0, max: 25, step: 1, value: shift, fmt: (v) => String(v), onInput: (v) => { shift = v; draw(); } });
+    if (C.bool(cfg.input, true)) {
+      const t = MA.ui.text(bar2, { label: T('Message'), value: text, width: 260, onChange: (v) => { if (v.length > 200) return T('At most 200 characters.'); text = v; draw(); return null; } });
+      t.input.addEventListener('input', () => { if (t.input.value.length <= 200) { text = t.input.value; draw(); } });
+    }
+    const bt = MA.ui.toggle(bar2, { label: T('Try all shifts'), value: brute, onChange: (v) => { brute = v; draw(); } });
+    function wheel() {
+      const svg = box.svg;
+      svg.replaceChildren();
+      const c = 150, R1 = 136, R2 = 104, R3 = 72;
+      add(svg, 'circle', { cx: c, cy: c, r: R1 + 10, style: 'fill:var(--paper);stroke:var(--rule-2);stroke-width:1.5' });
+      add(svg, 'circle', { cx: c, cy: c, r: (R1 + R2) / 2 - 2, style: 'fill:var(--accent-wash);stroke:var(--rule-2);stroke-width:1.5' });
+      add(svg, 'circle', { cx: c, cy: c, r: R3 + 8, style: 'fill:var(--plot-bg);stroke:var(--rule-2);stroke-width:1.5' });
+      const k = mode === 'encrypt' ? shift : (26 - shift) % 26;
+      const used = new Set(text.toUpperCase().replace(/[^A-Z]/g, '').split(''));
+      for (let i = 0; i < 26; i++) {
+        const a = (i / 26) * 2 * Math.PI - Math.PI / 2;
+        const ca = Math.cos(a), sa = Math.sin(a);
+        add(svg, 'line', { x1: r2(c + (R1 + 10) * Math.cos(a + Math.PI / 26)), y1: r2(c + (R1 + 10) * Math.sin(a + Math.PI / 26)), x2: r2(c + (R3 + 8) * Math.cos(a + Math.PI / 26)), y2: r2(c + (R3 + 8) * Math.sin(a + Math.PI / 26)), style: 'stroke:var(--rule);stroke-width:1' });
+        const from = AB[i], to = AB[(i + k) % 26];
+        const hot = used.has(from);
+        txt(svg, c + R1 * ca, c + R1 * sa, from, { size: 14, weight: hot ? 800 : 600, color: hot ? 'var(--series-1)' : 'var(--ink)' });
+        txt(svg, c + R2 * ca, c + R2 * sa, to, { size: 14, weight: hot ? 800 : 600, color: hot ? 'var(--series-2)' : 'var(--accent-ink)' });
+      }
+      txt(svg, c, c - 14, T('outer → inner'), { size: 11, color: 'var(--ink-3)', weight: 600 });
+      txt(svg, c, c + 8, (mode === 'encrypt' ? '+' : '−') + shift, { size: 22, color: 'var(--ink)', weight: 800 });
+    }
+    function draw() {
+      wheel();
+      const k = mode === 'encrypt' ? shift : -shift;
+      const res = conv(text, k);
+      right.replaceChildren(
+        el('div', { class: 'cw-h', text: mode === 'encrypt' ? T('Plain text') : T('Cipher text') }),
+        el('div', { class: 'cw-big cw-mono', style: 'word-break:break-all;margin-bottom:12px', text: text || ' ' }),
+        el('div', { class: 'cw-h', text: mode === 'encrypt' ? T('Cipher text') : T('Plain text') }),
+        el('div', { class: 'cw-big cw-mono', style: 'word-break:break-all;color:var(--series-2);margin-bottom:12px', 'aria-live': 'polite', text: res || ' ' }),
+        el('div', { class: 'cw-mono', style: 'font-size:.8rem;line-height:1.5;color:var(--ink-2);overflow-x:auto;white-space:pre' , text: AB + '\n' + conv(AB, k) }),
+      );
+      if (bruteBox) bruteBox.remove();
+      bruteBox = null;
+      if (brute) {
+        bruteBox = panel(stage, T('All 25 shifts'));
+        const tbl = el('table', { class: 'cw-tbl' });
+        for (let s = 1; s < 26; s++) {
+          const tr = el('tr', { class: s === shift ? 'on' : null, tabindex: '0', 'aria-label': T('Use shift %d', s) }, el('td', { text: (mode === 'encrypt' ? '+' : '−') + s, style: 'width:3em' }), el('td', { text: conv(text, mode === 'encrypt' ? s : -s) }));
+          const pick = () => { shift = s; sl.set(s); draw(); const back = bruteBox && bruteBox.querySelectorAll('tr')[s - 1]; if (back) back.focus(); };
+          tr.addEventListener('click', pick);
+          tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+          tbl.append(tr);
+        }
+        bruteBox.append(el('div', { class: 'cw-scroll' }, tbl));
+      }
+      bt.set(brute);
+    }
+    draw();
   });
 })();
