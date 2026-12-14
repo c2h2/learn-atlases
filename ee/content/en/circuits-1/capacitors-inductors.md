@@ -40,7 +40,7 @@ Read the law $i = C\,\mathrm dv/\mathrm dt$ in words. The current depends on how
 - A fast change gives a large current, even if the voltage itself is small.
 - A constant current makes the voltage rise in a straight line, with slope $i/C$.
 
-::: example Current and energy for a voltage ramp {#ex-cap}
+::: example Current and charge for a voltage ramp {#ex-cap}
 The voltage across a $100\,\mathrm{\mu F}$ capacitor rises linearly from $0$ to $5\,\mathrm V$ in $10\,\mathrm{ms}$ and then stays constant. Find the current.
 ::: solution
 During the rise $\mathrm dv/\mathrm dt = 5/0.010 = 500\,\mathrm{V/s}$, so $i = 100\times10^{-6}\times500 = 50\,\mathrm{mA}$. Afterwards $\mathrm dv/\mathrm dt = 0$, and the current is zero although the voltage is $5\,\mathrm V$.
@@ -84,7 +84,7 @@ The maximum energy is $\tfrac12(2\times10^{-6})(10)^2 = 100\,\mathrm{\mu J}$. Ch
 f: if(x<0, 0, if(x<2, 5*x, if(x<4, 10, if(x<5, 10*(5-x), 0)))); if(x<0, 0, if(x<2, 10, if(x<4, 0, if(x<5, -20, 0)))); if(x<0, 0, if(x<2, 2.5*x^2, if(x<4, 10, if(x<5, 10*(5-x)^2, 0))))
 x: -0.5, 6
 y: -22, 14
-labels: v\ \text{(V)}; i\ \text{(mA)}; w\ \text{(units of } 10\,\mathrm{\mu J)}
+labels: v\ \text{(V)}; i\ \text{(mA)}; w\ \text{(units of } 10\,\mathrm{\mu J})
 caption: Voltage, current and stored energy of the $2\,\mathrm{\mu F}$ capacitor of the example, against time in milliseconds. The current is the slope of the voltage, so it is a step function: positive while the capacitor charges, zero while the voltage is constant, and twice as large and negative during the fall, which is twice as fast. Voltage and energy are continuous, and the energy returns to zero: nothing has been lost.
 :::
 

@@ -40,7 +40,7 @@ $$ {#eq-plate}
 - 快速的变化产生很大的电流，即使电压本身很小。
 - 恒定电流使电压沿直线上升，斜率为$i/C$。
 
-::: example 斜坡电压下的电流与能量 {#ex-cap}
+::: example 斜坡电压下的电流与电荷 {#ex-cap}
 $100\,\mathrm{\mu F}$电容两端的电压在$10\,\mathrm{ms}$内从$0$线性上升到$5\,\mathrm V$，然后保持不变。求电流。
 ::: solution
 上升期间$\mathrm dv/\mathrm dt = 5/0.010 = 500\,\mathrm{V/s}$，故$i = 100\times10^{-6}\times500 = 50\,\mathrm{mA}$。此后$\mathrm dv/\mathrm dt = 0$，虽然电压为$5\,\mathrm V$，电流却为零。
