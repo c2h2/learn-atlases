@@ -106,9 +106,9 @@
   ],
   "history": [
     {
-      "year": 1875,
+      "year": 1872,
       "title": "The Challenger sails",
-      "detail": "For three and a half years HMS Challenger sounds, samples and analyses the world ocean, discovering that the deep sea floor is deep and flat rather than shallow, finding life at 5500 fathoms, and describing the manganese nodules and red clays; the fifty-volume report defines the discipline.",
+      "detail": "For three and a half years HMS Challenger sounds, samples and analyses the world ocean, discovering that the deep sea floor is deep and flat rather than shallow, finding life at 5500 m, and describing the manganese nodules and red clays; the fifty-volume report defines the discipline.",
       "people": [
         "Charles Wyville Thomson",
         "John Murray"
@@ -117,16 +117,16 @@
     {
       "year": 1904,
       "title": "The Norwegian deep soundings",
-      "detail": "Helland-Hansen and Nansen introduce the cast net, the bottle rosette and the property–property diagram, and show that the water column is stratified, layered and moving rather than the stagnant pond it had been assumed to be.",
+      "detail": "Helland-Hansen and Nansen introduce the reversing water bottle and precise property sections, and show that the water column is stratified, layered and moving rather than the stagnant pond it had been assumed to be.",
       "people": [
         "Björn Helland-Hansen",
         "Fridtjof Nansen"
       ]
     },
     {
-      "year": 1942,
+      "year": 1953,
       "title": "The mid-ocean ridge is a rift valley",
-      "detail": "Heezen, Tharp and Ewing map the floor of the North Atlantic from wartime echo-sounder records, find a valley along the ridge crest and infer that it is a tectonic rift — the observation that turns the ridge system into the site of seafloor spreading.",
+      "detail": "Heezen, Tharp and Ewing map the floor of the North Atlantic from ships' echo-sounder records, find a valley along the ridge crest and infer that it is a tectonic rift — the observation that turns the ridge system into the site of seafloor spreading.",
       "people": [
         "Bruce Heezen",
         "Marie Tharp",
@@ -136,7 +136,7 @@
     {
       "year": 1958,
       "title": "The Gulf Stream described",
-      "detail": "Hans Stommel's *The Gulf Stream: A Physical and Dynamical Description* assembles the observations and the theory of the western boundary current, and his lectures of the period put the abyssal circulation, the vorticity balance and the Southern Ocean at the centre of physical oceanography.",
+      "detail": "Henry Stommel's *The Gulf Stream: A Physical and Dynamical Description* assembles the observations and the theory of the western boundary current, and his lectures of the period put the abyssal circulation, the vorticity balance and the Southern Ocean at the centre of physical oceanography.",
       "people": [
         "Henry Stommel"
       ]
@@ -144,22 +144,22 @@
     {
       "year": 1978,
       "title": "Seasat opens the sea surface to satellites",
-      "detail": "Ninety-five days of radar altimetry, scatterometry and synthetic aperture radar measure the shape of the sea surface to a few centimetres and reveal the geostrophic eddy field and the meanders of the Gulf Stream, beginning the continuous satellite record of sea-surface height.",
+      "detail": "A hundred and five days of radar altimetry, scatterometry and synthetic aperture radar measure the shape of the sea surface to a few centimetres and reveal the geostrophic eddy field and the meanders of the Gulf Stream, beginning the satellite record of sea-surface height.",
       "people": []
     },
     {
-      "year": 1991,
+      "year": 1990,
       "title": "WOCE begins",
       "detail": "The World Ocean Circulation Experiment sails for a decade with the largest observing programme in the history of the subject — some 60 000 hydrographic stations, thousands of drifting floats and moored arrays — and delivers the modern synthesis of the global circulation and its transports.",
       "people": [
-        "James McCartney",
+        "Michael McCartney",
         "Sydney Levitus"
       ]
     },
     {
       "year": 2000,
       "title": "Argo begins to profile the upper ocean",
-      "detail": "The first Argo float is deployed in July 2000; by 2007 an array of nearly 4000 autonomous profilers returns a temperature and salinity profile from 2000 m every ten days, and for the first time the upper ocean is observed continuously and globally.",
+      "detail": "The first Argo float is deployed in July 2000; by 2007 an array of 3000 autonomous profilers returns a temperature and salinity profile from 2000 m every ten days, and for the first time the upper ocean is observed continuously and globally.",
       "people": [
         "Dean Roemmich",
         "Toshio Suga"
@@ -171,16 +171,16 @@
       "detail": "The RAPID-MOCHA array of moorings and a cable transport across 26°N begins continuous observation of the Atlantic meridional overturning; its first decade shows large interannual and decadal variability and no confirmed long-term collapse — an early, and necessary, test of model projections.",
       "people": [
         "Harry Bryden",
-        "Joël Marotzke",
-        "Tor Kanzow"
+        "Jochem Marotzke",
+        "Torsten Kanzow"
       ]
     }
   ],
   "references": [
     {
       "title": "Descriptive Physical Oceanography: An Introduction",
-      "authors": "George L. Talley, Robert E. Pickart, John H. Swift and Ko-ying Tai",
-      "year": 2019,
+      "authors": "Lynne D. Talley, George L. Pickard, William J. Emery and James H. Swift",
+      "year": 2011,
       "note": "The standard advanced text: water masses, circulation, waves and the global observing system, with the property maps that make it concrete."
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "title": "Chemical Oceanography",
-      "authors": "Frank J. Millero and Miriam N. Creamer",
+      "authors": "Frank J. Millero",
       "year": 2013,
       "note": "Seawater chemistry, the carbonate system, redox and trace metals, with the equilibrium constants and their salinity dependence."
     },

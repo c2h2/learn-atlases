@@ -7,7 +7,7 @@
 $$
 \mathrm{CO_2^{*} \rightleftharpoons HCO_3^{-} \rightleftharpoons CO_3^{2-}}, \qquad K_1^{*} = \frac{[\mathrm{H^{+}}][\mathrm{HCO_3^{-}}]}{[\mathrm{CO_2^{*}}]}, \qquad K_2 = \frac{[\mathrm{H^{+}}][\mathrm{CO_3^{2-}}]}{[\mathrm{HCO_3^{-}}]}
 $$
-在25 °C、$S = 35$时，$K_1^{*} \approx 1.5\times10^{-6}$，$K_2 \approx 4.7\times10^{-10}$，所以在海水天然pH为8.1时，三者比例约为$1\% : 88\% : 11\%$。由于$K_2/K_1^{*} \approx 3\times10^{-4}$，海洋处于第二级解离区，即碳酸氢根与碳酸根之间，而这正是溶液抗酸能力最强的pH范围。这不是巧合，而是碳酸盐补偿深度在五十万年间对表层化学的塑造。
+在25 °C、$S = 35$时，$K_1^{*} \approx 1.5\times10^{-6}$，$K_2 \approx 1.0\times10^{-9}$，所以在海水天然pH为8.1时，三者比例约为$1\% : 88\% : 11\%$。由于$K_2/K_1^{*} \approx 7\times10^{-4}$，海洋处于第二级解离区，即碳酸氢根与碳酸根之间，而这正是溶液抗酸能力最强的pH范围。这不是巧合，而是碳酸盐补偿深度在五十万年间对表层化学的塑造。
 
 两个保守量就能确定整个体系；在{DIC、TA、pH、pCO₂、[CO₃²⁻]}中，任意两个都可给出其余三个：
 
@@ -16,9 +16,9 @@ $$
 
 最重要的单个导出量是Revelle因子：
 $$
-R = \frac{\Delta\mathrm{pCO_2}/\mathrm{pCO_2}}{\Delta\mathrm{DIC}/\mathrm{DIC}} \approx 10\text{–}17\ \text{（表层）}, \quad 8\text{–}10\ \text{（深层）},
+R = \frac{\Delta\mathrm{pCO_2}/\mathrm{pCO_2}}{\Delta\mathrm{DIC}/\mathrm{DIC}} \approx 10\text{–}17\ \text{（表层），深层更高},
 $$
-它表示缓冲体系把碳的增加放大为分压变化的程度。$R = 15$意味着DIC增加1%，pCO₂就升高15%。缓冲体系使海洋在pCO₂接近平衡时，仍能容纳五十倍于大气的碳；但也正是由于同一缓冲体系，在表层加入的碳有十分之九又会返回大气。$R$随温度变化，碱度升高、温度降低时减小；海洋吸收的碳越多，$R$越大，所以在每种排放情景下都构成正反馈。
+它表示缓冲体系把碳的增加放大为分压变化的程度。$R = 15$意味着DIC增加1%，pCO₂就升高15%。缓冲体系使海洋在pCO₂接近平衡时，仍能容纳五十倍于大气的碳；但也正是由于同一缓冲体系，在表层加入的碳有十分之九又会返回大气。温度升高、碱度升高时，$R$减小；海洋吸收的碳越多，$R$越大，所以在每种排放情景下都构成正反馈。
 :::
 
 ::: definition 饱和度、补偿深度与碳泵 {#def-saturation}
@@ -26,9 +26,9 @@ $$
 $$
 \Omega = \frac{[\mathrm{Ca^{2+}}][\mathrm{CO_3^{2-}}]}{K_{\mathrm{sp}}^{\prime}} \;=\; \frac{[\mathrm{CO_3^{2-}}]_{\mathrm{measured}}}{[\mathrm{CO_3^{2-}}]_{\mathrm{saturation}}},
 $$
-$\Omega > 1$时过饱和，$\Omega < 1$时具有腐蚀性。$K_{\mathrm{sp}}^{\prime}$随压力增大，随温度升高而减小，所以$\Omega$沿水柱向下降低，其原因有两个且相互独立：呼吸作用增加CO₂，使DIC升高、$[\mathrm{CO_3^{2-}}]$降低；低温高压又使方解石更易溶解。表层海洋的$\Omega_{\mathrm{calcite}} \approx 4$–$5$，$\Omega_{\mathrm{aragonite}} \approx 3$–$4$。文石饱和界面（$\Omega = 1$）在太平洋位于$500$–$1000\ \mathrm{m}$，在大西洋位于$1500$–$2000\ \mathrm{m}$；方解石饱和界面在太平洋位于$1500$–$2500\ \mathrm{m}$，在大西洋位于$2800$–$3800\ \mathrm{m}$；方解石补偿深度（CCD）以下，方解石不能在埋藏中保存，在大西洋为$4500\ \mathrm{m}$，在太平洋为$5000$–$5300\ \mathrm{m}$。
+$\Omega > 1$时过饱和，$\Omega < 1$时具有腐蚀性。$K_{\mathrm{sp}}^{\prime}$随压力增大，随温度升高而减小，所以$\Omega$沿水柱向下降低，其原因有两个且相互独立：呼吸作用增加CO₂，使DIC升高、$[\mathrm{CO_3^{2-}}]$降低；低温高压又使方解石更易溶解。表层海洋的$\Omega_{\mathrm{calcite}} \approx 4$–$5$，$\Omega_{\mathrm{aragonite}} \approx 3$–$4$。文石饱和界面（$\Omega = 1$）在太平洋位于$500$–$1000\ \mathrm{m}$，在大西洋位于$1500$–$2000\ \mathrm{m}$；方解石饱和界面在太平洋位于$1500$–$2500\ \mathrm{m}$，在大西洋位于$2800$–$3800\ \mathrm{m}$；方解石补偿深度（CCD）以下，方解石不能在埋藏中保存，在大西洋为$5000$–$5300\ \mathrm{m}$，在太平洋为$4500\ \mathrm{m}$。
 
-CCD是海洋自身的恒温器，在$10^{5}$–$10^{6}$年的时间尺度上起作用。大气CO₂升高时，深海水中溶解的碳酸盐增加，CCD变浅，碳酸盐埋藏减少，碱度积累，表层海洋吸收多余的CO₂。CO₂降低时，CCD加深，埋藏量超过输入量，碱度下降，CO₂随之回升。同一反馈也通过硅酸盐和碳酸盐风化速率起作用，使中生代和新生代气候在$500$百万年间始终处于宜居范围。它是已知唯一能完全移除人为CO₂的机制，所需时间为$200{,}000$年。
+CCD是海洋自身的恒温器，在$10^{5}$–$10^{6}$年的时间尺度上起作用。大气CO₂升高时，深海水中溶解的碳酸盐增加，CCD变浅，碳酸盐埋藏减少，碱度积累，表层海洋吸收多余的CO₂。CO₂降低时，CCD加深，埋藏量超过输入量，碱度下降，CO₂随之回升。同一反馈也通过硅酸盐和碳酸盐风化速率起作用，使显生宙气候在$500$百万年间始终处于宜居范围。它是已知唯一能完全移除人为CO₂的机制，所需时间为$200{,}000$年。
 
 三种碳泵在表层与海洋内部之间输送碳：
 
@@ -42,13 +42,13 @@ $$
 
 影响大气CO₂的是软组织泵。Redfield化学计量式为
 $$
-106\,\mathrm{CO_2} + 16\,\mathrm{NO_3^{-}} + \mathrm{H_3PO_4} + 122\,\mathrm{H_2O} \;\rightleftharpoons\; (\mathrm{CH_2O})_{106}(\mathrm{NH_3})_{16}(\mathrm{H_3PO_4}) + 138\,\mathrm{O_2},
+106\,\mathrm{CO_2} + 16\,\mathrm{NO_3^{-}} + 16\,\mathrm{H^{+}} + \mathrm{H_3PO_4} + 122\,\mathrm{H_2O} \;\rightleftharpoons\; (\mathrm{CH_2O})_{106}(\mathrm{NH_3})_{16}(\mathrm{H_3PO_4}) + 138\,\mathrm{O_2},
 $$
 它表示，在深处每呼吸一摩尔有机碳，就从表层移走一摩尔碳，并增加$1.3$摩尔的需氧量。模式试验关闭海洋生物过程后，工业化前大气pCO₂升高几十µatm，已发表的范围为$20$到$50\ \mu\mathrm{atm}$；其余部分大多由溶解度泵贡献。
 :::
 
 ::: definition 海洋酸化、人为碳汇与证明它的示踪剂 {#def-acid}
-自1850年以来，人类已排放$\sim 250\ \mathrm{PgC}$，海洋吸收了其中$\sim 175\ \mathrm{PgC}$，占25–30%；目前的吸收速率为$2.6\ \mathrm{PgC\,yr^{-1}}$，相当于全球平均海气通量$0.6\ \mathrm{mol\,m^{-2}\,yr^{-1}}$。使海洋成为碳汇的化学反应，也使海洋变酸：
+自1850年以来，人类已排放$\sim 700\ \mathrm{PgC}$，海洋吸收了其中$\sim 175\ \mathrm{PgC}$，占25–30%；目前的吸收速率为$2.6\ \mathrm{PgC\,yr^{-1}}$，相当于全球平均海气通量$0.6\ \mathrm{mol\,m^{-2}\,yr^{-1}}$。使海洋成为碳汇的化学反应，也使海洋变酸：
 $$
 \mathrm{CO_2 + H_2O + CO_3^{2-} \rightarrow 2\,HCO_3^{-}},
 $$
@@ -61,9 +61,9 @@ $$
 $$
 \begin{array}{lll}
 ^{14}\mathrm{C}\ \text{在海洋 DIC 中} & \text{化石碳不含 }^{14}\mathrm{C} & \text{表层 DIC 已有可测的稀释} \\
-\delta^{13}\mathrm{C}\ \text{在 DIC 和年轮中} & \text{C}_3\text{ 植物 } \delta^{13}\mathrm{C}\approx-25\%\text{，海水 } 0\% & \text{自 }1850\text{ 年起的 Suess 下降 }-0.25\% \\
+\delta^{13}\mathrm{C}\ \text{在 DIC 和年轮中} & \text{C}_3\text{ 植物 } \delta^{13}\mathrm{C}\approx-25\text{‰，海水 } 0\text{‰} & \text{自 }1850\text{ 年起的 Suess 下降} \\
 \text{CFC / SF}_6\ \text{年龄} & \text{人为碳的迁移时间分布} & \text{各水团的通风年龄} \\
-\text{由 TA、O}_2、\mathrm{C}_{\mathrm{app}}\text{ 求人为 DIC} & \text{Grachten 法与反算} & 175\ \mathrm{PgC}\ \text{总量}
+\text{由 TA、O}_2、\mathrm{C}_{\mathrm{app}}\text{ 求人为 DIC} & \text{Gruber 的 }\Delta\mathrm{C}^{*}\text{ 反算法} & 175\ \mathrm{PgC}\ \text{总量}
 \end{array}
 $$
 
@@ -79,7 +79,7 @@ $$
 $$
 碳增加4.8%，分压却升高71%。由于海气通量与$\Delta\mathrm{pCO_2}$成正比，海洋若要保留全部$100$ µmol kg⁻¹，其pCO₂就必须达到$480$，几乎是大气的两倍，这是不可能的。因此，加入的碳大部分留在大气中。储量之比也由此决定：若海洋没有缓冲作用，同样的$100$ µmol kg⁻¹只会使大气CO₂升高约$20$ µatm；加上Revelle缓冲后，则升高$100$ µatm或更多。化石排放的大气留存比例因此是45%，而不是10%。
 
-Revelle因子并非常数。在寒冷、碱度高、富营养盐的副极地海水中为$8$–$10$，在温暖、寡营养的副热带海水中为$15$–$18$，并随海洋在化学上老化而升高。全球平均值已从工业化前的$\sim 10$升至目前的$\sim 12$，模式预测2100年将达到$14$–$16$，这意味着每多排放一吨，海洋吸收的比例就会下降一分。这就是碳循环反馈；在百慕大、夏威夷、ALOHA和SOCAT断面的表层$\mathrm{pCO_2}$时间序列中，已能检测到吸收比例的下降。
+Revelle因子并非常数。在温暖、碱度高、寡营养的副热带海水中为$8$–$10$，在寒冷、富营养盐的极地海水中为$15$–$18$，并随海洋在化学上老化而升高。全球平均值已从工业化前的$\sim 10$升至目前的$\sim 12$，模式预测2100年将达到$14$–$16$，这意味着每多排放一吨，海洋吸收的比例就会下降一分。这就是碳循环反馈；在百慕大、夏威夷、ALOHA和SOCAT断面的表层$\mathrm{pCO_2}$时间序列中，已能检测到吸收比例的下降。
 :::
 :::
 
@@ -97,7 +97,7 @@ $$
 $$
 \Omega = \frac{230}{55} = 4.2 .
 $$
-算术很简单，重要的是数值的含义。海洋中的碳有90%是碳酸氢根，必须先变成碳酸根才能逸出，而碳酸根只占总量的11%。海洋酸化把碳酸根变成碳酸氢根，这就是海洋酸化的全部内容：不是加入了酸，而是消耗了使海洋具有缓冲能力的碱。
+算术很简单，重要的是数值的含义。海洋中的碳有90%是碳酸氢根，必须先获得质子变成CO₂才能逸出，而碳酸根只占总量的11%。海洋酸化把碳酸根变成碳酸氢根，这就是海洋酸化的全部内容：不是加入了酸，而是消耗了使海洋具有缓冲能力的碱。
 
 $\Omega = 4.2$是现代海洋接近工业化前状态的表层值。碱度相同，当$\mathrm{pCO_2} = 560\ \mu\mathrm{atm}$时，$[\mathrm{CO_3^{2-}}] \approx 190$，$\Omega \approx 3.4$；当$\mathrm{pCO_2} = 950$时，分别为$\sim 150$和$\Omega \approx 2.7$。表层海洋的每种钙化生物，都必须克服热力学梯度进行钙化；CO₂每加倍，这一梯度就减弱20%，钙化的代价随之升高。
 :::
@@ -132,7 +132,7 @@ pH下降0.11，相当于酸度增加29%，而本世纪末的预估值接近三�
 $$
 \mathrm{CO_2 + CO_3^{2-} + H_2O \rightarrow 2\,HCO_3^{-}} .
 $$
-[H⁺]增加29%的同时，[$\mathrm{CO_3^{2-}}$]减少16%，$\Omega$也按相同比例下降；决定翼足类壳体是否溶解的是$\Omega$，而不是pH。今天没有任何生物生活在pH为$7.75$的水中。上一次大气CO₂超过$1000\ \mathrm{ppm}$，是在5600万年前的PETM期间，深海碳酸盐在$\sim 10^{4}$年内全部溶解，CCD变浅了$\sim 2\ \mathrm{km}$。
+[H⁺]增加29%的同时，[$\mathrm{CO_3^{2-}}$]减少16%，$\Omega$也按相同比例下降；决定翼足类壳体是否溶解的是$\Omega$，而不是pH。今天的开阔大洋表层水，pH几乎没有低至$7.75$的。上一次大气CO₂超过$1000\ \mathrm{ppm}$，是在5600万年前的PETM期间，深海碳酸盐在$\sim 10^{4}$年内全部溶解，CCD变浅了$\sim 2\ \mathrm{km}$。
 :::
 :::
 
@@ -144,7 +144,7 @@ labels: \Omega_{\mathrm{calcite}}
 caption: 开阔大洋水柱中方解石饱和度随深度的变化，这是化学海洋学中影响最深远的一条曲线。$\Omega$的下降有两个相互独立的原因：呼吸作用增加CO₂，把碳酸根变为碳酸氢根；低温高压提高溶度积。曲线在约$4000\ \mathrm{m}$处穿过$\Omega = 1$，方解石开始溶解；再向下几百米，就是埋藏停止的补偿深度。若把表层值降低20%，整条曲线就向海面移动：文石饱和界面上升到混合层，方解石饱和界面上升$500$–$800\ \mathrm{m}$，模式中的全球CCD变浅$\sim 500\ \mathrm{m}$。这正是从上世纪沉积物捕获器和岩芯顶部断面中看到的特征，也是使PETM碳酸盐记录空白十万年的原因。
 :::
 ::: history
-William Dittmar于1884年根据挑战者号样品确立了海水成分的恒定性。H. W. Harvey于1930年出版《海水的化学与肥力》（*The Chemistry and Fertility of Sea Waters*），把营养盐、氧和碳的分布连成统一的论证。雷德菲尔德（Alfred Redfield）于1934年注意到，海水的氮磷比$16:1$与活浮游生物中的比例相同；1958年，他把这一发现推广为“环境中化学因素的生物控制”，这一篇论文奠定了生物地球化学。1980年代，Hans Oeschger、Ursula Siegenthaler、Bernhard Stauffer和Thomas Stocker从南极冰中恢复了冰期的二氧化碳记录；基林（Charles Keeling）自1958年起测量大气CO₂的上升，并从树轮中测得碳同位素的Suess效应；Pieter Tans利用放射性碳证明缺失的碳来自化石燃料，陆地和海洋碳汇确实存在。布勒克（Wallace Broecker）和Tai-Lai Peng于1982年合著《海洋中的示踪剂》（*Tracers in the Sea*），成为迁移时间碳地球化学的参考手册；Jorge Sarmiento和Nicolas Gruber在1990年代和2000年代据此编制全球人为CO₂储量，现由Christopher Sabine、Toste Tanhua、Rik Wanninkhof及其同事以GLODAP的形式维护。William Berger于1970年代确立了碳酸盐补偿深度的沉积过程，David Archer、Andy Ridgwell和Richard Zeebe则弄清了碱度在$10^{4}$–$10^{5}$年尺度上的中和作用，这决定着化石CO₂的最终归宿。Ken Caldeira和Michael Wickett于2003年发表《人为碳与海洋pH》，Scott Doney、Victoria Fabry、Chris Langdon和Ulf Riebesell于2008年首次综述了生物后果；Nina Bednaršek和Chris Langdon记录了加利福尼亚海流区的翼足类溶解和牡蛎育苗场失败，而那里的海水早已因上升流而具有腐蚀性。Andrew Dickson的热力学常数、SOCAT和表层海洋$f\mathrm{CO_2}$综合、SOCEP和OceanSODA气候态，以及二十五年来GEOTRACES、CLIVAR和GO-SHIP的重复断面，构成了测量的基础设施，使全球海气碳通量的不确定度缩小到$2.6 \pm 0.3\ \mathrm{PgC\,yr^{-1}}$，成为地球系统科学中测得最准的数字之一。
+William Dittmar于1884年根据挑战者号样品确立了海水成分的恒定性。H. W. Harvey于1945年出版《海水的化学与肥力》（*The Chemistry and Fertility of Sea Waters*），把营养盐、氧和碳的分布连成统一的论证。雷德菲尔德（Alfred Redfield）于1934年注意到，海水的氮磷比$16:1$与活浮游生物中的比例相同；1958年，他把这一发现推广为“环境中化学因素的生物控制”，这一篇论文奠定了生物地球化学。1980年代，Hans Oeschger、Ulrich Siegenthaler、Bernhard Stauffer和Thomas Stocker从南极冰中恢复了冰期的二氧化碳记录；基林（Charles Keeling）自1958年起测量大气CO₂的上升，并从树轮中测得碳同位素的Suess效应；Pieter Tans利用放射性碳证明缺失的碳来自化石燃料，陆地和海洋碳汇确实存在。布勒克（Wallace Broecker）和Tsung-Hung Peng于1982年合著《海洋中的示踪剂》（*Tracers in the Sea*），成为迁移时间碳地球化学的参考手册；Jorge Sarmiento和Nicolas Gruber在1990年代和2000年代据此编制全球人为CO₂储量，现由Christopher Sabine、Toste Tanhua、Rik Wanninkhof及其同事以GLODAP的形式维护。Wolfgang Berger于1970年代确立了碳酸盐补偿深度的沉积过程，David Archer、Andy Ridgwell和Richard Zeebe则弄清了碱度在$10^{4}$–$10^{5}$年尺度上的中和作用，这决定着化石CO₂的最终归宿。Ken Caldeira和Michael Wickett于2003年发表《人为碳与海洋pH》，Scott Doney、Victoria Fabry、Chris Langdon和Ulf Riebesell于2008年首次综述了生物后果；Nina Bednaršek和Chris Langdon记录了加利福尼亚海流区的翼足类溶解和牡蛎育苗场失败，而那里的海水早已因上升流而具有腐蚀性。Andrew Dickson的热力学常数、SOCAT和表层海洋$f\mathrm{CO_2}$综合、SOCEP和OceanSODA气候态，以及二十五年来GEOTRACES、CLIVAR和GO-SHIP的重复断面，构成了测量的基础设施，使全球海气碳通量的不确定度缩小到$2.6 \pm 0.3\ \mathrm{PgC\,yr^{-1}}$，成为地球系统科学中测得最准的数字之一。
 :::
 
 ::: warning 化学精确，生物并不精确，而时间尺度又远超任何实验
@@ -234,6 +234,6 @@ $175\times10^{15}/12 = 1.5\times10^{16}\ \mathrm{mol}$，且
 $$
 t = \frac{1.5\times10^{16}}{3\times10^{12}} = 5000\ \mathrm{yr}.
 $$
-文献值比这大二十到四十倍，原因有三。第一，河流碱度只有三分之一是净输入，其余部分在稳态海洋中已与方解石埋藏相平衡。第二，碱度必须到达深海，而深海的混合需要$10^{3}$年；随后大气还要通过表层海洋重新平衡，而表层海洋吸收碳时，Revelle因子会升高。第三，反馈会自行减弱：碱度增加后CCD加深，方解石埋藏增加，在扰动消除之前，碱度净增量就已趋近于零。公允地说，多余的碳有一半在$10^{4}$–$10^{5}$年内中和，基本全部中和需要$10^{5}$年。这一时间比第四纪还长，所以五千六百万年后的今天，沉积记录中仍能看到Pert。
+文献值是它的二到二十倍，原因有三。第一，河流碱度只有三分之一是净输入，其余部分在稳态海洋中已与方解石埋藏相平衡。第二，碱度必须到达深海，而深海的混合需要$10^{3}$年；随后大气还要通过表层海洋重新平衡，而表层海洋吸收碳时，Revelle因子会升高。第三，反馈会自行减弱：碱度增加后CCD加深，方解石埋藏增加，在扰动消除之前，碱度净增量就已趋近于零。公允地说，多余的碳有一半在$10^{4}$–$10^{5}$年内中和，基本全部中和需要$10^{5}$年。这一时间约为全新世的十倍，所以五千六百万年后的今天，沉积记录中仍能看到PETM。
 :::
 :::
