@@ -9,8 +9,8 @@
   "summary": "Geomorphology explains the shape of the land surface and the processes that change it. This course covers weathering and soils, hillslopes and landslides, rivers and drainage networks, glacial and periglacial landscapes, wind and deserts, coasts, and how tectonic uplift, climate and erosion together drive the evolution of landscapes over long timescales.",
   "overview": [
     "Ask why a valley is V-shaped, why a river meanders, why a cliff retreats at a rate you can measure from repeat surveys, or why one hillside is smooth and convex while its neighbour is a wall of broken rock, and you are doing geomorphology. The subject is the study of landforms and of the processes that make and unmake them, on a planet where uplift creates relief and climate and gravity take it away again. Its central quantity is the denudation rate, and its central question is whether a landscape is in equilibrium with the processes acting on it or still adjusting to a change in climate, base level or rock uplift.",
-    "This course is organised by process, because process is what you can measure. It begins with weathering — the chemical and physical preparation of sediment — and with soils, the critical natural resource that takes ten times longer to form than it takes to erode. It then takes up the slopes, where diffusion, creep, wash and rapid failure move material from divide to valley, and the rivers, which sort, transport and deposit sediment and whose profiles, channels and floodplains are the most quantitatively studied landforms on Earth. Groundwater and karst follow, then glaciers and the extraordinary family of glacial landforms, then wind, then coasts, where waves refract around headlands and build and destroy beaches on timescales of a season. The course closes with the two syntheses: drainage basins as integrated systems whose sediment flux can be measured at the outlet and compared with the denudation rate computed from cosmogenic nuclides, and landscape evolution, in which the whole subject becomes a problem in dynamics with a steady state, a threshold and a transient.",
-    "The quantitative content is substantial and deliberately central: stream-power incision, the area–slope relation, the Coulomb and infinite-slope stability criteria, the diffusion equation for hillcrests, wave energy flux, and the exponential decay of soil production with hillslope depth. The mathematics is first-year calculus and a little differential equations; the difficulty is in knowing which process dominates where, and in arguing from landform evidence to process.",
+    "This course is organised by process, because process is what you can measure. It begins with weathering — the chemical and physical preparation of sediment — and with soils, the critical natural resource that takes at least ten times longer to form than it takes to erode. It then takes up the slopes, where diffusion, creep, wash and rapid failure move material from divide to valley, and the rivers, which sort, transport and deposit sediment and whose profiles, channels and floodplains are the most quantitatively studied landforms on Earth. Glaciers and the extraordinary family of glacial landforms follow, then wind, then coasts, where waves refract around headlands and build and destroy beaches on timescales of a season. The course closes with the two syntheses: drainage basins as integrated systems whose sediment flux can be measured at the outlet and compared with the denudation rate computed from cosmogenic nuclides, and landscape evolution, in which the whole subject becomes a problem in dynamics with a steady state, a threshold and a transient.",
+    "The quantitative content is substantial and deliberately central: stream-power incision, the area–slope relation, the Coulomb and infinite-slope stability criteria, the diffusion equation for hillcrests, wave energy flux, and the exponential decay of soil production with soil depth. The mathematics is first-year calculus and a little differential equations; the difficulty is in knowing which process dominates where, and in arguing from landform evidence to process.",
     "Humans are now a dominant geomorphic agent — of erosion rates on cultivated land, of sediment flux to the sea behind dams, of coastlines behind seawalls. The course treats that honestly, with numbers, and separates the physical science from the policy arguments that follow from it."
   ],
   "prerequisites": [
@@ -106,100 +106,104 @@
   "history": [
     {
       "year": 1802,
-      "title": "Hutton's theory of the soil",
-      "detail": "In *Theory of the Earth* James Hutton argues that soils are produced by the weathering of rock and removed by erosion, and that the two proceed at rates that make the present landscape a temporary condition — the first steady-state argument in geomorphology.",
+      "title": "Playfair explains Hutton",
+      "detail": "John Playfair's *Illustrations of the Huttonian Theory of the Earth* makes James Hutton's argument readable: soils are produced by the weathering of rock and carried away by streams, and the close fit of each valley to its river shows that rivers cut the valleys in which they flow.",
       "people": [
+        "John Playfair",
         "James Hutton"
       ]
     },
     {
-      "year": 1877,
-      "title": "The erosion cycle",
-      "detail": "Grove Karl Gilbert's report on the mesas of the American West and, in the same decade, William Morris Davis's scheme of youth, maturity and old age put landforms into a sequence. Davis's model dominated the subject for eighty years and is still the thing the subject had to get away from.",
-      "people": [
-        "William Morris Davis",
-        "Grove Karl Gilbert"
-      ]
-    },
-    {
-      "year": 1909,
-      "title": "A real critique of the erosion cycle",
-      "detail": "Franz Leydecker's paper on the value of the geomorphic approach to physiographic research, translated and reissued in 1953, argues that Davis's stages are not time-dependent and that slope form records the relative rates of slope processes — the modern view, fifty years early.",
-      "people": [
-        "Franz Leydecker"
-      ]
-    },
-    {
-      "year": 1944,
-      "title": "Nature of man's impact on the land",
-      "detail": "George Perkins Marsh's revised *Man and Nature* and, later in the decade, the reaction to the US Dust Bowl force geomorphology to take human-driven erosion rates seriously and to begin measuring them.",
+      "year": 1864,
+      "title": "Human impact on the land",
+      "detail": "George Perkins Marsh's *Man and Nature* documents how clearing forests strips soils and chokes rivers with sediment. The US Dust Bowl of the 1930s later forces the subject to measure human-driven erosion rates and take them seriously.",
       "people": [
         "George Perkins Marsh"
       ]
     },
     {
+      "year": 1877,
+      "title": "The Henry Mountains report",
+      "detail": "Grove Karl Gilbert's *Geology of the Henry Mountains* explains landforms by the balance between weathering, transport and slope, and introduces dynamic equilibrium. From 1889 William Morris Davis's cycle of youth, maturity and old age takes the opposite, historical view and dominates the subject for half a century.",
+      "people": [
+        "Grove Karl Gilbert",
+        "William Morris Davis"
+      ]
+    },
+    {
+      "year": 1909,
+      "title": "The convexity of hilltops",
+      "detail": "Gilbert shows that on a steadily lowered hill covered with creeping soil the flux must grow with distance from the crest, so the slope must steepen downhill and the hilltop must be convex — the idea from which the diffusion model of hillslopes grew in the 1960s.",
+      "people": [
+        "Grove Karl Gilbert"
+      ]
+    },
+    {
       "year": 1945,
+      "title": "The laws of drainage networks",
+      "detail": "Robert Horton's long paper on the erosional development of streams orders channels, gives the laws of stream numbers and lengths and relates drainage density to runoff, and turns the description of river basins into measurement.",
+      "people": [
+        "Robert E. Horton"
+      ]
+    },
+    {
+      "year": 1950,
+      "title": "Peltier's climate diagrams",
+      "detail": "Louis Peltier's paper on the geographic cycle in periglacial regions plots weathering and erosion against mean annual temperature and rainfall and assigns to each climate a characteristic set of processes — a standard starting point for climatic and periglacial geomorphology.",
+      "people": [
+        "Louis Peltier"
+      ]
+    },
+    {
+      "year": 1953,
       "title": "The hydraulic geometry of streams",
-      "detail": "Luna Leopold and Thomas Maddock formalise the downstream relations between width, depth, velocity and drainage area, and with B. F. Miller's 1953 paper on the hydraulic geometry of river channels turn channel form into a quantitative, testable subject.",
+      "detail": "Luna Leopold and Thomas Maddock formalise the power-law relations between a river's width, depth and velocity and its discharge, both at a station and downstream, and turn channel form into a quantitative, testable subject.",
       "people": [
         "Luna Leopold",
         "Thomas Maddock"
       ]
     },
     {
-      "year": 1953,
-      "title": "Peltier's climate diagram",
-      "detail": "Louis Peltier's paper on the role of climate in the development of slopes classifies the world's climates by the balance of frost, moisture and vegetation and assigns to each a characteristic weathering regime and slope process — the standard framework for periglacial geomorphology.",
-      "people": [
-        "Louis Peltier"
-      ]
-    },
-    {
-      "year": 1979,
-      "title": "Slope dependence of soil production and creep",
-      "detail": "Dickson and Kirkby, and in the following decade the model calculations of Dietrich, Wilson and Hovius, establish the coupled soil-production and diffusive-transport model of hillslope evolution that links soil thickness, slope and bedrock lowering.",
-      "people": [
-        "William Dietrich",
-        "Tim Wilson"
-      ]
-    },
-    {
       "year": 1994,
-      "title": "A stream-power law for bedrock incision",
-      "detail": "Howard, Dietrich and Seidl, and then Whipple and Meade, develop the shear-stress-based incision law and show that it predicts the concave equilibrium profiles observed in mountain rivers, moving channel-profile analysis from description to dynamics.",
+      "title": "A detachment-limited law for bedrock incision",
+      "detail": "Building on his work with Gordon Kerby of 1983, Alan Howard puts a stream-power type incision law into a model of a whole drainage basin. It predicts the concave equilibrium profiles observed in mountain rivers, and with Whipple and Tucker's analysis of 1999 it moves channel-profile analysis from description to dynamics.",
       "people": [
         "Alan Howard",
-        "William Dietrich",
-        "Todd Whipple"
+        "Gordon Kerby",
+        "Kelin Whipple",
+        "Gregory Tucker"
       ]
     },
     {
-      "year": 2001,
-      "title": "Cosmogenic nuclides date a landscape",
-      "detail": "The application of in-situ-produced ¹⁰Be in quartz to catchment-average denudation rates, consolidated by Bierman and Caffee's edited volume of that year, gives geomorphology its first direct measurement of long-term erosion over 10³–10⁵ years.",
+      "year": 1996,
+      "title": "Cosmogenic nuclides measure a catchment",
+      "detail": "Following Brown and colleagues in 1995, papers by Bierman and Steig and by Granger, Kirchner and Finkel show that the ¹⁰Be in river sand gives the average denudation rate of the catchment upstream over 10³–10⁵ years. In 1997 Heimsath and colleagues use the same nuclides to measure soil production beneath soils of different depth.",
       "people": [
-        "Marcus Caffee",
-        "Paul Bierman"
+        "Erik Brown",
+        "Paul Bierman",
+        "Eric Steig",
+        "Darryl Granger",
+        "Arjun Heimsath"
       ]
     }
   ],
   "references": [
     {
-      "title": "Global Geomorphology: Introduction to the Study of Landscapes",
-      "authors": "Mike Summerfield",
+      "title": "Global Geomorphology: An Introduction to the Study of Landforms",
+      "authors": "Michael A. Summerfield",
       "year": 1991,
       "note": "The process-and-structure framework, a global survey of landform regions, and the best treatment of landscape evolution and steady state."
     },
     {
-      "title": "Geomorphology and Global Tectonics",
-      "authors": "Karl-Heinz Wegmann (ed., after Tricart and Cailleux)",
-      "year": 1967,
-      "note": "The classic climate-and-structure classification of the world's morphogenetic regions; historically important and still useful for the zonal schemes."
+      "title": "Introduction to Climatic Geomorphology",
+      "authors": "Jean Tricart and André Cailleux",
+      "year": 1972,
+      "note": "The classic climatic classification of the world's morphogenetic regions; historically important and still useful for the zonal schemes."
     },
     {
       "title": "Geomorphology: The Mechanics and Chemistry of Landscapes",
-      "authors": "Jon D. Pelletier",
-      "year": 2008,
+      "authors": "Robert S. Anderson and Suzanne P. Anderson",
+      "year": 2010,
       "note": "The quantitative route in: slope stability, debris flows, stream incision, dune and hillcrest dynamics, all derived from first principles with exercises."
     },
     {
@@ -209,28 +213,28 @@
       "note": "Written from the Libyan desert and still read today; the origin of the transport laws and of the idea that a dune is a bedform."
     },
     {
-      "title": "Karst Geomorphology",
+      "title": "Karst Geomorphology and Hydrology",
       "authors": "Derek Ford and Paul Williams",
-      "year": 1987,
+      "year": 1989,
       "note": "The standard treatment of dissolutional landforms, conduit hydrology and the speleothem record."
     },
     {
       "title": "Landslides: Investigation and Mitigation",
-      "authors": "Randolph L. Schuster and Robert L. Higman (eds.)",
+      "authors": "A. Keith Turner and Robert L. Schuster (eds.)",
       "year": 1996,
       "note": "Special Report 247 of the Transportation Research Board: classification, investigation and the practice of stability assessment."
     },
     {
-      "title": "Cosmogenic Nuclides: Principles, Concepts and a Practical Guide to the Field",
-      "authors": "David Small",
-      "year": 2019,
-      "note": "The practical route into ¹⁰Be and ²⁶Al exposure and inheritance dating, and hence into long-term denudation rates."
+      "title": "Cosmogenic Nuclides: Principles, Concepts and Applications in the Earth Surface Sciences",
+      "authors": "Tibor J. Dunai",
+      "year": 2010,
+      "note": "The practical route into ¹⁰Be and ²⁶Al exposure and burial dating, and hence into long-term denudation rates."
     },
     {
-      "title": "River Sedimentology",
-      "authors": "L. E. Frostick and John Lewin",
-      "year": 2017,
-      "note": "The fluvial record: channel process and form, sediment transport and the interpretation of alluvial successions."
+      "title": "Fluvial Forms and Processes: A New Perspective",
+      "authors": "David Knighton",
+      "year": 1998,
+      "note": "Rivers from drainage network to channel: hydraulics, sediment transport, channel form and pattern, and channel change through time."
     },
     {
       "title": "Beach Processes and Sedimentation",
@@ -239,8 +243,8 @@
       "note": "The quantitative coast: waves, longshore transport, equilibrium profiles and the mathematics of littoral drift."
     },
     {
-      "title": "Glacial Geology and Geomorphology",
-      "authors": "Andrew Bennett and David Glasser",
+      "title": "Glacial Geology: Ice Sheets and Landforms",
+      "authors": "Matthew R. Bennett and Neil F. Glasser",
       "year": 2009,
       "note": "The standard modern account of glacial landsystems, subglacial processes and ice-marginal landforms."
     }
