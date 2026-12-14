@@ -311,12 +311,12 @@ For each, say whether Tom may put it on his public website about birds, and what
 :::
 
 ::: exercise Choose the text colour {level=3}
-A button has the background colour `#3366cc`. Its relative luminance is about 0.146. Should its text be white ($L = 1$) or black ($L = 0$)? Work out both contrast ratios and decide. Then find, to the nearest whole number, the luminance a background must have for white and black text to have *equal* contrast with it.
+A button has the background colour `#3366cc`. Its relative luminance is about 0.146. Should its text be white ($L = 1$) or black ($L = 0$)? Work out both contrast ratios and decide. Then find, to two decimal places, the luminance a background must have for white and black text to have *equal* contrast with it.
 
 ::: solution
 White: $\frac{1.05}{0.146 + 0.05} = \frac{1.05}{0.196} \approx 5.4$. Black: $\frac{0.146 + 0.05}{0.05} = \frac{0.196}{0.05} \approx 3.9$. White passes AA for normal text and black does not, so the text should be white. (A precise calculation gives a luminance of 0.1457 and a contrast of 5.37 with white.)
 
-For equal contrast, $\frac{1.05}{L + 0.05} = \frac{L + 0.05}{0.05}$, so $(L + 0.05)^2 = 0.0525$, $L + 0.05 \approx 0.229$, and $L \approx 0.18$ — about the luminance of the grey `#767676`. Backgrounds darker than this suit white text, lighter ones black text; near it, neither reaches 4.5, as $\sqrt{21} \approx 4.58$ is the most both can achieve at once.
+For equal contrast, $\frac{1.05}{L + 0.05} = \frac{L + 0.05}{0.05}$, so $(L + 0.05)^2 = 0.0525$, $L + 0.05 \approx 0.229$, and $L \approx 0.18$ — about the luminance of the grey `#767676`. Backgrounds darker than this suit white text, lighter ones black text; at that luminance both have a contrast of $\sqrt{21} \approx 4.58$, so both only just pass 4.5. On every background, then, at least one of black and white passes AA.
 :::
 :::
 
