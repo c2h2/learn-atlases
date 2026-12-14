@@ -1,0 +1,77 @@
+{
+ "route_note": "早晨服用elexacaftor/tezacaftor/依伐卡托片，晚上加服一片依伐卡托，与含脂肪食物同服；幼儿用颗粒剂",
+ "tagline": "三联CFTR调节剂，可治疗约90%的囊性纤维化患者",
+ "summary": "Elexacaftor/tezacaftor/依伐卡托是由两种CFTR校正剂和一种增强剂组成的三联复方。它用于治疗至少携带一个F508del突变或其他有应答突变的囊性纤维化患者，约占患者的90%，并使肺功能得到大幅改善。",
+ "mechanism": [
+  "F508del突变使CFTR氯离子通道蛋白错误折叠，在到达细胞表面之前即被降解。Elexacaftor和tezacaftor结合于CFTR的不同位点，作为校正剂改善其折叠、加工和向细胞膜的转运。",
+  "依伐卡托是增强剂，可提高细胞表面CFTR通道的开放概率。三者共同增加氯离子和碳酸氢根转运，降低汗液氯化物并改善气道表面的水合。"
+ ],
+ "uses": [
+  "2岁及以上、至少携带一个F508del突变或其他有应答CFTR突变的囊性纤维化患者"
+ ],
+ "history": [
+  {
+   "title": "2期结果",
+   "detail": "包含VX-445（elexacaftor）的三联组合在F508del患者中使肺功能大幅提高。"
+  },
+  {
+   "title": "3期试验",
+   "detail": "在F508del/最小功能突变患者和F508del纯合患者中的试验显示，ppFEV1改善约10–14个百分点。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "FDA于10月批准Trikafta用于12岁及以上患者，比目标日期提前数月。"
+  },
+  {
+   "title": "欧盟批准",
+   "detail": "EMA批准Kaftrio与依伐卡托联合使用。"
+  },
+  {
+   "title": "6–11岁儿童",
+   "detail": "FDA将批准范围扩大至6至11岁儿童。"
+  },
+  {
+   "title": "2–5岁儿童",
+   "detail": "FDA批准用于2至5岁儿童的口服颗粒剂。"
+  },
+  {
+   "title": "扩大突变范围",
+   "detail": "FDA扩大说明书适用范围，纳入更多体外有应答的罕见非F508del突变。"
+  }
+ ],
+ "discovery": {
+  "by": "福泰制药",
+  "note": "在tezacaftor和依伐卡托的基础上加入新一代校正剂elexacaftor（VX-445），以挽救F508del-CFTR的功能。"
+ },
+ "pk": {
+  "half_life": "Elexacaftor约25小时；tezacaftor约16–24小时；依伐卡托约12–15小时",
+  "bioavailability": "与含脂肪食物同服时增加数倍",
+  "metabolism": "经肝，主要为CYP3A4/5",
+  "excretion": "主要经粪便"
+ },
+ "safety": {
+  "common": [
+   "头痛",
+   "上呼吸道感染",
+   "腹痛",
+   "腹泻",
+   "皮疹",
+   "转氨酶和胆红素升高",
+   "肌酸激酶升高"
+  ],
+  "serious": [
+   "药物性肝损伤和肝衰竭",
+   "超敏反应",
+   "儿童白内障",
+   "与CYP3A强效诱导剂和抑制剂的相互作用"
+  ]
+ },
+ "facts": [
+  "在CFTR调节剂出现之前，囊性纤维化的治疗只针对症状和并发症。",
+  "囊性纤维化基金会通过“公益创投”资助了福泰的早期研究。"
+ ],
+ "brands": [
+  "Trikafta",
+  "Kaftrio（与Kalydeco合用）"
+ ]
+}
