@@ -255,7 +255,7 @@ At which stage of compilation would each error be found? (Select the correct pai
 **Bytecode** is a compact, low-level instruction set designed for a **virtual machine** — a program that behaves like a processor — rather than for real hardware. A source program is compiled once to bytecode; the bytecode then runs on any computer that has the virtual machine, which interprets it or translates it to machine code as it runs.
 :::
 
-Bytecode combines advantages of both translators. Compiling to bytecode catches syntax errors early and does the slow analysis once; the bytecode is portable — the same Java `.class` file runs on Windows, macOS, Linux and Android — because only the virtual machine has to be written for each processor. The cost is speed: interpreting bytecode is slower than running machine code. Modern virtual machines recover most of that speed with a **just-in-time (JIT) compiler**, which watches which parts of the bytecode run most often and compiles just those parts into machine code while the program is running.
+Bytecode combines advantages of both translators. Compiling to bytecode catches syntax errors early and does the slow analysis once; the bytecode is portable — the same Java `.class` file runs on Windows, macOS and Linux — because only the virtual machine has to be written for each processor. The cost is speed: interpreting bytecode is slower than running machine code. Modern virtual machines recover most of that speed with a **just-in-time (JIT) compiler**, which watches which parts of the bytecode run most often and compiles just those parts into machine code while the program is running.
 
 ## Linkers, loaders and libraries
 

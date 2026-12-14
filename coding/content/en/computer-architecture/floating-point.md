@@ -114,7 +114,7 @@ Output:
 127.0 0.001953125
 ```
 
-The last three lines anticipate the rest of the chapter: $0.099609375$ is the closest this format can get to $0.1$, and $127$ and $0.001953125$ are its largest value and its smallest positive normalised value.
+The last three values anticipate the rest of the chapter: $0.099609375$ is the closest this format can get to $0.1$, and $127$ and $0.001953125$ are its largest value and its smallest positive normalised value.
 :::
 :::
 

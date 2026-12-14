@@ -327,7 +327,7 @@ X $0$–$2$, Y $2$–$3$ (finishes: it needed only $1$), Z $3$–$5$, X $5$–$7
 :::
 :::
 
-::: exercise LRU page faults {level=2 check="10"}
+::: exercise Page faults under FIFO and LRU {level=2 check="10"}
 With 3 frames, initially empty, count the page faults for the reference string $7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3, 2$ under FIFO. (Enter the number of faults.) Then count them under LRU.
 ::: solution
 **FIFO** (oldest first): $7$ F [7]; $0$ F [7 0]; $1$ F [7 0 1]; $2$ F [0 1 2]; $0$ hit; $3$ F [1 2 3]; $0$ F [2 3 0]; $4$ F [3 0 4]; $2$ F [0 4 2]; $3$ F [4 2 3]; $0$ F [2 3 0]; $3$ hit; $2$ hit. **10 faults.**
