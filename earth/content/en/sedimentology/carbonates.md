@@ -106,6 +106,29 @@ Pendant cements grow downward from a freshwater meniscus and form only in the **
 :::
 :::
 
+## Evaporites: rocks made by drying
+
+::: definition Evaporites and the order of precipitation {#def-evaporites}
+An **evaporite** is a rock precipitated from a brine that evaporation has concentrated. Seawater always gives up its salts in the same order, set by their solubilities: a little **calcium carbonate** first, then **gypsum** ($\mathrm{CaSO_4\cdot 2H_2O}$) once the water has been concentrated about 3 to 4 times, then **halite** ($\mathrm{NaCl}$) at about 10 to 11 times, and last, from the final one or two per cent of the water, the bitter **potassium and magnesium salts**. Burial changes the sulfate: above roughly $50$ to $60\ ^\circ\mathrm{C}$ gypsum loses its water and becomes **anhydrite** ($\mathrm{CaSO_4}$), giving up almost 40 per cent of its volume.
+:::
+
+Concentration needs two things: evaporation that exceeds rainfall and runoff, and a **restriction** that keeps the brine from mixing back into the open sea. Two settings provide both. On a **sabkha**, a salt flat just above high tide such as the coast of Abu Dhabi, brine rises through the sediment and gypsum and anhydrite grow inside it as nodules, which crowd together into the "chicken-wire" texture seen in cores. A sabkha caps a shallowing carbonate cycle, so it is a marker of the shoreline. In a **restricted basin**, behind a sill or a reef, whole layers settle from the standing brine, and the deposit can be hundreds of metres thick.
+
+::: example How much salt is in a kilometre of sea? {#ex-saltcolumn}
+One cubic metre of seawater can yield about $28\ \mathrm{kg}$ of halite and $1.8\ \mathrm{kg}$ of gypsum. A column of seawater $1000\ \mathrm{m}$ deep evaporates to dryness. How thick are the two layers, if halite has density $2160\ \mathrm{kg\,m^{-3}}$ and gypsum $2320\ \mathrm{kg\,m^{-3}}$? What does the answer say about a basin holding $1000\ \mathrm{m}$ of halite?
+::: solution
+Over each square metre the column holds $1000\ \mathrm{m^3}$ of water, so
+$$
+h_{\text{halite}} = \frac{28\times1000}{2160} = 13.0\ \mathrm{m}, \qquad h_{\text{gypsum}} = \frac{1.8\times1000}{2320} = 0.78\ \mathrm{m} .
+$$
+A kilometre of sea leaves only about $14\ \mathrm{m}$ of rock. A kilometre of halite therefore needs the salt of about $1000/13 \approx 77$ such columns. No basin is that deep, so thick salt is never the residue of one drying: seawater must have kept flowing in while the water evaporated and the salt stayed behind.
+:::
+:::
+
+The great example is the **Messinian salinity crisis**. Between $5.97$ and $5.33\ \mathrm{Ma}$ the connection between the Atlantic and the Mediterranean was nearly closed, evaporation outran the inflow, and roughly a million cubic kilometres of salt accumulated on the Mediterranean floor. How far the sea level fell is still debated; that the inflow continued through much of the episode follows from the arithmetic above.
+
+Evaporites matter out of proportion to their volume. Halite and anhydrite have almost no permeability, so they are the best **seals** over oil and gas reservoirs. Salt is also weak and barely compacts, so once about a kilometre or more of sediment covers it, it is less dense than its cover and can rise as **diapirs** that fold and pierce the strata above.
+
 ## Where this leads
 
 The classification and the depositional textures are applied to the environments in [[sedimentology/marine-environments]] and [[sedimentology/facies]], the cements' chemistry is in [[geochemistry/stable-isotopes]] and [[geochemistry/trace-elements]], the seawater chemistry that controls the mineralogy is in [[oceanography/seawater]] and [[geochemistry/aqueous-geochemistry]], the subsidence that the platform races against is in [[geophysics/flexure]] and [[sedimentology/basins-sequences]], and the dolomitising fluids are in [[hydrology/groundwater-flow]] and [[geochemistry/aqueous-geochemistry]].
@@ -117,6 +140,7 @@ The classification and the depositional textures are applied to the environments
 - A platform's thickness records the race between production, which can reach 10 mm/yr, and subsidence, which is usually far slower.
 - Most carbonate porosity is diagenetic, and the meteoric dissolution zone beneath a palaeo-exposure surface is commonly the best reservoir.
 - Dolomite is a diagenetic product, not a facies, and a dolostone's texture may or may not record the original sediment.
+- **Evaporites** precipitate in a fixed order (carbonate, gypsum, halite, potassium and magnesium salts) on sabkhas and in restricted basins; a kilometre of seawater leaves only about 14 m of rock, so thick salt requires continued inflow.
 :::
 
 ## Exercises
@@ -186,5 +210,13 @@ Reservoir X has followed the **compaction and burial cementation** path: its pri
 Reservoir Y was therefore **exposed** and flushed by meteoric water, or was dissolved by a **burial or hydrothermal** fluid, and its porosity is not a function of its facies but of its position relative to a **palaeo-water table or a fault**. The mapping consequence is that Y cannot be predicted from the grainstone facies map. It must be mapped from the surfaces and the conduits that controlled the dissolution: the **palaeo-exposure surface** (a sequence boundary, mapped seismically as an erosional truncation and a channelised top), the **karst** (mapped as collapse features, as a velocity drop, and as a seismic "pipe" or "sinkhole" fabric), the **faults and fractures** that channelled the fluid, and the **caves** themselves, which are the extreme case and the drilling hazard.
 
 The prediction test is the **moldic content against depth below the exposure surface**: meteoric dissolution is strongest in the **freshwater phreatic and vadose zones**, tens to a few hundred metres below the palaeo-surface, and it fades with depth below the surface as the fluid becomes saturated and saline. A plot of porosity against depth below the sequence boundary, made in every well, is the map of reservoir Y, and if the trend is instead aligned with a fault, the dissolution was structural and the reservoir is a **fracture-cave** system whose sweet spots are on the fault damage zones.
+:::
+:::
+
+::: exercise The salt of a shallow sea {level=2 check="6.5"}
+A closed basin holds seawater $500\ \mathrm{m}$ deep, and each cubic metre yields $28\ \mathrm{kg}$ of halite of density $2160\ \mathrm{kg\,m^{-3}}$. How thick a layer of halite is left when it dries out once? (Enter metres to one decimal.)
+
+::: solution
+$h = 28\times500/2160 = 6.5\ \mathrm{m}$. If a core from such a basin shows $200\ \mathrm{m}$ of halite, the basin was supplied with new seawater amounting to about thirty fillings, as in [[#ex-saltcolumn]].
 :::
 :::
