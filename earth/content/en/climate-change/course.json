@@ -6,12 +6,12 @@
   "level": 4,
   "order": 220,
   "tagline": "Observed change, detection and attribution, emissions and carbon budgets, projections, extremes, sea-level rise, tipping points, impacts, mitigation and adaptation",
-  "summary": "This course examines what is known about human-caused climate change and how it is known. It covers the observed changes across the climate system, detection and attribution, greenhouse-gas emissions and carbon budgets, projections of future climate and extremes, sea-level rise and tipping points, impacts on ecosystems and people, and the evidence on options for mitigation and adaptation — with the uncertainty ranges of the assessed literature, and keeping physical science separate from policy choices.",
+  "summary": "This course examines what is known about human-caused climate change and how it is known. It covers the observed changes, detection and attribution, emissions and carbon budgets, projections of future climate and extremes, sea-level rise and tipping points, the impacts on ecosystems and people, and the evidence on mitigation and adaptation. It gives the uncertainty ranges of the assessed literature and keeps physical science separate from policy choices.",
   "overview": [
-    "This course is about the change that is happening now, how we know its cause, what is likely to follow, and what the options are. It is the point at which every other course in the atlas converges: the radiation and the feedbacks of the climate-system course, the ocean and ice of the glaciology and oceanography courses, the carbon cycle of biogeochemistry, the models of the modelling course, the statistics of the climate-statistics chapter, and the palaeoclimate evidence that the system can do this sort of thing — only faster than almost anything in the record.",
-    "It is organised as an argument, and the argument is worth stating before the chapters. One: the world has warmed, by about 1.2 °C between 1850–1900 and the 2011–2020 decade, and the warming is measured independently by surface stations, by ships and buoys over the ocean, by satellites, by the upper troposphere, by the oceans' heat content, by retreating glaciers, by shrinking ice sheets and sea ice, by rising sea level and by shifts in phenology; the datasets, their coverage and their uncertainties are named in the first chapter. Two: the cause is the increase in long-lived greenhouse gases, overwhelmingly carbon dioxide from fossil fuels and cement and, secondarily, from land-use change, because the physics is settled, because the isotopic and atmospheric-oxygen fingerprints identify the carbon as fossil, because the pattern of change — nights warming faster than days, the stratosphere cooling while the surface warms — is the pattern greenhouse forcing predicts and not the patterns proposed instead, and because the observed warming is reproduced by models only when the anthropogenic forcings are included. Three: the change will continue for decades regardless of what is done, because of the inertia of the ocean and the lifetime of carbon dioxide, and the amount of further warming is therefore set mainly by cumulative emissions. Four: the consequences are larger the more warming there is, and are assessed chapter by chapter — extremes, sea level, ecosystems, water, food, health, cities, and the poor and the coastal bearing most of it. Five: the options divide into mitigation, adaptation and, increasingly, the deliberate removal of carbon dioxide, each with assessed costs, benefits, co-benefits, risks and distributional consequences.",
-    "That argument is scientific up to the fifth point and political after it, and this course keeps the two separate and visible. The physical and biological science is assessed against the literature — principally the IPCC Sixth Assessment Report and the primary datasets — with the calibrated language of that report used in its defined sense and in italics. The economics and ethics of what to do are presented as a disagreement among reasonable people about values and about discounting the future, with the numbers given and the advocacy withheld. Where scientists disagree — the size of cloud feedback, the probability of a large Antarctic contribution to sea level, whether a tipping point has been crossed — the positions and their evidence are stated, and claims that the assessed literature has rejected are not given equal weight.",
-    "You should finish the course able to read a summary for policymakers and know which sentence in it is an observation, which is a model result, which is an inference from both, and which is a judgement; and able to say, about any public claim about climate, what the evidence for it is and how strong that evidence is."
+    "This course is about the change that is happening now, how we know its cause, what is likely to follow, and what the options are. Many other courses of the atlas lead up to it: the radiation and feedbacks of the climate-system course, the ocean and the ice of oceanography and glaciology, the carbon cycle of biogeochemistry, the models of climate modelling, and the evidence of palaeoclimate, which shows that the climate can change greatly, though seldom as fast as today.",
+    "The course is organised as an argument in five steps. One: the world has warmed, by 1.09 °C between 1850–1900 and 2011–2020. Weather stations, ships and buoys, satellites and measurements in the depth of the ocean show it independently of one another, and so do shrinking glaciers, ice sheets and sea ice, rising seas and earlier springs. Two: the cause is the increase of greenhouse gases, above all carbon dioxide from fossil fuels, and in second place from changes of land use. The physics is well understood; isotopes and the decline of atmospheric oxygen identify the carbon as fossil; the stratosphere cools while the surface warms, as greenhouse gases would cause and a brighter Sun would not; and models reproduce the observed warming only if human influences are included. Three: how much further the world warms depends mainly on cumulative carbon dioxide emissions. When net emissions reach zero, the warming approximately stops, but it does not reverse for centuries, and the sea goes on rising. Four: the consequences grow with every increment of warming. The chapters examine them one by one: extremes, sea level, ecosystems, water, food, health and cities, with the heaviest burden on the poor and on those living by the coast. Five: the options are to reduce emissions, to adapt and to remove carbon dioxide from the air, each with its costs, benefits, risks and effects on fairness.",
+    "Up to the fourth step the argument is scientific; with the fifth it becomes political as well. The course keeps the two visibly apart. The scientific statements follow the literature, above all the Sixth Assessment Report of the IPCC and the primary datasets, and use the report's terms for confidence and likelihood in their defined sense. On the economics and ethics of the options people disagree for good reasons, about values and about how to weigh the future; the course gives the numbers and leaves the choice open. Where scientists disagree, for instance on the cloud feedback, on a large contribution of Antarctica to sea level or on whether a tipping point has been passed, the positions and their evidence are described. Claims that the literature has refuted are not given equal weight.",
+    "At the end you should be able to read a summary for policymakers and tell which sentence is an observation, which is a model result, which follows from both and which is a judgement. And for any public claim about climate you should be able to say what the evidence is and how strong it is."
   ],
   "prerequisites": [
     "climate-system"
@@ -113,9 +113,9 @@
   ],
   "history": [
     {
-      "year": 1864,
+      "year": 1856,
       "title": "Eunice Foote measures the heat of sunbeams in gases",
-      "detail": "In a paper read to the American Association for the Advancement of Science, Foote reports that cylinders of carbon dioxide and of rare moist air heat far more in the sun than common air and cool more slowly, and infers that an atmosphere rich in carbon dioxide would give the Earth 'a great increase of temperature'.",
+      "detail": "In a paper read to the American Association for the Advancement of Science by Joseph Henry, Foote reports that a cylinder filled with carbon dioxide becomes much hotter in the sun than one with common air and cools far more slowly. She concludes that an atmosphere of this gas would give the Earth a high temperature.",
       "people": [
         "Eunice Foote"
       ]
@@ -123,7 +123,7 @@
     {
       "year": 1957,
       "title": "The ocean will not absorb it all",
-      "detail": "Hans Suess and Roger Revelle compute the ocean's buffer factor and show that seawater takes up added carbon dioxide only slowly and in limited amount, so that a large fraction of fossil emissions must remain in the atmosphere — the finding that turned carbon dioxide from a curiosity into a prediction.",
+      "detail": "Roger Revelle and Hans Suess show that the chemical buffer of seawater greatly limits the uptake of additional carbon dioxide, so that a considerable part of the emissions can remain in the atmosphere. Humanity, they write, is carrying out a large-scale geophysical experiment. In the following year Charles David Keeling begins his measurements on Mauna Loa.",
       "people": [
         "Roger Revelle",
         "Hans Suess"
@@ -132,21 +132,24 @@
     {
       "year": 1965,
       "title": "A presidential advisory committee warns",
-      "detail": "The United States President's Science Advisory Committee panel on environmental pollution, *Restoring the Quality of Our Environment*, devotes a chapter to 'Inadvertent Climate Modification' and concludes that man is inadvertently conducting a large-scale geophysical experiment whose results may be difficult to reverse.",
-      "people": []
+      "detail": "The report *Restoring the Quality of Our Environment* by the science advisory committee of the US President contains an appendix on atmospheric carbon dioxide, written by a group led by Revelle. It expects an increase of about 25 % by the year 2000 and warns that the resulting changes of climate could be harmful to people.",
+      "people": [
+        "Roger Revelle"
+      ]
     },
     {
       "year": 1971,
-      "title": "The MIT study and the birth of 'climate impact'",
-      "detail": "Singer and Singer's *Man's Impact on the Global Water Balance and Climate* and the following year's *Inadvertent Climate Modification* assemble the first interdisciplinary assessment of the question, and coin the term 'climate impact' in its modern sense.",
+      "title": "Two international studies prepare the first UN environment conference",
+      "detail": "The *Study of Critical Environmental Problems* (1970), led from the Massachusetts Institute of Technology, and the *Study of Man's Impact on Climate* (1971), held near Stockholm, bring together what is known about carbon dioxide, aerosols and other human influences. The second appears under the title *Inadvertent Climate Modification* and calls for worldwide monitoring.",
       "people": [
-        "S. Fred Singer"
+        "Carroll L. Wilson",
+        "William H. Matthews"
       ]
     },
     {
       "year": 1985,
-      "title": "The Villach conference projects the century",
-      "detail": "The WMO/ICSU/UNEP conference on the 'Assessment of the Role of Carbon Dioxide and of Other Greenhouse Gases in Climate Variability and Associated Impacts' at Villach projects carbon dioxide of 400 ppm and warming of 1–2 °C by 2030, and calls for an international energy-use strategy; it is the direct ancestor of the IPCC.",
+      "title": "The Villach conference calls for action",
+      "detail": "Scientists invited by WMO, UNEP and ICSU conclude that all greenhouse gases together could have the effect of a doubling of carbon dioxide as early as the 2030s, and that in the first half of the next century the temperature could rise more than ever before in human history. They call for cooperation between science and politics; the IPCC follows in 1988.",
       "people": [
         "Bert Bolin"
       ]
@@ -154,28 +157,29 @@
     {
       "year": 1992,
       "title": "The United Nations Framework Convention on Climate Change",
-      "detail": "Signed at Rio de Janeiro and entering into force in 1994, the convention commits its parties to stabilise greenhouse-gas concentrations at a level that would prevent dangerous anthropogenic interference with the climate system, without defining that level — a deliberate ambiguity that has shaped the negotiations since.",
+      "detail": "The convention is opened for signature at Rio de Janeiro and enters into force in 1994. Its objective is to stabilise greenhouse-gas concentrations at a level that prevents dangerous anthropogenic interference with the climate system. What level is dangerous it does not say, and this has occupied the negotiations ever since.",
       "people": []
     },
     {
-      "year": 2008,
-      "title": "The remaining carbon budget is defined",
-      "detail": "Allen, Frame, Huntingford, Jones, Lowe, Meinzer and Reisinger show that peak warming depends almost linearly on cumulative carbon dioxide emissions rather than on the rate or the date of emissions, and introduce the carbon-budget framework that makes a 1.5 or 2 °C target an arithmetic statement about emissions.",
+      "year": 2009,
+      "title": "Warming follows cumulative emissions",
+      "detail": "Several papers, among them those of Myles Allen and colleagues and Malte Meinshausen and colleagues in the same issue of *Nature*, show that peak warming depends mainly on the total amount of carbon dioxide emitted and hardly on the timing. From this follows the idea of a carbon budget for every temperature goal.",
       "people": [
         "Myles Allen",
-        "David Frame"
+        "Malte Meinshausen",
+        "Damon Matthews"
       ]
     },
     {
       "year": 2015,
       "title": "The Paris Agreement",
-      "detail": "Parties to the convention agree to hold the increase in global average temperature to well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C, on a basis of equity, with nationally determined contributions reviewed every five years — a target expressed in the language of the physical science.",
+      "detail": "The parties agree to hold the increase in global temperature to well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C. Each country sets its own contribution and is to strengthen it every five years.",
       "people": []
     },
     {
       "year": 2018,
       "title": "The Special Report on 1.5 °C",
-      "detail": "The IPCC special report assesses the impacts of 1.5 °C against 2 °C and the pathways that could achieve either, and concludes that limiting warming to 1.5 °C requires anthropogenic carbon dioxide emissions to fall about 45 % by 2030 from 2010 and reach net zero around 2050 — the first time an assessment had stated the arithmetic of a temperature target in years.",
+      "detail": "The IPCC compares the consequences of 1.5 °C and 2 °C. In pathways that limit warming to 1.5 °C with no or little overshoot, carbon dioxide emissions fall by about 45 % from 2010 to 2030 and reach net zero around 2050.",
       "people": [
         "Jim Skea",
         "Valérie Masson-Delmotte",
@@ -185,7 +189,7 @@
     {
       "year": 2021,
       "title": "It is unequivocal",
-      "detail": "The Sixth Assessment Report of Working Group I states that it is *unequivocal* that human influence has warmed the atmosphere, ocean and land, and that *very likely* human activity is the dominant cause of observed warming since the mid-twentieth century, while narrowing the range of equilibrium climate sensitivity to 2.5–4 °C (*likely*).",
+      "detail": "Working Group I of the IPCC states in its Sixth Assessment Report that it is *unequivocal* that human influence has warmed the atmosphere, ocean and land. Well-mixed greenhouse gases were *very likely* the main driver of the warming of the lower atmosphere since 1979. The *likely* range of equilibrium climate sensitivity narrows to 2.5–4 °C.",
       "people": []
     }
   ],
@@ -194,7 +198,7 @@
       "title": "Climate Change 2021: The Physical Science Basis",
       "authors": "IPCC Sixth Assessment Report, Working Group I",
       "year": 2021,
-      "note": "The assessment of observed change, attribution, carbon cycle, projections and sea level; read Chapters 2–5 and 12 with the Summary for Policymakers."
+      "note": "The assessment of observed change, attribution, the carbon cycle, projections and sea level. Start with the Summary for Policymakers, then read Chapters 2–5, 9 and 11."
     },
     {
       "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
@@ -206,13 +210,13 @@
       "title": "Climate Change 2022: Mitigation of Climate Change",
       "authors": "IPCC Sixth Assessment Report, Working Group III",
       "year": 2022,
-      "note": "The assessed costs, potentials and barriers of mitigation options by sector, and the emissions pathways — read as an inventory of options, not as a recommendation."
+      "note": "The assessed costs, potentials and barriers of mitigation options by sector, and the emissions pathways. Read it as an inventory of options, not as a recommendation."
     },
     {
       "title": "Climate Change 2023: Synthesis Report",
       "authors": "IPCC Sixth Assessment Report, Synthesis Report",
       "year": 2023,
-      "note": "The one document that states the assessed position of the whole assessment, with the likelihood and confidence language used deliberately; the best single thing to read first."
+      "note": "Brings together the results of all three working groups in a short form, with carefully chosen terms for likelihood and confidence. The best document to begin with."
     },
     {
       "title": "Global Warming: The Complete Briefing",
@@ -236,7 +240,7 @@
       "title": "The Climate Casino: Risk, Uncertainty, and Economics for a Warming World",
       "authors": "William D. Nordhaus",
       "year": 2013,
-      "note": "The economic case for carbon pricing by its leading architect; read alongside the IPCC Working Group III chapters and its critics, as one position in a values debate."
+      "note": "The economic case for carbon pricing by one of its leading proponents. Read it together with the report of IPCC Working Group III and with its critics, as one position in a debate on values."
     }
   ],
   "next": []
