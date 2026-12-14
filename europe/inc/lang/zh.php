@@ -270,10 +270,10 @@ return [
     // European History Atlas
     'skeleton' => '框架',
     'Interactive figures let you change a parameter, run a simulation or move a point and watch the result change. All of them are collected in the Lab.' => '在交互图形中，你可以调整参数、运行模拟或拖动点，观察结果如何随之变化。所有交互图形都收录在实验室中。',
-    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading. This atlas is still a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.' => '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。本图谱目前还只是框架：课程与章节已经规划好，课文尚待编写。',
+    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading.' => '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。',
     'The interface is available in English and Simplified Chinese.' => '界面提供英文和简体中文两种版本。',
     'to be written' => '待编写',
-    'This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写：本图谱目前还只是框架。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
+    'This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
     'European History Atlas' => '欧洲史图谱',
     'A detailed survey of European history: how a claim is argued from evidence, the ancient Mediterranean, medieval worlds, reformations, states and empires, revolutions, industry and nations, the world wars, and Europe since 1945.' => '一套详尽的欧洲史导览：历史论断如何由证据构成，古代地中海、中世纪诸世界、宗教改革、国家与帝国、革命、工业与民族、两次世界大战，以及1945年以来的欧洲。',
     'A detailed, interactive survey of European history, written to be read on its own or beside a textbook. It runs from the ancient Mediterranean to Europe since 1945, and it starts from a prior question: what counts as evidence, and what the name Europe leaves out. The English lessons are written. The Chinese translation is not yet. This is a work of history for study. It is not a national myth, and it does not tell you what to think about a live political dispute.' => '一套详尽、可交互的欧洲史导览，可单独阅读，也可对照教材。它从古代地中海讲到1945年以来的欧洲，并先问一个更基本的问题：什么算证据，以及“欧洲”这个名字漏掉了谁。英文课文已经写完。中文译文尚未编写。本图谱是供学习的历史，不是民族神话，也不对正在进行的政治争论下结论。',

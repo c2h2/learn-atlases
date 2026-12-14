@@ -5,12 +5,8 @@ inorganic and organic chemistry, analytical chemistry and spectroscopy, biochemi
 chemistry, materials, polymers and the environment — in English and Simplified Chinese, on the same
 engine as [Maths Atlas](../maths/). Plain PHP, no framework and no database.
 
-**Status: curriculum skeleton.** All 24 courses and 211 chapters are defined, with taglines,
-summaries, chapter summaries and prerequisites. Lessons, course overviews, outcomes, history,
-references, the timeline, the Chinese course overlays and chemistry-specific figures are still to be
-written; missing chapters show as "to be written". While `MA_SKELETON` is `true` in
-`inc/bootstrap.php` the site calls itself "Chemistry Atlas (skeleton)"; switch it off once the
-lessons are written.
+**Status: complete.** All 24 courses and 211 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 | Year | Courses |
 |---|---|

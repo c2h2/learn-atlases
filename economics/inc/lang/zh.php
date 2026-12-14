@@ -273,7 +273,7 @@ return [
     'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading. Formulas in the worked examples were checked by direct calculation. The Chinese translation of the lessons is not yet written.' => '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。例题中的公式均经直接验算。课文的中文译本尚未编写。',
     'The interface is available in English and Simplified Chinese.' => '界面提供英文和简体中文两种版本。',
     'to be written' => '待编写',
-    'This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写：本图谱目前还只是框架。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
+    'This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
     'Economics & Finance Atlas' => '经济与金融图谱',
     'A detailed, interactive course through university economics and finance: from supply and demand to microeconomics and macroeconomics, econometrics, game theory, finance, trade, development and public policy. For education only, not investment advice.' => '深入、可交互的大学经济学与金融学课程：从供给与需求，到微观经济学与宏观经济学、计量经济学、博弈论、金融、国际贸易、经济发展与公共政策。仅供教育学习，不构成投资建议。',
     'A detailed, interactive course through university economics and finance — from supply and demand to microeconomics and macroeconomics, econometrics and causal inference, game theory and market design, corporate finance and asset pricing, trade, development, and public and behavioural economics. For education only, not investment advice.' => '深入、可交互的大学经济学与金融学课程——从供给与需求，到微观经济学与宏观经济学、计量经济学与因果推断、博弈论与市场设计、公司金融与资产定价、国际贸易、经济发展，以及公共经济学与行为经济学。仅供教育学习，不构成投资建议。',

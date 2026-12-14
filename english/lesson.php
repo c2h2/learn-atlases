@@ -66,7 +66,7 @@ page_head($titlePlain . ' · ' . md_plain($course['title']), '', ['scripts' => $
     <?php if ($lesson): ?><button class="done-toggle" type="button" aria-pressed="false" data-done="<?= h("$cslug/$lslug") ?>"><?= icon('check') ?><span><?= h(t('Mark as read')) ?></span></button><?php endif; ?>
   </header>
   <?php if (!$lesson): ?>
-    <p class="callout"><?= h(t('This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.')) ?></p>
+    <p class="callout"><?= h(t('This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.')) ?></p>
   <?php else: ?>
     <?php if (is_zh() && $lesson['src_lang'] === 'en'): ?><p class="callout" lang="zh-CN">本章的中文版尚未完成，下面显示英文原文。界面、目录和课程信息均已翻译。</p><?php endif; ?>
   <div class="lesson-layout">

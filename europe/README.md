@@ -2,7 +2,7 @@
 
 A survey of European history in 12 courses and 60 chapters: evidence and argument, the Greek and Roman Mediterranean, the heirs of Rome, Latin Christendom, the fourteenth and fifteenth centuries, the reformations, states and empires, the revolutions of 1789–1848, industry and nations, the world wars, and Europe since 1945.
 
-The English lessons are the text of the atlas. The Chinese translation is not written yet, so the title still says “(skeleton)”.
+Every lesson is written in English and in Chinese; the English is the source text.
 
 For study. The atlas is not a national myth, and it does not tell the reader what to think about a live political dispute. Dates and quantities that a lesson treats as settled are collected in [tools/CHRONOLOGY.md](tools/CHRONOLOGY.md). Where historians disagree, the lesson says so.
 

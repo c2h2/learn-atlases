@@ -5,11 +5,10 @@ and genomics, microbes, plants and animals, the brain and behaviour, evolution, 
 quantitative tools of modern biology — in English and Simplified Chinese, on the same engine as
 [Maths Atlas](../maths/). Plain PHP, no framework and no database.
 
-**Status: curriculum skeleton.** All 21 courses and 187 chapters are defined, with chapter titles,
-summaries and prerequisites. Course overviews, outcomes, history and references, the lessons
-themselves, the timeline, the Chinese translation and biology-specific figures are still to be
-written; chapters without a lesson show as "to be written". Every lesson is written by hand to the
-standard in `tools/CONTENT_GUIDE.md` — never generated from a template or a script.
+**Status: complete but for two lessons.** All 21 courses and 187 chapters are mapped out and 185 lessons are
+written, in English and Chinese. The microbiology lessons `microbes-and-hosts` and `antimicrobials` are still to
+be written and show as "to be written". Every lesson is written by hand to the standard in
+`tools/CONTENT_GUIDE.md`, never generated from a template or a script.
 
 | Year | Courses |
 |---|---|

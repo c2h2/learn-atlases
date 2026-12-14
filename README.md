@@ -7,8 +7,9 @@ Every topic is explained in depth, with figures you can play with. Live at <http
 |---|---|
 | **[Maths Atlas](maths/)** | University mathematics in 18 courses and 141 chapters, every lesson in English and Chinese, from logic and calculus to analysis, algebra, probability, differential equations, topology, geometry and measure theory. Definitions, theorems with proofs, worked examples, 411 interactive figures and 1 395 exercises with full solutions. |
 | **[School Maths Atlas](school/)** | School mathematics for ages 5–18, from first counting to A-level / 高中: 33 basic courses (number and calculation, fractions and ratio, algebra and functions, geometry and measurement, statistics and probability, calculus and mechanics) and an Olympiad track of 12 courses (puzzles, clever calculation, classic word problems, then olympiad number theory, algebra, geometry and combinatorics), 310 chapters in four stages by age. Children's figures (number line, place-value blocks, fraction bars, clock, arrays, shapes, angles, charts). Every lesson is written, in English and Chinese. |
+| **[School Coding Atlas](coding/)** | School computing for ages 5–18 in 36 courses and 281 chapters: computational thinking, Scratch and Python, algorithms and data structures, data and databases, computers and networks, web pages and games, artificial intelligence, and digital citizenship. Every lesson is written, in English and Chinese. |
 | **[Physics Atlas](physics/)** | University physics in 18 courses and 115 chapters: mechanics, waves and optics, electromagnetism, thermodynamics and statistical physics, quantum mechanics, relativity and astrophysics, with 119 interactive figures and 940 exercises. |
-| **[Electrical Engineering Atlas](ee/)** | Electrical and electronic engineering in 22 courses and 182 chapters: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. The curriculum is mapped out; Circuit Analysis I and the first two chapters of Circuit Analysis II are written, and the other lessons are in preparation. |
+| **[Electrical Engineering Atlas](ee/)** | Electrical and electronic engineering in 22 courses and 182 chapters: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. Every lesson is written, in English and Chinese. |
 | **[Medicine Atlas](medicine/)** | The medical curriculum in 27 courses and 224 chapters, every lesson in English and Chinese, for education only (not medical advice): cells and genes, anatomy and physiology, infection and immunity, pathology and pharmacology, every organ system in health and disease, clinical practice and population health, with 224 interactive figures and 1 808 exercises. |
 | **[Chinese Language and Literature Atlas](chinese/)** | 28 courses and 270 chapters for native speakers, at the level of a university degree in Chinese, every chapter written in Chinese with an English version: characters and calligraphy, modern Chinese, classical Chinese, literature from the *Book of Songs* to the present day, literary theory and world literature, and writing and reasoning. 264 interactive figures, 808 self-test questions and 905 exercises with solutions. Written in Chinese first; the site opens in Chinese. |
 | **[Mechanical and Aerospace Engineering Atlas](mechanical/)** | 27 courses and 241 chapters: solid mechanics, dynamics and vibration, thermofluids, materials and manufacturing, design, control and robotics, robot arms and robot learning, aerodynamics, propulsion and orbits. Every lesson is written, in English and Chinese. |
@@ -16,25 +17,18 @@ Every topic is explained in depth, with figures you can play with. Live at <http
 | **[English Language Atlas](english/)** | 26 courses and 251 chapters from CEFR level A1 to C2, for learners and especially Chinese speakers: pronunciation, vocabulary, grammar, reading, writing, listening and speaking, linguistics, the history and varieties of English, and English–Chinese translation. Every lesson is written, in English and Chinese. |
 | **[Quant Trading Atlas](quant/)** | 12 courses and 60 chapters on systematic trading research: market data, performance, trend, mean reversion and momentum, portfolios, orders, backtesting and walk-forward validation. For education only, not investment advice. The worked cases are the open library at quants.md. Every lesson is written, in English and Chinese. |
 | **[European History Atlas](europe/)** | 12 courses and 60 chapters, from evidence and argument through Greece and Rome, the medieval west, the reformations, states and empires, the revolutions, industry and nations, the world wars, and Europe since 1945. For study. It is not a national myth, and it does not take a side in a live political dispute. Every lesson is written, in English and Chinese. |
-| **[Peptide Atlas](peptides/)** | 44 therapeutic and research peptides (semaglutide, insulin, tirzepatide, BPC-157 …) drawn residue by residue, with 3D structures, history, regulation and worldwide attention. |
+| **[LLM Atlas](llm/)** | 18 courses and 137 chapters on large language models, from the mathematics of machine learning and the Transformer to pretraining, post-training and reasoning, inference, agents, evaluation, interpretability and safety. Every lesson is written, in English and Chinese. |
+| **[Chemistry Atlas](chemistry/)** | 24 courses and 211 chapters: general, physical, inorganic, organic and analytical chemistry, spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. Every lesson is written, in English and Chinese. |
+| **[Computer Science Atlas](cs/)** | 22 courses and 197 chapters: programming and languages, data structures and algorithms, computability and complexity, systems, networks, databases, AI, security and cryptography, graphics and software engineering. Every lesson is written, in English and Chinese. |
+| **[Biology Atlas](biology/)** | 21 courses and 187 chapters: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and quantitative biology. All but two lessons (in microbiology) are written, in English and Chinese. |
+| **[Economics and Finance Atlas](economics/)** | 25 courses and 220 chapters, for education only (not investment advice): micro- and macroeconomics, econometrics, game theory, finance, trade, development, and public and behavioural economics. Every lesson is written, in English and Chinese. |
+| **[Peptide Atlas](peptides/)** | 49 therapeutic and research peptides (semaglutide, insulin, tirzepatide, BPC-157 …) drawn residue by residue, with 3D structures, history, regulation and worldwide attention. |
 | **[Drug Atlas](drugs/)** | 500 medicines grouped by area, class, modality, route (oral / injected / inhaled / topical), target, origin, originator, owner, approval decade, generic and WHO-essential status. All 500 records written (English). |
 
-**Skeletons, to be completed.** Every course and chapter of these five atlases is mapped out with a
-summary and its prerequisites, and the guides for writing them are in place, but not every lesson is
-written yet. Each says "(skeleton)" in its title until it is finished.
-
-| | |
-|---|---|
-| **[LLM Atlas](llm/)** (skeleton) | 18 courses and 137 chapters on large language models, from the mathematics of machine learning and the Transformer to pretraining, post-training and reasoning, inference, agents, evaluation, interpretability and safety. Every course has its overview, learning outcomes, history and readings in English and Chinese, and the atlas has a timeline of the field. |
-| **[Chemistry Atlas](chemistry/)** (skeleton) | 24 courses and 211 chapters: general, physical, inorganic, organic and analytical chemistry, spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. |
-| **[Computer Science Atlas](cs/)** (skeleton) | 22 courses and 197 chapters: programming and languages, data structures and algorithms, computability and complexity, systems, networks, databases, AI, security and cryptography, graphics and software engineering. |
-| **[Biology Atlas](biology/)** (skeleton) | 21 courses and 187 chapters: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and quantitative biology. |
-| **[Economics and Finance Atlas](economics/)** | 25 courses and 220 chapters, for education only (not investment advice): micro- and macroeconomics, econometrics, game theory, finance, trade, development, and public and behavioural economics. English lessons are written; Chinese translations of the lessons are still to come. |
-
 All are plain PHP sites: no framework, no database, no build step needed to serve them, and every
-script, font and library is self-hosted. The thirteen course atlases share one lesson engine (each keeps
-its own copy); Mechanical, Earth, English, Quant Trading, European History, Economics, and the four skeletons are
-generated from the Maths Atlas engine by [`tools/mkatlas.py`](tools/mkatlas.py) and the specs in `tools/atlas-specs/`, and re-running it
+script, font and library is self-hosted. The seventeen course atlases share one lesson engine (each keeps
+its own copy); LLM, Chemistry, Computer Science, Biology, Mechanical, Economics, Earth, English, Quant Trading,
+European History, School Maths and School Coding are generated from the Maths Atlas engine by [`tools/mkatlas.py`](tools/mkatlas.py) and the specs in `tools/atlas-specs/`, and re-running it
 brings later engine fixes into them without touching their content.
 
 ## Quick start
@@ -52,7 +46,7 @@ Optional, for speed and completeness:
 
 - **Maths:** `cd maths && tools/build.sh` (Node 18+) pre-renders every formula with KaTeX and checks
   all lessons; without it, formulas are rendered in the browser. See [maths/README.md](maths/README.md).
-  The EE and Medicine atlases and the ten generated atlases have the same tools (see their READMEs); for Physics run
+  The EE and Medicine atlases and the generated atlases have the same tools (see their READMEs); for Physics run
   `php tools/extract.php && node tools/build.js && php tools/prerender.php`.
 - **Peptides:** `cd peptides && tools/refresh.sh` fetches Wikipedia, PubMed, ClinicalTrials.gov,
   PubChem and PDB data (attention maps and charts stay empty until then). See
@@ -64,15 +58,16 @@ Optional, for speed and completeness:
 index.php, assets/     the /a landing page
 maths/                 Maths Atlas
 school/                School Maths Atlas (ages 5–18, generated by tools/mkatlas.py; curriculum in school/tools/CURRICULUM.md)
+coding/                School Coding Atlas (ages 5–18, generated by tools/mkatlas.py)
 physics/               Physics Atlas
-ee/                    Electrical Engineering Atlas (curriculum; lessons being written)
+ee/                    Electrical Engineering Atlas
 medicine/              Medicine Atlas
 peptides/              Peptide Atlas
 drugs/                 Drug Atlas (data/drugs/<slug>.json, tools/SCHEMA.md)
 llm/  chemistry/  cs/  biology/  mechanical/  economics/  earth/  english/  quant/  europe/
-                       the ten atlases generated by tools/mkatlas.py (mechanical, earth, english, quant and europe are finished)
+                       atlases generated by tools/mkatlas.py
 chinese/               Chinese Atlas — 中文图谱 (written in Chinese, mirrored in English)
-tools/                 mkatlas.py, which generates the skeleton atlases from the Maths engine, and their specs
+tools/                 mkatlas.py, which generates atlases from the Maths engine, and their specs
 ```
 
 ## Deploying

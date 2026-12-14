@@ -11,7 +11,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course through university Earth and climate science — from minerals, rocks and plate tectonics to landscapes and water, weather and the atmosphere, the oceans and ice, Earth history and the cycles of the elements, and the climate system, past and present. This is a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course through university Earth and climate science — from minerals, rocks and plate tectonics to landscapes and water, weather and the atmosphere, the oceans and ice, Earth history and the cycles of the elements, and the climate system, past and present.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

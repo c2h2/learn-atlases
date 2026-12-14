@@ -16,9 +16,8 @@ are in `tools/LIBRARY.md`.
 **Status.** All 12 courses and 60 English lessons are written, to `tools/CONTENT_GUIDE.md`.
 `php tools/check.php --lang=en` reports no errors and no depth warnings. Trading charts
 (`equity`, `compound`, `candles`, `average`, `bands`, `barlimit`, `stop`, `folds`, `weights`,
-`sharpe`, `payoff`, `spread`, `formation`) live in `assets/js/widgets/quant.js`. The Chinese
-translation is not started, so the site title still says "(skeleton)" until
-`MA_SKELETON` in `inc/bootstrap.php` is set to `false`.
+`sharpe`, `payoff`, `spread`, `formation`) live in `assets/js/widgets/quant.js`. Every
+lesson is also written in Chinese.
 
 | Year | Courses |
 |---|---|

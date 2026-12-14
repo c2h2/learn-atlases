@@ -11,7 +11,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course through university biology — from molecules and cells to genetics and genomics, microbes, plants and animals, the brain and behaviour, evolution, ecology and the quantitative tools of modern biology. This is a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course through university biology — from molecules and cells to genetics and genomics, microbes, plants and animals, the brain and behaviour, evolution, ecology and the quantitative tools of modern biology.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

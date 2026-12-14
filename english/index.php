@@ -11,7 +11,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course in how English works, written for learners and especially for Chinese speakers — pronunciation, vocabulary and grammar, reading and writing from everyday texts to academic papers, listening and speaking, the history and varieties of English, and translation between English and Chinese. Courses are arranged by CEFR level, from A1–A2 to C1–C2. This is a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course in how English works, written for learners and especially for Chinese speakers — pronunciation, vocabulary and grammar, reading and writing from everyday texts to academic papers, listening and speaking, the history and varieties of English, and translation between English and Chinese. Courses are arranged by CEFR level, from A1–A2 to C1–C2.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

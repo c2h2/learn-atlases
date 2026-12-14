@@ -6,11 +6,8 @@ and the cycles of the elements, and the climate system, past and present — in 
 Simplified Chinese, on the same engine as [Maths Atlas](../maths/). Plain PHP, no framework and no
 database.
 
-**Status: curriculum skeleton.** All 24 courses and 216 chapters are defined, with taglines,
-summaries, chapter summaries and prerequisites. Lessons, course overviews, outcomes, history,
-references, the timeline, the Chinese course overlays and Earth- and climate-specific figures are
-still to be written; missing chapters show as "to be written". The site title says "(skeleton)"
-while `MA_SKELETON` in `inc/bootstrap.php` is `true`.
+**Status: complete.** All 24 courses and 216 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 | Year | Courses |
 |---|---|

@@ -11,7 +11,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course through university chemistry — from atoms and bonding to thermodynamics, kinetics, quantum chemistry, organic, inorganic and analytical chemistry, biochemistry and materials. This is a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course through university chemistry — from atoms and bonding to thermodynamics, kinetics, quantum chemistry, organic, inorganic and analytical chemistry, biochemistry and materials.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

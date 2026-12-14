@@ -11,7 +11,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course through university mechanical and aerospace engineering — from statics and dynamics to mechanics of materials, thermodynamics, fluid mechanics and heat transfer, materials and manufacturing, machine design, control and robotics, aerodynamics, propulsion and orbital mechanics. This is a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course through university mechanical and aerospace engineering — from statics and dynamics to mechanics of materials, thermodynamics, fluid mechanics and heat transfer, materials and manufacturing, machine design, control and robotics, aerodynamics, propulsion and orbital mechanics.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

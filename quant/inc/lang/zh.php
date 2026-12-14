@@ -270,10 +270,10 @@ return [
     // Quant Trading Atlas
     'skeleton' => '框架',
     'Interactive figures let you change a parameter, run a simulation or move a point and watch the result change. All of them are collected in the Lab.' => '在交互图形中，你可以调整参数、运行模拟或拖动点，观察结果如何随之变化。所有交互图形都收录在实验室中。',
-    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading. This atlas is still a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.' => '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。本图谱目前还只是框架：课程与章节已经规划好，课文尚待编写。',
+    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading.' => '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。',
     'The interface is available in English and Simplified Chinese.' => '界面提供英文和简体中文两种版本。',
     'to be written' => '待编写',
-    'This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写：本图谱目前还只是框架。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
+    'This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.' => '本章尚待编写。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
     'Quant Trading Atlas' => '量化交易图谱',
     'A detailed, interactive course in systematic trading research: market data, performance, trend, mean reversion and momentum, portfolios, orders, backtesting and walk-forward validation. For education only, not investment advice.' => '深入、可交互的系统化交易研究课程：市场数据、绩效、趋势、均值回归与动量、组合、订单、回测与前推验证。仅供教育学习，不构成投资建议。',
     'A detailed, interactive course in systematic trading research — how a rule becomes a tested hypothesis, from prices and returns through trend, mean reversion and momentum, position sizing, orders, backtesting and walk-forward validation. For education only, not investment advice. The open strategy library at quants.md is the set of worked cases. The English lessons are written. The Chinese translation is not yet.' => '深入、可交互的系统化交易研究课程——一条规则如何成为可检验的假设：从价格与收益，到趋势、均值回归与动量、仓位、订单、回测与前推验证。仅供教育学习，不构成投资建议。quants.md 上的公开策略库是本图谱的案例集。英文课文已经写完。中文译文尚未编写。',

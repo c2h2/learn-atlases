@@ -5,11 +5,8 @@ and dynamics, solid mechanics, thermofluids, materials and manufacturing, design
 robotics, and aerospace — in English and Simplified Chinese, on the same engine as
 [Maths Atlas](../maths/). Plain PHP, no framework and no database.
 
-**Status: curriculum skeleton.** All 24 courses and 215 chapters are defined, with taglines,
-summaries, chapter summaries and prerequisites. Lessons, course overviews, outcomes, history,
-references, the timeline, the Chinese course overlays and mechanical and aerospace figures are
-still to be written; missing chapters show as "to be written", and the site title says
-"skeleton" until `MA_SKELETON` in `inc/bootstrap.php` is set to `false`.
+**Status: complete.** All 27 courses and 241 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 | Year | Courses |
 |---|---|

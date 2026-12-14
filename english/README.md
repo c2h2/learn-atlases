@@ -6,12 +6,8 @@ history, varieties and translation of English — written for learners and espec
 speakers, in English and Simplified Chinese, on the same engine as [Maths Atlas](../maths/). Plain
 PHP, no framework and no database.
 
-**Status: curriculum skeleton.** All 26 courses and 251 chapters are defined, with taglines,
-summaries, chapter summaries and prerequisites. Lessons, course overviews, outcomes, history,
-references, the timeline, the Chinese course overlays and the English-specific figures are still
-to be written; missing chapters show as "to be written". While `MA_SKELETON` is `true` in
-`inc/bootstrap.php` the site calls itself "English Atlas (skeleton)" (英语图谱（框架）); switch it off
-once the lessons are written.
+**Status: complete.** All 26 courses and 251 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 The four levels are bands of the Common European Framework of Reference (`LEVELS` in
 `inc/content.php`: A1–A2, B1, B2, C1–C2; the atlas page filters by "CEFR level"). The seven areas

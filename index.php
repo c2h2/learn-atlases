@@ -1,8 +1,6 @@
 <?php
 declare(strict_types=1);
-/* Learn — landing page for the atlases under /a (Maths, Physics, Electrical Engineering, Medicine, Chinese, Peptide,
-   Mechanical & Aerospace, Earth & Climate, English, Quant Trading and European History, and the curriculum skeletons
-   LLM, Chemistry, Computer Science, Biology and Economics & Finance). Self-contained. */
+/* Learn — landing page for the atlases under /a. Self-contained. */
 
 mb_internal_encoding('UTF-8');
 $q = $_GET['lang'] ?? null;
@@ -24,36 +22,36 @@ $T = [
     'Physics Atlas' => '物理图谱',
     'University physics in depth: mechanics, waves and optics, electromagnetism, thermodynamics and statistical physics, quantum mechanics, relativity and astrophysics. Definitions, laws with derivations, worked examples, interactive figures and exercises with full solutions.' => '深入讲解大学物理：力学、波动与光学、电磁学、热学与统计物理、量子力学、相对论与天体物理。包含定义、带推导的定律、详细例题、交互图形以及附完整解答的练习。',
     'Electrical Engineering Atlas' => '电气电子工程图谱',
-    'University electrical and electronic engineering: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. The curriculum of 22 courses is mapped out; the lessons are being written.' => '大学电气与电子工程：电路、电子技术与器件、数字与计算机系统、信号与通信、电磁场、电力与控制。22门课程的体系已经规划好，课文正在编写中。',
+    'University electrical and electronic engineering: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. Every lesson is written, in English and Chinese.' => '大学电气与电子工程：电路、电子技术与器件、数字与计算机系统、信号与通信、电磁场、电力与控制。全部课文均已写成，有中文和英文两种版本。',
     'written' => '已完成',
     'LLM Atlas' => '大语言模型图谱',
-    'Large language models from first principles: the mathematics of machine learning, neural networks and the Transformer, pretraining and scaling, post-training and reasoning, inference, agents, evaluation, interpretability and safety. The curriculum is mapped out, with course outlines, readings and a timeline; the lessons are being written, starting with the Transformer course.' => '从基本原理讲解大语言模型：机器学习的数学、神经网络与Transformer、预训练与规模化、后训练与推理能力、推理部署、智能体、评测、可解释性与安全。课程体系已经规划好，并附有课程概述、阅读书目和时间线；课文正在编写中，已完成 Transformer 一门课程。',
+    'Large language models from first principles: the mathematics of machine learning, neural networks and the Transformer, pretraining and scaling, post-training and reasoning, inference, agents, evaluation, interpretability and safety. Every lesson is written, in English and Chinese.' => '从基本原理讲解大语言模型：机器学习的数学、神经网络与Transformer、预训练与规模化、后训练与推理能力、推理部署、智能体、评测、可解释性与安全。全部课文均已写成，有中文和英文两种版本。',
     'Medicine Atlas' => '医学图谱',
     'The medical curriculum in depth: cells, genes, anatomy and physiology, infection and immunity, pathology and pharmacology, every organ system in health and disease, clinical practice and population health. Worked examples, interactive figures and exercises with full solutions. For education, not medical advice.' => '深入讲解医学课程：细胞、基因、解剖与生理，感染与免疫，病理与药理，各器官系统的生理与疾病，临床实践与人群健康。包含详细例题、交互图形以及附完整解答的练习。仅供教育学习，不构成医疗建议。',
     'Peptide Atlas' => '多肽图谱',
     'Drug Atlas' => '药物图谱', 'drugs' => '种药物',
+    'Five hundred medicines, from aspirin to gene therapies: how each works, its history, who owns it and whether it is swallowed, injected or inhaled, grouped by any criterion.' => '五百种药物，从阿司匹林到基因疗法：每种药物如何起作用、有怎样的历史、归哪家企业所有，以及是口服、注射还是吸入，可按任意标准分组。',
     'Therapeutic and research peptides — semaglutide, insulin, tirzepatide, BPC-157 and many more — drawn residue by residue, with 3D structures, history, regulation and worldwide attention.' => '治疗用和研究用多肽——司美格鲁肽、胰岛素、替尔泊肽、BPC-157 等——逐个残基绘制，并配有三维结构、发展历史、监管状态和全球关注度。',
     'courses' => '门课程', 'chapters' => '章', 'interactive figures' => '个交互图形', 'peptides' => '种多肽', 'languages' => '种语言',
     'Open' => '打开', 'The atlases are available in English and Simplified Chinese, run entirely from this server and keep no data about you.' => '这些图谱均提供英文和简体中文版本，完全由本服务器提供，不收集任何个人数据。',
-    'skeleton' => '框架',
-    'Skeletons, to be completed' => '框架，待完成',
-    'These atlases are curricula so far: every course and chapter is mapped out with its summary and prerequisites, and the lessons are still to be written.' => '这些图谱目前还只是课程体系：每门课程和每一章都已规划好，附有概要和先修关系，课文尚待编写。',
     'Chemistry Atlas' => '化学图谱',
-    'University chemistry: general and physical chemistry, inorganic and organic chemistry, analytical chemistry and spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. The curriculum is mapped out; the lessons are still to be written.' => '大学化学：普通化学与物理化学、无机化学与有机化学、分析化学与波谱、生物化学与药物化学、材料、高分子与环境。课程体系已经规划好，课文尚待编写。',
+    'University chemistry: general and physical chemistry, inorganic and organic chemistry, analytical chemistry and spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. Every lesson is written, in English and Chinese.' => '大学化学：普通化学与物理化学、无机化学与有机化学、分析化学与波谱、生物化学与药物化学、材料、高分子与环境。全部课文均已写成，有中文和英文两种版本。',
     'Computer Science Atlas' => '计算机科学图谱',
-    'University computer science: programming and languages, data structures and algorithms, computability and complexity, computer systems, networks and distributed systems, databases and artificial intelligence, security and cryptography, graphics and software engineering. The curriculum is mapped out; the lessons are still to be written.' => '大学计算机科学：程序设计与语言、数据结构与算法、可计算性与复杂性、计算机系统、网络与分布式系统、数据库与人工智能、安全与密码学、图形学与软件工程。课程体系已经规划好，课文尚待编写。',
+    'University computer science: programming and languages, data structures and algorithms, computability and complexity, computer systems, networks and distributed systems, databases and artificial intelligence, security and cryptography, graphics and software engineering. Every lesson is written, in English and Chinese.' => '大学计算机科学：程序设计与语言、数据结构与算法、可计算性与复杂性、计算机系统、网络与分布式系统、数据库与人工智能、安全与密码学、图形学与软件工程。全部课文均已写成，有中文和英文两种版本。',
     'Biology Atlas' => '生物学图谱',
-    'University biology: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and conservation, and quantitative biology. The curriculum is mapped out; the lessons are still to be written.' => '大学生物学：分子与细胞、遗传与基因组、微生物、植物与动物、神经科学与行为、进化、生态与保护以及定量生物学。课程体系已经规划好，课文尚待编写。',
+    'University biology: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and conservation, and quantitative biology. All but two of the lessons are written, in English and Chinese.' => '大学生物学：分子与细胞、遗传与基因组、微生物、植物与动物、神经科学与行为、进化、生态与保护以及定量生物学。除两课外，全部课文均已写好，有中英文两种版本。',
     'Mechanical and Aerospace Engineering Atlas' => '机械与航空航天工程图谱',
     'University mechanical and aerospace engineering: solid mechanics, dynamics and vibration, thermodynamics, fluids and heat transfer, materials and manufacturing, design, control and robotics, aerodynamics, propulsion and orbits. Every lesson is written, in English and Chinese.' => '大学机械与航空航天工程：固体力学、动力学与振动、热力学、流体与传热、材料与制造、设计、控制与机器人、空气动力学、推进与轨道。全部课文均已写成，有中文和英文两种版本。',
     'Economics and Finance Atlas' => '经济与金融图谱',
-    'University economics and finance: microeconomics and macroeconomics, econometrics, game theory and market design, money, banking and corporate finance, asset pricing and derivatives, trade and development, and public and behavioural economics. For education, not investment advice. Every English lesson is written.' => '大学经济学与金融学：微观经济学与宏观经济学、计量经济学、博弈论与市场设计、货币银行与公司金融、资产定价与衍生品、国际贸易与经济发展，以及公共经济学与行为经济学。仅供教育学习，不构成投资建议。全部英文课文已经写好。',
+    'University economics and finance: microeconomics and macroeconomics, econometrics, game theory and market design, money, banking and corporate finance, asset pricing and derivatives, trade and development, and public and behavioural economics. For education, not investment advice. Every lesson is written, in English and Chinese.' => '大学经济学与金融学：微观经济学与宏观经济学、计量经济学、博弈论与市场设计、货币银行与公司金融、资产定价与衍生品、国际贸易与经济发展，以及公共经济学与行为经济学。仅供教育学习，不构成投资建议。全部课文均已写成，有中文和英文两种版本。',
     'Earth and Climate Science Atlas' => '地球与气候科学图谱',
     'University Earth and climate science: the Earth system, minerals, rocks and tectonics, geophysics, landscapes and water, the atmosphere and weather, oceans and ice, Earth history, biogeochemistry and climate change. Every lesson is written, in English and Chinese.' => '大学地球与气候科学：地球系统、矿物岩石与构造、地球物理、地貌与水、大气与天气、海洋与冰冻圈、地球历史、生物地球化学与气候变化。全部课文均已写成，有中文和英文两种版本。',
     'English Language Atlas' => '英语图谱',
     'Quant Trading Atlas' => '量化交易图谱',
     'European History Atlas' => '欧洲史图谱',
     'School Maths Atlas' => '中小学数学图谱',
+    'School Coding Atlas' => '中小学编程图谱',
+    'School computing from ages 5 to 18: computational thinking, Scratch and Python, algorithms and data structures, data and databases, computers and networks, web pages and games, artificial intelligence, and living safely with technology. Every lesson is written, in English and Chinese.' => '面向5至18岁的中小学信息科技：计算思维、Scratch 与 Python、算法与数据结构、数据与数据库、计算机与网络、网页与游戏、人工智能，以及安全地使用技术。全部课文均已写成，有中文和英文两种版本。',
     'School mathematics from Year 1 to the end of school (ages 5–18): counting and calculation, fractions and ratio, algebra and functions, geometry and measurement, statistics and probability, calculus and mechanics, with an Olympiad track of competition mathematics at every stage. Every lesson is written, in English and Chinese.' => '从一年级到高中毕业（5–18 岁）的中小学数学：数与运算、分数与比、代数与函数、图形与度量、统计与概率、微积分与力学，每个学段还有一条奥数（竞赛数学）路线。全部课文均已写成，有中文和英文两种版本。',
     'European history in depth: evidence and argument, Greece and Rome, medieval Europe, the reformations, states and empires, revolutions, industry and nations, the world wars, and Europe since 1945. For study, not a national myth. Every lesson is written, in English and Chinese.' => '深入讲解欧洲史：证据与论证、希腊与罗马、中世纪欧洲、宗教改革、国家与帝国、革命、工业与民族、两次世界大战，以及1945年以来的欧洲。供学习，不是民族神话。全部课文均已写成，有中文和英文两种版本。',
     'Systematic trading research: market data, performance and risk, trend, mean reversion and momentum, portfolio construction, orders and execution, backtesting and walk-forward validation. For education, not investment advice. Every lesson is written, in English and Chinese.' => '系统化交易研究：市场数据、绩效与风险、趋势、均值回归与动量、组合构建、订单与执行、回测与前推验证。仅供教育学习，不构成投资建议。全部课文均已写成，有中文和英文两种版本。',
@@ -97,9 +95,9 @@ $dFigures = 0;
 foreach (glob(__DIR__ . '/medicine/content/en/*/*.md') ?: [] as $f) {
     $dFigures += preg_match_all('/^:::\s*widget\b/m', (string)file_get_contents($f));
 }
-// curriculum skeletons: course and chapter counts, and how many English lessons are on disk
+// generated atlases: course and chapter counts, and how many English lessons are on disk
 $sk = [];
-foreach (['llm', 'chemistry', 'cs', 'biology', 'mechanical', 'economics', 'earth', 'english', 'quant', 'europe', 'school'] as $dir) {
+foreach (['llm', 'chemistry', 'cs', 'biology', 'mechanical', 'economics', 'earth', 'english', 'quant', 'europe', 'school', 'coding'] as $dir) {
     $src = 'en';
     $sk[$dir] = ['courses' => 0, 'chapters' => 0, 'written' => count(glob(__DIR__ . "/$dir/content/$src/*/*.md") ?: [])];
     foreach (glob(__DIR__ . "/$dir/content/en/*/course.json") ?: [] as $f) {
@@ -114,7 +112,6 @@ $chFigures = 0;
 foreach (glob(__DIR__ . '/chinese/content/zh/*/*.md') ?: [] as $f) {
     $chFigures += preg_match_all('/^:::\s*widget\b/m', (string)file_get_contents($f));
 }
-$skName = fn(string $name): string => $h($t($name)) . ($zh ? '<span class="sk">（' . $h($t('skeleton')) . '）</span>' : ' <span class="sk">(skeleton)</span>');
 $skStats = fn(string $dir): string => '<dl><div><dt>' . $sk[$dir]['courses'] . '</dt><dd>' . $h($t('courses')) . '</dd></div><div><dt>'
     . $sk[$dir]['chapters'] . '</dt><dd>' . $h($t('chapters')) . '</dd></div><div><dt>' . $sk[$dir]['written'] . '</dt><dd>' . $h($t('written')) . '</dd></div></dl>';
 $skDots = function (array $points, float $r = 7): string {
@@ -171,6 +168,18 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
       <?= $skStats('school') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
+    <a class="card" href="coding/<?= $L ?>">
+      <svg class="motif" viewBox="0 0 300 70" aria-hidden="true">
+        <path d="M22 14H86M42 30H150M62 46H206M42 62H110" class="curve" style="stroke-width:9;stroke-linecap:round"/>
+        <?= $skDots([[22, 14], [42, 30], [62, 46], [42, 62], [236, 46], [258, 30], [280, 14]], 6.5) ?>
+      </svg>
+      <h2><?= $h($t('School Coding Atlas')) ?></h2>
+      <p><?= $h($t('School computing from ages 5 to 18: computational thinking, Scratch and Python, algorithms and data structures, data and databases, computers and networks, web pages and games, artificial intelligence, and living safely with technology. Every lesson is written, in English and Chinese.')) ?></p>
+      <?= $skStats('coding') ?>
+
+      <span class="open"><?= $h($t('Open')) ?> →</span>
+    </a>
+
     <a class="card" href="physics/<?= $L ?>">
       <svg class="motif" viewBox="0 0 300 70" aria-hidden="true">
         <ellipse cx="150" cy="38" rx="118" ry="22" class="curve"/>
@@ -192,7 +201,7 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <?php endforeach; ?>
       </svg>
       <h2><?= $h($t('Electrical Engineering Atlas')) ?></h2>
-      <p><?= $h($t('University electrical and electronic engineering: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. The curriculum of 22 courses is mapped out; the lessons are being written.')) ?></p>
+      <p><?= $h($t('University electrical and electronic engineering: circuits, electronics and devices, digital and computer systems, signals and communications, electromagnetics, power and control. Every lesson is written, in English and Chinese.')) ?></p>
       <dl><div><dt><?= $eCourses ?></dt><dd><?= $h($t('courses')) ?></dd></div><div><dt><?= $eChapters ?></dt><dd><?= $h($t('chapters')) ?></dd></div><div><dt><?= $eWritten ?></dt><dd><?= $h($t('written')) ?></dd></div></dl>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
@@ -280,7 +289,7 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <?= $skDots([[30, 52], [70, 44], [110, 48], [150, 32], [190, 36], [230, 20], [270, 12]], 6) ?>
       </svg>
       <h2><?= $h($t('Economics and Finance Atlas')) ?></h2>
-      <p><?= $h($t('University economics and finance: microeconomics and macroeconomics, econometrics, game theory and market design, money, banking and corporate finance, asset pricing and derivatives, trade and development, and public and behavioural economics. For education, not investment advice. Every English lesson is written.')) ?></p>
+      <p><?= $h($t('University economics and finance: microeconomics and macroeconomics, econometrics, game theory and market design, money, banking and corporate finance, asset pricing and derivatives, trade and development, and public and behavioural economics. For education, not investment advice. Every lesson is written, in English and Chinese.')) ?></p>
       <?= $skStats('economics') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
@@ -298,23 +307,17 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
       <dl><div><dt><?= $pCount ?></dt><dd><?= $h($t('peptides')) ?></dd></div><div><dt>2</dt><dd><?= $h($t('languages')) ?></dd></div></dl>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
-    <a class="card" href="drugs/">
+    <a class="card" href="drugs/<?= $L ?>">
       <svg class="motif" viewBox="0 0 300 70" aria-hidden="true">
         <?php foreach (['#1baf7a', '#2a78d6', '#eda100', '#eb6834', '#1baf7a', '#2a78d6', '#4a3aa7'] as $i => $c): ?>
         <rect x="<?= 18 + $i * 38 ?>" y="28" width="30" height="24" rx="12" style="fill:<?= $c ?>"/>
         <?php endforeach; ?>
       </svg>
       <h2><?= $h($t('Drug Atlas')) ?></h2>
-      <p><?= $h($t('Five hundred medicines, from aspirin to gene therapies: how each works, its history, who owns it and whether it is swallowed, injected or inhaled, grouped by any criterion. Every record written, in English.')) ?></p>
+      <p><?= $h($t('Five hundred medicines, from aspirin to gene therapies: how each works, its history, who owns it and whether it is swallowed, injected or inhaled, grouped by any criterion.')) ?></p>
       <dl><div><dt><?= $dCount ?></dt><dd><?= $h($t('drugs')) ?></dd></div></dl>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
-  </div>
-  <section class="group">
-    <h2><?= $h($t('Skeletons, to be completed')) ?></h2>
-    <p><?= $h($t('These atlases are curricula so far: every course and chapter is mapped out with its summary and prerequisites, and the lessons are still to be written.')) ?></p>
-  </section>
-  <div class="cards">
     <a class="card" href="llm/<?= $L ?>">
       <svg class="motif" viewBox="0 0 300 70" aria-hidden="true">
         <?php $cols = ['#6b7180', '#2a78d6', '#4a3aa7', '#e0612d', '#d99400', '#1a9e6f', '#d6457c'];
@@ -325,8 +328,8 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <circle cx="<?= $x ?>" cy="58" r="7" style="fill:<?= $c ?>"/>
         <?php endforeach; ?>
       </svg>
-      <h2><?= $skName('LLM Atlas') ?></h2>
-      <p><?= $h($t('Large language models from first principles: the mathematics of machine learning, neural networks and the Transformer, pretraining and scaling, post-training and reasoning, inference, agents, evaluation, interpretability and safety. The curriculum is mapped out, with course outlines, readings and a timeline; the lessons are being written, starting with the Transformer course.')) ?></p>
+      <h2><?= $h($t('LLM Atlas')) ?></h2>
+      <p><?= $h($t('Large language models from first principles: the mathematics of machine learning, neural networks and the Transformer, pretraining and scaling, post-training and reasoning, inference, agents, evaluation, interpretability and safety. Every lesson is written, in English and Chinese.')) ?></p>
       <?= $skStats('llm') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
@@ -336,8 +339,8 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <circle cx="40" cy="37" r="12" class="curve"/>
         <?= $skDots([[86, 40.5], [112, 25.5], [138, 40.5], [164, 25.5], [190, 40.5], [216, 25.5], [242, 40.5]]) ?>
       </svg>
-      <h2><?= $skName('Chemistry Atlas') ?></h2>
-      <p><?= $h($t('University chemistry: general and physical chemistry, inorganic and organic chemistry, analytical chemistry and spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. The curriculum is mapped out; the lessons are still to be written.')) ?></p>
+      <h2><?= $h($t('Chemistry Atlas')) ?></h2>
+      <p><?= $h($t('University chemistry: general and physical chemistry, inorganic and organic chemistry, analytical chemistry and spectroscopy, biochemistry and medicinal chemistry, materials, polymers and the environment. Every lesson is written, in English and Chinese.')) ?></p>
       <?= $skStats('chemistry') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
@@ -346,8 +349,8 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <path d="M150 12L90 36M150 12l60 24M90 36L60 60M90 36l30 24M210 36l-30 24M210 36l30 24" class="curve"/>
         <?= $skDots([[150, 12], [90, 36], [210, 36], [60, 60], [120, 60], [180, 60], [240, 60]]) ?>
       </svg>
-      <h2><?= $skName('Computer Science Atlas') ?></h2>
-      <p><?= $h($t('University computer science: programming and languages, data structures and algorithms, computability and complexity, computer systems, networks and distributed systems, databases and artificial intelligence, security and cryptography, graphics and software engineering. The curriculum is mapped out; the lessons are still to be written.')) ?></p>
+      <h2><?= $h($t('Computer Science Atlas')) ?></h2>
+      <p><?= $h($t('University computer science: programming and languages, data structures and algorithms, computability and complexity, computer systems, networks and distributed systems, databases and artificial intelligence, security and cryptography, graphics and software engineering. Every lesson is written, in English and Chinese.')) ?></p>
       <?= $skStats('cs') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>
@@ -363,8 +366,8 @@ $css = 'assets/learn.css?v=' . base_convert((string)@filemtime(__DIR__ . '/asset
         <path d="<?= $a ?>" class="curve"/><path d="<?= $b ?>" class="curve"/><path d="<?= $rungs ?>" class="curve" style="stroke-dasharray:2 3"/>
         <?= $skDots(array_map(fn($k) => [30 + 40 * $k, 36], range(0, 6)), 6.5) ?>
       </svg>
-      <h2><?= $skName('Biology Atlas') ?></h2>
-      <p><?= $h($t('University biology: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and conservation, and quantitative biology. The curriculum is mapped out; the lessons are still to be written.')) ?></p>
+      <h2><?= $h($t('Biology Atlas')) ?></h2>
+      <p><?= $h($t('University biology: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and conservation, and quantitative biology. All but two of the lessons are written, in English and Chinese.')) ?></p>
       <?= $skStats('biology') ?>
       <span class="open"><?= $h($t('Open')) ?> →</span>
     </a>

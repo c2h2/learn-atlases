@@ -12,7 +12,7 @@ page_head(site_name(), 'index');
   <section class="intro">
     <div>
       <h1 class="display"><?= h(site_name()) ?></h1>
-      <p class="lede"><?= h(t('A detailed, interactive course on large language models — from the mathematics of machine learning, neural networks and the Transformer to pretraining, post-training, reasoning, inference, agents, evaluation and safety. Courses are arranged in four stages, from foundations to the research frontier. Every course and chapter is mapped out and the lessons are being written: each course below shows how many of its chapters are written.')) ?></p>
+      <p class="lede"><?= h(t('A detailed, interactive course on large language models — from the mathematics of machine learning, neural networks and the Transformer to pretraining, post-training, reasoning, inference, agents, evaluation and safety. Courses are arranged in four stages, from foundations to the research frontier.')) ?></p>
     </div>
     <dl class="tally">
       <div><dt><?= h(t('Courses')) ?></dt><dd><?= fmt_num($tot['courses']) ?></dd></div>

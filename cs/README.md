@@ -1,4 +1,4 @@
-# Computer Science Atlas (skeleton)
+# Computer Science Atlas
 
 A detailed, interactive course through the undergraduate computer science curriculum — from a first
 program and data structures to algorithms, computability and complexity, computer systems,
@@ -6,11 +6,8 @@ networks, databases, security and cryptography, artificial intelligence, graphic
 engineering — in English and Simplified Chinese, on the same engine as [Maths Atlas](../maths/).
 Plain PHP, no framework and no database.
 
-**Status: curriculum skeleton.** All 22 courses and 197 chapters are defined, with taglines,
-course and chapter summaries and prerequisites. Lessons, course overviews, outcomes, history,
-references, the timeline, the Chinese translation and computer-science figures are still to be
-written; missing chapters show as "to be written", and the site says "skeleton" in its title until
-`MA_SKELETON` in `inc/bootstrap.php` is set to `false`.
+**Status: complete.** All 23 courses and 211 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 | Year | Courses |
 |---|---|

@@ -7,7 +7,7 @@ object-oriented programming), data and information, computers and networks, maki
 gadgets, web pages, projects), artificial intelligence, and digital citizenship.
 
 It is generated from the Maths Atlas engine by `tools/mkatlas.py` with `tools/atlas-specs/coding.json`.
-Status: skeleton — the curriculum is mapped out and the lessons are being written.
+Status: complete — all 281 lessons are written, in English and Chinese.
 
 ```sh
 cd coding

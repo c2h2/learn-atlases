@@ -4,12 +4,8 @@ A detailed, interactive course through university electrical and electronic engi
 English and Simplified Chinese, on the same engine as [Maths Atlas](../maths/). Plain PHP, no
 framework and no database.
 
-**Status: being written.** All 22 courses and 182 chapters are defined, with chapter summaries and
-prerequisites. Circuit Analysis I is written (its nine lessons and course record), and so are the
-course record and first two lessons of Circuit Analysis II. The other lessons and course records,
-the Chinese lessons, the timeline and the EE-specific figures are still to be written; missing
-chapters show as "in preparation". Generated placeholder text that stood in for most lessons until
-2026-10-09 is kept in [`pending/`](pending/) for reference only.
+**Status: complete.** All 22 courses and 182 chapters are written, in English and Chinese, with course records,
+history, references and timeline.
 
 | Year | Courses |
 |---|---|

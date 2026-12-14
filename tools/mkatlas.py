@@ -38,16 +38,16 @@ COMMON_ZH = {
     'skeleton': '框架',
     'Interactive figures let you change a parameter, run a simulation or move a point and watch the result change. All of them are collected in the Lab.':
         '在交互图形中，你可以调整参数、运行模拟或拖动点，观察结果如何随之变化。所有交互图形都收录在实验室中。',
-    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading. This atlas is still a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.':
-        '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。本图谱目前还只是框架：课程与章节已经规划好，课文尚待编写。',
+    'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading.':
+        '课文均为原创，遵循标准的本科教学大纲和记号，每门课程页面都推荐了延伸阅读的教材。',
     'The interface is available in English and Simplified Chinese.': '界面提供英文和简体中文两种版本。',
     'to be written': '待编写',
-    'This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.':
-        '本章尚待编写：本图谱目前还只是框架。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
+    'This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.':
+        '本章尚待编写。上方的概要以及本章所依赖的章节显示了它在课程中的位置。',
 }
-MISSING_EN = 'This chapter is still to be written: the atlas is a skeleton so far. The summary above and the chapters it builds on show where it fits in the course.'
+MISSING_EN = 'This chapter is still to be written. The summary above and the chapters it builds on show where it fits in the course.'
 FIGURES_EN = 'Interactive figures let you change a parameter, run a simulation or move a point and watch the result change. All of them are collected in the Lab.'
-SOURCES_EN = 'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading. This atlas is still a skeleton: the courses and chapters are mapped out, and the lessons are still to be written.'
+SOURCES_EN = 'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading.'
 
 
 def die(msg):
