@@ -1,0 +1,63 @@
+{
+ "route_note": "口服片剂，每日一次（按体重80或100 mg）",
+ "tagline": "首个获批用于MASH的药物，靶向肝脏的甲状腺激素模拟物",
+ "summary": "瑞美替罗是一种口服、靶向肝脏的甲状腺激素受体β激动剂。MAESTRO-NASH试验显示它可使脂肪性肝炎消退并改善纤维化，此后它于2024年3月成为首个获批用于伴中度至晚期肝纤维化的代谢功能障碍相关脂肪性肝炎（MASH，旧称NASH）的药物。",
+ "mechanism": [
+  "甲状腺激素作用于肝细胞的THR-β，可增加脂肪酸β-氧化、线粒体生物合成和胆固醇代谢。瑞美替罗对THR-β的选择性约为THR-α的28倍，并经OATP1B1优先被肝脏摄取。",
+  "肝脏脂肪减少，脂毒性和炎症减轻，LDL胆固醇、甘油三酯和脂蛋白(a)下降。避免激活THR-α，是为了使心脏和骨骼免受甲状腺毒性作用。"
+ ],
+ "uses": [
+  "伴中度至晚期肝纤维化（F2–F3期）的非肝硬化MASH/NASH，配合饮食和运动"
+ ],
+ "history": [
+  {
+   "title": "由罗氏授权",
+   "detail": "Madrigal的前身从罗氏获得该化合物的授权。"
+  },
+  {
+   "title": "II期结果",
+   "detail": "一项II期试验显示，12周时肝脏脂肪显著减少（Lancet 2019）。"
+  },
+  {
+   "title": "III期主要结果",
+   "detail": "2022年12月，Madrigal报告MAESTRO-NASH达到了两项肝活检主要终点。"
+  },
+  {
+   "title": "MAESTRO-NASH与FDA批准",
+   "detail": "MAESTRO-NASH发表于NEJM；2024年3月14日，FDA加速批准Rezdiffra，使其成为首个MASH治疗药物。"
+  },
+  {
+   "title": "欧盟批准",
+   "detail": "欧盟委员会于2025年8月授予Rezdiffra附条件上市许可。"
+  }
+ ],
+ "discovery": {
+  "by": "罗氏，后由VIA Pharmaceuticals/Madrigal开发",
+  "note": "靶向肝脏的THR-β激动剂，设计目的是避免THR-α介导的心脏和骨骼作用。年份为罗氏哒嗪酮类甲状腺激素受体激动剂专利申请的优先权日（WO 2007/009913）；该化合物（MGL-3196）于2013–2014年首次发表。"
+ },
+ "pk": {
+  "half_life": "约4.5小时",
+  "bioavailability": "尚未确定",
+  "metabolism": "主要经CYP2C8",
+  "excretion": "经粪便和尿"
+ },
+ "safety": {
+  "common": [
+   "腹泻",
+   "恶心",
+   "瘙痒",
+   "腹痛",
+   "呕吐",
+   "便秘",
+   "头晕"
+  ],
+  "serious": [
+   "肝毒性",
+   "胆囊事件",
+   "与他汀类和CYP2C8抑制剂的相互作用"
+  ]
+ },
+ "facts": [
+  "Rezdiffra经加速途径获批，能否维持批准取决于MAESTRO-NASH OUTCOMES研究的结局数据。"
+ ]
+}
