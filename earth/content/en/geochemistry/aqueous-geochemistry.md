@@ -13,9 +13,9 @@ $$
 $$
 below $I \approx 0.01$, the **Davies** or **extended Debye–Hückel** form
 $$
-\log\gamma_i = \frac{-0.509\,z_i^2\sqrt{I}}{1+1.5\sqrt{I}} + 0.25\,I
+\log\gamma_i = -0.509\,z_i^2\left(\frac{\sqrt{I}}{1+\sqrt{I}} - 0.3\,I\right)
 $$
-to $I \approx 0.5$, and the **Pitzer** or **specific-ion-interaction (SIT)** formulations above it. Two consequences dominate natural water. The activity coefficient scales as $z^2$, so a **trivalent or tetravalent ion is far more non-ideal** than sodium: at seawater's $I = 0.72$, $\gamma_{\mathrm{Na}} \approx 0.68$ but $\gamma_{\mathrm{REE^{3+}}} < 0.01$. And **ion pairs** form: in seawater 40 per cent of the calcium is present as $\mathrm{CaSO_4^0}$ and $\mathrm{CaCO_3^0}$, 90 per cent of the magnesium as $\mathrm{MgSO_4^0}$, and the "free" ion concentrations used in a solubility calculation are 60–90 per cent of the analytical ones. Any saturation state computed from analytical concentrations rather than free-ion activities is wrong by a factor of two or more.
+to $I \approx 0.5$, and the **Pitzer** or **specific-ion-interaction (SIT)** formulations above it. Two consequences dominate natural water. The activity coefficient scales as $z^2$, so a **trivalent or tetravalent ion is far more non-ideal** than sodium: at seawater's $I = 0.72$, $\gamma_{\mathrm{Na}} \approx 0.68$ but $\gamma_{\mathrm{REE^{3+}}} < 0.01$. And **ion pairs** form: in seawater about 10 per cent of the calcium and of the magnesium is present as $\mathrm{CaSO_4^0}$ and $\mathrm{MgSO_4^0}$, half of the sulfate and some 90 per cent of the carbonate ion are paired, and the "free" ion concentrations used in a solubility calculation are 10–90 per cent of the analytical ones. Any saturation state computed from analytical concentrations rather than free-ion activities is wrong by a factor of two or more.
 :::
 
 ::: example Speciation and charge balance in a river {#ex-charge-balance}
@@ -36,9 +36,9 @@ A charge-balance error below 5 per cent is the universal quality criterion for a
 For the carbon speciation at pH 7.4, with $\mathrm{p}K_1 = 6.35$ and $\mathrm{p}K_2 = 10.33$,
 $$
 \frac{[\mathrm{HCO_3^-}]}{[\mathrm{CO_2^*}]} = \frac{K_1}{a_{\mathrm{H^+}}} = 10^{7.4-6.35} = 11.2, \qquad
-\frac{[\mathrm{CO_3^{2-}}]}{[\mathrm{HCO_3^-}]} = \frac{K_2}{a_{\mathrm{H^+}}} = 10^{7.4-10.33} = 8.5\times10^{-3}.
+\frac{[\mathrm{CO_3^{2-}}]}{[\mathrm{HCO_3^-}]} = \frac{K_2}{a_{\mathrm{H^+}}} = 10^{7.4-10.33} = 1.2\times10^{-3}.
 $$
-The water is **91 per cent bicarbonate, 8 per cent dissolved carbon dioxide and 0.8 per cent carbonate**. The carbonate fraction matters out of all proportion to its size, because it is the carbonate ion that enters the solubility product of calcite and the ion-pair $\mathrm{CaCO_3^0}$.
+The water is **92 per cent bicarbonate, 8 per cent dissolved carbon dioxide and 0.1 per cent carbonate**. The carbonate fraction matters out of all proportion to its size, because it is the carbonate ion that enters the solubility product of calcite and the ion-pair $\mathrm{CaCO_3^0}$.
 
 The general rule for the pH of a natural water follows: a water whose alkalinity is set by carbonate weathering and whose $P_{\mathrm{CO_2}}$ is near atmospheric sits at **pH 7–8.5**, a soil solution at $P_{\mathrm{CO_2}}$ of $10^{-1.5}$ atm sits at **pH 5–6.5**, and only a water with a strong acid anion excess (mine drainage, acid sulfate soil, a geothermal H$_2$S fluid) goes below pH 4.
 :::
@@ -72,11 +72,11 @@ P_{\mathrm{CO_2}}\ \mathrm{(atm)} & 10^{-3.5} & 10^{-2} & 10^{-1.5} \\ \hline
 $$
 The cube-root law gives the same calcium values to within a few per cent: $(10^{-5.97}\times10^{-3.5}/4)^{1/3} = 4.4\times10^{-4}\ \mathrm{M}$.
 
-A **cave drip water** is the natural experiment. Rain equilibrates with soil air at $P_{\mathrm{CO_2}}$ of $10^{-2}$ to $10^{-1.5}$ atm and dissolves calcite to 1.4–2.0 mmol of calcium on its way down through the epikarst. When it enters an air-filled cave passage, where the $P_{\mathrm{CO_2}}$ is close to atmospheric, the water is suddenly **supersaturated** with respect to calcite by a factor of
+A **cave drip water** is the natural experiment. Rain equilibrates with soil air at $P_{\mathrm{CO_2}}$ of $10^{-2}$ to $10^{-1.5}$ atm and dissolves calcite to 1.4–2.0 mmol of calcium on its way down through the epikarst. When it enters an air-filled cave passage, where the $P_{\mathrm{CO_2}}$ is close to atmospheric, the water degasses and becomes **supersaturated** with respect to calcite by a factor of
 $$
-\frac{2.04}{0.44} = 4.6 \quad\text{in calcium, or}\quad 4.6^2 = 21\ \text{in the ion activity product},
+\frac{2.04}{0.44} = 4.6 \quad\text{in calcium, or}\quad 4.6^3 \approx 100\ \text{in the ion activity product},
 $$
-and it degasses carbon dioxide and precipitates a flowstone, a stalactite or a stalagmite. The **kinetics of the degassing reaction**, not the thermodynamics, controls where in the cave the calcite is deposited — at the points of thinnest film and fastest flow, which is why stalagmites grow under drips and flowstone grows on sloping floors.
+and it precipitates a flowstone, a stalactite or a stalagmite. The **kinetics of the degassing reaction**, not the thermodynamics, controls where in the cave the calcite is deposited — at the points of thinnest film and fastest flow, which is why stalagmites grow under drips and flowstone grows on sloping floors.
 
 The same chemistry, run in reverse and at a global scale, is the **silicate–carbonate feedback** that regulates the climate: weathering consumes atmospheric carbon dioxide, the alkalinity reaches the ocean, and the carbonate organisms precipitate it back to the seafloor. The rate-limiting step is the supply of carbonic acid to fresh mineral surface, which is why the flux is set by **runoff, by bioturbation and by the depth of the soil**, and why the uplift of a range accelerates the drawdown.
 :::
@@ -87,7 +87,7 @@ f: exp((-15.132+2.302585*x)/3)
 x: -4, -0.5
 y: 0, 0.005
 labels: \text{calcium}
-caption: The calcium content of a water in equilibrium with calcite at 25 °C as a function of $\log P_{\mathrm{CO_2}}$, from the cube-root law $[\mathrm{Ca}] = (KP_{\mathrm{CO_2}}/4)^{1/3}$. The curve spans the whole natural range: from the ocean's deep-water value at $\log P_{\mathrm{CO_2}} = -3.5$ through the soil and cave values to the extreme values reached in a $\mathrm{CO_2}$-rich magmatic or geothermal gas. The **shallowness of the curve** — a factor of 100 in gas pressure gives a factor of 4.6 in calcium — is the reason that karst waters are only mildly saline and that the weathering flux is limited more by **water delivery and by rock exposure** than by the acidity of the water.
+caption: The calcium content of a water in equilibrium with calcite at 25 °C as a function of $\log P_{\mathrm{CO_2}}$, from the cube-root law $[\mathrm{Ca}] = (KP_{\mathrm{CO_2}}/4)^{1/3}$. The curve spans the whole natural range: from the atmospheric value at $\log P_{\mathrm{CO_2}} = -3.5$ through the soil and cave values to the extreme values reached in a $\mathrm{CO_2}$-rich magmatic or geothermal gas. The **shallowness of the curve** — a factor of 100 in gas pressure gives a factor of 4.6 in calcium — is the reason that karst waters are only mildly saline and that the weathering flux is limited more by **water delivery and by rock exposure** than by the acidity of the water.
 :::
 
 ::: example Why unpolluted rain is pH 5.6 and acid rain is pH 4.4 {#ex-rain}
@@ -102,7 +102,7 @@ This is the **natural acidity of rain**, and it is not pollution: the "clean rai
 
 With a strong acid of analytical concentration $C_A$ (supplying $2C_A$ equivalents), electroneutrality becomes
 $$
-[\mathrm{H^+}] = \frac{K_1K_KP_{\mathrm{CO_2}}}{[\mathrm{H^+}]} + \frac{K_w}{[\mathrm{H^+}]} + 2C_A ,
+[\mathrm{H^+}] = \frac{K_1K_HP_{\mathrm{CO_2}}}{[\mathrm{H^+}]} + \frac{K_w}{[\mathrm{H^+}]} + 2C_A ,
 $$
 a quadratic with the solutions
 $$
@@ -114,19 +114,19 @@ C_{\mathrm{H_2SO_4}}\ (\mu\mathrm{mol\,kg^{-1}}) & 0 & 2 & 5 & 10 & 20 \\ \hline
 $$
 The **carbonate buffer holds the pH until it is used up**: the first 2 $\mu$mol of acid buys only 0.36 pH units, because the bicarbonate that the water's own carbon dioxide produced is neutralised before the hydrogen ion can accumulate. Only when the bicarbonate has fallen below about 0.5 $\mu$mol does the pH run away, and the curve from 5 to 10 $\mu$mol is nearly linear in pH because beyond that point the water has no buffer left and behaves as a pure strong acid.
 
-Three consequences follow. **Rain at pH 4.4 contains only 20 $\mu$mol of sulfate per kilogram** — a mass concentration of 2 mg/L, which is why acid deposition is a **low-concentration, high-volume** problem and why it cannot be fixed by treating point sources of the water itself but only by cutting the emission of the precursor. **The buffering capacity of rain depends on the ammonia and the sea-salt it also contains**, and a rain with 20 $\mu$mol of sulfate and 40 $\mu$mol of ammonium is not acidic at all, because the ammonium is a base; this is why the sulphate-to-nitrate-plus-ammonium **equivalent ratio**, not the sulphate alone, predicts the pH. **And the same arithmetic explains why acid rain acidifies a granite catchment but not a limestone one**: a catchment with calcite has an infinite buffer at the scale of rainfall acidity, whereas a base-poor podzol has only its exchange complex, which is exhausted over decades.
+Three consequences follow. **Rain at pH 4.4 contains only 20 $\mu$mol of sulfate per kilogram** — a mass concentration of 2 mg/L, which is why acid deposition is a **low-concentration, high-volume** problem and why it cannot be fixed by treating point sources of the water itself but only by cutting the emission of the precursor. **The buffering capacity of rain depends on the ammonia and the sea-salt it also contains**, and a rain with 20 $\mu$mol of sulfate and 40 $\mu$mol of ammonium is not acidic at all, because the ammonia that became ammonium has neutralised the acid; this is why the sulphate-to-nitrate-plus-ammonium **equivalent ratio**, not the sulphate alone, predicts the pH. **And the same arithmetic explains why acid rain acidifies a granite catchment but not a limestone one**: a catchment with calcite has an infinite buffer at the scale of rainfall acidity, whereas a base-poor podzol has only its exchange complex, which is exhausted over decades.
 :::
 :::
 
 ## Solubility and redox
 
 ::: definition Gases, solids and the saturation state {#def-solubility}
-A gas dissolves to a concentration set by **Henry's law**, $c_i = K_H P_i$, with $K_H$ for oxygen $1.3\times10^{-3}\ \mathrm{mol\,L^{-1}\,atm^{-1}}$ at 25 °C and for carbon dioxide $10^{-1.47}$ — a factor of **forty** greater, which is why carbon dioxide, not oxygen, controls a natural water's pH. Gas solubility falls with temperature with an enthalpy of solution of $-12$ to $-15\ \mathrm{kJ\,mol^{-1}}$ for oxygen, so a polar ocean holds **1.8 times** as much oxygen as a tropical one, and this physical gradient, amplified by circulation, is the reason the deep ocean and the oxygen-minimum zones are anoxic. A sparingly soluble solid dissolves to a **saturation state**
+A gas dissolves to a concentration set by **Henry's law**, $c_i = K_H P_i$, with $K_H$ for oxygen $1.3\times10^{-3}\ \mathrm{mol\,L^{-1}\,atm^{-1}}$ at 25 °C and for carbon dioxide $10^{-1.47}$ — a factor of **26** greater. Gas solubility falls with temperature with an enthalpy of solution of $-12$ to $-15\ \mathrm{kJ\,mol^{-1}}$ for oxygen, so a polar ocean holds **1.8 times** as much oxygen as a tropical one, and the sinking of that cold, oxygen-rich water is the reason most of the deep ocean is oxygenated, while respiration strips the oxygen-minimum zones. A sparingly soluble solid dissolves to a **saturation state**
 $$
 \Omega = \frac{\mathrm{IAP}}{K_{sp}}, \qquad
 \mathrm{SI} = \log\Omega ,
 $$
-with precipitation for $\Omega > 1$, dissolution for $\Omega < 1$, and — critically — a **rate** that goes as $(1-\Omega)^{2/3}$ or $(\Omega-1)^{2/3}$ near equilibrium and that is **ten to a thousand times slower for a mineral with no defects** than for one that is fine-grained, strained or biologically secreted. The **solubility–grain-size problem of silica** is the classic scandal: quartz dissolves to only $\sim 6\ \mathrm{mg\,L^{-1}}$ of $\mathrm{SiO_2}$ at 25 °C while biogenic opal-A reaches 100–400 mg/L, so no low-temperature surface water can ever be saturated with respect to quartz, and the vast Precambrian chert deposits must have precipitated from water that was **undersaturated with respect to quartz and supersaturated with respect to opal-A** — a state that is thermodynamically unstable and kinetically trapped.
+with precipitation for $\Omega > 1$, dissolution for $\Omega < 1$, and — critically — a **rate** that goes as $(1-\Omega)^{n}$ or $(\Omega-1)^{n}$ near equilibrium and that is **ten to a thousand times slower for a mineral with no defects** than for one that is fine-grained, strained or biologically secreted. The **solubility–grain-size problem of silica** is the classic scandal: quartz dissolves to only $\sim 6\ \mathrm{mg\,L^{-1}}$ of $\mathrm{SiO_2}$ at 25 °C while biogenic opal-A reaches 100–140 mg/L, so most river waters, with about 10 mg/L, are **supersaturated with respect to quartz and undersaturated with respect to opal-A** — a state that is thermodynamically unstable and kinetically trapped — and the vast Precambrian chert deposits probably began as an amorphous silica or a silica gel that recrystallised to quartz later.
 :::
 
 ::: definition Redox: Eh and the water window {#def-redox}
@@ -139,7 +139,7 @@ $$
 Eh = -0.059\,\mathrm{pH} \quad (\mathrm{H_2O/H_2}), \qquad
 Eh = 1.23 - 0.059\,\mathrm{pH} \quad (\mathrm{O_2/H_2O}).
 $$
-At pH 7 the **water window** is therefore $-0.41$ to $+0.82\ \mathrm{V}$, and any redox couple whose formal potential falls inside it can exist in either valence state. The **sequence of natural redox processes** — the **redox ladder** — follows the order in which the half-reactions become thermodynamically favourable as oxygen is consumed: $\mathrm{O_2}$ (0.82 V at pH 7), then $\mathrm{MnO_2}$ (+0.8), then $\mathrm{Fe(OH)_3}$ (+0.2 to +0.4 depending on the mineral), then $\mathrm{SO_4^{2-}}$ ($-0.1$ to $-0.2$), then $\mathrm{CO_2}$ methanogenesis ($-0.25$). A sediment or an aquifer is therefore **zoned**, and the sequence of the zones — iron-reducing, then sulfate-reducing, then methanogenic — is a direct reading of the Eh and of the organic-matter supply.
+At pH 7 the **water window** is therefore $-0.41$ to $+0.82\ \mathrm{V}$, and any redox couple whose formal potential falls inside it can exist in either valence state. The **sequence of natural redox processes** — the **redox ladder** — follows the order in which the half-reactions become thermodynamically favourable as oxygen is consumed: $\mathrm{O_2}$ (0.82 V at pH 7), then $\mathrm{MnO_2}$ (+0.4 to +0.6), then $\mathrm{Fe(OH)_3}$ ($-0.1$ to $+0.1$ depending on the mineral), then $\mathrm{SO_4^{2-}}$ ($-0.1$ to $-0.2$), then $\mathrm{CO_2}$ methanogenesis ($-0.25$). A sediment or an aquifer is therefore **zoned**, and the sequence of the zones — iron-reducing, then sulfate-reducing, then methanogenic — is a direct reading of the Eh and of the organic-matter supply.
 :::
 
 ::: example Oxygen, temperature and the ocean's redox zonation {#ex-oxygen}
@@ -153,13 +153,13 @@ and by the van't Hoff equation the Henry constant at 273 K is larger by
 $$
 \exp\!\left[-\frac{-15\,000}{8.314}\left(\frac{1}{273.15}-\frac{1}{298.15}\right)\right] = 1.74,
 $$
-so the solubility at 0 °C is $8.7\times1.74 = 15.1\ \mathrm{mg\,L^{-1}}$, against the measured 14.6. The **physical** pump on oceanic oxygen is therefore a factor of under two; the **observed** factor of five between surface and deep water is produced by circulation and by the respiration that consumes oxygen at depth.
+so the solubility at 0 °C is $8.7\times1.74 = 15.1\ \mathrm{mg\,L^{-1}}$, against the measured 14.6. The **physical** pump on oceanic oxygen is therefore a factor of under two; the much larger **observed** contrast between surface water and the oxygen-minimum zones is produced by circulation and by the respiration that consumes oxygen at depth.
 
 For the iron couple,
 $$
 Eh = 0.77 - 0.059\log\frac{[\mathrm{Fe^{2+}}]}{[\mathrm{Fe^{3+}}]} = 0.77 - 0.059\times6 = +0.42\ \mathrm{V}.
 $$
-At pH 7 this lies **above** the Fe(III)/Fe(II) boundary of most iron-hydroxide minerals and **below** the oxygen line, so the water is **iron-reducing but not sulfate-reducing**: it should carry elevated dissolved Fe(II), essentially no sulfide, and no free oxygen. This is the classic chemistry of a **shallow anoxic aquifer**, of a waterlogged soil, and of the pore water beneath a lake's oxic surface layer, and it is why iron — and with it manganese, arsenic, and the phosphate that iron phosphate once held — is released to groundwater wherever the Eh falls below about +0.2 V.
+At pH 7 this lies **above** the Fe(III)/Fe(II) boundary of most iron-hydroxide minerals and **below** the oxygen line, so the water is **suboxic: manganese-reducing but not yet iron-reducing**: it should carry some dissolved Mn(II), only traces of Fe(II), essentially no sulfide, and little or no free oxygen. This is the classic chemistry of a **suboxic aquifer**, of a wet soil, and of the pore water just beneath an oxic surface layer. Iron — and with it arsenic and the phosphate that iron oxides once held — is released to groundwater only where the Eh falls further, below about +0.1 V.
 
 The quantitative version of this argument is the **Eh–pH (Pourbaix) diagram**, and its practical use is the reverse of what beginners expect: one does not measure the Eh of a natural water (a platinum electrode in an oxic groundwater gives an uninterpretable mixed potential), one **infers** the Eh from an **ion ratio** — Fe(II)/Fe(III), Mn(II)/MnO₂, SO₄²⁻/HS⁻, NO₃⁻/N₂ — and then reads the stability field.
 :::
@@ -170,7 +170,7 @@ An aqueous geochemical analysis is a **snapshot of a system that was out of equi
 :::
 
 ::: history
-The **theory of electrolyte solutions** begins with **Arrhenius**'s (Arrhenius) 1887 dissociation hypothesis, continues through **Debye and Hückel**'s (Hückel) 1923 limiting law, **Guggenheim**'s (Guggenheim) and **Scatchard**'s (Scatchard) and **Hückel's own** 1931 extension, **Guggenheim and Stokes** (Stokes) on ion size, and **Pitzer**'s (Pitzer) 1973 virial formulation, which is the basis of every modern seawater and brine model. **Henry** (Henry) gave the gas-solubility law in 1803, **Nernst** (Nernst) the electrode equation in 1889, and **Pourbaix** (Pourbaix) the potential–pH diagram in his 1966 monograph, itself built on the earlier **Latimer** (Latimer) oxidation–potential diagrams. **Stumm and Morgan**'s (Stumm) *Aquatic Chemistry* of 1970 and **Morel and Hering**'s (Morel) *Principles and Applications of Aquatic Chemistry* of 1993 taught the field to compute speciation, and **Helgeson** (Helgeson), **Pitzer**, **Marshall** (Marshall), **Potter** (Potter) and **Arnorsson** (Arnorsson) extended the thermodynamics to hydrothermal systems. The **carbonate system of seawater** was worked out by **Sverdrup, Johnson and Fleming** (Sverdrup), by **Lyman, Currie and Skirrow** (Skirrow), and by **Dickson, Millero and the Mehrbach school** (Mehrbach), whose 1973 constants and Dickson's 1990 revision are still the standard. The **ion-association model of seawater** is **Pytkowicz and Hawley**'s (Pytkowicz) 1974 paper and **Byrne and Kester**'s (Kester) measurements. The **redox ladder** is the synthesis of **Stumm and Morgan** and of **Berner**'s (Berner) 1963 *Early Diagenesis of Recent Sediments*, and the **silica solubility scandal** of the Precambrian cherts is the argument of **Williams, Turner and Crerar** (Crerar) and the modern synthesis of **Konhauser, Posth and the Precambrian chert school** (Konhauser).
+The **theory of electrolyte solutions** begins with **Arrhenius**'s (Arrhenius) 1887 dissociation hypothesis, continues through **Debye and Hückel**'s (Hückel) 1923 limiting law, **Guggenheim**'s (Guggenheim) and **Scatchard**'s (Scatchard) and **Hückel's own** 1925 extension, **Robinson and Stokes** (Stokes) on ion size, and **Pitzer**'s (Pitzer) 1973 virial formulation, which is the basis of every modern seawater and brine model. **Henry** (Henry) gave the gas-solubility law in 1803, **Nernst** (Nernst) the electrode equation in 1889, and **Pourbaix** (Pourbaix) the potential–pH diagram in his 1966 monograph, itself built on the earlier **Latimer** (Latimer) oxidation–potential diagrams. **Stumm and Morgan**'s (Stumm) *Aquatic Chemistry* of 1970 and **Morel and Hering**'s (Morel) *Principles and Applications of Aquatic Chemistry* of 1993 taught the field to compute speciation, and **Helgeson** (Helgeson), **Pitzer**, **Marshall** (Marshall), **Potter** (Potter) and **Arnorsson** (Arnorsson) extended the thermodynamics to hydrothermal systems. The **carbonate system of seawater** was worked out by **Sverdrup, Johnson and Fleming** (Sverdrup), by **Lyman, Currie and Skirrow** (Skirrow), and by **Dickson, Millero and the Mehrbach school** (Mehrbach), whose 1973 constants and Dickson and Millero's 1987 revision are still the standard. The **ion-association model of seawater** is **Pytkowicz and Hawley**'s (Pytkowicz) 1974 paper and **Byrne and Kester**'s (Kester) measurements. The **redox ladder** is the synthesis of **Stumm and Morgan** and of **Froelich** and colleagues in 1979 and **Berner**'s (Berner) 1980 *Early Diagenesis*, and the **silica solubility scandal** of the Precambrian cherts is the argument of **Williams, Parks and Crerar** (Crerar) and the modern synthesis of **Konhauser, Posth and the Precambrian chert school** (Konhauser).
 :::
 
 ## Where this leads
@@ -180,17 +180,17 @@ The carbonate system of the ocean and its pH is in [[oceanography/ocean-chemistr
 ::: quiz
 A groundwater analysis gives Na 2.0, Ca 1.0, Cl 3.0, HCO$_3^-$ 1.0 mmol/L and a charge-balance error of zero. A second analyst points out that the water is in equilibrium with atmospheric CO$_2$ at pH 6.0. What is wrong?
 - [ ] The chloride is too high.
-- [x] At pH 6.0 and atmospheric CO$_2$ the alkalinity cannot be 1.0 mmol/L of bicarbonate in a water with 4 meq/L of cations in equilibrium with calcite-free conditions — the pH and the alkalinity are inconsistent.
+- [x] At pH 6.0 and atmospheric CO$_2$ the alkalinity cannot be 1.0 mmol/L of bicarbonate — the pH and the alkalinity are inconsistent.
 - [ ] The sodium is too high.
 - [ ] Nothing is wrong.
 ::: solution
-At pH 6.0 and $P_{\mathrm{CO_2}} = 10^{-3.5}$ atm, $[\mathrm{HCO_3^-}] = K_1[\mathrm{CO_2^*}]/a_{\mathrm{H^+}} = 10^{-6.35}\times10^{-5.03}/10^{-6} = 4.5\times10^{-6}\ \mathrm{mol\,L^{-1}}$ — three orders of magnitude below the reported 1.0 mmol/L. Either the pH was measured after the sample had degassed and its bicarbonate had been converted, or the alkalinity was titrated wrongly, or the water is not open to the atmosphere. A charge balance can be satisfied by a wrong analysis, which is why the charge balance is a **necessary but not sufficient** quality test and must be supplemented by a consistency check between pH, alkalinity and $P_{\mathrm{CO_2}}$.
+At pH 6.0 and $P_{\mathrm{CO_2}} = 10^{-3.5}$ atm, $[\mathrm{HCO_3^-}] = K_1[\mathrm{CO_2^*}]/a_{\mathrm{H^+}} = 10^{-6.35}\times10^{-4.97}/10^{-6} = 4.8\times10^{-6}\ \mathrm{mol\,L^{-1}}$ — more than two orders of magnitude below the reported 1.0 mmol/L. Either the pH was measured wrongly, or the alkalinity was titrated wrongly, or the water is not open to the atmosphere. A charge balance can be satisfied by a wrong analysis, which is why the charge balance is a **necessary but not sufficient** quality test and must be supplemented by a consistency check between pH, alkalinity and $P_{\mathrm{CO_2}}$.
 :::
 :::
 
 ::: summary
 - Water's high dielectric constant makes it an ionic solvent; non-ideality scales as $z^2$ and as the ionic strength, and seawater requires Pitzer, not Debye–Hückel.
-- Speciation, not the analytical total, is what enters an equilibrium constant; in seawater 40 per cent of calcium and 90 per cent of magnesium are ion pairs.
+- Speciation, not the analytical total, is what enters an equilibrium constant; in seawater about 10 per cent of the calcium and magnesium, half of the sulfate and 90 per cent of the carbonate are in ion pairs.
 - The open-system dissolution of calcite gives a **cube-root law** in $P_{\mathrm{CO_2}}$, which explains hard water, speleothems and the strength of the silicate weathering feedback.
 - Gas solubility follows Henry's law with a mild temperature dependence; the ocean's oxygen stratification is set by circulation and respiration, not by solubility.
 - The water window at pH 7 spans $-0.41$ to $+0.82$ V, and the redox ladder orders the sequence of natural reduction processes.
@@ -213,20 +213,20 @@ $c = 1.3\times10^{-3}\times0.209 = 2.7\times10^{-4}\ \mathrm{mol\,L^{-1}}$, and 
 :::
 :::
 
-::: exercise Carbonate fractions {level=1 check="0.91"}
+::: exercise Carbonate fractions {level=1 check="0.95"}
 Find the fraction of dissolved inorganic carbon present as bicarbonate at pH 9.0 in freshwater at 25 °C.
 ::: solution
-With $\mathrm{p}K_1 = 6.35$ and $\mathrm{p}K_2 = 10.33$, at $a_{\mathrm{H^+}} = 10^{-9}$: $K_1/H = 10^{2.65} = 447$, $K_1K_2/H^2 = 10^{1.66} = 45.7$, and the denominator is $1 + 447 + 45.7 = 494$. So $\alpha_{\mathrm{HCO_3}} = 447/494 = 0.91$, $\alpha_{\mathrm{CO_3}} = 0.092$ and $\alpha_{\mathrm{CO_2}} = 0.002$. Bicarbonate dominates from pH 6.3 to 10.3, which is why almost every natural water's alkalinity is bicarbonate alkalinity.
+With $\mathrm{p}K_1 = 6.35$ and $\mathrm{p}K_2 = 10.33$, at $a_{\mathrm{H^+}} = 10^{-9}$: $K_1/H = 10^{2.65} = 447$, $K_1K_2/H^2 = 10^{1.32} = 20.9$, and the denominator is $1 + 447 + 20.9 = 469$. So $\alpha_{\mathrm{HCO_3}} = 447/469 = 0.95$, $\alpha_{\mathrm{CO_3}} = 0.045$ and $\alpha_{\mathrm{CO_2}} = 0.002$. Bicarbonate dominates from pH 6.3 to 10.3, which is why almost every natural water's alkalinity is bicarbonate alkalinity.
 :::
 :::
 
-::: exercise Cube-root law {level=2 check="0.003"}
+::: exercise Cube-root law {level=2 check="0.002"}
 Use the cube-root law to estimate the calcium content of a water in equilibrium with calcite at $P_{\mathrm{CO_2}} = 10^{-1.5}$ atm and 25 °C ($\log K = -5.97$).
 ::: solution
 $$
-[\mathrm{Ca}] = \left(\frac{10^{-5.97}\times10^{-1.5}}{4}\right)^{1/3} = (3.0\times10^{-8})^{1/3} = 3.1\times10^{-3}\ \mathrm{mol\,L^{-1}} .
+[\mathrm{Ca}] = \left(\frac{10^{-5.97}\times10^{-1.5}}{4}\right)^{1/3} = (8.5\times10^{-9})^{1/3} = 2.0\times10^{-3}\ \mathrm{mol\,L^{-1}} .
 $$
-The exact numerical solution of the four equilibria together with electroneutrality gives 2.0 mmol/L, because the shortcut assumption $[\mathrm{HCO_3^-}] = 2[\mathrm{Ca}^{2+}]$ ignores the carbonate ion and the hydroxide. The cube-root law is therefore good to about 50 per cent — adequate for a first interpretation, and a two-line numerical solution is adequate for the second.
+The exact numerical solution of the four equilibria together with electroneutrality also gives 2.0 mmol/L, because the carbonate ion and the hydroxide that the shortcut $[\mathrm{HCO_3^-}] = 2[\mathrm{Ca}^{2+}]$ ignores are negligible at pH 6.9. What both leave out is the activity coefficients, which at this ionic strength of 0.006 raise the calcium by a further 15–20 per cent — so the cube-root law is adequate for a first interpretation.
 :::
 :::
 
@@ -236,12 +236,12 @@ For $\mathrm{MnO_2} + 4\mathrm{H^+} + 2e^- = \mathrm{Mn^{2+}} + 2\mathrm{H_2O}$ 
 $$
 Eh = 1.23 - \frac{0.059}{2}\log\frac{10^{-6}}{(10^{-7})^4} = 1.23 - 0.0295\times\log 10^{22} = 1.23 - 0.65 = 0.58\ \mathrm{V}.
 $$
-Manganese dioxide is therefore stable above about +0.6 V at pH 7, which is **below** the oxygen line of 0.82 V — so Mn(IV) can persist in a water that has lost its free oxygen, and this is why Mn-oxide coatings, and the cobalt and the rare earths they adsorb, form in the **suboxic** zone rather than in the oxic one.
+Manganese dioxide is therefore stable above about +0.6 V at pH 7, which is **below** the oxygen line of 0.82 V — so Mn(IV) can persist in a water that has lost its free oxygen, and this is why Mn-oxide coatings, which form in the oxic zone, dissolve and release the cobalt and the rare earths they adsorb only in the **suboxic** zone.
 :::
 :::
 
-::: exercise Saturation state {level=3 check="5.5"}
-Surface ocean water has dissolved inorganic carbon 2.0 mmol kg⁻¹ and pH 8.10. Using the seawater constants pK$_1'$ = 6.00 and pK$_2'$ = 9.10, the calcium concentration 10.3 mmol kg⁻¹ and the apparent solubility product of calcite $K_{sp}^* = 3.36\times10^{-7}\ (\mathrm{mol\,kg^{-1}})^2$, find the carbonate ion concentration and the saturation state.
+::: exercise Saturation state {level=3 check="4.3"}
+Surface ocean water has dissolved inorganic carbon 2.0 mmol kg⁻¹ and pH 8.10. Using the seawater constants pK$_1'$ = 6.00 and pK$_2'$ = 9.10, the calcium concentration 10.3 mmol kg⁻¹ and the apparent solubility product of calcite $K_{sp}^* = 4.27\times10^{-7}\ (\mathrm{mol\,kg^{-1}})^2$, find the carbonate ion concentration and the saturation state.
 ::: solution
 With $a_{\mathrm{H^+}} = 10^{-8.10} = 7.94\times10^{-9}$,
 $$
@@ -254,15 +254,15 @@ $$
 $$
 $$
 \Omega = \frac{[\mathrm{Ca^{2+}}][\mathrm{CO_3^{2-}}]}{K_{sp}^*}
-      = \frac{1.03\times10^{-2}\times1.8\times10^{-4}}{3.36\times10^{-7}} = 5.5 .
+      = \frac{1.03\times10^{-2}\times1.8\times10^{-4}}{4.27\times10^{-7}} = 4.3 .
 $$
-The surface ocean is **five and a half times supersaturated** with respect to calcite, which is why shells, corals and coccoliths can be built and why the ocean holds a dissolved inorganic carbon reservoir fifty times the atmosphere's without precipitating.
+The surface ocean is **more than four times supersaturated** with respect to calcite, which is why shells, corals and coccoliths can be built and why the ocean holds a dissolved inorganic carbon reservoir fifty times the atmosphere's without precipitating.
 
-The arithmetic then gives the answer to the ocean-acidification question in one line. Adding 30 per cent more dissolved inorganic carbon to the surface ocean (the business-as-usual twenty-second-century projection) raises the DIC to 2.6 mmol kg⁻¹ and, because the alkalinity is essentially unchanged, drives the pH down by about 0.3 units to 7.8. Repeating the calculation at pH 7.8 and DIC 2.6 gives $\alpha_2 = 0.045$ and
+The arithmetic then gives the answer to the ocean-acidification question in one line. Adding only 5 per cent more dissolved inorganic carbon to the surface ocean (a high-emission projection for the end of this century) raises the DIC to 2.1 mmol kg⁻¹ and, because the alkalinity is essentially unchanged, drives the pH down by about 0.3 units to 7.8. Repeating the calculation at pH 7.8 and DIC 2.1 gives $\alpha_2 = 0.047$ and
 $$
-\Omega = \frac{1.03\times10^{-2}\times1.17\times10^{-4}}{3.36\times10^{-7}} = 3.6 ,
+\Omega = \frac{1.03\times10^{-2}\times9.9\times10^{-5}}{4.27\times10^{-7}} = 2.4 ,
 $$
-a **35 per cent fall** in the saturation state for a 30 per cent rise in carbon. The **carbonate ion is a dilute species whose concentration is set by the square of the hydrogen-ion activity**, so it responds to acidification with a leverage out of all proportion to its abundance — which is why a 0.3-unit pH change, small in absolute terms, is a first-order threat to calcifying organisms and why the deep ocean, already near $\Omega = 1$, crosses into undersaturation long before the surface does.
+a **45 per cent fall** in the saturation state for a 5 per cent rise in carbon. The **carbonate ion is a dilute species whose concentration is nearly inversely proportional to the hydrogen-ion activity**, so it responds to acidification with a leverage out of all proportion to its abundance — which is why a 0.3-unit pH change, small in absolute terms, is a first-order threat to calcifying organisms and why the deep ocean, already near $\Omega = 1$, crosses into undersaturation long before the surface does.
 :::
 :::
 
@@ -275,19 +275,19 @@ $$
 $$
 \Sigma\mathrm{anions} = 2.4 + 6.0 + 4.6 = 13.0\ \mathrm{meq\,L^{-1}},
 $$
-a charge-balance error of $(9.1 - 13.0)/22.1 = -17.6$ per cent — the analysis **fails**. The anion excess is too large to be an analytical error alone, and the likely causes are an unreported nitrate or carbonate at the high pH, or a sodium that has been under-reported by a flame measurement quenched by a high calcium, or a bicarbonate titrated past its endpoint.
+a charge-balance error of $(9.1 - 13.0)/22.1 = -17.6$ per cent — the analysis **fails**. The anion excess is too large to be an analytical error alone, and the likely causes are an unreported cation such as ammonium, or a sodium that has been under-reported by a flame measurement quenched by a high calcium, or a bicarbonate titrated past its endpoint.
 
-Once corrected, the water's character is clear from the pH of 9.2 and the sulfate- and sodium-dominance: this is a **sodic, sulfate-rich, arid-zone or evaporite-influenced groundwater**, in which the high pH indicates either **cation exchange** (sodium on a clay exchanging for calcium and magnesium, which is exactly the process that makes a water sodium-rich and alkaline without changing its salinity) or **carbonatite or trona weathering**. The diagnostic test is the **sodium-adsorption ratio** and the **chloro-alkaline index**: a water whose sodium excess over chloride is matched by a chloride excess over sodium-free sulfate has acquired its sodium by cation exchange, and this is the standard interpretation of the alkaline lakes and sodic soils of arid regions.
+Once corrected, the water's character is clear from the pH of 9.2 and the sulfate- and sodium-dominance: this is a **sodic, sulfate-rich, arid-zone or evaporite-influenced groundwater**, in which the high pH indicates either **cation exchange** (sodium on a clay exchanging for calcium and magnesium, which is exactly the process that makes a water sodium-rich and alkaline without changing its salinity) or **carbonatite or trona weathering**. The diagnostic test is the **sodium-adsorption ratio** and the **chloro-alkaline index**: a water whose sodium excess over chloride is matched by a deficit of calcium and magnesium relative to bicarbonate and sulfate has acquired its sodium by cation exchange, and this is the standard interpretation of the alkaline lakes and sodic soils of arid regions.
 :::
 :::
 
 ::: exercise The silica scandal {level=3 check="20"}
-Quartz has a solubility of 6 mg/L of SiO$_2$ at 25 °C and biogenic opal-A about 120 mg/L. Find the ratio, and explain why the deep ocean, whose dissolved silica reaches 150 mg/L at depth, is supersaturated with respect to opal-A and undersaturated with respect to quartz.
+Quartz has a solubility of 6 mg/L of SiO$_2$ at 25 °C and biogenic opal-A about 120 mg/L. Find the ratio, and explain why the deep ocean, whose dissolved silica reaches about 10 mg/L at depth, is undersaturated with respect to opal-A and supersaturated with respect to quartz.
 ::: solution
-The solubility ratio is $120/6 = 20$. Deep ocean water with 150 mg/L of dissolved silica is therefore **above** the opal-A solubility and **25 times above** the quartz solubility — supersaturated with respect to both, and grossly so with respect to quartz.
+The solubility ratio is $120/6 = 20$. Deep ocean water with 10 mg/L of dissolved silica (170 µmol kg⁻¹) is therefore at only $10/120 = 8$ per cent of the opal-A solubility but at **1.7 times** the quartz solubility. The 10 mg/L figure is a **maximum** reached only in the deep North Pacific and the Southern Ocean.
 
-That is not what is observed. Deep waters are **undersaturated with respect to opal-A** by 20–60 per cent and hugely undersaturated with respect to quartz, and the 150 mg/L figure is a **maximum** reached only in the deep Pacific and the Southern Ocean. The apparent paradox — that the ocean's silica is far above quartz solubility yet the ocean does not precipitate chert — resolves in three steps. Quartz precipitation at low temperature and low supersaturation is **kinetically inhibited** by an activation barrier so large that the induction time exceeds the age of the ocean. Biogenic silica, secreted by diatoms and radiolarians, dissolves 20 times more readily because it is **hydrated, disordered, fine-grained and aluminous**. And the biotic pump keeps the deep ocean below even the opal-A solubility by **stripping silica in the surface water**, so that the deep water is a solution that would dissolve, not precipitate, chert.
+The apparent paradox — that the ocean's silica is above quartz solubility yet the ocean does not precipitate chert — resolves in three steps. Quartz precipitation at low temperature and low supersaturation is **kinetically inhibited** by an activation barrier so large that the induction time exceeds the age of the ocean. Biogenic silica, secreted by diatoms and radiolarians, dissolves 20 times more readily because it is **hydrated, disordered, fine-grained and aluminous**. And the biotic pump keeps the whole ocean far below the opal-A solubility by **stripping silica in the surface water**, so that the deep water is a solution that would dissolve, not precipitate, opal.
 
-The implication for the Precambrian is the interesting one. Massive chert and iron-formation deposits require an ocean that was **supersaturated with respect to quartz**, which requires either a much higher silica concentration than today's (plausible for an ocean with no diatoms and a higher hydrothermal flux), or a lower temperature, or a lower dissolved-aluminium activity, or all three. The **precipitation mechanism** of Precambrian chert — direct chemical precipitation, biologically mediated, or the diagenetic replacement of an opal precursor — remains unresolved, and it is one of the clearest examples in geology of a rock whose origin cannot be read from the rock itself.
+The implication for the Precambrian is the interesting one. Massive chert and iron-formation deposits require an ocean that was **close to saturation with respect to amorphous silica**, which requires either a much higher silica concentration than today's (plausible for an ocean with no diatoms and a higher hydrothermal flux), or a lower temperature, or a lower dissolved-aluminium activity, or all three. The **precipitation mechanism** of Precambrian chert — direct chemical precipitation, biologically mediated, or the diagenetic replacement of an opal precursor — remains unresolved, and it is one of the clearest examples in geology of a rock whose origin cannot be read from the rock itself.
 :::
 :::
