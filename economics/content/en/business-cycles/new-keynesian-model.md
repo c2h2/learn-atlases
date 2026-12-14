@@ -239,7 +239,7 @@ Take [[#eq-costpush]] with $\kappa=0.17$, $\phi_\pi=1.5$, $\phi_y=0.5$ and $u_t=
 ## Exercises
 
 ::: exercise IS arithmetic {level=1 check="-0.5"}
-In [[#eq-dis]] with $\sigma=2$, $\E\tilde y_{t+1}=0$, $\E\pi_{t+1}=0$, $r^n=0$ and $i=0.01$, what is $\tilde y$ in percent? (Enter the signed number, e.g. -0.5.)
+In [[#eq-dis]] with $\sigma=2$, $\E\tilde y_{t+1}=0$, $\E\pi_{t+1}=0$, $r^n=0$ and $i=0.01$, what is $\tilde y$ in percent? (Enter the number with its sign.)
 ::: solution
 $\tilde y=-(1/2)\times 0.01=-0.005$, which is $-0.5$ percent.
 :::

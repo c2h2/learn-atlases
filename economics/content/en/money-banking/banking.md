@@ -209,7 +209,7 @@ $\mathrm{DG} = 5 - (180/200)\times 2 = 5 - 1.8 = 3.2$. $\Delta E \approx -3.2 \t
 :::
 
 ::: exercise ROE identity {level=2 check="15"}
-ROA is 1.2 per cent, leverage is 12.5. What is ROE in per cent? (Enter the number as a percentage, without the per-cent sign: 15 for 15 per cent.)
+ROA is 1.2 per cent, leverage is 12.5. What is ROE in per cent? (Enter the number as a percentage, without the per-cent sign: 8 for 8 per cent.)
 ::: solution
 $1.2 \times 12.5 = 15$.
 :::

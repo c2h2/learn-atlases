@@ -102,7 +102,7 @@ $$ {#eq-salop-n}
 ::: proof
 A firm that charges $p$ while its two neighbours charge $p^*$ faces, on each side, an indifferent buyer at distance $d$ given by $p + t d = p^* + t(1/n - d)$, so $d = (p^*-p)/(2t) + 1/(2n)$. Demand is $2d = (p^*-p)/t + 1/n$. Profit $(p-c)\bigl((p^*-p)/t + 1/n\bigr)$. The first-order condition at $p = p^*$ is $1/n - (p-c)/t = 0$, hence $p = c + t/n$. Variable profit $(t/n)\cdot(1/n) = t/n^2$. Setting this equal to $F$ gives [[#eq-salop-n]].
 
-Total transport: each firm’s hinterland has length $1/n$; a buyer at distance $s$ from the midpoint of a hinterland... more simply, on each side of a firm the buyers run from 0 to $1/(2n)$, density 1, transport $t s$, so each firm’s transport bill is $2\int_0^{1/(2n)} t s\,\mathrm{d}s = t/(4 n^2)$, and $n$ firms give total transport $t/(4n)$. The planner minimises $nF + t/(4n)$; the first-order condition $F - t/(4n^2) = 0$ gives $n^* = \tfrac12 \sqrt{t/F}$.
+Total transport: each firm’s hinterland has length $1/n$. On each side of the firm, buyers are spread with density 1 over distances $s$ from $0$ to $1/(2n)$ and pay transport $t s$, so each firm’s transport bill is $2\int_0^{1/(2n)} t s\,\mathrm{d}s = t/(4 n^2)$, and $n$ firms give total transport $t/(4n)$. The planner minimises $nF + t/(4n)$; the first-order condition $F - t/(4n^2) = 0$ gives $n^* = \tfrac12 \sqrt{t/F}$.
 :::
 
 ::: widget plot
@@ -151,7 +151,7 @@ Let $s_H = 2$, $s_L = 1$, $c_H = c_L = 0$, and $\theta$ uniform on $[0,1]$. Supp
 ::: solution
 $\hat\theta = (0.8-0.2)/(2-1) = 0.6$. $\theta_0 = 0.2/1 = 0.2$. Demand for $H$ is $1-0.6 = 0.4$; demand for $L$ is $0.6-0.2 = 0.4$. Profits $0.8\cdot 0.4 = 0.32$ and $0.2\cdot 0.4 = 0.08$.
 
-Firm $L$, taking $p_H = 0.8$ as given, has $\hat\theta = (0.8-p_L)/1 = 0.8-p_L$ and $\theta_0 = p_L$. Demand $0.8-2p_L$ (requiring $p_L \le 0.4$). Profit $p_L(0.8-2p_L)$; the maximum is at $p_L = 0.2$, profit $0.08$. So $L$ *is* best-responding. Firm $H$, taking $p_L = 0.2$, has $\hat\theta = p_H-0.2$, demand $1-(p_H-0.2) = 1.2-p_H$, profit $p_H(1.2-p_H)$, maximised at $p_H = 0.6$, not $0.8$. So the quoted prices are *not* a Nash equilibrium: $H$ would cut to $0.6$, earning $0.36$ rather than $0.32$. The Nash pair, by the same two best responses, is $p_L = 0.2$ wait — if $H$ plays $0.6$, $L$’s demand is $(0.6-p_L)-p_L = 0.6-2p_L$, profit $p_L(0.6-2p_L)$, best $p_L = 0.15$. Iterating is the way to the Nash point: the linear system $p_L = p_H/4$ from $L$’s FOC $p_L = \hat\theta_{\text{mid}}/2$ with $\hat\theta = p_H-p_L$, $\theta_0=p_L$, demand $p_H-2p_L$, FOC $p_H-4p_L=0$. And $H$’s FOC: demand $1-(p_H-p_L)$, profit $p_H(1-p_H+p_L)$, FOC $1-2p_H+p_L=0$. Solving $p_H = 4p_L$ and $1-8p_L+p_L=0$ gives $7p_L=1$, $p_L=1/7$, $p_H=4/7$. Demands: $\hat\theta = 3/7$, $\theta_0=1/7$, $q_H=4/7$, $q_L=2/7$. Profits $(4/7)(4/7)=16/49$ and $(1/7)(2/7)=2/49$.
+Firm $L$, taking $p_H = 0.8$ as given, has $\hat\theta = (0.8-p_L)/1 = 0.8-p_L$ and $\theta_0 = p_L$. Demand $0.8-2p_L$ (requiring $p_L \le 0.4$). Profit $p_L(0.8-2p_L)$; the maximum is at $p_L = 0.2$, profit $0.08$. So $L$ *is* best-responding. Firm $H$, taking $p_L = 0.2$, has $\hat\theta = p_H-0.2$, demand $1-(p_H-0.2) = 1.2-p_H$, profit $p_H(1.2-p_H)$, maximised at $p_H = 0.6$, not $0.8$. So the quoted prices are *not* a Nash equilibrium: $H$ would cut to $0.6$, earning $0.36$ rather than $0.32$. At a Nash equilibrium both first-order conditions hold together. Firm $L$ faces demand $\hat\theta-\theta_0 = p_H-2p_L$ and earns $p_L(p_H-2p_L)$, so its condition is $p_H-4p_L=0$. Firm $H$ faces demand $1-(p_H-p_L)$ and earns $p_H(1-p_H+p_L)$, so its condition is $1-2p_H+p_L=0$. Solving $p_H = 4p_L$ and $1-8p_L+p_L=0$ gives $7p_L=1$, $p_L=1/7$, $p_H=4/7$. Demands: $\hat\theta = 3/7$, $\theta_0=1/7$, $q_H=4/7$, $q_L=2/7$. Profits $(4/7)(4/7)=16/49$ and $(1/7)(2/7)=2/49$.
 :::
 :::
 
@@ -199,7 +199,7 @@ Differentiation is the demand side of almost everything that follows. Entry in [
 ::: example A quadratic-transport Hotelling duopoly {#ex-quad-hotelling}
 Two firms at the ends of $[0,1]$, prices $p_1, p_2$, quadratic transport $t(x-z)^2$ with $t=1$, costs $0$. Demand for firm 1 is $x^* = (p_2-p_1+1)/2$. If $p_2 = 1$, what is firm 1's best-response price, and what is the symmetric Nash price?
 ::: solution
-Profit $\pi_1 = p_1(p_2-p_1+1)/2$. FOC: $(p_2-p_1+1)/2 - p_1/2 = 0$, so $p_2+1 = 2p_1$, $p_1 = (p_2+1)/2$. At $p_2=1$, $p_1=1$. Symmetric Nash: $p = (p+1)/2 \Rightarrow p=1$. Quadratic transport with maximal differentiation yields a unit mark-up here; linear transport would give a different $p$. The calculation is the standard quadratic-Hotelling best response, not a recommended posted price.
+Profit $\pi_1 = p_1(p_2-p_1+1)/2$. FOC: $(p_2-p_1+1)/2 - p_1/2 = 0$, so $p_2+1 = 2p_1$, $p_1 = (p_2+1)/2$. At $p_2=1$, $p_1=1$. Symmetric Nash: $p = (p+1)/2 \Rightarrow p=1$. Quadratic transport with maximal differentiation yields a unit mark-up here. With firms at the two ends, linear transport would give the same demand and the same $p = c+t$; the two specifications part ways only when the firms move inward. The calculation is the standard quadratic-Hotelling best response, not a recommended posted price.
 :::
 :::
 

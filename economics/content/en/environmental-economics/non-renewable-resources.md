@@ -33,7 +33,7 @@ The owner is indifferent between extracting a unit, selling it, and earning $r\l
 ::: example Zero-cost extraction with linear demand {#ex-zero-cost}
 Demand is $q = 80 - p$, $r = 0.05$, $C \equiv 0$, $S_0 = 400$. The choke price is $80$. Find the initial price $p_0$, the exhaustion date $T$, and initial extraction $q_0$.
 ::: solution
-$p(t) = p_0 e^{rt}$ and $p(T) = 80$ so $T = \ln(80/p_0)/r$. Extraction is $q(t) = 80 - p_0 e^{rt}$, and $\int_0^T q = 80 T - (80 - p_0)/r = 400$. Numerically, $p_0 \approx 35.90$, $T \approx 16.02$ years, $q_0 \approx 44.10$. Check: $35.90\, e^{0.05\cdot 16.02} \approx 80$, and the integral of $q$ is $400$. A higher $r$ raises $p_0$ and brings $T$ forward: impatience mines the stock sooner. A larger $S_0$ lowers $p_0$ and stretches $T$.
+$p(t) = p_0 e^{rt}$ and $p(T) = 80$ so $T = \ln(80/p_0)/r$. Extraction is $q(t) = 80 - p_0 e^{rt}$, and $\int_0^T q = 80 T - (80 - p_0)/r = 400$. Numerically, $p_0 \approx 35.90$, $T \approx 16.02$ years, $q_0 \approx 44.10$. Check: $35.90\, e^{0.05\cdot 16.02} \approx 80$, and the integral of $q$ is $400$. A higher $r$ lowers $p_0$ and brings $T$ forward: impatience mines the stock sooner. (At $r = 0.06$, $p_0 \approx 32.89$ and $T \approx 14.8$.) A larger $S_0$ lowers $p_0$ and stretches $T$.
 :::
 :::
 
@@ -55,7 +55,7 @@ $$
 p(t) = c + (p_0 - c) e^{r t}.
 $$ {#eq-net-price}
 
-Gross price $p$ then rises more slowly than $r$ (the $c$ is a growing *share* of $p$ as one goes backwards in time). Stock-dependent costs, $C(q,S)$ with $C_S < 0$ (the cheap deposits go first), put a negative term in the costate equation and can make $p$ *fall* for a while even though rent is positive.
+Gross price $p$ then rises more slowly than $r$ (the $c$ is a growing *share* of $p$ as one goes backwards in time). Stock-dependent costs, $C(q,S)$ with $C_S < 0$ (the cheap deposits go first), put a negative term in the costate equation and can make the *rent* fall for a while. A fall in the gross price $p$ needs something more, such as technical progress that lowers costs over time, or new discoveries.
 :::
 
 ::: proof
@@ -101,7 +101,7 @@ Uncertainty about $S_0$ or about future demand makes the owner value optionality
 
 Hotelling (1931) was a theory paper. Barnett and Morse (*Scarcity and Growth*, 1963) looked at US resource prices over 1870–1957 and found *declining* real prices for most minerals, not rising ones. The Simon–Ehrlich wager (1980, settled 1990) had Ehrlich picking a basket of metals whose real prices then *fell*. World Bank "pink sheet" real commodity prices remain trendless or falling over long stretches, with super-cycles around the trend (World Bank, *Commodity Markets Outlook*, various issues; Jacks 2013 on cycles).
 
-That evidence does not refute [[#prop-hotelling]]. The rule is about *rent*, not about gross price; $c$ can fall with technology faster than $\lambda$ rises; new discoveries raise $S_0$ and drop $p_0$; backstops and substitutes (fibre optic for copper) shift demand; and most mineral markets are not the textbook competitive owner. Slade (1982) fitted U-shaped prices; Hartwick, Krautkraemer and others have emphasised that a falling $p$ is consistent with Hotelling once $C(q,S)$ and exploration are included. Livernois (*Review of Environmental Economics and Policy*, 2009) surveys tests and concludes that the pure $C=0$ implication "$p$ rises at $r$" is regularly rejected, while more flexible versions are hard to reject and hard to confirm.
+That evidence does not refute [[#prop-hotelling]]. The rule is about *rent*, not about gross price; $c$ can fall with technology faster than $\lambda$ rises; new discoveries raise $S_0$ and drop $p_0$; backstops and substitutes (fibre optic for copper) shift demand; and most mineral markets are not the textbook competitive owner. Slade (1982) fitted U-shaped prices; Hartwick, Krautkraemer and others have emphasised that a falling $p$ is consistent with Hotelling once technical progress in extraction and exploration are included. Livernois (*Review of Environmental Economics and Policy*, 2009) surveys tests and concludes that the pure $C=0$ implication "$p$ rises at $r$" is regularly rejected, while more flexible versions are hard to reject and hard to confirm.
 
 The right use of the model is as a benchmark: if rents are not rising at something like $r$, look for the assumption that failed (open access, falling costs, expanding reserves, market power), rather than as a price forecast. This course does not forecast oil, copper or lithium prices.
 
@@ -200,14 +200,14 @@ In the zero-cost linear-demand model, a backstop price $p_B$ replaces the choke 
 A lower terminal price, with $p(t)$ still exponential at rate $r$, requires a lower $p_0$ or a shorter $T$; the integral of demand then forces $T$ down.
 :::
 ::: solution
-$p_0 = p_B e^{-rT}$. Extraction $q(t) = \bar p - p_B e^{r(t-T)}$. The integral is $\bar p T - (p_B/r)\bigl(1 - e^{-rT}\bigr) = S_0$. The left-hand side is strictly increasing in $T$ and in $p_B$. A lower $p_B$ at a given $T$ raises the integral (more is demanded along a cheaper path), so $T$ must fall to keep the integral equal to $S_0$. Owners dump the stock sooner. The result assumes Hotelling's hypotheses; it is not a prediction of any particular oil field.
+$p_0 = p_B e^{-rT}$. Extraction $q(t) = \bar p - p_B e^{r(t-T)}$. The integral is $\bar p T - (p_B/r)\bigl(1 - e^{-rT}\bigr) = S_0$. The left-hand side is strictly increasing in $T$ and strictly decreasing in $p_B$. A lower $p_B$ at a given $T$ raises the integral (more is demanded along a cheaper path), so $T$ must fall to keep the integral equal to $S_0$. Owners dump the stock sooner. The result assumes Hotelling's hypotheses; it is not a prediction of any particular oil field.
 :::
 :::
 
 ::: exercise Stock-dependent cost {level=3}
-Suppose $C = c(S) q$ with $c'(S) < 0$ (cheap deposits first). Write the costate equation and explain how $p$ can fall for a stretch even though $\lambda > 0$.
+Suppose $C = c(S) q$ with $c'(S) < 0$ (cheap deposits first). Write the costate equation and show that the rent $\lambda$ can fall for a stretch, while the price $p$ still rises, at the rate $\dot p = r\lambda$. What could make $p$ fall?
 ::: solution
-$H = u(q) - c(S)q - \lambda q$, so $\dot\lambda = r\lambda - \partial H/\partial S = r\lambda + c'(S) q$. Since $c'<0$, $\dot\lambda = r\lambda - \lvert c'\rvert q$, which can be negative if the cost-saving from holding stock is large. Then $\lambda = p - c(S)$ can fall, and $p = \lambda + c(S)$ can fall even faster as $c(S)$ rises when $S$ shrinks. Falling observed prices are consistent with Hotelling once depletion raises $c$. The pure $\dot p/p = r$ test is the wrong test in this world.
+$H = u(q) - c(S)q - \lambda q$, so $\dot\lambda = r\lambda - \partial H/\partial S = r\lambda + c'(S) q$. Since $c'<0$, $\dot\lambda = r\lambda - \lvert c'\rvert q$, which can be negative if the cost-saving from holding stock is large: the rent can fall. The price is $p = \lambda + c(S)$, and $c(S)$ rises as the stock shrinks, at the rate $c'(S)\dot S = \lvert c'\rvert q$. The two terms in $\lvert c'\rvert q$ cancel, so $\dot p = r\lambda > 0$. Depletion alone therefore cannot make $p$ fall. If technical progress also lowers costs, $c(S,t)$ with $c_t < 0$, then $\dot p = r\lambda + c_t$, which is negative when costs fall faster than $r\lambda$; a discovery can make $p$ drop as well. In either world the pure $\dot p/p = r$ test is the wrong test.
 :::
 :::
 

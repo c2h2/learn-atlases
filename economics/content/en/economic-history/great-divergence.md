@@ -28,7 +28,7 @@ Allen (2001) finds that a London labourer’s welfare ratio holds up between 150
 ::: example A ratio over two centuries {#ex-ratio}
 Take the Maddison Project Database 2023 figures cited above, in 2011 international dollars: Britain 2,410 in 1700 and 8,210 in 1913; China 1,540 in 1700 and 990 in 1913. (a) What is the Britain/China ratio in each year? (b) By what factor did British GDP per capita grow over the 213 years? (c) China’s *level* falls on these numbers. Give two reasons, other than “the numbers are wrong”, why a falling Chinese level can coexist with some technical change in Qing China.
 ::: solution
-(a) $2410/1540 \approx 1.57$ in 1700; $8210/990 \approx 8.3$ in 1913. The ratio rises by a factor of about 5.3. (b) $8210/2410 \approx 3.4$. (c) Population grew faster than output, which is Malthusian arithmetic ([[economic-history/malthusian-world]]); and the composition of output can shift toward lower-value goods as high-value handicrafts lose out to imports, so that measured GDP per capita falls even if some new crops and some new crafts appear. A falling series is not a claim that nothing was invented in Qing China.
+(a) $2410/1540 \approx 1.56$ in 1700; $8210/990 \approx 8.3$ in 1913. The ratio rises by a factor of about 5.3. (b) $8210/2410 \approx 3.4$. (c) Population grew faster than output, which is Malthusian arithmetic ([[economic-history/malthusian-world]]); and the composition of output can shift toward lower-value goods as high-value handicrafts lose out to imports, so that measured GDP per capita falls even if some new crops and some new crafts appear. A falling series is not a claim that nothing was invented in Qing China.
 :::
 :::
 
@@ -164,7 +164,7 @@ $8210/990 \approx 8.29$, which rounds to 8.3.
 :::
 
 ::: exercise Compounding a gap {level=1 check="0.8"}
-From [[#prop-compound]], the Britain/China ratio rises from 1.6 to 8.3 over 213 years. What is $\Delta g$ in percentage points per year, rounded to one decimal place? (Enter 0.8 if you obtain 0.77–0.80.)
+From [[#prop-compound]], the Britain/China ratio rises from 1.6 to 8.3 over 213 years. What is $\Delta g$ in percentage points per year, rounded to one decimal place?
 ::: solution
 $\Delta g = \ln(8.3/1.6)/213 = \ln(5.1875)/213 \approx 1.646/213 \approx 0.00773$, or 0.77 percentage points, which rounds to 0.8.
 :::

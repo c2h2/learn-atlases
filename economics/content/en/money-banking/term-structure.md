@@ -132,7 +132,7 @@ No single hypothesis is the profession's settled view. Affine term-structure mod
 ::: example Expectations versus a term premium {#ex-eh-lp}
 Today's one-year rate is 4 per cent. The expected one-year rate, one year from now, is 6 per cent. (a) Under pure EH, what is the two-year spot (geometric version)? (b) If a term premium of 30 basis points is added to the two-year *yield* (not to the forward), what is $s_2$?
 ::: solution
-(a) $(1+s_2)^2 = 1.04 \times 1.06 = 1.1024$, so $s_2 = \sqrt{1.1024} - 1 = 0.04995$, or 5.00 per cent. (b) $s_2 = 0.04995 + 0.0030 = 0.05295$, or 5.30 per cent. The implied forward is then $(1.05295)^2/1.04 - 1 = 0.0662$, which is the 6 per cent expected short rate plus about 62 basis points of forward premium — not equal to the 30 basis-point yield premium, because a yield is an average of a short rate and a forward. Mixing "premium on the yield" with "premium on the forward" is a standard slip.
+(a) $(1+s_2)^2 = 1.04 \times 1.06 = 1.1024$, so $s_2 = \sqrt{1.1024} - 1 = 0.04995$, or 5.00 per cent. (b) $s_2 = 0.04995 + 0.0030 = 0.05295$, or 5.30 per cent. The implied forward is then $(1.05295)^2/1.04 - 1 = 0.0661$, which is the 6 per cent expected short rate plus about 61 basis points of forward premium — not equal to the 30 basis-point yield premium, because a yield is an average of a short rate and a forward. Mixing "premium on the yield" with "premium on the forward" is a standard slip.
 :::
 :::
 
@@ -227,6 +227,6 @@ Using $s_1 = 4\%$, $s_2 = 6\%$, price a two-year 5 per cent annual coupon bond (
 YTM is a present-value-weighted blend of the spots that discount the two payments.
 :::
 ::: solution
-$P = 5/1.04 + 105/(1.06)^2 = 4.8077 + 93.4496 = 98.257$. YTM solves $98.257 = 5/(1+y) + 105/(1+y)^2$. Try $y = 0.059$: $5/1.059 + 105/1.059^2 = 4.7214 + 93.626 = 98.347$. A shade high versus 98.257, so $y$ is a little above 5.9 per cent, still below $s_2 = 6$ per cent and above $s_1 = 4$ per cent. The first payment is discounted at 4 per cent, the second at 6 per cent; YTM is a single rate that mimics both, hence a blend, pulled toward the principal's date but not all the way.
+$P = 5/1.04 + 105/(1.06)^2 = 4.8077 + 93.4496 = 98.257$. YTM solves $98.257 = 5/(1+y) + 105/(1+y)^2$. The solution is $y \approx 5.95$ per cent: $5/1.0595 + 105/1.0595^2 = 4.7192 + 93.5379 = 98.257$. It lies between $s_1 = 4$ per cent and $s_2 = 6$ per cent, close to $s_2$. The first payment is discounted at 4 per cent, the second at 6 per cent; YTM is a single rate that mimics both, hence a blend, pulled toward the principal's date but not all the way.
 :::
 :::

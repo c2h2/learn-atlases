@@ -64,7 +64,7 @@ A tax on the factory's *output* is first-best only if pollution is in fixed prop
 ::: example Abatement rather than output {#ex-abatement}
 A firm produces a fixed output and chooses abatement $a \in [0,1]$, with pollution $e = 1-a$, abatement cost $c(a) = 2a^2$, and marginal damage $\mathrm{MD} = 4e = 4(1-a)$. Find the efficient $a$ and a tax per unit of $e$ that implements it.
 ::: solution
-Social cost $2a^2 + 4(1-a)$. Derivative: $4a - 4 = 0$ so $a^*=1$, wait — $4a-4=0$ gives $a=1$. Check second derivative $4>0$. At $a=1$, $\mathrm{MD}=0$ and marginal abatement cost $c'(1)=4$, while $\mathrm{MD}$ at $a=1$ is 0 — that cannot be an interior equality.
+With $\mathrm{MD}=4e$, total damage is $2e^2=2(1-a)^2$, so social cost is $2a^2+2(1-a)^2$. Setting its derivative $4a-4(1-a)$ to zero equates marginal abatement cost with marginal damage; the second derivative, $8$, is positive, so the solution is a minimum.
 
 Marginal abatement cost $\mathrm{MAC} = c'(a) = 4a$. Efficient: $\mathrm{MAC}(a)=\mathrm{MD}(e)=\mathrm{MD}(1-a)$, so $4a = 4(1-a)$, $a^*=1/2$, $e^*=1/2$, $\mathrm{MD}=2$. A tax $t=2$ per unit of $e$ makes the firm minimise $2a^2 + t(1-a)$; FOC $4a - t =0$ so $a=t/4=1/2$. Taxing output would not give this firm any reason to buy the filter.
 :::
@@ -97,9 +97,9 @@ Coase's 1960 article did not state a numbered theorem; Stigler named it. Coase's
 Transaction costs that kill the bargain are easy to list and hard to measure: many parties (a million downstream households), hold-up and private information about MD and MAC (Myerson–Satterthwaite 1983: bilateral trade of a good with two-sided private values cannot be efficient, voluntary and budget-balanced), enforcement, and the public-good problem of paying for a negotiation when victims are many. A single fishery and a single factory on a well-monitored river is a Coasean setting; carbon dioxide in the global atmosphere is not.
 
 ::: example Bargain with numbers {#ex-coase-numbers}
-A factory earns profit $16q - q^2$ (so $\mathrm{MPC}$ from profit maximisation: wait, competitive price 16? Simpler: the factory's profit is $40$ if it pollutes and $24$ if it does not. The fishery's profit is $30$ without pollution and $10$ with pollution. No other parties. Transaction costs zero. Compute joint surplus with and without pollution, the efficient rule, and the range of bargains (i) if the factory has the right to pollute, (ii) if the fishery has the right to clean water.
+A factory's profit is $40$ if it pollutes and $24$ if it does not. The fishery's profit is $30$ without pollution and $10$ with pollution. No other parties. Transaction costs zero. Compute joint surplus with and without pollution, the efficient rule, and the range of bargains (i) if the factory has the right to pollute, (ii) if the fishery has the right to clean water.
 ::: solution
-Joint surplus with pollution: $40+10=50$. Without: $24+30=54$. Efficiency: no pollution (the damage $20$ exceeds the factory's gain $16$). (i) Factory has the right: status quo surplus for the factory is $40$. The fishery will pay between $16$ and $20$ to stop pollution (the factory needs at least $16$ to shut the effluent; the fishery gains $20$). (ii) Fishery has the right: status quo is no pollution. The factory would pay at most $16$ for the right to pollute; the fishery needs at least $20$. No bargain to pollute occurs. In both assignments the outcome is no pollution; the fishery's wealth is higher in (ii) by the bargained transfer that does not happen in (ii) and does happen in (i). With quasi-linearity the real allocation is the same.
+Joint surplus with pollution: $40+10=50$. Without: $24+30=54$. Efficiency: no pollution (the damage $20$ exceeds the factory's gain $16$). (i) Factory has the right: status quo surplus for the factory is $40$. The fishery will pay between $16$ and $20$ to stop pollution (the factory needs at least $16$ to shut the effluent; the fishery gains $20$). (ii) Fishery has the right: status quo is no pollution. The factory would pay at most $16$ for the right to pollute; the fishery needs at least $20$. No bargain to pollute occurs. In both assignments the outcome is no pollution; the fishery is wealthier in (ii), because in (i) it has to pay the bargained transfer. With quasi-linearity the real allocation is the same.
 :::
 :::
 
@@ -183,7 +183,7 @@ $t^* = \mathrm{MD}(q^*) = 5$.
 ::: exercise Deadweight-loss triangle {level=1 check="8"}
 $\mathrm{MSB}=16-q$, $\mathrm{MPC}=4$, $\mathrm{MD}=4$ (constant). Compute the deadweight loss of unregulated competition. (Enter the DWL.)
 ::: solution
-Unregulated: $16-q=4$ so $q_c=12$. Efficient: $16-q=8$ so $q^*=8$. Marginal damage is a rectangle-triangle of height $4$ and width $4$, hence $\mathrm{DWL}=\tfrac12\times 4\times 4=8$. (Equivalently, $\tfrac12 \mathrm{MD}^2$ when demand has slope $-1$ and MPC is flat.)
+Unregulated: $16-q=4$ so $q_c=12$. Efficient: $16-q=8$ so $q^*=8$. The loss is a triangle of height $4$ (the marginal damage) and width $12-8=4$, hence $\mathrm{DWL}=\tfrac12\times 4\times 4=8$. (Equivalently, $\tfrac12 \mathrm{MD}^2$ when demand has slope $-1$ and MPC is flat.)
 :::
 :::
 

@@ -31,7 +31,7 @@ f: 1 - 1/x; (x+1)^2 / ((x+1)^2 + 4*x)
 x: 2, 12
 y: 0, 1
 labels: \text{Bertrand } \delta^{\ast}=1-1/N; \text{Cournot } \delta^{\ast}=(N+1)^{2}/((N+1)^{2}+4N)
-caption: Critical discount factors under grim trigger, against the number of firms $N$. Bertrand (homogeneous, Nash at cost) is the upper curve for these $N$: a deviant steals the whole pie. Cournot (linear demand) is lower, because a deviant cannot steal everything and the Nash punishment is milder. Both rise in $N$. At $N=2$ the two values are $1/2$ and $9/17 \approx 0.53$, almost the same.
+caption: Critical discount factors under grim trigger, against the number of firms $N$. Bertrand (homogeneous, Nash at cost) is the upper curve from $N=3$ on: a deviant steals the whole pie. Cournot (linear demand) is then lower, because a deviant cannot steal everything. At $N=2$ the order is reversed, though only just: $1/2$ for Bertrand against $9/17 \approx 0.53$ for Cournot, whose Nash punishment is milder. Both rise in $N$.
 :::
 
 The widget is a calculator. The next two sections feed it numbers from Bertrand and Cournot.
@@ -61,7 +61,7 @@ $\pi^m = 25$. **Bertrand:** $\pi^c = 12.5$, $\pi^d = 25$, $\pi^n = 0$, $\delta^*
 $$
 \delta^*_C = \frac{225/16 - 25/2}{225/16 - 100/9} = \frac{25/16}{425/144} = \frac{25}{16}\cdot\frac{144}{425} = \frac{9}{17}.
 $$
-Cournot collusion is sustainable at a slightly higher $\delta$ than Bertrand collusion in this $N=2$ comparison ($9/17 \approx 0.529 > 0.5$), because the deviation gain is smaller (quantities adjust less discontinuously) but the Nash punishment is milder (Cournot profits are positive). The two effects nearly cancel at $N=2$; at larger $N$, Bertrand’s $\delta^*_B = 1-1/N$ rises faster at first, then Cournot’s formula catches the intuition that a many-firm Cournot deviation is also very profitable.
+Cournot collusion is sustainable at a slightly higher $\delta$ than Bertrand collusion in this $N=2$ comparison ($9/17 \approx 0.529 > 0.5$), because the deviation gain is smaller (quantities adjust less discontinuously) but the Nash punishment is milder (Cournot profits are positive). The two effects nearly cancel at $N=2$; from $N=3$ on, Bertrand’s $\delta^*_B = 1-1/N$ is the larger one ($2/3$ against $4/7$ at $N=3$), because each share of the pie shrinks while a deviant still takes all of it. Both thresholds tend to $1$ as $N$ grows.
 :::
 :::
 
@@ -129,9 +129,9 @@ The boom raises $\pi^d - \pi^c$ today; the punishment is the expected future, wh
 Vertical relations can help or hinder collusion: resale-price maintenance can make retail prices more transparent (and so help monitoring) or can be a response to free-riding that has nothing to do with a cartel. Platforms and networks, in the next-but-one chapter, change the monitoring technology again (posted digital prices are very transparent; personalised discounts are not). Competition policy’s cartel chapter is the enforcement counterpart of [[#eq-delta]]: fines raise $\pi^n$’s opportunity cost, leniency raises $\pi^d$ for the reporter, and dawn raids improve monitoring *by the agency*, which is not the same as monitoring by the cartel.
 
 ::: example Multimarket contact in two numbers {#ex-mmc}
-Two firms meet in two identical Bertrand markets. In each market $\pi^c = 4$, $\pi^d = 8$, $\pi^n = 0$, so a *single*-market grim threshold is $\delta^* = 1/2$. They pool incentive constraints: a deviation in one market is punished in both. If $\delta = 0.4$, can they sustain collusion in both markets?
+Two firms meet in two Bertrand-type markets. In market $A$, $\pi^c = 4$, $\pi^d = 8$, $\pi^n = 0$, so the *single*-market grim threshold is $\delta^* = 1/2$. In market $B$ a deviant can steal less: $\pi^c = 6$, $\pi^d = 8$, $\pi^n = 0$, so $\delta^* = 1/4$. The firms pool incentive constraints: a deviation in either market is punished in both. If $\delta = 0.4$, can they sustain collusion in both markets?
 ::: solution
-Deviation in one market: gain $8-4 = 4$ once, then lose $4+4 = 8$ of collusive profit per period in the two markets (versus Nash $0$). The ICC is $4 \le \delta \cdot 8 / (1-\delta)$. At $\delta = 0.4$, right-hand side $= 0.4\cdot 8 / 0.6 \approx 5.33 > 4$. Yes. Pooling the two constraints is Bernheim–Whinston: the extra punishment market supplies the slack that $\delta = 0.4 < 1/2$ lacked in isolation. The example assumes simultaneous punishment is credible in both markets.
+Market by market, collusion fails in $A$ because $0.4 < 1/2$, and holds in $B$ with room to spare. With pooling, a firm that deviates at all is punished in both markets, so its best deviation is in both at once: the gain is $(8-4)+(8-6) = 6$ once, against a loss of $4+6 = 10$ of collusive profit in every later period. The ICC is $6 \le \delta \cdot 10 / (1-\delta)$. At $\delta = 0.4$ the right-hand side is $4/0.6 \approx 6.67 > 6$. Yes. This is the Bernheim–Whinston mechanism: the slack in $B$ pays for the shortfall in $A$. The markets have to differ. With two identical copies of market $A$ both sides of the ICC simply double, the threshold stays at $1/2$, and multimarket contact adds nothing.
 :::
 :::
 
@@ -202,7 +202,7 @@ $\delta^*_C = 16/(16+12) = 16/28 = 4/7 \approx 0.571$. $\delta^*_B = 1-1/3 = 2/3
 :::
 
 ::: exercise Capacity and deviation {level=2}
-Two Bertrand firms, $\pi^m = 40$ if a single firm serves the whole market at the monopoly price. Each firm has capacity equal to 60 per cent of the monopoly quantity, so a deviant can serve only 60 per cent of monopoly output (and the loyal firm still sells its capacity at the collusive price... use instead the simpler bound: the deviant’s one-shot profit cannot exceed $0.6 \times 40 = 24$, collusive profit is $20$ each if they split the market within capacity, Nash profit is $0$ if residual Bertrand on residual demand is fierce). Compute the corresponding $\delta^*$ and compare with the unconstrained $1/2$.
+Two Bertrand firms, $\pi^m = 40$ if a single firm serves the whole market at the monopoly price. Each firm has capacity equal to 60 per cent of the monopoly quantity. On the collusive path the firms split the market equally, which is within capacity, and earn $20$ each. A deviant can serve at most 60 per cent of monopoly output, so its one-shot profit is at most $0.6 \times 40 = 24$. Take the punishment profit to be $0$. Compute the corresponding $\delta^*$ and compare with the unconstrained $1/2$.
 ::: solution
 $\pi^c = 20$, $\pi^d = 24$, $\pi^n = 0$, $\delta^* = 4/24 = 1/6 < 1/2$. Tighter capacity makes the deviation less profitable and grim trigger easier. (The Nash-profit $0$ is a simplification; if capacity constraints also soften the punishment, $\pi^n$ rises and the comparison is ambiguous. Brock–Scheinkman 1985 is the careful treatment.)
 :::

@@ -18,7 +18,7 @@ Singapore and Hong Kong are smaller, more entrepôt, and, in Hong Kong’s case,
 If $g_Y = \alpha g_K + (1-\alpha)(g_L + g_h) + g_A$, where $g_h$ is the growth of human capital per worker, a country that raises $s$, labour-force participation and schooling can have a high $g_Y$ with a modest $g_A$. Young’s (1995) claim about the tigers is that $g_A$ was not out of line with the OECD, once $g_K$ and $g_h$ were counted. The claim is about the residual, not about whether living standards rose — they did.
 :::
 ::: proof
-The identity is growth accounting. If $g_K$ is 10 per cent, $g_L + g_h$ is 3 per cent, $\alpha = 0.35$, and $g_Y$ is 8 per cent, then $g_A = 8 - 0.35\times 10 - 0.65\times 3 = 8 - 3.5 - 1.95 = 2.55$ per cent, high but not a 8 per cent residual. Raising $s$ in a Solow model raises $g_Y$ in the transition. A “miracle” that is mostly transition is still a miracle for the people who live it; it is not a permanent 8 per cent on $g_A$.
+The identity is growth accounting. If $g_K$ is 10 per cent, $g_L + g_h$ is 3 per cent, $\alpha = 0.35$, and $g_Y$ is 8 per cent, then $g_A = 8 - 0.35\times 10 - 0.65\times 3 = 8 - 3.5 - 1.95 = 2.55$ per cent, high but not an 8 per cent residual. Raising $s$ in a Solow model raises $g_Y$ in the transition. A “miracle” that is mostly transition is still a miracle for the people who live it; it is not a permanent 8 per cent on $g_A$.
 :::
 
 ::: example Korea’s compounding {#ex-korea}

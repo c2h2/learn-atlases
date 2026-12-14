@@ -37,7 +37,7 @@ The index lies in $(0, 10{,}000]$. An equal $N$-firm industry has $\mathrm{HHI} 
 ::: example Four shares {#ex-hhi}
 Shares $0.40$, $0.30$, $0.20$, $0.10$. Compute the HHI, the HHI after a merger of the two largest, and $\Delta\mathrm{HHI}$.
 ::: solution
-$\mathrm{HHI} = 16{,}00 + 900 + 400 + 100 = 3{,}000$. After the merger, shares $0.70$, $0.20$, $0.10$: $\mathrm{HHI}' = 4{,}900 + 400 + 100 = 5{,}400$. $\Delta\mathrm{HHI} = 2 \times 10{,}000 \times 0.40 \times 0.30 = 2{,}400$, which matches $5{,}400-3{,}000$.
+$\mathrm{HHI} = 1{,}600 + 900 + 400 + 100 = 3{,}000$. After the merger, shares $0.70$, $0.20$, $0.10$: $\mathrm{HHI}' = 4{,}900 + 400 + 100 = 5{,}400$. $\Delta\mathrm{HHI} = 2 \times 10{,}000 \times 0.40 \times 0.30 = 2{,}400$, which matches $5{,}400-3{,}000$.
 :::
 :::
 
@@ -87,9 +87,9 @@ A merger can also make **collusion** easier: fewer firms, more symmetry, a remov
 Cartels themselves are typically *per se* (US Sherman §1) or "by object" (EU Article 101) unlawful: the agreement is the offence, not the price that followed. Leniency programmes (US 1993 corporate policy; EU 2002 notice, revised 2006) give the first firm to confess a fine reduction, and they change the incentive constraint of the repeated game. The detection and overcharge facts of the collusion chapter are the empirical background; they are facts about *detected* cartels.
 
 ::: example A three-to-two Cournot merger {#ex-cournot-merger}
-Linear inverse demand $p = 12 - q$, $c = 0$. Three symmetric Cournot firms merge to two. Compute the pre- and post-merger price and industry profit. How large a marginal-cost saving, enjoyed by the merged firm only, would restore the pre-merger price?
+Linear inverse demand $p = 12 - q$, $c = 0$. Three symmetric Cournot firms merge to two. Compute the pre- and post-merger price and industry profit. How large a marginal-cost saving, enjoyed by the merged firm only, would be needed to restore the pre-merger price?
 ::: solution
-Pre: $q_i = 12/4 = 3$, $Q=9$, $p=3$, $\pi_i = 9$, industry $\pi = 27$. Post, two firms: $q_i = 12/3 = 4$, $Q=8$, $p=4$, $\pi_i = 16$, industry $\pi = 32$. The merged firm is one of the two remaining. To restore $p=3$ we need $Q=9$. With two firms, Cournot $Q = 2(12-c_m)/(3)$ if the merged firm has cost $c_m$ and the outsider still has $c=0$ — actually the firms are then asymmetric. Simpler compensating-efficiency thought experiment: if *both* remaining firms had cost $c$, $Q = 2(12-c)/3 = 9 \Rightarrow 12-c = 13.5$, which is impossible. A merger from three to two with this demand cannot restore $p=3$ by a common cost saving, because even $c=0$ already gives $p=4$. A large cost saving *at the merged firm only* can: let the outsider have $c=0$ and the merged firm have $c_m < 0$ (a cartoon of a large synergy). Asymmetric Cournot: $q_m = (12-2c_m)/3$, $q_o = (12+c_m)/3$, $Q = (24 - c_m)/3$, $p = 12-Q = (12+c_m)/3$. Set $p=3$: $12+c_m = 9$, $c_m = -3$. A synergy equivalent to a negative cost of $3$ — a 25 per cent of pre-merger price, enormous — would be needed. The example is a warning that "efficiencies" large enough to offset a three-to-two homogeneous Cournot merger are rare in the model.
+Pre: $q_i = 12/4 = 3$, $Q=9$, $p=3$, $\pi_i = 9$, industry $\pi = 27$. Post, two firms: $q_i = 12/3 = 4$, $Q=8$, $p=4$, $\pi_i = 16$, industry $\pi = 32$. The merged firm is one of the two remaining. To restore $p=3$ we need $Q=9$. Let the merged firm have cost $c_m$ and the outsider $c=0$. Asymmetric Cournot gives $q_m = (12-2c_m)/3$, $q_o = (12+c_m)/3$, $Q = (24 - c_m)/3$ and $p = 12-Q = (12+c_m)/3$. Setting $p=3$ requires $c_m = -3$: cost would have to become negative, so here no feasible saving restores the price. The required saving of $3$ equals the whole pre-merger margin $p-c$, and that is general in this model. With $c=4$, for instance, the pre-merger price is $(12+12)/4=6$ and the merged firm’s cost would have to fall by $2=6-4$, that is by half. The example is a warning that "efficiencies" large enough to offset a three-to-two homogeneous Cournot merger are rare in the model.
 :::
 :::
 

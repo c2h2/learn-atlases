@@ -174,7 +174,7 @@ Employment is at the competitive level $L^d(w_a)$, larger than monopoly-union em
 :::
 
 ::: exercise A supply shift {level=2 check="-10"}
-Native supply is inelastic, substitution is perfect, $\lvert\eta_D\rvert = 0.5$, and immigration raises labour supply by $5$ per cent. Compute the competitive percentage change in the wage. (Enter the percentage change, so $-10$ means a $10$ per cent fall.)
+Native supply is inelastic, substitution is perfect, $\lvert\eta_D\rvert = 0.5$, and immigration raises labour supply by $5$ per cent. Compute the competitive percentage change in the wage. (Enter the percentage change, so $-3$ means a $3$ per cent fall.)
 ::: solution
 $5 / 0.5 = 10$ per cent fall, so $-10$.
 :::

@@ -7,7 +7,7 @@ The FCC’s Auction 1 in July 1994 sold ten nationwide narrowband PCS licences f
 $K$ identical units, $n$ bidders. Bidder $i$ has a **marginal-value** schedule $v_i^1 \ge v_i^2 \ge \cdots \ge v_i^K \ge 0$: $v_i^k$ is the increment to $i$’s payoff of receiving a $k$-th unit. (Diminishing marginal values are assumed throughout.) A bid is a demand curve, or equivalently a list of $K$ prices, one for each unit. Three ways of turning those bids into an allocation and a payment are used in the field.
 
 ::: definition Uniform-price, discriminatory and Vickrey multi-unit auctions {#def-multi-unit}
-Bids are stacked from high to low. The **stop-out** price $p$ is the $K$-th highest unit bid; the $K$ highest unit bids win. In a **uniform-price** (single-price) auction every winning unit pays $p$. In a **discriminatory** (pay-as-bid) auction every winning unit pays its own bid. In a **Vickrey** (multi-unit Vickrey–Clarke–Groves) auction a bidder who wins $k$ units pays, for her $m$-th unit, the highest *rejected* rival bid that would have been accepted had she demanded one unit less — the social opportunity cost of that unit.
+Bids are stacked from high to low. The $K$ highest unit bids win. The **stop-out** price $p$ is the highest rejected bid, the $(K+1)$-th highest. (Some treasuries use the lowest *accepted* bid, the $K$-th highest, instead; with many small bids the two nearly coincide.) In a **uniform-price** (single-price) auction every winning unit pays $p$. In a **discriminatory** (pay-as-bid) auction every winning unit pays its own bid. In a **Vickrey** (multi-unit Vickrey–Clarke–Groves) auction a bidder who wins $k$ units pays, for her $m$-th unit, the highest *rejected* rival bid that would have been accepted had she demanded one unit less — the social opportunity cost of that unit.
 :::
 
 Uniform-price is the format of many treasury-bill auctions after the 1990s (the US Treasury moved notes and bonds toward uniform-price following experiments reported in Archibald and Malvey, 1998). Discriminatory is the older treasury format and remains common (India’s government-securities auctions, for example, have used multiple-price / discriminatory rules for much of their history; see the RBI’s auction notices). Vickrey is theoretically dominant-strategy incentive compatible, as in the single-unit case, and is rare as a literal institution for the same reason as single-unit Vickrey: payments are computed from other people’s bids in a way that is hard to audit and that can look “unfair” when a high bidder pays less than a low bidder.
@@ -21,7 +21,7 @@ Suppose a bidder with two-unit demand faces a residual supply that will set a un
 :::
 
 ::: proof
-(Two bidders, two units, to make the algebra visible.) Bidder $A$ has values $v^1 \ge v^2$; bidder $B$ is summarised by a residual-supply price $p$ — the bid $A$ must beat to win a second unit, which is also the price $A$ will pay on *both* units if she wins two. If $A$ bids truthfully on both units she wins two whenever $v^2 \ge p$, and pays $2p$. If she instead drops her second bid below $p$, she wins one and pays $p$ (or whatever the new stop-out is). The gain from the second unit is $v^2 - p$; the cost of winning it is that it *raises the price on the first unit* from the next-lower rival bid up to $p$. Whenever that price effect is larger than $v^2 - p$, she prefers to demand one. In equilibrium everyone shades the second bid, so residual supply is not perfectly elastic, and the inequality holds on a set of positive measure.
+(Two bidders, two units, to make the algebra visible.) Bidder $A$ has values $v^1 \ge v^2$; bidder $B$ is summarised by a residual-supply price $p$ — the bid $A$ must beat to win a second unit, which is also the price $A$ will pay on *both* units if she wins two. If $A$ bids truthfully on both units she wins two whenever $v^2 \ge p$, and pays $2p$. If she instead drops her second bid below $p$, she wins one and pays the new, lower stop-out. The gain from the second unit is $v^2 - p$; the cost of winning it is that it *raises the price on the first unit* from the next-lower rival bid up to $p$. Whenever that price effect is larger than $v^2 - p$, she prefers to demand one. In equilibrium everyone shades the second bid, so residual supply is not perfectly elastic, and the inequality holds on a set of positive measure.
 :::
 
 Vickrey kills the incentive: the price on the first unit is the highest rejected *rival* bid, independent of her own second bid. Discriminatory has a different shade — the first-price shade of [[market-design/auction-formats]] on every unit — and does not have the “my second bid sets my first price” channel, so it demand-reduces less, but it is not strategy-proof.
@@ -31,7 +31,7 @@ Two identical units. Three bidders, each wanting at most two. Values (first, sec
 ::: solution
 If Ava bids $(10, 0)$ the ranking is $10, 9, 7, 2, 1, 0$. Winners: Ava’s first and Ben’s first; stop-out is $7$ (Cara’s first). Ava wins one at $7$, payoff $10 - 7 = 3$. Under truth-telling she won one at $8$, payoff $2$. Demand reduction raised her payoff by $1$. (Ben still wins one, now at $7$; Cara still wins nothing.) The allocation happens to remain efficient — the two highest *first-unit* values still win — but Ava’s second unit, worth $8$, is not a winner either way against Ben’s $9$.
 
-Vickrey: the efficient allocation is one unit to Ava and one to Ben (the two highest marginal values among the top $K$ in the combined list are $10$ and $9$). Ava’s payment for her one unit is the highest rejected rival bid that would have been accepted without her, namely Ben’s second or Cara’s first: without Ava the winners would be Ben and Cara, stop-out Cara’s $7$, so Ava pays $7$. Ben pays the highest rejected rival without him: Ava’s second $8$ or Cara’s $7$, actually without Ben the winners are Ava (two units, values $10$ and $8$), so the opportunity cost of Ben’s unit is Ava’s second unit, $8$. Ben pays $8$. Ava’s payoff is $10-7=3$, Ben’s is $9-8=1$. Neither wants to misreport, by the usual VCG argument ([[information-economics/efficient-mechanisms]]).
+Vickrey: the efficient allocation is one unit to Ava and one to Ben (the two highest marginal values in the combined list are $10$ and $9$). Each pays the rival value that her or his unit displaces. Without Ava the winning bids would be Ben’s $9$ and Cara’s $7$, so Ava displaces Cara and pays $7$. Without Ben the winning bids would be Ava’s $10$ and $8$, so Ben displaces Ava’s second unit and pays $8$. Ava’s payoff is $10-7=3$, Ben’s is $9-8=1$. Neither wants to misreport, by the usual VCG argument ([[information-economics/efficient-mechanisms]]).
 :::
 :::
 
@@ -60,9 +60,9 @@ A bidder who inflates her demand raises $p$ and therefore the bill on every unit
 In a discriminatory auction the shade is the first-price shade: you pay what you bid, so you bid below value on every unit, more so on units you are likely to win. There is no “second bid sets first price” channel. Whether uniform-price or discriminatory raises more expected revenue is theoretically ambiguous (Ausubel, Cramton, Pycia, Rostek and Weretka, 2014, *American Economic Review*, give examples in both directions). The empirical literature on treasury auctions is correspondingly mixed. Hortaçsu and McAdams (2010), already cited in [[market-design/revenue-equivalence]], find a small gap in Turkish data. The US Treasury’s 1990s experiment (Archibald and Malvey 1998) reported that uniform-price did not reduce revenue and may have increased it, and the Treasury adopted uniform-price for notes and bonds; bills have a more complicated history. The honest theoretical summary is that **unit demand plus IPV restores a revenue-equivalence logic**, and **multi-unit demand breaks it in a direction that depends on $F$ and on $K/n$**.
 
 ::: example Discriminatory versus uniform-price, two units {#ex-disc-uniform}
-Two units, two bidders, unit demand (each wants at most one), values $v_A = 10$, $v_B = 6$, private and known for this illustration. Uniform-price: both bid value, both win, price is the highest rejected bid — but with only two bidders and two units the highest rejected bid is $0$ if nobody else is present. Add a third bidder with value $4$ who wants one unit. Truthful uniform-price: winners $A$ and $B$, price $4$. Discriminatory, if they bid values: $A$ pays $10$, $B$ pays $6$. Contrast the two payments, and say why, with private values, bidding $10$ in discriminatory is not an equilibrium.
+Two units, unit demand (each wants at most one), values $v_A = 10$, $v_B = 6$, and a third bidder $C$ with value $4$ who also wants one unit. Values are private and known for this illustration. Truthful uniform-price: winners $A$ and $B$, price $4$. Discriminatory, if they bid values: $A$ pays $10$, $B$ pays $6$. Contrast the two payments, and say why, with private values, bidding $10$ in discriminatory is not an equilibrium.
 ::: solution
-Uniform-price: the three unit bids $10, 6, 4$; the two highest win; stop-out $4$; $A$ and $B$ each pay $4$. Discriminatory with naive value-bids: $A$ pays $10$ (payoff $0$), $B$ pays $6$ (payoff $0$). Bidding value in discriminatory is dominated — $A$ can bid $4+\varepsilon$ still beat $C$, win, and pay much less than $10$. The first-price shade of [[market-design/auction-formats]] appears on each unit. Uniform-price, with unit demand, has no such shade: bidding $10$ still pays $4$. That is why the two formats, which coincide in allocation here, do not coincide in *equilibrium* bids once demand is for payment of one’s own bid.
+Uniform-price: the three unit bids $10, 6, 4$; the two highest win; stop-out $4$; $A$ and $B$ each pay $4$. Discriminatory with naive value-bids: $A$ pays $10$ (payoff $0$), $B$ pays $6$ (payoff $0$). Bidding value in discriminatory is dominated — $A$ can bid $4+\varepsilon$ still beat $C$, win, and pay much less than $10$. The first-price shade of [[market-design/auction-formats]] appears on each unit. Uniform-price, with unit demand, has no such shade: bidding $10$ still pays $4$. That is why the two formats, which coincide in allocation here, do not coincide in *equilibrium* bids once winners pay their own bids.
 :::
 :::
 
@@ -130,7 +130,7 @@ Vickrey (1961) already discussed multi-unit generalisations. Robert Wilson, “A
 :::
 
 ::: summary
-- Three payment rules for $K$ identical units: uniform-price, discriminatory, Vickrey ([[#def-multi-unit]]). With unit demand they collapse to $(K+1)$-st price, first-price, and Vickrey, which coincide in the last two names’ logic. With multi-unit demand they do not.
+- Three payment rules for $K$ identical units: uniform-price, discriminatory, Vickrey ([[#def-multi-unit]]). With unit demand, uniform-price is a $(K+1)$-st price auction and coincides with Vickrey, while discriminatory is a first-price auction for $K$ slots. With multi-unit demand all three differ.
 - Uniform-price invites **demand reduction**: a bidder shades her marginal bid to hold down the price on inframarginal units ([[#prop-demand-reduction]]). Vickrey does not; discriminatory shades for a first-price reason.
 - Heterogeneous complements: the **simultaneous ascending auction** ([[#def-saa]]) with an activity rule is the spectrum default. It reveals information (linkage) and lets bidders assemble packages, but it does not eliminate demand reduction, signalling, or exposure.
 - Combinatorial (package) bids, including VCG and the combinatorial clock auction, address exposure at the cost of complexity, possible low revenue, and possible non-core outcomes.
@@ -146,7 +146,7 @@ The three highest values win: $12, 9, 7$. The highest rejected bid is $4$, which
 :::
 :::
 
-::: exercise Demand reduction, arithmetic {level=1 check="3"}
+::: exercise Demand reduction, arithmetic {level=1 check="1"}
 In [[#ex-demand-reduction]], Ava’s payoff under truthful uniform-price bidding is $2$ and under the reduced bid $(10, 0)$ is $3$. What is the gain from demand reduction? (Enter the gain.)
 ::: solution
 $3 - 2 = 1$.
@@ -154,7 +154,7 @@ $3 - 2 = 1$.
 :::
 
 ::: exercise Vickrey payment {level=1 check="7"}
-In the same example, Ava’s Vickrey payment for her one unit is $7$. Confirm in one sentence why, and enter $7$.
+In the same example, what is Ava’s Vickrey payment for her one unit? Say in one sentence why, and enter the payment.
 ::: solution
 Without Ava, Ben and Cara would be the winners; Cara’s first-unit bid $7$ is the opportunity cost of Ava’s unit. She pays $7$.
 :::
@@ -187,7 +187,7 @@ If she raises on $B$ she may still lose $B$ to Cara (who will go to $8$) and be 
 ::: exercise Vickrey vs uniform-price, two units {level=3}
 Two units, two bidders, Ava $(5, 4)$, Ben $(3, 1)$, private values, truthful Vickrey versus truthful uniform-price (truthful *as a benchmark* — we already know uniform-price is not strategy-proof). Compute allocations and payments under both rules, assuming truthful bids. Then, using [[#prop-demand-reduction]], say which bidder wants to deviate from truth-telling in uniform-price.
 ::: solution
-Combined marginal values: $5, 4, 3, 1$. Efficient allocation: both units to Ava. Uniform-price stop-out is $3$ (highest rejected); Ava pays $6$ for two units, payoff $5+4-6=3$. Vickrey: Ava’s two units displace Ben’s $(3,1)$, so she pays $3+1=4$, payoff $5$. (Check: without Ava, Ben would get both; opportunity cost $3+1=4$.) Ben pays $0$ and gets nothing. In uniform-price Ava is setting the price on both units with her contest against Ben’s first unit; she can drop her second bid below $3$, win only one unit at a stop-out of $1$ (Ben’s second), payoff $5-1=4 > 3$. She will deviate. Vickrey does not give her that incentive: dropping the second bid would lose a unit worth $4$ for a payment saving of $0$ on the first (the first unit’s Vickrey price is Ben’s first-unit $3$, independent of her second bid).
+Combined marginal values: $5, 4, 3, 1$. Efficient allocation: both units to Ava. Uniform-price stop-out is $3$ (highest rejected); Ava pays $6$ for two units, payoff $5+4-6=3$. Vickrey: Ava’s two units displace Ben’s $(3,1)$, so she pays $3+1=4$, payoff $5$. (Check: without Ava, Ben would get both; opportunity cost $3+1=4$.) Ben pays $0$ and gets nothing. In uniform-price Ava is setting the price on both units with her contest against Ben’s first unit; she can drop her second bid below $3$, win only one unit at a stop-out of $1$ (Ben’s second), payoff $5-1=4 > 3$. She will deviate. Vickrey does not give her that incentive: with one unit she displaces only Ben’s second value and pays $1$; the second unit adds $3$ to her payment, independently of what she bids for it, and is worth $4$ to her. Dropping the second bid would cut her payoff from $5$ to $5-1=4$.
 :::
 :::
 

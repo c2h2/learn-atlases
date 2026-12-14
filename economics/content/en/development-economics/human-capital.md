@@ -148,16 +148,16 @@ $e^{0.8} \approx 2.226$.
 :::
 
 ::: exercise Capacity-curve algebra {level=1}
-Suppose $\phi(c) = 0$ for $c < 2$ and $\phi(c) = 2(c-2)$ for $c \ge 2$, with $c$ capped so that $\phi \le 8$. A person has $y_0 = 0$ and $w = 1$. Find the equilibria of $c = w\,\phi(c)$.
+Suppose $\phi(c) = 0$ for $c < 2$ and $\phi(c) = \min\{2(c-2),\, 8\}$ for $c \ge 2$. A person has $y_0 = 0$ and $w = 1$. Find the equilibria of $c = w\,\phi(c)$.
 ::: solution
-For $c < 2$, $\phi = 0$ so $c = 0$, which is consistent. For $c \ge 2$, $c = 2(c-2)$ implies $c = 2c - 4$, so $c = 4$, with $\phi = 4$, within the cap. Two equilibria: $(c,\phi) = (0,0)$ and $(4,4)$. The first is a trap if the person cannot borrow the consumption needed to reach the basin of $(4,4)$.
+For $c < 2$, $\phi = 0$ so $c = 0$, which is consistent. On the sloped part, $2 \le c \le 6$, $c = 2(c-2)$ gives $c = 4$, with $\phi = 4$. On the flat part, $c \ge 6$, $\phi = 8$ gives $c = 8$. Three equilibria: $(c,\phi) = (0,0)$, $(4,4)$ and $(8,8)$. The middle one is unstable, because there $\phi$ rises by 2 for each extra unit of $c$, more than enough to pay for it; the outer two are stable. The first is a trap if the person cannot borrow the consumption needed to get past $c = 4$.
 :::
 :::
 
 ::: exercise Which transfer breaks the trap? {level=2}
-In the previous exercise, a one-period transfer of size $T$ is given, after which $y_0$ returns to 0. Roughly how large must $T$ be to move the person out of $(0,0)$, if they consume the transfer as $c$ and then work? (Treat the unstable threshold as $c = 2$.)
+In the previous exercise, a one-period transfer of size $T$ is given, after which $y_0$ returns to 0. Roughly how large must $T$ be to move the person out of $(0,0)$, if they consume the transfer as $c$ and then work? (Next period's consumption is this period's $w\,\phi(c)$.)
 ::: solution
-Any $T \ge 2$ puts the person onto the sloped part of $\phi$, where $\phi = 2(c-2)$ is steep enough, with $w = 1$, that the high equilibrium is the one they then satisfy. A transfer of 1, consumed and gone, leaves them at $c < 2$ with $\phi = 0$ next period. The sharp threshold is an artefact of this piecewise-linear $\phi$; the qualitative point survives with a smooth S-curve.
+$T$ must exceed 4, the unstable equilibrium. With $T = 5$, consumption runs $5, 6, 8, 8, \dots$: the person climbs to the high equilibrium and stays there after the transfer is gone. With $T = 3$ it runs $3, 2, 0$: they work a little, earn less than they ate, and fall back. The sharp threshold is an artefact of this piecewise-linear $\phi$; the qualitative point survives with a smooth S-curve.
 :::
 :::
 

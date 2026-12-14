@@ -53,7 +53,7 @@ $$ {#eq-value}
 with $0 < \alpha, \beta \le 1$ and $\lambda \ge 1$. The parameter $\lambda$ is the **coefficient of loss aversion**. Tversky and Kahneman’s median estimates were $\alpha \approx \beta \approx 0.88$ and $\lambda \approx 2.25$. The function is concave over gains (diminishing sensitivity), convex over losses (also diminishing sensitivity), and steeper for losses than for equal-sized gains (loss aversion).
 :::
 
-The kink at the origin is the distinctive economic prediction. A $50$–$50$ gain $g$ / loss $\ell$ is accepted only if $v(g) + v(-\ell) \ge 0$, i.e. $g^{\alpha} \ge \lambda \ell^{\beta}$. With $\alpha = \beta$ this is $g/\ell \ge \lambda^{1/\alpha}$. At the median estimates, $\lambda^{1/\alpha} \approx 2.25^{1/0.88} \approx 2.61$: a $50$–$50$ bet must gain at least about $2.6$ times what it puts at risk, if the reference point is current wealth and the bet is the only thing on the table. That is a theory of modest-stakes risk aversion that does not touch the agent’s curvature over lifetime wealth. It is also a theory of **rejection of small mixed bets**, which EU with a smooth $u$ can produce only by making $u$ extremely concave.
+The kink at the origin is the distinctive economic prediction. A $50$–$50$ gain $g$ / loss $\ell$ is accepted only if $v(g) + v(-\ell) \ge 0$, i.e. $g^{\alpha} \ge \lambda \ell^{\beta}$. With $\alpha = \beta$ this is $g/\ell \ge \lambda^{1/\alpha}$. At the median estimates, $\lambda^{1/\alpha} \approx 2.25^{1/0.88} \approx 2.51$: a $50$–$50$ bet must gain at least about $2.5$ times what it puts at risk, if the reference point is current wealth and the bet is the only thing on the table. That is a theory of modest-stakes risk aversion that does not touch the agent’s curvature over lifetime wealth. It is also a theory of **rejection of small mixed bets**, which EU with a smooth $u$ can produce only by making $u$ extremely concave.
 
 ::: widget plot
 f: if(x>=0, x^a, -l*(-x)^a)
@@ -69,7 +69,7 @@ caption: The Tversky–Kahneman value function [[#eq-value]] with $\beta = \alph
 ::: example A mixed bet {#ex-mixed}
 Using [[#eq-value]] with $\alpha = \beta = 0.88$ and $\lambda = 2.25$, evaluate $v(100)$, $v(-100)$ and $v(110)$. Does prospect theory, with equal $50$–$50$ decision weights on the two sides for a first pass, accept a $50$–$50$ gain $110$ / lose $100$ bet? What gain $g$ makes the $50$–$50$ bet against a loss of $100$ indifferent, still with equal weights?
 ::: solution
-$v(100) = 100^{0.88} \approx 57.54$, $v(-100) = -2.25 \times 100^{0.88} \approx -129.47$, $v(110) \approx 62.58$. Equal-weight value of the bet: $0.5 \times 62.58 + 0.5 \times (-129.47) \approx -33.4 < 0$, so the bet is rejected. Indifference against a loss of $100$ requires $v(g) = -v(-100) = 129.47$, so $g^{0.88} = 129.47$, $g = 129.47^{1/0.88} \approx 261$. The ratio $g/\ell \approx 2.61$ matches $\lambda^{1/\alpha}$. (Cumulative probability weighting, below, changes the $50$–$50$ weights slightly and does not reverse the rejection.)
+$v(100) = 100^{0.88} \approx 57.54$, $v(-100) = -2.25 \times 100^{0.88} \approx -129.47$, $v(110) \approx 62.58$. Equal-weight value of the bet: $0.5 \times 62.58 + 0.5 \times (-129.47) \approx -33.4 < 0$, so the bet is rejected. Indifference against a loss of $100$ requires $v(g) = -v(-100) = 129.47$, so $g^{0.88} = 129.47$, $g = 129.47^{1/0.88} \approx 251$. The ratio $g/\ell \approx 2.51$ matches $\lambda^{1/\alpha}$. (Cumulative probability weighting, below, changes the $50$–$50$ weights slightly and does not reverse the rejection.)
 :::
 :::
 
@@ -129,7 +129,7 @@ The **reflection effect** is diminishing sensitivity plus weighting, applied to 
 ::: example Insurance against a rare loss {#ex-insurance}
 A one-in-a-hundred chance of losing $100$ has expected loss $1$. Using $v(\Delta) = -2.25(-\Delta)^{0.88}$ on losses and $w^{-}$ with $\gamma = 0.69$, compare $w^{-}(0.01)\, v(-100)$ with $v(-1)$. Does CPT prefer to pay $1$ for sure to avoid the $1\%$ loss of $100$, if that is the only comparison?
 ::: solution
-$v(-100) \approx -129.47$ and $w^{-}(0.01) \approx 0.040$, so $w^{-}\, v(-100) \approx -5.14$. $v(-1) = -2.25$. Because $-2.25 > -5.14$, the sure payment of $1$ is better than the $1\%$ chance of losing $100$ under CPT: overweighting of the small probability, plus loss aversion, produces a demand for insurance at a price well above expected loss. Expected value is indifferent at a premium of $1$; a globally concave $u$ that rejected this insurance would, by Rabin (2000), reject large-stakes bets that nobody rejects. This is a model of a stylised agent, not a recommendation to buy insurance.
+$v(-100) \approx -129.47$ and $w^{-}(0.01) \approx 0.040$, so $w^{-}\, v(-100) \approx -5.14$. $v(-1) = -2.25$. Because $-2.25 > -5.14$, the sure payment of $1$ is better than the $1\%$ chance of losing $100$ under CPT: overweighting of the small probability, plus loss aversion, produces a demand for insurance at a price well above expected loss. The highest premium $\pi$ that CPT accepts solves $2.25\,\pi^{0.88} = 5.14$, so $\pi \approx 2.55$, about two and a half times the expected loss. An expected-utility agent is nearly risk-neutral at stakes this small and pays barely more than $1$: by Rabin (2000), a concave $u$ that produced such a premium here would also reject large-stakes bets that nobody rejects. This is a model of a stylised agent, not a recommendation to buy insurance.
 :::
 :::
 
@@ -210,10 +210,10 @@ $\lvert v(-x)/v(x) \rvert = \lambda$, here $2.25$, independent of $x$ when $\alp
 :::
 :::
 
-::: exercise Mixed-bet hurdle {level=2 check="2.61"}
+::: exercise Mixed-bet hurdle {level=2 check="2.51"}
 With $\alpha = \beta = 0.88$ and $\lambda = 2.25$, a $50$–$50$ gain $g$ / loss $100$ is indifferent (equal weights) when $g/100 = \lambda^{1/\alpha}$. Enter that ratio to two decimal places.
 ::: solution
-$2.25^{1/0.88} \approx 2.61$.
+$2.25^{1/0.88} \approx 2.51$.
 :::
 :::
 

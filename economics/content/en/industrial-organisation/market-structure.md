@@ -15,9 +15,9 @@ The SSNIP test, written into the US Department of Justice and Federal Trade Comm
 Two caveats come with the definition. First, the starting price matters. If the candidate firms are already pricing as a monopoly, a further 5 per cent increase may be unprofitable even though the market is no broader than those firms: this is the **cellophane fallacy**, named after *United States v. E. I. du Pont de Nemours & Co.* (351 U.S. 377, 1956), in which the Supreme Court treated du Pont’s cellophane as competing with a wide range of wrapping materials at the high prices du Pont was already charging. Second, the test is about demand-side substitution in the first instance. Supply-side substitution — the ability of firms currently making something else to switch capacity quickly — enters some jurisdictions’ market definition and others’ analysis of entry, but it is a different question.
 
 ::: example A SSNIP on bottled water {#ex-ssnip}
-A city has two bottled-water brands, Aqua and Brook, and a cola brand, Fizz. At current prices of 1 unit of money per bottle, weekly quantities are 40 (Aqua), 40 (Brook) and 80 (Fizz). A consulting study estimates that a 5 per cent increase in both water prices, with the cola price held fixed, would cut water sales by 8 per cent in total and would not change unit costs. Is {Aqua, Brook} a relevant market under a 5 per cent SSNIP?
+A city has two bottled-water brands, Aqua and Brook, and a cola brand, Fizz. At current prices of 1 unit of money per bottle, weekly quantities are 40 (Aqua), 40 (Brook) and 80 (Fizz). A consulting study estimates that a 5 per cent increase in both water prices, with the cola price held fixed, would cut water sales by 8 per cent in total. Unit cost is constant at $0.2$. Is {Aqua, Brook} a relevant market under a 5 per cent SSNIP?
 ::: solution
-Current joint water revenue is $80 \times 1 = 80$. After the SSNIP the water price is $1.05$ and quantity is $0.92 \times 80 = 73.6$, so revenue is $1.05 \times 73.6 = 77.28$. Unit costs are unchanged, so the change in joint profit equals the change in joint revenue, $77.28 - 80 = -2.72$. The SSNIP *lowers* joint profit. {Aqua, Brook} is therefore too narrow: enough buyers switch (presumably to Fizz) that the two water firms, acting as a hypothetical monopolist, would not raise price by 5 per cent. The candidate market must be enlarged.
+Current joint water profit is $(1-0.2)\times 80 = 64$. After the SSNIP the water price is $1.05$ and quantity is $0.92 \times 80 = 73.6$, so joint profit is $(1.05-0.2) \times 73.6 = 62.56$, a change of $-1.44$. (Revenue falls by $80-77.28=2.72$; the $6.4$ bottles no longer produced save $1.28$ of cost.) The SSNIP *lowers* joint profit. {Aqua, Brook} is therefore too narrow: enough buyers switch (presumably to Fizz) that the two water firms, acting as a hypothetical monopolist, would not raise price by 5 per cent. The candidate market must be enlarged.
 :::
 :::
 
@@ -101,7 +101,7 @@ An interior maximum requires $\pi'(q) = 0$, so $p + q p' = C'$. Divide by $p > 0
 $$
 1 + \frac{q p'}{p} = \frac{C'}{p} \implies \frac{p - C'}{p} = -\frac{q p'}{p} = -\frac{1}{\varepsilon} = \frac{1}{\lvert\varepsilon\rvert},
 $$
-since $\varepsilon < 0$. If $\lvert\varepsilon\rvert < 1$ then $-1/\varepsilon < -1$, so $p - C' < -p$, hence $C' > 2p > 0$ would still leave $\pi'(q) = p(1 + 1/\varepsilon) - C' < 0$ whenever $C' \ge 0$ and $\lvert\varepsilon\rvert < 1$, because $1 + 1/\varepsilon < 0$. More directly: on the inelastic portion a small price *increase* raises revenue and reduces cost, so profit cannot be maximal. Thus $\lvert\varepsilon\rvert \ge 1$ at any interior optimum with non-negative marginal cost.
+since $\varepsilon < 0$. If $\lvert\varepsilon\rvert < 1$ then $1 + 1/\varepsilon < 0$, so $\pi'(q) = p(1 + 1/\varepsilon) - C' < 0$ whenever $C' \ge 0$, and the first-order condition cannot hold. In words: on the inelastic portion a small price *increase* raises revenue and reduces cost, so profit cannot be maximal. Thus $\lvert\varepsilon\rvert \ge 1$ at any interior optimum with non-negative marginal cost.
 :::
 
 The left-hand side of [[#eq-lerner]] is the relative mark-up; the right-hand side says it is large when demand is inelastic and small when demand is elastic. A firm facing $\lvert\varepsilon\rvert = 2$ sets $p = 2\,C'$; a firm facing $\lvert\varepsilon\rvert = 5$ sets $p = \tfrac54 C'$. As $\lvert\varepsilon\rvert \to \infty$ the firm is a price taker and $L \to 0$, which is the competitive case of [[microeconomics/competitive-markets]].
@@ -252,7 +252,7 @@ $(p-9)/p = 1/2.5 = 0.4$, so $1 - 9/p = 0.4$, hence $9/p = 0.6$ and $p = 9/0.6 = 
 :::
 
 ::: exercise Merger increment {level=2 check="600"}
-In the market of the first exercise, the firms with shares 20 per cent and 15 per cent do not exist; instead take shares 30, 25, 20, 15 and 10 per cent. The 20 per cent firm merges with the 15 per cent firm. Compute $\Delta\mathrm{HHI}$ on the 0–10,000 scale. (Enter the increment.)
+Five firms have shares 30, 25, 20, 15 and 10 per cent. The 20 per cent firm merges with the 15 per cent firm. Compute $\Delta\mathrm{HHI}$ on the 0–10,000 scale. (Enter the increment.)
 ::: solution
 The formula in [[#ex-hhi]] gives $\Delta\mathrm{HHI} = 2 \times 20 \times 15 = 600$. Directly: pre-merger HHI $= 900+625+400+225+100 = 2{,}250$; post-merger shares 35, 30, 25, 10 give $1{,}225+900+625+100 = 2{,}850$; difference $600$. Under the 2010 US *Horizontal Merger Guidelines* a post-merger HHI of 2,850 with an increment of 600 in a highly concentrated market (HHI above 2,500) would have been presumed likely to enhance market power; the 2023 Guidelines use a lower highly-concentrated threshold of 1,800 and an increment of 100. Those are screens, not verdicts.
 :::
@@ -278,7 +278,7 @@ Two firms sell differentiated gadgets. At current prices of 10 each, quantities 
 Joint profit is $(p-c)(q_1+q_2)$. Compare that object before and after the SSNIP. Revenue is not enough, because cost falls when quantity falls.
 :::
 ::: solution
-Before: joint quantity $100$, joint profit $(10-6)\times 100 = 400$. After: price $10.5$, quantity $0.96 \times 100 = 96$, joint profit $(10.5-6)\times 96 = 4.5 \times 96 = 432$. Joint profit *rises* by 32, so the hypothetical monopolist of the pair would impose the SSNIP. The pair is a relevant market under the test of [[#def-relevant-market]]. (The contrast with [[#ex-ssnip]] is the smaller quantity loss and the presence of a cost saving on the lost units.)
+Before: joint quantity $100$, joint profit $(10-6)\times 100 = 400$. After: price $10.5$, quantity $0.96 \times 100 = 96$, joint profit $(10.5-6)\times 96 = 4.5 \times 96 = 432$. Joint profit *rises* by 32, so the hypothetical monopolist of the pair would impose the SSNIP. The pair is a relevant market under the test of [[#def-relevant-market]]. (The contrast with [[#ex-ssnip]] is the smaller quantity loss and the larger cost saved on each lost unit.)
 :::
 :::
 

@@ -85,9 +85,9 @@ A firm located at Home pays no iceberg on 80 per cent of world sales and pays $\
 :::
 
 ::: example Helpman–Krugman nest, in numbers {#ex-hk-nest}
-Country A is capital-abundant and produces 70 of a homogeneous capital-intensive good (food) and 40 varieties of a manufacture; country B produces 30 of food and 40 varieties of the same manufacture. Tastes are identical and homothetic; each country consumes food and manufactures in proportion to income, and each variety is demanded everywhere. Describe the inter-industry and intra-industry flows, assuming the two countries have equal income.
+Country A is capital-abundant and produces 70 of a homogeneous capital-intensive good (food) and 40 varieties of a manufacture; country B produces 30 of food and 80 varieties of the same manufacture. One unit of food and the output of one variety are each worth 1, so both countries have income 110. Tastes are identical and homothetic; each country consumes food and manufactures in proportion to income, and each variety is demanded everywhere. Describe the inter-industry and intra-industry flows.
 ::: solution
-Equal income and identical homothetic tastes: each consumes half of world food ($50$) and half of each variety. A produces 70 food and consumes 50, so A *exports 20 food* (inter-industry). B exports 20 of manufactures in net, but *both* export varieties to each other: A's 40 varieties go partly to B and B's 40 partly to A (intra-industry). Net trade follows HO; two-way trade in manufactures is Krugman. The Grubel–Lloyd index in manufactures is high; in food it is low.
+Equal income and identical homothetic tastes: each consumes half of world food ($50$) and half of each variety. A produces 70 food and consumes 50, so A *exports 20 food* (inter-industry). B exports 20 of manufactures in net, but *both* export varieties to each other: half of A's 40 varieties' output, worth 20, goes to B, and half of B's 80, worth 40, goes to A (intra-industry). Net trade follows HO; two-way trade in manufactures is Krugman. The Grubel–Lloyd index is $1 - 20/60 \approx 0.67$ in manufactures and $0$ in food.
 :::
 :::
 
@@ -172,7 +172,7 @@ A CES price index over $n$ symmetric varieties each priced at $p$ is $P = n^{1/(
 $n^{1/(1-\sigma)} = n^{-1/4}$ when $\sigma = 5$.
 :::
 ::: solution
-$P' / P = 2^{1/(1-5)} = 2^{-1/4} \approx 0.841$. The price index falls by about 16 per cent; real income $m/P$ rises by a factor $2^{1/4} \approx 1.189$, an 19 per cent gain, *even though each mill price is unchanged*. That is the gains-from-variety channel. Broda and Weinstein (2006) implement a version of this index on US import data.
+$P' / P = 2^{1/(1-5)} = 2^{-1/4} \approx 0.841$. The price index falls by about 16 per cent; real income $m/P$ rises by a factor $2^{1/4} \approx 1.189$, a 19 per cent gain, *even though each mill price is unchanged*. That is the gains-from-variety channel. Broda and Weinstein (2006) implement a version of this index on US import data.
 :::
 :::
 

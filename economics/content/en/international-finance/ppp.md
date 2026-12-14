@@ -194,7 +194,7 @@ $2.00 \times (1+0.06) = 2.12$, as in [[#ex-rel-ppp]].
 :::
 
 ::: exercise Real appreciation {level=1 check="2"}
-$E$ rises $4$ per cent while the inflation differential $\pi-\pi^*$ is $6$ per cent. Enter the approximate percentage *fall* in $Q$ (a fall of $2$ per cent is entered as $2$).
+$E$ rises $4$ per cent while the inflation differential $\pi-\pi^*$ is $6$ per cent. Enter the approximate percentage *fall* in $Q$ (a fall is entered as a positive number).
 ::: solution
 $\Delta Q/Q \approx \Delta E/E - (\pi-\pi^*) = 4\% - 6\% = -2\%$. $Q$ falls by $2$ per cent. That is a real appreciation of home.
 :::

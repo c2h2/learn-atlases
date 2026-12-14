@@ -187,7 +187,7 @@ Poverty traps that run through nutrition, and the returns to health and schoolin
 
 ::: summary
 - A poverty line $z$ is a judgement. Absolute lines track a bundle; relative lines track the median. The World Bank's extreme line is \$3.00 a day at 2021 PPP (as of 2025).
-- The FGT family $P_\alpha$ nested the headcount ($\alpha = 0$), the gap ($\alpha = 1$) and a severity index ($\alpha = 2$). For $\alpha > 1$ it satisfies focus, monotonicity, decomposability and the transfer axiom ([[#def-fgt]], [[#prop-fgt-axioms]]).
+- The FGT family $P_\alpha$ nests the headcount ($\alpha = 0$), the gap ($\alpha = 1$) and a severity index ($\alpha = 2$). For $\alpha > 1$ it satisfies focus, monotonicity, decomposability and the transfer axiom ([[#def-fgt]], [[#prop-fgt-axioms]]).
 - The Lorenz curve $L(p)$ is the income share of the poorest $p$; the Gini is $1 - 2\int L$ ([[#def-lorenz]]). Lorenz dominance is the robust ranking; crossing curves make the Gini one vote among many.
 - The Kuznets inverted-U is a hypothesis about dualism, not a law. Country experience since 1980 has gone both ways.
 - Extreme poverty is about one person in ten worldwide, concentrated in sub-Saharan Africa, with the global rate roughly stalled since 2019 (World Bank PIP, 2026). Survey Ginis remain highest in southern Africa and Latin America.

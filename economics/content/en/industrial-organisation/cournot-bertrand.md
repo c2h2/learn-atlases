@@ -108,7 +108,7 @@ Calling a market “Bertrand” because firms *quote prices* is a category error
 ::: example Undercutting arithmetic {#ex-undercut}
 Two firms have $c = 2$ and face $D(p) = 12 - p$. Suppose, hypothetically, both charge the Cournot price $16/3$. Compute each firm’s profit at the equal split, and the profit of firm 1 if it charges $16/3 - 0.01$ while firm 2 stays at $16/3$.
 ::: solution
-At $p = 16/3$, $D = 12 - 16/3 = 20/3$, split $10/3$ each, profit $100/9 \approx 11.11$ each, as in [[#ex-cournot-water]]. If firm 1 undercuts by $0.01$, it serves the whole demand at $p = 16/3 - 0.01 \approx 5.323$, quantity $\approx 6.677$, margin $\approx 3.323$, profit $\approx 22.18$, almost double. The deviation is highly profitable, which is why the Cournot *price* is not a Bertrand equilibrium. (The quantity $6.677$ is not a Cournot best response to anything here; the point is the discontinuous jump in demand.)
+At $p = 16/3$, $D = 12 - 16/3 = 20/3$, split $10/3$ each, profit $100/9 \approx 11.11$ each, as in [[#ex-cournot-water]]. If firm 1 undercuts by $0.01$, it serves the whole demand at $p = 16/3 - 0.01 \approx 5.323$, quantity $\approx 6.677$, margin $\approx 3.323$, profit $\approx 22.19$, almost double. The deviation is highly profitable, which is why the Cournot *price* is not a Bertrand equilibrium. (The quantity $6.677$ is not a Cournot best response to anything here; the point is the discontinuous jump in demand.)
 :::
 :::
 
@@ -270,14 +270,14 @@ For linear Cournot with equal costs, write $p_N - c$ as a function of $N$. How l
 Monopoly mark-up is $(a-c)/2$. Equal-firm HHI $= 10{,}000/N$.
 :::
 ::: solution
-$p_N - c = (a-c)/(N+1)$ and $p^m - c = (a-c)/2$, so we need $1/(N+1) \le (1/10)\cdot(1/2) = 1/20$, hence $N+1 \ge 20$, $N \ge 19$. Equal-firm HHI $= 10{,}000/N = 500$ at $N = 20$. The two numbers are close because $L = \mathrm{HHI}/\lvert\varepsilon\rvert$ and, at the Cournot point, $\lvert\varepsilon\rvert = p/(bQ) = \bigl((a+Nc)/(N+1)\bigr) \big/ \bigl(N(a-c)/(N+1)\bigr) = (a+Nc)/(N(a-c))$, which tends to $c/(a-c)$ only as $N\to\infty$ if $c>0$; near the competitive point the elasticity is large, so a small HHI is needed for a small $L$. The calculation $N \approx 20$ is the linear-demand, equal-cost illustration of [[#prop-limit]], not a policy threshold.
+$p_N - c = (a-c)/(N+1)$ and $p^m - c = (a-c)/2$, so we need $1/(N+1) \le (1/10)\cdot(1/2) = 1/20$, hence $N+1 \ge 20$, $N \ge 19$. Equal-firm HHI $= 10{,}000/N = 500$ at $N = 20$. The two numbers are close because the mark-up relative to monopoly is $2/(N+1)$, roughly $2/N$, which is twice the equal-firm HHI on the 0–1 scale: a relative mark-up of $0.1$ goes with an HHI of about $0.05$, or $500$ on the larger scale. The calculation $N \approx 20$ is the linear-demand, equal-cost illustration of [[#prop-limit]], not a policy threshold.
 :::
 :::
 
 ::: exercise From prices to quantities {level=3}
 A differentiated Bertrand duopoly has $q_i = 24 - 3p_i + p_j$ and $c = 4$. (a) Compute $p^*$ and $q^*$. (b) Invert the demand system to obtain inverse demands $p_i(q_i, q_j)$. (c) Compute the Cournot–Nash equilibrium of the quantity game with those inverse demands and the same $c$. (d) Compare prices. Why is the Cournot price higher?
 ::: hint
-Adding the two demand equations gives $q_1+q_2 = 48 - 2(p_1+p_2)$, and subtracting gives $q_1-q_2 = -4(p_1-p_2) + 2(p_1-p_2)$ wait — subtract carefully: $q_1-q_2 = -3(p_1-p_2) - (p_1-p_2)$ no. $q_1 - q_2 = -3p_1 + p_2 + 3p_2 - p_1 = -4p_1 + 4p_2 = -4(p_1-p_2)$. So $p_1 - p_2 = -(q_1-q_2)/4$. Together with the sum, you can solve for each $p_i$.
+Adding the two demand equations gives $q_1+q_2 = 48 - 2(p_1+p_2)$, and subtracting gives $q_1 - q_2 = (-3p_1 + p_2) - (-3p_2 + p_1) = -4(p_1-p_2)$. So $p_1 - p_2 = -(q_1-q_2)/4$. Together with the sum, you can solve for each $p_i$.
 :::
 ::: solution
 (a) $\alpha=24$, $\beta=3$, $\gamma=1$, $c=4$. $p^* = (24 + 3\cdot 4)/(6-1) = 36/5 = 7.2$. $q^* = 24 - 3\cdot 7.2 + 7.2 = 24 - 14.4 = 9.6$.
@@ -290,6 +290,6 @@ Similarly $p_2 = 12 - \tfrac18 q_1 - \tfrac38 q_2$.
 
 (c) Firm 1 maximises $(12 - \tfrac38 q_1 - \tfrac18 q_2 - 4)q_1 = (8 - \tfrac38 q_1 - \tfrac18 q_2)q_1$. FOC: $8 - \tfrac34 q_1 - \tfrac18 q_2 = 0$, so $6q_1 + q_2 = 64$. By symmetry $q_1=q_2$, hence $7q_1 = 64$, $q_i = 64/7 \approx 9.143$, $Q = 128/7$, $p_i = 12 - (3/8+1/8)(64/7) = 12 - (32/7) = (84-32)/7 = 52/7 \approx 7.429$.
 
-(d) Cournot price $52/7 \approx 7.43$ exceeds Bertrand price $7.2$. Quantity competition is softer here because a quantity increase is a commitment to sell that amount even after seeing that it will depress the price; price competition lets each firm respond to a rival’s cut by cutting too, which makes the contemplated cut less attractive. Strategic substitutes versus strategic complements, in the language of [[#prop-cournot-foc]] and [[#prop-diff-bertrand]], is the same comparison.
+(d) Cournot price $52/7 \approx 7.43$ exceeds Bertrand price $7.2$. Quantity competition is softer because each firm perceives a less elastic demand. When the rival’s *price* is held fixed, a rise of $1$ in $p_1$ loses $3$ units of $q_1$. When the rival’s *quantity* is held fixed, the inverse demand in (b) says that it loses only $8/3$ units, because the rival’s price is taken to rise as well. A steeper perceived demand supports a higher mark-up. Strategic substitutes versus strategic complements, in the language of [[#prop-cournot-foc]] and [[#prop-diff-bertrand]], is the same comparison.
 :::
 :::

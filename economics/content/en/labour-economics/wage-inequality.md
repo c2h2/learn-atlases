@@ -141,7 +141,7 @@ Unions and migration ([[labour-economics/unions-and-migration]]) are two further
 ## Exercises
 
 ::: exercise A supply shift {level=1 check="-0.1"}
-In [[#eq-sbtc]] with $\sigma = 2$, relative skill supply rises by 20 per cent and technology is unchanged. Compute the change in $\ln(w_s/w_u)$. (Enter the change, including the sign, to one decimal if needed: for a 10 per cent fall enter $-0.1$.)
+In [[#eq-sbtc]] with $\sigma = 2$, relative skill supply rises by 20 per cent and technology is unchanged. Compute the change in $\ln(w_s/w_u)$. (Enter the change, including the sign, to one decimal.)
 ::: solution
 $-(1/2)\ln(1.20) \approx -0.5 \times 0.1823 \approx -0.091$, about $-0.1$ to one decimal. A 20 per cent supply rise lowers the log premium by about $0.09$–$0.10$ when $\sigma = 2$.
 :::
@@ -150,7 +150,7 @@ $-(1/2)\ln(1.20) \approx -0.5 \times 0.1823 \approx -0.091$, about $-0.1$ to one
 ::: exercise Offsetting demand {level=1}
 If $\sigma = 2$, how much must $\ln(A_s/A_u)$ rise to offset a 20 per cent rise in $L_s/L_u$?
 ::: solution
-$(\sigma-1)/\sigma = 1/2$. We need $(1/2)\Delta\ln(A_s/A_u) = (1/2)\ln(1.20)$, so $\Delta\ln(A_s/A_u) = \ln(1.20) \approx 0.182$, about an 20 per cent rise in relative skilled efficiency. When $\sigma = 2$ the two elasticities match.
+$(\sigma-1)/\sigma = 1/2$. We need $(1/2)\Delta\ln(A_s/A_u) = (1/2)\ln(1.20)$, so $\Delta\ln(A_s/A_u) = \ln(1.20) \approx 0.182$, a 20 per cent rise in relative skilled efficiency. When $\sigma = 2$ the two elasticities match.
 :::
 :::
 
@@ -195,7 +195,7 @@ A pure market-price SBTC story says that skill is paid the same everywhere and t
 ::: exercise A Goldin–Katz race {level=3}
 Using [[#eq-sbtc]] with $\sigma = 1.4$, relative supply $\ln(L_s/L_u)$ rises by $0.30$ over a decade and the observed skill premium $\ln(w_s/w_u)$ *rises* by $0.10$. Back out the implied change in $\ln(A_s/A_u)$. Interpret the result as a race.
 ::: solution
-$0.10 = \tfrac{0.4}{1.4}\Delta\ln(A_s/A_u) - \tfrac{1}{1.4}\times 0.30$. So $0.10 = 0.286 \Delta\ln(A_s/A_u) - 0.214$. Then $0.314 = 0.286 \Delta\ln(A_s/A_u)$, so $\Delta\ln(A_s/A_u) \approx 1.10$. Relative skilled efficiency must have more than doubled in log points of $1.10$ (about a 200 per cent rise — large, because $\sigma$ is not far from 1 and a decade of supply growth is substantial). Demand outran supply: the Goldin–Katz race, with technology lapping education in this decade.
+$0.10 = \tfrac{0.4}{1.4}\Delta\ln(A_s/A_u) - \tfrac{1}{1.4}\times 0.30$. So $0.10 = 0.286 \Delta\ln(A_s/A_u) - 0.214$. Then $0.314 = 0.286 \Delta\ln(A_s/A_u)$, so $\Delta\ln(A_s/A_u) \approx 1.10$. Relative skilled efficiency must have tripled, since $e^{1.10} \approx 3.0$. The number is large because $\sigma$ is not far from 1, so a given change in efficiency moves the premium only a little. Demand outran supply: the Goldin–Katz race, with technology lapping education in this decade.
 :::
 :::
 

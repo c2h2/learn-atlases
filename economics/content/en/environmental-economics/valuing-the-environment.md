@@ -193,7 +193,7 @@ The $1{,}000$ is a *marginal* WTP at the chosen bundle. A $10$-unit shift is lar
 :::
 
 ::: exercise A VSL from a wage differential {level=3 check="5"}
-A hedonic wage study finds that a $1/100{,}000$ increase in annual occupational fatality risk is associated with a wage premium of $50$ units of money per year. Compute the implied VSL in millions of units. (Enter the VSL in millions, so $5$ million is entered as $5$.)
+A hedonic wage study finds that a $1/100{,}000$ increase in annual occupational fatality risk is associated with a wage premium of $50$ units of money per year. Compute the implied VSL in millions of units. (Enter the VSL in millions, so $12$ million is entered as $12$.)
 ::: solution
 WTP for a $1/100{,}000$ risk reduction is $50$ per year. Scaling by $100{,}000$ gives a VSL of $5{,}000{,}000$, i.e. $5$ million. The calculation assumes a linear WTP-for-risk schedule, no confounding of the wage differential, and that the sample's preferences apply to the policy population.
 :::

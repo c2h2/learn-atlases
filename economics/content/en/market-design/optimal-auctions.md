@@ -132,14 +132,14 @@ With $n = 1$ the optimal mechanism is a posted price. Virtual surplus is $\varph
 ::: example Posted price versus two-bidder auction {#ex-posted}
 A seller with $v_0 = 0$ faces either one or two bidders with independent uniform$[0,1]$ values. Compute maximal expected revenue in each case, and the expected revenue of an efficient (no-reserve) two-bidder auction.
 ::: solution
-One bidder: posted price $1/2$, expected revenue $1/4 = 0.250$. Two bidders, optimal (reserve $1/2$): $5/12 \approx 0.417$. Two bidders, no reserve: $1/3 \approx 0.333$. The second bidder, even without a reserve, is worth more than a reserve without a second bidder ($0.333-0.250 = 0.083$ versus the one-bidder posted-price revenue of $0.250$ compared with giving the object away). Combining both instruments reaches $0.417$.
+One bidder: posted price $1/2$, expected revenue $1/4 = 0.250$. Two bidders, optimal (reserve $1/2$): $5/12 \approx 0.417$. Two bidders, no reserve: $1/3 \approx 0.333$. The second bidder, even without a reserve, is worth more than a reserve without a second bidder: $0.333$ against $0.250$, a difference of $0.083$. (That is the Bulow–Klemperer comparison in its smallest case.) Combining both instruments reaches $0.417$.
 :::
 :::
 
 ::: example Two discrete types {#ex-two-types}
 One bidder. Value is $v_L = 1$ with probability $2/3$ and $v_H = 2$ with probability $1/3$. The seller’s value is $0$. A posted price of $1$ sells always and raises $1$. A posted price of $2$ sells with probability $1/3$ and raises $2/3$. Which is better? Interpret in virtual values. (With one bidder a posted price is optimal among all mechanisms, by the same argument as above, so these two candidates exhaust the interesting options.)
 ::: solution
-Price $1$ raises $1$; price $2$ raises $2/3$. The seller prefers to post $1$ and sell always. Virtual values: the low type has $\varphi_L = v_L - \frac{1-q_L}{q_L}(v_L - 0)$ in the discrete formula, or more carefully, the standard discrete virtual value of the high type is $\varphi_H = v_H - \frac{1-\pi}{\pi}(v_H - v_L)$ where $\pi = 1/3$ is the probability of high, so $\varphi_H = 2 - \frac{2/3}{1/3}(1) = 2 - 2 = 0$, and $\varphi_L = v_L = 1 > 0$. Both virtual values are non-negative, so both types are served and the price is $v_L = 1$. If the high type were rarer, $\varphi_H$ would go negative and the seller would exclude the low type (post $v_H$) in order not to leave a rent to the high type. Here the high type is common enough that exclusion is too costly.
+Price $1$ raises $1$; price $2$ raises $2/3$. The seller prefers to post $1$ and sell always. Virtual values: let $\pi = 1/3$ be the probability of the high type. No type lies above $v_H$, so $\varphi_H = v_H = 2$. Serving the low type leaves the high type a rent of $v_H - v_L$, so $\varphi_L = v_L - \frac{\pi}{1-\pi}(v_H - v_L) = 1 - \tfrac12 = \tfrac12 > 0$. Both virtual values are positive, so both types are served and the price is $v_L = 1$. Check: expected virtual surplus is $\tfrac13\cdot 2 + \tfrac23\cdot\tfrac12 = 1$, the revenue from posting $1$. If the high type were more common ($\pi > 1/2$), $\varphi_L$ would be negative and the seller would exclude the low type (post $v_H$) in order not to leave a rent to the high type. Here the high type is too rare for that to pay.
 :::
 :::
 
@@ -216,7 +216,7 @@ Posted price $1/2$, accepted with probability $1/2$, revenue $\tfrac12 \cdot \tf
 :::
 
 ::: exercise Revenue as a function of the reserve {level=2 check="5/12"}
-Two bidders, uniform$[0, 1]$, second-price with reserve $r = 1/2$. Expected revenue equals $5/12$. Confirm this by enumerating the three regions (both below $1/2$; exactly one above; both above) rather than by integrating virtual surplus. (Enter $5/12$ as a fraction.)
+Two bidders, uniform$[0, 1]$, second-price with reserve $r = 1/2$. Find expected revenue by enumerating the three regions (both below $1/2$; exactly one above; both above) rather than by integrating virtual surplus. (Enter a fraction.)
 ::: hint
 Probability both below $1/2$ is $1/4$, revenue $0$. Probability exactly one above is $1/2$, revenue $1/2$. If both are above $1/2$, values are like two independent uniform$[1/2, 1]$ draws and the seller receives the minimum.
 :::
@@ -259,12 +259,12 @@ With probability $1/4$ the seller keeps an object whose expected value to the hi
 :::
 
 ::: exercise Discrete virtual values and exclusion {level=3}
-One bidder. Value $v_L = 1$ with probability $1-\pi$, $v_H = 3$ with probability $\pi$. Seller’s value $0$. For which $\pi$ is it optimal to post the price $3$ (exclude the low type)? Compute the discrete virtual value of the high type, $\varphi_H = v_H - \frac{1-\pi}{\pi}(v_H-v_L)$, and use the sign of $\varphi_L = v_L$ together with whether serving the low type is worth the rent it gives the high type.
+One bidder. Value $v_L = 1$ with probability $1-\pi$, $v_H = 3$ with probability $\pi$. Seller’s value $0$. For which $\pi$ is it optimal to post the price $3$ (exclude the low type)? Compare the two posted prices, then check that the discrete virtual value of the low type, $\varphi_L = v_L - \frac{\pi}{1-\pi}(v_H-v_L)$, gives the same cutoff, and interpret it as surplus from the low type net of the rent left to the high type.
 ::: hint
 Posting $1$ raises $1$ always. Posting $3$ raises $3\pi$. Compare.
 :::
 ::: solution
-Posted price $1$ yields revenue $1$. Posted price $3$ yields $3\pi$. Exclusion of the low type is better iff $3\pi > 1$, i.e. $\pi > 1/3$. Equivalently: serving the low type yields extra surplus $v_L = 1$ with probability $1-\pi$, but forces a rent $v_H - v_L = 2$ on the high type (who would otherwise pay $3$ and now pays $1$). Net gain from inclusion: $(1-\pi)\cdot 1 - \pi\cdot 2 = 1-3\pi$. Include iff $1-3\pi \ge 0$, iff $\pi \le 1/3$. The cutoff $\pi = 1/3$ is where the high type becomes rare enough that the seller prefers to go after her full surplus and risk no sale. With two types, comparing the two posted prices *is* the optimal-mechanism calculation.
+Posted price $1$ yields revenue $1$. Posted price $3$ yields $3\pi$. Exclusion of the low type is better iff $3\pi > 1$, i.e. $\pi > 1/3$. Equivalently: serving the low type yields extra surplus $v_L = 1$ with probability $1-\pi$, but forces a rent $v_H - v_L = 2$ on the high type (who would otherwise pay $3$ and now pays $1$). Net gain from inclusion: $(1-\pi)\cdot 1 - \pi\cdot 2 = 1-3\pi$. Include iff $1-3\pi \ge 0$, iff $\pi \le 1/3$. Dividing by $1-\pi$ turns this net gain into the virtual value $\varphi_L = 1 - \frac{2\pi}{1-\pi}$, which is non-negative exactly when $\pi \le 1/3$. Above the cutoff $\pi = 1/3$ the high type is common enough that the seller prefers to go after her full surplus and risk no sale. With two types, comparing the two posted prices *is* the optimal-mechanism calculation.
 :::
 :::
 

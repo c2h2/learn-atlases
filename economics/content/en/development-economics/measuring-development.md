@@ -4,7 +4,7 @@ The national-income accounts themselves are developed in [[macroeconomics/nation
 
 ## Income, output and purchasing power
 
-Gross domestic product is the market value of final goods and services produced in a territory in a period. Gross national income is GDP plus net primary income from abroad. For comparing living standards, **GNI per capita** is usually the better income concept, because it tracks the resources residents can command; for comparing productivity on the territory, **GDP per capita** is the better one. In a country with large remittances (the Philippines, Nepal) or a large foreign-owned resource sector (Equatorial Guinea, some Gulf states), the two diverge.
+Gross domestic product is the market value of final goods and services produced in a territory in a period. Gross national income is GDP plus net primary income from abroad. For comparing living standards, **GNI per capita** is usually the better income concept, because it tracks the resources residents can command; for comparing productivity on the territory, **GDP per capita** is the better one. In a country whose residents earn much of their income across the border (Lesotho, with its miners in South Africa) or with a large foreign-owned resource sector (Equatorial Guinea, some Gulf states), the two diverge. Remittances sent home by emigrants are a different item: they are transfers, outside GNI, and enter the wider gross national disposable income.
 
 A more stubborn problem is the *numeraire*. Market exchange rates convert rupees, naira and birr into dollars, but they are set in markets for internationally traded goods, assets and official intervention. Haircuts, housing, street food and primary schooling are produced and consumed locally. In poor countries those non-tradables are cheap in dollars, because wages are low. Using the market exchange rate therefore understates real consumption in poor countries and overstates the income gap.
 
@@ -65,7 +65,7 @@ $$
 \mathrm{HDI} = (0.692 \times 0.478 \times 0.557)^{1/3} \approx 0.569.
 $$
 
-That is in the UNDP's "medium human development" band (0.550–0.699). Raising GNI from 4,000 to 8,000, other things equal, lifts $I_{\text{income}}$ to $\ln 80 / \ln 750 \approx 0.662$ and the HDI to about $0.602$ — a smaller proportional gain than the doubling of income, because of the logarithm.
+That is in the UNDP's "medium human development" band (0.550–0.699). Raising GNI from 4,000 to 8,000, other things equal, lifts $I_{\text{income}}$ to $\ln 80 / \ln 750 \approx 0.662$ and the HDI to about $0.603$ — a smaller proportional gain than the doubling of income, because of the logarithm.
 :::
 :::
 
@@ -114,7 +114,7 @@ The cutoff $k$ is a value judgement. The global MPI uses $k = 1/3$. Raising $k$ 
 ::: example A four-person village {#ex-mpi}
 Four people, three indicators (health, schooling, living standards) with equal weights $1/3$, cutoff $k = 1/3$. Deprivation vectors: $(1,1,0)$, $(1,0,0)$, $(0,0,1)$, $(0,0,0)$. Compute $H$, $A$ and $M_0$.
 ::: solution
-Weighted counts: $c = (2/3,\ 1/3,\ 1/3,\ 0)$. The first three people meet $c_i \ge 1/3$, so $H = 3/4$. Intensity $A = \bigl((2/3)+(1/3)+(1/3)\bigr)/3 = (4/3)/3 = 4/9$. Then $M_0 = (3/4)\times(4/9) = 1/3$, which is also the mean of the *censored* counts $(2/3, 1/3, 1/3, 0)$. Person 4 contributes nothing, even though a union-of-deprivations ("anyone deprived in anything") would have counted three-quarters of the village as poor and ignored intensity.
+Weighted counts: $c = (2/3,\ 1/3,\ 1/3,\ 0)$. The first three people meet $c_i \ge 1/3$, so $H = 3/4$. Intensity $A = \bigl((2/3)+(1/3)+(1/3)\bigr)/3 = (4/3)/3 = 4/9$. Then $M_0 = (3/4)\times(4/9) = 1/3$, which is also the mean of the *censored* counts $(2/3, 1/3, 1/3, 0)$. Person 4 contributes nothing. With $k = 1/3$ the cutoff is the union rule ("anyone deprived in anything"); what $M_0$ adds to the headcount of three-quarters is the intensity, so it would rise if person 2 became deprived in a second indicator, while $H$ would not.
 :::
 :::
 
@@ -143,10 +143,10 @@ Every published development statistic is the end of a long production chain: hou
 
 **PPP revisions.** When the ICP released 2021 PPPs, the World Bank moved the international poverty line from \$2.15 (2017 PPP) to \$3.00 (2021 PPP) and the higher lines from \$3.65 to \$4.20 and from \$6.85 to \$8.30 (June 2025 update). The 2022 global extreme-poverty count under the new line was about 838 million (10.5 percent), against 713 million (9.0 percent) under the old line. Most of the increase is a change of measuring rod, not a sudden impoverishment. The September 2026 PIP vintage put 2024 extreme poverty at 10.1 percent, or 824 million people, with a nowcast of about 811 million for 2026.
 
-::: example GDP, GNI and remittances {#ex-gni-remit}
-In a given year, Country R produces GDP of 80 billion international dollars. Residents receive remittances of 12 billion from workers abroad and pay 2 billion of profits to foreign owners of domestic mines. Population is 20 million. Compute GDP per capita and GNI per capita, and say which is the better living-standard indicator here.
+::: example GDP, GNI and income from abroad {#ex-gni-remit}
+In a given year, Country R produces GDP of 80 billion international dollars. Residents who work across the border earn wages of 12 billion there, and the country pays 2 billion of profits to foreign owners of domestic mines. Population is 20 million. Compute GDP per capita and GNI per capita, and say which is the better living-standard indicator here.
 ::: solution
-Net primary income from abroad is $12 - 2 = 10$ billion, so GNI $= 80 + 10 = 90$ billion. Per capita, GDP is $80/20 = 4{,}000$ international dollars and GNI is $90/20 = 4{,}500$. For living standards, GNI per capita is the better indicator: it counts the remittances residents can spend and nets out the profits that leave the country. GDP per capita remains the right measure of output on the territory — relevant for productivity and for the tax base attached to domestic production.
+Net primary income from abroad is $12 - 2 = 10$ billion, so GNI $= 80 + 10 = 90$ billion. Per capita, GDP is $80/20 = 4{,}000$ international dollars and GNI is $90/20 = 4{,}500$. For living standards, GNI per capita is the better indicator: it counts the foreign wages residents can spend and nets out the profits that leave the country. GDP per capita remains the right measure of output on the territory — relevant for productivity and for the tax base attached to domestic production.
 :::
 :::
 
@@ -218,7 +218,7 @@ $I_{\text{health}} = (65-20)/(85-20) = 45/65 \approx 0.692$.
 :::
 
 ::: exercise GDP versus GNI {level=2 check="4500"}
-A country produces GDP of 40 billion international dollars, receives remittances of 6 billion, and pays 1 billion of profits to foreign owners. Population is 10 million. What is GNI per capita? (Enter international dollars per person.)
+A country produces GDP of 40 billion international dollars, its residents earn 6 billion in wages across the border, and it pays 1 billion of profits to foreign owners. Population is 10 million. What is GNI per capita? (Enter international dollars per person.)
 ::: solution
 Net primary income from abroad is $6-1 = 5$ billion, so GNI $= 45$ billion and GNI per capita is $45/10 = 4{,}500$.
 :::

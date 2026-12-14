@@ -12,7 +12,7 @@ The **financing-gap** tradition, from the Harrod–Domar model through the two-g
 The **aid-effectiveness question** is whether, and under what conditions, ODA raises growth, reduces poverty, or improves non-income outcomes, relative to a well-specified counterfactual, after accounting for who receives aid (endogenous allocation) and for what aid does to domestic politics (incentives, Dutch disease, accountability).
 :::
 
-Two poles structured the 2000s public debate. Jeffrey Sachs (*The End of Poverty*, 2005; the Millennium Villages) argued for a big push: enough aid, well targeted at agriculture, health, education and infrastructure, to lift countries out of a poverty trap. William Easterly (*The White Man's Burden*, 2006) argued that planners lack the knowledge and the incentives, that searchers who are accountable to the poor do better than plans, and that the historical record of aid-to-growth is weak. A middle, associated with the World Bank's *Assessing Aid* (Burnside and Dollar, 2000) and with later critiques, asked whether aid works *in good policy environments*. Roodman, Easterly, Levine and Roodman's replications, and a large subsequent literature, found that the Burnside–Dollar interaction is fragile to specification. There is no robust, uncontested cross-country coefficient that says "one percent of GDP in aid raises growth by $x$ points".
+Two poles structured the 2000s public debate. Jeffrey Sachs (*The End of Poverty*, 2005; the Millennium Villages) argued for a big push: enough aid, well targeted at agriculture, health, education and infrastructure, to lift countries out of a poverty trap. William Easterly (*The White Man's Burden*, 2006) argued that planners lack the knowledge and the incentives, that searchers who are accountable to the poor do better than plans, and that the historical record of aid-to-growth is weak. A middle, associated with the World Bank's *Assessing Aid* (Burnside and Dollar, 2000) and with later critiques, asked whether aid works *in good policy environments*. Easterly, Levine and Roodman's replication, and a large subsequent literature, found that the Burnside–Dollar interaction is fragile to specification. There is no robust, uncontested cross-country coefficient that says "one percent of GDP in aid raises growth by $x$ points".
 
 Micro evidence is sharper because the counterfactual is sharper: deworming, CCTs, bednets, some pedagogies, as in [[development-economics/human-capital]]. The leap from "this project had a treatment effect" to "national ODA raises growth" is the leap the rest of this chapter is about.
 
@@ -167,14 +167,14 @@ Compliers are those who borrow when offered the programme loan and not otherwise
 ::: exercise Why Burnside–Dollar is fragile {level=2}
 Burnside and Dollar (2000) found that aid $\times$ "good policy" predicted growth. State two specification choices that later replications showed the result was sensitive to.
 ::: solution
-The list, in the replications (Easterly, Levine, Roodman; Roodman): the sample of years and countries (whether 1990s observations are in), the definition of the policy index, outliers (a few African observations), and whether aid is lagged or contemporaneous. Fragility means that reasonable, pre-specifiable alternatives move the interaction from significant to not. It does not mean the interaction is false; it means the cross-country design does not pin it down.
+The list, in the replications (Easterly, Levine and Roodman 2004; Roodman 2007): the sample of years and countries (whether 1990s observations are in), the definition of the policy index, outliers (a few African observations), and whether aid is lagged or contemporaneous. Fragility means that reasonable, pre-specifiable alternatives move the interaction from significant to not. It does not mean the interaction is false; it means the cross-country design does not pin it down.
 :::
 :::
 
 ::: exercise A permanent tariff {level=2}
 In [[#ex-infant]], after $Q = 100$, $c = 8$ and $p = 10$. A permanent tariff of 2 is left in place. Who gains, who loses, and why is this not the infant-industry optimum?
 ::: solution
-The firm earns a rent of 2 per unit (domestic price 12, cost 8, or, if the tariff brings domestic price to 12, the usual surplus analysis: producer surplus up, consumer surplus down, deadweight loss). Consumers of the good lose. The infant-industry optimum, in [[#prop-infant]], *withdraws* protection at $Q^\star$. A permanent tariff is ordinary protection, justified, if at all, on other grounds (terms of trade, revenue, politics), not on learning.
+The tariff lifts the domestic price to 12 against a cost of 8, so the firm earns 4 a unit at home, of which 2 is the gift of the tariff (at the world price of 10 it would already earn 2). Consumers lose more than the firm and the treasury gain: the difference is the deadweight loss. The infant-industry optimum, in [[#prop-infant]], *withdraws* protection at $Q^\star$. A permanent tariff is ordinary protection, justified, if at all, on other grounds (terms of trade, revenue, politics), not on learning.
 :::
 :::
 

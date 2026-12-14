@@ -56,7 +56,7 @@ A headline "the social cost of carbon is $190$" is incomplete. Complete reportin
 ::: example Discounting a damage flow {#ex-scc-toy}
 An extra tonne causes a damage flow that starts at $0.02$ units of money per year and grows at $g = 1.5\%$. The discount rate is $r$. The infinite-horizon SCC is $0.02/(r-g)$ if $r > g$. Compute it at $r = 3\%$ and at $r = 5.5\%$. What happens at a Stern-like $r = 1.4\%$?
 ::: solution
-At $3\%$: $0.02/(0.03-0.015) = 1.33$. At $5.5\%$: $0.02/(0.055-0.015) = 0.50$. At $1.4\%$ we have $r < g$ and the infinite integral diverges: a growing damage flow discounted more slowly than it grows has infinite present value. In any finite but long horizon the Stern-like SCC is then very large (at a $200$-year truncation, $0.02 \times (e^{0.002\cdot 200}-1)/0.002 \approx 0.02 \times (e^{0.4}-1)/0.002 \approx 4.9$). The example is a cartoon of why [[environmental-economics/cost-benefit-analysis#prop-ramsey]]'s calibration dominates many IAM headlines. It is not a climate forecast.
+At $3\%$: $0.02/(0.03-0.015) = 1.33$. At $5.5\%$: $0.02/(0.055-0.015) = 0.50$. At $1.4\%$ we have $r < g$ and the infinite integral diverges: a growing damage flow discounted more slowly than it grows has infinite present value. In any finite but long horizon the Stern-like SCC is then very large (at a $200$-year truncation, $0.02 \times (e^{0.001\cdot 200}-1)/0.001 = 0.02 \times (e^{0.2}-1)/0.001 \approx 4.4$). The example is a cartoon of why [[environmental-economics/cost-benefit-analysis#prop-ramsey]]'s calibration dominates many IAM headlines. It is not a climate forecast.
 :::
 :::
 
@@ -114,7 +114,7 @@ A global SCC is not a global tax unless countries cooperate. [[environmental-eco
 ::: example A constant tax versus a budget {#ex-tax-vs-budget}
 A remaining carbon budget is $200$ Gt. Unconstrained emissions would be $40$ Gt a year. A constant carbon tax is expected, in a cartoon MAC, to cut emissions to $25$ Gt a year. In what year is the budget exhausted under the tax, and what quantity instrument would keep the stock inside $200$ Gt for certain if MAC is uncertain?
 ::: solution
-Annual cut under the tax is $15$ Gt versus BAU $40$, so $25$ Gt a year. $200/25 = 8$ years to exhaustion at that rate. If MAC is *flatter* than expected, the same tax cuts less and the budget is breached sooner; if MAC is steeper, the tax over-complies. A cumulative cap of $200$ Gt (or a cap path) hits the budget by construction and lets the *price* vary — Weitzman's quantity instrument when the constraint is a stock. A hybrid (tax plus a quantity backstop) bounds both mistakes. The $25$ Gt is a cartoon, not an IEA scenario.
+Annual cut under the tax is $15$ Gt versus BAU $40$, so $25$ Gt a year. $200/25 = 8$ years to exhaustion at that rate. If MAC is *steeper* than expected, the same tax cuts less and the budget is breached sooner; if MAC is flatter, the tax cuts more than planned. A cumulative cap of $200$ Gt (or a cap path) hits the budget by construction and lets the *price* vary — Weitzman's quantity instrument when the constraint is a stock. A hybrid (tax plus a quantity backstop) bounds both mistakes. The $25$ Gt is a cartoon, not an IEA scenario.
 :::
 :::
 
@@ -165,7 +165,7 @@ $a^* = 16.2/2.9 \approx 5.586$, which rounds to $5.59$.
 :::
 
 ::: exercise A budget split {level=2 check="4/3"}
-In the two-period budget example, what is period-1 abatement $a_1$? (Enter the exact fraction or its decimal $1.333$.)
+In the two-period budget example, what is period-1 abatement $a_1$? (Enter a fraction, or a decimal to three places.)
 ::: solution
 $a_1 = 4/3$.
 :::

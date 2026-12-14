@@ -182,7 +182,7 @@ $1/(1-0.8)=5$.
 :::
 
 ::: exercise Yearly resets {level=1 check="0.59"}
-With $\theta=0.8$, what fraction of prices are reset at least once within four quarters, to two decimals? (Enter e.g. 0.59.)
+With $\theta=0.8$, what fraction of prices are reset at least once within four quarters, to two decimals? (Enter a decimal, not a percentage.)
 ::: solution
 $1-0.8^4 = 1-0.4096=0.5904$, so $0.59$.
 :::
@@ -191,12 +191,12 @@ $1-0.8^4 = 1-0.4096=0.5904$, so $0.59$.
 ::: exercise Neutrality {level=1}
 State the thought experiment in [[#def-neutrality]] and give one historical episode from this chapter that is hard to reconcile with short-run neutrality.
 ::: solution
-Double (or scale) all nominal quantities at once; real quantities should not change if money is neutral. The Volcker disinflation of 1981–82 combined a deliberate monetary tightening with an 16-month NBER recession and unemployment of 10.8 percent. A purely real account must claim that a technology or preference shock happened to coincide with the FOMC's actions; the narrative and VAR evidence cited in the introduction make that coincidence a stretch.
+Double (or scale) all nominal quantities at once; real quantities should not change if money is neutral. The Volcker disinflation of 1981–82 combined a deliberate monetary tightening with a 16-month NBER recession and unemployment of 10.8 percent. A purely real account must claim that a technology or preference shock happened to coincide with the FOMC's actions; the narrative and VAR evidence cited in the introduction make that coincidence a stretch.
 :::
 :::
 
 ::: exercise Menu-cost band {level=2 check="0.02"}
-In the quadratic-loss formula of [[#def-menu]], take $\varepsilon=4$ and $\phi=0.0008$ of revenue. Compute $\bar p=\sqrt{2\phi/\varepsilon}$ to two decimals (as a decimal, not percent). (Enter e.g. 0.02.)
+In the quadratic-loss formula of [[#def-menu]], take $\varepsilon=4$ and $\phi=0.0008$ of revenue. Compute $\bar p=\sqrt{2\phi/\varepsilon}$ to two decimals (as a decimal, not percent).
 ::: solution
 $\sqrt{2\times 0.0008/4}=\sqrt{0.0004}=0.02$. The band is $\pm 2$ percent.
 :::

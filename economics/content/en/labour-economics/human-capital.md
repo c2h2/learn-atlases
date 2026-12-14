@@ -37,7 +37,7 @@ The present value of attending $s$ years and then earning $w(s)$ forever is $-$ 
 ::: example A two-period investment {#ex-npv}
 School costs $C = 4$ in fees and $w_0 = 16$ in forgone earnings. With school, period-2 earnings are $28$; without school they are $16$. The interest rate is $r = 0.08$. Should the person attend? What is $\rho$?
 ::: solution
-$\mathrm{NPV} = -4 - 16 + (28-16)/1.08 = -20 + 12/1.08 \approx -20 + 11.11 = -8.89 < 0$. She should not attend. The internal return solves $20 = 12/(1+\rho)$, so $1+\rho = 0.6$, which is impossible (the extra earnings never recoup the cost even at a zero discount rate in a *single* period-2 year). If instead period 2 stands for a whole working life of extra earnings, say a present-value gain of $40$ rather than $12$, then $\mathrm{NPV} = -20 + 40/1.08 \approx 17 > 0$ and $\rho = 40/20 - 1 = 1$, or $100$ per cent — a badly calibrated illustration, but the right comparison. The empirically relevant $\rho$ is of the order of $0.08$–$0.12$ per *year* of school, which compounds over a working life.
+$\mathrm{NPV} = -4 - 16 + (28-16)/1.08 = -20 + 12/1.08 \approx -20 + 11.11 = -8.89 < 0$. She should not attend. The internal return solves $20 = 12/(1+\rho)$, so $1+\rho = 0.6$ and $\rho = -0.4$: one year of extra earnings does not even return the money spent. The gain from school is normally collected over a whole working life. If period 2 stands for that working life and the extra earnings total $40$ rather than $12$, then $\mathrm{NPV} = -20 + 40/1.08 \approx 17 > 0$ and $\rho = 40/20 - 1 = 1$, a return of $100$ per cent over the whole period, not per year. The empirically relevant $\rho$ is of the order of $0.08$–$0.12$ per *year* of school, which compounds over a working life.
 :::
 :::
 

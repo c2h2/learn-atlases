@@ -80,7 +80,7 @@ Why, then, in-kind programmes? Paternalism (the planner's $W$ puts extra weight 
 ::: example A food stamp that binds {#ex-food-stamp}
 A household has $u=x_1 x_2$, prices $p=(1,1)$ and cash income $m=10$. Compare a cash grant of $16$ with an in-kind grant of $16$ units of good 1 (no resale). The household keeps its original $m=10$ in both cases.
 ::: solution
-Cash: total resources $26$, so $x_1=x_2=13$ and $u=169$. In-kind: $x_1 \ge 16$ and $x_1+x_2=26$, hence the constrained choice is $(16,10)$ with $u=160$. The Marshallian quantity of good 1 is $13<16$, so the constraint binds. The gap $169-160$ is the loss to the recipient of being forced off the unconstrained bundle. An in-kind grant of only $8$ units would not bind, because $13\ge 8$, and would then be equivalent to cash of $8$.
+Cash: total resources $26$, so $x_1=x_2=13$ and $u=169$. In-kind: $x_1 \ge 16$ and $x_1+x_2=26$, hence the constrained choice is $(16,10)$ with $u=160$. The Marshallian quantity of good 1 is $13<16$, so the constraint binds. The gap $169-160$ is the loss to the recipient of being forced off the unconstrained bundle. An in-kind grant of only $8$ units would not bind, because the Marshallian quantity at total resources $18$ is $9\ge 8$, and would then be equivalent to cash of $8$.
 :::
 :::
 
@@ -165,7 +165,7 @@ The incentive effects of $T'(y)-B'(y)$ are quantified as deadweight loss in [[pu
 ## Exercises
 
 ::: exercise Gini of five {level=1 check="0.4"}
-Incomes $1,2,3,4,10$. Compute the Gini using the summation formula. (Enter $G$ as a decimal, e.g. 0.4.)
+Incomes $1,2,3,4,10$. Compute the Gini using the summation formula. (Enter $G$ as a decimal.)
 ::: solution
 $n=5$, $\sum y=20$, $\sum i y_i = 1\cdot1+2\cdot2+3\cdot3+4\cdot4+5\cdot10=1+4+9+16+50=80$. $G=2\cdot 80/(5\cdot 20) - 6/5 = 160/100 - 1.2 = 1.6-1.2=0.4$.
 :::

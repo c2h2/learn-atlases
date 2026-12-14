@@ -113,7 +113,7 @@ A rise in Palmia's foreign *assets* is a capital *outflow* ($FA^{\mathrm{in}} < 
 
 (d) Aid is secondary income: $CA = +2$. The foreign exchange is held as reserves: $OR = +2$. No private financial-account entry.
 
-Totals: $CA = -10 + 8 + 2 = 0$, $FA^{\mathrm{in}} = +10 - 8 = +2$, $OR = +2$. Then $CA + FA^{\mathrm{in}} - OR = 0 + 2 - 2 = 0$, which is [[#eq-bop]] with $KA = EO = 0$. The four transactions wash. If (c) had been paid into a Palmia bank instead, Palmia's liabilities would have risen ($FA^{\mathrm{in}} = +8$) and the identity would have required a further matching outflow elsewhere on the consolidated books — which is why the statement specified a *foreign* bank.
+Totals: $CA = -10 + 8 + 2 = 0$, $FA^{\mathrm{in}} = +10 - 8 = +2$, $OR = +2$. Then $CA + FA^{\mathrm{in}} - OR = 0 + 2 - 2 = 0$, which is [[#eq-bop]] with $KA = EO = 0$. The four transactions wash. If (c) had been paid from a deposit the foreign buyer already held at a *Palmia* bank, Palmia's liabilities to non-residents would have fallen by $8$, and the entry would again have been $FA^{\mathrm{in}} = -8$.
 :::
 :::
 
@@ -269,7 +269,7 @@ Keep Palmia's $S_p = 200$ and $I = 200$, but raise the public deficit $G-T$ from
 :::
 
 ::: exercise Stable-ratio current account {level=2 check="-3.2"}
-A country has $b = B/Y = -0.80$ and output growth $g = 0.04$. Ignoring valuation, enter the current-account ratio $CA/Y$ in *per cent* that stabilises $b$ (so enter $-3.2$ for $-3.2$ per cent).
+A country has $b = B/Y = -0.80$ and output growth $g = 0.04$. Ignoring valuation, enter the current-account ratio $CA/Y$ in *per cent* that stabilises $b$ (so enter $-1.5$ for $-1.5$ per cent).
 ::: solution
 [[#eq-stable-ca]] gives $CA/Y = \frac{0.04}{1.04}\times(-0.80) = -0.032$, which is $-3.2$ per cent of GDP. A more negative ratio would send $b$ down; a less negative ratio would raise $b$ toward zero.
 :::

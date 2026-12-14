@@ -57,7 +57,7 @@ If labour supply is very inelastic (prime-age men, short run), workers bear most
 ::: example Incidence with the linear market {#ex-tax}
 Take the market of [[#ex-linear]] and put a tax of $t = 3$ on firms. Find the wage workers receive, the wage firms pay, and employment.
 ::: solution
-Demand becomes $w + 3 = 20 - L$, or $w = 17 - L$. Set $17 - L = 4 + L/2$: $13 = \tfrac32 L$, $L = 26/3 \approx 8.67$, net wage $w = 4 + 13/3 = 25/3 \approx 8.33$, wage paid $11.33$. Of the $3$ tax, about $1$ comes off the net wage ($9.33$ to $8.33$) and $2$ is paid by firms ($9.33$ to $11.33$). Supply is less elastic than demand at the original equilibrium (slopes $1/2$ versus $1$), so workers bear less than half — wait, the *slope* of inverse supply is $1/2$, which means supply is *more* elastic in quantity-for-wage terms than demand. Yes: $\mathrm{d}L/\mathrm{d}w = 2$ on supply and $1$ on demand, so $\eta_S$ is larger at the same $(w, L)$ than $\lvert\eta_D\rvert$, and firms bear more of the tax, which matches $2$ versus $1$.
+Demand becomes $w + 3 = 20 - L$, or $w = 17 - L$. Set $17 - L = 4 + L/2$: $13 = \tfrac32 L$, $L = 26/3 \approx 8.67$, net wage $w = 4 + 13/3 = 25/3 \approx 8.33$, wage paid $11.33$. Of the $3$ tax, about $1$ comes off the net wage ($9.33$ to $8.33$) and $2$ is paid by firms ($9.33$ to $11.33$). The side that responds less bears more. The quantity response $\lvert\mathrm{d}L/\mathrm{d}w\rvert$ is $2$ on supply (inverse slope $1/2$) and $1$ on demand, so at the same $(w, L)$ supply is more elastic than demand, $\eta_S > \lvert\eta_D\rvert$. Firms therefore bear more of the tax than workers, $2$ against $1$.
 :::
 :::
 

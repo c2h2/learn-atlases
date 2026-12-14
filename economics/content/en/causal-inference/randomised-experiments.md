@@ -133,8 +133,8 @@ The first stage is $0.80 - 0.20 = 0.60$, so the complier share is $0.60$ and $\t
 :::
 :::
 
-::: warning Per-protocol is not a solution
-A **per-protocol** analysis compares people who actually took the treatment with people who did not, ignoring assignment. That comparison reintroduces selection: the always-takers and the never-takers are different people. It throws away the experiment. Analyse ITT; if you want an effect of treatment, use the Wald ratio (or two-stage least squares) and state that it is a LATE for compliers.
+::: warning As-treated and per-protocol are not solutions
+An **as-treated** analysis compares people who actually took the treatment with people who did not, ignoring assignment. A **per-protocol** analysis keeps assignment but drops everyone who did not comply with it. Both reintroduce selection: the always-takers and the never-takers are different people. They throw away the experiment. Analyse ITT; if you want an effect of treatment, use the Wald ratio (or two-stage least squares) and state that it is a LATE for compliers.
 :::
 
 ## Threats that randomisation does not prevent
@@ -152,11 +152,11 @@ Random assignment balances potential outcomes *at assignment*. Several things ca
 ::: quiz
 An experiment assigns job training by lottery. Thirty percent of the lottery winners never attend, and ten percent of the losers find equivalent training elsewhere. The difference in mean earnings by *lottery outcome* is 300. The difference by *actual attendance* is 1,200. Which is the ITT, and which comparison is causally interpreted only under extra assumptions?
 - [ ] 1,200 is the ITT; 300 is biased
-- [x] 300 is the ITT; 1,200 is a selected comparison (per-protocol) unless turned into a Wald LATE
+- [x] 300 is the ITT; 1,200 is a selected comparison (as-treated) unless turned into a Wald LATE
 - [ ] Both are ATEs, because the lottery was randomised
 - [ ] Neither is interpretable, because compliance was imperfect
 ::: solution
-Assignment $Z$ is randomised, so the comparison by lottery outcome is the ITT and is causal for the effect of *winning the lottery*. The comparison by attendance is per-protocol and is generally biased. Dividing $300$ by the first stage $0.30-0.10 = 0.20$ would give a Wald LATE of $1{,}500$ for compliers, which is *not* the $1{,}200$ per-protocol number. Imperfect compliance does not destroy the ITT.
+Assignment $Z$ is randomised, so the comparison by lottery outcome is the ITT and is causal for the effect of *winning the lottery*. The comparison by attendance is as-treated and is generally biased. Attendance is $0.70$ among winners and $0.10$ among losers, so dividing $300$ by the first stage $0.70-0.10 = 0.60$ gives a Wald LATE of $500$ for compliers, well below the as-treated $1{,}200$. Imperfect compliance does not destroy the ITT.
 :::
 :::
 
@@ -257,18 +257,18 @@ $Z_i = 0$ implies $D_i = 0$, so there are no always-takers and no defiers. The t
 :::
 
 ::: exercise Attrition bounds {level=3}
-A binary outcome (employment) is observed for every treated unit, with $\bar Y_1 = 0.60$, but 20 percent of the controls attrit. Among remaining controls, $\bar Y_0 = 0.50$. The treated and control assigned groups were of equal size. Give the worst-case and best-case ITT when missing control outcomes can be $0$ or $1$.
+A binary outcome (employment) is observed for every treated unit, with $\bar Y_1 = 0.60$, but 20 percent of the controls attrit. Among remaining controls, $\bar Y_0 = 0.50$. The treated and control assigned groups were of equal size. Give the lowest and highest possible ITT when missing control outcomes can be $0$ or $1$.
 ::: hint
 Fill in the missing 20 percent of controls with $0$ to maximise the ITT, and with $1$ to minimise it. The observed control mean $0.50$ applies to the 80 percent who remain.
 :::
 ::: solution
-The control mean under worst-case missingness (all missing controls have $Y=0$) is $0.8\times 0.50 + 0.2\times 0 = 0.40$, so the ITT is $0.60-0.40 = 0.20$. Under best-case missingness (all missing controls have $Y=1$) the control mean is $0.8\times 0.50 + 0.2\times 1 = 0.60$, so the ITT is $0.60-0.60 = 0$. The identified set is $[0, 0.20]$. The point estimate that ignores attrition, $0.60-0.50 = 0.10$, sits inside the set; the set is the honest report when one refuses to assume that attrition is independent of $Y$.
+If all missing controls have $Y=0$, the control mean is $0.8\times 0.50 + 0.2\times 0 = 0.40$, so the ITT is $0.60-0.40 = 0.20$, its highest value. If all missing controls have $Y=1$, the control mean is $0.8\times 0.50 + 0.2\times 1 = 0.60$, so the ITT is $0.60-0.60 = 0$, its lowest. The identified set is $[0, 0.20]$. The point estimate that ignores attrition, $0.60-0.50 = 0.10$, sits inside the set; the set is the honest report when one refuses to assume that attrition is independent of $Y$.
 :::
 :::
 
 ::: exercise Clustered power {level=3}
 A school-level experiment has $m = 50$ pupils per school and intra-cluster correlation $\rho = 0.05$. Relative to an individually randomised design, by what factor must the number of *pupils* increase to keep the same power? (The Moulton factor is $1+(m-1)\rho$.)
 ::: solution
-The Moulton factor is $1 + 49\times 0.05 = 3.45$. Variance of the school-mean comparison is $3.45$ times the individually randomised variance for the same number of pupils, so one needs $3.45$ times as many pupils — equivalently, the design is about as precise as an individual RCT with $n/3.45$ observations. With $50$ schools (25 per arm) the effective sample is far closer to $50$ than to $2{,}500$. This is why power calculations for clustered trials are done in numbers of clusters.
+The Moulton factor is $1 + 49\times 0.05 = 3.45$. Variance of the school-mean comparison is $3.45$ times the individually randomised variance for the same number of pupils, so one needs $3.45$ times as many pupils — equivalently, the design is about as precise as an individual RCT with $n/3.45$ observations. With $50$ schools (25 per arm) the $2{,}500$ pupils are worth only about $2{,}500/3.45 \approx 725$ independent ones. This is why power calculations for clustered trials are done in numbers of clusters.
 :::
 :::

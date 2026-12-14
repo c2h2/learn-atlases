@@ -146,7 +146,7 @@ Freely; at a penalty rate; against good collateral. A penalty rate is meant to m
 :::
 
 ::: exercise LCR minimum {level=1 check="1"}
-What is the Basel minimum LCR, as a ratio (enter 1 for 100 per cent)?
+What is the Basel minimum LCR, as a ratio (enter 0.5 for 50 per cent)?
 ::: solution
 1.
 :::
@@ -160,7 +160,7 @@ Because a covered depositor is paid $c_1$ (or par) whether they are first or las
 :::
 
 ::: exercise Toy LCR {level=2 check="1.2"}
-HQLA 180, stress outflows 200, stress inflows 50, inflow cap at 75 per cent of outflows. What is the LCR (enter as a decimal to one place, e.g. 1.2)?
+HQLA 180, stress outflows 200, stress inflows 50, inflow cap at 75 per cent of outflows. What is the LCR (enter as a decimal to one place)?
 ::: solution
 Inflow cap $0.75\times 200=150$; inflows 50 count in full. Net outflows $200-50=150$. LCR $180/150=1.2$.
 :::

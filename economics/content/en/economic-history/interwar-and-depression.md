@@ -136,7 +136,7 @@ About 10 per cent. More precisely $1/1.10 - 1 \approx -9.1$ per cent; the chapte
 :::
 
 ::: exercise Fisher arithmetic {level=1 check="1.25"}
-Prices fall 20 per cent and a mortgage is fixed in money. By what factor does the real debt burden rise? (Enter the factor, for example 1.25.)
+Prices fall 20 per cent and a mortgage is fixed in money. By what factor does the real debt burden rise? (Enter the factor.)
 ::: solution
 $1/0.8 = 1.25$.
 :::

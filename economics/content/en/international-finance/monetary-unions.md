@@ -42,7 +42,7 @@ caption: A toy goods market in region A. A negative demand shock has already shi
 
 The OCA criteria may be *endogenous* to the union. Frankel and Rose (*Economic Journal*, 1998) argued that a common money raises trade, and that more trade raises the correlation of shocks, so a union that fails the criteria *ex ante* may pass them *ex post*. Krugman (1993, in the Commission of the EC's *Adjustment and Growth*) argued the opposite: a common money deepens specialisation, which *lowers* shock correlation. Both channels exist. Euro-area intra-trade is high; specialisation in tradables (German capital goods, Spanish construction before 2008) is also real. The endogeneity argument is not a promise that any union becomes optimal by being created.
 
-A second endogeneity is financial. Innocenzo and others' "endogenous OCA" via financial integration can share risk — or, as 2008–2012 showed, *concentrate* risk when banks hold the sovereign debt of their own state (the **sovereign–bank loop**). Risk sharing through cross-border equity is an OCA plus; risk sharing through debt that runs back to the same sovereign is not.
+A second endogeneity is financial. An "endogenous OCA" that works through financial integration can share risk — or, as 2008–2012 showed, *concentrate* risk when banks hold the sovereign debt of their own state (the **sovereign–bank loop**). Risk sharing through cross-border equity is an OCA plus; risk sharing through debt that runs back to the same sovereign is not.
 
 ## The euro: design
 

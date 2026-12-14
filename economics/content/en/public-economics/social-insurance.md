@@ -24,7 +24,7 @@ If the premium is loaded ($q>p$), cover is partial: $c_n > c_L$. That is Mossin'
 ::: example Logarithmic risk aversion {#ex-log-ins}
 Wealth $w=100$, loss $L=40$ with $p=0.2$, $u=\ln c$. Compute expected utility with no insurance, with fair full cover, and the risk premium of the uninsured lottery.
 ::: solution
-No insurance: $0.8\ln 100 + 0.2\ln 60 \approx 4.5030$. Fair full cover: premium $8$, certain $92$, $\ln 92 \approx 4.5218$. Certainty equivalent of the uninsured lottery: $\mathrm{CE}=\exp(4.5030)\approx 90.29$. Expected wealth is $92$, so the risk premium is $92-90.29\approx 1.71$. Fair insurance captures that $1.71$ of surplus (and the insurer breaks even). A load of, say, $2$ on the premium would wipe out most of the gain: certain wealth $90$, $\ln 90\approx 4.4998$, slightly *below* the uninsured EU — the person would refuse the loaded policy and still value a fair public mandate.
+No insurance: $0.8\ln 100 + 0.2\ln 60 \approx 4.5030$. Fair full cover: premium $8$, certain $92$, $\ln 92 \approx 4.5218$. Certainty equivalent of the uninsured lottery: $\mathrm{CE}=\exp(4.5030)\approx 90.29$. Expected wealth is $92$, so the risk premium is $92-90.29\approx 1.71$. Fair insurance captures that $1.71$ of surplus (and the insurer breaks even). A load of, say, $2$ on the premium would more than wipe out the gain: certain wealth $90$, $\ln 90\approx 4.4998$, slightly *below* the uninsured EU — the person would refuse the loaded policy and still value a fair public mandate.
 :::
 :::
 
@@ -91,11 +91,11 @@ Full insurance, $c_n=c_L$, makes the agent's first-order condition for $e$ colla
 Unemployment insurance (UI) is the leading public application. Chetty (2008, *Journal of Political Economy*) estimates that a 10 per cent rise in US UI benefits raises unemployment durations by about 5.5 per cent, of which a substantial share is a liquidity effect (constrained households searching as if risk-averse and cash-strapped) rather than a substitution (moral-hazard) effect. The distinction matters: a liquidity effect is an argument *for* benefits, because it relaxes a missing-credit-market constraint; a substitution effect is the incentive cost. Katz and Meyer (1990) documented a spike in US job-finding at benefit exhaustion, a substitution-pattern fact. Card, Chetty and Weber (2007, *Quarterly Journal of Economics*) found a much smaller spike in Austria, where severance pay is lump-sum — a reminder that institutional detail changes the elasticity.
 
 ::: example A two-effort UI sketch {#ex-two-effort}
-A worker has $u=\ln c$, $w=10$ per period if employed, $0$ if not. Search effort $e\in\{0,1\}$ costs $0$ or $\psi=0.2$ utils, and finds a job with probability $0.5$ or $0.8$. A benefit $b$ is paid if no job is found, financed by a tax on the employed so the budget balances in expectation for this worker. Compare $b=0$ with $b=4$ for the incentive to set $e=1$, treating the tax as a lump-sum $T$ on the employed state only, with $T$ equal to the expected benefit.
+A worker has $u=\ln c$, $w=10$ per period if employed and home production worth $1$ if not. Search effort $e\in\{0,1\}$ costs $0$ or $\psi=0.2$ utils, and finds a job with probability $0.5$ or $0.8$. A benefit $b$ is paid if no job is found, financed by a tax on the employed so the budget balances in expectation for this worker. Compare $b=0$ with $b=4$ for the incentive to set $e=1$, treating the tax as a lump-sum $T$ on the employed state only, with $T$ equal to the expected benefit.
 ::: solution
-For $b=0$, $T=0$. EU$(e=1)=\ 0.8\ln 10 + 0.2\ln 0^{+}$ is undefined at zero consumption — a reason real systems have a subsistence floor. Replace $\ln$ with $\ln(c+\varepsilon)$ or, more simply, give autarky consumption $1$ from home production. Redo with $c=1$ when unemployed and uninsured.
+For $b=0$, $T=0$: EU$(e=1)=0.8\ln 10 + 0.2\ln 1 - 0.2 \approx 1.642$ and EU$(e=0)=0.5\ln 10 + 0.5\ln 1\approx 1.151$, so the uninsured worker searches. (Home production keeps consumption above zero, where $\ln c$ is undefined; real systems have a subsistence floor.)
 
-Let unemployed consumption be $1+b$ and employed $10-T$. Budget: $T\cdot \Pr(\text{employed})=b\cdot \Pr(\text{unemployed})$. At $e=1$, $0.8 T = 0.2 b$ so $T=b/4$. At $e=0$, $0.5 T=0.5 b$ so $T=b$.
+With a benefit, unemployed consumption is $1+b$ and employed consumption $10-T$. Budget: $T\cdot \Pr(\text{employed})=b\cdot \Pr(\text{unemployed})$. At $e=1$, $0.8 T = 0.2 b$ so $T=b/4$. At $e=0$, $0.5 T=0.5 b$ so $T=b$.
 
 The worker takes $T$ as given (a small person in a large pool) — that is the fiscal externality. Then $e=1$ is chosen if $0.8\ln(10-T)+0.2\ln(1+b)-0.2 \ge 0.5\ln(10-T)+0.5\ln(1+b)$.
 

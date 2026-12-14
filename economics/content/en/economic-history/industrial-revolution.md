@@ -177,7 +177,7 @@ The Industrial Revolution is the first escape from the Malthusian regime of [[ec
 ## Exercises
 
 ::: exercise A leading-sector contribution {level=1 check="0.3"}
-A leading sector has TFP growth of 5 per cent a year and a value-added share of 6 per cent. The rest of the economy has TFP growth of zero. What is aggregate TFP growth, in per cent per year? (Enter the number, for example 0.3 for three-tenths of one per cent.)
+A leading sector has TFP growth of 5 per cent a year and a value-added share of 6 per cent. The rest of the economy has TFP growth of zero. What is aggregate TFP growth, in per cent per year? (Enter the number, for example 1.5 for one and a half per cent.)
 ::: solution
 By [[#prop-slow]], $g_A = 0.06 \times 5 = 0.3$ per cent a year.
 :::

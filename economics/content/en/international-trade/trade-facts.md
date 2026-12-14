@@ -85,7 +85,7 @@ CES demand implies that $j$'s expenditure on $i$'s variety is $T_{ij} = \bigl(p_
 The multilateral-resistance terms are the deep point. Trade between France and Germany depends not only on French and German GDP and the distance from Paris to Berlin, but on how resistant each is to trade with *everyone else*. If the rest of the world becomes cheaper to trade with, Franco-German trade falls even if nothing changes between them — a substitution effect. Anderson and van Wincoop (2003) showed that omitting these terms biases the estimated effect of borders; their famous "border puzzle" calculation, using Canada–US data for 1993, found that national borders reduced trade between US and Canadian provinces far more than distance alone would suggest, but by less than McCallum's (1995) earlier estimate that ignored multilateral resistance.
 
 ::: example A gravity comparison {#ex-gravity-numbers}
-Two importers, $B$ and $C$, have the same GDP. Exporter $A$'s GDP is also given. The distance $D_{AC}$ is four times $D_{AB}$. Using [[#eq-gravity]] with $\alpha = \beta = 1$ and ignoring the residual, compute the ratio $T_{AB}/T_{AC}$ when the distance elasticity is $\theta = 1$ and when it is $\theta = 1.5$. (Enter the ratio for $\theta = 1.5$ in the exercise of the same form below.)
+Two importers, $B$ and $C$, have the same GDP. Exporter $A$'s GDP is also given. The distance $D_{AC}$ is four times $D_{AB}$. Using [[#eq-gravity]] with $\alpha = \beta = 1$ and ignoring the residual, compute the ratio $T_{AB}/T_{AC}$ when the distance elasticity is $\theta = 1$ and when it is $\theta = 1.5$.
 ::: solution
 With equal GDPs of the two importers and a common exporter size,
 

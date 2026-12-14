@@ -128,7 +128,7 @@ After 2008, China's surplus/GDP fell; Germany's stayed high; oil balances follow
 ::: quiz
 A small country with $\beta(1+r^*)=1$ and log utility has a purely temporary rise in $y_1$. What happens to $CA_1$?
 - [ ] It is unchanged, because consumption smoothing is complete
-- [x] It moves toward surplus: most of the extra $y_1$ is saved
+- [x] It moves toward surplus: part of the extra $y_1$ is saved
 - [ ] It moves toward deficit: the country invests the extra
 - [ ] It moves one-for-one with $y_1$ into consumption, so $CA_1$ is unchanged
 ::: solution
@@ -137,7 +137,7 @@ A small country with $\beta(1+r^*)=1$ and log utility has a purely temporary ris
 :::
 
 ::: intuition The current account is a shock absorber
-In a closed economy a temporary harvest must be stored as physical capital or eaten. In an open economy it can be stored as a foreign bond. That is why capital mobility is valuable even when average $CA$ is near zero: it is the *variance* of $CA$, the absorber, that does the work. Feldstein–Horioka, from the previous chapter, says the absorber is used less than a frictionless model predicts. The intertemporal approach is the benchmark against which that puzzle is measured.
+In a closed economy a temporary harvest must be stored as physical capital or eaten. In an open economy it can be stored as a foreign bond. That is why capital mobility is valuable even when average $CA$ is near zero: it is the *variance* of $CA$, the absorber, that does the work. The Feldstein–Horioka finding of [[international-finance/balance-of-payments]] says the absorber is used less than a frictionless model predicts. The intertemporal approach is the benchmark against which that puzzle is measured.
 :::
 
 ## Evidence
@@ -216,7 +216,7 @@ $c_1 \approx 105.24$ and $I=20$ on $y_1=100$ give $CA_1 = 100-105.24-20 = -25.24
 :::
 
 ::: exercise Stabilising trade balance {level=2 check="1.69"}
-Using [[#ex-us-b]], $b=-0.88$, $r^*=0.06$, $g=0.04$. Enter the stabilising trade-balance ratio in *per cent* of GDP, to two decimals (a surplus of $1.69$ per cent is entered as $1.69$).
+Using [[#ex-us-b]], $b=-0.88$, $r^*=0.06$, $g=0.04$. Enter the stabilising trade-balance ratio in *per cent* of GDP, to two decimals (a surplus of $2.5$ per cent is entered as $2.5$).
 ::: solution
 $tb = -\frac{r^*-g}{1+g}b = -\frac{0.02}{1.04}\times(-0.88) = 0.016923$, or $1.69$ per cent of GDP. A net debtor needs a trade surplus to hold $b$ still when $r^*>g$.
 :::

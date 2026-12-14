@@ -54,7 +54,7 @@ A stylised golden-age economy has $g_Y = 5.0$ per cent, $g_K = 5.5$ per cent, $g
 :::
 
 ::: example A four-year Marshall transfer {#ex-marshall}
-A recipient economy has GDP of 100 each year. For four years it receives 2 a year in aid, all invested, on top of its own saving. In a closed Solow arithmetic with $\alpha = 1/3$, a 2 per cent of GDP extra in $K$ raises $Y$ by about $(1/3)\times 2$ per cent if $K/Y$ is near 3 (so 2 of GDP is about 0.7 per cent of $K$). (a) Why is the level effect of the dollars small? (b) Why might the political effect still be large?
+A recipient economy has GDP of 100 each year. For four years it receives 2 a year in aid, all invested, on top of its own saving. In a closed Solow arithmetic with $\alpha = 1/3$, a 2 per cent of GDP extra in $K$ raises $Y$ by about $(1/3)\times 0.7 \approx 0.2$ per cent if $K/Y$ is near 3 (so 2 of GDP is about 0.7 per cent of $K$). (a) Why is the level effect of the dollars small? (b) Why might the political effect still be large?
 ::: solution
 (a) Even if every dollar is invested, four years of 2 per cent of GDP is 8 per cent of a year’s GDP added to $K$. With $K/Y \approx 3$, that is about 2.7 per cent of $K$, and with $\alpha = 1/3$ output rises of the order of 1 per cent — a level blip, not a 4 per cent growth-rate miracle. (b) Because aid was conditional on intra-European trade and on not repeating 1930s autarky, and because it eased a foreign-exchange constraint that could have cut *private* investment by more than 2 per cent of GDP. Eichengreen’s emphasis on the bargain, rather than on the dollars as capital, is this arithmetic plus politics.
 :::

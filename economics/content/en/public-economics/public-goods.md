@@ -93,18 +93,18 @@ Player 1's first-order condition: $x_1 = G$ (because $\mathrm{MRS} = x_1/G = 1$)
 ::: example Only the keenest contribute {#ex-three-player}
 Three people, $u^i = a_i \ln G + x_i$ with $(a_1, a_2, a_3) = (1, 2, 3)$, quasi-linear, $c(G) = G$, and large endowments. Find Nash and Samuelson $G$.
 ::: solution
-Quasi-linearity shuts down income effects. Samuelson: $(1+2+3)/G = 1$, so $G = 6$. Nash: player $i$'s interior condition is $a_i/G = 1$, or $G = a_i$. That cannot hold for all three. The unique Nash has only player 3 contributing, $G = 3$, and players 1 and 2 contributing zero (their MRS at $G = 3$ is $a_i/3 \le 1$). This is the **neutrality** extreme: the person who cares most provides the good; the others free-ride completely. Samuelson wants $G = 6$.
+Quasi-linearity shuts down income effects. Samuelson: $(1+2+3)/G = 1$, so $G = 6$. Nash: player $i$'s interior condition is $a_i/G = 1$, or $G = a_i$. That cannot hold for all three. The unique Nash has only player 3 contributing, $G = 3$, and players 1 and 2 contributing zero (their MRS at $G = 3$ is $a_i/3 \le 1$). This is free riding in its extreme form: the person who cares most provides the good; the others free-ride completely. Samuelson wants $G = 6$.
 :::
 :::
 
 ::: quiz
-In the two-person logarithmic example, a small matching grant: the government adds $0.5$ units of $G$ for every unit a private person contributes, financed by a lump-sum tax of whatever the match costs. At the new Nash, total $G$ (private plus match) will be
+In the two-person logarithmic example, a small matching grant: the government adds $0.5$ units of $G$ for every unit a private person contributes, financed by equal lump-sum taxes that each person takes as given. At the new Nash, total $G$ (private plus match) will be
 - [ ] $10$, the Samuelson level, because the match "crowds in" giving
-- [x] still $20/3$, if incomes are adjusted lump-sum, by the crowding-out (neutrality) property of this model
-- [ ] $20$, because both the match and the original contributions add
+- [x] $60/7 \approx 8.57$: above $20/3$, because the match lowers the private price of $G$, but still below $10$
+- [ ] still $20/3$, because any lump-sum-financed policy is offset one-for-one by private cuts
 - [ ] zero, because people stop giving
 ::: solution
-With Cobb–Douglas (or more generally with identical homothetic preferences and interior contributions), Bergstrom–Blume–Varian neutrality says that a lump-sum-financed public contribution is offset one-for-one by private cuts, and a match-plus-lump-sum can be undone by a change in contributions that restores the original $G$ and the original private consumption. In the logarithmic example the Nash condition remains $x_i = G$ and the resource constraint is unchanged, so $G$ stays $20/3$. Real matching grants can matter when some people are at a corner ($g_i = 0$), when the grant is financed distortively, or when warm-glow (Andreoni 1989) makes $g_i$ itself an argument of utility. The textbook interior model crowds out.
+With the match, one unit given up buys $1.5$ units of $G$, so the private condition becomes $1.5\,\mathrm{MRS} = 1$, or $x_i = 2G/3$. The resource constraint is unchanged: $x_1+x_2+G = 20$ gives $4G/3+G=20$, so $G = 60/7 \approx 8.57$. A match works because it changes the *price* at the margin. A lump-sum-financed contribution by the government itself does not: the Nash condition stays $x_i = G$, private giving falls one-for-one, and $G$ stays $20/3$. That is Bergstrom–Blume–Varian neutrality, and the Neutrality exercise below works it out. Neutrality itself fails when some people are at a corner ($g_i = 0$), when the contribution is financed distortively, or when warm-glow (Andreoni 1989) makes $g_i$ itself an argument of utility.
 :::
 :::
 
@@ -219,9 +219,9 @@ $(2+4)/G = 2$ so $G = 3$. Then $\tau_1 = 2/3$, $\tau_2 = 4/3$, which sum to 2. C
 :::
 
 ::: exercise A discrete public good {level=2}
-A bridge costs 12. Three people value it at 3, 6 and 8 (quasi-linear units). (a) Is it efficient to build? (b) If they contribute voluntarily in a simultaneous Nash game, contributing 0 or the whole 12 being the only options each faces — wait, they may contribute any amount and the bridge is built if $\sum g_i \ge 12$, with contributions refunded if not (a provision-point mechanism with refund). Explain why $(g_1,g_2,g_3)=(0,4,8)$ and $(0,6,6)$ can both be Nash, and why $(3,6,8)$ need not be.
+A bridge costs 12. Three people value it at 3, 6 and 8 (quasi-linear units). (a) Is it efficient to build? (b) They contribute simultaneously and voluntarily. Each may contribute any amount $g_i \ge 0$; the bridge is built if $\sum g_i \ge 12$, and contributions are refunded if not (a provision-point mechanism with refund; any excess over 12 is kept). Explain why $(g_1,g_2,g_3)=(0,4,8)$ and $(0,6,6)$ can both be Nash, and why $(3,6,8)$ is not.
 ::: solution
-(a) $3+6+8=17>12$, so yes: surplus $5$. (b) With refund, contributing is weakly dominated unless the contribution is pivotal. At $(0,4,8)$ the sum is 12; person 2 who cuts $g_2$ unbuilds the bridge and loses $6-4=2$; person 3 who cuts loses $8-8=0$ wait — person 3 is contributing 8, value 8, so is indifferent to a small cut that unbuilds? If they cut, refund restores the contribution but the bridge vanishes, losing net value $8-8=0$, so weakly willing to stay. The exact Nash set of a provision-point mechanism is the set of contribution profiles that sum to cost and give each contributor no more than their value. $(3,6,8)$ sums to 17>12: any player can cut the excess and still have the bridge, so it is not Nash. Multiplicity of Nash (any split of 12 that does not charge anyone more than their value) is the coordination problem on top of free riding.
+(a) $3+6+8=17>12$, so yes: surplus $5$. (b) At $(0,4,8)$ the sum is exactly 12, so every contribution is pivotal. If person 2 cuts $g_2$, the bridge is not built and they lose $6-4=2$. If person 3 cuts, the refund returns the 8 and the bridge worth 8 disappears: the change is $8-8=0$, so person 3 is indifferent and has no profitable deviation. Person 1 already enjoys the bridge for nothing. At $(0,6,6)$ the same check gives losses of $6-6=0$ for person 2 and $8-6=2$ for person 3. In general, every profile that sums to the cost and charges nobody more than their value is a Nash equilibrium in which the bridge is built. $(3,6,8)$ sums to $17>12$: any player can cut their contribution by up to 5 (person 1 by all 3) and still have the bridge, so it is not Nash. Multiplicity of Nash (any split of 12 that does not charge anyone more than their value) is the coordination problem on top of free riding.
 :::
 :::
 
@@ -238,17 +238,17 @@ New private incomes $m_i' = 9$. Let $G = 2 + g_1 + g_2$. Interior Nash: $x_i = G
 ::: exercise Mechanism-design constraint {level=3}
 A planner can ask each of two quasi-linear households to report a valuation $v_i$ for a discrete public good of cost $c$, then build if $v_1+v_2 \ge c$ and charge according to a rule $t_i(v)$. Explain in words why charging each $t_i = c/2$ (equal cost shares) is not incentive-compatible, and what the pivotal (Clarke) tax charges instead. You may take $c=10$, true values $v_1=8$, $v_2=3$.
 ::: solution
-Equal shares: person 2, whose true value is 3, pays 5 if they report truthfully and the good is built ($8+3=11>10$). They prefer to report $v_2'<2$ so that $8+v_2'<10$ and the good is not built: they then pay 0, which is better than paying 5 for a good they value at 3. Truth-telling is not a best response. The Clarke (pivotal) tax charges $i$ the *externality* imposed on the other: if $i$ is pivotal for the decision, $i$ pays the net loss imposed on the rest of the world. Here person 1 is pivotal ($3<10$ without person 1; $11\ge10$ with). Person 1 pays $c-v_2=7$, which is less than $v_1=8$, so 1 still wants the good. Person 2 is not pivotal ($8\ge10$? no, $8<10$, so without 2 the good is not built anyway — wait $8<10$, so *person 1 is not enough*. Person 2: without 2, $v_1=8<10$, not built; with 2, built. So 2 *is* pivotal and pays $c-v_1=2$, which is less than 3. Person 1 is also pivotal and pays $7$. Both tell the truth as a dominant strategy in the Groves class; the budget collects $7+2=9 \neq 10$, illustrating the typical surplus/deficit. (If neither were pivotal the Clarke taxes would be zero and the budget would fail to cover $c$.)
+Equal shares: person 2, whose true value is 3, pays 5 if they report truthfully and the good is built ($8+3=11>10$). They prefer to report $v_2'<2$ so that $8+v_2'<10$ and the good is not built: they then pay 0, which is better than paying 5 for a good they value at 3. Truth-telling is not a best response. The Clarke (pivotal) tax charges $i$ the *externality* imposed on the other: if $i$ is pivotal for the decision, $i$ pays the net loss imposed on the rest of the world. Here both are pivotal. Without person 1 the good is not built ($v_2=3<10$) and with person 1 it is ($11\ge10$), so person 1 pays $c-v_2=7$, which is less than $v_1=8$. Without person 2 the good is not built ($v_1=8<10$) and with person 2 it is, so person 2 pays $c-v_1=2$, which is less than $v_2=3$. Each person's payment does not depend on their own report, so truth-telling is a dominant strategy, as in the whole Groves class. The payments collect $7+2=9<10$, a deficit of $1$: the mechanism does not balance the budget. (If neither were pivotal the Clarke taxes would be zero and the budget would fail to cover $c$.)
 :::
 :::
 
 ::: exercise Congestion as an impure public good {level=3}
-Each of $n=5$ identical users has inverse demand $10-q_i$ for trips, and the time cost *per unit* is $c(Q)=Q/5$ with $Q=\sum q_i$. A user pays $c(Q)$ but ignores the rise in $c$ imposed on others. Find Nash total $Q$, efficient $Q$, and the toll that implements efficiency.
+Each of $n=5$ identical users has inverse demand $10-q_i$ for trips, and the time cost *per unit* is $c(Q)=Q/5$ with $Q=\sum q_i$. A user pays $c(Q)$ but takes $c$ as given, ignoring that an extra trip raises $c$ for every trip on the road. Find Nash total $Q$, efficient $Q$, and the toll that implements efficiency.
 ::: hint
-An extra unit raises $c$ by $1/5$ for each of the other four users, so the external cost is $4/5$.
+Total time cost is $Q\,c(Q)=Q^2/5$. An extra trip raises $c$ by $1/5$ on all $Q$ trips, so the cost that the user ignores is $Q/5$.
 :::
 ::: solution
-Nash: $10-q_i = Q/5$. Symmetric $Q=5q_i$, so $10-Q/5=Q/5$, hence $Q=25$ and $q_i=5$. Efficient: $10-q_i = Q/5 + 4/5$. Symmetric: $10-Q/5 = Q/5 + 4/5$, so $10-4/5=2Q/5$, $Q=23$. A toll of $4/5$ per unit, equal to the external congestion, implements $Q=23$. The road is an impure public good: non-excludable in this model, and partially rival through $c(Q)$.
+Nash: $10-q_i = Q/5$. Symmetric $Q=5q_i$, so $10-Q/5=Q/5$, hence $Q=25$ and $q_i=5$. Efficient: marginal benefit equals the marginal social cost $2Q/5$, the derivative of $Q^2/5$. Symmetric: $10-Q/5 = 2Q/5$, so $Q=50/3\approx 16.7$ and $q_i=10/3$. The toll equals the ignored cost at the efficient quantity, $Q/5 = 10/3$ per trip. Check: a user then faces $c+\text{toll}=10/3+10/3=20/3=10-q_i$. The road is an impure public good: non-excludable without the toll, and partially rival through $c(Q)$.
 :::
 :::
 

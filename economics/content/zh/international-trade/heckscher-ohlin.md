@@ -89,7 +89,7 @@ $$
 ::: example 里昂惕夫数字中的斯托尔珀–萨缪尔森定理 {#ex-ss}
 布的成本是$2w + r = p_C$；粮食的成本是$w + 2r = p_F$。在$(p_C, p_F) = (1, 1)$时求$(w, r)$。然后把$p_C$提高到$1.2$，$p_F$不变。计算新的要素价格以及以每种商品衡量的实际报酬。验证放大效应：劳动的报酬上升超过20%。
 ::: solution
-在价格$(1,1)$下：$2w+r = 1$，$w+2r = 1$。从第一式减去第二式的两倍……更简单的做法：由第二式，$w = 1-2r$；于是$2(1-2r)+r = 1$，即$2-4r+r=1$，$1=3r$，$r=1/3$，$w=1/3$。
+在价格$(1,1)$下：$2w+r = 1$，$w+2r = 1$。由第二式，$w = 1-2r$；于是$2(1-2r)+r = 1$，即$2-4r+r=1$，$1=3r$，$r=1/3$，$w=1/3$。
 
 在$p_C = 1.2$时：$2w+r = 1.2$，$w+2r = 1$。于是$w = 1-2r$，$2-4r+r = 1.2$，因此$2-1.2 = 3r$，$r = 0.8/3 \approx 0.2667$，$w = 1 - 1.6/3 \approx 0.4667$。
 
@@ -157,7 +157,7 @@ Bowen、Leamer和Sveikauskas（1987）在许多国家和要素上检验HOV，发
 :::
 
 ::: history
-**1919年，伊莱·赫克歇尔（Eli Heckscher）**，《对外贸易对收入分配的影响》（“The Effect of Foreign Trade on the Distribution of Income”）。**1933年，伯蒂尔·俄林（Bertil Ohlin）**，《区际贸易与国际贸易》（*Interregional and International Trade*）。**1941年，沃尔夫冈·斯托尔珀（Wolfgang Stolper）和保罗·萨缪尔森（Paul Samuelson）**，实际报酬定理。**1953年，瓦西里·里昂惕夫（Wassily Leontief）**，里昂惕夫之谜。**1955年，T. M. 雷布津斯基（T. M. Rybczynski）**，禀赋–产出定理。**1968年，雅罗斯拉夫·瓦内克（Jaroslav Vanek）**，多要素推广。**1995年，丹尼尔·特雷弗勒（Daniel Trefler）**，缺失的贸易。赫克歇尔和俄林获得了1977年诺贝尔经济学奖（俄林与詹姆斯·米德（James Meade）分享）；萨缪尔森已于1970年获奖，里昂惕夫于1973年获奖。
+**1919年，伊莱·赫克歇尔（Eli Heckscher）**，《对外贸易对收入分配的影响》（“The Effect of Foreign Trade on the Distribution of Income”）。**1933年，伯蒂尔·俄林（Bertil Ohlin）**，《区际贸易与国际贸易》（*Interregional and International Trade*）。**1941年，沃尔夫冈·斯托尔珀（Wolfgang Stolper）和保罗·萨缪尔森（Paul Samuelson）**，实际报酬定理。**1953年，瓦西里·里昂惕夫（Wassily Leontief）**，里昂惕夫之谜。**1955年，T. M. 雷布津斯基（T. M. Rybczynski）**，禀赋–产出定理。**1968年，雅罗斯拉夫·瓦内克（Jaroslav Vanek）**，多要素推广。**1995年，丹尼尔·特雷弗勒（Daniel Trefler）**，缺失的贸易。俄林与詹姆斯·米德（James Meade）分享了1977年诺贝尔经济学奖（赫克歇尔已于1952年去世）；萨缪尔森已于1970年获奖，里昂惕夫于1973年获奖。
 :::
 
 ## 由此通向何处

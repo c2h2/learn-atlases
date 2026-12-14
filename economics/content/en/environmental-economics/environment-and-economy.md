@@ -73,7 +73,7 @@ caption: Quantity of the dirty good is on the horizontal axis, price (marginal v
 :::
 
 ::: example A mill, a river and a tax {#ex-mill}
-Inverse demand for the mill's output is $p = 24 - 2q$. Private marginal cost is $\mathrm{MPC} = 4 + q$ and marginal damage is $\mathrm{MD} = 2q$, with $q$ in thousands of tonnes and prices in units of money per tonne. Find the competitive output and price, the efficient output, the Pigouvian tax that supports it, and the deadweight loss of laissez-faire. (Enter the efficient quantity.)
+Inverse demand for the mill's output is $p = 24 - 2q$. Private marginal cost is $\mathrm{MPC} = 4 + q$ and marginal damage is $\mathrm{MD} = 2q$, with $q$ in thousands of tonnes and prices in units of money per tonne. Find the competitive output and price, the efficient output, the Pigouvian tax that supports it, and the deadweight loss of laissez-faire.
 ::: solution
 Market equilibrium: $24 - 2q = 4 + q$, so $20 = 3q$ and $q^m = 20/3 \approx 6.67$, at price $p^m = 24 - 40/3 = 32/3 \approx 10.67$. Efficiency: $\mathrm{MSC} = 4 + q + 2q = 4 + 3q$, so $24 - 2q = 4 + 3q$ gives $20 = 5q$ and $q^* = 4$. The supporting tax is $t^* = \mathrm{MD}(q^*) = 8$, levied per tonne of output (or of the associated effluent, if effluent is proportional to $q$). At $q^*$ the mill's private cost plus tax is $4 + 4 + 8 = 16$, which equals both $\mathrm{MSB}(4) = 16$ and $\mathrm{MSC}(4) = 16$. Deadweight loss is the triangle of height $\mathrm{MSC}(q^m) - \mathrm{MSB}(q^m) = 24 - 32/3 = 40/3$ and base $20/3 - 4 = 8/3$:
 
@@ -306,7 +306,7 @@ $F_R = (1-\alpha) K^{\alpha} R^{-\alpha}$, so $F_R R = (1-\alpha) K^{\alpha} R^{
 ::: exercise A missing market, formally {level=3}
 There are two consumers with quasi-linear utility $u_i = x_i + v_i(q) - D_i(e)$, $i=1,2$, a numeraire $x_i$, a consumption good $q$ produced at cost $C(q)$, and emissions $e = q$ (no abatement). Consumer 1 buys $q$; both suffer $D_i$. Write the first-order conditions of the competitive equilibrium and of the social planner, and exhibit the Pigouvian tax that aligns them.
 ::: hint
-The planner maximises $v_1(q) + v_2(0) - C(q) - D_1(q) - D_2(q)$ if only consumer 1 values the good; more generally replace $v_2(0)$ by whatever the second consumer's valuation of $q$ is. Here take $v_2$ independent of $q$.
+Only consumer 1 buys the good, so $v_2$ does not depend on $q$ and drops out. The planner maximises $v_1(q) - C(q) - D_1(q) - D_2(q)$.
 :::
 ::: solution
 Competitive buyers set $v_1'(q^m) = p$ and the firm sets $C'(q^m) = p$, so $v_1'(q^m) = C'(q^m)$. Damages do not appear. The planner maximises $v_1(q) - C(q) - D_1(q) - D_2(q)$, hence $v_1'(q^*) = C'(q^*) + D_1'(q^*) + D_2'(q^*)$. A tax $t^* = D_1'(q^*) + D_2'(q^*)$ on the firm's emissions (here on $q$) makes the firm set $C'(q) + t^* = p = v_1'(q)$, which is the planner's condition. Each victim's $D_i'$ must be *added*; charging only one of them would under-correct. This is why a public bad with many victims is not a Coase setting.

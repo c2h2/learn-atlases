@@ -171,7 +171,7 @@ $\tilde y_t=-0.03$, a $3$ percent negative gap. With $i=0$ and no expected infla
 :::
 
 ::: exercise Duration {level=1 check="4"}
-Modified duration is $8$. A yield *rise* of $50$ basis points changes the price by about how many percent, with a minus sign for a fall? (Enter the signed percent change, e.g. -4.)
+Modified duration is $8$. A yield *rise* of $50$ basis points changes the price by about how many percent, with a minus sign for a fall? (Enter the percent change with its sign.)
 ::: solution
 $\Delta P/P \approx -8\times 0.005 = -0.04$, a $4$ percent fall, so $-4$.
 :::

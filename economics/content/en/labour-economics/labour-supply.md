@@ -130,9 +130,9 @@ At any $w < w_R$ the person does not participate; at $w > w_R$ she does, and hou
 ::: example A corner, then participation {#ex-corner}
 Keep $u = c^{0.6}\ell^{0.4}$, $T = 16$, $y = 20$. (a) At $w = 0.5$, does the person work? (b) What is $w_R$? (c) A childcare cost of $F = 12$ is incurred if and only if $h > 0$. What happens to $w_R$?
 ::: solution
-(a) The interior formula gives $h = 9.6 - 0.4\times 20/0.5 = 9.6 - 16 = -6.4 < 0$. The person does not work: $h = 0$, $c = 20$, $\ell = 16$. Utility is $20^{0.6}\,16^{0.4} \approx 18.4$.
+(a) The interior formula gives $h = 9.6 - 0.4\times 20/0.5 = 9.6 - 16 = -6.4 < 0$. The person does not work: $h = 0$, $c = 20$, $\ell = 16$. Utility is $20^{0.6}\,16^{0.4} \approx 18.3$.
 (b) From [[#def-reservation]], $w_R = 0.4\times 20/(0.6\times 16) = 8/9.6 \approx 0.833$. At $w = 0.833$, interior hours are exactly zero, and the person is indifferent between that degenerate interior point and non-participation.
-(c) With the fixed cost, participation requires $u(w h + y - 12, T - h) \ge u(y, T)$. Using the interior formula with effective non-labour income $y - F = 8$, hours are $h = 9.6 - 0.4\times 8/w = 9.6 - 3.2/w$, and this must both be positive and beat non-participation. A direct calculation: at the wage that sets $h = 0$ we would have $w = 3.2/9.6 \approx 0.333$, but that ignores the utility comparison with $(20, 16)$. Because $F$ is paid only when working, $w_R$ rises. Numerically, $w_R$ solves $0.5102\cdot(16w + 8)/w^{0.4} = 20^{0.6}16^{0.4} \approx 18.38$, or $m / w^{0.4} \approx 36.03$. Trying $w = 1.2$ gives $m = 27.2$ and $m/w^{0.4} \approx 25.3$, too low; $w = 2.0$ gives $m = 40$ and $40/2^{0.4} \approx 30.3$; $w = 2.8$ gives $m = 52.8$ and $52.8/2.8^{0.4} \approx 35.0$; $w \approx 3.0$ gives $m = 56$ and $56/3^{0.4} \approx 36.6$. So $w_R$ is a little under $3$, far above $0.833$. Fixed costs of work are a first-order reason that participation elasticities exceed hours elasticities.
+(c) With the fixed cost, participation requires $u(w h + y - 12, T - h) \ge u(y, T)$. Using the interior formula with effective non-labour income $y - F = 8$, hours are $h = 9.6 - 0.4\times 8/w = 9.6 - 3.2/w$, and this must both be positive and beat non-participation. Positive hours need only $w > 3.2/9.6 \approx 0.333$, so the binding condition is the utility comparison with $(20, 16)$. Because $F$ is paid only when working, $w_R$ rises. It solves $0.5102\cdot(16w + 8)/w^{0.4} = 20^{0.6}16^{0.4} \approx 18.29$, or $m / w^{0.4} \approx 35.86$. The left-hand side rises with $w$ in this range: it is $30.3$ at $w = 2$, $35.0$ at $w = 2.8$ and $36.1$ at $w = 3$. The solution is $w_R \approx 2.96$, far above $0.833$, and at that wage the person works $h = 9.6 - 3.2/2.96 \approx 8.5$ hours. Fixed costs of work are a first-order reason that participation elasticities exceed hours elasticities.
 :::
 :::
 
@@ -263,7 +263,7 @@ The first-order condition is $\mathrm{MRS} = v'(\ell)/1 = w$, so $v'(T - h) = w$
 :::
 
 ::: exercise A two-period Frisch response {level=3}
-A person lives two periods with $u = \ln c_t + \psi \ln \ell_t$ each period, $\beta(1+r) = 1$, and no non-labour income. Wages are $w_1$ and $w_2$. Show that $h_1/h_2 = w_1/w_2$ if $\psi$ is such that the interior solution exists, or more generally that relative hours track relative wages. Interpret the Frisch elasticity in this example.
+A person lives two periods with $u = \ln c_t + \psi \ln \ell_t$ each period, $\beta(1+r) = 1$, and no non-labour income. Wages are $w_1$ and $w_2$. Show that at an interior solution $\ell_1/\ell_2 = w_2/w_1$, so that hours are longer in the period with the higher wage. Interpret the Frisch elasticity in this example.
 ::: hint
 The Euler equation equalises $1/c_t$, and the within-period condition is $\psi c_t / \ell_t = w_t$. Combine these with the intertemporal budget.
 :::
@@ -273,7 +273,7 @@ $\beta(1+r) = 1$ and $u_c = 1/c_t$ imply $c_1 = c_2$. The within-period conditio
 :::
 
 ::: exercise Adding-up of elasticities {level=3 check="6.3"}
-Aggregate hours in a population are $H = P \bar h$, where $P$ is the participation rate and $\bar h$ is mean hours among participants. Show that $\mathrm{d}\ln H = \mathrm{d}\ln P + \mathrm{d}\ln \bar h$. A reform raises $P$ from $0.60$ to $0.63$ and raises $\bar h$ from $32$ to $32.4$. Compute the percentage rise in $H$ and the two contributions. (Enter the percentage rise in $H$ to one decimal place, so $6.3$ means $6.3$ per cent.)
+Aggregate hours in a population are $H = P \bar h$, where $P$ is the participation rate and $\bar h$ is mean hours among participants. Show that $\mathrm{d}\ln H = \mathrm{d}\ln P + \mathrm{d}\ln \bar h$. A reform raises $P$ from $0.60$ to $0.63$ and raises $\bar h$ from $32$ to $32.4$. Compute the percentage rise in $H$ and the two contributions. (Enter the percentage rise in $H$ to one decimal place, so $2.5$ means $2.5$ per cent.)
 ::: hint
 Take logs of $H = P \bar h$.
 :::

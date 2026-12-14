@@ -228,7 +228,7 @@ The next chapter puts a cost on changing a nominal price and asks what that does
 ## Exercises
 
 ::: exercise Quarterly discounting {level=1 check="0.99"}
-If the annual real interest rate in steady state is about $4.1$ percent and $\delta$ is not in the Euler equation's net rate, what quarterly $\beta$ satisfies $1/\beta^4-1=0.04102$ to two decimals? (Enter $\beta$, e.g. 0.99.)
+If the annual real interest rate in steady state is about $4.1$ percent and $\delta$ is not in the Euler equation's net rate, what quarterly $\beta$ satisfies $1/\beta^4-1=0.04102$ to two decimals? (Enter $\beta$.)
 ::: solution
 $\beta^4 = 1/1.04102$, so $\beta = (1/1.04102)^{1/4} \approx 0.99$. This is the $\beta$ of [[#ex-ss]].
 :::

@@ -89,7 +89,7 @@ Zero-profit conditions map $(w, r)$ to $(p_C, p_F)$ by a function that is locall
 ::: example Stolper–Samuelson in the Leontief numbers {#ex-ss}
 Cloth costs $2w + r = p_C$; food costs $w + 2r = p_F$. At $(p_C, p_F) = (1, 1)$, find $(w, r)$. Then raise $p_C$ to $1.2$ with $p_F$ fixed. Compute the new factor prices and the real returns in units of each good. Confirm magnification: labour's return rises by more than 20 per cent.
 ::: solution
-At prices $(1,1)$: $2w+r = 1$, $w+2r = 1$. Subtracting twice the second from... easier: from the second, $w = 1-2r$; then $2(1-2r)+r = 1$, so $2-4r+r=1$, $1=3r$, $r=1/3$, $w=1/3$.
+At prices $(1,1)$: $2w+r = 1$, $w+2r = 1$. From the second, $w = 1-2r$; then $2(1-2r)+r = 1$, so $2-4r+r=1$, $1=3r$, $r=1/3$, $w=1/3$.
 
 At $p_C = 1.2$: $2w+r = 1.2$, $w+2r = 1$. Then $w = 1-2r$ and $2-4r+r = 1.2$, so $2-1.2 = 3r$, $r = 0.8/3 \approx 0.2667$, $w = 1 - 1.6/3 \approx 0.4667$.
 
@@ -157,7 +157,7 @@ Factor-price equalisation, when it holds, says that a worker does not have to mo
 :::
 
 ::: history
-**1919, Eli Heckscher**, "The Effect of Foreign Trade on the Distribution of Income". **1933, Bertil Ohlin**, *Interregional and International Trade*. **1941, Wolfgang Stolper and Paul Samuelson**, the real-return theorem. **1953, Wassily Leontief**, the paradox. **1955, T. M. Rybczynski**, the endowment–output theorem. **1968, Jaroslav Vanek**, the many-factor generalisation. **1995, Daniel Trefler**, missing trade. Heckscher and Ohlin received (Ohlin with James Meade) the 1977 Nobel Prize in Economic Sciences; Samuelson had received it in 1970, Leontief in 1973.
+**1919, Eli Heckscher**, "The Effect of Foreign Trade on the Distribution of Income". **1933, Bertil Ohlin**, *Interregional and International Trade*. **1941, Wolfgang Stolper and Paul Samuelson**, the real-return theorem. **1953, Wassily Leontief**, the paradox. **1955, T. M. Rybczynski**, the endowment–output theorem. **1968, Jaroslav Vanek**, the many-factor generalisation. **1995, Daniel Trefler**, missing trade. Ohlin shared the 1977 Nobel Prize in Economic Sciences with James Meade (Heckscher had died in 1952); Samuelson had received it in 1970, Leontief in 1973.
 :::
 
 ## Where this leads

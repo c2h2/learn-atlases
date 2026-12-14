@@ -17,9 +17,9 @@ at a constant real social discount rate $r > -1$. In continuous time with a flow
 The rule is the social analogue of a firm's capital-budgeting criterion. It is first-best only if $r$ is the right social rate, all effects are included and monetised, and there are no binding quantity constraints. Distributional weights can be applied to $(B_t - C_t)$ if a unit of money to the poor is judged to be worth more than a unit to the rich; that is a social-welfare choice, not an efficiency result.
 
 ::: example A flood wall {#ex-flood}
-The wall costs $120$ at $t = 0$ and prevents damages of $10$ at the end of each of $20$ years. At $r = 0.04$, is NPV positive? What is the longest horizon at which a $4\%$ rate would still accept a perpetual $10$-a-year benefit of this cost?
+The wall costs $120$ at $t = 0$ and prevents damages of $10$ at the end of each of $20$ years. At $r = 0.04$, is NPV positive? What is the smallest perpetual annual benefit that would cover the cost at $4\%$? Does the twenty-year wall still pass at $r = 0.055$?
 ::: solution
-The discrete annuity formula gives $\sum_{t=1}^{20} 10/(1.04)^t = 10 \cdot \bigl(1 - 1.04^{-20}\bigr)/0.04 \approx 135.90$. $\mathrm{NPV} \approx 135.90 - 120 = 15.90 > 0$; the wall passes at $4\%$. A perpetual $10$ a year is worth $10/r = 250$ at $4\%$, so the wall would still pass as a perpetuity. The *shortest* perpetuity-equivalent benefit that covers $120$ is $120 \times 0.04 = 4.8$ a year. At a $5.5\%$ rate the twenty-year annuity is $10 \cdot \bigl(1 - 1.055^{-20}\bigr)/0.055 \approx 119.5$, and $\mathrm{NPV}$ is about $-0.5$: the same wall fails. The rate, not the engineering, flipped the sign.
+The discrete annuity formula gives $\sum_{t=1}^{20} 10/(1.04)^t = 10 \cdot \bigl(1 - 1.04^{-20}\bigr)/0.04 \approx 135.90$. $\mathrm{NPV} \approx 135.90 - 120 = 15.90 > 0$; the wall passes at $4\%$. A perpetual $10$ a year is worth $10/r = 250$ at $4\%$, so the wall would still pass as a perpetuity. The *smallest* perpetual benefit that covers $120$ is $120 \times 0.04 = 4.8$ a year. At a $5.5\%$ rate the twenty-year annuity is $10 \cdot \bigl(1 - 1.055^{-20}\bigr)/0.055 \approx 119.5$, and $\mathrm{NPV}$ is about $-0.5$: the same wall fails. The rate, not the engineering, flipped the sign.
 :::
 :::
 
@@ -63,7 +63,7 @@ Three numbers, three arguments.
 ::: example Two Ramsey rates {#ex-ramsey-numbers}
 Compute $r$ under (i) Stern-like parameters $\rho = 0.001$, $\eta = 1$, $g = 0.013$ and (ii) Nordhaus-like parameters $\rho = 0.015$, $\eta = 2$, $g = 0.02$. Then compare the present value of $1$ a year for $100$ years under the two rates, using the continuous formula $(1 - e^{-r T})/r$.
 ::: solution
-Stern-like: $r = 0.001 + 1\cdot 0.013 = 0.014$ ($1.4\%$). Nordhaus-like: $r = 0.015 + 2\cdot 0.02 = 0.055$ ($5.5\%$). The hundred-year annuities are $(1 - e^{-1.4})/0.014 \approx 53.8$ and $(1 - e^{-5.5})/0.055 \approx 18.1$. The same unit of money in the twenty-second century is worth about three times as much at Stern's rate as at Nordhaus's. That, more than any disagreement about climate physics, is why the *Stern Review* found a high present-value benefit of mitigation and why Nordhaus did not.
+Stern-like: $r = 0.001 + 1\cdot 0.013 = 0.014$ ($1.4\%$). Nordhaus-like: $r = 0.015 + 2\cdot 0.02 = 0.055$ ($5.5\%$). The hundred-year annuities are $(1 - e^{-1.4})/0.014 \approx 53.8$ and $(1 - e^{-5.5})/0.055 \approx 18.1$. The same hundred-year stream is worth about three times as much at Stern's rate as at Nordhaus's. That, more than any disagreement about climate physics, is why the *Stern Review* found a high present-value benefit of mitigation and why Nordhaus did not.
 :::
 :::
 

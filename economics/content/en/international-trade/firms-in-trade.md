@@ -48,9 +48,9 @@ Three firms in a Home industry have productivities $\varphi = 1, 2, 4$. Domestic
 ::: solution
 (a) Firm 1 ($\varphi=1 < 1.5$) is inactive; firm 2 produces only for Home; firm 4 produces and exports.
 
-(b) Firm 1 remains inactive. Firm 2 ($\varphi=2$), still above $1.8$ but now above $2.5$, *starts exporting*. Firm 4 continues to export and, by [[#prop-selection]], expands. If a fourth firm had sat at $\varphi=1.6$, it would have exited.
+(b) Firm 1 remains inactive. Firm 2 ($\varphi=2$) is still above $1.8$, so it survives, but it is below $2.5$, so it still does not export; facing tougher competition at home, it *shrinks*. Firm 4 continues to export and, by [[#prop-selection]], expands. A firm at $\varphi=1.6$ would have exited, and a firm at $\varphi=2.8$ would have *started exporting*.
 
-(c) The inactive tail is unchanged in this three-firm example, but the output share of firm 4 rises and firm 2 now also serves the foreign market with a higher $\varphi$ than a domestic-only allocation would have used on the margin; the output-weighted average $\varphi$ rises.
+(c) The same two firms are active as before, but output moves from firm 2 to the more productive firm 4, so the output-weighted average $\varphi$ rises.
 :::
 :::
 
@@ -184,7 +184,7 @@ A, the more productive, is the FDI firm; B exports. A fall in $\tau$ makes expor
 :::
 
 ::: exercise Gross and value added {level=2 check="60"}
-A good with customs value 100 contains 60 of assembling-country value added and 40 of imported parts. What is the domestic value added in the export?
+A good with customs value 100 contains 40 of imported parts; the rest is value added in the assembling country. What is the domestic value added in the export?
 ::: solution
 60.
 :::

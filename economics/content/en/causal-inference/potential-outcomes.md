@@ -393,7 +393,7 @@ $$
 \tau_{\mathrm{ATE}} = \tfrac12 \cdot 0.70 + \tfrac12 \E[Y_i(1) \mid D_i=0] - \tfrac12 \E[Y_i(0) \mid D_i=1] - \tfrac12 \cdot 0.40 = 0.15 + \tfrac12 \bigl(\E[Y_i(1) \mid D_i=0] - \E[Y_i(0) \mid D_i=1]\bigr).
 $$
 
-Each missing conditional expectation lies in $[0,1]$, so their difference lies in $[-1,1]$ and $\tfrac12$ of it lies in $[-0.5, 0.5]$. Therefore $\tau_{\mathrm{ATE}} \in [0.15-0.5,\, 0.15+0.5] = [-0.35,\, 0.65]$. These are Manski (1989) **no-assumption bounds**. They always contain zero here in the sense that the interval is wide; the data alone, without a design, do not sign the ATE. Ignorability would collapse the interval to the naive gap $0.70 - 0.40 = 0.30$.
+Each missing conditional expectation lies in $[0,1]$, so their difference lies in $[-1,1]$ and $\tfrac12$ of it lies in $[-0.5, 0.5]$. Therefore $\tau_{\mathrm{ATE}} \in [0.15-0.5,\, 0.15+0.5] = [-0.35,\, 0.65]$. These are Manski (1989) **no-assumption bounds**. Their width is always $1$, so they always contain zero: the data alone, without a design, do not sign the ATE. Ignorability would collapse the interval to the naive gap $0.70 - 0.40 = 0.30$.
 :::
 :::
 

@@ -161,7 +161,7 @@ Assets become $72$, net worth $72-60=12$. The percentage decline in net worth is
 :::
 
 ::: exercise Spread in IS {level=1 check="-3"}
-With $\sigma=1$, $\E\tilde y=\E\pi=0$, $r^n=0$, $i=0.01$ and $s=0.02$, what is $\tilde y$ in percent? (Enter the signed percent, e.g. -3.)
+With $\sigma=1$, $\E\tilde y=\E\pi=0$, $r^n=0$, $i=0.01$ and $s=0.02$, what is $\tilde y$ in percent? (Enter the percent with its sign.)
 ::: solution
 $\tilde y=-(0.01+0.02)=-0.03$, which is $-3$ percent.
 :::

@@ -144,7 +144,7 @@ The first globalisation is the open-economy counterpart of the great divergence:
 ## Exercises
 
 ::: exercise A gold-point band {level=1 check="0.02"}
-The mint par is 1 and the cost of shipping gold is 0.01 each way. How wide is the full band between the gold points, from the lower to the upper point? (Enter the width, for example 0.02.)
+The mint par is 1 and the cost of shipping gold is 0.01 each way. How wide is the full band between the gold points, from the lower to the upper point? (Enter the width.)
 ::: solution
 The band is $[0.99, 1.01]$, width $0.02$.
 :::

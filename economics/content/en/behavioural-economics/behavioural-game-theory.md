@@ -84,13 +84,13 @@ At $\lambda = 0$ play is uniform; as $\lambda \to \infty$, QRE approaches Nash (
 The logit rule is a stochastic best response: better strategies are played more often, not surely. Because $i$’s mixture is a continuous function of $j$’s mixture, a QRE is a fixed point of a continuous map on a compact convex set, and existence is free from Nash’s usual arguments. Goeree, Holt and Palfrey (2016) is the book-length treatment.
 
 ::: example Matching pennies {#ex-pennies}
-Row wants to match, Column wants to mismatch: $u_R(H,H) = u_R(T,T) = 1$, $u_R(H,T) = u_R(T,H) = -1$, and Column’s payoffs are the negatives. Nash is $1/2$–$1/2$. Let $q$ be Column’s probability of $H$. Row’s expected payoff to $H$ is $2q-1$, to $T$ is $1-2q$. Write Row’s logit probability of $H$ as a function of $q$ and $\lambda$. At a symmetric QRE, $q$ equals that probability. Confirm that $q = 1/2$ is always a QRE. For $\lambda = 2$ and $q = 0.6$, is Row’s logit best response above or below $0.6$?
+Row wants to match, Column wants to mismatch: $u_R(H,H) = u_R(T,T) = 1$, $u_R(H,T) = u_R(T,H) = -1$, and Column’s payoffs are the negatives. Nash is $1/2$–$1/2$. Let $q$ be Column’s probability of $H$. Row’s expected payoff to $H$ is $2q-1$, to $T$ is $1-2q$. Write Row’s logit probability of $H$ as a function of $q$ and $\lambda$. At a QRE each player’s mixture is the logit response to the other’s. Confirm that $q = 1/2$ is always a QRE. For $\lambda = 2$ and $q = 0.6$, is Row’s logit best response above or below $0.6$?
 ::: solution
 Row’s logit probability of $H$ is
 $$
 p(q) = \frac{e^{\lambda(2q-1)}}{e^{\lambda(2q-1)} + e^{\lambda(1-2q)}} = \frac{1}{1 + e^{-2\lambda(2q-1)}} = \frac{1}{1 + e^{-4\lambda(q-1/2)}}.
 $$
-At $q = 1/2$, $p = 1/2$, so the symmetric Nash is always a QRE. At $\lambda = 2$, $q = 0.6$, $p = 1/(1+e^{-4\cdot 2\cdot 0.1}) = 1/(1+e^{-0.8}) \approx 1/(1+0.449) \approx 0.690$. Row’s noisy best response is $0.69 > 0.6$: she overweights $H$ relative to Column’s $0.6$, because $H$ is the better reply to $q > 1/2$. In a *symmetric* matching-pennies QRE that extra weight cannot survive, which is why the equilibrium stays at $1/2$. In an *asymmetric* payoff variant (a “mismatch” bonus), QRE predicts a characteristic displacement *away* from Nash, which is one of the model’s distinctive successes (Goeree, Holt, Palfrey).
+At $q = 1/2$, $p = 1/2$. Column’s logit response to $p = 1/2$ is $1/2$ for the same reason, so the Nash mixture is always a QRE. At $\lambda = 2$, $q = 0.6$, $p = 1/(1+e^{-4\cdot 2\cdot 0.1}) = 1/(1+e^{-0.8}) \approx 1/(1+0.449) \approx 0.690$. Row’s noisy best response is $0.69 > 0.6$: she overweights $H$ relative to Column’s $0.6$, because $H$ is the better reply to $q > 1/2$. That extra weight cannot survive in equilibrium: Column, who wants to mismatch, would answer it by playing $H$ less than half the time. This is why the QRE stays at $1/2$. In an *asymmetric* payoff variant (a “mismatch” bonus), QRE predicts a characteristic displacement *away* from Nash, which is one of the model’s distinctive successes (Goeree, Holt, Palfrey).
 :::
 :::
 
@@ -112,9 +112,9 @@ Erev and Roth (1998) and Camerer and Ho (1999, experience-weighted attraction) f
 A course that stopped at Nash would miss the first three rounds, which are often the rounds that a new market, a new auction or a new matching mechanism actually plays. A course that stopped at level-$k$ would miss the convergence. Behavioural game theory is the pair of statements together.
 
 ::: example The traveller’s dilemma {#ex-traveller}
-Two players name an integer in $\{180, \dots, 300\}$. Both receive the minimum, and the player who named the minimum gets a bonus $R$, the other a penalty $R$. Nash, by iterated dominance, is $180$ for any $R > 0$. Capra, Goeree, Gomez and Holt (1999) found means near $300$ when $R$ was small and means near $180$ when $R$ was large. Which of QRE and a *fixed* level-$k$ mix predicts that comparative static, and why?
+Two players name an integer in $\{180, \dots, 300\}$. Both receive the minimum, and the player who named the minimum gets a bonus $R$, the other a penalty $R$. Nash, by iterated dominance, is $180$ for any $R > 0$. Goeree and Holt (2001) found claims clustered near $300$ when $R = 5$ and near $180$ when $R = 180$. (Capra, Goeree, Gomez and Holt 1999 had found the same pattern on a different range of claims.) Which of QRE and a *fixed* level-$k$ mix predicts that comparative static, and why?
 ::: solution
-A fixed level-$k$ mix, with level-$0$ at $300$ (the salient upper end), produces level-$1$ at $300 - R$ in a simplified best-response, and does move down as $R$ rises, but only one step per level; it does not, by itself, send play from the top of the range to the bottom as $R$ goes from $5$ to $80$. Logit QRE does: $R$ scales the payoff gap between adjacent claims, which is the same as scaling $\lambda$, and a small $R$ is a small $\lambda$ (play near uniform, hence high claims), a large $R$ a large $\lambda$ (play near Nash, hence $180$). The comparative static in $R$ is a QRE signature. Level-$k$ can be made to match it only by letting $k$ or level-$0$ depend on $R$, which is an extra degree of freedom.
+Take a fixed level-$k$ mix with level-$0$ at $300$ (the salient upper end). The best response to $300$ is to undercut by one, which earns $299 + R$, so level-$1$ names $299$, level-$2$ names $298$, and so on, whatever the size of $R > 0$. The model does not respond to $R$ at all, let alone send play from the top of the range to the bottom as $R$ goes from $5$ to $180$. Logit QRE does: $R$ scales the payoff gap between adjacent claims, which is the same as scaling $\lambda$, and a small $R$ is a small $\lambda$ (play near uniform, hence high claims), a large $R$ a large $\lambda$ (play near Nash, hence $180$). The comparative static in $R$ is a QRE signature. Level-$k$ can be made to match it only by letting $k$ or level-$0$ depend on $R$, which is an extra degree of freedom.
 :::
 :::
 
@@ -124,7 +124,7 @@ A selfish level-$1$ player in the ultimatum game, believing the responder is lev
 
 ## Evidence
 
-**Beauty contests.** Nagel (1995), Ho, Camerer and Weigelt (1998), Bosch-Domènech et al. (2002): spikes at $50p$ and $50p^2$, mean around $20$–$40$ depending on $p$ and the pool, almost no Nash in round $1$, movement toward $0$ over repetitions. Grand slam: a one-parameter CH $\tau \approx 1.5$ fits several of these histograms at once, not perfectly.
+**Beauty contests.** Nagel (1995), Ho, Camerer and Weigelt (1998), Bosch-Domènech et al. (2002): spikes at $50p$ and $50p^2$, mean around $20$–$40$ depending on $p$ and the pool, almost no Nash in round $1$, movement toward $0$ over repetitions. Taken together, a one-parameter CH $\tau \approx 1.5$ fits several of these histograms at once, not perfectly.
 
 **Matrix games and information search.** Stahl and Wilson; Costa-Gomes, Crawford and Broseta; Costa-Gomes and Crawford: a mixture of $k = 1, 2, 3$ with look-up patterns that match the information a $k$-type would need. This is the strongest process evidence that $k$ is a depth of reasoning, not just a label on a mixed strategy.
 
@@ -204,7 +204,7 @@ Modify [[#ex-pennies]] so that Row earns $2$ from $(H,H)$, $-1$ from $(H,T)$, $-
 Row’s expected payoff to $H$ is $2q + (-1)(1-q) = 3q-1$; to $T$ is $-q + (1-q) = 1-2q$. Set them equal for Nash. At $\lambda = 0$, QRE is uniform.
 :::
 ::: solution
-Row is indifferent when $3q-1 = 1-2q$, i.e. $5q = 2$, so $q = 2/5$. (Column’s own indifference determines Row’s Nash mixture, which is not asked here.) As $\lambda \to 0$, logit QRE of any $2 \times 2$ game goes to $(1/2, 1/2)$. So $q$ rises from $0.4$ toward $0.5$ as precision falls. Put differently: noise pulls mixtures toward uniform, and $2/5$ is already on the same side of $1/2$ as that limit. (Goeree, Holt and Palfrey’s distinctive comparative static is richer in games where the two players’ payoff asymmetries disagree; the one-parameter pull toward $1/2$ is the part this calculation identifies.)
+Row is indifferent when $3q-1 = 1-2q$, i.e. $5q = 2$, so $q = 2/5$. (Column’s own indifference determines Row’s Nash mixture, which is not asked here.) As $\lambda \to 0$, logit QRE of any $2 \times 2$ game goes to $(1/2, 1/2)$. So $q$ rises from $0.4$ toward $0.5$ as precision falls: noise pulls mixtures toward uniform. It never overshoots. At any finite $\lambda > 0$, $q \ge 1/2$ would make $H$ better for Row and push Column below $1/2$, while $q \le 0.4$ would put Row at or below $1/2$ on $H$ and Column at or above it, so every QRE has $0.4 < q < 0.5$. (Goeree, Holt and Palfrey’s distinctive comparative static is richer in games where the two players’ payoff asymmetries disagree; the one-parameter pull toward $1/2$ is the part this calculation identifies.)
 :::
 :::
 

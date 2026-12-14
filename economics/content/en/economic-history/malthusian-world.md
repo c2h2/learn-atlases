@@ -88,9 +88,9 @@ Log-differentiate [[#eq-Lstar]] at given $\bar w$ and $T$: $\mathrm{d}\ln L^{*} 
 :::
 
 ::: example Maize in a stylised county {#ex-maize}
-An illustrative county has $T = 100$, $\alpha = 1/2$, $A = 4$, $\bar w = 2$, so $L^{*} = 100$ as in [[#ex-plague]]. A new crop raises $A$ to $8$. (a) What is the new steady-state population? (b) Immediately after the crop spreads, before population has moved, what is the real wage? (c) If $n = 0.02(w-2)$, how many years of 2 per cent population growth would close half the gap to the new $L^{*}$, treating $n$ as constant at its initial post-shock value? (This last step is a rough bound, not the exact solution of the differential equation.)
+An illustrative county has $T = 100$, $\alpha = 1/2$, $A = 4$, $\bar w = 2$, so $L^{*} = 100$ as in [[#ex-plague]]. A new crop raises $A$ to $8$. (a) What is the new steady-state population? (b) Immediately after the crop spreads, before population has moved, what is the real wage? (c) If $n = 0.02(w-2)$, how many years of population growth would close half the gap to the new $L^{*}$, treating $n$ as constant at its initial post-shock value? (This last step is a rough bound, not the exact solution of the differential equation.)
 ::: solution
-(a) $L^{*} = 100 \times (8/4)^{1/0.5} = 100 \times 4 = 400$. (b) At $L = 100$, $w = 0.5 \times 8 \times \sqrt{100/100} = 4$. Living standards double on impact. (c) The gap is $300$ people. Half the gap is $150$, so population must reach $250$. From $100$ at a constant 2 per cent a year, $100\, e^{0.02 t} = 250$ gives $t = \ln 2.5 / 0.02 \approx 45.8$ years. In the true model $n$ falls as $w$ falls, so the half-life is longer. A generation or two of high wages after a new crop is exactly what the Malthusian model predicts — and exactly what a casual observer might mistake for the start of modern growth.
+(a) $L^{*} = 100 \times (8/4)^{1/0.5} = 100 \times 4 = 400$. (b) At $L = 100$, $w = 0.5 \times 8 \times \sqrt{100/100} = 4$. Living standards double on impact. (c) The gap is $300$ people. Half the gap is $150$, so population must reach $250$. The initial growth rate is $n = 0.02(4-2) = 0.04$. From $100$ at a constant 4 per cent a year, $100\, e^{0.04 t} = 250$ gives $t = \ln 2.5 / 0.04 \approx 22.9$ years. In the true model $n$ falls as $w$ falls, so closing half the gap takes longer (about 43.5 years if the differential equation is solved exactly). A generation or two of high wages after a new crop is exactly what the Malthusian model predicts — and exactly what a casual observer might mistake for the start of modern growth.
 :::
 :::
 
@@ -143,7 +143,7 @@ Broadberry et al. (2015) find English GDP per capita growth of about 0.20 per ce
 - [x] 350 years
 - [ ] 1,000 years
 ::: solution
-The doubling time is $\ln 2 / 0.002 \approx 347$ years. Modern rich-country growth of 2 per cent a year doubles in about 35 years; a 0.70 per cent “rule of 70” shortcut also gives $70/0.20 = 350$. The pre-industrial English rise is real and it is slow.
+The doubling time is $\ln 2 / 0.002 \approx 347$ years. Modern rich-country growth of 2 per cent a year doubles in about 35 years; the “rule of 70” shortcut gives $70/0.20 = 350$. The pre-industrial English rise is real and it is slow.
 :::
 :::
 

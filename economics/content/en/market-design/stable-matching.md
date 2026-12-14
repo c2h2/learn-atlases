@@ -29,7 +29,7 @@ The matching $\mu$ that pairs $(d_1, h_1)$, $(d_2, h_3)$, $(d_3, h_2)$ — is it
 ::: solution
 Under $\mu$: check pairs. $(d_2, h_1)$: $d_2$ ranks $h_1$ first, above $\mu(d_2) = h_3$; $h_1$ ranks $d_2$ first, above $\mu(h_1) = d_1$. So $(d_2, h_1)$ blocks $\mu$. Unstable.
 
-Under $\nu$: $(d_1, h_2)$, $(d_2, h_1)$, $(d_3, h_3)$. Candidate blocks: $(d_1, h_1)$ — $d_1$ prefers $h_1$ to $h_2$, but $h_1$ is matched to $d_2$ and ranks $d_2$ above $d_1$, so $h_1$ will not block. $(d_1, h_3)$ — $d_1$ prefers $h_3$ to $h_2$? No, $h_2 \succ_{d_1} h_3$. $(d_2, h_3)$ — $d_2$ prefers $h_3$ to $h_1$? No. $(d_3, h_1)$ — $d_3$ prefers $h_1$ to $h_3$, but $h_1$ ranks $d_3$ last, below $d_2$. $(d_3, h_2)$ — $d_3$ prefers $h_2$ to $h_3$, and $h_2$ is matched to $d_1$; $h_2$ ranks $d_1$ first, above $d_3$, so no. $(d_2, h_2)$ — $d_2$ prefers $h_1$ to $h_2$ already has $h_1$, which she prefers. All individually rational. No blocking pair. $\nu$ is stable.
+Under $\nu$: $(d_1, h_2)$, $(d_2, h_1)$, $(d_3, h_3)$. Candidate blocks: $(d_1, h_1)$ — $d_1$ prefers $h_1$ to $h_2$, but $h_1$ is matched to $d_2$ and ranks $d_2$ above $d_1$, so $h_1$ will not block. $(d_1, h_3)$ — $d_1$ prefers $h_3$ to $h_2$? No, $h_2 \succ_{d_1} h_3$. $(d_2, h_3)$ — $d_2$ prefers $h_3$ to $h_1$? No. $(d_3, h_1)$ — $d_3$ prefers $h_1$ to $h_3$, but $h_1$ ranks $d_3$ last, below $d_2$. $(d_3, h_2)$ — $d_3$ prefers $h_2$ to $h_3$, and $h_2$ is matched to $d_1$; $h_2$ ranks $d_1$ first, above $d_3$, so no. $(d_2, h_2)$ — $d_2$ already has $h_1$, which she prefers. All individually rational. No blocking pair. $\nu$ is stable.
 :::
 :::
 
@@ -215,12 +215,12 @@ True-preference DA: $(d_1, h_1)$, $(d_2, h_2)$; $h_1$ gets $d_1$. If $h_1$ lists
 :::
 
 ::: exercise Rural hospitals, one-to-one {level=2}
-Three doctors, two hospitals, all hospitals acceptable to all doctors, both doctors acceptable to both hospitals, and $d_3$ ranked last by both hospitals. Argue from [[#thm-rural]] that $d_3$ is unmatched in every stable matching.
+Three doctors, two hospitals, all hospitals acceptable to all doctors, all doctors acceptable to both hospitals, and $d_3$ ranked last by both hospitals. Argue from [[#thm-rural]] that $d_3$ is unmatched in every stable matching.
 ::: hint
 Exhibit one stable matching in which $d_3$ is unmatched; the theorem does the rest.
 :::
 ::: solution
-Run doctor-proposing DA: $d_1$ and $d_2$ will be held by the two hospitals (whatever the exact rankings, there are only two seats and both hospitals prefer anyone to $d_3$ once the first two are available — more carefully: if some hospital preferred $d_3$ to one of the others we would have a different profile). A sure example: both hospitals rank $d_1 \succ d_2 \succ d_3$, doctors rank arbitrarily. DA matches $d_1$ and $d_2$; $d_3$ is unmatched. That matching is stable ($d_3$ and a hospital: the hospital prefers its current doctor). By [[#thm-rural]], $d_3$ is unmatched in every stable matching. Adding a third hospital would be a different market.
+Run doctor-proposing DA. Suppose some hospital $h$ ended up holding $d_3$. Only one other seat exists, so $d_1$ or $d_2$ would be unmatched, and would therefore have proposed to every hospital, including $h$. But $h$ prefers both of them to $d_3$ and would not have kept $d_3$: a contradiction. So DA leaves $d_3$ unmatched, and the DA matching is stable. By [[#thm-rural]], $d_3$ is unmatched in every stable matching. Adding a third hospital would be a different market.
 :::
 :::
 
@@ -242,7 +242,7 @@ Hospital-proposing: $h$ proposes to $d_1$ and $d_2$; both accept. Matching: $d_1
 :::
 
 ::: exercise Blocking and efficiency {level=3}
-Give a three-by-three preference profile and a matching that is Pareto efficient (no other matching makes everyone at least as well off and someone strictly better off, among doctors *and* hospitals) but unstable. Explain the block.
+For a market with two doctors and two hospitals, give a preference profile and a matching that is Pareto efficient (no other matching makes everyone at least as well off and someone strictly better off, among doctors *and* hospitals) but unstable. Explain the block.
 ::: hint
 A blocking pair improves the pair and typically hurts their previous partners, so the matching the block moves *to* need not Pareto-dominate the matching it moves *from*. An unstable matching can therefore still be Pareto efficient for the grand coalition. Build a two-by-two profile in which the two perfect matchings each make two agents better off and two worse off, and one of them has a blocking pair.
 :::

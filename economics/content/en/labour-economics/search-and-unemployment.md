@@ -41,7 +41,7 @@ $$
 w^* = 5 + \frac{0.5}{0.1}\cdot \tfrac12 (20 - w^*) = 5 + 2.5(20 - w^*).
 $$
 
-So $w^* = 5 + 50 - 2.5 w^*$, or $3.5 w^* = 55$, hence $w^* = 11/0.7 = 110/7 \approx 15.71$. The guess is consistent: $10$ is declined, $20$ is accepted. If $b$ were $0$, the same arithmetic gives $w^* = 50/3.5 \approx 14.29$, still between $10$ and $20$. A more generous benefit lengthens unemployment because the $10$-wage jobs stay rejected.
+So $w^* = 5 + 50 - 2.5 w^*$, or $3.5 w^* = 55$, hence $w^* = 11/0.7 = 110/7 \approx 15.71$. The guess is consistent: $10$ is declined, $20$ is accepted. If $b$ were $0$, the same arithmetic gives $w^* = 50/3.5 \approx 14.29$, still between $10$ and $20$. In both cases the $10$-wage jobs are rejected, so the expected duration is the same; a change in $b$ alters duration only when it moves $w^*$ past an offered wage.
 :::
 :::
 
@@ -78,7 +78,7 @@ Wages in DMP are typically set by Nash bargaining over the surplus of a match. T
 ::: example A numerical Beveridge stock {#ex-beveridge}
 Let $s = 0.02$ per period and $f = 0.48$. Find steady-state unemployment. If a recession halves vacancies and, with $\eta = 0.5$, halves $f$, what is the new $u$?
 ::: solution
-$u = 0.02/(0.02+0.48) = 0.02/0.50 = 0.04$, or $4$ per cent. After the shock, $f = 0.24$ and $u = 0.02/(0.02+0.24) \approx 0.077$, about $7.7$ per cent. A halving of the finding rate does not double unemployment, because the stock has to feed a smaller outflow and a larger pool; the formula is nonlinear. Shimer (2005, *American Economic Review*) showed that, with standard Nash bargaining, DMP has trouble generating *enough* movement in $u$ and $v$ from observed productivity shocks — the **Shimer puzzle** — which has produced a large subsequent literature on wage rigidity in the match.
+$u = 0.02/(0.02+0.48) = 0.02/0.50 = 0.04$, or $4$ per cent. After the shock, $f = 0.24$ and $u = 0.02/(0.02+0.24) \approx 0.077$, about $7.7$ per cent. A halving of the finding rate not quite doubles unemployment: as $u$ rises, fewer people are employed, so the inflow $s(1-u)$ shrinks a little. Shimer (2005, *American Economic Review*) showed that, with standard Nash bargaining, DMP has trouble generating *enough* movement in $u$ and $v$ from observed productivity shocks — the **Shimer puzzle** — which has produced a large subsequent literature on wage rigidity in the match.
 :::
 :::
 
@@ -176,7 +176,7 @@ $110/7 \approx 15.71$, as in the example. Offers of $10$ are declined; offers of
 :::
 
 ::: exercise Steady-state $u$ {level=1 check="0.04"}
-$s = 0.02$ and $f = 0.48$. Compute steady-state unemployment. (Enter $u$ as a decimal, e.g. $0.04$.)
+$s = 0.02$ and $f = 0.48$. Compute steady-state unemployment. (Enter $u$ as a decimal.)
 ::: solution
 $u = 0.02/(0.02+0.48) = 0.04$.
 :::

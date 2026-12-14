@@ -117,7 +117,7 @@ Two bidders. Each draws $X_i$ independently uniform on $[0, 1]$ and observes it.
 ::: solution
 $\E[V \mid X_1 = x] = x + \E[X_2] = x + 1/2$. At $x = 0.40$ the naive estimate is $0.90$. The equilibrium bid is $b(x) = \E[X_1 + X_2 \mid X_1 = x, X_2 = x] = 2x$, so $b(0.40) = 0.80$. The naive bid is *above* the equilibrium bid: the curse correction subtracts $0.10$ at this signal.
 
-If the draws are $0.40$ and $0.70$, bids are $0.80$ and $1.40$. The $0.70$ bidder wins and pays $0.80$. True $V = 1.10$. The winner’s surplus is $1.10 - 0.80 = 0.30 > 0$. Had she bid the naive $0.70 + 0.50 = 1.20$, she would still have won (against $0.80$) and paid $0.80$ in *second-price* — same price, because the price is the rival’s bid. The curse in second-price bites through the *rival’s* naive bid being too high. If *both* were naive, bids would be $0.90$ and $1.20$, the winner would pay $0.90$ for an object worth $1.10$, still a profit in this draw; averaging over draws, naive second-price in the wallet game is actually not catastrophic because the price is the other wallet. First-price is the dangerous format for naive bids: paying $0.90$ for $V$ whose expectation given winning at $x = 0.40$ is $\E[X_1+X_2 \mid X_1=0.40, X_2 < 0.40] = 0.40 + 0.20 = 0.60$, a loss of $0.30$.
+If the draws are $0.40$ and $0.70$, bids are $0.80$ and $1.40$. The $0.70$ bidder wins and pays $0.80$. True $V = 1.10$. The winner’s surplus is $1.10 - 0.80 = 0.30 > 0$. Had she bid the naive $0.70 + 0.50 = 1.20$, she would still have won (against $0.80$) and paid $0.80$ in *second-price* — same price, because the price is the rival’s bid. The curse in second-price bites through the *rival’s* naive bid being too high. If *both* were naive, bids would be $0.90$ and $1.20$, the winner would pay $0.90$ for an object worth $1.10$, still a profit in this draw; on average the naive winner still gains here, because she pays $\min(X_1,X_2)+\tfrac12$ for $X_1+X_2$, a profit of $\max(X_1,X_2)-\tfrac12$ with mean $\tfrac23-\tfrac12=\tfrac16$. That is half of the equilibrium mean $\tfrac13$, and it turns into a loss whenever both signals are below $\tfrac12$. First-price is the dangerous format for naive bids: paying $0.90$ for $V$ whose expectation given winning at $x = 0.40$ is $\E[X_1+X_2 \mid X_1=0.40, X_2 < 0.40] = 0.40 + 0.20 = 0.60$, a loss of $0.30$.
 :::
 :::
 
@@ -292,7 +292,7 @@ Two bidders, $V = X_1 + X_2$, $X_i$ i.i.d. uniform on $[0, 1]$. A bidder with si
 Differentiate $u(z) = z x + z^2/2 - z b(z)$ in $z$.
 :::
 ::: solution
-$u(z) = zx + z^2/2 - z b(z)$. Then $u'(z) = x + z - \bigl(b(z) + z b'(z)\bigr)$. Set $z = x$: $2x = b(x) + x b'(x)$, which is $\frac{\mathrm{d}}{\mathrm{d}x}\bigl(x b(x)\bigr) = 2x$. Integrate: $x b(x) = x^2 + C$. The condition $b(0) = 0$ forces $C = 0$ (more carefully: $b$ bounded near $0$ forces $C = 0$). Thus $b(x) = x$.
+$u(z) = zx + z^2/2 - z b(z)$. Then $u'(z) = x + z - \bigl(b(z) + z b'(z)\bigr)$. Set $z = x$: $2x = b(x) + x b'(x)$, which is $\frac{\mathrm{d}}{\mathrm{d}x}\bigl(x b(x)\bigr) = 2x$. Integrate: $x b(x) = x^2 + C$. At $x = 0$ the left-hand side is $0$, so $C = 0$. Thus $b(x) = x$.
 :::
 :::
 

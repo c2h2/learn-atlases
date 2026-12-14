@@ -50,9 +50,9 @@ From the incidence chapter, $q_0=25/3$, $q_1=22/3$, $\Delta q=1$. Exact: $\tfrac
 :::
 
 ::: example Doubling a small tax {#ex-double}
-In a linear market, a tax of $2$ creates DWL of $1$. Using the small-tax approximation, what DWL does a tax of $6$ on the same curves create? Why is the approximation worse at $6$?
+In some market, a tax of $2$ creates DWL of $1$. Using the small-tax approximation, what DWL does a tax of $6$ on the same curves create? Why is the approximation worse at $6$?
 ::: solution
-DWL $\propto t^2$, and $6=3\times 2$, so the approximation says $9$ times $1$, hence $9$. At large $t$ the curves' slopes may change (or quantity may hit zero), so the local quadratic fitted at $t=0$ over- or under-states the true integral. Compute the true triangle from the actual $\Delta q$ when you have the curves; do not scale a small-tax triangle blindly.
+DWL $\propto t^2$, and $6=3\times 2$, so the approximation says $9$ times $1$, hence $9$. If the curves are linear that is exact until the tax drives quantity to zero. In general the curves' slopes change at large $t$, so the local quadratic fitted at $t=0$ over- or under-states the true integral. Compute the true triangle from the actual $\Delta q$ when you have the curves; do not scale a small-tax triangle blindly.
 :::
 :::
 
@@ -155,7 +155,7 @@ Statutory corporation-tax rates in OECD countries have fallen since the 1980s (O
 - **MCPF estimates.** Dahlby and Ferede and various finance ministries publish MCPF numbers by tax instrument, typically $1.2$–$1.5$ for labour taxes in high-income countries, with a wide range. Treat them as model-dependent.
 
 ::: history
-Jules Dupuit (1844) drew a demand curve and identified the lost surplus of a toll. Harold Hotelling (1938) and, later, Arnold Harberger (1964, "The Measurement of Waste") made the triangle operational. Peter Diamond and James Mirrlees (1971) showed that, under their assumptions, public-sector production should still use undistorted factor prices even when commodity taxes are distorting — a theorem about *how* to spend, not about MCPF being one. Arthur Laffer's 1974 napkin (popularised in the US tax-cut debate) was a picture of $R(t)$; the peak itself is a nineteenth-century idea (Dupuit; also Jules Dupuit and, in public discussion, Andrew Mellon). The modern ETI programme is Feldstein (1995, 1999) and the survey of Saez, Slemrod and Giertz (2012).
+Jules Dupuit (1844) drew a demand curve and identified the lost surplus of a toll. Harold Hotelling (1938) and, later, Arnold Harberger (1964, "The Measurement of Waste") made the triangle operational. Peter Diamond and James Mirrlees (1971) showed that, under their assumptions, public-sector production should still use undistorted factor prices even when commodity taxes are distorting — a theorem about *how* to spend, not about MCPF being one. Arthur Laffer's 1974 napkin (popularised in the US tax-cut debate) was a picture of $R(t)$; the peak itself is an older idea (Dupuit stated it for tolls; in the public debate of the 1920s, Andrew Mellon). The modern ETI programme is Feldstein (1995, 1999) and the survey of Saez, Slemrod and Giertz (2012).
 :::
 
 ## Where this leads
@@ -196,7 +196,7 @@ Quantity cannot change, so DWL $=0$. Sellers bear the tax ([[public-economics/ta
 ::: exercise Linear MCPF {level=2 check="22/19"}
 In [[#ex-mcpf]], confirm that $\mathrm{d}R/\mathrm{d}t=(10-2t)/1.2$ and report $\mathrm{MCPF}$ at $t=1.2$. (Enter the MCPF as a fraction in lowest terms.)
 ::: solution
-At $t=0$, $\mathrm{d}(\mathrm{DWL})/\mathrm{d}t=0$ and $\mathrm{d}R/\mathrm{d}t=q_0>0$, so $\mathrm{MCPF}=1$. At $t=1.2$, as computed in [[#ex-mcpf]], $\mathrm{MCPF}=22/19$.
+With the tax, $12-0.8q=2+0.4q+t$ gives $q=(10-t)/1.2$, so $R=tq=(10t-t^2)/1.2$ and $\mathrm{d}R/\mathrm{d}t=(10-2t)/1.2$. At $t=1.2$ this is $7.6/1.2=19/3$. The deadweight loss is $t^2/2.4$, whose derivative $t/1.2$ equals $1$ at $t=1.2$. Hence $\mathrm{MCPF}=1+1/(19/3)=22/19\approx 1.16$. (At $t=0$ the deadweight-loss derivative is zero while $\mathrm{d}R/\mathrm{d}t=q_0>0$, so $\mathrm{MCPF}$ starts at $1$.)
 :::
 :::
 
