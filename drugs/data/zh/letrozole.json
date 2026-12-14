@@ -49,7 +49,7 @@
  "pk": {
   "half_life": "约2天",
   "bioavailability": "口服约99.9%",
-  "metabolism": "经肝脏CYP3A4和CYP2A6代谢为无活性的甲醇代谢物（carbinol）",
+  "metabolism": "经肝脏CYP3A4和CYP2A6代谢为无活性的醇类代谢物（carbinol）",
   "excretion": "经肾（以葡萄糖醛酸结合物形式）"
  },
  "safety": {
