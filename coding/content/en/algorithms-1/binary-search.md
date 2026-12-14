@@ -181,7 +181,7 @@ Trace binary search for `"mango"` in the alphabetical list `apple, banana, cherr
 | 6 | 10 | 8 | peach | comes after | `high ← 7` |
 | 6 | 7 | 6 | mango | equal | found |
 
-Found at position 6 after 3 comparisons. Running the program of [[#ex-python]] with this list and target, and the same `print` line, gives
+Found at position 6 after 3 comparisons. Running the program of [[#ex-python]] with this list and target, and a `print` line for the same four values, gives
 
 ```text
 0 10 5 lemon

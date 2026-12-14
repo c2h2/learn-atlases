@@ -241,7 +241,7 @@ Now $L$ is used up, and the rest of $R$, which is $[82]$, is copied across with 
 ::: widget sorter
 list: 38; 27; 43; 3; 9; 82; 10; 15
 algorithm: merge
-caption: Merge sort on the same eight numbers, one comparison at a time. Watch the halves being merged from the bottom of the recursion tree upwards: first pairs, then fours, then the whole list. The comparison counter should finish at $17$, as in the program. Press Reverse and run it again: merge sort's count changes much less with the input than insertion sort's does — try both.
+caption: Merge sort on the same eight numbers, one comparison at a time. Watch the halves being merged from the bottom of the recursion tree upwards: first pairs, then fours, then the whole list. The comparison counter should finish at $17$, as in the program. Press Reversed and run it again: merge sort's count changes much less with the input than insertion sort's does — try both.
 :::
 
 ::: theorem Merge sort is correct {#thm-ms-correct}

@@ -188,7 +188,7 @@ Watch bubble sort on bars. Each step says which two items are compared and wheth
 list: 5; 2; 8; 1; 9; 3
 algorithm: bubble
 choose: false
-caption: Bubble sort on the list of [[#ex-bubble-python]]. Step through the first pass and watch 9 carried to the right. After each pass one more bar turns to its final colour at the right-hand end. At the end the counters should say 14 comparisons and 7 swaps. Then press Reverse to get `9 8 5 3 2 1` and sort again: how many comparisons and swaps now?
+caption: Bubble sort on the list of [[#ex-bubble-python]]. Step through the first pass and watch 9 carried to the right. After each pass one more bar turns to its final colour at the right-hand end. At the end the counters should say 14 comparisons and 7 swaps. Then press Reversed to get `9 8 5 3 2 1` and sort again: how many comparisons and swaps now?
 :::
 
 ::: quiz

@@ -489,7 +489,7 @@ print("Lift off!")
 
 1. For which starting values does it stop?
 2. What happens for the others?
-3. Change one character so that it stops for every whole number typed in, and explain why your version always stops.
+3. Change the comparison so that it stops for every whole number typed in, and explain why your version always stops.
 ::: solution
 1. It stops when the start is an **even number that is 0 or more**: for 6 it prints 6, 4, 2 and then `n` is 0.
 2. For an odd start such as 7, `n` goes 7, 5, 3, 1, −1, −3, … and steps over 0, so `n != 0` is always true and the loop never ends. For a negative even start such as −4, `n` goes −4, −6, … away from 0, and again never stops. The instructions fail the *finite* test for these inputs, so as written they are not an algorithm for "count down to 0".

@@ -152,7 +152,7 @@ Now watch it on bars. The figure follows the same splits, merging the left half 
 ::: widget sorter
 list: 5; 2; 8; 1; 9; 3; 7; 4
 algorithm: merge
-caption: Merge sort on the list of [[#ex-by-hand]]. The shaded range is the part being merged; each step compares the two front items and says which one goes next. Check that the comparisons counter ends at 17. Then use the buttons to run bubble sort and insertion sort on the same list and compare their counters. Press Reverse, or Shuffle a few times, and repeat: merge sort's count hardly changes, while the others swing between their best and worst cases.
+caption: Merge sort on the list of [[#ex-by-hand]]. The shaded range is the part being merged; each step compares the two front items and says which one goes next. Check that the comparisons counter ends at 17. Then use the buttons to run bubble sort and insertion sort on the same list and compare their counters. Press Reversed, or Shuffle a few times, and repeat: merge sort's count hardly changes, while the others swing between their best and worst cases.
 :::
 
 ::: quiz
@@ -235,7 +235,7 @@ For 8 items, $k = 3$, and the bound is 24; we needed 17. The number $k$ is the l
 | 1,024 | 523,776 | 10,240 |
 | 1,000,000 | 499,999,500,000 | about 20,000,000 |
 
-For a handful of items the difference is small, and the simple sorts may even win because they have less bookkeeping. For a million items merge sort does about **25,000 times** less work. That is the difference between a program that takes a second and one that takes most of a day.
+For a handful of items the difference is small, and the simple sorts may even win because they have less bookkeeping. For a million items merge sort does about **25,000 times** less work. That is the difference between a program that takes a second and one that takes about seven hours.
 
 The reason is the same halving that made binary search fast. Bubble sort makes about $n$ passes of about $n$ comparisons each. Merge sort makes only about $\log_2 n$ levels — 20 for a million items — of fewer than $n$ comparisons each. Splitting a problem into halves, solving the halves and combining the answers is a strategy called **divide and conquer**, and it is behind many of the fastest algorithms known.
 

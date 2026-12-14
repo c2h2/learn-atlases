@@ -150,7 +150,7 @@ Watch it happen. The figure moves the key left by swapping it with each bigger n
 list: 5; 2; 8; 1; 9; 3
 algorithm: insertion
 choose: false
-caption: Insertion sort on the list of [[#ex-count]]. The highlighted bar is the key; the line marks the end of the sorted part. Notice how quickly 8 and 9 are dealt with (one comparison each) and how far 1 has to travel. At the end the counters should show 10 comparisons and 7 swaps. Press Reverse and sort again: this is the worst case.
+caption: Insertion sort on the list of [[#ex-count]]. The highlighted bar is the key; the line marks the end of the sorted part. Notice how quickly 8 and 9 are dealt with (one comparison each) and how far 1 has to travel. At the end the counters should show 10 comparisons and 7 swaps. Press Reversed and sort again: this is the worst case.
 :::
 
 ::: quiz

@@ -189,7 +189,7 @@ Parts with fewer than two items ($[4]$ at position $2$, $[8]$ at position $5$, a
 ::: widget sorter
 list: 7; 2; 9; 4; 1; 8; 5
 algorithm: quick
-caption: The same list sorted by quicksort with the last item as pivot, exactly as in [[#alg-partition]] and [[#alg-quicksort]]. Step through it: each partition shows the pivot, the boundary between the "smaller" and "not smaller" zones, and every swap, and the counter should reach $12$ comparisons. Then press Reverse or Shuffle and compare the counts — and switch to merge sort or insertion sort on the same list.
+caption: The same list sorted by quicksort with the last item as pivot, exactly as in [[#alg-partition]] and [[#alg-quicksort]]. Step through it: each partition shows the pivot, the boundary between the "smaller" and "not smaller" zones, and every swap, and the counter should reach $12$ comparisons. Then press Reversed or Shuffle and compare the counts — and switch to merge sort or insertion sort on the same list.
 :::
 
 ## The worst case
