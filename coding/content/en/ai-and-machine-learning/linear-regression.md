@@ -244,7 +244,7 @@ step 100: m = 1.4894, c = 0.3573, MSE = 0.0556
 step 200: m = 1.4991, c = 0.3354, MSE = 0.0556
 ```
 
-Step 1 agrees with the hand calculation. The loss falls quickly at first and then very slowly: after $3$ steps the MSE is already $0.0649$, but it takes $200$ steps to get $m$ and $c$ within $0.002$ of the exact values $1.5$ and $0.3333$, where the MSE is $\frac1{18} \approx 0.0556$. Notice that both gradients are computed from the *same* errors before either parameter changes, as the algorithm requires.
+Step 1 agrees with the hand calculation. The loss falls quickly at first and then very slowly: after $3$ steps the MSE is already $0.0649$, but it takes $200$ steps to get $m$ and $c$ within about $0.002$ of the exact values $1.5$ and $0.3333$, where the MSE is $\frac1{18} \approx 0.0556$. Notice that both gradients are computed from the *same* errors before either parameter changes, as the algorithm requires.
 :::
 :::
 

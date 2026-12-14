@@ -399,7 +399,7 @@ The function returns the raw **counts** instead of dividing by the total: it sho
 :::
 
 ::: exercise {level=3 check="3.892"}
-The **cross-entropy** of a model on a piece of text is the sum of $-\ln p$ over its predictions. Using the bigram model of [[#ex-bigram]], compute the cross-entropy of the four-word text "the dog saw the cat" — that is, of the predictions $P(\text{dog} \mid \text{the})$, $P(\text{saw} \mid \text{dog})$, $P(\text{the} \mid \text{saw})$ and $P(\text{cat} \mid \text{the})$ — and explain what happens for "the bird saw the cat". (Enter the total to three decimal places.)
+The **cross-entropy** of a model on a piece of text is the sum of $-\ln p$ over its predictions. Using the bigram model of [[#ex-bigram]], compute the cross-entropy of the text "the dog saw the cat" (five words, so four predictions) — that is, of the predictions $P(\text{dog} \mid \text{the})$, $P(\text{saw} \mid \text{dog})$, $P(\text{the} \mid \text{saw})$ and $P(\text{cat} \mid \text{the})$ — and explain what happens for "the bird saw the cat". (Enter the total to three decimal places.)
 ::: solution
 The probabilities are $\tfrac37$, $\tfrac13$, $\tfrac12$ and $\tfrac27$. The total is
 

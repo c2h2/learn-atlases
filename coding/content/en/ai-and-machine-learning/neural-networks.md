@@ -308,7 +308,7 @@ In [[#alg-backprop]], a hidden neuron's output is $h_j = 0.999$. What can you sa
 - [ ] They do not change at all
 - [ ] It depends only on the learning rate
 ::: solution
-$h_j(1 - h_j) = 0.999 \times 0.001 \approx 0.001$, so $d_j$, and with it the change in the neuron's incoming weights, is about a thousand times smaller than for a neuron with $h_j = 0.5$ (where $h_j(1-h_j) = 0.25$). A saturated sigmoid neuron learns very slowly. This "vanishing gradient", repeated through many layers, made deep sigmoid networks hard to train, and it is one reason ReLU, whose slope is $1$ for positive inputs, replaced the sigmoid in hidden layers.
+$h_j(1 - h_j) = 0.999 \times 0.001 \approx 0.001$, so $d_j$, and with it the change in the neuron's incoming weights, is about 250 times smaller than for a neuron with $h_j = 0.5$ (where $h_j(1-h_j) = 0.25$). A saturated sigmoid neuron learns very slowly. This "vanishing gradient", repeated through many layers, made deep sigmoid networks hard to train, and it is one reason ReLU, whose slope is $1$ for positive inputs, replaced the sigmoid in hidden layers.
 :::
 :::
 
