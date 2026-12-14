@@ -117,7 +117,7 @@ T_slant = 0.90² = **0.81** — Beer's law is exponential in path, so transmitta
 ::: exercise {level=3 check="64"}
 A mixed pixel's red-band reflectance is 0.14. Endmembers: bare soil 0.30, dense vegetation 0.05. Using the linear mixture ρ_pixel = f·ρ_veg + (1−f)·ρ_soil, what is the vegetation fraction f in per cent?
 ::: solution :::
-0.14 = 0.05f + 0.30(1−f) → 0.14 = 0.30 − 0.25f → f = 0.16/0.25 = 0.64, i.e. **64 per cent** vegetation — the spectral-mixture arithmetic of the urban-mixture example, and the reason one band suffices only for two known endmembers: real pixels need as many bands as endmembers plus one, non-negativity and sum-to-one constraints, and error bars dominated by endmember variability, not by this solvable algebra.
+0.14 = 0.05f + 0.30(1−f) → 0.14 = 0.30 − 0.25f → f = 0.16/0.25 = 0.64, i.e. **64 per cent** vegetation — the spectral-mixture arithmetic of the urban-mixture example, and the reason one band suffices only for two known endmembers: with fractions that sum to one, $n$ endmembers need at least $n-1$ independent bands, and real pixels need more than that, with non-negativity constraints and error bars dominated by endmember variability, not by this solvable algebra.
 :::
 :::
 
