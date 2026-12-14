@@ -1,0 +1,76 @@
+{
+ "route_note": "每周或每2周静脉输注一次",
+ "tagline": "阻断EGFR的嵌合抗体，用于RAS野生型结直肠癌和头颈部癌",
+ "summary": "西妥昔单抗是一种阻断表皮生长因子受体（EGFR）的嵌合IgG1单克隆抗体。它用于RAS野生型转移性结直肠癌和头颈部鳞状细胞癌，包括与放疗合用。",
+ "mechanism": [
+  "西妥昔单抗与EGFR胞外结构域III结合，亲和力高于其天然配体EGF和TGF-α，阻断配体诱导的受体激活，并促进受体内化和降解。",
+  "这抑制下游RAS–RAF–MAPK和PI3K–AKT信号传导，减少增殖，增加对放疗和化疗的敏感性；其IgG1 Fc还介导ADCC。携带RAS激活突变的肿瘤在EGFR下游传导信号，因而无应答。"
+ ],
+ "uses": [
+  "RAS野生型、表达EGFR的转移性结直肠癌",
+  "BRAF V600E突变的转移性结直肠癌（与encorafenib合用）",
+  "局部晚期头颈部鳞状细胞癌（与放疗合用）",
+  "复发或转移性头颈部鳞状细胞癌"
+ ],
+ "history": [
+  {
+   "title": "抗体225",
+   "detail": "Mendelsohn和Sato描述可抑制肿瘤生长的抗EGFR抗体。"
+  },
+  {
+   "title": "ImClone风波",
+   "detail": "2001年末FDA拒绝受理申请的信函及相关内幕交易，导致ImClone首席执行官Samuel Waksal于2002年被定罪。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "以商品名Erbitux获批，用于表达EGFR的转移性结直肠癌。"
+  },
+  {
+   "title": "头颈部癌",
+   "detail": "获批与放疗合用治疗局部晚期头颈部癌（Bonner试验）。"
+  },
+  {
+   "title": "礼来收购ImClone",
+   "detail": "礼来收购ImClone Systems。"
+  },
+  {
+   "title": "KRAS筛选",
+   "detail": "说明书将使用限于KRAS野生型结直肠肿瘤，后扩展至所有RAS突变。"
+  },
+  {
+   "title": "BRAF突变结直肠癌",
+   "detail": "获批与encorafenib合用治疗BRAF V600E突变的mCRC（BEACON CRC）。"
+  }
+ ],
+ "discovery": {
+  "by": "John Mendelsohn和Gordon Sato（加州大学圣迭戈分校）",
+  "note": "抗EGFR的鼠源抗体225，后改造为嵌合抗体C225。"
+ },
+ "pk": {
+  "half_life": "约112小时（约4.75天）",
+  "bioavailability": "100%（静脉给药）",
+  "metabolism": "经蛋白水解分解代谢为肽和氨基酸（不经CYP代谢）",
+  "excretion": "完整抗体不经肾排泄；通过分解代谢和靶点介导的摄取清除"
+ },
+ "safety": {
+  "common": [
+   "痤疮样皮疹",
+   "低镁血症",
+   "输注反应",
+   "腹泻",
+   "疲乏",
+   "甲沟炎"
+  ],
+  "serious": [
+   "严重输注反应和过敏反应",
+   "心肺骤停",
+   "间质性肺病",
+   "严重皮肤毒性"
+  ]
+ },
+ "facts": [
+  "严重超敏反应在美国南部更常见，与预先存在的抗半乳糖-α-1,3-半乳糖（α-gal）IgE有关，后者与蜱叮咬相关。",
+  "出现痤疮样皮疹与疗效较好相关。",
+  "获益仅限于RAS野生型结直肠癌。"
+ ]
+}
