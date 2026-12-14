@@ -24,7 +24,7 @@ forever
     change x by 8
 ```
 
-The first block runs once and puts the basket in its starting place, at the bottom in the middle. Then the `forever` loop asks two questions, about 30 times every second. If the left arrow is held down, the basket moves 8 steps left. If the right arrow is held down, it moves 8 steps right. If neither is held, neither `if` does anything and the basket stays still. There is no waiting and no stutter: the moment you press a key, the next time round the loop notices.
+The `go to` block runs once and puts the basket in its starting place, at the bottom in the middle. Then the `forever` loop asks two questions, about 30 times every second. If the left arrow is held down, the basket moves 8 steps left. If the right arrow is held down, it moves 8 steps right. If neither is held, neither `if` does anything and the basket stays still. There is no waiting and no stutter: the moment you press a key, the next time round the loop notices.
 
 ::: widget flowchart
 nodes: s,start,Green flag clicked; g,process,Go to x 0 y -140; k,decision,Left arrow pressed?; l,process,Change x by -8; r,decision,Right arrow pressed?; m,process,Change x by 8

@@ -151,7 +151,7 @@ repeat 20
 ```
 
 ::: solution
-Each time round the loop, the cat moves 10 steps and changes its legs. 20 times round: $20 \times 10 = 200$ steps to the right, from x = −200 to x = **0**. It ends in the middle of the stage, at (0, −100). The 20 waits of 0.1 seconds make the walk last about **2 seconds**.
+Each time round the loop, the cat moves 10 steps and changes its legs. 20 times round: $20 \times 10 = 200$ steps to the right, from x = −200 to x = **0**. It ends halfway across the stage, at (0, −100). The 20 waits of 0.1 seconds make the walk last about **2 seconds**.
 
 The cat shows a new frame each time it moves, so its legs and its body stay in step.
 :::

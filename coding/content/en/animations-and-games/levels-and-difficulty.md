@@ -191,7 +191,7 @@ A game's speed knob goes 4, 5, 6, 7 for levels 1 to 4. The designer wants level 
 - [ ] 14
 - [ ] 40
 ::: solution
-The speed has gone up by 1 at each level, so 8 keeps the same gentle climb. 14 or 40 would be a sudden wall of difficulty, and 4 would make level 5 the gentlest level of all (which can be fine as a "rest" level, but it does not continue the curve).
+The speed has gone up by 1 at each level, so 8 keeps the same gentle climb. 14 or 40 would be a sudden wall of difficulty, and 4 would make level 5 as gentle as level 1 (which can be fine as a "rest" level, but it does not continue the curve).
 :::
 :::
 
