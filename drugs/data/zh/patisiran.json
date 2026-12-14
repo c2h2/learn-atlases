@@ -1,0 +1,64 @@
+{
+ "route_note": "预先用药后静脉输注，每三周一次",
+ "tagline": "首个获批的RNA干扰药物，在遗传性淀粉样变中沉默转甲状腺素蛋白",
+ "summary": "Patisiran是以脂质纳米粒递送的小干扰RNA，可沉默肝脏中转甲状腺素蛋白的生成。2018年，它成为首个获批的RNA干扰疗法，用于遗传性转甲状腺素蛋白介导的淀粉样变多发性神经病。",
+ "mechanism": [
+  "转甲状腺素蛋白（TTR）是肝脏产生的转运蛋白。突变使其四聚体失稳，错误折叠的单体以淀粉样物质形式沉积于神经和心脏。",
+  "Patisiran的脂质纳米粒在血液中结合载脂蛋白E，经LDL受体被肝细胞摄取。进入细胞后，siRNA装载到RNA诱导沉默复合物中，切割TTR mRNA，使血清TTR降低约80%，并减缓或逆转神经病变进展。"
+ ],
+ "uses": [
+  "成人遗传性转甲状腺素蛋白介导（hATTR）淀粉样变多发性神经病"
+ ],
+ "history": [
+  {
+   "title": "RNA干扰",
+   "detail": "Andrew Fire和Craig Mello在线虫中描述RNA干扰，并因此获2006年诺贝尔奖。"
+  },
+  {
+   "title": "Alnylam成立",
+   "detail": "Alnylam成立，致力于开发RNAi疗法。"
+  },
+  {
+   "title": "APOLLO试验",
+   "detail": "在hATTR淀粉样变中，patisiran较安慰剂改善神经病变和生活质量。"
+  },
+  {
+   "title": "首个RNAi药物获批",
+   "detail": "FDA于8月批准Onpattro；欧盟于同月批准。"
+  },
+  {
+   "title": "Vutrisiran",
+   "detail": "Alnylam的皮下注射后继药vutrisiran获批用于hATTR多发性神经病。"
+  },
+  {
+   "title": "心肌病适应症被拒",
+   "detail": "尽管有APOLLO-B结果，FDA仍就patisiran用于ATTR心肌病发出完整回复函。"
+  }
+ ],
+ "discovery": {
+  "by": "Alnylam Pharmaceuticals",
+  "note": "一种针对转甲状腺素蛋白mRNA 3'非翻译区保守序列的双链siRNA，包裹于可将其递送至肝脏的脂质纳米粒中。"
+ },
+ "pk": {
+  "half_life": "约3天（siRNA）",
+  "bioavailability": "100%（静脉给药）",
+  "metabolism": "经核酸酶降解",
+  "excretion": "以原形经尿排出的不足1%"
+ },
+ "safety": {
+  "common": [
+   "输注相关反应",
+   "外周水肿",
+   "上呼吸道感染",
+   "关节痛",
+   "呼吸困难"
+  ],
+  "serious": [
+   "输注反应",
+   "血清维生素A降低（建议补充）"
+  ]
+ },
+ "facts": [
+  "需预先给予糖皮质激素、对乙酰氨基酚和抗组胺药，以减少输注反应。"
+ ]
+}

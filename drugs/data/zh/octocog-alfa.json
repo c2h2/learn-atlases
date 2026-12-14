@@ -1,0 +1,69 @@
+{
+ "route_note": "静脉注射，按需给药或作为预防治疗，通常每隔一日至每周三次",
+ "tagline": "全长重组凝血因子VIII，替代血友病A中缺失的凝血因子",
+ "summary": "重组人凝血因子Ⅷ（octocog alfa）是全长重组人凝血因子VIII，在中国仓鼠卵巢细胞或幼仓鼠肾细胞中生产。它替代血友病A患者缺乏的凝血因子，用于治疗和预防出血，消除了血浆来源浓缩制剂的病毒风险。",
+ "mechanism": [
+  "因子VIII在循环中与血管性血友病因子结合。被凝血酶激活后，因子VIIIa在磷脂表面作为因子IXa的辅因子参与内源性因子X酶复合物，加速因子X的激活，从而促进凝血酶生成。",
+  "输注的重组人凝血因子Ⅷ可暂时恢复血友病A患者的因子VIII活性，使止血功能正常。其作用在数小时内减弱，因此预防治疗需反复给药。"
+ ],
+ "uses": [
+  "血友病A出血的治疗和控制",
+  "血友病A的围手术期处理",
+  "减少出血频率的常规预防治疗"
+ ],
+ "history": [
+  {
+   "title": "基因克隆",
+   "detail": "两个研究组克隆并表达了人因子VIII基因。"
+  },
+  {
+   "title": "病毒危机",
+   "detail": "血浆来源的浓缩制剂曾使许多血友病患者感染HIV和丙型肝炎，由此产生对重组产品的需求。"
+  },
+  {
+   "title": "首个重组FVIII",
+   "detail": "FDA批准Recombinate（百特/Genetics Institute）。"
+  },
+  {
+   "title": "Kogenate",
+   "detail": "拜耳的Kogenate获批。"
+  },
+  {
+   "title": "不含白蛋白",
+   "detail": "Advate获批，其生产过程不添加人或动物血浆蛋白。"
+  },
+  {
+   "title": "SIPPET",
+   "detail": "一项随机试验发现，在既往未经治疗的患者中，重组因子VIII比血浆来源因子VIII的抑制物发生率更高。"
+  },
+  {
+   "title": "Kovaltry",
+   "detail": "拜耳的新一代全长rFVIII获批。"
+  }
+ ],
+ "discovery": {
+  "by": "基因泰克（Jane Gitschier、William Wood及同事）和Genetics Institute（John Toole及同事）",
+  "note": "人因子VIII基因是当时已知最大的基因之一，被克隆并在哺乳动物细胞中表达。"
+ },
+ "pk": {
+  "half_life": "约8–12小时（儿童更短）",
+  "bioavailability": "100%（静脉给药）",
+  "metabolism": "蛋白水解降解",
+  "excretion": "不经肾"
+ },
+ "safety": {
+  "common": [
+   "头痛",
+   "发热",
+   "鼻咽炎",
+   "关节痛"
+  ],
+  "serious": [
+   "产生因子VIII抑制物",
+   "超敏反应和严重过敏反应"
+  ]
+ },
+ "facts": [
+  "既往未经治疗的重度血友病A患者中，最多约30%会产生针对输注因子VIII的中和性抑制物。"
+ ]
+}
