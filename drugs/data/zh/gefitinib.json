@@ -1,0 +1,66 @@
+{
+ "route_note": "口服片剂250 mg，每日一次",
+ "tagline": "首个EGFR激酶抑制剂，其历程揭示了EGFR突变的重要性",
+ "summary": "吉非替尼是一种可逆性EGFR酪氨酸激酶抑制剂。早期在未经筛选的肺癌患者中的试验令人失望，但2004年发现携带EGFR激活突变的肿瘤反应显著，使其成为生物标志物驱动治疗的典范；它用于EGFR突变非小细胞肺癌的一线治疗。",
+ "mechanism": [
+  "吉非替尼结合EGFR激酶结构域的ATP口袋，阻断自身磷酸化及下游RAS–MAPK和PI3K–AKT信号传导。",
+  "19号外显子缺失和L858R突变使激酶对吉非替尼的亲和力相对于ATP升高，并产生“癌基因成瘾”，因此突变肿瘤反应强烈。T790M门控突变恢复对ATP的亲和力，是获得性耐药的主要原因。"
+ ],
+ "uses": [
+  "携带EGFR 19号外显子缺失或21号外显子L858R突变的转移性NSCLC的一线治疗"
+ ],
+ "history": [
+  {
+   "title": "在日本首次获批",
+   "detail": "日本批准Iressa；随后出现致死性间质性肺病的报告，并引发诉讼。"
+  },
+  {
+   "title": "FDA加速批准",
+   "detail": "FDA批准吉非替尼用于既往接受过治疗的NSCLC。"
+  },
+  {
+   "title": "EGFR突变",
+   "detail": "Lynch等（NEJM）和Paez等（Science）将疗效与EGFR激活突变联系起来。"
+  },
+  {
+   "title": "美国限制使用",
+   "detail": "ISEL显示未经筛选的患者无生存获益后，美国将其使用限于已从中获益的患者。"
+  },
+  {
+   "title": "IPASS和欧盟批准",
+   "detail": "IPASS显示在EGFR突变肿瘤中优于化疗；EMA批准用于EGFR突变阳性NSCLC。"
+  },
+  {
+   "title": "FDA重新批准",
+   "detail": "FDA批准吉非替尼及伴随诊断，用于EGFR突变转移性NSCLC的一线治疗。"
+  }
+ ],
+ "discovery": {
+  "by": "捷利康制药部，Alderley Park",
+  "note": "一种苯胺喹唑啉，在EGFR激酶结构域与ATP可逆竞争。"
+ },
+ "pk": {
+  "half_life": "约48小时",
+  "bioavailability": "口服约60%",
+  "metabolism": "肝脏CYP3A4和CYP2D6",
+  "excretion": "经粪便"
+ },
+ "safety": {
+  "common": [
+   "痤疮样皮疹",
+   "腹泻",
+   "皮肤干燥",
+   "肝酶升高",
+   "口腔炎"
+  ],
+  "serious": [
+   "间质性肺病",
+   "肝毒性",
+   "胃肠道穿孔",
+   "角膜炎"
+  ]
+ },
+ "facts": [
+  "在东亚、女性、从不吸烟的腺癌患者中疗效明显更常见——后来发现这些人群的EGFR突变率更高。"
+ ]
+}

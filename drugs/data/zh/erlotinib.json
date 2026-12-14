@@ -1,0 +1,76 @@
+{
+ "route_note": "口服片剂，每日一次，空腹服用",
+ "tagline": "可逆性EGFR抑制剂，用于EGFR突变肺癌和胰腺癌",
+ "summary": "厄洛替尼是一种口服可逆性EGFR酪氨酸激酶抑制剂。它最初因可小幅改善未经筛选的既往治疗过的肺癌患者的生存而获批，如今主要用于EGFR突变非小细胞肺癌的一线治疗；它还获批与吉西他滨合用治疗胰腺癌。",
+ "mechanism": [
+  "厄洛替尼在EGFR胞内激酶结构域与ATP竞争，抑制受体自身磷酸化及下游MAPK和PI3K–AKT信号传导。",
+  "携带19号外显子缺失或L858R突变的肿瘤高度敏感；T790M突变导致获得性耐药。皮肤和肠道的EGFR受抑制，引起特征性的痤疮样皮疹和腹泻；皮疹的严重程度与获益相关。"
+ ],
+ "uses": [
+  "携带EGFR 19号外显子缺失或L858R突变的转移性NSCLC的一线、维持或后续治疗",
+  "局部晚期或转移性胰腺癌，与吉西他滨合用"
+ ],
+ "history": [
+  {
+   "title": "发现",
+   "detail": "辉瑞科学家描述CP-358,774。"
+  },
+  {
+   "title": "OSI获得权利",
+   "detail": "厄洛替尼的权利转归OSI Pharmaceuticals，后者与基因泰克和罗氏合作。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "BR.21显示既往治疗过的NSCLC患者生存获益；以商品名Tarceva获批。"
+  },
+  {
+   "title": "胰腺癌",
+   "detail": "获批与吉西他滨合用治疗胰腺癌（PA.3）。"
+  },
+  {
+   "title": "安斯泰来收购",
+   "detail": "安斯泰来收购OSI Pharmaceuticals。"
+  },
+  {
+   "title": "EURTAC",
+   "detail": "在欧洲EGFR突变NSCLC患者的一线治疗中，厄洛替尼优于化疗。"
+  },
+  {
+   "title": "伴随诊断",
+   "detail": "FDA批准厄洛替尼一线用于EGFR突变NSCLC，并配合cobas EGFR突变检测。"
+  },
+  {
+   "title": "适应症收窄",
+   "detail": "IUNO试验之后，维持和二线治疗仅限于EGFR突变肿瘤。"
+  }
+ ],
+ "discovery": {
+  "by": "辉瑞，Groton（后为OSI Pharmaceuticals）",
+  "note": "一种喹唑啉类EGFR抑制剂；2000年辉瑞与Warner-Lambert合并时，其权利被剥离给OSI。"
+ },
+ "pk": {
+  "half_life": "约36小时",
+  "bioavailability": "空腹约60%，与食物同服接近100%",
+  "metabolism": "肝脏CYP3A4，部分经CYP1A2；吸烟诱导其清除",
+  "excretion": "经粪便（约83%）"
+ },
+ "safety": {
+  "common": [
+   "痤疮样皮疹",
+   "腹泻",
+   "疲乏",
+   "厌食",
+   "皮肤干燥"
+  ],
+  "serious": [
+   "间质性肺病",
+   "肝毒性",
+   "胃肠道穿孔",
+   "角膜溃疡",
+   "微血管病性溶血性贫血"
+  ]
+ },
+ "facts": [
+  "烟草烟雾诱导CYP1A2，因此吸烟者清除厄洛替尼更快，药物暴露量降低。"
+ ]
+}

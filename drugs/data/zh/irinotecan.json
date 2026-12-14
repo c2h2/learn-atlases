@@ -1,0 +1,79 @@
+{
+ "route_note": "静脉输注，每1–3周一次；伊立替康脂质体（Onivyde）每2周一次",
+ "tagline": "SN-38的喜树碱类前体药物，用于FOLFIRI和FOLFIRINOX",
+ "summary": "伊立替康是一种半合成喜树碱前体药物，转化为SN-38后将拓扑异构酶I捕获在DNA上，在复制过程中造成致死性DNA断裂。它是结直肠癌和胰腺癌FOLFIRI和FOLFIRINOX方案的标准组成药物；主要毒性为腹泻和中性粒细胞减少。",
+ "mechanism": [
+  "羧酸酯酶将伊立替康转化为SN-38，后者的效力强100–1,000倍。",
+  "SN-38与拓扑异构酶I–DNA切割复合物结合，阻止单链断裂重新连接。复制叉与该复合物碰撞时形成双链断裂，杀死S期细胞。",
+  "SN-38经UGT1A1葡萄糖醛酸化而失活；UGT1A1*28（Gilbert综合征）等功能减低的等位基因会增加中性粒细胞减少的风险。"
+ ],
+ "uses": [
+  "转移性结直肠癌（FOLFIRI、FOLFOXIRI，与生物制剂合用）",
+  "转移性胰腺癌（FOLFIRINOX；伊立替康脂质体与5-FU合用，或NALIRIFOX）",
+  "超说明书用药：胃癌、小细胞肺癌和其他癌症"
+ ],
+ "history": [
+  {
+   "title": "喜树碱",
+   "detail": "Wall和Wani从喜树（Camptotheca acuminata）中分离出喜树碱。"
+  },
+  {
+   "title": "靶点拓扑异构酶I",
+   "detail": "Hsiang和Liu确定拓扑异构酶I是喜树碱的靶点。"
+  },
+  {
+   "title": "日本批准",
+   "detail": "伊立替康在日本获批。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "以商品名Camptosar获批，用于5-FU难治的转移性结直肠癌。"
+  },
+  {
+   "title": "一线联合治疗",
+   "detail": "FDA批准伊立替康与5-FU/亚叶酸合用作一线治疗。"
+  },
+  {
+   "title": "FOLFIRINOX",
+   "detail": "Conroy等证明FOLFIRINOX改善转移性胰腺癌患者的生存。"
+  },
+  {
+   "title": "Onivyde",
+   "detail": "伊立替康脂质体获批与5-FU/亚叶酸合用，用于吉西他滨治疗后的胰腺癌。"
+  },
+  {
+   "title": "NALIRIFOX",
+   "detail": "FDA批准伊立替康脂质体以NALIRIFOX方案用于转移性胰腺癌的一线治疗。"
+  }
+ ],
+ "discovery": {
+  "by": "养乐多本社（Tokuji Kunimoto、Seigo Sawada及其同事）",
+  "note": "喜树碱的水溶性半合成衍生物；喜树碱是Wall和Wani于1966年从中国树木喜树（Camptotheca acuminata）中分离出的生物碱。"
+ },
+ "pk": {
+  "half_life": "伊立替康约6–12小时；SN-38约10–20小时",
+  "bioavailability": "仅静脉给药",
+  "metabolism": "经羧酸酯酶转化为SN-38；UGT1A1葡萄糖醛酸化；CYP3A4",
+  "excretion": "经胆汁/粪便和肾"
+ },
+ "safety": {
+  "common": [
+   "腹泻（早发性胆碱能性和迟发性）",
+   "中性粒细胞减少",
+   "恶心和呕吐",
+   "脱发",
+   "疲乏"
+  ],
+  "serious": [
+   "严重迟发性腹泻和脱水",
+   "发热性中性粒细胞减少",
+   "间质性肺病",
+   "UGT1A1*28纯合子毒性增加"
+  ],
+  "boxed_warning": "针对严重腹泻和骨髓抑制的黑框警告。"
+ },
+ "facts": [
+  "早发性腹泻为胆碱能性（抑制乙酰胆碱酯酶），用阿托品治疗；迟发性腹泻用洛哌丁胺处理。",
+  "SN-38也是抗体偶联药物戈沙妥珠单抗的载荷。"
+ ]
+}

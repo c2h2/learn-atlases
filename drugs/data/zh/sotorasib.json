@@ -1,0 +1,66 @@
+{
+ "route_note": "口服片剂，每日一次",
+ "tagline": "首个获批的KRAS抑制剂，针对一度被认为“不可成药”的突变",
+ "summary": "索托拉西布是一种共价抑制剂，将KRAS G12C突变蛋白锁定在结合GDP的非活性状态。它是首个获批的靶向KRAS的药物，KRAS是长期难以攻克的癌基因；该药用于KRAS G12C突变的非小细胞肺癌，并与帕尼单抗合用治疗结直肠癌。",
+ "mechanism": [
+  "G12C突变引入了一个紧邻KRAS“switch-II口袋”的半胱氨酸。索托拉西布结合该口袋，并与12位半胱氨酸形成不可逆的键，但仅在KRAS处于结合GDP的非活性状态时才能结合。",
+  "将KRAS G12C捕获在这一状态，可阻止其经核苷酸交换转变为活性GTP-KRAS，从而关闭RAF–MEK–ERK信号传导。在结直肠癌中，EGFR信号的反馈性再激活限制了单药活性，因此需与抗EGFR抗体帕尼单抗合用。"
+ ],
+ "uses": [
+  "至少接受过一种全身治疗的KRAS G12C突变局部晚期或转移性NSCLC",
+  "化疗后的KRAS G12C突变转移性结直肠癌，与帕尼单抗合用"
+ ],
+ "history": [
+  {
+   "title": "switch-II口袋",
+   "detail": "Ostrem、Shokat及其同事（Nature）描述了结合变构口袋的KRAS G12C共价抑制剂。"
+  },
+  {
+   "title": "首次人体数据",
+   "detail": "安进报告AMG 510的临床活性并发表其结构（Nature）。"
+  },
+  {
+   "title": "加速批准",
+   "detail": "FDA基于CodeBreaK 100批准Lumakras用于KRAS G12C NSCLC。"
+  },
+  {
+   "title": "欧盟批准",
+   "detail": "EMA有条件批准Lumykras。"
+  },
+  {
+   "title": "CodeBreaK 200和FDA信函",
+   "detail": "3期试验显示，与多西他赛相比改善了无进展生存期，但未改善总生存期；FDA拒绝转为完全批准，并要求再进行一项确证性研究。"
+  },
+  {
+   "title": "结直肠癌",
+   "detail": "FDA批准索托拉西布联合帕尼单抗用于KRAS G12C突变的转移性结直肠癌（CodeBreaK 300）。"
+  }
+ ],
+ "discovery": {
+  "by": "安进（Canon、Lanman及其同事）",
+  "note": "利用结合GDP的KRAS G12C中紧邻突变12位半胱氨酸的隐蔽口袋，该口袋由Shokat实验室于2013年首次描述。"
+ },
+ "pk": {
+  "half_life": "约5小时",
+  "bioavailability": "口服（绝对值未确定）",
+  "metabolism": "非酶促结合反应和CYP3A",
+  "excretion": "经粪便（约74%）"
+ },
+ "safety": {
+  "common": [
+   "腹泻",
+   "恶心",
+   "疲乏",
+   "肌肉骨骼疼痛",
+   "肝毒性",
+   "咳嗽"
+  ],
+  "serious": [
+   "肝毒性，尤其是在使用检查点抑制剂后不久",
+   "间质性肺病"
+  ]
+ },
+ "facts": [
+  "约13%的肺腺癌和3–4%的结直肠癌携带KRAS G12C。"
+ ]
+}

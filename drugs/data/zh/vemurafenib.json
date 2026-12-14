@@ -1,0 +1,70 @@
+{
+ "route_note": "口服片剂960 mg，每日两次，单药或与考比替尼合用",
+ "tagline": "首个BRAF V600E抑制剂，用于转移性黑色素瘤的基于片段设计的药物",
+ "summary": "维莫非尼是携带V600E突变的BRAF激酶的选择性抑制剂，约一半黑色素瘤存在该突变。它使BRAF突变转移性黑色素瘤迅速缩小并改善生存，还获批用于Erdheim–Chester病；现在大多与MEK抑制剂考比替尼合用。",
+ "mechanism": [
+  "BRAF V600E是一种持续激活的激酶，以单体形式通过MEK和ERK传导信号，驱动增殖。维莫非尼与突变型BRAF的活性构象结合，阻断MAPK通路信号传导。",
+  "在BRAF野生型且RAS活化的细胞中，该药反常地促进RAF二聚化并激活ERK，这解释了新发角化棘皮瘤和鳞状细胞癌；加用MEK抑制剂可减弱这一作用并延缓耐药。"
+ ],
+ "uses": [
+  "携带BRAF V600E突变的不可切除或转移性黑色素瘤（单药或与考比替尼合用）",
+  "携带BRAF V600突变的Erdheim–Chester病"
+ ],
+ "history": [
+  {
+   "title": "BRAF突变",
+   "detail": "Davies等（Nature，桑格研究所）发现约66%的黑色素瘤存在BRAF激活突变，多为V600E。"
+  },
+  {
+   "title": "I期结果",
+   "detail": "Flaherty等（NEJM）报告BRAF V600E黑色素瘤缓解率高。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "BRIM-3显示生存获益优于达卡巴嗪；与cobas 4800 BRAF检测一同获批。"
+  },
+  {
+   "title": "Plexxikon被收购",
+   "detail": "第一三共收购Plexxikon。"
+  },
+  {
+   "title": "与考比替尼合用",
+   "detail": "FDA批准维莫非尼联合考比替尼（coBRIM）。"
+  },
+  {
+   "title": "Erdheim–Chester病",
+   "detail": "FDA批准维莫非尼用于BRAF V600突变的Erdheim–Chester病。"
+  }
+ ],
+ "discovery": {
+  "by": "Plexxikon（Gideon Bollag、Kam Zhang及其同事）",
+  "note": "以7-氮杂吲哚骨架为起点，通过基于片段、结构引导的设计发现。"
+ },
+ "pk": {
+  "half_life": "约57小时",
+  "bioavailability": "口服（未确定；与食物同服时增加）",
+  "metabolism": "有限；CYP3A4",
+  "excretion": "经粪便（约94%）"
+ },
+ "safety": {
+  "common": [
+   "关节痛",
+   "皮疹",
+   "光敏反应",
+   "脱发",
+   "疲乏",
+   "皮肤乳头状瘤"
+  ],
+  "serious": [
+   "皮肤鳞状细胞癌和角化棘皮瘤",
+   "新发原发黑色素瘤",
+   "QT间期延长",
+   "严重超敏反应和DRESS",
+   "肝毒性",
+   "放射增敏"
+  ]
+ },
+ "facts": [
+  "它是最早通过基于片段的筛选发现并获批的药物之一。"
+ ]
+}

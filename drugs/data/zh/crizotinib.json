@@ -1,0 +1,74 @@
+{
+ "route_note": "口服胶囊，每日两次；儿童用微丸/口服制剂",
+ "tagline": "首个ALK抑制剂，在肺癌中发现ALK融合四年后获批",
+ "summary": "克唑替尼是ALK、ROS1和MET激酶的口服抑制剂。它是首个用于ALK重排非小细胞肺癌的靶向药物，也用于ROS1阳性肺癌、ALK阳性间变性大细胞淋巴瘤和炎性肌纤维母细胞瘤。",
+ "mechanism": [
+  "EML4-ALK等染色体重排产生持续激活的ALK融合激酶，驱动肿瘤生长。克唑替尼竞争性结合ALK、ROS1和MET的ATP口袋，阻断下游STAT3、PI3K–AKT和MAPK信号传导。",
+  "中枢神经系统透过性差以及ALK耐药突变（如L1196M、G1269A）限制了疗效的持久性，由此催生了新一代ALK抑制剂。"
+ ],
+ "uses": [
+  "ALK阳性转移性NSCLC",
+  "ROS1阳性转移性NSCLC",
+  "复发或难治性ALK阳性间变性大细胞淋巴瘤（儿童和年轻成人）",
+  "不可切除的ALK阳性炎性肌纤维母细胞瘤"
+ ],
+ "history": [
+  {
+   "title": "发现EML4-ALK",
+   "detail": "Soda、Mano及其同事报告NSCLC中的EML4-ALK融合（Nature）。"
+  },
+  {
+   "title": "I期结果",
+   "detail": "Kwak等（NEJM）报告ALK阳性NSCLC的缓解率为57%。"
+  },
+  {
+   "title": "加速批准",
+   "detail": "FDA批准克唑替尼及其伴随诊断Vysis ALK FISH。"
+  },
+  {
+   "title": "完全批准",
+   "detail": "PROFILE 1007证实其获益优于化疗。"
+  },
+  {
+   "title": "ROS1",
+   "detail": "FDA批准克唑替尼用于ROS1阳性NSCLC。"
+  },
+  {
+   "title": "淋巴瘤",
+   "detail": "获批用于年轻患者的ALK阳性间变性大细胞淋巴瘤。"
+  },
+  {
+   "title": "IMT",
+   "detail": "获批用于ALK阳性炎性肌纤维母细胞瘤。"
+  }
+ ],
+ "discovery": {
+  "by": "辉瑞拉霍亚（J. Jean Cui及其同事）",
+  "note": "最初设计为MET抑制剂；2007年在肺癌中发现EML4-ALK融合后，研发重点转向其ALK活性。"
+ },
+ "pk": {
+  "half_life": "约42小时",
+  "bioavailability": "口服约43%",
+  "metabolism": "肝脏CYP3A4/5",
+  "excretion": "经粪便（约63%）和肾"
+ },
+ "safety": {
+  "common": [
+   "视觉障碍（闪光、拖影）",
+   "恶心、呕吐和腹泻",
+   "水肿",
+   "便秘",
+   "转氨酶升高"
+  ],
+  "serious": [
+   "肝毒性",
+   "间质性肺病",
+   "QT间期延长和心动过缓",
+   "严重视力丧失",
+   "中性粒细胞减少"
+  ]
+ },
+ "facts": [
+  "从发现EML4-ALK到FDA批准克唑替尼，历时约四年。"
+ ]
+}
