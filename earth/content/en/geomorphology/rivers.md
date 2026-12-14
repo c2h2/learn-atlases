@@ -56,17 +56,17 @@ caption: Bankfull channel width as a function of discharge, $W = 25\,(Q/100)^{0.
 ## Meanders and their migration
 
 ::: definition Meander migration and cutoff {#def-meander-migration}
-A meander migrates by **helical flow**: the water entering a bend is thrown outward by its own inertia, the resulting cross-bend pressure gradient drives a near-surface flow to the outside and a near-bed flow to the inside, the outside is scoured into a **pool** and a **cut bank**, and the inside builds a **point bar** of accretion-bedded sand and gravel. The **lateral migration rate** of a large meandering river is 1–10 m/yr, and the **meander belt width** is 10–14 times the bankfull channel width, which is the relation used to reconstruct a palaeochannel's size from the width of its preserved belt. A meander loop **cuts off** when the neck between two adjacent limbs is narrowed to about 2–2.5 channel widths, and the abandoned loop becomes an **oxbow**, which fills by crevasse splay, by lake sediment and by peat, and is the classic source of the fine-grained baffle in a fluvial reservoir.
+A meander migrates by **helical flow**: the water entering a bend is thrown outward by its own inertia, the resulting cross-bend pressure gradient drives a near-surface flow to the outside and a near-bed flow to the inside, the outside is scoured into a **pool** and a **cut bank**, and the inside builds a **point bar** of accretion-bedded sand and gravel. The **lateral migration rate** of a large meandering river is 1–10 m/yr, and the **meander belt width** is about 6 times the bankfull channel width, commonly between 2 and 10 times (the meander *wavelength* is 10–14 times), which is the relation used to reconstruct a palaeochannel's size from the width of its preserved belt. A meander loop **cuts off** when the neck between two adjacent limbs is narrowed to about 2–2.5 channel widths, and the abandoned loop becomes an **oxbow**, which fills by crevasse splay, by lake sediment and by peat, and is the classic source of the fine-grained baffle in a fluvial reservoir.
 :::
 
 ::: example The clock on a meander belt {#ex-meander-clock}
-A meander belt is 720 m wide, its palaeochannel width is 55 m, and its point bars give a lateral migration rate of 1.8 m/yr. Find the time to sweep the belt once, the number of sweeps needed to build a 20-m-thick alluvial storey complex if each sweep leaves a 3-m storey, and the total time.
+A meander belt is 720 m wide, its palaeochannel width is 120 m, and its point bars give a lateral migration rate of 1.8 m/yr. Find the time to sweep the belt once, the number of sweeps needed to build a 20-m-thick alluvial storey complex if each sweep leaves a 3-m storey, and the total time.
 ::: solution
 The time for one lateral sweep across the belt is
 $$
 \frac{720}{1.8} = 400\ \mathrm{yr}.
 $$
-The channel width of 55 m is $720/13 = 55$ — consistent with the 10–14 width relation, so the belt is a single meander belt and not two superimposed ones. If each sweep leaves a 3-m storey and the sweeps are separated by vertical aggradation, a 20-m thick complex requires
+The belt is $720/120 = 6$ channel widths wide — the typical ratio, so the belt is a single meander belt and not two superimposed ones. If each sweep leaves a 3-m storey and the sweeps are separated by vertical aggradation, a 20-m thick complex requires
 $$
 \frac{20}{3} = 6.7 \approx 7\ \text{sweeps},
 $$
@@ -151,7 +151,7 @@ The flows and the bedforms are in [[sedimentology/sediment-transport]] and [[sed
 ::: summary
 - A river grows downstream mostly by getting wider (exponent 0.5), somewhat deeper (0.4) and barely faster (0.1); a flood at a fixed station grows mostly deeper.
 - The Manning equation converts a channel's geometry and slope into a velocity, and its roughness coefficient is a calibration good to a factor of two at best.
-- A meander migrates by helical flow at 1–10 m/yr, its belt is 10–14 channel widths wide, and it cuts off when its neck narrows to about two widths.
+- A meander migrates by helical flow at 1–10 m/yr, its belt is about 6 channel widths wide, and it cuts off when its neck narrows to about two widths.
 - A graded long profile is concave because the stream power per unit bed area must be roughly uniform, and a knickpoint is a migrating break in it.
 - A river's form records its bankfull flow and its inherited load, not its mean discharge and not its present climate.
 - A preserved channel's width is the scour width, its depth is a minimum, and its grain size is the bedload size.
@@ -180,10 +180,10 @@ $R = A/P = 40/24 = 1.67\ \mathrm{m}$, and $u = (1/0.03)\times1.67^{2/3}\times(10
 :::
 :::
 
-::: exercise Meander belt {level=2 check="45"}
+::: exercise Meander belt {level=2 check="90"}
 A meander belt sandstone is 540 m wide. Estimate the palaeochannel width in metres and the range of uncertainty.
 ::: solution
-$W = 540/12 = 45\ \mathrm{m}$, with a range of $540/14 = 39$ to $540/10 = 54\ \mathrm{m}$. The corresponding bankfull discharge, from a downstream hydraulic-geometry calibration, is of order $200$–$400\ \mathrm{m^3\,s^{-1}}$, good to a factor of three.
+$W = 540/6 = 90\ \mathrm{m}$, with a range of $540/10 = 54$ to $540/2 = 270\ \mathrm{m}$. The corresponding bankfull discharge, from a downstream hydraulic-geometry calibration, is of order $500\ \mathrm{m^3\,s^{-1}}$, good to a factor of three.
 :::
 :::
 
@@ -206,9 +206,9 @@ $(0.05/0.0167)^{1.3} = 3.0^{1.3} = 4.2$. A tripling of the gradient more than qu
 :::
 
 ::: exercise A palaeochannel {level=3}
-A Carboniferous channel sandstone body is 380 m wide, 9 m thick, with a basal lag of 5-cm mud chips and trough cross-beds with 1.2-m sets. Reconstruct the channel's width, depth, flow depth and competence, and state the uncertainties.
+A Carboniferous channel sandstone body is 190 m wide, 9 m thick, with a basal lag of 5-cm mud chips and trough cross-beds with 1.2-m sets. Reconstruct the channel's width, depth, flow depth and competence, and state the uncertainties.
 ::: solution
-The **body width of 380 m is the meander-belt width**, so the channel was $380/12 = 32\ \mathrm{m}$ wide. The **9-m thickness** is the thickness of preserved sand, which is a minimum for the flow depth and is commonly the sum of two or three storeys; a single-storey interpretation gives a depth of 9 m, which for a 32-m-wide channel is a width-to-depth ratio of only 3.5 — far below the 10–40 of a meandering river. The body is therefore **multi-storey**, and a single palaeochannel was probably 2–4 m deep.
+The **body width of 190 m is the meander-belt width**, so the channel was $190/6 = 32\ \mathrm{m}$ wide. The **9-m thickness** is the thickness of preserved sand, which is a minimum for the flow depth and is commonly the sum of two or three storeys; a single-storey interpretation gives a depth of 9 m, which for a 32-m-wide channel is a width-to-depth ratio of only 3.5 — far below the 10–40 of a meandering river. The body is therefore **multi-storey**, and a single palaeochannel was probably 2–4 m deep.
 
 The **1.2-m trough sets** give a dune wavelength of $1.2/0.08 = 15\ \mathrm{m}$ and a flow depth of $15/6 = 2.5\ \mathrm{m}$, which agrees with the width-to-depth argument and confirms a 2–3-m flow. The **5-cm mud chips** give the competence at the peak of the formative flow. Taking a submerged density contrast of $1500\ \mathrm{kg\,m^{-3}}$ for a waterlogged mud chip and $\theta_{cr} = 0.045$,
 $$
