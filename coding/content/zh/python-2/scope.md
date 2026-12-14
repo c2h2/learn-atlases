@@ -245,7 +245,7 @@ Traceback (most recent call last):
 UnboundLocalError: cannot access local variable 'score' where it is not associated with a value
 ```
 
-函数给 `score` 赋值，所以根据[[#thm-assign-local]]，`score` 在整个函数中都是局部的——包括 `score = score + 1` 的右边。为了计算 `score + 1`，Python 查找*局部的* `score`，而它还没有被赋过值。Python 不会退回去使用全局的那个。于是就有了这条错误信息，意思是“无法访问局部变量 'score'，因为它还没有与任何值关联”。错误追踪信息显示了涉及的两个地方：第6行的调用，以及函数内部出错的第4行。
+函数给 `score` 赋值，所以根据[[#thm-assign-local]]，`score` 在整个函数中都是局部的——包括 `score = score + 1` 的右边。为了计算 `score + 1`，Python 查找*局部的* `score`，而它还没有被赋过值。Python 不会退回去使用全局的那个。于是就有了这条错误信息，意思是“无法访问局部变量 'score'，因为它还没有与任何值关联”。回溯信息显示了涉及的两个地方：第6行的调用，以及函数内部出错的第4行。
 :::
 :::
 
@@ -354,7 +354,7 @@ table: changes
 caption: 商店程序的调用栈。单步运行：主程序的栈帧在最底部，然后调用 `order_cost`，再调用 `price`。`price` 运行时，栈最满：三个栈帧，其中两个里都有 `item`——把它和[[#ex-frames]]中的表对照。最后压入的栈帧最先弹出：`price` 返回1.5，之后 `order_cost` 才给 `each` 赋值；`order_cost` 返回6.0，之后 `bill` 才得到值。每个局部变量都住在其中一个栈帧里，并随它一起消失。
 :::
 
-当函数内部发生错误时，Python 的错误追踪信息（traceback）就是那一刻的调用栈的打印结果：你在[[#ex-unbound]]中见过它，先是主程序的那一行，下面是 `add_point` 内部的那一行。从上到下阅读错误追踪信息，就是沿着调用从外向里走。
+当函数内部发生错误时，Python 的回溯信息（traceback）就是那一刻的调用栈的打印结果：你在[[#ex-unbound]]中见过它，先是主程序的那一行，下面是 `add_point` 内部的那一行。从上到下阅读回溯信息，就是沿着调用从外向里走。
 
 ::: algorithm 一个名字指的是哪个变量？ {#alg-which-variable}
 ```text

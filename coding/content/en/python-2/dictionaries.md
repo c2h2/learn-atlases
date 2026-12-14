@@ -559,7 +559,7 @@ If two keys share a value — say `{"Oak": 110, "Elm": 110}` — both would try 
 :::
 :::
 
-::: exercise Class averages {level=3}
+::: exercise Highest marks {level=3}
 Given `marks = {"Ana": [14, 17, 15], "Ben": [9, 12, 16], "Cy": [20, 18, 19]}`, write code that makes a **new** dictionary from each name to that pupil's highest mark, and then prints the names of the pupils whose highest mark is at least 17, in alphabetical order.
 
 ::: solution

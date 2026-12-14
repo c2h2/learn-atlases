@@ -26,7 +26,7 @@ Output:
 Lists work much like strings ([[python-1/strings]]): `len` gives the number of items, and square brackets pick out an item by its **index**, counting from 0. The first item is `scores[0]`, the last is `scores[3]` — one less than the length — and `scores[-1]` also gives the last item. Asking for `scores[4]` gives `IndexError: list index out of range`.
 
 ::: theorem Indices of a list {#thm-list-index}
-A list of length `n` has items at indices `0` to `n - 1`. `xs[0]` is the first item, `xs[n - 1]` and `xs[-1]` the last; any other index gives an `IndexError`.
+A list of length `n` has items at indices `0` to `n - 1`. `xs[0]` is the first item, `xs[n - 1]` and `xs[-1]` the last. Negative indices count back from the end, as far as `xs[-n]`; an index outside `-n` to `n - 1` gives an `IndexError`.
 :::
 
 There is one big difference from strings. Strings cannot be changed, but **lists can**: you can replace an item by assigning to it.
