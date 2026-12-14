@@ -311,7 +311,7 @@ Correct the false statements. (a) A quantum computer could solve the halting pro
 :::
 
 ::: exercise The factor 2 is the best this method can promise {level=3}
-Show that the factor $2$ in [[#thm-vertex-cover]] cannot be improved for [[#alg-vertex-cover]]: for every $k \ge 1$, give a graph on which the algorithm returns $2k$ vertices while a cover with $k$ vertices exists. Then explain why the algorithm does better on a *star* — one centre joined to $k$ outer vertices — if the edges are taken in any order.
+Show that the factor $2$ in [[#thm-vertex-cover]] cannot be improved for [[#alg-vertex-cover]]: for every $k \ge 1$, give a graph on which the algorithm returns $2k$ vertices while a cover with $k$ vertices exists. Then explain why, on a *star* — one centre joined to $k$ outer vertices — the algorithm wastes only one vertex, however large $k$ is and in whatever order the edges are taken.
 ::: solution
 Take $k$ separate edges $a_1b_1, a_2b_2, \dots, a_kb_k$ with no shared vertices (a **perfect matching**). The algorithm takes both ends of every edge: $2k$ vertices. But $\{a_1, \dots, a_k\}$ is a cover with $k$ vertices. So the ratio $2$ is reached exactly, for every $k$. (The example of this chapter is the same idea with some extra edges added.)
 
