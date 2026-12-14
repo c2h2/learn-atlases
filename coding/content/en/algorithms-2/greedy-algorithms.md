@@ -438,7 +438,7 @@ Sorted by finish time: $P$ (10), $R$ (11), $Q$ (12), $S$ (13), $T$ (14), $U$ (14
 ::: exercise Prim from another start {level=2}
 Run Prim's algorithm on the village network of [[#ex-kruskal]], starting from $G$. List the vertices in the order they join the tree, with the edge used, and check the total.
 ::: solution
-From $G$: the edges leaving $\{G\}$ are $G$–$F$ ($4$) and $G$–$E$ ($6$); add $F$ by $F$–$G$ ($4$). Leaving $\{F, G\}$: $E$–$F$ ($3$), $E$–$G$ ($6$), $D$–$F$ ($9$); add $E$ by $E$–$F$ ($3$). Leaving $\{E, F, G\}$: $D$–$E$ ($5$), $C$–$E$ ($8$), $D$–$F$ ($9$); add $D$ by $D$–$E$ ($5$). Then $B$ by $B$–$D$ ($2$); then $C$ by $B$–$C$ ($4$) (cheaper than $C$–$D$, $7$); then $A$ by $A$–$C$ ($3$). Order: $G, F, E, D, B, C, A$, with total $4 + 3 + 5 + 2 + 4 + 3 = 21$ — the same six edges as Kruskal's algorithm. (When all edge weights are different, the minimum spanning tree is unique; here two pairs of weights are equal, but the tree still happens to be unique.)
+From $G$: the edges leaving $\{G\}$ are $G$–$F$ ($4$) and $G$–$E$ ($6$); add $F$ by $F$–$G$ ($4$). Leaving $\{F, G\}$: $E$–$F$ ($3$), $E$–$G$ ($6$), $D$–$F$ ($9$); add $E$ by $E$–$F$ ($3$). Leaving $\{E, F, G\}$: $D$–$E$ ($5$), $C$–$E$ ($8$), $D$–$F$ ($9$); add $D$ by $D$–$E$ ($5$). Then $B$ by $B$–$D$ ($2$); then $C$ by $B$–$C$ ($4$) (cheaper than $C$–$D$, $7$); then $A$ by $A$–$C$ ($3$). Order: $G, F, E, D, B, C, A$, with total $4 + 3 + 5 + 2 + 4 + 3 = 21$ — the same six edges as Kruskal's algorithm. (When all edge weights are different, the minimum spanning tree is unique; here some weights are equal, but the tree still happens to be unique.)
 :::
 :::
 

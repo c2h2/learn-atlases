@@ -121,7 +121,7 @@ At every moment, the calls that have started but not finished form a path from t
 
 ### A quick way to write down the three orders
 
-When you need a traversal of a drawn tree quickly — in an exam, say — imagine walking round the outside of the tree, starting to the left of the root and keeping the tree on your right-hand side, so that you pass every node three times: once on its left, once underneath it, once on its right. Then:
+When you need a traversal of a drawn tree quickly — in an exam, say — imagine walking round the outside of the tree, starting to the left of the root and keeping the tree on your left-hand side, so that you pass every node three times: once on its left, once underneath it, once on its right. Then:
 
 - **pre-order** lists each node when you pass its **left** side;
 - **in-order** lists each node when you pass **underneath** it;

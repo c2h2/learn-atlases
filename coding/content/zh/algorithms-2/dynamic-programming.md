@@ -481,7 +481,7 @@ print(ways(10, [1, 2, 5]))
 ::: exercise 两个单词的 LCS {level=2 check="7"}
 求 `ALGORITHM` 和 `LOGARITHM` 的最长公共子序列的长度，并写出一个。（填入长度。）
 ::: solution
-运行 `lcs("ALGORITHM", "LOGARITHM")`，得到长度$7$和子序列 `LGRITHM`。手工来看：两个单词都以 `RITHM`（五个字母）结尾，在它之前，`ALGO` 和 `LOGA` 按次序至多有两个共同的字母（`LG`、`LO`、`GA`……但没有三个），所以$2 + 5 = 7$。`LORITHM` 是另一个长度为$7$的 LCS。
+运行 `lcs("ALGORITHM", "LOGARITHM")`，得到长度$7$和子序列 `LGRITHM`。手工来看：两个单词都以 `RITHM`（五个字母）结尾，在它之前，`ALGO` 和 `LOGA` 按次序至多有两个共同的字母（`LG` 或 `LO`，但没有三个），所以$2 + 5 = 7$。`LORITHM` 是另一个长度为$7$的 LCS。
 :::
 :::
 

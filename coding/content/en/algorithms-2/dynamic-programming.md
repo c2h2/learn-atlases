@@ -481,7 +481,7 @@ The answer is $4$. (Without the closures, the corner would have $\binom{6}{3} = 
 ::: exercise LCS of two words {level=2 check="7"}
 Find the length of a longest common subsequence of `ALGORITHM` and `LOGARITHM`, and give one. (Enter the length.)
 ::: solution
-Running `lcs("ALGORITHM", "LOGARITHM")` gives length $7$ and the subsequence `LGRITHM`. By hand: both words end in `RITHM` (five letters), and before that `ALGO` and `LOGA` share at most two letters in order (`LG`, `LO`, `GA`… but not three), so $2 + 5 = 7$. `LORITHM` is another LCS of length $7$.
+Running `lcs("ALGORITHM", "LOGARITHM")` gives length $7$ and the subsequence `LGRITHM`. By hand: both words end in `RITHM` (five letters), and before that `ALGO` and `LOGA` share at most two letters in order (`LG` or `LO`, but not three), so $2 + 5 = 7$. `LORITHM` is another LCS of length $7$.
 :::
 :::
 

@@ -196,7 +196,7 @@ Trace [[#alg-dfs]] from $A$, showing which call is active and how the search bac
 | 8 | visit $G$; $E$ and $H$ visited: dead end | $A, B, D, C, E, F, H, G$ |
 | 9 | back up through $H$, $F$, $E$ (only $G$ was left unvisited there, and it is now done), $C$, $D$, $B$, $A$ | empty |
 
-The visiting order is $A, B, D, C, E, F, H, G$. Unlike BFS, DFS reached $C$ — a neighbour of $A$ — only fifth, by a long route $A, B, D, C$. The edges along which it discovered new vertices form the **DFS tree**: here a single long path. DFS paths are generally *not* shortest paths.
+The visiting order is $A, B, D, C, E, F, H, G$. Unlike BFS, DFS reached $C$ — a neighbour of $A$ — only fourth, by a long route $A, B, D, C$. The edges along which it discovered new vertices form the **DFS tree**: here a single long path. DFS paths are generally *not* shortest paths.
 :::
 :::
 
