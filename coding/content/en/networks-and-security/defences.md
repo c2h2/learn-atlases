@@ -286,7 +286,7 @@ Passwords on computers go back to the early 1960s, when the Compatible Time-Shar
 
 ## Where this leads {#sec-leads}
 
-Encryption appeared in almost every row of the table above. [[networks-and-security/encryption-basics]] explains what it is, starting with ciphers you can work by hand and ending with the idea that protects every HTTPS connection. In [[networks-advanced/network-security]] you will look at defences from the side of the people who build and run systems: how websites should store passwords so that even a stolen password file is of little use, how firewalls and proxies apply their rules, and how to write programs that cannot be tricked by their input. [[digital-citizenship]] covers the personal side: privacy settings, sharing safely and getting help.
+Encryption was the answer to interception in the table above. [[networks-and-security/encryption-basics]] explains what it is, starting with ciphers you can work by hand and ending with the idea that protects every HTTPS connection. In [[networks-advanced/network-security]] you will look at defences from the side of the people who build and run systems: how websites should store passwords so that even a stolen password file is of little use, how firewalls and proxies apply their rules, and how to write programs that cannot be tricked by their input. [[digital-citizenship]] covers the personal side: privacy settings, sharing safely and getting help.
 
 ::: summary
 - **Defence in depth**: several layers of protection, so that one failure is not a disaster.

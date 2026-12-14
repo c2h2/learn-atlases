@@ -285,7 +285,7 @@ caption: 一步一步看增量备份。看看 `notes.txt`：它是在第10天修
 
 ## 接下来学什么 {#sec-leads}
 
-加密几乎出现在上面表格的每一行。[[networks-and-security/encryption-basics]] 解释什么是加密，从你可以手算的密码开始，到保护每一个 HTTPS 连接的思想结束。在 [[networks-advanced/network-security]] 里，你会从搭建和运行系统的人的角度来看防护措施：网站应该怎样存储口令，使得被偷走的口令文件也没什么用；防火墙和代理怎样应用它们的规则；以及怎样编写不会被输入欺骗的程序。[[digital-citizenship]] 讲个人方面：隐私设置、安全地分享和寻求帮助。
+在上面的表格里，加密是应对数据截获的办法。[[networks-and-security/encryption-basics]] 解释什么是加密，从你可以手算的密码开始，到保护每一个 HTTPS 连接的思想结束。在 [[networks-advanced/network-security]] 里，你会从搭建和运行系统的人的角度来看防护措施：网站应该怎样存储口令，使得被偷走的口令文件也没什么用；防火墙和代理怎样应用它们的规则；以及怎样编写不会被输入欺骗的程序。[[digital-citizenship]] 讲个人方面：隐私设置、安全地分享和寻求帮助。
 
 ::: summary
 - **纵深防御**：设置好几层保护，这样一处失效不会变成灾难。

@@ -96,7 +96,7 @@ Output:
 30 devices: 10.0 Mbps each
 ```
 
-With a whole class downloading, each device gets a tenth of what it would on its own. This is why schools put many access points in a building — each one has its own share of radio capacity for the devices near it — and why everything slows down at home when someone starts a big download.
+With a whole class downloading, each device gets a small fraction (here one thirtieth) of what it would on its own. This is why schools put many access points in a building — each one has its own share of radio capacity for the devices near it — and why everything slows down at home when someone starts a big download.
 :::
 :::
 
