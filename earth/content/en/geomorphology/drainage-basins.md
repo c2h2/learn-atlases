@@ -1,4 +1,4 @@
-A drainage basin is the natural unit of the land surface, and it is the only landscape whose geometry can be measured completely from above. Its area, its relief, the number and length of its channels, the density of its network and the shape of its hypsometric curve are all measurable from a digital elevation model in an afternoon, and they carry information about the rock, the climate, the tectonics and the time. The quantitative study of this geometry began with Horton's (Horton) attempt in 1932 to predict a basin's flood hydrograph from its channel network, and it remains the branch of geomorphology with the most beautiful and the least causal set of laws.
+A drainage basin is the natural unit of the land surface, and it is the only landscape whose geometry can be measured completely from above. Its area, its relief, the number and length of its channels, the density of its network and the shape of its hypsometric curve are all measurable from a digital elevation model in an afternoon, and they carry information about the rock, the climate, the tectonics and the time. The quantitative study of this geometry began with Horton's attempt in 1932 to predict a basin's flood hydrograph from its channel network, and it remains the branch of geomorphology with the most beautiful and the least causal set of laws.
 
 ## Horton's laws
 
@@ -7,7 +7,7 @@ The **Strahler stream order** numbers the channels from the top: a headwater cha
 $$
 R_b = \frac{N_\Omega}{N_{\Omega+1}}
 $$
-is the mean number of order-$\Omega$ channels per order-$(\Omega+1)$ channel, and the number of channels of each order falls as a geometric series, $N_\Omega = N_1 R_b^{1-\Omega}$. The **length ratio** $R_L$ and the **area ratio** $R_A$ are the corresponding ratios of the mean channel length and the mean contributing area per order. Natural values are $R_b = 3$–$5$, $R_L = 1.6$–$2.5$ and $R_A = 2$–$4$, and their constancy across two or three orders of magnitude of basin size is the **self-similarity** of drainage networks.
+is the mean number of order-$\Omega$ channels per order-$(\Omega+1)$ channel, and the number of channels of each order falls as a geometric series, $N_\Omega = N_1 R_b^{1-\Omega}$. The **length ratio** $R_L$ and the **area ratio** $R_A$ are the corresponding ratios of the mean channel length and the mean contributing area per order. Natural values are $R_b = 3$–$5$, $R_L = 1.5$–$3$ and $R_A = 3$–$6$, and their constancy across two or three orders of magnitude of basin size is the **self-similarity** of drainage networks.
 :::
 
 ::: definition Drainage density {#def-density}
@@ -15,7 +15,7 @@ The **drainage density** is the total length of channel per unit catchment area,
 $$
 D = \frac{\sum L}{A} \quad [\mathrm{km\,km^{-2}}],
 $$
-and it is the single most informative morphometric number, because it measures the **ratio of the channel network's extension to the hillslope area that feeds it**. Values run from 0.3–0.6 in arid or permeable terrains, through 1–2 in humid temperate landscapes, to 3–5 in highly dissected wet mountains or in soft, easily eroded mudrocks. The controls are the classic five: **erodibility** of the rock (high in mudrock, low in massive limestone or granite), **climate** (higher in humid than in arid, and higher under a wet cold climate than a warm one because of the freeze–thaw and the low evapotranspiration), **vegetation** (higher under forest than grassland in some settings and the reverse in others), **structure** (a bedrock or joint control produces a rectangular or trellis pattern with a high density along the weak beds), and **time** (a young, recently uplifted basin has a low density that increases as the network extends headward).
+and it is the single most informative morphometric number, because it measures the **ratio of the channel network's extension to the hillslope area that feeds it**. Values run from 0.3–0.6 in permeable or very dry terrains, through 1–2 in humid temperate landscapes and 3–5 in highly dissected wet mountains, to tens or even more than a hundred in badlands cut in soft, easily eroded mudrocks. The controls are the classic five: **erodibility** of the rock (high in mudrock, low in massive limestone or granite), **climate** (commonly highest in semi-arid regions, where intense rain falls on thinly covered ground, and lower both in deserts and in well-vegetated humid regions), **vegetation** (a dense cover protects the soil and lowers the density), **structure** (a bedrock or joint control produces a rectangular or trellis pattern with a high density along the weak beds), and **time** (a young, recently uplifted basin has a low density that increases as the network extends headward).
 :::
 
 ::: example Measuring a basin {#ex-horton}
@@ -27,13 +27,13 @@ R_b(2\to3) = \frac{48}{12} = 4.0, \quad
 R_b(3\to4) = \frac{12}{3} = 4.0, \quad
 R_b(4\to5) = \frac{3}{1} = 3.0,
 $$
-so the mean is $4.0$ and the network is an almost textbook Hortonian one. With $R_b = 4$ exactly and one fifth-order stream, the expected numbers are
+so the mean is $3.7$ and the network is an almost textbook Hortonian one. With $R_b = 4$ exactly and one fifth-order stream, the expected numbers are
 $$
 N_4 = 4, \quad N_3 = 16, \quad N_2 = 64, \quad N_1 = 256,
 $$
-against the observed 3, 12, 48 and 190. The observed network is **poorer in low-order channels than the ideal**, which is the usual direction of the departure and has three causes: headwater channels are the hardest to map and the most often missed, so the low-order counts are biased low; the headward-eroding tips of the network are **not yet in equilibrium** with the ideal; and a real basin's headwalls are **hillslopes**, not channels, so the lowest orders are incomplete by construction.
+against the observed 3, 12, 48 and 190. The observed counts are three quarters of the ideal at every order from the fourth down, so the whole shortfall comes from the single step at the top, where there are 3 fourth-order streams instead of 4; with numbers so small, that is no more than chance. A shortfall **confined to the low orders** is the more usual departure and has three causes: headwater channels are the hardest to map and the most often missed, so the low-order counts are biased low; the headward-eroding tips of the network are **not yet in equilibrium** with the ideal; and a real basin's headwalls are **hillslopes**, not channels, so the lowest orders are incomplete by construction.
 
-The practical number is $R_b$, and its value is diagnostic. A bifurcation ratio of 3–5 is the normal range for a basin shaped by uniform processes. A ratio **above 6** means the network is **dendritic and inefficient**, typical of a recently uplifted or recently deglaciated area whose channels have not yet linked up. A ratio **below 3** means an **anastomosed or low-order** network, typical of a delta, a karst, or a basin whose channels are controlled by a sparse joint set.
+The practical number is $R_b$, and its value is diagnostic. A bifurcation ratio of 3–5 is the normal range for a basin shaped by uniform processes. A ratio **well above 5** usually means **structural control**: in belts of steeply dipping strata many short tributaries enter a long trunk stream without joining one another, and the basins are narrow and elongate. A ratio **close to 2** is near the lower limit, since it takes at least two streams to make one of the next order, and is found only in small samples or in very simply branched networks.
 :::
 :::
 
@@ -42,17 +42,17 @@ f: 256*exp(1.386*(1-x))
 x: 1, 5
 y: 0, 300
 labels: \text{number of streams}
-caption: The number of streams per order for a basin with $R_b = 4$ and 256 first-order streams, drawn as a continuous exponential $N = 256\times4^{1-\Omega}$. The straight line on a log-linear plot is Horton's first law, and its slope is $\ln R_b$. The linearity over four orders of magnitude of stream number is the empirical fact that has never been derived from a mechanism: no model of channel initiation predicts a constant bifurcation ratio from first principles, and the models that come closest — the random-network and optimal-channel theories of Shreve (Shreve) and of Leopold and Langbein (Langbein) — reproduce it as a statistical consequence of a maximum-entropy or minimum-power assumption rather than as a dynamical law. The constancy of $R_b$ is therefore a statement that drainage networks are **statistically self-similar**, and it is one of the most robust patterns in the Earth sciences.
+caption: The number of streams per order for a basin with $R_b = 4$ and 256 first-order streams, drawn as a continuous exponential $N = 256\times4^{1-\Omega}$. The straight line on a log-linear plot is Horton's first law, and its slope is $\ln R_b$. The linearity, which in large basins holds over several orders of magnitude of stream number, is the empirical fact that has never been derived from a mechanism: no model of channel initiation predicts a constant bifurcation ratio from first principles, and the models that come closest — the random-network and optimal-channel theories of Shreve, of Leopold and Langbein and of Rodríguez-Iturbe and colleagues — reproduce it as a statistical consequence of a maximum-entropy or minimum-power assumption rather than as a dynamical law. The constancy of $R_b$ is therefore a statement that drainage networks are **statistically self-similar**, and it is one of the most robust patterns in the Earth sciences.
 :::
 
 ::: history
-The quantitative description of drainage basins begins with **Horton** (Horton), whose 1933 paper in the *Journal of the Franklin Institute* proposed the geometric series of stream numbers, the bifurcation ratio, the drainage density and the infiltration capacity that still carry his name, all in the service of predicting the flood hydrograph of an ungauged catchment. **Strahler** (Strahler) supplied the ordering system of 1952, the hypsometric analysis of 1952, and the quantitative synthesis of 1964 that made the whole apparatus standard. **Shreve** (Shreve) showed in 1966–69 that Horton's laws and the random-topological model of a network are statistically indistinguishable, which was the first serious challenge to the idea that the ratios are dynamically determined, and **Leopold and Langbein's** (Langbein) 1962 paper on the minimum-variance hypothesis offered the alternative that a network arranges itself to distribute energy at a uniform rate per unit length. The **drainage-density** controls were established by **Gregory and Walling** (Walling) in 1968 and by **Morisawa** (Morisawa), and the **channel-initiation threshold** by **Smith and Von Seckach**, **Montgomery and Dietrich** (Dietrich) and **Tucker and Bras** (Bras). The **TOPMODEL** index is Beven and Kirkby's (Kirkby) 1979 paper, which turned a topographic index into a predictive hydrological model. The **sediment cascade** and the **legacy sediment** concepts are the work of **Hubble, Reid and Sear** (Sear), of **Trimble** (Trimble) whose 1974 and 1999 papers on the southern American fall-line stores founded the field, and of **Van Oost, Verheggen, Heckelmann and the Van Rompaey school** using caesium-137. The **self-similarity** of river networks and its relation to critical phenomena is the work of **Rigon, Rodriguez-Iturbe, Maritan, La Barbera and Banavar** (Iturbe) in 1994.
+The quantitative description of drainage basins begins with **Horton**, whose papers of 1932 and 1933 introduced the drainage density and the infiltration capacity and whose long paper of 1945 in the *Bulletin of the Geological Society of America* set out the geometric series of stream numbers and lengths that still carry his name, all in the service of linking the form of a catchment to its runoff. **Strahler** supplied the ordering system of 1952, the hypsometric analysis of 1952, and the quantitative synthesis of 1964 that made the whole apparatus standard. **Shreve** showed in 1966–69 that Horton's laws and the random-topological model of a network are statistically indistinguishable, which was the first serious challenge to the idea that the ratios are dynamically determined, and **Leopold and Langbein's** 1962 paper on entropy in landscape evolution offered the alternative that a network arranges itself to distribute energy at a uniform rate per unit length. The **drainage-density** controls were established by **Melton** in 1957 and by **Gregory and Walling** in 1968, and the **channel-initiation threshold** by **Smith and Bretherton** in 1972, **Montgomery and Dietrich** in 1988 and **Tucker and Bras** in 1998. The **TOPMODEL** index is from Beven and Kirkby's 1979 paper, which turned a topographic index into a predictive hydrological model. The **sediment cascade** and the **legacy sediment** concepts are above all the work of **Trimble**, whose studies of the Southern Piedmont in 1974 and of Coon Creek, Wisconsin, in 1981 and 1999 founded the field, and of **Walter and Merritts**, who in 2008 described the sediment stored behind the mill dams of the eastern United States; **Walling**, **Van Oost** and others have traced eroded soil with caesium-137. The **self-similarity** of river networks and its relation to optimality and critical phenomena is the work of **Tarboton, Bras, Rodríguez-Iturbe, Rinaldo, Rigon and Maritan** from the late 1980s through the 1990s.
 :::
 
 ## Shape, relief and the hypsometric curve
 
 ::: definition Basin shape indices {#def-shape}
-The **elongation ratio** is $R_e = 2\sqrt{A/\pi}/L_\text{max}$, which is 1 for a circle and 0.71 for a square; a low value means an elongate basin that drains efficiently and gives a **flashy, peaked** flood hydrograph, and a high value means a compact basin that gives a **broad, delayed** one. The **circularity ratio** is the ratio of the basin's area to that of a circle of the same perimeter, and the **form factor** is $A/L_c^2$ for the axial length $L_c$. The **sinuosity** of the main channel is its length divided by the valley's axial length. These indices are used in engineering hydrology to build a unit hydrograph for an ungauged catchment, and they are the reason a flood can be forecast from a map.
+The **elongation ratio** is $R_e = 2\sqrt{A/\pi}/L_\text{max}$, which is 1 for a circle and 0.80 for a square, measured along its diagonal; a low value means an elongate basin whose tributaries deliver their water one after another and give a **broad, delayed** flood hydrograph, and a high value means a compact basin that gives a **flashy, peaked** one. The **circularity ratio** is the ratio of the basin's area to that of a circle of the same perimeter, and the **form factor** is $A/L_c^2$ for the axial length $L_c$. The **sinuosity** of the main channel is its length divided by the valley's axial length. These indices are used in engineering hydrology to build a unit hydrograph for an ungauged catchment, and they are the reason a flood can be forecast from a map.
 :::
 
 ::: definition The hypsometric curve {#def-hypsometry}
@@ -60,7 +60,7 @@ The **hypsometric curve** is the cumulative distribution of a basin's elevations
 $$
 HI = \frac{\bar{z} - z_\text{min}}{z_\text{max} - z_\text{min}},
 $$
-and it is a measure of how much of the basin's original mass has been removed. Strahler (Strahler) interpreted $HI > 0.6$ as **youthful**, $0.35$–$0.6$ as **mature** and $< 0.35$ as **monadnock** or old-age, on the argument that a young basin has most of its area near the original high surface and an old one has most of it near the base level. The interpretation has been repeatedly qualified: the hypsometric integral depends on the **uplift and erosion history**, on the **lithological structure** — a basin underlain by a resistant cap rock over soft shale has a high integral whatever its age — and on the **shape of the initial surface**, so that a high integral may mean a young basin, a resistant lid, or a recently tilted fault block.
+and it is a measure of how much of the basin's original mass has been removed. Strahler interpreted $HI > 0.6$ as **youthful**, $0.35$–$0.6$ as **mature** and $< 0.35$ as **monadnock** or old-age, on the argument that a young basin has most of its area near the original high surface and an old one has most of it near the base level. The interpretation has been repeatedly qualified: the hypsometric integral depends on the **uplift and erosion history**, on the **lithological structure** — a basin underlain by a resistant cap rock over soft shale has a high integral whatever its age — and on the **shape of the initial surface**, so that a high integral may mean a young basin, a resistant lid, or a recently tilted fault block.
 :::
 
 ::: example Reading a basin's age from its shape {#ex-hypsometry}
@@ -70,16 +70,16 @@ $$
 HI_A = \frac{890 - 180}{1420 - 180} = \frac{710}{1240} = 0.57, \qquad
 HI_B = \frac{410 - 180}{1240} = 0.19 .
 $$
-Basin A is **mature to youthful**, with most of its area still high, and it has a **dense** channel network and a low bifurcation ratio. Basin B is **old**, with 81 per cent of its mass removed, and it has a **sparse** network and a high bifurcation ratio.
+Basin A is **mature to youthful**, with much of its area still high, and it has a **dense** channel network. Basin B is **old**, with 81 per cent of its mass removed, and it has a **sparse** network. Both bifurcation ratios lie in the normal range of 3–5 and the difference between them means little.
 
-The two readings are consistent and they tell a single story. Basin A is being **actively dissected**: its high hypsometric integral and its dense network mean that channels have extended headward into a surface that has not yet been lowered much, and its low $R_b$ means the network is still linking up. Basin B is a **relict, low-relief erosional surface** — a **peneplain** or a **pediment** — whose channels have cut down to a low level, whose interfluves have been reduced to remnants, and whose network is sparse because the remaining hillslopes are short and the channels are widely spaced and well linked.
+The two readings are consistent and they tell a single story. Basin A is being **actively dissected**: its high hypsometric integral and its dense network mean that channels have extended headward into a surface that has not yet been lowered much. Basin B is a **relict, low-relief erosional surface** — a **peneplain** or a **pediment** — whose channels have cut down to a low level, whose interfluves have been reduced to remnants, and whose network is sparse because the gentle slopes that remain can shed their water without cutting many channels.
 
 The alternative reading to exclude is **lithology**. A basin under a resistant cap rock keeps a high integral for a long time, and a basin in soft mudrock reaches a low integral quickly; and a dense network can mean soft rock rather than active dissection. The discriminator is the **channel-head gradient and the sediment flux**: an actively dissecting basin exports a high sediment load with a coarse bedload, and a relict one exports little and carries a fine, reworked, sometimes pedogenic load. The second discriminator is the **cosmogenic denudation rate**, which in Basin A should be several times that in Basin B.
 :::
 :::
 
 ::: example The time of concentration {#ex-tc}
-The **Kirpich (Kirpich) formula** for a catchment's time of concentration is
+The **Kirpich formula** for a catchment's time of concentration is
 $$
 t_c = 0.0195\,L^{0.77}\,S^{-0.385} \quad \text{minutes},
 $$
@@ -94,7 +94,7 @@ L = 2000\ \mathrm{m},\ S = 0.02:\quad t_c = 31\ \mathrm{min}.
 $$
 The time of concentration is the time over which the whole catchment can contribute to the peak, and it is the **duration of the design storm** in the rational method: a storm shorter than $t_c$ cannot bring the whole catchment into the peak, and a storm longer than $t_c$ wastes its later rain on a catchment that has already contributed.
 
-The urban consequence follows immediately. A 2-km catchment has a $t_c$ of 31 minutes against 89 minutes for the 8-km rural one, so a small urbanised catchment responds to a **short, intense convective storm** that a large rural catchment would average out, and its peak discharge per unit area is correspondingly larger. Paving a catchment does three things at once: it raises the runoff coefficient, it raises the peak, and — because pipes and culverts are faster than overland flow — it **shortens** $t_c$, which shifts the design storm to a shorter, more intense, and therefore rarer event. A drainage system designed on the rural $t_c$ will be overwhelmed by exactly the storms that the urbanised catchment is now most sensitive to.
+The urban consequence follows immediately. A 2-km catchment has a $t_c$ of 31 minutes against 89 minutes for the 8-km rural one, so a small urbanised catchment responds to a **short, intense convective storm** that a large rural catchment would average out, and its peak discharge per unit area is correspondingly larger. Paving a catchment does three things at once: it raises the runoff coefficient, it raises the peak, and — because pipes and culverts are faster than overland flow — it **shortens** $t_c$, which shifts the design storm to a shorter and therefore more intense rain of the same return period. A drainage system designed on the rural $t_c$ will be overwhelmed by exactly the storms that the urbanised catchment is now most sensitive to.
 
 The caution is that Kirpich's formula was fitted to **steep rural agricultural catchments in Tennessee** and that it performs badly on flat, urbanised or channel-dominated catchments, where the travel time is set by the pipe network rather than by the topography. Its value in geomorphology is not as a predictor but as a **dimensional statement**: the response time of a landscape scales as $L^{0.77}$ and $S^{-0.385}$, so a basin's flood response is set by its **shape and relief** — which is why the morphometric indices of the last two sections are engineering hydrology as well as geomorphology.
 :::
@@ -117,13 +117,13 @@ The **storage rate** is the difference,
 $$
 3.0\times10^{6} - 4\times10^{5} = 2.6\times10^{6}\ \mathrm{t\,yr^{-1}},
 $$
-which over $6\times10^{8}\ \mathrm{m^2}$ is $4.3\ \mathrm{t\,ha^{-1}\,yr^{-1}}$ of net accumulation on the valley floors and floodplain. A store of $10^{8}\ \mathrm{t}$ would be filled in
+which over $6\times10^{8}\ \mathrm{m^2}$ is $43\ \mathrm{t\,ha^{-1}\,yr^{-1}}$ averaged over the catchment, and far more on the valley floors and floodplain where it would have to accumulate. A store of $10^{8}\ \mathrm{t}$ would be filled in
 $$
 \frac{10^{8}}{2.6\times10^{6}} = 38\ \mathrm{yr},
 $$
 which is far shorter than the age of any floodplain — so the store is **not** filling, and either the erosion estimate is too high, or the floodplain is being reworked and its older sediment is being carried out, or the "missing" sediment is going to a reservoir or a lake that is not in the budget.
 
-That contradiction is the point of the exercise. A sediment budget that does not close is the normal condition, and the discrepancy is the most informative number in it. The three usual resolutions are that the **hillslope erosion estimate is a gross plot-scale number** that over-counts the material that never leaves the field; that the **floodplain is a source as well as a sink**, being eroded on the outside of bends while it aggrades on the inside; and that the **catchment is not in equilibrium**, so that the load at the outlet is the legacy of a stored sediment pulse from a previous land use or a previous climate, released over centuries. In England, France and the eastern United States the last of these dominates: the rivers are still draining the sediment of the nineteenth-century mouldboard plough, and their present load will continue to rise for decades even if erosion at the source is stopped today.
+That contradiction is the point of the exercise. A sediment budget that does not close is the normal condition, and the discrepancy is the most informative number in it. The three usual resolutions are that the **hillslope erosion estimate is a gross plot-scale number** that over-counts the material that never leaves the field; that the **floodplain is a source as well as a sink**, being eroded on the outside of bends while it aggrades on the inside; and that the **catchment is not in equilibrium**, so that the load at the outlet is the legacy of a stored sediment pulse from a previous land use or a previous climate, released over centuries. In England, France and the eastern United States the last of these dominates: the rivers are still draining the sediment of the nineteenth-century mouldboard plough, and their load may stay high for decades even if erosion at the source is stopped today.
 :::
 :::
 
@@ -157,7 +157,7 @@ The hillslopes that supply the network are in [[geomorphology/hillslopes]] and t
 
 ## Exercises
 
-::: exercise Bifurcation ratio {level=1 check="4"}
+::: exercise Bifurcation ratio {level=1 check="3.9"}
 A basin has 120 first-order, 30 second-order, 8 third-order and 2 fourth-order streams. Find the mean bifurcation ratio.
 ::: solution
 $120/30 = 4.0$, $30/8 = 3.75$, $8/2 = 4.0$; the mean is $3.9$, a normal value. The network is in equilibrium with its processes.
@@ -179,14 +179,14 @@ $HI = (407 - 120)/(940 - 120) = 287/820 = 0.35$. A mature to old basin, with abo
 :::
 
 ::: exercise Elongation {level=2}
-Two basins of $400\ \mathrm{km^2}$ have maximum lengths of 40 km and 22 km. Find their elongation ratios and say which gives the flashier flood.
+Two basins of $400\ \mathrm{km^2}$ have maximum lengths of 40 km and 24 km. Find their elongation ratios and say which gives the flashier flood.
 ::: solution
 For the circle of the same area, $2\sqrt{A/\pi} = 2\sqrt{400/\pi} = 22.6\ \mathrm{km}$.
 $$
 R_{e,1} = \frac{22.6}{40} = 0.56 \quad(\text{elongate}); \qquad
-R_{e,2} = \frac{22.6}{22} = 1.03 \quad(\text{circular}).
+R_{e,2} = \frac{22.6}{24} = 0.94 \quad(\text{nearly circular}).
 $$
-The **circular** basin gives the flashier flood, because water falling anywhere in it is at most a short distance from the outlet and the contributions arrive together. The elongate basin's hydrograph is broad and delayed, because the upstream half's water arrives hours after the downstream half's. This is why the shape indices are used to build unit hydrographs for ungauged catchments.
+The **nearly circular** basin gives the flashier flood, because water falling anywhere in it is at most a short distance from the outlet and the contributions arrive together. The elongate basin's hydrograph is broad and delayed, because the upstream half's water arrives hours after the downstream half's. This is why the shape indices are used to build unit hydrographs for ungauged catchments.
 :::
 :::
 
@@ -200,9 +200,9 @@ $\tan 4^\circ = 0.0699$, so $a/\tan\beta = 120/0.0699 = 1717$ and $\ln 1717 = 7.
 ::: exercise A network that is not Hortonian {level=2}
 A basin's channel network gives $R_b = 8.5$ for the first three orders and 2.1 for the last two. What is happening?
 ::: solution
-Two different regimes are present. The **high low-order ratio of 8.5** means that many first- and second-order channels feed each third-order channel — a **dendritic, inefficient, poorly linked** headwater network, typical of a recently uplifted or recently deglaciated area, or of a soft-rock landscape whose headwalls are still extending. The **low high-order ratio of 2.1** means that the trunk stream is fed by few large tributaries, which is typical of a basin whose lower orders are **structurally controlled** — a trellis or rectangular pattern in which the tributaries enter along a joint set or a weak bed — or of a basin whose lower trunk has been **superimposed** on an older pattern.
+Two different regimes are present. The **high low-order ratio of 8.5** means that many first- and second-order channels feed each third-order channel, most of them entering it directly without first joining one another. That is typical of **structural control** — a trellis pattern in steeply dipping strata, in which short tributaries run down the sides of long strike valleys — or of parallel gullies on a uniform steep slope. The **low high-order ratio of 2.1** is close to the lower limit of 2, and means that the trunk is formed by the pairwise union of a few large tributaries; with only a handful of streams at these orders it also carries little statistical weight.
 
-The interpretation is a basin with an **unfinished headward network** above a **structurally controlled trunk**, and the test is the drainage pattern on the map: a trellis or rectangular pattern in the lower part and a dendritic pattern above would confirm it, and a DEM hillshade would show it immediately.
+The interpretation is a basin with **structurally controlled headwaters** above a **simply branched trunk**, and the test is the drainage pattern on the map: a trellis or parallel pattern in the upper part and a dendritic pattern below would confirm it, and a DEM hillshade would show it immediately.
 :::
 :::
 
@@ -224,6 +224,6 @@ The load is rising while the source is not, so the extra sediment is coming from
 
 Three observations confirm the diagnosis. The **caesium-137 activity** of the channel's bedload should be low, because caesium-137 dates from 1954 and a low activity means the sediment came from below the 1954 layer — that is, from pre-1950 stored alluvium. The **channel cross-section** should be **deepening** at surveyed sections, which is the direct evidence of incision into the store. And the **sediment rating curve** should show a rising hysteresis within each flood, with the concentration higher on the rising limb, which is the signature of a supply that is being scoured out rather than delivered from the hillslopes.
 
-The consequence is the uncomfortable one for policy: because the store is large and the release is slow, the river's sediment load, and the eutrophication and the habitat damage that go with it, will **continue to rise for decades** even if the hillslope erosion were reduced to zero tomorrow. The only lever that acts quickly is to break the **connectivity** — to reconnect the floodplain, to build setbacks, to hold sediment in the hollows — rather than to try to reduce the erosion at its source.
+The consequence is the uncomfortable one for policy: because the store is large and the release is slow, the river's sediment load, and the eutrophication and the habitat damage that go with it, will **stay high for decades** even if the hillslope erosion were reduced to zero tomorrow. The only lever that acts quickly is to break the **connectivity** — to reconnect the floodplain, to build setbacks, to hold sediment in the hollows — rather than to try to reduce the erosion at its source.
 :::
 :::

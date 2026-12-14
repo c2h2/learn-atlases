@@ -15,7 +15,7 @@ so a rising flood grows **mostly deeper** and appreciably faster, and barely wid
 :::
 
 ::: definition Resistance and the Manning equation {#def-manning}
-The mean velocity of a uniform open-channel flow is given by the Manning (Manning) formula
+The mean velocity of a uniform open-channel flow is given by the Manning formula
 $$
 u = \frac{1}{n}\,R^{2/3}\,S^{1/2}, \qquad R = \frac{A}{P},
 $$
@@ -39,7 +39,7 @@ $$
 $$
 Q = 129\times0.95 = 123\ \mathrm{m^3\,s^{-1}} .
 $$
-The velocity of 0.95 m/s is enough to move sand up to about 2 mm as bedload and to keep silt in suspension, so this is a **sandy meandering river** — which is consistent with the wide, shallow, low-slope geometry.
+The velocity of 0.95 m/s is more than enough to move sand as bedload and to keep silt in suspension, so this is a **sandy meandering river** — which is consistent with the wide, shallow, low-slope geometry.
 
 The exercise's caution is the sensitivity to $n$. Had $n$ been taken as 0.03 instead of 0.035, the velocity would be 1.11 m/s and the discharge 143 m³/s, seventeen per cent higher, and the reconstructed palaeodischarge of an ancient channel would be wrong by the same amount with no indication from the rock. This is why palaeohydraulic reconstructions quote widths and depths, which are preserved, and treat the discharge as an order of magnitude, which is not.
 :::
@@ -50,7 +50,7 @@ f: 25*exp(0.51*ln(x/100))
 x: 10, 20000
 y: 0, 400
 labels: \text{bankfull width}
-caption: Bankfull channel width as a function of discharge, $W = 25\,(Q/100)^{0.51}$ calibrated on a large meandering river with $W = 25\ \mathrm{m}$ at $Q = 100\ \mathrm{m^3\,s^{-1}}$. The curve is a power law with an exponent near one half, so a hundredfold increase in discharge gives a tenfold increase in width. The same plot drawn for depth (exponent 0.4, a factor of 6) and for velocity (exponent 0.1, a factor of 1.5) shows the whole downstream strategy of a river: it grows **wider**, not faster. The scatter about the curve is a factor of two to three and is largest for anabranching and braided rivers, whose "width" must be shared between channels, and for rivers constrained by valley walls or by engineering, where the exponent collapses toward zero and the river grows deeper and faster instead.
+caption: Bankfull channel width as a function of discharge, $W = 25\,(Q/100)^{0.51}$ drawn for an illustrative meandering river with $W = 25\ \mathrm{m}$ at $Q = 100\ \mathrm{m^3\,s^{-1}}$. The curve is a power law with an exponent near one half, so a hundredfold increase in discharge gives a tenfold increase in width. The same plot drawn for depth (exponent 0.4, a factor of 6) and for velocity (exponent 0.1, a factor of 1.5) shows the whole downstream strategy of a river: it grows **wider**, not faster. The scatter about the curve is a factor of two to three and is largest for anabranching and braided rivers, whose "width" must be shared between channels, and for rivers constrained by valley walls or by engineering, where the exponent collapses toward zero and the river grows deeper and faster instead.
 :::
 
 ## Meanders and their migration
@@ -72,12 +72,12 @@ $$
 $$
 and if each sweep is followed by 3 m of aggradation the total time is $7\times400 = 2800\ \mathrm{yr}$ — but only if the aggradation rate is $3\ \mathrm{m}/400\ \mathrm{yr} = 7.5\ \mathrm{mm\,yr^{-1}}$, which is a fast-filling basin.
 
-The more likely reading is that the belt **did not aggrade much** during the sweeps, because a meandering river that aggrades steepens its slope, becomes unstable and switches. The 20 m of alluvium is therefore more likely a **stack of separate storeys** separated by abandonment surfaces and palaeosols, each storey built in a few thousand years, with the whole complex representing tens of thousands of years and several avulsions rather than one continuous aggradation. The field test is the **number of palaeosols and of oxbow-fill lenses** between the storeys: seven storeys with seven soils is seven separate channel belts, and one storey with no soils is one aggrading belt.
+The more likely reading is that the belt **did not aggrade much** during the sweeps, because a meandering river that aggrades raises itself above its floodplain, becomes unstable and avulses. The 20 m of alluvium is therefore more likely a **stack of separate storeys** separated by abandonment surfaces and palaeosols, each storey built in a few thousand years, with the whole complex representing tens of thousands of years and several avulsions rather than one continuous aggradation. The field test is the **number of palaeosols and of oxbow-fill lenses** between the storeys: seven storeys with seven soils is seven separate channel belts, and one storey with no soils is one aggrading belt.
 :::
 :::
 
 ::: history
-The quantitative study of rivers begins with **du Buerg** and **Chezy**, whose coefficient of 1769 is the first resistance law, and with **Humphris and Manning**, whose 1880–90 formula is still the engineering standard. The **regime theory** — the idea that an alluvial channel adjusts its width, depth and slope to a stable relation with its discharge and sediment — is the work of **Lacey** (Lacey) in India in 1929 and of **Altul, Levin and Schoklitsch**, and it was superseded by the dimensional and hydraulic-geometry analysis of **Leopold and Maddock** (Maddock) in 1953, whose downstream and at-a-station exponents are still quoted verbatim. **Leopold and Wolman's** (Wolman) 1957 paper on channel pattern made the braided–meandering transition a function of stream power and load, and **Leopold, Emmett and MyRisch** (Leopold) in 1966 established the **bankfull** as the effective formative discharge. The helical-flow theory of bend scour is the classic of **Rozovski** (Rozovski) in 1957 and **Engelund** (Engelund), and the theory of meander growth and cutoff is the work of **Howard and Knutson** (Knutson) in 1984. The **stream-power incision law** and the analysis of the long profile are the synthesis of **Howard, Seidl and Dietrich** (Dietrich) in 1994 and of **Whipple and Dietrich**, and the knickpoint analysis is due to **Snider, Stock, van der Woerd and Kirby** (Kirby). The **alluvial architecture** of preserved channels — the storey, the ribbon, the lens, the compound bar — is the work of **Miall** (Miall), of **Allen** and of **Friend, Allen and Bridge**, and the **meander-belt width to channel width** relation used in reservoir modelling is the synthesis of **Leeder** (Leeder) in 1973 and of **Bridge and DiBlasco** in 2015. The underfit valley is a classic observation of the glacial geomorphologists **Chamberlin, Salisbury and Johnson**.
+The quantitative study of rivers begins with **du Buat** and with **Chézy**, whose formula of 1769 is the first resistance law, and with **Manning**, whose formula, presented in 1889, is still the engineering standard. The **regime theory** — the idea that an alluvial channel adjusts its width, depth and slope to a stable relation with its discharge and sediment — is the work of **Kennedy** in 1895 and **Lacey** in 1929 on the canals of British India, and it was extended to natural rivers by the hydraulic-geometry analysis of **Leopold and Maddock** in 1953, whose downstream and at-a-station exponents are still quoted verbatim. **Leopold and Wolman's** 1957 paper on channel pattern made the braided–meandering transition a function of slope and bankfull discharge, and **Wolman and Miller** in 1960 argued that flows of moderate size and frequency, near **bankfull**, do most of the work. The helical-flow theory of bend scour is the classic of **Rozovskii** in 1957 and **Engelund** in 1974, and the theory of meander growth and cutoff is the work of **Ikeda, Parker and Sawai** in 1981 and of **Howard and Knutson** in 1984. The **stream-power incision law** and the analysis of the long profile are the work of **Howard and Kerby** in 1983, of **Howard** in 1994 and of **Whipple and Tucker** in 1999, and the modern analysis of channel steepness and knickpoints is due to **Snyder, Whipple, Kirby, Wobus and Crosby** in the following decade. The **alluvial architecture** of preserved channels — the storey, the ribbon, the lens, the compound bar — is the work of **Allen**, of **Friend**, of **Miall** and of **Bridge**, and the empirical relations between channel depth, channel width and **meander-belt width** used in reservoir modelling were assembled by **Leeder** in 1973, **Williams** in 1986 and **Bridge and Mackey** in 1993. The underfit stream was recognised by **Davis** and studied systematically by **Dury** in the 1950s and 1960s.
 :::
 
 ::: example The effective discharge {#ex-effective}
@@ -96,7 +96,7 @@ Q\ (\mathrm{m^3\,s^{-1}}) & \text{days} & Q^2\times\text{days} & \text{share} \\
 $$
 The **1000-m³/s flood, which runs for three days in 365 — less than one per cent of the year — carries 48 per cent of the sediment**. The two largest classes together, occupying four per cent of the year, carry 78 per cent of the load, and the river's ordinary flows, which occupy 96 per cent of the year, carry 22 per cent.
 
-The **effective discharge** — the discharge at which the sediment-transport capacity is maximised over the flow-duration distribution — therefore lies at the top of the distribution, and its position depends on the **exponent of the rating** and on the **shape of the tail** of the flow-duration curve. With a rating exponent of 2 and a duration curve that falls as a power law, the effective discharge is commonly the 1–2-year flood, which is why the **bankfull** geometry is the formative one; but in a catchment with a steeper rating (exponent 3, typical of a bedload river whose capacity rises steeply with slope) the effective discharge moves to the 10–20-year flood, and the channel then forms to a flow much larger than bankfull and is overtopped in every ordinary flood.
+The **effective discharge** — the discharge at which the sediment-transport capacity is maximised over the flow-duration distribution — therefore lies at the top of the distribution, and its position depends on the **exponent of the rating** and on the **shape of the tail** of the flow-duration curve. With a rating exponent of 2 and a duration curve that falls as a power law, the effective discharge is commonly the 1–2-year flood, which is why the **bankfull** geometry is the formative one; but in a catchment with a steeper rating (exponent 3, typical of a bedload river whose capacity rises steeply with slope) the effective discharge moves to the 10–20-year flood, and the channel then forms to a rare, large flow and is seldom overtopped by ordinary floods.
 
 The consequence for the landscape is that a river's form, its valley and its deposit are built by events that a field party will never see, and that a five-year measurement programme measures a river that does no work. The consequence for the rock record is that a channel sandstone's grain size records the **largest** flow that the bed could move, not the average one, and that a floodplain's mud is the deposit of the 96 per cent of the time when nothing else happens.
 :::
@@ -105,7 +105,7 @@ The consequence for the landscape is that a river's form, its valley and its dep
 ## The long profile
 
 ::: definition Grade, concavity and knickpoints {#def-long-profile}
-A river at **grade** has a long profile that is smooth, concave-up and just steep enough to transport its load, and it is the profile that a river tends toward when its sediment supply and its water discharge are steady. The concavity arises because the **unit stream power** $\omega = \rho g Q S$ must be roughly constant for a uniform bed material, and since $Q$ grows downstream, $S$ must fall. The resulting profile is a power law $y \propto x^{1/\nu}$ with $\nu \approx 0.45$–$0.6$, and a **knickpoint** is a break in it — a reach of locally steepened gradient — caused by a fall of base level, a change in rock strength, an uplift, or a change in sediment supply. A knickpoint **migrates upstream** by incision at its head, and its position and steepness record the timing and the magnitude of the perturbation that made it.
+A river at **grade** has a long profile that is smooth, concave-up and just steep enough to transport its load, and it is the profile that a river tends toward when its sediment supply and its water discharge are steady. The concavity arises because the **unit stream power** $\omega = \rho g Q S/W$ must be roughly constant for a uniform bed material, and since $Q/W$ grows downstream, $S$ must fall. The gradient of the resulting profile falls as a power of the drainage area, $S \propto A^{-\theta}$ with $\theta \approx 0.4$–$0.6$, and a **knickpoint** is a break in it — a reach of locally steepened gradient — caused by a fall of base level, a change in rock strength, an uplift, or a change in sediment supply. A knickpoint **migrates upstream** by incision at its head, and its position and steepness record the timing and the magnitude of the perturbation that made it.
 :::
 
 ::: example A knickpoint's history {#ex-knickpoint}
@@ -113,17 +113,17 @@ A river's long profile is smooth and concave below a knickpoint and smooth and c
 ::: solution
 With $E = K_u A^m S^n$ and the same drainage area at the knickpoint and just downstream of it, the incision rate scales as $S^{1.3}$, so
 $$
-\frac{E_\text{knick}}{E_\text{down}} = \left(\frac{0.06}{0.008}\right)^{1.3} = 7.5^{1.3} = 13.6,
+\frac{E_\text{knick}}{E_\text{down}} = \left(\frac{0.06}{0.008}\right)^{1.3} = 7.5^{1.3} = 13.7,
 \qquad
-E_\text{knick} = 13.6\times0.12 = 1.6\ \mathrm{mm\,yr^{-1}} .
+E_\text{knick} = 13.7\times0.12 = 1.6\ \mathrm{mm\,yr^{-1}} .
 $$
 An incision rate of 1.6 mm/yr is an order of magnitude faster than the downstream reach, which is exactly what a knickpoint is: a reach where the river is cutting down fast enough to remove the perturbation.
 
-The time since the perturbation cannot be obtained from the step height alone, because the knickpoint **also migrates upstream** as it consumes the step. If the knickpoint has retreated 60 km from the mouth and the retreat rate is comparable to the incision rate divided by the upstream gradient, $v \approx E/S_\text{up} = 1.6\times10^{-3}/0.004 = 0.4\ \mathrm{m\,yr^{-1}}$, the retreat took
+The time since the perturbation cannot be obtained from the step height alone, because the knickpoint **also migrates upstream** as it consumes the step. A face of gradient $S_\text{knick}$ that is lowered at a rate $E$ retreats horizontally at $v = E/S_\text{knick} = 1.6\times10^{-3}/0.06 = 0.027\ \mathrm{m\,yr^{-1}}$. If the knickpoint has retreated 60 km from the mouth at this rate, the retreat took
 $$
-\frac{60\,000}{0.4} = 1.5\times10^{5}\ \mathrm{yr}.
+\frac{60\,000}{0.027} = 2.2\times10^{6}\ \mathrm{yr}.
 $$
-A 150-kyr-old perturbation — a fall of base level at the last interglacial, a terrace abandonment, a landslide dam, a rock-uplift pulse — is a normal Quaternary age, and the whole calculation is a first-order estimate that carries a factor of three.
+A perturbation some 2 million years old — a rock-uplift pulse, a drainage capture, a lasting fall of base level — would date from early in the Quaternary. The figure is a maximum, because the knickpoint moved faster when it was nearer the mouth and had a larger drainage area behind it, and the whole calculation is a first-order estimate that carries a factor of three.
 
 The observation that would change it is the **drainage area at the knickpoint**. If the knickpoint sits at a change in rock from shale to sandstone, the steepness is a **lithological** knickpoint that is stationary rather than migrating, and the retreat calculation is meaningless; the test is whether the knickpoint coincides with a lithological contact, and whether the profile above it is consistent with the downstream rock's erodibility.
 :::
@@ -140,7 +140,7 @@ A river's bankfull width doubles between two gauging stations. Roughly what has 
 - [ ] It has increased about eightfold.
 - [ ] Nothing; width does not scale with discharge.
 ::: solution
-With a downstream width exponent of about 0.5, $W \propto Q^{0.5}$, so a doubling of width means a fourfold increase in discharge. The depth will have grown by $4^{0.4} = 1.7$ and the velocity by $4^{0.1} = 1.5$, and $2\times1.7\times1.5 = 5.1$, close to four given the scatter in the exponents. The point is that a river's width is a **log-scale gauge of its discharge**, which is why a meander-belt width is the most useful single measurement in palaeohydrology.
+With a downstream width exponent of about 0.5, $W \propto Q^{0.5}$, so a doubling of width means a fourfold increase in discharge. The depth will have grown by $4^{0.4} = 1.7$ and the velocity by $4^{0.1} = 1.15$, and $2\times1.74\times1.15 = 4.0$, as it must be. The point is that a river's width is a **log-scale gauge of its discharge**, which is why a meander-belt width is the most useful single measurement in palaeohydrology.
 :::
 :::
 
@@ -152,7 +152,7 @@ The flows and the bedforms are in [[sedimentology/sediment-transport]] and [[sed
 - A river grows downstream mostly by getting wider (exponent 0.5), somewhat deeper (0.4) and barely faster (0.1); a flood at a fixed station grows mostly deeper.
 - The Manning equation converts a channel's geometry and slope into a velocity, and its roughness coefficient is a calibration good to a factor of two at best.
 - A meander migrates by helical flow at 1–10 m/yr, its belt is 10–14 channel widths wide, and it cuts off when its neck narrows to about two widths.
-- A graded long profile is concave because the unit stream power must be roughly uniform, and a knickpoint is a migrating break in it.
+- A graded long profile is concave because the stream power per unit bed area must be roughly uniform, and a knickpoint is a migrating break in it.
 - A river's form records its bankfull flow and its inherited load, not its mean discharge and not its present climate.
 - A preserved channel's width is the scour width, its depth is a minimum, and its grain size is the bedload size.
 :::
@@ -173,7 +173,7 @@ $2^{0.3} = 1.23$, a 23 per cent increase. The depth rises by $2^{0.6} = 1.52$ an
 :::
 :::
 
-::: exercise Manning {level=1 check="1.5"}
+::: exercise Manning {level=1 check="1.48"}
 A rectangular channel 20 m wide carries water 2 m deep on a slope of $10^{-3}$ with $n = 0.03$. Find the velocity.
 ::: solution
 $R = A/P = 40/24 = 1.67\ \mathrm{m}$, and $u = (1/0.03)\times1.67^{2/3}\times(10^{-3})^{1/2} = 33.3\times1.406\times0.0316 = 1.48\ \mathrm{m\,s^{-1}}$.
@@ -190,7 +190,7 @@ $W = 540/12 = 45\ \mathrm{m}$, with a range of $540/14 = 39$ to $540/10 = 54\ \m
 ::: exercise Cutoff {level=2}
 A meander loop has a wavelength of 1400 m, a channel width of 50 m, and a migration rate of 2.5 m/yr. Estimate the wavelength-to-width ratio, and say how long the loop has been migrating before it is likely to cut off.
 ::: solution
-The wavelength-to-width ratio is $1400/50 = 28$, which is in the normal range of 10–30 for a meandering river. A loop cuts off when its neck narrows to 2–2.5 widths, that is 100–125 m. If the loop's amplitude is about a quarter of the wavelength, 350 m, and the neck began at roughly twice the amplitude, the neck must close from about 700 m to 110 m — a closure of 590 m at 2.5 m/yr, or
+The wavelength-to-width ratio is $1400/50 = 28$, about twice the 10–14 that is normal for a meandering river, so this is an unusually large, well-developed loop. A loop cuts off when its neck narrows to 2–2.5 widths, that is 100–125 m. If the loop's amplitude is about a quarter of the wavelength, 350 m, and the neck began at roughly twice the amplitude, the neck must close from about 700 m to 110 m — a closure of 590 m at 2.5 m/yr, or
 $$
 \frac{590}{2.5} = 240\ \mathrm{yr}.
 $$
@@ -220,7 +220,7 @@ u = 25\times2.5^{2/3}\times(1.35\times10^{-3})^{1/2} = 25\times1.84\times0.0367 
 $$
 The channel was therefore about 32 m wide, 2.5 m deep, flowing at about 1.7 m/s on a slope of $1.4\times10^{-3}$, with a bankfull discharge of order $135\ \mathrm{m^3\,s^{-1}}$.
 
-The uncertainties are a factor of two in width, a factor of two in depth, a factor of two in $n$, and a factor of four in discharge. The honest statement is that this was a **medium-sized meandering river of the order of the Severn or the Tweed**, and that the reconstruction is good to a factor of three in discharge — which is the normal precision of palaeohydrology and is enough to compare basins and climates but not enough to date a flood.
+The uncertainties are a factor of two in width, a factor of two in depth, a factor of two in $n$, and a factor of four in discharge. The honest statement is that this was a **medium-sized meandering river of the order of the Severn or the Tweed**, and that the reconstruction is good to a factor of three or four in discharge — which is the normal precision of palaeohydrology and is enough to compare basins and climates but not enough to date a flood.
 :::
 :::
 
@@ -229,8 +229,8 @@ A large river occupies a valley 2 km wide and 120 m deep but is itself only 300 
 ::: solution
 The river is **underfit**. Its valley was cut by a flow much larger than the present one — by the classic estimates, a meltwater discharge several to ten times the modern bankfull — under **periglacial or glacial** conditions when the catchment was bare, the annual melt volume was large, and the sediment supply was coarse. The modern river is a small, sediment-starved trickle occupying the thalweg of a valley it did not make and cannot maintain, and its coarse bedload is a **relict lag** left behind as the meltwater streams winnowed the glacial outwash.
 
-The deposit such a system leaves is diagnostic and is commonly misread. At the base is a **thick, coarse, structureless or crudely stratified gravel sheet** — the glacial outwash or the meltwater bedload — which the modern river is slowly reworking into a narrow, thin, cobble-and-boulder lag. Above it is a **thin, fine, organic-rich or palaeosol-bearing unit** of the Holocene, when the river lost its coarse load and its valley sides stabilised. The vertical succession is therefore a **coarsening-downward** or, more accurately, a **fining-upward megacycle** recording the transition from a glacial to an interglacial regime, and the modern channel's sand ribbon at the top is a fraction of a metre thick.
+The deposit such a system leaves is diagnostic and is commonly misread. At the base is a **thick, coarse, structureless or crudely stratified gravel sheet** — the glacial outwash or the meltwater bedload — which the modern river is slowly reworking into a narrow, thin, cobble-and-boulder lag. Above it is a **thin, fine, organic-rich or palaeosol-bearing unit** of the Holocene, when the river lost its coarse load and its valley sides stabilised. The vertical succession is therefore a **fining-upward megacycle** recording the transition from a glacial to an interglacial regime, and the modern channel's sand ribbon at the top is a fraction of a metre thick.
 
-The interpretation is testable: the valley-fill gravels should carry a cold-climate pollen or beetle fauna at their base, should be ice-cored or contain dropstones if they are ice-contact, and should yield an OSL or radiocarbon age at their top of 11.7 ka or older. Where they do, the modern river's competence must never be used to interpret the formation of the valley, and the "channel sand" that a reservoir modeller might expect at the base of the succession is a metre thick rather than the 120 m the valley suggests.
+The interpretation is testable: the valley-fill gravels should carry a cold-climate pollen or beetle fauna at their base, should show ice-contact deformation structures if they were laid down against the ice, and should yield an OSL or radiocarbon age at their top of 11.7 ka or older. Where they do, the modern river's competence must never be used to interpret the formation of the valley, and the "channel sand" that a reservoir modeller might expect at the base of the succession is a metre thick rather than the 120 m the valley suggests.
 :::
 :::
