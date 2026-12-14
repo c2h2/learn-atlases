@@ -9,11 +9,11 @@ P(\text{at least one in } n) = 1 - \left(1 - \frac{1}{T}\right)^{n} .
 $$
 A "100-year flood" therefore has a **10 per cent** chance in ten years, an **18 per cent** chance in twenty and a **63 per cent** chance in a century — the arithmetic that every floodplain manager must repeat and that almost no member of the public believes. Two further clarifications are permanent: the return period is a **long-run mean**, so the **waiting time** between two 100-year floods can be one year, and the **flood of record** in an $n$-year series is only the **$n$-year** flood, never the maximum possible — the largest flood in a 60-year record has a Weibull **plotting position** of
 $$
-p = \frac{i - 0.5}{n + 0.25} = \frac{0.5}{60.25} = 0.0083, \qquad T = 120\ \text{years},
+p = \frac{i}{n + 1} = \frac{1}{61} = 0.0164, \qquad T = 61\ \text{years},
 $$
-which means the record's **largest** event is by construction a **120-year** flood and says **nothing** about the 500-year one.
+which means the record's **largest** event is by construction a **61-year** flood and says **nothing** about the 500-year one.
 
-The **plotting position** itself is a choice, and the four common formulae — **Weibull** $(i-0.5)/(n+0.25)$, **Hazen** $(i-0.5)/n$, **Gringorten** $(i-0.44)/(n+0.12)$ and **Cunnane** $(i-0.30)/(n+0.04)$ — disagree by 10–20 per cent in the return period of the **largest** event, which is the only part of the curve that matters for a design. **Weibull** is unbiased for the **normal** distribution and is the international default; **Gringorten** is unbiased for the **Gumbel** and is preferred in the United Kingdom and by the **World Meteorological Organization**.
+The **plotting position** itself is a choice, and the four common formulae — **Weibull** $i/(n+1)$, **Hazen** $(i-0.5)/n$, **Gringorten** $(i-0.44)/(n+0.12)$ and **Cunnane** $(i-0.40)/(n+0.20)$ — disagree by up to a factor of two in the return period of the **largest** event, which is the only part of the curve that matters for a design. **Weibull** gives an unbiased **exceedance probability** for any distribution and is the international default; **Gringorten** is unbiased for the **Gumbel** and is preferred in the United Kingdom and by the **World Meteorological Organization**.
 :::
 
 ::: definition The extreme-value distributions and their tails {#def-ev}
@@ -38,7 +38,7 @@ and the choice is **not** a detail: on a 60-year record the **100-year** flood e
 ::: definition Partial duration series and the at-risk period {#def-pot}
 The **annual maximum** series throws away information: a year with two large floods contributes only one. The **partial duration series** (POT) or **peaks-over-threshold** (POT) method takes every independent peak above a **threshold** $x_0$, models the **arrivals** as a **Poisson** process and the **exceedances** as a **generalised Pareto** distribution, and is more **efficient** — it uses 2–3 times the information — but introduces two new choices, the **threshold** and the **independence** criterion (usually 5–14 days). The **Poisson** return period is
 $$
-T = \frac{\nu}{-\ln(1 - p)} \approx \frac{\nu}{\lambda}, \qquad \nu = \frac{\text{number of peaks}}{\text{years at risk}},
+T = \frac{1}{1 - e^{-\lambda}} \approx \frac{1}{\lambda}, \qquad \lambda = \frac{\text{number of peaks}}{\text{years at risk}},
 $$
 and the **at-risk period** matters: in a **snowmelt** regime the floods can occur only from April to June, so the "annual" exceedance probability of a given flood is **three times** its probability **within** the season, and a design that ignores the seasonality **underestimates** the seasonal hazard.
 
@@ -161,7 +161,7 @@ The **groundwater** connection is what makes low-flow management hard. A river f
 :::
 
 ::: warning A return period is a property of a model, not of a river, and a drought index is a property of a definition
-Nine errors are structural. **The distribution is chosen by the software**: the Gumbel, GEV and log-Pearson III fits to the same 50-year record differ by 30–60 per cent at the 100-year point and **cannot** be distinguished by a chi-square, **Kolmogorov–Smirnov** or **L-moment** diagnostic at that record length, so the "best-fitting" distribution is the one the **default** selected. **The record is treated as stationary**: the annual maxima of most regulated, drained, urbanised and afforested catchments have a **trend** and a **step**, and a stationary fit to a **non-stationary** series gives a design flood that is **wrong for the future** and **wrong for the past**. **The flood of record is treated as the maximum**: the largest flood in a 60-year record is a **120-year** flood by construction, and the practice of designing to "the largest we have seen" has failed more dams than any statistical error. **The paleoflood is ignored**: where the paleoflood record exists it usually **exceeds** the statistical estimate by 30–80 per cent, and a spillway designed on the statistics alone is, in a growing number of basins, **known** to be undersized. **The seasonality is ignored**: a snowmelt or cyclone regime has an **at-risk period** of three months, so the annual exceedance probability is not the seasonal one, and the design that ignores this **underestimates** the seasonal hazard by a factor of three. **The drought has no definition**: the SPI, SPEI, PDSI and the streamflow indices disagree on whether a given year was a drought, and the disagreement is **largest** in the **warm dry** climates where the answer matters most. **The lag is ignored**: a hydrological drought lags its meteorological cause by months to years, so an index computed on the **current** season **misses** the drought that is **already** in the groundwater, and the **relief** arrives after the **damage**. **The flash drought is missed**: a drought that develops in **two to three weeks** by a combination of a **high vapour-pressure deficit** and a **heat wave**, with **no** precipitation deficit, is **invisible** to every precipitation index and is the **fastest-growing** type under warming. **And the human dimension is left out**: over the **Colorado**, the **Murray–Darling**, the **Aral**, the **Jordan** and the **North China Plain** the "drought" is a **demand** that exceeds a **over-allocated** supply, and an index computed on the **natural** climate reports a **meteorological** normal while the **socio-economic** drought deepens.
+Nine errors are structural. **The distribution is chosen by the software**: the Gumbel, GEV and log-Pearson III fits to the same 50-year record differ by 30–60 per cent at the 100-year point and **cannot** be distinguished by a chi-square, **Kolmogorov–Smirnov** or **L-moment** diagnostic at that record length, so the "best-fitting" distribution is the one the **default** selected. **The record is treated as stationary**: the annual maxima of most regulated, drained, urbanised and afforested catchments have a **trend** and a **step**, and a stationary fit to a **non-stationary** series gives a design flood that is **wrong for the future** and **wrong for the past**. **The flood of record is treated as the maximum**: the largest flood in a 60-year record is a **61-year** flood by construction, and the practice of designing to "the largest we have seen" has failed more dams than any statistical error. **The paleoflood is ignored**: where the paleoflood record exists it usually **exceeds** the statistical estimate by 30–80 per cent, and a spillway designed on the statistics alone is, in a growing number of basins, **known** to be undersized. **The seasonality is ignored**: a snowmelt or cyclone regime has an **at-risk period** of three months, so the annual exceedance probability is not the seasonal one, and the design that ignores this **underestimates** the seasonal hazard by a factor of three. **The drought has no definition**: the SPI, SPEI, PDSI and the streamflow indices disagree on whether a given year was a drought, and the disagreement is **largest** in the **warm dry** climates where the answer matters most. **The lag is ignored**: a hydrological drought lags its meteorological cause by months to years, so an index computed on the **current** season **misses** the drought that is **already** in the groundwater, and the **relief** arrives after the **damage**. **The flash drought is missed**: a drought that develops in **two to three weeks** by a combination of a **high vapour-pressure deficit** and a **heat wave**, with **no** precipitation deficit, is **invisible** to every precipitation index and is the **fastest-growing** type under warming. **And the human dimension is left out**: over the **Colorado**, the **Murray–Darling**, the **Aral**, the **Jordan** and the **North China Plain** the "drought" is a **demand** that exceeds a **over-allocated** supply, and an index computed on the **natural** climate reports a **meteorological** normal while the **socio-economic** drought deepens.
 :::
 
 ::: history
@@ -201,10 +201,10 @@ $p = 1 - 0.99^{30} = 0.26$. The same arithmetic for a 20-year design life gives 
 :::
 :::
 
-::: exercise The plotting position {level=1 check="120"}
+::: exercise The plotting position {level=1 check="61"}
 Find the Weibull return period of the largest flood in a 60-year annual-maxima record.
 ::: solution
-$p = (1 - 0.5)/(60 + 0.25) = 0.0083$, so $T = 120$ years. The **record's largest event is only a 120-year flood**, and the design flood of any consequence lies beyond it.
+$p = 1/(60 + 1) = 0.0164$, so $T = 61$ years. The **record's largest event is only a 61-year flood**, and the design flood of any consequence lies beyond it.
 :::
 :::
 
@@ -218,7 +218,7 @@ $K_5 = 0.719$, so $x_5 = 250 + 90\times0.719 = 315\ \mathrm{m^{3}\,s^{-1}}$. The
 ::: exercise Peak-over-threshold {level=2 check="0.33"}
 A river's mean number of independent peaks above $400\ \mathrm{m^{3}\,s^{-1}}$ is 0.4 per year. Find the annual exceedance probability of that flood.
 ::: solution
-For a **Poisson** arrival process, $p = 1 - e^{-\lambda}$, and $e^{-0.4} = 0.670$, so $p = 0.33$ and $T = 3.0$ years. The approximation $p \approx \lambda$ is good only for small $\lambda$; at $\lambda = 0.4$ it **underestimates** the probability by 25 per cent, and the error grows as the threshold is lowered.
+For a **Poisson** arrival process, $p = 1 - e^{-\lambda}$, and $e^{-0.4} = 0.670$, so $p = 0.33$ and $T = 3.0$ years. The approximation $p \approx \lambda$ is good only for small $\lambda$; at $\lambda = 0.4$ it **overestimates** the probability by 21 per cent, and the error grows as the threshold is lowered.
 :::
 :::
 

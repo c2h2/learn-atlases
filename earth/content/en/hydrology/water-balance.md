@@ -16,13 +16,13 @@ $$
 \begin{array}{l|c|c|c}
 & \text{ocean} & \text{land} & \text{global} \\ \hline
 \text{area}\ (10^{6}\ \mathrm{km^{2}}) & 361 & 149 & 510 \\
-\text{precipitation}\ (\mathrm{mm\,yr^{-1}}) & 1273 & 715 & 996 \\
-\text{evaporation}\ (\mathrm{mm\,yr^{-1}}) & 1598 & 443 & 864 \\
+\text{precipitation}\ (\mathrm{mm\,yr^{-1}}) & 1273 & 715 & 1110 \\
+\text{evaporation}\ (\mathrm{mm\,yr^{-1}}) & 1385 & 443 & 1110 \\
 \text{runoff}\ (\mathrm{mm\,yr^{-1}}) & - & 272 & 79 \\
 \text{storage}\ (10^{3}\ \mathrm{km^{3}}) & 1.338\times10^{6} & 24.2\times10^{3}\ \text{(ice)} & 1.386\times10^{6}
 \end{array}
 $$
-so that the ocean **evaporates** more than it receives and the land **runs off** the difference — $272\ \mathrm{mm\,yr^{-1}} \times 149\times10^{6}\ \mathrm{km^{2}} = 40{,}500\ \mathrm{km^{3}\,yr^{-1}}$ — and the atmosphere's entire stock of $12{,}900\ \mathrm{km^{3}}$ turns over in $12{,}900/505{,}000 = 9.3$ days.
+so that the ocean **evaporates** more than it receives and the land **runs off** the difference — $272\ \mathrm{mm\,yr^{-1}} \times 149\times10^{6}\ \mathrm{km^{2}} = 40{,}500\ \mathrm{km^{3}\,yr^{-1}}$ — and the atmosphere's entire stock of $12{,}900\ \mathrm{km^{3}}$ turns over in $12{,}900/566{,}000\ \mathrm{yr} = 8.3$ days.
 :::
 
 ::: definition Residence time and the memory of the system {#def-residence}
@@ -30,7 +30,7 @@ For any reservoir the **residence time** is the stock divided by the throughflow
 $$
 \begin{array}{l|c|c}
 \text{reservoir} & \text{stock}\ (10^{3}\ \mathrm{km^{3}}) & \tau \\ \hline
-\text{atmospheric water vapour} & 12.9 & 9\ \text{days} \\
+\text{atmospheric water vapour} & 12.9 & 8\ \text{days} \\
 \text{rivers} & 2.1 & 19\ \text{days} \\
 \text{soil moisture} & 16.5 & 1\text{--}3\ \text{months} \\
 \text{lakes (fresh)} & 21.3 & 10\text{--}17\ \text{years} \\
@@ -67,11 +67,11 @@ The **error budget** is the part that decides whether the number means anything.
 :::
 
 ::: widget plot
-f: 996.6*exp(-x/715)
+f: 996.6*(1-exp(-x/996.6))
 x: 0, 2000
-y: 5, 1010
-labels: P\ (\text{mm/yr})
-caption: A schematic of the **Budyko** relationship between precipitation and evaporation, drawn here as the exponential approach of actual evaporation to its **water-limited** ceiling. The real Budyko curve is a function of the **aridity index** $Ep/P$ and of a single catchment parameter $\omega$ that encodes the vegetation, the soil and the seasonality — the **Fu**, **Milly**, **Gao** and **Zhang** parameterisations all fit within a few per cent of one another over the world's 1500 largest catchments. The curve's message is that **the landscape self-organises its partitioning**: over a wide range of climates the long-mean evaporation is set by the water supply where the climate is dry and by the energy supply where it is wet, and the **runoff coefficient** is therefore predictable from climate alone to within about 15 per cent. The **residual** scatter is the signal of **geology**, **vegetation**, **soil depth** and **human withdrawal**, and it is largest in the **seasonally dry** tropics and in **irrigated** basins, where the assumption of a **long-term steady state** fails.
+y: 0, 900
+labels: ET\ (\text{mm/yr})
+caption: A schematic of the **Budyko** relationship between precipitation and evaporation, drawn here as the exponential approach of actual evaporation with rising precipitation to its **energy-limited** ceiling. The real Budyko curve is a function of the **aridity index** $Ep/P$ and of a single catchment parameter $\omega$ that encodes the vegetation, the soil and the seasonality — the **Fu**, **Milly**, **Gao** and **Zhang** parameterisations all fit within a few per cent of one another over the world's 1500 largest catchments. The curve's message is that **the landscape self-organises its partitioning**: over a wide range of climates the long-mean evaporation is set by the water supply where the climate is dry and by the energy supply where it is wet, and the **runoff coefficient** is therefore predictable from climate alone to within about 15 per cent. The **residual** scatter is the signal of **geology**, **vegetation**, **soil depth** and **human withdrawal**, and it is largest in the **seasonally dry** tropics and in **irrigated** basins, where the assumption of a **long-term steady state** fails.
 :::
 
 ## Measuring the terms
@@ -108,7 +108,7 @@ $$
 $$
 and over a 1250-km² catchment the volume is $48.6\times10^{-3}\times1.25\times10^{9} = 6.1\times10^{7}\ \mathrm{m^{3}}$, or 61 million cubic metres — enough to fill 24 000 Olympic swimming pools.
 
-The answer may be wrong by 30 per cent for four reasons, and none of them is the arithmetic. **The Thiessen method assumes a linear field between gauges**, which fails wherever the precipitation has a strong **orographic** gradient: a gauge at 200 m and one at 2000 m in a westerly storm may receive 40 and 200 mm, and the polygon method assigns the intervening area the **nearer** value, with errors of 50 per cent. **Three gauges cannot resolve a convective cell**: a summer thunderstorm with a 2-km core of 80 mm may fall entirely between the gauges, and the areal error of a sparse network in **convective** rain is 20–50 per cent, against 5–10 per cent in **stratiform** rain. **Gauge undercatch** removes 5–10 per cent of a summer rain and 20–50 per cent of a winter snowfall. **And the Thiessen weights are wrong for the storm that matters**: the weights are computed for the **whole** catchment, but the **effective** area contributing to a flood is the **saturated** or **near-channel** fraction, which is not the polygon area — which is why the modern practice is to weight the gauges by the **rainfall-runoff** sensitivity rather than by the area.
+The answer may be wrong by 30 per cent for four reasons, and none of them is the arithmetic. **The Thiessen method assumes a uniform field around each gauge**, which fails wherever the precipitation has a strong **orographic** gradient: a gauge at 200 m and one at 2000 m in a westerly storm may receive 40 and 200 mm, and the polygon method assigns the intervening area the **nearer** value, with errors of 50 per cent. **Three gauges cannot resolve a convective cell**: a summer thunderstorm with a 2-km core of 80 mm may fall entirely between the gauges, and the areal error of a sparse network in **convective** rain is 20–50 per cent, against 5–10 per cent in **stratiform** rain. **Gauge undercatch** removes 5–10 per cent of a summer rain and 20–50 per cent of a winter snowfall. **And the Thiessen weights are wrong for the storm that matters**: the weights are computed for the **whole** catchment, but the **effective** area contributing to a flood is the **saturated** or **near-channel** fraction, which is not the polygon area — which is why the modern practice is to weight the gauges by the **rainfall-runoff** sensitivity rather than by the area.
 
 The remedy is **gauge-adjusted radar**, which uses the radar's **spatial** pattern and the gauges' **magnitudes**, and which has become the operational standard across most of the developed world; and, for the ungauged half of the planet's mountains, the **satellite** products, whose errors in the Himalaya, the Andes and the Ethiopian highlands are large enough that the **global water balance** is still open at the 10 per cent level.
 :::
@@ -121,7 +121,7 @@ At $h = 3.2$: $Q = 50\times2.7^{1.6} = 245\ \mathrm{m^{3}\,s^{-1}}$. At $h = 5.0
 $$
 \frac{Q_{\mathrm{true}}}{Q_{\mathrm{recorded}}} = \left(\frac{4.4}{4.5}\right)^{1.6} = 0.965,
 $$
-so the discharge is overestimated by **3.6 per cent** — and the same 0.1-m error at $h = 1.1$ m gives a **15 per cent** error, because the **relative** error is $b\,\delta h/(h - h_0)$, which grows as the stage approaches the **zero** of the rating.
+so the discharge is overestimated by **3.6 per cent** — and the same 0.1-m error at $h = 1.1$ m gives a **25 per cent** error, because the **relative** error is $b\,\delta h/(h - h_0)$, which grows as the stage approaches the **zero** of the rating.
 
 The **extrapolation** from the highest gauging at 3.0 m to the flood stage of 5.0 m is the serious problem. The rating curve is a **hydraulic** relation whose exponent reflects the channel's **shape**, and a real river's rating **breaks** at the point where the flow reaches the **floodplain**, because the width — and hence the exponent $b$ — increases abruptly. A curve fitted below the banks and extrapolated above them **underestimates** the flood discharge, because it does not know that the flow has spread into a much wider, much rougher channel whose velocity is **lower** at the same stage. The errors reported in the literature for **unverified** extrapolations are 20–50 per cent, and the standard for a **design-flood** study is now to **survey** the high-water **marks**, apply a **step-backwater** hydraulic model, and report the extrapolated discharge with an explicit confidence interval.
 
@@ -140,7 +140,7 @@ The balance's residual is
 $$
 P - ET - Q = 550 - 400 - 90 = +60\ \mathrm{mm\,yr^{-1}},
 $$
-which is a **gain** of storage, whereas GRACE measures a **loss** of $24\ \mathrm{mm\,yr^{-1}}$. The discrepancy of $84\ \mathrm{mm\,yr^{-1}}$ is the **groundwater pumping**: water is extracted from the aquifer, applied to the land, and **evaporated**, so the pumping appears in the balance as an **extra** evaporation term that the estimate of ET has missed. The pumped volume implied by the GRACE trend is $24\ \mathrm{mm} \times 3.2\times10^{5}\ \mathrm{km^{2}} = 7.7\ \mathrm{km^{3}}$, which is **14 per cent** of the precipitation — a plausible irrigation withdrawal.
+which is a **gain** of storage, whereas GRACE measures a **loss** of $24\ \mathrm{mm\,yr^{-1}}$. The discrepancy of $84\ \mathrm{mm\,yr^{-1}}$ is the **groundwater pumping**: water is extracted from the aquifer, applied to the land, and **evaporated**, so the pumping appears in the balance as an **extra** evaporation term that the estimate of ET has missed. The pumped volume implied by the GRACE trend is $24\ \mathrm{mm} \times 3.2\times10^{5}\ \mathrm{km^{2}} = 7.7\ \mathrm{km^{3}}$, which is **4 per cent** of the precipitation — a plausible irrigation withdrawal.
 
 The aquifer holds
 $$
@@ -180,7 +180,7 @@ A decade of groundwater **mining** for irrigation is a systematic, one-signed ch
 
 ::: summary
 - The catchment water balance is an identity, and every hydrological method is a way of measuring or closing one of its terms.
-- Residence times span nine days in the atmosphere to a thousand years in groundwater, so streamflow is a mixture of waters of many ages and of two distinct flowpath systems.
+- Residence times span eight days in the atmosphere to a thousand years in groundwater, so streamflow is a mixture of waters of many ages and of two distinct flowpath systems.
 - Precipitation is measured with one-signed systematic error, of which wind-induced undercatch — 5 per cent of rain, up to 50 per cent of snow — is the largest.
 - Areal precipitation from a sparse gauge network is uncertain by 10 per cent in stratiform rain and 50 per cent in convective rain.
 - Discharge is inferred from stage through a rating curve, and the extrapolation above the highest gauging is the dominant error in every flood study.
@@ -192,7 +192,7 @@ A decade of groundwater **mining** for irrigation is a systematic, one-signed ch
 ::: exercise Runoff coefficient {level=1 check="0.30"}
 A catchment receives 620 mm of precipitation in a year and its mean discharge at the outlet is 185 mm. Find the runoff coefficient, and the evapotranspiration if the storage change is negligible.
 ::: solution
-The runoff coefficient is $185/620 = 0.30$, and $ET = 620 - 185 = 435\ \mathrm{mm}$. A runoff coefficient of 0.30 with an ET/P of 0.70 is a **temperate** or **Mediterranean** catchment; values above 0.6 indicate **mountainous**, **basitic** or **urbanised** terrain, and values below 0.15 indicate **arid** or **irrigated** land.
+The runoff coefficient is $185/620 = 0.30$, and $ET = 620 - 185 = 435\ \mathrm{mm}$. A runoff coefficient of 0.30 with an ET/P of 0.70 is a **temperate** or **Mediterranean** catchment; values above 0.6 indicate **mountainous**, **basaltic** or **urbanised** terrain, and values below 0.15 indicate **arid** or **irrigated** land.
 :::
 :::
 
@@ -220,7 +220,7 @@ With a pan coefficient of 0.7 the lake evaporates $0.7\times7.0 = 4.9\ \mathrm{m
 ::: exercise Global precipitation {level=2 check="40500"}
 The land receives $715\ \mathrm{mm\,yr^{-1}}$ and evaporates $443\ \mathrm{mm\,yr^{-1}}$. Find the global runoff to the ocean in km³ yr⁻¹ over a land area of $149\times10^{6}\ \mathrm{km^{2}}$.
 ::: solution
-The runoff depth is $715 - 443 = 272\ \mathrm{mm\,yr^{-1}}$, and the volume is $0.272 \times 149\times10^{6} = 4.05\times10^{4}\ \mathrm{km^{3}\,yr^{-1}}$. Human **withdrawal** is about $4000\ \mathrm{km^{3}\,yr^{-1}}$ and **consumption** about $2000$ — so humanity diverts **5 per cent** of the global runoff and **consumes** 2.5 per cent, and in the **arid** world the fraction of the **available** runoff consumed exceeds 60 per cent, which is the definition of a water-scarce region.
+The runoff depth is $715 - 443 = 272\ \mathrm{mm\,yr^{-1}}$, and the volume is $0.272 \times 149\times10^{6} = 4.05\times10^{4}\ \mathrm{km^{3}\,yr^{-1}}$. Human **withdrawal** is about $4000\ \mathrm{km^{3}\,yr^{-1}}$ and **consumption** about $2000$ — so humanity diverts **10 per cent** of the global runoff and **consumes** 5 per cent, and in the **arid** world the fraction of the **available** runoff consumed exceeds 60 per cent, which is the definition of a water-scarce region.
 :::
 :::
 
@@ -242,7 +242,7 @@ and since $ET = P - Q - \Delta S$ the errors combine in quadrature,
 $$
 \delta ET = \sqrt{64^{2} + 12.5^{2} + 20^{2}} = \sqrt{4652} = 68\ \mathrm{mm},
 $$
-which against an $ET$ of $590$ mm is **11.6 per cent** — tolerable. But if the storage change were $-250$ mm rather than $-50$, its absolute error would be 100 mm, the quadrature total would rise to 120 mm, and the residual ET would be uncertain by **20 per cent**; and if the errors are **correlated** rather than independent — as they are when the same sparse gauge network sets both $P$ and the interpolation of $\Delta S$ — the quadrature sum is an **underestimate** and the true error is nearer the **arithmetic** sum of 97 mm.
+which against an $ET$ of $600$ mm is **11 per cent** — tolerable. But if the storage change were $-250$ mm rather than $-50$, its absolute error would be 100 mm, the quadrature total would rise to 120 mm, and the residual ET would be uncertain by **15 per cent**; and if the errors are **correlated** rather than independent — as they are when the same sparse gauge network sets both $P$ and the interpolation of $\Delta S$ — the quadrature sum is an **underestimate** and the true error is nearer the **arithmetic** sum of 97 mm.
 
 The lesson is that the **precision of a water balance is set by its least-measured term**, and that in most catchments that term is neither the rain nor the flow but the **change in storage** — which is why the last twenty years of hydrological science has been an attempt to measure $\Delta S$ from **space**, by **gravimetry**, **InSAR** and dense **groundwater** monitoring, and why the **GRACE** and **GRACE-FO** missions were greeted as the most important hydrological instrumentation since the stream gauge.
 :::

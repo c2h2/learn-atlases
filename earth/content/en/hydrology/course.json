@@ -140,7 +140,7 @@
     {
       "year": 1932,
       "title": "Sherman's unit hydrograph",
-      "detail": "G. K. Sherman's bulletin on the streamflow of Green River and New England's storm runoff shows that a catchment responds to a unit of rainfall excess with a fixed, scalable, superposable hydrograph, and gives forecasters their workhorse tool.",
+      "detail": "L. K. Sherman's bulletin on the streamflow of Green River and New England's storm runoff shows that a catchment responds to a unit of rainfall excess with a fixed, scalable, superposable hydrograph, and gives forecasters their workhorse tool.",
       "people": [
         "Leroy K. Sherman"
       ]
@@ -182,7 +182,7 @@
   "references": [
     {
       "title": "Physical Hydrology",
-      "authors": "Peter Wigneron, Ming Dingman and John B. Davie",
+      "authors": "S. Lawrence Dingman",
       "year": 2015,
       "note": "The broadest process-based text: precipitation, infiltration, evaporation, snow, hillslope and channel flow, flood frequency and water quality, with worked examples."
     },

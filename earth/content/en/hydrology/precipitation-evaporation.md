@@ -13,7 +13,7 @@ $$
 \textbf{tropical cyclone} & \text{organized convection} & 12\text{--}72\ \mathrm{h} & \text{eyewall, 100--500 km, extreme}
 \end{array}
 $$
-Daily rainfall over a wet season is well described by a **gamma** or **exponential** distribution with a **dry/wet** Markov chain, and the two parameters that matter are the **wet-day frequency** $\pi$ and the **mean wet-day depth** $\mu$, whose product is the annual total. The **dry-spell** distribution is approximately **geometric**, and its mean length sets the **antecedent condition** of every storm; the **wet-spell** distribution sets the **saturation** that produces the flood. Both are **non-stationary** at the decadal scale in the subtropics and the monsoon margins, and the **intensity** of the heaviest events has risen at about **7 per cent per kelvin** of warming — the **Clausius–Clapeyron** rate — while the **frequency** of wet days has risen more slowly, so the same annual total now arrives in **fewer, heavier** events.
+Daily rainfall over a wet season is well described by a **gamma** or **exponential** distribution with a **dry/wet** Markov chain, and the two parameters that matter are the **wet-day frequency** $\pi$ and the **mean wet-day depth** $\mu$, whose product with the number of days in the year is the annual total. The **dry-spell** distribution is approximately **geometric**, and its mean length sets the **antecedent condition** of every storm; the **wet-spell** distribution sets the **saturation** that produces the flood. Both are **non-stationary** at the decadal scale in the subtropics and the monsoon margins, and the **intensity** of the heaviest events has risen at about **7 per cent per kelvin** of warming — the **Clausius–Clapeyron** rate — while the **frequency** of wet days has risen more slowly, so the same annual total now arrives in **fewer, heavier** events.
 
 The **orographic** enhancement is the largest spatial signal in the global precipitation field and the least measured. Precipitation increases with elevation to a **maximum** at the **cloud-base** or **condensation** level and decreases above it, so the **total** over a mountain catchment depends on where the crest falls relative to that level: in the western Scottish Highlands the maximum is at 600–800 m, in the Himalaya at 2000–2500 m, and in the Andes and the Ethiopian plateau the crest is **above** the maximum and the high plateau is a **rain shadow**. The **rainfall gradient** of 100–1000 mm km⁻¹ and the **critical elevation** are the two parameters of every mountain hydrological model, and both are estimated from a gauge network whose **mean elevation** is far below the catchment's — which is why the water resources of the world's mountains are systematically **underestimated**.
 :::
@@ -60,7 +60,7 @@ f: 0.6108*exp(17.27*x/(x+235.51))
 x: -20, 40
 y: 0, 8
 labels: e_\text{s}\ (\text{kPa})
-caption: The **saturation vapour pressure** of water $e_{\mathrm{s}}(T) = 0.6108\exp[17.27\,T/(T+235.51)]$ in kPa. The curve's **exponential** form is the single most consequential fact in the hydrological cycle: it makes the atmosphere's water-holding capacity rise by about **7 per cent per kelvin**, it makes the **evaporative demand** rise faster than the temperature, and it makes the **hydrological cycle intensify** with warming faster than the **precipitation** mean does — which is why the modelled response of global precipitation to a doubling of CO₂ (about 2–3 per cent) is **much smaller** than the modelled response of the **variability**, the **intensity** of extreme rainfall, and the **aridity** of the subtropics. Note the **asymmetry** of the curve: at $-20\ ^\circ\mathrm{C}$ the saturation vapour pressure is $0.12\ \mathrm{kPa}$, a **twenty-sixth** of its value at $+25\ ^\circ\mathrm{C}$, which is why a cold-air outbreak over a lake produces **steam fog** and **lake-effect snow**, and why the **sublimation** from a snowpack in cold, dry, windy conditions can be a **large** fraction of its mass loss even though the energy available is small.
+caption: The **saturation vapour pressure** of water $e_{\mathrm{s}}(T) = 0.6108\exp[17.27\,T/(T+235.51)]$ in kPa. The curve's **exponential** form is the single most consequential fact in the hydrological cycle: it makes the atmosphere's water-holding capacity rise by about **7 per cent per kelvin**, it makes the **evaporative demand** rise faster than the temperature, and it makes the **hydrological cycle intensify** with warming faster than the **precipitation** mean does — which is why the modelled response of global precipitation to warming (about 2–3 per cent per kelvin) is **much smaller** than the modelled response of the **variability**, the **intensity** of extreme rainfall, and the **aridity** of the subtropics. Note the **asymmetry** of the curve: at $-20\ ^\circ\mathrm{C}$ the saturation vapour pressure is $0.12\ \mathrm{kPa}$, a **twenty-sixth** of its value at $+25\ ^\circ\mathrm{C}$, which is why a cold-air outbreak over a lake produces **steam fog** and **lake-effect snow**, and why the **sublimation** from a snowpack in cold, dry, windy conditions can be a **large** fraction of its mass loss even though the energy available is small.
 :::
 
 ::: example Reference evapotranspiration with Penman–Monteith {#ex-pm}
@@ -68,21 +68,21 @@ Compute the FAO-56 reference evapotranspiration for a day with a mean temperatur
 ::: solution
 The FAO-56 equation is
 $$
-ET_0 = \frac{0.408\,\Delta\,(R_n - G) + \dfrac{900}{T + 234}\,\gamma\,u_2\,(e_{\mathrm{s}} - e_{\mathrm{a}})}{\Delta + \gamma\,(1 + 0.34\,u_2)} ,
+ET_0 = \frac{0.408\,\Delta\,(R_n - G) + \dfrac{900}{T + 273}\,\gamma\,u_2\,(e_{\mathrm{s}} - e_{\mathrm{a}})}{\Delta + \gamma\,(1 + 0.34\,u_2)} ,
 $$
 with $\Delta = 0.193\ \mathrm{kPa\,K^{-1}}$, $\gamma = 0.0675\ \mathrm{kPa\,K^{-1}}$, $e_{\mathrm{s}} = 3.20\ \mathrm{kPa}$ and $e_{\mathrm{a}} = 0.50\times3.20 = 1.60\ \mathrm{kPa}$:
 $$
 \text{radiation term} = 0.408\times0.193\times13.4 = 1.06, \qquad
-\text{aerodynamic term} = \frac{900\times0.0675\times2\times1.60}{259} = 0.75,
+\text{aerodynamic term} = \frac{900\times0.0675\times2\times1.60}{298} = 0.65,
 $$
 $$
-ET_0 = \frac{1.06 + 0.75}{0.193 + 0.0675\times1.68} = \frac{1.81}{0.307} = 5.9\ \mathrm{mm\,d^{-1}} .
+ET_0 = \frac{1.06 + 0.65}{0.193 + 0.0675\times1.68} = \frac{1.71}{0.306} = 5.6\ \mathrm{mm\,d^{-1}} .
 $$
-The **Priestley–Taylor** form, $\lambda ET = 1.26\,\Delta(R_n - G)/(\Delta + \gamma)$, gives $1.26\times0.741\times13.4 = 12.5\ \mathrm{MJ\,m^{-2}\,d^{-1}} = 5.1\ \mathrm{mm\,d^{-1}}$, about **13 per cent lower**.
+The **Priestley–Taylor** form, $\lambda ET = 1.26\,\Delta(R_n - G)/(\Delta + \gamma)$, gives $1.26\times0.741\times13.4 = 12.5\ \mathrm{MJ\,m^{-2}\,d^{-1}} = 5.1\ \mathrm{mm\,d^{-1}}$, about **9 per cent lower**.
 
 The difference is the **aerodynamic** term, which the Priestley–Taylor equation deliberately **discards** and replaces with the empirical coefficient 1.26. The two agree to within 10 per cent when the surface is **well watered**, **well coupled** to the atmosphere and **not** subject to **advected** energy — a grassed field in a maritime climate — and diverge when it is **dry**, **small**, **tall** or in a **desert**, where the **advected** energy can raise the actual evaporation to **two to five times** the radiation-only estimate. The **advection** correction is the reason the Priestley–Taylor equation fails for an **irrigated** field in Arizona and works for the **Amazon** and **temperate** grassland.
 
-The **radiation term** contributes 58 per cent and the **aerodynamic** term 42 per cent of the numerator here, and that split is the reason $ET_0$ is so much better measured than the other terms of the water balance: the **radiation** comes from **satellite** (MODIS, CERES, SSEBop) and from a global network of **flux** towers, and the **aerodynamic** term from **reanalysis** wind and humidity. The **uncertainty** in a global $ET_0$ is 5–10 per cent, against 15–30 per cent for the **actual** evaporation, whose limiting factor is the **soil moisture** and the **stomata** that no satellite sees directly.
+The **radiation term** contributes 62 per cent and the **aerodynamic** term 38 per cent of the numerator here, and that split is the reason $ET_0$ is so much better measured than the other terms of the water balance: the **radiation** comes from **satellite** (MODIS, CERES, SSEBop) and from a global network of **flux** towers, and the **aerodynamic** term from **reanalysis** wind and humidity. The **uncertainty** in a global $ET_0$ is 5–10 per cent, against 15–30 per cent for the **actual** evaporation, whose limiting factor is the **soil moisture** and the **stomata** that no satellite sees directly.
 :::
 :::
 
@@ -97,7 +97,7 @@ and at the crest,
 $$
 P(1600) = 1050 - 0.15\times(1600 - 1200) = 1050 - 60 = 990\ \mathrm{mm\,yr^{-1}} .
 $$
-For an area uniform in elevation between 200 and 1600 m the mean is the average of the profile, which integrates to $P_{\mathrm{mean}} = 930\ \mathrm{mm\,yr^{-1}}$. The gauge at 250 m records $600 + 0.45\times50 = 623\ \mathrm{mm}$, so the catchment mean is **underestimated by 33 per cent**.
+For an area uniform in elevation between 200 and 1600 m the mean is the average of the profile, which integrates to $P_{\mathrm{mean}} = 881\ \mathrm{mm\,yr^{-1}}$. The gauge at 250 m records $600 + 0.45\times50 = 623\ \mathrm{mm}$, so the catchment mean is **underestimated by 29 per cent**.
 
 The error is not an artefact of the example but the **normal condition** of mountain hydrology. The world's gauge networks are sited in **valleys** — for access, for water supply, for agriculture — and the **mean elevation** of a mountain catchment's gauges is routinely 500–1000 m **below** the catchment's mean elevation. Because the gradient is **large** (450 mm km⁻¹ here, and 800–1000 mm km⁻¹ in the western Himalaya and the Andean foothills) and the **elevation distribution** of the area is broad, the bias is **one-signed** and **large**, and it propagates **directly** into the runoff, the snow water equivalent and the **projected** water supply.
 
@@ -152,7 +152,7 @@ Over a season, a rain-fed crop's actual evapotranspiration equals its potential 
 - [ ] An increase in cloudiness.
 - [ ] A decrease in the vapour-pressure deficit.
 ::: solution
-$ET_a = ET_0$ requires the surface and the roots to deliver water as fast as the atmosphere demands it, which is true only while the soil is near field capacity. Once the soil dries past the “trough” the stomata close and $ET_a$ falls below $ET_0$ — the **water-limited** regime. Cloudiness or a falling VPD would reduce $ET_0$ itself, so the ratio would stay near one.
+$ET_a = ET_0$ requires the surface and the roots to deliver water as fast as the atmosphere demands it, which is true only while the soil is near field capacity. Once the soil dries past a critical threshold the stomata close and $ET_a$ falls below $ET_0$ — the **water-limited** regime. Cloudiness or a falling VPD would reduce $ET_0$ itself, so the ratio would stay near one.
 :::
 :::
 
@@ -160,7 +160,7 @@ $ET_a = ET_0$ requires the surface and the roots to deliver water as fast as the
 - Precipitation arrives by four mechanisms with different space and time signatures, and a model that does not separate them gets the volume right and the timing, erosion and recharge wrong.
 - The orographic gradient of 100–1000 mm km⁻¹, combined with valley-sited gauges, biases mountain precipitation low by tens of per cent — a one-signed error that no interpolation can fully remove.
 - Saturation vapour pressure rises about 7 per cent per kelvin, so evaporative demand, extreme rainfall intensity and drought severity all respond to warming faster than the precipitation mean does.
-- The Penman–Monteith reference crop is a defined fiction; the Priestley–Taylor simplification is 10–15 per cent lower and valid only for well-watered, well-coupled surfaces.
+- The Penman–Monteith reference crop is a defined fiction; the Priestley–Taylor simplification is about 10 per cent lower and valid only for well-watered, well-coupled surfaces.
 - Actual evapotranspiration is bounded by both water and energy supply, and the Bouchet complementary relationship explains why pan evaporation fell while the planet's actual evaporation rose.
 - Intensity–duration–frequency curves are point statistics, and the areal reduction factor that converts them to a catchment design storm is among the least justified numbers in engineering.
 :::
@@ -184,7 +184,7 @@ The dew point is the temperature at which the air would be saturated, so solve $
 ::: exercise The crop coefficient {level=1 check="6"}
 For a mid-season maize crop with $K_c = 1.2$, a reference evapotranspiration of $5.0\ \mathrm{mm\,d^{-1}}$, an effective rainfall of $1.5\ \mathrm{mm\,d^{-1}}$ and an application efficiency of 0.75, find the irrigation requirement.
 ::: solution
-$ET_{\mathrm{crop}} = 1.2\times5.0 = 6.0\ \mathrm{mm\,d^{-1}}$, the deficit is $6.0 - 1.5 = 4.5\ \mathrm{mm\,d^{-1}}$, and the water that must be **applied** is $4.5/0.75 = 6.0\ \mathrm{mm\,d^{-1}}$. The **efficiency** doubles the water applied relative to the deficit, and the difference between a **surface** flood at 0.5 and a **drip** system at 0.9 is the difference between 9.0 and 5.0 mm d⁻¹ of abstraction — which is why irrigation **efficiency** improvements so often fail to save **water**: the water "saved" by a lined canal or a drip system was mostly returning to the same aquifer.
+$ET_{\mathrm{crop}} = 1.2\times5.0 = 6.0\ \mathrm{mm\,d^{-1}}$, the deficit is $6.0 - 1.5 = 4.5\ \mathrm{mm\,d^{-1}}$, and the water that must be **applied** is $4.5/0.75 = 6.0\ \mathrm{mm\,d^{-1}}$. The **efficiency** raises the water applied by a third relative to the deficit, and the difference between a **surface** flood at 0.5 and a **drip** system at 0.9 is the difference between 9.0 and 5.0 mm d⁻¹ of abstraction — which is why irrigation **efficiency** improvements so often fail to save **water**: the water "saved" by a lined canal or a drip system was mostly returning to the same aquifer.
 :::
 :::
 
@@ -233,10 +233,10 @@ The consequence is that the FLUXNET data set used to **calibrate** and **validat
 :::
 :::
 
-::: exercise The evaporation paradox {level=3 check="1.4"}
+::: exercise The evaporation paradox {level=3 check="1.17"}
 A lake's water surface is $12\ ^\circ\mathrm{C}$ and the overlying air is $24\ ^\circ\mathrm{C}$ at a relative humidity of 40 per cent. Find the ratio of the vapour pressure at the surface to that of the air, and state the direction of the **sensible** heat flux.
 ::: solution
-The surface is saturated at $12\ ^\circ\mathrm{C}$: $e_{\mathrm{s}}(12) = 1.38\ \mathrm{kPa}$. The air has $0.40\times e_{\mathrm{s}}(24) = 0.40\times2.99 = 1.20\ \mathrm{kPa}$. The ratio is $1.38/1.20 = 1.15$, so the **vapour-pressure gradient** is **outward** and the lake is **evaporating** — but only weakly, and the **sensible** heat flux is **toward** the water, because the air is **warmer** than the surface.
+The surface is saturated at $12\ ^\circ\mathrm{C}$: $e_{\mathrm{s}}(12) = 1.41\ \mathrm{kPa}$. The air has $0.40\times e_{\mathrm{s}}(24) = 0.40\times3.02 = 1.21\ \mathrm{kPa}$. The ratio is $1.41/1.21 = 1.17$, so the **vapour-pressure gradient** is **outward** and the lake is **evaporating** — but only weakly, and the **sensible** heat flux is **toward** the water, because the air is **warmer** than the surface.
 
 The **stability** is the point. Warm, dry air over a cold lake is **statically stable** at the surface, which **suppresses** the turbulence that carries the vapour away, so the evaporation is **less** than the wind and the deficit alone would predict. This is the **evaporative** analogue of the **lake-effect** problem in reverse: when the water is **warmer** than the air the stratification is **unstable**, the turbulence is vigorous, and the evaporation is **several times** the value computed from the same wind and deficit over a neutral surface. The **stability correction** to the aerodynamic term — the **Monin–Obukhov** similarity functions — changes the evaporation of a cold lake by a factor of two and of a warm tropical ocean by 10 per cent, and it is omitted from every one-dimensional crop-evaporation equation in this chapter.
 
