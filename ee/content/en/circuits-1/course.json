@@ -8,20 +8,22 @@
   "tagline": "Circuit laws, network theorems, op-amps and first- and second-order transients",
   "summary": "Electric circuits are the language of electrical engineering. This course develops the laws of Ohm and Kirchhoff, systematic nodal and mesh analysis, the network theorems, ideal operational amplifiers, and the transient behaviour of circuits with capacitors and inductors.",
   "overview": [
-    "Circuits are the skeleton of every electronic device. A **circuit** is a closed path along which charge can flow, and this course gives you the tools to predict exactly what happens in one: the currents, the voltages and the time-dependence, from the first instant a switch is closed until everything settles. We begin with the fundamental physical quantities — charge, current, voltage and power — and the two universal rules, Kirchhoff's current and voltage laws, from which every circuit result follows.",
-    "The course then builds the practical methods: reducing resistive networks to a single equivalent element, solving any linear network systematically by nodal and mesh analysis, applying the powerful network theorems (superposition, Thévenin, Norton, maximum power transfer), and using the operational amplifier to realise ideal mathematical operations. Finally we add energy storage through capacitors and inductors, and learn how real circuits behave in time — the natural and forced responses of first- and second-order networks, and how to analyse any of them with a computer.",
-    "What makes circuits hard is not any single formula but the discipline of modelling: choosing a consistent sign convention, identifying the independent variables, writing the right equations and checking units and magnitudes. We work toward that discipline throughout, with fully worked examples that show every step, and exercises that take you from routine calculations to design."
+    "Almost everything electrical engineers design, from a hearing aid to a power station, is described by the same few ideas: charge flows, energy is exchanged, and connections impose two simple conservation laws. This course teaches you to turn a drawing of components into equations, to solve them, and to judge whether the answer makes sense. It begins with no more than school physics and first-year calculus, and it is the foundation of every other course in this atlas.",
+    "The first half deals with circuits that respond instantly. You learn to label **currents and voltages** with reference directions, to use Ohm's and Kirchhoff's laws, and to solve any linear circuit systematically with **nodal and mesh analysis**. The **network theorems** then show how to replace a complicated circuit by a source and a resistance, which is how engineers think about the interface between two blocks. The **operational amplifier** puts all this to work: with a few resistors it multiplies, adds and subtracts voltages.",
+    "The second half brings in time. **Capacitors and inductors** store energy, and circuits that contain them have memory: they charge, discharge, overshoot and ring. You derive the exponential response of first-order circuits and the three damping regimes of second-order circuits, and learn to find them from initial values, final values and one or two parameters. The last lesson explains how a circuit simulator such as SPICE works, and ends with a small one of your own.",
+    "No single formula in this course is difficult. What takes practice is *modelling*: choosing references and keeping to them, seeing which elements are in series and which only look it, and knowing when a shortcut does not apply. Work the examples with a pencil before you read the solutions, and finish every problem with a check, a power balance or a limiting case. The habit will serve you longer than any individual result."
   ],
   "prerequisites": [],
   "outcomes": [
-    "Model real electronic components as ideal circuit elements and apply the passive sign convention consistently.",
-    "Reduce any resistive network to an equivalent resistance, voltage or current divider and solve it exactly.",
-    "Set up and solve any linear resistive network by nodal analysis, mesh analysis or a combination of both.",
-    "Apply superposition, Thévenin and Norton theorems and maximum power transfer to simplify analysis and guide design.",
-    "Analyse circuits containing ideal operational amplifiers and realise summing, difference and integrating transfer functions.",
-    "Derive and solve the differential equations governing first- and second-order circuits, including the step, natural and forced responses.",
-    "Choose component values so that a circuit meets a given specification, and interpret the results in terms of time constants and damping.",
-    "Use a circuit simulator to verify hand analysis and to explore behaviour that is tractable only numerically."
+    "Assign reference directions and polarities, apply the passive sign convention, and interpret negative results.",
+    "Simplify resistive circuits with series, parallel, divider and wye–delta rules, and recognise when these rules do not apply.",
+    "Set up and solve the nodal and mesh equations of any linear resistive circuit, including supernodes, supermeshes and dependent sources.",
+    "Derive Thévenin and Norton equivalents by calculation or from measurements, and use them to design the interface between a source and a load.",
+    "Analyse and design amplifiers, summers, difference amplifiers and integrators with ideal op-amps, and check the limits set by supply rails, finite gain and bandwidth.",
+    "Calculate voltages, currents and stored energy in capacitors and inductors, and explain which quantities cannot jump.",
+    "Find the response of any switched first-order circuit from its initial value, final value and time constant.",
+    "Classify second-order circuits as overdamped, critically damped or underdamped, predict overshoot and ringing, and choose a resistance that limits them.",
+    "Formulate circuit equations by modified nodal analysis, explain how a simulator computes DC and transient solutions, and test whether a simulated result can be trusted."
   ],
   "chapters": [
     {
@@ -33,7 +35,7 @@
     {
       "slug": "resistive-circuits",
       "title": "Resistive circuits",
-      "summary": "Ohm’s law, Kirchhoff’s current and voltage laws, series and parallel resistors, and voltage and current dividers.",
+      "summary": "Ohm’s law, Kirchhoff’s current and voltage laws, series and parallel resistors, voltage and current dividers, and the wye–delta transformation.",
       "requires": [
         "circuits-1/basic-concepts"
       ]
@@ -57,7 +59,7 @@
     {
       "slug": "operational-amplifiers",
       "title": "Operational amplifiers",
-      "summary": "The ideal op-amp model and the inverting, non-inverting, summing, difference and buffer amplifiers.",
+      "summary": "The ideal op-amp model, negative feedback, and the inverting, non-inverting, summing, difference, instrumentation and integrating circuits.",
       "requires": [
         "circuits-1/network-theorems"
       ]
@@ -90,7 +92,7 @@
     {
       "slug": "circuit-simulation",
       "title": "Computer-aided circuit analysis",
-      "summary": "Matrix formulation of circuit equations, modified nodal analysis, and how circuit simulators such as SPICE compute DC and transient solutions.",
+      "summary": "Modified nodal analysis, Newton’s method for non-linear elements, time stepping and stability, tolerance analysis, and how SPICE computes DC and transient solutions.",
       "requires": [
         "circuits-1/nodal-mesh",
         "circuits-1/second-order-circuits"
@@ -101,7 +103,7 @@
     {
       "year": 1800,
       "title": "Volta's pile",
-      "detail": "The stacking of alternate metal and brined card produced the first steady source of electric current, creating the field in its own right.",
+      "detail": "A stack of zinc and copper or silver discs separated by brine-soaked card gives the first steady electric current and makes experiments with circuits possible.",
       "people": [
         "Alessandro Volta"
       ]
@@ -109,31 +111,65 @@
     {
       "year": 1827,
       "title": "Ohm's law",
-      "detail": "Georg Ohm published Die galvanische Kette, giving the relation between current, voltage and resistance in a quantitative form.",
+      "detail": "Ohm publishes Die galvanische Kette, mathematisch bearbeitet, which states the proportionality of current and voltage in a conductor and its dependence on length, cross-section and material.",
       "people": [
         "Georg Ohm"
       ]
     },
     {
+      "year": 1831,
+      "title": "Electromagnetic induction",
+      "detail": "Faraday discovers that a changing magnetic flux induces a voltage. Henry describes self-induction, the effect behind the inductor, in the following year.",
+      "people": [
+        "Michael Faraday",
+        "Joseph Henry"
+      ]
+    },
+    {
       "year": 1845,
       "title": "Kirchhoff's laws",
-      "detail": "Kirchhoff formulated the current and voltage conservation laws, providing the two equations that underlie all network analysis.",
+      "detail": "While still a student at Königsberg, Kirchhoff formulates the current and voltage laws. In 1847 he shows how many of the equations are independent.",
       "people": [
         "Gustav Kirchhoff"
       ]
     },
     {
+      "year": 1853,
+      "title": "Equivalent sources and oscillating discharges",
+      "detail": "Helmholtz publishes the equivalent-source theorem, and Thomson (later Lord Kelvin) gives the theory of the oscillating discharge of a capacitor through a coil.",
+      "people": [
+        "Hermann von Helmholtz",
+        "William Thomson"
+      ]
+    },
+    {
       "year": 1883,
       "title": "Thévenin's theorem",
-      "detail": "Thévenin showed that a linear network seen from two terminals behaves as a single voltage source in series with a resistance. The dual form, a current source in parallel with a resistance, followed in 1926 (Norton, and independently Mayer).",
+      "detail": "Thévenin, a French telegraph engineer, rediscovers that a linear network seen from two terminals behaves as a voltage source in series with a resistance. Norton and, independently, Mayer publish the current-source form in 1926.",
       "people": [
         "Léon Charles Thévenin"
       ]
     },
     {
+      "year": 1927,
+      "title": "Negative feedback",
+      "detail": "Black invents the negative feedback amplifier at Bell Laboratories and shows that gain can be exchanged for precision, the principle behind all op-amp circuits.",
+      "people": [
+        "Harold Black"
+      ]
+    },
+    {
+      "year": 1965,
+      "title": "The integrated op-amp",
+      "detail": "The µA709, designed by Widlar at Fairchild, makes the operational amplifier a cheap standard component. The µA741 follows in 1968.",
+      "people": [
+        "Robert Widlar"
+      ]
+    },
+    {
       "year": 1973,
       "title": "SPICE",
-      "detail": "Laurence Nagel and Donald Pederson at UC Berkeley released SPICE (Simulation Program with Integrated Circuit Emphasis), the ancestor of essentially every circuit simulator used today.",
+      "detail": "Nagel and Pederson at the University of California, Berkeley, present SPICE (Simulation Program with Integrated Circuit Emphasis), the ancestor of most circuit simulators used today.",
       "people": [
         "Laurence Nagel",
         "Donald Pederson"
@@ -143,21 +179,27 @@
   "references": [
     {
       "title": "Fundamentals of Electric Circuits",
-      "authors": "Charles Alexander, Matthew Sadiku",
+      "authors": "Charles K. Alexander, Matthew N. O. Sadiku",
       "year": 2019,
-      "note": "The standard first circuits text. Clear worked examples; the first three chapters map directly onto this course."
+      "note": "A widely used first text with many worked examples in small steps. Its chapters on DC circuits and transients follow nearly the same order as this course."
     },
     {
       "title": "Electric Circuits",
-      "authors": "James Nilsson, Susan Riedel",
+      "authors": "James W. Nilsson, Susan A. Riedel",
       "year": 2019,
-      "note": "A more engineering-oriented treatment with strong emphasis on power and energy. Good for the AC-adjacent material."
+      "note": "Careful about sign conventions and problem-solving method, with practical applications in every chapter and a large collection of problems."
     },
     {
       "title": "Engineering Circuit Analysis",
-      "authors": "William Hayt, Jack Kemmerly, Steven Durbin",
+      "authors": "William H. Hayt, Jack E. Kemmerly, Steven M. Durbin",
       "year": 2018,
-      "note": "Rigorous and comprehensive; a good reference for nodal/mesh and operational amplifier coverage."
+      "note": "A thorough classic. Especially good on nodal and mesh analysis and on first- and second-order transients."
+    },
+    {
+      "title": "The Art of Electronics",
+      "authors": "Paul Horowitz, Winfield Hill",
+      "year": 2015,
+      "note": "Third edition. The practical counterpart: how real components and op-amps behave and how experienced designers choose values. Its first chapter covers the material of this course in engineering style."
     }
   ],
   "next": [

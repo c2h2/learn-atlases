@@ -1,247 +1,491 @@
-Resistive networks let you add, multiply and divide voltages, but only in a fixed and often inconvenient way. The operational amplifier changes the character of what a circuit can do. With one active element and a few resistors you can implement a gain of either sign, sum several inputs, take a difference, and — for the first time in this course — integrate a signal in time. The reason all of this works so cleanly is that the ideal op-amp gives you one perfect assumption, that its two input terminals are at the same voltage, and from that single assumption every result in this lesson follows by Kirchhoff's laws alone. This lesson sets up the ideal model, derives the gain formulas for the standard configurations, and then shows where the model breaks down.
+A thermocouple in an oven produces forty microvolts per degree. A microphone gives a few millivolts, a strain gauge bridge even less. The converter that turns such signals into numbers would like to see a few volts. Something has to multiply the signal by a hundred or a thousand, accurately, without loading the sensor and without depending on the temperature of the amplifier. Resistors alone cannot do it, since a passive divider can only make a voltage smaller.
 
-## The ideal op-amp
+The **operational amplifier**, or op-amp, solves this problem in a surprising way. It is an amplifier with an enormous but badly defined gain, perhaps $10^5$, perhaps $10^6$, different in every specimen. Used directly it is almost useless. But connect two resistors so that a part of the output is fed back to the input, and the gain of the whole circuit is set by the *ratio of the resistors*, to a precision of $1\%$ or better, while the gain of the op-amp hardly matters. With one such device and a few resistors you can multiply by a constant, add, subtract, and even integrate and differentiate.
 
-It is worth being precise about what the ideal model says, because every result relies on it.
+You already have all the tools. In every circuit of this lesson we write Kirchhoff's current law at one or two nodes. What is new is the model of the device, and two simple rules that follow from it.
+
+## The device and its model
+
+An op-amp has two inputs and one output. The **non-inverting input** is marked $+$ and the **inverting input** is marked $-$. These marks do not say anything about the sign of the voltages there. They say in which direction the output moves. There are also two supply terminals, for example $+12\,\mathrm V$ and $-12\,\mathrm V$ (the **rails**), which are often omitted from schematics but supply all the output power.
+
+```text
+               |\  +Vcc
+     v+  o-----|+\
+               |  \____o  vout = A (v+ - v-)
+               |  /
+     v-  o-----|-/
+               |/  -Vcc
+```
+
+Inside its working range an op-amp is a voltage-controlled voltage source. Its output is
+
+$$
+v_{\text{out}} = A\,(v_+ - v_-),
+$$ {#eq-openloop}
+
+where $A$ is the **open-loop gain**. An ordinary op-amp has $A \approx 10^5$ at low frequencies, an input resistance of megohms or much more, and an output resistance of some tens of ohms. All this can be idealised.
 
 ::: definition Ideal operational amplifier {#def-opamp}
-An **ideal operational amplifier** has three properties. Its **open-loop gain** is infinite, so the output drives itself until the two input terminals have equal voltage. Its **differential input resistance** is infinite, so no current enters either input. Its **output resistance** is zero, so the output is a voltage source. The output voltage is the non-inverting input minus the inverting input, $v_+ - v_-$, amplified by the infinite gain, and the current into and out of the device is whatever the load requires.
+An **ideal op-amp** has
+- infinite open-loop gain, $A \to \infty$;
+- infinite input resistance, so that *no current flows into either input*;
+- zero output resistance, so that the output is an ideal voltage source with respect to ground.
 :::
 
-The consequence that matters for every calculation is the following.
+Since $v_{\text{out}}$ is at most some ten volts and $A$ is $10^5$, the input difference $v_+ - v_- = v_{\text{out}}/A$ is at most a tenth of a millivolt. In the ideal limit it is zero. But *what* makes it zero? Not the op-amp alone, but the feedback.
 
-::: theorem Virtual short and virtual ground {#thm-vshort}
-If the op-amp is operated in its linear region, with negative feedback, the two input terminals are at the same voltage (the **virtual short**), and no current enters either terminal. If the non-inverting terminal is grounded, the inverting terminal is at ground potential (a **virtual ground**). These two facts, together with Kirchhoff's laws, determine the output for any resistive feedback network.
+### What feedback does
+
+Connect the output directly to the inverting input and apply $1\,\mathrm V$ to the non-inverting input. Suppose that the output is at $0\,\mathrm V$ at first. The input difference is $+1\,\mathrm V$, and the output is driven upwards as fast as the device allows. As it rises, $v_-$ rises with it, and the difference becomes smaller. If the output were to go *above* $1\,\mathrm V$, the difference would change sign and drive it down again. So the output settles where the difference is almost exactly zero, at $v_{\text{out}} \approx 1\,\mathrm V$. This is **negative feedback**: the output acts to reduce the input difference.
+
+If the two inputs are exchanged, a rising output increases the difference, and that drives the output further up, until it hits the supply rail. This is **positive feedback**. The op-amp is then a switch with two states, not an amplifier.
+
+::: theorem The virtual short {#thm-vshort}
+For an ideal op-amp with negative feedback whose output is within its limits,
+
+1. $v_+ = v_-$ (the **virtual short**), and
+2. $i_+ = i_- = 0$ (no current flows into the inputs).
+
+If the non-inverting input is grounded, the inverting input is at $0\,\mathrm V$ although it has no connection to ground. It is called a **virtual ground**.
 :::
 
-The method that falls out is remarkably short. At the inverting node, write Kirchhoff's current law. The two currents that can flow are the one in through the input resistor and the one out through the feedback resistor, because no current enters the op-amp input. That single current-balance equation is the entire derivation of every inverting configuration, and the result is that the gain is set by the feedback ratio alone, independent of the op-amp's own gain. This is the opposite of a passive divider, where the result depends on the source; here the result is robust to the active element, which is the whole point of the device.
+::: proof
+Rule 2 is part of the definition of the ideal op-amp. For rule 1, the output voltage is finite, because it lies between the supply rails, and $v_+ - v_- = v_{\text{out}}/A$. When $A \to \infty$, this tends to zero. Negative feedback is needed for the circuit to settle at this point: a small disturbance of the output is then counteracted. With positive feedback the same equations have the same solution, but it is unstable, like a pencil balanced on its tip.
+:::
 
-## Inverting and non-inverting amplifiers
+The word "virtual" is well chosen. In a real short circuit the two points are at the same voltage *and* current can flow between them. Between the op-amp inputs the voltages are equal, but no current flows.
 
-The two basic gain configurations are duals of one another, and both follow immediately from the virtual short.
+::: algorithm Analysing an ideal op-amp circuit {#alg-opamp}
+1. Verify that there is a feedback path from the output to the *inverting* input.
+2. Find $v_+$. Often it is ground or a source voltage.
+3. Set $v_- = v_+$.
+4. Write KCL at the inverting node, with no current into the op-amp, and solve for $v_{\text{out}}$.
+5. Check that the result is within the supply rails.
+
+Do *not* write KCL at the output node. The current supplied by the op-amp is unknown there.
+:::
+
+## The two basic amplifiers
+
+### The inverting amplifier
+
+```text
+                      Rf
+               +-----[===]-----+
+        R1     |               |
+  vin o-[==]---o----|-\        |
+               x    |  >-------o---o vout
+               +----|+/
+               |
+              gnd
+```
 
 ::: proposition Inverting amplifier {#prop-inverting}
-For an inverting amplifier with input resistor $R_1$ and feedback resistor $R_f$, the closed-loop gain is
+With the input connected through $R_1$ to the inverting input, $R_f$ from the output to the inverting input, and the non-inverting input grounded,
 
 $$
 \frac{v_{\text{out}}}{v_{\text{in}}} = -\frac{R_f}{R_1}.
-$$
+$$ {#eq-inverting}
 
-The minus sign means the output is inverted. The gain depends only on the ratio of the two resistors, not on the op-amp gain or on the load.
+The input resistance of the circuit is $R_1$.
 :::
 
-::: example Inverting gain {#ex-inverting}
-An inverting amplifier has $R_1 = 10\ \mathrm{k\Omega}$ and $R_f = 40\ \mathrm{k\Omega}$. What is the output for a $0.5\ \mathrm{V}$ input, and what is the feedback current?
+::: proof
+The non-inverting input is grounded, so the node $x$ is at $0\,\mathrm V$. KCL at $x$, with no current into the op-amp: $\dfrac{v_{\text{in}} - 0}{R_1} = \dfrac{0 - v_{\text{out}}}{R_f}$. Solve for $v_{\text{out}}$. The source delivers $v_{\text{in}}/R_1$, so it sees the resistance $R_1$.
+:::
+
+Think of it in two steps. $R_1$ converts the input voltage into a current, since its other end is held at zero volts. This current cannot enter the op-amp, so all of it flows on through $R_f$, where it is converted back into a voltage. The op-amp supplies whatever output voltage is needed to pull the current through.
+
+::: example An inverting amplifier {#ex-inverting}
+An inverting amplifier has $R_1 = 10\,\mathrm{k\Omega}$ and $R_f = 40\,\mathrm{k\Omega}$, and $v_{\text{in}} = 0.5\,\mathrm V$. Find the output voltage and the current that the op-amp output must handle if a load of $1\,\mathrm{k\Omega}$ is connected.
 ::: solution
-The gain is $-R_f/R_1 = -4$. The output is $-4\times0.5 = -2\ \mathrm{V}$. The current through $R_1$ is $0.5/10\ \mathrm{k\Omega} = 50\ \mu\mathrm{A}$, and because no current enters the inverting node, it all flows through $R_f$, giving $v_{\text{out}} = -50\ \mu\mathrm A\times40\ \mathrm{k\Omega} = -2\ \mathrm{V}$, the same result. The virtual ground at the inverting node is why the analysis is so simple: the input sees only $R_1$ to ground, independent of the feedback.
+The current in $R_1$ is $0.5/10 = 50\,\mathrm{\mu A}$. It flows on through $R_f$ from $x$ to the output and drops $50\,\mathrm{\mu A}\times40\,\mathrm{k\Omega} = 2\,\mathrm V$, so $v_{\text{out}} = 0 - 2 = -2\,\mathrm V$. The formula gives the same: $-4\times0.5$.
+
+The load current is $2\,\mathrm V/1\,\mathrm{k\Omega} = 2\,\mathrm{mA}$, flowing from ground into the output node. Together with the $50\,\mathrm{\mu A}$ from $R_f$, $2.05\,\mathrm{mA}$ flows *into* the output of the op-amp and on to the negative supply. KCL is not violated anywhere; the missing path is the supply terminal that the schematic leaves out. Typical op-amps can handle about $20\,\mathrm{mA}$.
 :::
 :::
+
+### The non-inverting amplifier
 
 ::: proposition Non-inverting amplifier {#prop-noninverting}
-For a non-inverting amplifier with the feedback resistor $R_f$ from output to inverting input and $R_1$ from inverting input to ground, the gain is
+With the input connected directly to the non-inverting input, $R_f$ from the output to the inverting input, and $R_1$ from the inverting input to ground,
 
 $$
-\frac{v_{\text{out}}}{v_{\text{in}}} = 1 + \frac{R_f}{R_1},
-$$
+\frac{v_{\text{out}}}{v_{\text{in}}} = 1 + \frac{R_f}{R_1}.
+$$ {#eq-noninverting}
 
-with $R_f$ the feedback resistor. The output is in phase with the input and the gain is one plus the ratio, so the smallest attainable gain in this form is one.
+The input resistance of the circuit is infinite (ideally).
 :::
 
-::: example Non-inverting gain {#ex-noninverting}
-A non-inverting amplifier has $R_1 = 10\ \mathrm{k\Omega}$ and $R_f = 40\ \mathrm{k\Omega}$. What gain does it give, and what is the feedback current for a $1\ \mathrm{V}$ input?
+::: proof
+$v_- = v_+ = v_{\text{in}}$. No current flows into the inverting input, so $R_f$ and $R_1$ form an unloaded divider of the output voltage, and $v_{\text{in}} = v_{\text{out}}R_1/(R_1 + R_f)$. Solve for $v_{\text{out}}$.
+:::
+
+The feedback divider returns the fraction $\beta = R_1/(R_1 + R_f)$ of the output, and the op-amp adjusts the output until this fraction equals the input. The gain is therefore $1/\beta$. A passive, precise divider inside a feedback loop has been turned into a precise *multiplier*.
+
+::: example A non-inverting amplifier {#ex-noninverting}
+With the same $R_1 = 10\,\mathrm{k\Omega}$ and $R_f = 40\,\mathrm{k\Omega}$, find the gain of the non-inverting circuit, and the output voltage and feedback current for $v_{\text{in}} = 1\,\mathrm V$.
 ::: solution
-The gain is $1+R_f/R_1 = 1+4 = 5$. With a $1\ \mathrm{V}$ input, the output is $5\ \mathrm{V}$. The inverting node is at $1\ \mathrm{V}$ by the virtual short, so the current through $R_1$ (from the inverting node to ground) is $1/10\ \mathrm{k\Omega} = 100\ \mu\mathrm{A}$, and this current flows from the output through $R_f$: $5 - 1 = 4\ \mathrm{V}$ across $40\ \mathrm{k\Omega}$ is $100\ \mu\mathrm{A}$, consistent. The input impedance of this configuration is the infinite input resistance of the op-amp, far higher than the inverting case, which is the usual reason to choose it.
+The gain is $1 + 40/10 = 5$, so $v_{\text{out}} = 5\,\mathrm V$. The inverting input is at $1\,\mathrm V$, so $R_1$ carries $1/10 = 100\,\mathrm{\mu A}$ to ground. The same current flows in $R_f$: $(5 - 1)/40 = 100\,\mathrm{\mu A}$.
+
+The inverting circuit with the same resistors has the gain $-4$. The extra one comes from the fact that the bottom of the feedback resistor is not at zero volts but at $v_{\text{in}}$.
 :::
 :::
-
-::: warning The output cannot exceed the supply rails {#warn-rails}
-The virtual-short assumption holds only as long as the op-amp can actually produce the required output voltage. If the algebra calls for an output beyond the supply rails, the device saturates at one of them, and the virtual short no longer holds. Checking that the computed output lies within the rails is a standard first step in any op-amp design, because a configuration whose algebra is correct but whose output is off the rails is, in practice, a comparator, not an amplifier.
-:::
-
-## The buffer, the summer and the differencing amplifier
-
-Three more configurations are built from the same two facts — no input current, identical input voltages.
-
-::: proposition Voltage follower {#prop-follower}
-With the output fed straight back to the inverting input, the gain is one and the output equals the inverting node voltage, which equals the input. The follower is a unity-gain buffer: it presents a very high input impedance and a very low output impedance, so it can drive a load that would otherwise load down the source. Its value is not gain but impedance transformation.
-:::
-
-::: theorem Summing amplifier {#thm-summer}
-With several inputs $v_k$ each driving the inverting node through a resistor $R_k$, and a feedback resistor $R_f$, the output is
-
-$$
-v_{\text{out}} = -R_f\sum_k \frac{v_k}{R_k}.
-$$
-
-The inverting node is a virtual ground, so the input currents do not interact and simply add. This is the simplest linear adder.
-:::
-
-::: example Weighted sum {#ex-summer}
-A summing amplifier has $R_f = 20\ \mathrm{k\Omega}$, and two inputs, $v_1 = 1\ \mathrm{V}$ through $R_1 = 10\ \mathrm{k\Omega}$ and $v_2 = 1\ \mathrm{V}$ through $R_2 = 20\ \mathrm{k\Omega}$. What is the output?
-::: solution
-Both inputs are at a virtual ground, so their currents are $v_1/R_1 = 1/10\ \mathrm{k\Omega} = 100\ \mu\mathrm{A}$ and $v_2/R_2 = 1/20\ \mathrm{k\Omega} = 50\ \mu\mathrm{A}$. The sum is $150\ \mu\mathrm{A}$ through $R_f$, giving $v_{\text{out}} = -150\ \mu\mathrm A\times20\ \mathrm{k\Omega} = -3\ \mathrm{V}$. Notice that the two equal inputs did not give equal contributions, because their resistors are different; the resistor sets the weight of each input, which is the whole design freedom of a summer.
-:::
-:::
-
-A difference amplifier is a four-resistor network that outputs the scaled difference of two inputs. It is the configuration behind every comparator in a system that measures a signal against a reference.
-
-::: definition Difference amplifier {#def-diff}
-A **difference amplifier** with resistors $R_1$, $R_f$ on the inverting side and $R_2$, $R_g$ on the non-inverting side outputs
-
-$$
-v_{\text{out}} = \left(1+\frac{R_f}{R_1}\right)\frac{R_g}{R_2+R_g}\,v_+ - \frac{R_f}{R_1}v_-,
-$$
-
-and reduces to the clean difference $v_{\text{out}} = (R_f/R_1)(v_+ - v_-)$ when the resistor ratio satisfies $R_f/R_1 = R_g/R_2$.
-:::
-
-::: example Difference of two signals {#ex-diff}
-A difference amplifier has $R_1 = 10\ \mathrm{k\Omega}$, $R_f = 20\ \mathrm{k\Omega}$, and the matching pair $R_2 = 10\ \mathrm{k\Omega}$, $R_g = 20\ \mathrm{k\Omega}$. With $v_+ = 3\ \mathrm{V}$ and $v_- = 1\ \mathrm{V}$, what is the output?
-::: solution
-The resistor ratios match, $R_f/R_1 = 20/10 = 2$ and $R_g/R_2 = 20/10 = 2$, so the circuit is an ideal differencing amplifier with gain two on the difference. The output is $2\times(3-1) = 4\ \mathrm{V}$. This configuration rejects the common part of the two inputs and amplifies only their difference, which is exactly what is wanted when a signal rides on a common mode that you want to remove.
-:::
-:::
-
-## Integrators and differentiators
-
-Because the ideal model permits the output to reach whatever voltage is consistent with the node equations, you can put any element, not just resistors, in the feedback path. Capacitors in the feedback path change the relationship from algebraic to integral.
-
-::: definition Inverting integrator {#def-integrator}
-With the input resistor $R$ and a feedback capacitor $C$, the output is
-
-$$
-v_{\text{out}}(t) = -\frac{1}{RC}\int^t v_{\text{in}}(\tau)\,\mathrm d\tau + \text{constant},
-$$
-
-the negative integral of the input, scaled by $1/RC$. This is the analog circuit that integrates a signal, useful in control loops, in waveform generation and in any application where the accumulated area under a curve is what is wanted.
-:::
-
-::: example Integrating a step {#ex-int}
-An integrating amplifier has $R = 10\ \mathrm{k\Omega}$ and $C = 1\ \mu\mathrm{F}$. If a $1\ \mathrm{V}$ step is applied for $10\ \mathrm{ms}$, what is the change in the output?
-::: solution
-The time constant is $RC = 10\ \mathrm{k\Omega}\times1\ \mu\mathrm F = 10\ \mathrm{ms}$. A constant input drives a constant current $v_{\text{in}}/R = 1/10\ \mathrm{k\Omega} = 100\ \mu\mathrm{A}$ into the capacitor, and the capacitor voltage changes at a constant rate $i/C = 100\ \mu\mathrm A/1\ \mu\mathrm F = 100\ \mathrm{V/s}$. Over $10\ \mathrm{ms}$ that is a change of $100\times0.01 = 1\ \mathrm{V}$, negative by the inverting convention, so the output falls by $1\ \mathrm{V}$. The linear ramp in response to a step, and the straight-line response, is the signature of the integrator, and it is the same mathematics that governs the first-order response of the next lessons.
-:::
-:::
-
-The differentiator, the dual, has a capacitor in series with the input and a resistor in the feedback, and it outputs the scaled derivative of the input. It is the same device run with the two elements swapped, and it is the configuration that produces the sharp edges and the noise sensitivity that make it a harder circuit to use cleanly, because a derivative amplifies the high-frequency content of any real signal.
 
 ::: widget plot
-f: -4*x
-x: -1, 1
-y: -5, 5
-caption: The input-output relation of the inverting amplifier of the example, $v_{\text{out}} = -4\,v_{\text{in}}$. The straight line of negative slope is the signature of the linear, inverting gain: double the input, double the output, and the sign reverses. The line passes through the origin because there is no offset in the ideal model.
+f: clamp(-G*x, -12, 12); clamp((1 + G)*x, -12, 12)
+x: -5, 5
+y: -14, 14
+sliders: G=4:0.5:20:0.5
+labels: \text{inverting, } -R_f/R_1; \text{non-inverting, } 1 + R_f/R_1
+caption: Output against input voltage for both amplifiers, with the resistor ratio $G = R_f/R_1$ and an output range of $\pm12\,\mathrm V$. In the middle the graphs are straight lines, and their slope is the gain. At the rails the output saturates. Increase $G$ and the range of inputs that is amplified linearly shrinks: with $G = 20$ an input of $0.6\,\mathrm V$ is already too large.
+:::
+
+::: warning The output cannot pass the supply rails {#warn-rails}
+The rules of [[#thm-vshort]] hold only while the output is within its range. If your calculation gives $18\,\mathrm V$ and the supply is $\pm12\,\mathrm V$, the output stays near $12\,\mathrm V$ (for many types one or two volts below the rail), the feedback can no longer do its work, and $v_- \ne v_+$. The op-amp is **saturated**, and the peaks of the signal are cut off. Always make the rail check the last line of your calculation.
 :::
 
 ::: quiz
-A non-inverting amplifier has $R_f = 20\ \mathrm{k\Omega}$ and $R_1 = 10\ \mathrm{k\Omega}$. What is its gain?
+A non-inverting amplifier has $R_f = 20\,\mathrm{k\Omega}$ and $R_1 = 10\,\mathrm{k\Omega}$. What is its gain?
 - [x] $3$
 - [ ] $2$
-- [ ] $4$
-- [ ] $1$
+- [ ] $-2$
+- [ ] $1.5$
 ::: solution
-The non-inverting gain is $1 + R_f/R_1 = 1 + 20/10 = 3$. It is easy to slip into the inverting answer, two, but the non-inverting form has the extra one, because the feedback sets a fraction of the output at the inverting node, not a negative copy of the input.
+$1 + R_f/R_1 = 1 + 20/10 = 3$. The value $-2$ belongs to the inverting circuit with the same resistors, and $2$ forgets the added one. The value $1.5$ comes from exchanging the resistors.
 :::
 :::
 
-The reason these configurations all work from the same two facts is worth stating plainly, because it is the deepest point of the lesson. The ideal op-amp is an ideal voltage-controlled voltage source with infinite gain, and it is the infinite gain that drives the two inputs to equal potential no matter what the feedback network does. The feedback network, the resistors, then sets the relationship between the input and the output by enforcing current balance at the inverting node or by dividing the output back to it. So the output is whatever value makes the node equations true, and the resistors, not the gain, set the answer. This is the reverse of what you might expect from a passive network, where the source sets the current and the resistors only limit it. In the op-amp world, the active element does the setting and the resistors do the telling, and that inversion is what makes the device so powerful and the analysis so short: it is the single idea that separates active circuit design from the passive network analysis of the previous lessons.
+### How good is the ideal model?
+
+Let us do the non-inverting amplifier again with a finite gain $A$. The inverting input is at $\beta v_{\text{out}}$, so $v_{\text{out}} = A(v_{\text{in}} - \beta v_{\text{out}})$, and
+
+$$
+\frac{v_{\text{out}}}{v_{\text{in}}} = \frac{A}{1 + A\beta} = \frac1\beta\cdot\frac{1}{1 + 1/(A\beta)} \approx \frac1\beta\left(1 - \frac{1}{A\beta}\right).
+$$ {#eq-closedloop}
+
+The relative error is about $1/(A\beta)$. The product $A\beta$ is called the **loop gain**, and it is the surplus of gain that has been given up in exchange for precision.
+
+::: example The effect of finite gain {#ex-finitegain}
+A non-inverting amplifier is designed for a gain of $10$. Find the actual gain for $A = 10^5$ and for $A = 10^3$, and comment.
+::: solution
+$\beta = 0.1$. For $A = 10^5$: $10^5/(1 + 10^4) = 9.9990$, an error of $0.01\%$. For $A = 10^3$: $10^3/(1 + 10^2) = 9.901$, an error of $1\%$.
+
+When the gain of the op-amp falls by a factor of one hundred, the gain of the circuit changes by only $1\%$. This is the great achievement of feedback. The open-loop gain may vary with temperature, age and the individual device, and the result depends almost entirely on two resistors.
+:::
+:::
+
+## Buffers, adders and subtractors
+
+### The voltage follower
+
+::: proposition Voltage follower {#prop-follower}
+With the output connected directly to the inverting input and the signal applied to the non-inverting input, $v_{\text{out}} = v_{\text{in}}$. The circuit draws no current from the source and can supply a load with current. It is also called a **unity-gain buffer**.
+:::
+
+::: proof
+$v_{\text{out}} = v_- = v_+ = v_{\text{in}}$. It is the non-inverting amplifier with $R_f = 0$ and $R_1 \to \infty$.
+:::
+
+What use is an amplifier with gain one? It changes the Thévenin equivalent. The voltage is the same before and after the buffer, but the source resistance before it may be a megohm, while after it, ideally, it is zero.
+
+::: example Saving a signal with a buffer {#ex-buffer}
+A sensor has $V_{\text{th}} = 1\,\mathrm V$ and $R_{\text{th}} = 100\,\mathrm{k\Omega}$. It is to drive a $10\,\mathrm{k\Omega}$ load. Find the load voltage and power without and with a buffer.
+::: solution
+Without a buffer: $1\times10/110 = 0.0909\,\mathrm V$. More than $90\%$ of the signal is lost, and the load receives $0.0909^2/10^4 = 0.83\,\mathrm{\mu W}$.
+
+With a buffer no current is drawn from the sensor, so the full $1\,\mathrm V$ appears at the input and at the output. The load receives $1/10^4 = 100\,\mathrm{\mu W}$, and the sensor supplies none of it: the energy comes from the supply of the op-amp.
+:::
+:::
+
+### The summing amplifier
+
+Since the inverting input in [[#prop-inverting]] is a virtual ground, several inputs can be connected to it without noticing each other.
+
+::: theorem Summing amplifier {#thm-summer}
+If inputs $v_1, \dots, v_n$ are connected through $R_1, \dots, R_n$ to the inverting input of an op-amp, with $R_f$ from the output to that input and the non-inverting input grounded,
+
+$$
+v_{\text{out}} = -R_f\left(\frac{v_1}{R_1} + \frac{v_2}{R_2} + \dots + \frac{v_n}{R_n}\right).
+$$ {#eq-summer}
+:::
+
+::: proof
+The common node is at $0\,\mathrm V$, so input $k$ supplies the current $v_k/R_k$, whatever the other inputs do. The sum of these currents flows through $R_f$, which gives $0 - v_{\text{out}} = R_f\sum v_k/R_k$.
+:::
+
+Each weight $R_f/R_k$ can be chosen separately by one resistor. Compare this with a passive mixer of resistors only, where a change in one branch alters the contributions of all the others.
+
+::: example A weighted sum {#ex-summer}
+A summing amplifier has $R_f = 20\,\mathrm{k\Omega}$, $v_1 = 1\,\mathrm V$ through $10\,\mathrm{k\Omega}$ and $v_2 = 1\,\mathrm V$ through $20\,\mathrm{k\Omega}$. Find the output.
+::: solution
+The input currents are $100\,\mathrm{\mu A}$ and $50\,\mathrm{\mu A}$. Their sum, $150\,\mathrm{\mu A}$, flows through $20\,\mathrm{k\Omega}$, so $v_{\text{out}} = -3\,\mathrm V$. In terms of weights, $v_{\text{out}} = -(2v_1 + 1v_2)$. With a third input of weight $4$ this is a three-bit digital-to-analogue converter: three logic signals of $0$ or $1\,\mathrm V$ produce outputs from $0$ to $-7\,\mathrm V$ in steps of $1\,\mathrm V$.
+:::
+:::
+
+::: example Design: shifting and scaling a signal {#ex-levelshift}
+A signal varies between $-1\,\mathrm V$ and $+1\,\mathrm V$. A converter accepts $0$ to $5\,\mathrm V$. Design a one-op-amp circuit, with a reference voltage of $-5\,\mathrm V$ available.
+::: solution
+The output must have a range of $5\,\mathrm V$ for an input range of $2\,\mathrm V$, so the gain has magnitude $2.5$. The centre of the input, $0\,\mathrm V$, must go to the centre of the output, $2.5\,\mathrm V$. An inverting summer gives
+
+$$
+v_{\text{out}} = -\left(\frac{R_f}{R_1}v_{\text{in}} + \frac{R_f}{R_2}(-5)\right) = 2.5 - 2.5\,v_{\text{in}}.
+$$
+
+We need $R_f/R_1 = 2.5$ and $R_f/R_2 = 0.5$. Choose $R_f = 100\,\mathrm{k\Omega}$; then $R_1 = 40\,\mathrm{k\Omega}$ and $R_2 = 200\,\mathrm{k\Omega}$.
+
+Check the ends: $v_{\text{in}} = -1$ gives $5\,\mathrm V$, and $v_{\text{in}} = +1$ gives $0\,\mathrm V$. The signal is inverted, which software can correct at no cost. ($40\,\mathrm{k\Omega}$ is not a standard value; two $20\,\mathrm{k\Omega}$ resistors in series will do.)
+:::
+:::
+
+### The difference amplifier
+
+::: definition Difference amplifier {#def-diff}
+The **difference amplifier** has $R_1$ from input $v_1$ to the inverting input, $R_f$ from the output to the inverting input, $R_2$ from input $v_2$ to the non-inverting input, and $R_g$ from the non-inverting input to ground. Its output is
+
+$$
+v_{\text{out}} = \left(1 + \frac{R_f}{R_1}\right)\frac{R_g}{R_2 + R_g}\,v_2 - \frac{R_f}{R_1}\,v_1.
+$$ {#eq-diffgeneral}
+
+If the resistor ratios are equal, $R_g/R_2 = R_f/R_1$, this becomes
+
+$$
+v_{\text{out}} = \frac{R_f}{R_1}\,(v_2 - v_1).
+$$ {#eq-diff}
+:::
+
+The general formula is a nice application of superposition. With $v_2 = 0$, the non-inverting input is at ground, because no current flows in $R_2$ and $R_g$, and the circuit is an inverting amplifier: $-(R_f/R_1)v_1$. With $v_1 = 0$, it is a non-inverting amplifier with the input $v_+ = v_2R_g/(R_2 + R_g)$. Add the two. If $R_g/R_2 = R_f/R_1 = k$, the first coefficient is $(1 + k)\cdot k/(1 + k) = k$, equal in size to the second.
+
+Why is this important? Many signals are small differences on top of a large common voltage. In the strain gauge bridge of [[circuits-1/resistive-circuits]] the signal was $2.5\,\mathrm{mV}$, and both wires were at $2.5\,\mathrm V$. The difference amplifier removes the **common-mode** part, the average of the two inputs, and amplifies only the difference.
+
+::: example Rejecting a common voltage {#ex-diff}
+A difference amplifier has $R_1 = R_2 = 10\,\mathrm{k\Omega}$ and $R_f = R_g = 20\,\mathrm{k\Omega}$, with inputs $v_2 = 3\,\mathrm V$ and $v_1 = 1\,\mathrm V$. Find the output. What happens if $5\,\mathrm V$ is added to both inputs?
+::: solution
+The ratios are equal, and $v_{\text{out}} = 2(3 - 1) = 4\,\mathrm V$. With inputs of $8\,\mathrm V$ and $6\,\mathrm V$ the output is $2(8 - 6) = 4\,\mathrm V$, unchanged.
+
+Check the second case node by node: $v_+ = 8\times20/30 = 5.333\,\mathrm V = v_-$. The current in $R_1$ is $(6 - 5.333)/10 = 66.7\,\mathrm{\mu A}$, and the output is $5.333 - 20\times0.0667 = 4.0\,\mathrm V$.
+:::
+:::
+
+The rejection is only as good as the matching of the resistors. If one of four $10\,\mathrm{k\Omega}$ resistors is wrong by $1\%$, a common voltage of $5\,\mathrm V$ produces an error of about $25\,\mathrm{mV}$ at the output (see the exercises), ten times the strain gauge signal. And the inputs draw current, so the source resistances disturb the balance as well. Both problems are cured by the **instrumentation amplifier**, which puts two amplifiers with infinite input resistance in front of the subtraction.
+
+::: proposition Instrumentation amplifier {#prop-inamp}
+Two op-amps receive $v_1$ and $v_2$ at their non-inverting inputs. Each has a feedback resistor $R$ from its output to its inverting input, and the two inverting inputs are joined by a single resistor $R_G$. The difference of their output voltages is
+
+$$
+v_{o2} - v_{o1} = \left(1 + \frac{2R}{R_G}\right)(v_2 - v_1),
+$$ {#eq-inamp}
+
+while a common voltage passes with gain one.
+:::
+
+::: proof
+By the virtual short, the ends of $R_G$ are at $v_1$ and $v_2$, so it carries $i = (v_2 - v_1)/R_G$. No current enters the inputs, so the same current flows in both resistors $R$. The total voltage across the chain $R$, $R_G$, $R$ is $i(2R + R_G)$, which is [[#eq-inamp]]. If $v_1 = v_2$, then $i = 0$, and both outputs equal the common input voltage.
+:::
+
+A difference amplifier then subtracts the two outputs. With $R = 50\,\mathrm{k\Omega}$ and $R_G = 1\,\mathrm{k\Omega}$ the first stage has a gain of $101$ for the difference and $1$ for the common part, which already improves their ratio a hundredfold. Such amplifiers are sold as single chips, with $R_G$ as the only external resistor; see [[instrumentation]].
+
+## Integrators and differentiators
+
+If the feedback element is a capacitor, the op-amp circuit performs calculus. The only fact we need is that the current in a capacitor is $i = C\,\mathrm dv/\mathrm dt$; the next lesson derives it.
+
+::: definition Inverting integrator {#def-integrator}
+The **inverting integrator** is an inverting amplifier in which $R_f$ has been replaced by a capacitor $C$. With input resistor $R$,
+
+$$
+v_{\text{out}}(t) = v_{\text{out}}(0) - \frac{1}{RC}\int_0^t v_{\text{in}}(\tau)\,\mathrm d\tau.
+$$ {#eq-integrator}
+:::
+
+The derivation takes one line. The inverting input is a virtual ground, so the input current is $v_{\text{in}}/R$, and all of it flows into the capacitor, whose voltage from the virtual ground to the output is $-v_{\text{out}}$. Hence $v_{\text{in}}/R = -C\,\mathrm dv_{\text{out}}/\mathrm dt$, and integration gives [[#eq-integrator]].
+
+::: example Integrating a constant {#ex-int}
+An integrator has $R = 10\,\mathrm{k\Omega}$ and $C = 1\,\mathrm{\mu F}$ and starts from zero. The input is $1\,\mathrm V$ for $10\,\mathrm{ms}$ and then zero. Find the output. How long could the input have been $1\,\mathrm V$ before the output reached $-12\,\mathrm V$?
+::: solution
+$RC = 10\,\mathrm{ms}$. The current is $1/10 = 0.1\,\mathrm{mA}$, and the output falls at the rate $v_{\text{in}}/(RC) = 1/0.010 = 100\,\mathrm{V/s}$. After $10\,\mathrm{ms}$ it has reached $-1\,\mathrm V$. When the input returns to zero, no current flows, and the output *stays* at $-1\,\mathrm V$: an integrator remembers.
+
+It would reach $-12\,\mathrm V$ after $12/100 = 0.12\,\mathrm s$, and then saturate.
+:::
+:::
+
+::: widget plot
+f: if(mod(x, 4) < 2, 1, -1); -if(mod(x, 4) < 2, mod(x, 4), 4 - mod(x, 4))/T
+x: 0, 12
+y: -4.2, 2
+sliders: T=1:0.5:5:0.1
+labels: v_{\text{in}}\ \text{(V)}; v_{\text{out}}\ \text{(V)}
+caption: An integrator turns a square wave into a triangle wave. Time is in milliseconds, and $T = RC$ is in milliseconds as well. While the input is constant, the output moves in a straight line with slope $-v_{\text{in}}/RC$. A larger $RC$ gives a gentler slope and a smaller triangle. Simple function generators produced their triangle waves in this way.
+:::
+
+::: warning A real integrator drifts {#warn-drift}
+An op-amp has a small **input offset voltage**, typically around a millivolt, which acts like an additional input. With $1\,\mathrm{mV}$ and $RC = 10\,\mathrm{ms}$ the output drifts at $0.1\,\mathrm{V/s}$ even with no input signal, and reaches the rail after two minutes. In practice one connects a large resistor across the capacitor, which limits the gain at zero frequency, or a switch that resets the integrator before each measurement.
+:::
+
+Exchange $R$ and $C$ and you have the **differentiator**, $v_{\text{out}} = -RC\,\mathrm dv_{\text{in}}/\mathrm dt$. It is rarely used as it stands, since it amplifies rapid changes the most, and noise consists of rapid changes.
+
+## Real op-amps
+
+Feedback hides the imperfections of the op-amp, but not all of them. When you choose a device, check at least the following.
+
+| Limit | Typical value | Consequence |
+|---|---|---|
+| Output range | rails, or $1$–$2\,\mathrm V$ less | signals are clipped |
+| Output current | $20\,\mathrm{mA}$ | cannot drive a loudspeaker directly |
+| Offset voltage | $0.01$ to $5\,\mathrm{mV}$ | multiplied by the non-inverting gain |
+| Input bias current | $1\,\mathrm{pA}$ to $100\,\mathrm{nA}$ | makes an error voltage in large resistors |
+| Gain–bandwidth product | $1$ to $100\,\mathrm{MHz}$ | gain falls at high frequencies |
+| Slew rate | $0.5$ to $50\,\mathrm{V/\mu s}$ | large fast signals are distorted |
+
+The **gain–bandwidth product** $f_T$ is the most important after the rails. The open-loop gain falls in proportion to frequency, and a non-inverting amplifier of gain $G$ works properly up to about $f_T/G$. With $f_T = 1\,\mathrm{MHz}$ a gain of $100$ is available up to $10\,\mathrm{kHz}$ only. If you need more, use two stages of gain $10$, each good to $100\,\mathrm{kHz}$.
+
+::: example Choosing resistor values {#ex-rchoice}
+You need a gain of $-10$. The ratio could be $10\,\Omega$ and $100\,\Omega$, or $10\,\mathrm{M\Omega}$ and $100\,\mathrm{M\Omega}$. What is wrong with these choices, for outputs up to $10\,\mathrm V$ and an input bias current of $50\,\mathrm{nA}$?
+::: solution
+*Too small:* with $R_f = 100\,\Omega$ an output of $10\,\mathrm V$ drives $100\,\mathrm{mA}$ through the feedback resistor, more than the op-amp can supply. The source also sees only $10\,\Omega$.
+
+*Too large:* the bias current must flow through $R_f$, and $50\,\mathrm{nA}\times100\,\mathrm{M\Omega} = 5\,\mathrm V$ of error appears at the output.
+
+Good values lie between about $1\,\mathrm{k\Omega}$ and $1\,\mathrm{M\Omega}$. With $10\,\mathrm{k\Omega}$ and $100\,\mathrm{k\Omega}$ the feedback takes $0.1\,\mathrm{mA}$, and the bias current causes an error of $5\,\mathrm{mV}$.
+:::
+:::
+
+::: quiz
+In an inverting amplifier with gain $-10$ and $\pm12\,\mathrm V$ rails, $v_{\text{in}} = 2\,\mathrm V$. Which statement about the inverting input is true?
+- [ ] It is at $0\,\mathrm V$, because it is a virtual ground
+- [x] It is no longer at $0\,\mathrm V$, because the op-amp is saturated
+- [ ] It is at $2\,\mathrm V$, because no current flows
+- [ ] It is at $-12\,\mathrm V$, like the output
+::: solution
+The ideal output would be $-20\,\mathrm V$, which is beyond the rail. The output stays at about $-12\,\mathrm V$, and the node between $R_1$ and $R_f = 10R_1$ is simply a divider point: $v_- = 2 - (2 + 12)/11 = 0.73\,\mathrm V$. The virtual ground exists only while the feedback is able to work. A voltmeter on the inverting input is a quick test for saturation in the laboratory.
+:::
+:::
 
 ## Where this leads
 
-With the ideal model, the virtual short, and the gain formulas in hand, you can read and design the standard linear amplifier configurations. The ideal model is the starting point of the operational-amplifier design course as well, and the same configurations, gain, summer, differencing, integrator, reappear, with a finite gain and a bandwidth, in the frequency domain. In [[circuits-1/capacitors-inductors]] you meet the two energy-storage elements whose dynamics make the integrator behave as it does, and in [[circuits-1/first-order-circuits]] the same mathematics of a single time constant governs the response you have just seen in the integrator.
+The elements of this lesson are combined in almost every electronic system. [[circuits-1/capacitors-inductors]] supplies the capacitor that we borrowed for the integrator, and [[circuits-1/first-order-circuits]] studies what it does in time. With capacitors in the feedback network, op-amps make filters without inductors, in [[circuits-2/filters]]. How the device is built from transistors is the subject of [[electronics-2/operational-amplifier-design]], and the theory of feedback itself, with its dangers, of [[electronics-2/feedback]].
 
 ::: history
-The operational amplifier, as a practical device, appeared in the 1940s in the form of the vacuum-tube amplifier with very high gain, and its use in analog computation was its original purpose, to add, subtract, integrate and multiply signals electrically. The integrated circuit version, in the 1960s, made the device small, cheap and available to every engineer, and the ideal model with the virtual short became the standard design and analysis language of the first decades of the solid-state era. The summer, the differencing amplifier and the integrator all descend from the analog-computing use. Continue to [[circuits-1/capacitors-inductors]] for the elements that make the integrator possible, and to [[circuits-1/first-order-circuits]] for the dynamics they impose.
+Harold Black of Bell Laboratories invented the negative feedback amplifier in 1927, while looking for a way to reduce distortion in long-distance telephone lines. The idea of throwing away gain on purpose met with disbelief at first. During the 1940s high-gain amplifiers with feedback were used to solve differential equations in analogue computers, and John Ragazzini and his colleagues named them "operational amplifiers" in a paper of 1947, because they performed mathematical *operations*. George Philbrick sold them as plug-in modules with vacuum tubes, the K2-W, from 1952. Robert Widlar designed the first widely used integrated op-amps at Fairchild, the µA702 and in 1965 the µA709, and David Fullagar's µA741 of 1968 became one of the most familiar integrated circuits of all.
 :::
 
 ::: summary
-- The ideal op-amp has infinite gain, infinite input resistance and zero output resistance; in linear feedback its two inputs are at the same voltage (virtual short) and no current enters either (virtual ground when one is grounded).
-- The inverting amplifier has gain $-R_f/R_1$; the non-inverting has gain $1 + R_f/R_1$. Both follow directly from the virtual short and Kirchhoff's laws.
-- The voltage follower is a unity-gain buffer whose value is impedance transformation, not gain.
-- The summing amplifier outputs $-R_f\sum v_k/R_k$; the resistors set the weights and the inverting node is a virtual ground so the contributions do not interact.
-- The difference amplifier, with matched resistors, outputs $(R_f/R_1)(v_+ - v_-)$ and rejects the common part of its inputs.
-- A capacitor in the feedback path turns the amplifier into an integrator, with a response $-(1/RC)\int v_{\text{in}}\,\mathrm dt$; the dual with the elements swapped is a differentiator.
-- The model is exact only while the output stays within the supply rails; a configuration whose algebra demands a larger output is a comparator, not an amplifier.
+- An op-amp is a voltage-controlled voltage source with a huge, imprecise gain. Negative feedback exchanges this gain for precision.
+- Two rules for an ideal op-amp with negative feedback and an unsaturated output: $v_+ = v_-$, and no current flows into the inputs.
+- Method: find $v_+$, set $v_- = v_+$, write KCL at the inverting node. Do not write KCL at the output.
+- Inverting amplifier: $-R_f/R_1$, input resistance $R_1$. Non-inverting: $1 + R_f/R_1$, infinite input resistance. Follower: gain $1$, isolates source and load.
+- Summing amplifier: $-R_f\sum v_k/R_k$, and the inputs do not affect each other. Difference amplifier: $(R_f/R_1)(v_2 - v_1)$ if the resistor ratios match.
+- Integrator: $-\frac{1}{RC}\int v_{\text{in}}\,\mathrm dt$; it needs a reset or a parallel resistor in practice.
+- The relative gain error is about $1/(A\beta)$. Check the output range, the output current and the bandwidth $f_T/G$.
 :::
 
 ## Exercises
 
 ::: exercise Inverting gain {level=1 check="-3"}
-An inverting amplifier has $R_1=5\ \mathrm{k\Omega}$ and $R_f=15\ \mathrm{k\Omega}$. What is its gain?
+An inverting amplifier has $R_1 = 5\,\mathrm{k\Omega}$ and $R_f = 15\,\mathrm{k\Omega}$. What is its gain?
 ::: solution
 $-R_f/R_1 = -15/5 = -3$.
 :::
 :::
 
 ::: exercise Non-inverting gain {level=1 check="2"}
-A non-inverting amplifier has $R_f=10\ \mathrm{k\Omega}$ and $R_1=10\ \mathrm{k\Omega}$. What is its gain?
+A non-inverting amplifier has $R_1 = R_f = 10\,\mathrm{k\Omega}$. What is its gain?
 ::: solution
-$1 + R_f/R_1 = 1+1 = 2$.
+$1 + R_f/R_1 = 1 + 1 = 2$.
 :::
 :::
 
-::: exercise Output of an inverting amplifier {level=1 check="-0.6"}
-An inverting amplifier with gain $-2$ receives a $0.3\ \mathrm{V}$ input. What is the output?
+::: exercise Output voltage and input current {level=1 check="-0.6"}
+An inverting amplifier with $R_1 = 10\,\mathrm{k\Omega}$ and $R_f = 20\,\mathrm{k\Omega}$ receives $0.3\,\mathrm V$. Find the output voltage, in volts, and the current drawn from the source.
 ::: solution
-$-2\times0.3 = -0.6\ \mathrm{V}$.
+$v_{\text{out}} = -2\times0.3 = -0.6\,\mathrm V$. The source supplies $0.3/10 = 30\,\mathrm{\mu A}$ into the virtual ground.
 :::
 :::
 
-::: exercise Follower input impedance {level=2}
-Why does a voltage follower present a very high input impedance, and what is the practical consequence of that for the source it drives?
+::: exercise Summing three inputs {level=1 check="-9"}
+A summing amplifier has $R_f = 30\,\mathrm{k\Omega}$ and three inputs of $1\,\mathrm V$, each through $10\,\mathrm{k\Omega}$. Find the output, in volts. What is the output with supply rails of $\pm5\,\mathrm V$?
+::: solution
+Each input contributes $-3\,\mathrm V$, together $-9\,\mathrm V$. With $\pm5\,\mathrm V$ rails this is impossible, and the output saturates near $-5\,\mathrm V$.
+:::
+:::
+
+::: exercise Why a follower? {level=2}
+A student measures the output of a high-resistance sensor with a follower and says: "The gain is one, so I can leave out the op-amp and connect the wires directly." Explain the error, and say where the power in the load comes from.
 ::: hint
-Relate the input current to the op-amp input resistance.
+Compare the Thévenin equivalents on both sides of the follower.
 :::
 ::: solution
-The non-inverting input is connected directly to the input, and the ideal op-amp draws no current at either input, so the input current is zero independent of the source impedance. A zero input current means an infinite input resistance, so the source is not loaded. In practice, a source with a high output resistance, a photodiode or a piezo, needs exactly this: a buffer with a high input resistance so that the small signal current does not collapse across the source resistance.
+The follower does not change the open-circuit voltage, but it reduces the source resistance from $R_{\text{th}}$ of the sensor to practically zero. Connected directly, the load and $R_{\text{th}}$ form a voltage divider, and a large part of the signal is lost. With the follower no current flows in $R_{\text{th}}$, so there is no voltage drop across it. The power in the load comes from the supply of the op-amp, and the sensor only controls it.
 :::
 :::
 
-::: exercise Summing amplifier with three inputs {level=2 check="-9"}
-A summing amplifier has $R_f=30\ \mathrm{k\Omega}$ and three inputs, each $1\ \mathrm{V}$ through $10\ \mathrm{k\Omega}$. What is the output?
-::: hint
-The inverting node is a virtual ground; sum the input currents and multiply by $R_f$.
-:::
+::: exercise Matching a difference amplifier {level=2 check="30000"}
+A difference amplifier has $R_1 = 10\,\mathrm{k\Omega}$, $R_f = 30\,\mathrm{k\Omega}$ and $R_2 = 10\,\mathrm{k\Omega}$. Which $R_g$, in ohms, makes it reject the common-mode voltage? What is the output then for $v_2 = 2.1\,\mathrm V$ and $v_1 = 2.0\,\mathrm V$?
 ::: solution
-Each input contributes $1/10\ \mathrm{k\Omega} = 100\ \mu\mathrm{A}$, and the sum is $300\ \mu\mathrm{A}$. The output is $-300\ \mu\mathrm A\times30\ \mathrm{k\Omega} = -9\ \mathrm V$. Each input has a gain of $-R_f/R = -3$.
+$R_g/R_2 = R_f/R_1 = 3$, so $R_g = 30\,\mathrm{k\Omega}$. The output is $3(2.1 - 2.0) = 0.3\,\mathrm V$.
 :::
 :::
 
-::: exercise Difference amplifier ratio {level=2 check="30000"}
-A difference amplifier has $R_1=10\ \mathrm{k\Omega}$, $R_f=30\ \mathrm{k\Omega}$, $R_2=10\ \mathrm{k\Omega}$. What value of $R_g$, in ohms, makes it an ideal differencing amplifier?
-::: hint
-Match the two resistor ratios.
-:::
+::: exercise A design with two gains {level=2 check="20000"}
+Design a circuit with $v_{\text{out}} = -(5v_1 + 2v_2)$ and $R_f = 100\,\mathrm{k\Omega}$. Enter the resistor for $v_1$, in ohms. How could the minus sign be removed?
 ::: solution
-The match requires $R_f/R_1 = R_g/R_2$, so $R_g = R_f R_2/R_1 = 30\times10/10 = 30\ \mathrm{k\Omega}$. Then the output is $(30/10)(v_+-v_-) = 3(v_+-v_-)$, a clean three times the difference.
+$R_1 = R_f/5 = 20\,\mathrm{k\Omega}$ and $R_2 = R_f/2 = 50\,\mathrm{k\Omega}$. A second inverting amplifier with two equal resistors multiplies by $-1$ and removes the sign.
 :::
 :::
 
-::: exercise Integrator time constant {level=3 check="20"}
-An integrator has $R=5\ \mathrm{k\Omega}$ and $C=4\ \mu\mathrm{F}$. What is the time constant $RC$ in milliseconds?
-::: hint
-Multiply the resistance and the capacitance.
-:::
+::: exercise Integrating a pulse {level=2 check="-2.5"}
+An integrator has $R = 5\,\mathrm{k\Omega}$ and $C = 4\,\mathrm{\mu F}$ and starts at zero. Find $RC$, and the output after an input of $0.5\,\mathrm V$ has been applied for $100\,\mathrm{ms}$. Enter the output in volts.
 ::: solution
-$RC = 5\ \mathrm{k\Omega}\times4\ \mu\mathrm F = 5\times4\ \mathrm{ms} = 20\ \mathrm{ms}$.
+$RC = (5\times10^3)(4\times10^{-6}) = 20\,\mathrm{ms}$. The output changes at the rate $-0.5/0.020 = -25\,\mathrm{V/s}$, so after $0.1\,\mathrm s$ it is $-2.5\,\mathrm V$.
 :::
 :::
 
-::: exercise Saturation and the rails {level=3}
-An inverting amplifier with gain $-4$ and supply rails of $\pm 5\ \mathrm{V}$ receives a $1.5\ \mathrm{V}$ input. What is the theoretical output, and what is the actual output?
-::: hint
-Compare the algebraic result with the rails.
-:::
+::: exercise Saturation {level=2}
+An inverting amplifier with gain $-4$ ($R_1 = 10\,\mathrm{k\Omega}$, $R_f = 40\,\mathrm{k\Omega}$) and rails of $\pm5\,\mathrm V$ receives $1.5\,\mathrm V$. Find the output and the voltage at the inverting input, assuming that the output can reach the rail. What is the largest input that is amplified correctly?
 ::: solution
-The algebra gives $-4\times1.5 = -6\ \mathrm{V}$, but the output can only reach $-5\ \mathrm{V}$, so it saturates at the lower rail. In practice the output is $-5\ \mathrm{V}$, not $-6\ \mathrm{V}$, and the virtual-short assumption, which was used to get $-6\ \mathrm{V}$, no longer holds at the inverting node. This is the signature of a saturated amplifier, and it is why checking the rails is a standard first step.
+The ideal output of $-6\,\mathrm V$ is out of range, so $v_{\text{out}} = -5\,\mathrm V$. No current enters the op-amp, so the inverting input is at the divider voltage between $1.5\,\mathrm V$ and $-5\,\mathrm V$: the current is $6.5/50 = 0.13\,\mathrm{mA}$, and $v_- = 1.5 - 10\times0.13 = 0.2\,\mathrm V$. It is not a virtual ground any more. Correct operation requires $\abs{4v_{\text{in}}} \le 5$, so $\abs{v_{\text{in}}} \le 1.25\,\mathrm V$.
 :::
 :::
 
-::: exercise Differentiator and the high-frequency limit {level=3}
-Explain, in terms of the capacitor impedance, why a differentiator amplifies noise at high frequency more than at low frequency.
+::: exercise Finite gain in the inverting amplifier {level=3 check="-100/(1+101/10000)"}
+(a) Show that for an op-amp with finite gain $A$ the inverting amplifier has
+
+$$
+\frac{v_{\text{out}}}{v_{\text{in}}} = -\frac{R_f}{R_1}\cdot\frac{1}{1 + \frac1A\left(1 + \frac{R_f}{R_1}\right)}.
+$$
+
+(b) Evaluate it for $R_f/R_1 = 100$ and $A = 10^4$.
 ::: hint
-The capacitor impedance falls with frequency.
+The inverting input is now at $v_- = -v_{\text{out}}/A$, and not at zero.
 :::
 ::: solution
-In the differentiator, the capacitor is in series with the input, and its impedance is $1/(j\omega C)$, which decreases as the frequency $\omega$ increases. At high frequency the capacitor looks like a short, the input current rises, and the output, which is proportional to that current, rises proportionally. Since most noise energy is at high frequency, the differentiator amplifies it strongly. This is why a pure differentiator is almost always implemented with a series resistance in the feedback to roll off the gain at high frequency, trading a small amount of differentiation for a large reduction of the noise gain.
+(a) KCL at the inverting node: $(v_{\text{in}} - v_-)/R_1 = (v_- - v_{\text{out}})/R_f$. Insert $v_- = -v_{\text{out}}/A$ and multiply by $R_f$:
+
+$$
+\frac{R_f}{R_1}v_{\text{in}} = v_-\left(1 + \frac{R_f}{R_1}\right) - v_{\text{out}} = -v_{\text{out}}\left[1 + \frac1A\left(1 + \frac{R_f}{R_1}\right)\right].
+$$
+
+Dividing gives the result.
+
+(b) $-100/(1 + 101/10^4) = -100/1.0101 = -99.0$. The error of $1\%$ is $1/(A\beta)$ with $\beta = 1/101$, the same feedback factor as in the non-inverting circuit with the same resistors.
+:::
+:::
+
+::: exercise The cost of mismatched resistors {level=3 check="5*(2*10.1/20.1-1)"}
+A difference amplifier is built with four nominal $10\,\mathrm{k\Omega}$ resistors, but $R_g$ is $10.1\,\mathrm{k\Omega}$. Both inputs are at $5\,\mathrm V$. (a) Find the output, in volts. (b) Compare it with the output caused by a difference signal of $2.5\,\mathrm{mV}$.
+::: solution
+(a) From [[#eq-diffgeneral]], $v_{\text{out}} = \left[2\times\dfrac{10.1}{20.1} - 1\right]\times5 = 0.004975\times5 = 24.9\,\mathrm{mV}$.
+
+(b) The gain for the difference is about $1$, so the signal gives $2.5\,\mathrm{mV}$. The error is ten times the signal. One resistor that is $1\%$ off spoils the measurement, which is why precision difference amplifiers use resistors trimmed on the chip to $0.01\%$, or an instrumentation amplifier in which most of the gain comes *before* the subtraction.
+:::
+:::
+
+::: exercise A current source made with an op-amp {level=3 check="0.005"}
+In a non-inverting amplifier, the feedback resistor is replaced by a load of unknown resistance $R_L$, and $R_1 = 200\,\Omega$ goes from the inverting input to ground. The input is $1\,\mathrm V$. (a) Show that the load current does not depend on $R_L$, and find it in amperes. (b) What is the largest $R_L$ if the output can reach $10\,\mathrm V$? (c) Name an application.
+::: solution
+(a) The inverting input is at $1\,\mathrm V$, so $R_1$ carries $1/200 = 5\,\mathrm{mA}$. No current enters the op-amp, so the same $5\,\mathrm{mA}$ flows in the load, whatever $R_L$ is.
+
+(b) $v_{\text{out}} = 0.005(R_L + 200) \le 10$, so $R_L \le 1800\,\Omega$.
+
+(c) Driving an LED with a brightness that does not depend on its forward voltage, or feeding a resistance thermometer with a constant current so that its voltage is proportional to its resistance. The load is not connected to ground in this circuit, which is its main limitation.
 :::
 :::
