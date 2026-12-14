@@ -309,7 +309,7 @@ Digital signals are steps, not sinusoids, and the time-domain view is more natur
 :::
 
 ::: example Ringing on a circuit-board trace {#ex-bounce}
-A CMOS driver, modelled as a $5\,\mathrm V$ step source with $R_S = 10\,\Omega$ output resistance, drives a $50\,\Omega$ trace with $T = 2\,\mathrm{ns}$ one-way delay into a CMOS input (an open circuit). Find the voltage at the receiver for the first $12\,\mathrm{ns}$. Then design a series termination that removes the ringing.
+A CMOS driver, modelled as a $5\,\mathrm V$ step source with $R_S = 10\,\Omega$ output resistance, drives a $50\,\Omega$ trace with $T = 2\,\mathrm{ns}$ one-way delay into a CMOS input (an open circuit). Find the voltage at the receiver for the first $18\,\mathrm{ns}$. Then design a series termination that removes the ringing.
 ::: solution
 The first wave is $V_1 = 5\times50/60 = 4.167\,\mathrm V$. With $\Gamma_L = +1$ and $\Gamma_S = (10 - 50)/60 = -0.667$, the waves arriving at the load are $V_1$, $\Gamma_S\Gamma_LV_1 = -2.778\,\mathrm V$, $(\Gamma_S\Gamma_L)^2V_1 = 1.852\,\mathrm V$, … and each doubles on arrival (incident plus its reflection, since $1 + \Gamma_L = 2$). The receiver voltage therefore steps at $t = 2, 6, 10, \dots\,\mathrm{ns}$:
 

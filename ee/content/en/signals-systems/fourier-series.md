@@ -347,7 +347,7 @@ $\sin(\pi n) = 0$ for every integer $n$, so it contributes nothing. $\cos(\pi n/
 ::: exercise Ideal low-pass filtering of a square wave {level=3}
 A square wave of amplitude $1$ and fundamental frequency $1\,\mathrm{kHz}$ passes through an ideal low-pass filter with gain $1$ for $\lvert f\rvert < 4\,\mathrm{kHz}$ and $0$ above. Write the output, find the fraction of the input power that is passed, and estimate the peak value of the output.
 ::: hint
-Which harmonics lie below $4\,\mathrm{kHz}$? Use Parseval for the power; for the peak, evaluate the partial sum near $t = T_0/6$.
+Which harmonics lie below $4\,\mathrm{kHz}$? Use Parseval for the power; for the peak, evaluate the partial sum near $t = T_0/8$.
 :::
 ::: solution
 Only the 1st and 3rd harmonics pass: $y(t) = \frac4\pi\big(\sin\omega_0t + \frac13\sin3\omega_0t\big)$. Power passed: $\frac12\big(\frac4\pi\big)^2(1 + \frac19) = \frac{8}{\pi^2}\cdot\frac{10}{9} = 0.901$ of the input power $1$. The derivative $\frac{4}{\pi}\omega_0(\cos\omega_0t + \cos3\omega_0t)$ vanishes where $\cos3\theta = -\cos\theta$, first at $\theta = \pi/4$ ($t = T_0/8$): there $y = \frac4\pi\big(\frac{\sqrt2}{2} + \frac13\cdot\frac{\sqrt2}{2}\big) = \frac4\pi\cdot\frac{2\sqrt2}{3} = 1.200$. (At $\theta = \pi/2$ the value is $\frac4\pi\cdot\frac23 = 0.849$, a dip.) The output overshoots the square wave by $20\%$ with only two harmonics; as more pass, the overshoot settles to the Gibbs value of about $18\%$ of the amplitude ($9\%$ of the jump).

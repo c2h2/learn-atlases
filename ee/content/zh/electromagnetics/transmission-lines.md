@@ -309,7 +309,7 @@ caption: 作为保角映射的史密斯圆图。左图是归一化阻抗平面�
 :::
 
 ::: example 电路板走线上的振铃 {#ex-bounce}
-一个CMOS驱动器被模拟为输出电阻$R_S = 10\,\Omega$的$5\,\mathrm V$阶跃源，它驱动一条单程时延$T = 2\,\mathrm{ns}$的$50\,\Omega$走线，走线连到一个CMOS输入端（开路）。求接收端在前$12\,\mathrm{ns}$内的电压。然后设计一个消除振铃的串联端接。
+一个CMOS驱动器被模拟为输出电阻$R_S = 10\,\Omega$的$5\,\mathrm V$阶跃源，它驱动一条单程时延$T = 2\,\mathrm{ns}$的$50\,\Omega$走线，走线连到一个CMOS输入端（开路）。求接收端在前$18\,\mathrm{ns}$内的电压。然后设计一个消除振铃的串联端接。
 ::: solution
 第一个波为$V_1 = 5\times50/60 = 4.167\,\mathrm V$。由于$\Gamma_L = +1$，$\Gamma_S = (10 - 50)/60 = -0.667$，到达负载的各个波为$V_1$、$\Gamma_S\Gamma_LV_1 = -2.778\,\mathrm V$、$(\Gamma_S\Gamma_L)^2V_1 = 1.852\,\mathrm V$……，每个波到达时都加倍（入射波加上其反射波，因为$1 + \Gamma_L = 2$）。因此接收端电压在$t = 2, 6, 10, \dots\,\mathrm{ns}$时阶跃变化：
 

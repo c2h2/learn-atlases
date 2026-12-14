@@ -340,7 +340,7 @@ $F_{AB} = F_A + (F_B - 1)/G_A$ and $F_{BA} = F_B + (F_A - 1)/G_B$. $F_{AB} < F_{
 :::
 :::
 
-::: exercise Stability circle of a resistively loaded device {level=3}
+::: exercise Stability circles and the unilateral device {level=3}
 Derive [[#eq-stab-circle]] in full, including the identity $\abs{S_{22} - \Delta S_{11}^*}^2 - (\abs{S_{22}}^2 - \abs\Delta^2)(1 - \abs{S_{11}}^2) = \abs{S_{12}S_{21}}^2$. Then show that a unilateral device ($S_{12} = 0$) with $\abs{S_{11}} < 1$ and $\abs{S_{22}} < 1$ is always unconditionally stable.
 ::: hint
 Expand $\abs{S_{22} - \Delta S_{11}^*}^2$ with $\Delta = S_{11}S_{22} - S_{12}S_{21}$ and collect terms in $\abs{S_{11}}^2\abs{S_{22}}^2$.

@@ -149,16 +149,14 @@ To run in $20\,\mathrm{s}$, the program would have to finish its $20\,\mathrm{s}
 :::
 :::
 
-Amdahl's law assumes a fixed task. If, as is common for parallel machines, the task grows with the machine — a bigger simulation on a bigger computer — the serial fraction shrinks as the problem grows, and the achievable speedup is much larger; that is **Gustafson's law**, discussed in [Speed-up and performance laws](/a/cs/lesson.php?c=parallel-computing&l=performance-laws).
-
 ::: quiz
 A program runs in $100\,\mathrm{s}$, of which $80\,\mathrm{s}$ are spent in multiplications. How much faster must multiplication become for the program to run $4$ times faster?
 - [ ] $4$ times
 - [ ] $5$ times
-- [ ] $16$ times
-- [x] it is impossible
+- [x] $16$ times
+- [ ] it is impossible
 ::: solution
-To run in $25\,\mathrm{s}$, the multiplications would have to take $25 - 20 = 5\,\mathrm{s}$, a speedup of $16$. That *is* possible. Check the answer carefully: the other $20\,\mathrm{s}$ are untouched, so the time is $20 + 80/s$. Setting this to $25$ gives $s = 16$. So the correct answer is $16$ times — and a $5$-times speedup would be the impossible target: $20 + 80/s = 20$ would need $s = \infty$.
+To run in $25\,\mathrm{s}$, the multiplications would have to take $25 - 20 = 5\,\mathrm{s}$, a speedup of $16$: the other $20\,\mathrm{s}$ are untouched, so the time is $20 + 80/s$, and setting this to $25$ gives $s = 16$. A $5$-times speedup is the impossible target, as the previous question showed: $20 + 80/s = 20$ would need $s = \infty$.
 :::
 :::
 

@@ -377,7 +377,7 @@ $n - k = 16$, so $t = 8$ bytes per codeword. Interleaving to depth $12$ spreads 
 :::
 
 ::: exercise Why a CRC needs $g(0) = 1$ {level=3}
-Show that if $g(0) = 0$ the CRC fails to detect some single-bit errors when the message is shortened, and that it wastes a check bit in any case. Then show that a CRC with $g(x) = (x + 1)p(x)$, $p$ primitive of degree $r - 1$, detects all double errors in blocks of length up to $2^{r-1} - 1$.
+Show that if $g(0) = 0$ the lowest check bit is always zero, so that the CRC wastes a check bit. Then show that a CRC with $g(x) = (x + 1)p(x)$, $p$ primitive of degree $r - 1$, detects all double errors in blocks of length up to $2^{r-1} - 1$.
 ::: solution
 If $g(0) = 0$ then $g = x\,g_1(x)$, and every codeword $c = ag = x\,ag_1$ has $c_0 = 0$: the lowest check bit is always zero and carries no information, so the code is effectively a CRC with generator $g_1$ of degree $r - 1$ followed by a constant $0$. (Errors in that last bit are still detected, but an $r$-bit check is doing the work of an $(r - 1)$-bit one.) For double errors $e = x^i + x^j = x^i(1 + x^{m})$ with $0 < m = j - i < n$: $g$ is coprime to $x^i$, so $g \mid e$ needs $p \mid 1 + x^m$, i.e. $x^m = 1$ in the field defined by $p$. Since $p$ is primitive, $x$ has order $2^{r-1} - 1$ there, so $m \ge 2^{r-1} - 1$. For blocks of length $n \le 2^{r-1} - 1$, $m < n$ is too small, and every double error is detected. (The factor $x + 1$ handles odd weights; together they also detect every triple error.)
 :::

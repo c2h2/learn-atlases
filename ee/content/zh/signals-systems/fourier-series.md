@@ -347,7 +347,7 @@ $100\,\mathrm{Hz}$项在输入端的振幅为$4/(3\pi) = 0.424\,\mathrm{V}$。�
 ::: exercise 方波的理想低通滤波 {level=3}
 振幅为$1$、基波频率为$1\,\mathrm{kHz}$的方波通过一个理想低通滤波器，该滤波器在$\lvert f\rvert < 4\,\mathrm{kHz}$时增益为$1$，在此以上为$0$。写出输出，求通过的功率占输入功率的比例，并估计输出的峰值。
 ::: hint
-哪些谐波位于$4\,\mathrm{kHz}$以下？功率用帕塞瓦尔关系；峰值则在$t = T_0/6$附近计算部分和。
+哪些谐波位于$4\,\mathrm{kHz}$以下？功率用帕塞瓦尔关系；峰值则在$t = T_0/8$附近计算部分和。
 :::
 ::: solution
 只有1次和3次谐波通过：$y(t) = \frac4\pi\big(\sin\omega_0t + \frac13\sin3\omega_0t\big)$。通过的功率：$\frac12\big(\frac4\pi\big)^2(1 + \frac19) = \frac{8}{\pi^2}\cdot\frac{10}{9} = 0.901$，占输入功率$1$的这一比例。导数$\frac{4}{\pi}\omega_0(\cos\omega_0t + \cos3\omega_0t)$在$\cos3\theta = -\cos\theta$处为零，首次出现在$\theta = \pi/4$（$t = T_0/8$）：在那里$y = \frac4\pi\big(\frac{\sqrt2}{2} + \frac13\cdot\frac{\sqrt2}{2}\big) = \frac4\pi\cdot\frac{2\sqrt2}{3} = 1.200$。（在$\theta = \pi/2$处值为$\frac4\pi\cdot\frac23 = 0.849$，是一个凹陷。）只有两个谐波时，输出就比方波过冲$20\%$；随着通过的谐波增多，过冲稳定到吉布斯值，约为振幅的$18\%$（跳变的$9\%$）。

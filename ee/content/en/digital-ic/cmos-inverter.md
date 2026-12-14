@@ -382,7 +382,7 @@ Six stages are best, with $f = 3.86$: the inverters are $1, 3.86, 14.9, 57.7, 22
 
 (c) The unit inverter is the first of the $N$ stages, so the output polarity is inverting when $N$ is odd and non-inverting when $N$ is even. Six stages give a non-inverting output, conveniently the optimum. Had we needed an inverting output, $N = 7$ costs only $0.1\tau$ more.
 
-The total input capacitance of the buffer stages is $0.3\,\mathrm{fF}\times(1 + 3.86 + \dots + 858)\approx 349\,\mathrm{fF}$, about a third of the load itself: the buffer's own switching power is a significant overhead.
+The total input capacitance of the buffer stages is $0.3\,\mathrm{fF}\times(1 + 3.86 + \dots + 862)\approx 349\,\mathrm{fF}$, about a third of the load itself: the buffer's own switching power is a significant overhead.
 :::
 :::
 
