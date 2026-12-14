@@ -1,0 +1,67 @@
+{
+ "route_note": "口服胶囊，每日傍晚一次，与含脂肪的食物同服，疗程14天。",
+ "tagline": "首个获批治疗产后抑郁的口服药物，按两周疗程服用",
+ "summary": "Zuranolone是一种口服神经活性甾体，对GABA-A受体起正向变构调节作用。2023年，它成为首个专门获批治疗产后抑郁的口服药物，疗程为14天；其用于重性抑郁障碍的申请未获批准。",
+ "mechanism": [
+  "Zuranolone结合GABA-A受体上的神经甾体位点，增强突触型受体和突触外（含δ亚基）受体的氯离子电流，提高紧张性和位相性抑制。",
+  "别孕烯醇酮水平在妊娠期升高，分娩后骤降；一般认为，恢复神经甾体信号可重新平衡与产后抑郁相关的脑网络。"
+ ],
+ "uses": [
+  "成人产后抑郁"
+ ],
+ "history": [
+  {
+   "title": "布瑞诺龙",
+   "detail": "静脉用别孕烯醇酮（Zulresso）获批用于产后抑郁，确立了这一作用机制。"
+  },
+  {
+   "title": "与渤健合作",
+   "detail": "渤健与Sage达成协议，共同开发和商业化zuranolone。"
+  },
+  {
+   "title": "ROBIN试验",
+   "detail": "3期ROBIN试验（产后抑郁）发表于JAMA Psychiatry。"
+  },
+  {
+   "title": "SKYLARK",
+   "detail": "3期SKYLARK试验（产后抑郁）发表于《美国精神病学杂志》。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "2023年8月，FDA批准Zurzuvae用于产后抑郁，但就重性抑郁障碍适应症发出完整回复函。"
+  },
+  {
+   "title": "Sage被收购",
+   "detail": "Supernus Pharmaceuticals收购Sage Therapeutics。"
+  }
+ ],
+ "discovery": {
+  "by": "Sage Therapeutics",
+  "note": "设计为内源性神经甾体别孕烯醇酮的口服生物利用度类似物，此前已有静脉用别孕烯醇酮制剂布瑞诺龙。年份为该化合物（SAGE-217）首次被描述的年份（Martinez Botella等，J. Med. Chem. 2017）。"
+ },
+ "pk": {
+  "half_life": "约20–25小时",
+  "bioavailability": "与含脂肪食物同服可增加",
+  "metabolism": "经肝脏，主要为CYP3A4",
+  "excretion": "以代谢物形式经尿和粪便"
+ },
+ "safety": {
+  "common": [
+   "嗜睡",
+   "头晕",
+   "腹泻",
+   "疲劳",
+   "鼻咽炎",
+   "尿路感染"
+  ],
+  "serious": [
+   "驾驶能力受损和中枢神经系统抑制",
+   "年轻人的自杀想法",
+   "胚胎-胎儿毒性"
+  ],
+  "boxed_warning": "驾驶或从事其他潜在危险活动的能力受损；患者每次服药后至少12小时内不应驾车。自杀想法和行为。"
+ },
+ "facts": [
+  "与传统抗抑郁药不同，它只服用14天，而非持续服用。"
+ ]
+}
