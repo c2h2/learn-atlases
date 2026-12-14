@@ -62,6 +62,18 @@ function group_criteria(): array
     ];
 }
 
+/** A group key (always English, so grouping is the same in both languages) as a heading. */
+function group_label(string $by, string $g): string
+{
+    if (!is_zh()) return $g;
+    $section = ['class' => 'drug_class', 'target' => 'targets', 'owner' => 'owner', 'originator' => 'originator'][$by] ?? null;
+    if ($section) return (string)term($section, $g);
+    if ($by === 'route') return implode(' + ', array_map(fn($r) => t(strtolower($r)), explode(' + ', $g)));
+    if ($by === 'routes') return t(strtolower($g));
+    if (preg_match('/^(\d{4})s$/', $g, $m)) return $m[1] . '年代';
+    return t($g);
+}
+
 function drugs_all(): array
 {
     static $all = null;
@@ -84,20 +96,20 @@ function route_badges(array $d): string
 {
     $o = '';
     foreach (array_unique(array_map(fn($r) => ROUTE_FAMILY[$r] ?? 'other', $d['routes'] ?? [])) as $f) {
-        $o .= '<span class="rt rt-' . h($f) . '">' . h($f) . '</span>';
+        $o .= '<span class="rt rt-' . h($f) . '">' . h(t($f)) . '</span>';
     }
     return $o;
 }
 
 function page_head(string $title): void
 {
-    ?><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    ?><!doctype html><html lang="<?= is_zh() ? 'zh-Hans' : 'en' ?>"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title><?= h($title) ?></title><link rel="stylesheet" href="assets/atlas.css?v=<?= @filemtime(DRUG_ROOT . '/assets/atlas.css') ?>"></head>
-<body><header class="top"><div class="wrap"><a class="crumb" href="../">Learn /</a> <a class="brand" href="./">Drug Atlas</a>
-<nav><a href="./">Groups</a> <a href="about.php">About</a></nav></div></header><main class="wrap"><?php
+<body><header class="top"><div class="wrap"><a class="crumb" href="../"><?= h(t('Learn /')) ?></a> <a class="brand" href="./"><?= h(t('Drug Atlas')) ?></a>
+<nav><a href="./"><?= h(t('Groups')) ?></a> <a href="about.php"><?= h(t('About')) ?></a> <?php foreach (LANGS as $l => $label) if ($l !== lang()): ?><a href="<?= h(lang_url($l)) ?>" hreflang="<?= h($l) ?>"><?= h($label) ?></a><?php endif; ?></nav></div></header><main class="wrap"><?php
 }
 
 function page_foot(): void
 {
-    echo '</main><footer class="wrap foot">Encyclopedic reference, not medical advice. Data: regulator labels, PubMed, WHO EML.</footer></body></html>';
+    echo '</main><footer class="wrap foot">' . h(t('Encyclopedic reference, not medical advice. Data: regulator labels, PubMed, WHO EML.')) . '</footer></body></html>';
 }

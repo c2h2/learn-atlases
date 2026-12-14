@@ -1,6 +1,7 @@
 # Drug record schema (`data/drugs/<slug>.json`)
 
-One UTF-8 JSON file per drug, English only for now. `tools/skeleton.py` creates
+One UTF-8 JSON file per drug, in English; the Chinese text is an overlay in `data/zh/`
+(`tools/TRANSLATION_GUIDE_ZH.md`, checked by `tools/validate_zh.py`). `tools/skeleton.py` creates
 every roster entry with `"stage": "skeleton"`; writers fill the record and set
 `"stage": "written"`. Check with `python3 tools/validate.py`.
 
