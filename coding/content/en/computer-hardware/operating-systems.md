@@ -106,7 +106,7 @@ When you open a program, the operating system finds space in RAM, copies the pro
 When a program closes, its memory is handed back to be reused. And when RAM is full, the operating system uses **virtual memory**, moving parts of programs that have not been used for a while out to storage, as we saw in [[computer-hardware/memory#sec-runs-out]].
 
 ::: example Who gets which memory? {#ex-allocate}
-A tiny computer has 16 blocks of memory, numbered 0 to 15. The operating system itself uses blocks 0 to 3. Then a music player needing 3 blocks starts, then a browser needing 6, then a game needing 4. The OS gives each program the next free blocks. Which blocks does each get? The browser is then closed. Can a new program needing 5 blocks start?
+A tiny computer has 16 blocks of memory, numbered 0 to 15. The operating system itself uses blocks 0 to 3. Then a music player needing 3 blocks starts, then a browser needing 6, then a game needing 3. The OS gives each program the next free blocks. Which blocks does each get? The browser is then closed. Can a new program needing 5 blocks start?
 ::: solution
 | program | blocks |
 |---|---|

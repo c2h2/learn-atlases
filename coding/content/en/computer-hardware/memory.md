@@ -244,7 +244,7 @@ We have now met four places where a computer keeps bits, from the inside of the 
 | registers | a few dozen values | under a nanosecond | no |
 | cache | a few megabytes | about 1–10 nanoseconds | no |
 | RAM | 8–32 gigabytes | about 50–100 nanoseconds | no |
-| SSD | 256 gigabytes – a few terabytes | tens of microseconds (thousands of nanoseconds) | yes |
+| SSD | 256 gigabytes – a few terabytes | tens of microseconds (tens of thousands of nanoseconds) | yes |
 | hard disk | 1–20 terabytes | several milliseconds (millions of nanoseconds) | yes |
 
 The whole design of a computer is about keeping what is needed *now* as high up this ladder as possible. The cache keeps the most recently used data from RAM; RAM keeps the programs and files in use from storage. When this works, the computer runs at nearly the speed of the top of the ladder while having the size of the bottom.
