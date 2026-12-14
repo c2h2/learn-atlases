@@ -188,7 +188,7 @@ Using the table above, store this row of four pixels: white, red, red, white. Th
 ::: solution
 White is 00, red is 10, red is 10 and white is 00. So the row is **00 10 10 00**, 8 bits for 4 pixels.
 
-A 4 by 4 picture has 4 × 4 = 16 pixels. With 2 bits each, that is 16 × 2 = **32 bits**. The same picture in black and white would need only 16 bits: twice as many colours to choose from per bit, but twice the size.
+A 4 by 4 picture has 4 × 4 = 16 pixels. With 2 bits each, that is 16 × 2 = **32 bits**. The same picture in black and white would need only 16 bits: twice as many colours to choose from, but twice the size.
 :::
 :::
 

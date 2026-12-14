@@ -109,7 +109,7 @@ With one byte each for red, green and blue, there are 256 × 256 × 256 = **16,7
 :::
 
 ::: proof
-For red there are 256 choices. For **each** of those, green has 256 choices, so red and green together have 256 × 256 = 65,536 choices. For **each** of those, blue has 256 choices, which gives 65,536 × 256 = 16,777,216. Another way to see it: the three bytes are 24 bits, and every extra bit doubles the number of patterns, so it is 2 doubled 24 times.
+For red there are 256 choices. For **each** of those, green has 256 choices, so red and green together have 256 × 256 = 65,536 choices. For **each** of those, blue has 256 choices, which gives 65,536 × 256 = 16,777,216. Another way to see it: the three bytes are 24 bits, and every extra bit doubles the number of patterns, so it is 1 doubled 24 times.
 :::
 
 Sixteen million is more colours than most people can tell apart. That is why photos on a screen look so real: the screen can almost always find a colour that is as close to the real one as our eyes can notice.

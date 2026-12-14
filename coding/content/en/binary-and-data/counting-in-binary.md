@@ -229,7 +229,7 @@ So 200 is **11001000**. Check: 128 + 64 + 8 = 200. Once the number left reaches 
 bits: 8
 value: 200
 hex: false
-caption: Eight switches with place values from 128 down to 1. They start at 200. Turn switches on and off to make your age, the year you were born and 255. Then make 100: which switches did you need? Try +1 when all the switches are on and see what happens.
+caption: Eight switches with place values from 128 down to 1. They start at 200. Turn switches on and off to make your age, the day of the month you were born and 255. Then make 100: which switches did you need? Try +1 when all the switches are on and see what happens.
 :::
 
 ## Counting on your fingers {#sec-fingers}
