@@ -235,7 +235,7 @@ When two numbers are added in two's complement, overflow has happened exactly wh
 :::
 
 ::: proof
-If one number is from 0 to 127 and the other from −128 to −1, their sum lies between −128 and 126, which always fits, so there is no overflow. If both are positive, the true sum is between 0 and 254; it fits exactly when it is at most 127, and if it is 128 or more, the stored bits are the true sum read with $-128$ instead of $+128$ for the top bit, which is the true sum minus 256 — a negative number. Similarly, two negative numbers have a true sum from −256 to −2; if it is below −128, the stored result is the true sum plus 256, which is positive. In each case the result has the wrong sign exactly when overflow has happened.
+If one number is from 0 to 127 and the other from −128 to −1, their sum lies between −128 and 126, which always fits, so there is no overflow. If both are positive, the true sum is between 0 and 254; it fits exactly when it is at most 127, and if it is 128 or more, the stored bits are the true sum read with $-128$ instead of $+128$ for the top bit, which is the true sum minus 256 — a negative number. Similarly, two negative numbers have a true sum from −256 to −2; if it is below −128, the stored result is the true sum plus 256, which is zero or positive. In each case the result has the wrong sign exactly when overflow has happened.
 :::
 
 Processors check exactly this: they set an **overflow flag** when the sign rule is broken, separate from the **carry flag** used for unsigned numbers.
@@ -339,7 +339,7 @@ In 4-bit two's complement, −6 is `1010`. (a) Check this. (b) Write −6 in 8-b
 
 (b) 6 is `00000110`, inverted `11111001`, plus 1: `11111010`. This is the 4-bit pattern with four extra 1s on the left.
 
-(c) For a positive number the new bits are 0s, which add nothing. For a negative number, compare the old top bit with the new ones. In 4 bits the top bit is worth −8. In 8 bits the same four left-hand bits, all 1, are worth $-128 + 64 + 32 + 16 + 8 = -8$. So the new 1s together with the old top bit are worth exactly what the old top bit was worth on its own, and the number does not change. The same is true for any widths.
+(c) For a positive number the new bits are 0s, which add nothing. For a negative number, compare the old top bit with the new ones. In 4 bits the top bit is worth −8. In 8 bits the five left-hand bits (the four new ones and the old top bit), all 1, are worth $-128 + 64 + 32 + 16 + 8 = -8$. So the new 1s together with the old top bit are worth exactly what the old top bit was worth on its own, and the number does not change. The same is true for any widths.
 :::
 :::
 

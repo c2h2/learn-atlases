@@ -160,7 +160,7 @@ About 31.8 MB for three minutes, which is about 10.6 MB per minute. Notice that 
 ::: example A voice message {#ex-voice}
 A voice message is recorded at 8,000 Hz with 8 bits per sample, in mono, and lasts one minute. How many bytes does it take?
 ::: solution
-$8000 \times 8 \times 60 \times 1 = 3{,}840{,}000$ bits, and $3{,}840{,}000 \div 8 = 480{,}000$ bytes, which is 480 KB. With 8-bit samples each sample is one byte, so the answer is simply the number of samples: 8000 a second for 60 seconds. This is about 66 times smaller than CD quality for the same length — fine for speech, poor for music.
+$8000 \times 8 \times 60 \times 1 = 3{,}840{,}000$ bits, and $3{,}840{,}000 \div 8 = 480{,}000$ bytes, which is 480 KB. With 8-bit samples each sample is one byte, so the answer is simply the number of samples: 8000 a second for 60 seconds. This is about 22 times smaller than CD quality for the same length — fine for speech, poor for music.
 :::
 :::
 
