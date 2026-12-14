@@ -125,7 +125,7 @@
     {
       "year": 1839,
       "title": "A global network measures the field",
-      "detail": "Gauss and Weber found the Göttingen Magnetic Union and persuade stations from Göttingen to Kazan, Hobart and Toronto to observe simultaneously; Gauss shows that the main field is external to the crust and originates inside the Earth, and computes its first spherical-harmonic representation.",
+      "detail": "Gauss and Weber, founders of the Göttingen Magnetic Union, persuade stations from Göttingen to Kazan, Hobart and Toronto to observe simultaneously; Gauss shows that the main field originates inside the Earth and not outside it, and computes its first spherical-harmonic representation.",
       "people": [
         "Carl Friedrich Gauss",
         "Wilhelm Weber"
@@ -134,7 +134,7 @@
     {
       "year": 1906,
       "title": "Oldham finds the core",
-      "detail": "From the seismograms of the 1906 San Francisco earthquake and of other distant events, Richard Oldham identifies a late, long-period P arrival that has travelled through the centre and an S-wave shadow, and infers a core of much lower velocity.",
+      "detail": "From the seismograms of large distant earthquakes, Richard Oldham identifies a late, long-period P arrival that has travelled through the centre and an S-wave shadow, and infers a core of much lower velocity.",
       "people": [
         "Richard Oldham"
       ]
@@ -142,7 +142,7 @@
     {
       "year": 1909,
       "title": "The boundary of the crust",
-      "detail": "Andrija Mohorovičić explains the two sets of arrivals from the Zagreb earthquake of 22 October as a refraction at a surface some 54 km deep at which velocity jumps from 6 to 8 km/s — the discontinuity that carries his name.",
+      "detail": "Andrija Mohorovičić explains the two sets of arrivals from the Zagreb earthquake of 8 October as a refraction at a surface some 54 km deep at which velocity jumps from 6 to 8 km/s — the discontinuity that carries his name.",
       "people": [
         "Andrija Mohorovičić"
       ]
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "year": 1975,
+      "year": 1981,
       "title": "A reference model of the Earth",
       "detail": "Dziewonski and Anderson publish PREM, a spherically symmetric model of velocity, density, attenuation and anisotropy fitted to thousands of body-wave travel times and to the normal-mode frequencies; thirty years of tomography have been measured against it since.",
       "people": [
@@ -170,7 +170,7 @@
       "detail": "Dziewonski, Chou and Woodhouse invert long-period waveforms for the full moment tensor of large earthquakes, giving the Harvard centroid moment tensor catalogue and a standard, physical measure of size and mechanism.",
       "people": [
         "Adam Dziewonski",
-        "Hiroo Kanamori"
+        "John Woodhouse"
       ]
     },
     {

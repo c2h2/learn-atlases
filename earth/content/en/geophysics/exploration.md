@@ -17,7 +17,7 @@ $$
 $$
 The **contrast**, not the absolute value, is what generates an anomaly, and the four properties are **independent** in a way that makes multi-method surveys powerful: a **massive sulphide** is dense, magnetic, conductive, chargeable and fast, whereas the **graphitic** or **clay-rich** host that mimics it in one property is unlike it in three others. The **contrast** also controls the **depth of investigation**, and the ranking of the methods by depth is roughly
 $$
-\text{magnetics} \sim 2\ \mathrm{km} > \text{gravity} \sim 5\ \mathrm{km} > \text{reflection seismic} \sim 10\ \mathrm{km} > \text{EM} \sim 1\ \mathrm{km} > \text{DC resistivity} \sim 0.5\ \mathrm{km},
+\text{reflection seismic} \sim 10\ \mathrm{km} > \text{gravity} \sim 5\ \mathrm{km} > \text{magnetics} \sim 2\ \mathrm{km} > \text{EM} \sim 1\ \mathrm{km} > \text{DC resistivity} \sim 0.5\ \mathrm{km},
 $$
 with the important qualification that **conductivity** destroys the depth of the electromagnetic methods: in a **graphitic** or **saline-shale** terrain a 10-kHz transmitter probes **30 m** where in resistive terrain it probes 300.
 :::
@@ -75,7 +75,7 @@ The general rule this illustrates is that **potential-field methods do not ident
 f: 5.03*sqrt(x)
 x: 1, 10000
 y: 4, 520
-labels: delta\ (\text{m})
+labels: \delta\ (\text{m})
 caption: The **skin depth** $\delta = \sqrt{2/\omega\mu\sigma} = 503\sqrt{\rho/f}$ metres of a time-harmonic electromagnetic field in a half-space of resistivity $\rho$ at $f = 10\ \mathrm{kHz}$, plotted against $\rho$ in $\Omega\,\mathrm{m}$. The **square-root** dependence on resistivity is the reason the electromagnetic methods work so well in **resistive** terrain and fail so completely in **conductive** terrain: at $\rho = 10{,}000\ \Omega\,\mathrm{m}$ (dry basalt, quartzite, permafrost) a 10-kHz transmitter probes **500 m**, while at $\rho = 1\ \Omega\,\mathrm{m}$ (saline clay, graphitic schist, marine mud) it probes **5 m**. The practical consequence is that the **exploration** EM methods — **VLF**, **time-domain** (TDEM, SIROTEM, ZTEM), **magnetotellurics** and **controlled-source** EM — are chosen by **frequency** to place the target inside the skin depth, and that the **magnetotelluric** method, which uses natural fields at 0.001–10 000 Hz, is the only EM method that reaches the **middle and lower crust** in conductive terrain. The same square-root law governs the **borehole** logging tools, the **through-casing** water-flow measurements, and the **deep** geoelectric sounding of fault zones for fluid.
 :::
 
@@ -119,7 +119,7 @@ Every exploration failure of the last fifty years follows one of five patterns. 
 :::
 
 ::: history
-**Eötvös** (Eötvös) invented the **torsion-balance** gravimeter in 1890 and put it to work on the geodesy and the ore deposits of Hungary; **Thiel** (Thiel) made the first **commercial** static-gravimeter survey in 1929, and **Lacoste** (Lacoste) the **recording** gravimeter in the 1930s, after which gravity became the standard method for locating **salt domes**. **Schmidt** (Schmidt) invented the **fluxgate** magnetometer in 1936, **Bloch** (Bloch) discovered **nuclear induction** in 1946, and **Packard and Varian** (Varian) turned it into the **proton-precession** magnetometer in 1952; the first systematic **airborne** magnetic surveys were flown over **Canada** in the late 1940s and created the **national** aeromagnetic maps on which most subsequent mineral exploration rests. **Conrad and Marcel Schlumberger** (Schlumberger) made the first **electrical resistivity** survey in 1912 and the first **borehole electrical log** in 1927; **Wait** (Wait) established the theory of **induced polarisation** in 1959 and **Hohmann** (Hohmann) its forward modelling in the 1970s. **Karcher** (Karcher) recorded the first **reflection seismogram** in 1921 and **Jonassen** (Jonassen) and the **Geophysical Research Corporation** located the first **salt dome** by reflection in 1926; **Koenig** (Koenig) and the **German** and **Soviet** groups developed the **multiple-cover** idea in the 1920s–1950s, **Mayne** (Mayne) invented the **common-midpoint** method in 1962, the **digital** implementation of **CDP** stacking followed, **Claerbout** (Claerbout) developed **wave-equation migration** in 1971–1985, and **Yilmaz** (Yilmaz) wrote the standard *Seismic Data Analysis* in 2001. **Vail, Mitchum and the Exxon school** (Vail) founded **seismic stratigraphy** in 1977, **Taner** (Taner) the **seismic attribute** method, **Zoeppritz** (Zoeppritz) wrote the equations of elastic reflection in 1919, and **Ostrander** (Ostrander) turned them into the **AVO** method in 1984. **Telford, Geldart and Sheriff** (Telford) wrote the standard *Applied Geophysics* in 1976.
+**Eötvös** (Eötvös) invented the **torsion-balance** gravimeter in 1890 and put it to work on the geodesy and the ore deposits of Hungary; **Thiel** (Thiel) made the first **commercial** static-gravimeter survey in 1929, and **LaCoste** (LaCoste) the **recording** gravimeter in the 1930s, after which gravity became the standard method for locating **salt domes**. **Schmidt** (Schmidt) invented the **fluxgate** magnetometer in 1936, **Bloch** (Bloch) discovered **nuclear induction** in 1946, and **Packard and Varian** (Varian) turned it into the **proton-precession** magnetometer in 1952; the first systematic **airborne** magnetic surveys were flown over **Canada** in the late 1940s and created the **national** aeromagnetic maps on which most subsequent mineral exploration rests. **Conrad and Marcel Schlumberger** (Schlumberger) made the first **electrical resistivity** survey in 1912 and the first **borehole electrical log** in 1927; **Wait** (Wait) established the theory of **induced polarisation** in 1959 and **Hohmann** (Hohmann) its forward modelling in the 1970s. **Karcher** (Karcher) recorded the first **reflection seismogram** in 1921 and **Jonassen** (Jonassen) and the **Geophysical Research Corporation** located the first **salt dome** by reflection in 1926; **Koenig** (Koenig) and the **German** and **Soviet** groups developed the **multiple-cover** idea in the 1920s–1950s, **Mayne** (Mayne) invented the **common-midpoint** method in 1962, the **digital** implementation of **CDP** stacking followed, **Claerbout** (Claerbout) developed **wave-equation migration** in 1971–1985, and **Yilmaz** (Yilmaz) wrote the standard *Seismic Data Analysis* in 2001. **Vail, Mitchum and the Exxon school** (Vail) founded **seismic stratigraphy** in 1977, **Taner** (Taner) the **seismic attribute** method, **Zoeppritz** (Zoeppritz) wrote the equations of elastic reflection in 1919, and **Ostrander** (Ostrander) turned them into the **AVO** method in 1984. **Telford, Geldart and Sheriff** (Telford) wrote the standard *Applied Geophysics* in 1976.
 :::
 ## Where this leads
 
@@ -157,7 +157,7 @@ $h = Vt/2 = 3500\times1.500/2 = 2625\ \mathrm{m}$. The factor of two is the most
 ::: exercise Vertical resolution {level=1 check="15"}
 Find the theoretical vertical resolution of a seismic survey with an effective frequency of $50\ \mathrm{Hz}$ in a formation of velocity $3000\ \mathrm{m\,s^{-1}}$.
 ::: solution
-$\lambda = V/f = 60\ \mathrm{m}$, and the resolution limit is $\lambda/4 = 15\ \mathrm{m}$. A **tuning** effect makes a bed of $\lambda/4$ give the **maximum** amplitude, so a **thin** bed cannot be measured below about 15 m except by its **amplitude**, which is why a 5-MHz **borehole** tool with a 0.3-m resolution is used to calibrate a 50-Hz **surface** survey.
+$\lambda = V/f = 60\ \mathrm{m}$, and the resolution limit is $\lambda/4 = 15\ \mathrm{m}$. A **tuning** effect makes a bed of $\lambda/4$ give the **maximum** amplitude, so a **thin** bed cannot be measured below about 15 m except by its **amplitude**, which is why a 10-kHz **borehole** tool with a 0.3-m resolution is used to calibrate a 50-Hz **surface** survey.
 :::
 :::
 
@@ -182,14 +182,14 @@ The induced magnetisation is $M = \kappa B_0/\mu_0 = 0.5\times50\times10^{-6}/(4
 $$
 \Delta Z = \frac{\mu_0}{4\pi}\frac{2m}{z^{3}} = 10^{-7}\times\frac{2\times4.97\times10^{6}}{10^{6}} = 9.9\times10^{-7}\ \mathrm{T} = 995\ \mathrm{nT}.
 $$
-An anomaly of 1000 nT is **fifteen times** the noise of a proton magnetometer and is unmistakable — and the same lens at 500 m depth gives $995/125 = 8$ nT, which is at the limit of detection against the **regional** magnetic field.
+An anomaly of 1000 nT is about **a thousand times** the noise of a proton magnetometer and is unmistakable — and the same lens at 500 m depth gives $995/125 = 8$ nT, which is at the limit of detection against the **regional** magnetic field.
 :::
 :::
 
 ::: exercise The cost of a dry hole {level=2 check="0"}
 A prospect costs 60 million dollars to drill, has a 15 per cent chance of holding oil, and a discovery is worth 400 million dollars in net present value. Find the expected value of drilling, and state what a 3-D seismic survey that raises the chance of success to 25 per cent is worth.
 ::: solution
-The expected value is $0.15\times400 - 60 = 60 - 60 = 0$ million dollars — the prospect is **marginally** economic. Raising the chance to 25 per cent gives $0.25\times400 - 60 = +40$ million, so the **information** is worth **40 million dollars**, and a 3-D seismic survey costing 10 million is a **tenfold** return.
+The expected value is $0.15\times400 - 60 = 60 - 60 = 0$ million dollars — the prospect is **marginally** economic. Raising the chance to 25 per cent gives $0.25\times400 - 60 = +40$ million, so the **information** is worth **40 million dollars**, and a 3-D seismic survey costing 10 million is a **fourfold** return.
 
 This is the whole economics of exploration geophysics in one line: **a survey is worth what it changes in the probability of success, times the value of the discovery**. It explains why **3-D** seismic is drilled against, why **time-lapse** seismic is used for **production**, and why a survey that leaves the probability **unchanged** — because the target has no contrast in the property measured — is worth **nothing** however good its data.
 :::
@@ -204,9 +204,9 @@ $$
 $$
 and at the higher velocity $363\ \mathrm{m}$ — an error of **33 m**, or 10 per cent.
 
-The distinction is the most important in **prospect evaluation**. A **uniform** velocity error moves the **whole** structure **up or down** together and does **not** change the **closure**, so it does not change the **contingent resource** — unless the trap is **stratigraphic** or **tilted**, in which case the **spill point** moves **relative** to the crest. What a velocity error **does** change is the **depth** at which the well is drilled, and hence the **drilling cost**, the **pressure** prediction, and the **depth to the top** of the **source** and **reservoir** intervals — and a 200-m depth error at 2000 m is the difference between a **gas** window and an **oil** window in a **hot** basin.
+The distinction is the most important in **prospect evaluation**. A **uniform** velocity error moves the **whole** structure **up or down** together and changes the **closure** only in proportion, here by 33 m against 198 m at the crest, so it changes the **contingent resource** only modestly — unless the trap is **stratigraphic** or **tilted**, in which case the **spill point** moves **relative** to the crest. What a velocity error **does** change is the **depth** at which the well is drilled, and hence the **drilling cost**, the **pressure** prediction, and the **depth to the top** of the **source** and **reservoir** intervals — and a 200-m depth error at 2000 m is the difference between a **gas** window and an **oil** window in a **hot** basin.
 
-The corollary is that **relative** depth conversion is far more robust than **absolute**, and that the correct way to state a prospect's depth is with its **uncertainty**: "the crest is at $2180 \pm 100\ \mathrm{m}$, the closure is $330 \pm 10\ \mathrm{m}$, and the resource is therefore insensitive to the velocity but the well plan is not."
+The corollary is that **relative** depth conversion is far more robust than **absolute**, and that the correct way to state a prospect's depth is with its **uncertainty**: "the crest is at $2180 \pm 100\ \mathrm{m}$, the closure is $363 \pm 17\ \mathrm{m}$, and the resource is therefore rather insensitive to the velocity but the well plan is not."
 :::
 :::
 
@@ -221,6 +221,6 @@ Six times the volume — a body of the same **shape** but 1.8 times the linear d
 
 The settling measurements, in order of decisiveness, are a **borehole density** or **downhole gravity** measurement, which measures $\rho$ **directly** and separates 4500 from 3000 kg m⁻³ immediately; a **borehole** or **surface** **magnetic** measurement, since a gabbro is **moderately** magnetic and a pyrite-rich sulphide is not unless it carries magnetite; a **magnetotelluric** or **controlled-source** EM measurement, since a massive sulphide is **ten to a hundred times** more conductive than any silicate rock; and **geochemistry** — a **soil**, **regolith** or **ground-water** geochemical anomaly over the conductor, which is the method that found most of the world's buried ore.
 
-The general lesson is the **cube-and-square** rule of applied geophysics: the **volume** of a body that can be hidden at a given depth grows as the **cube** of its depth, so the **depth** of a survey's outermost ring of drill holes is the parameter that most controls the **risk** of a missed discovery — and the reason that **deep** drilling, not better **processing**, is what has found every **giant** deposit of the last thirty years.
+The general lesson is the **cube-and-square** rule of applied geophysics: the **volume** of a body that can be hidden at a given depth grows as the **square** of its depth for gravity and as the **cube** for magnetics, so the **depth** of a survey's outermost ring of drill holes is the parameter that most controls the **risk** of a missed discovery — and the reason that **deep** drilling, not better **processing**, is what has found every **giant** deposit of the last thirty years.
 :::
 :::
