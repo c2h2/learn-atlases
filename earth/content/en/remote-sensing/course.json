@@ -106,7 +106,7 @@
     {
       "year": 1858,
       "title": "The first aerial photograph",
-      "detail": "Gaspard-Félix Tournachon, known as Nadar, photographs the village of Petit-Bec from a balloon at about 80 m; a single image survives, but the idea that the ground can be seen and measured from above begins here.",
+      "detail": "Gaspard-Félix Tournachon, known as Nadar, photographs the village of Petit-Bicêtre near Paris from a tethered balloon at about 80 m; the picture is lost (the oldest surviving aerial photograph is James Wallace Black's of Boston in 1860), but the idea that the ground can be seen and measured from above begins here.",
       "people": [
         "Gaspard-Félix Tournachon"
       ]
@@ -122,9 +122,9 @@
     {
       "year": 1960,
       "title": "TIROS-1 sees the whole weather system",
-      "detail": "The first successful weather satellite returns television pictures of cloud patterns over the eastern Pacific; within a decade the synoptic view of the planet is routine, and it makes clear how much of the Earth is never observed from the ground.",
+      "detail": "The first successful weather satellite returns television pictures of cloud patterns, the first of them over north-eastern North America; within a decade the synoptic view of the planet is routine, and it makes clear how much of the Earth is never observed from the ground.",
       "people": [
-        "Verner Suomi"
+        "Harry Wexler"
       ]
     },
     {
@@ -147,7 +147,7 @@
       "detail": "Massonnet and colleagues combine a pair of ERS-1 radar images to map surface displacement across the Landers earthquake, and establish radar interferometry as a tool for measuring faults, volcanoes, subsidence and glaciers.",
       "people": [
         "Didier Massonnet",
-        "Khaled Feigl"
+        "Kurt Feigl"
       ]
     },
     {
@@ -162,15 +162,15 @@
     {
       "year": 2014,
       "title": "Sentinel-1 and Sentinel-2 open the data",
-      "detail": "The Copernicus programme's Sentinel satellites begin a free, systematic record at 10 m optical and radar resolution with a five-day revisit, and with it the era of continental-scale, near-real-time land and ice monitoring by anyone with a computer.",
+      "detail": "The Copernicus programme's Sentinel satellites (Sentinel-1 from 2014, Sentinel-2 from 2015) begin a free, systematic record at 10 m optical and radar resolution with a five-day revisit, and with it the era of continental-scale, near-real-time land and ice monitoring by anyone with a computer.",
       "people": []
     }
   ],
   "references": [
     {
       "title": "Remote Sensing and Image Interpretation",
-      "authors": "Thomas M. Lillesand, Ralph W. Kiefer, Andrew J. Chapman and Jonathan M. Cherry",
-      "year": 2022,
+      "authors": "Thomas M. Lillesand, Ralph W. Kiefer and Jonathan W. Chipman",
+      "year": 2015,
       "note": "The standard advanced text: the physics, the sensors, the visual and digital interpretation, and the case studies."
     },
     {
@@ -186,13 +186,13 @@
       "note": "The computational side — filtering, transforms, segmentation, classification and the statistics behind them — in a compact, modern form."
     },
     {
-      "title": "Earth Observation Remote Sensing: A Textbook",
-      "authors": "Paul M. Mather and Anne Lucchesse",
-      "year": 2014,
+      "title": "Physical Principles of Remote Sensing",
+      "authors": "W. Gareth Rees",
+      "year": 2013,
       "note": "The physical route in: radiometry, atmospheric interaction, the spectral behaviour of surface materials and the sensor designs."
     },
     {
-      "title": "Radar Interferometry: Earth Deformation and Elevation",
+      "title": "Radar Interferometry: Data Interpretation and Error Analysis",
       "authors": "Ramón F. Hanssen",
       "year": 2001,
       "note": "The coherent signal, the interferogram, the error budget and the inversion of deformation time series — the standard treatment of InSAR."
