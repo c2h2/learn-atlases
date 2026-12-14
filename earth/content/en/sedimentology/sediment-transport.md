@@ -11,7 +11,7 @@ and the **shear velocity** is
 $$
 u_* = \sqrt{\tau_0/\rho_f} .
 $$
-The shear velocity, not the mean velocity, is the quantity that governs grain movement, because it is the velocity scale of the turbulent eddies in the viscous sublayer that actually exert the force on a grain. For a flow of 1.5 m depth and a slope of $3\times10^{-5}$ it is 0.021 m/s, whereas the mean velocity may be 1.1 m/s — a factor of fifty, and the reason a river that looks slow can move coarse sand and a river that looks fast can move nothing at all.
+The shear velocity, not the mean velocity, is the quantity that governs grain movement, because it is the velocity scale of the turbulent eddies near the bed that actually exert the force on a grain. For a flow of 1.5 m depth and a slope of $3\times10^{-5}$ it is 0.021 m/s, whereas the mean velocity may be 0.6 m/s — a factor of thirty, and the reason a river that looks slow can move coarse sand and a river that looks fast can move nothing at all.
 :::
 
 ::: definition The Shields parameter {#def-shields}
@@ -19,11 +19,11 @@ The **Shields parameter** is the ratio of the fluid's entraining force to the gr
 $$
 \theta = \frac{\tau_0}{(\rho_s - \rho_f)\, g\, d} ,
 $$
-a dimensionless grain diameter and a dimensionless stress. Motion begins at a **critical Shields parameter** $\theta_{cr}$ that is a function of the particle Reynolds number $\mathrm{Re}_* = u_* d/\nu$: it is about 0.045 for sand between 0.1 and 2 mm, rises to 0.1 or more for very fine sand and coarse silt because of interparticle cohesion, and rises again for gravels whose beds are interlocked. The **Shields diagram** plots $\theta_{cr}$ against $\mathrm{Re}_*$ and is the single most-used diagram in sediment-transport analysis; the **Hjulström diagram** is its ancestor, drawn in velocity rather than stress units.
+a dimensionless stress. Motion begins at a **critical Shields parameter** $\theta_{cr}$ that is a function of the particle Reynolds number $\mathrm{Re}_* = u_* d/\nu$: it is about 0.045 for sand between 0.1 and 2 mm, rises to 0.1 or more for very fine sand and coarse silt, whose grains are sheltered in the viscous sublayer and begin to feel interparticle cohesion, and rises again for gravels whose beds are interlocked. The **Shields diagram** plots $\theta_{cr}$ against $\mathrm{Re}_*$ and is the single most-used diagram in sediment-transport analysis; the **Hjulström diagram** is its ancestor, drawn in velocity rather than stress units.
 :::
 
 ::: example Is the bed moving? {#ex-shields}
-A lowland river has a depth of 1.5 m, a slope of $3\times10^{-5}$, a mean velocity of 1.1 m/s, and a bed of sand with $d_{50} = 0.25\ \mathrm{mm}$. Take $\rho_s = 2650$ and $\rho_f = 1000\ \mathrm{kg\,m^{-3}}$, $\nu = 10^{-6}\ \mathrm{m^2\,s^{-1}}$. Find $\tau_0$, $u_*$, $\theta$ and the flow's Reynolds number, and say whether the bed is mobile and in what mode.
+A lowland river has a depth of 1.5 m, a slope of $3\times10^{-5}$, a mean velocity of 0.6 m/s, and a bed of sand with $d_{50} = 0.25\ \mathrm{mm}$. Take $\rho_s = 2650$ and $\rho_f = 1000\ \mathrm{kg\,m^{-3}}$, $\nu = 10^{-6}\ \mathrm{m^2\,s^{-1}}$. Find $\tau_0$, $u_*$, $\theta$ and the flow's Reynolds number, and say whether the bed is mobile and in what mode.
 ::: solution
 $$
 \tau_0 = 1000\times9.81\times1.5\times3\times10^{-5} = 0.44\ \mathrm{Pa}, \qquad
@@ -32,7 +32,7 @@ $$
 $$
 \theta = \frac{0.44}{1650\times9.81\times2.5\times10^{-4}} = \frac{0.44}{4.05} = 0.109 .
 $$
-With $\theta_{cr} = 0.045$ the bed is stressed at **2.4 times the threshold**, so it is mobile. The flow Reynolds number is $uH/\nu = 1.1\times1.5/10^{-6} = 1.7\times10^{6}$, so the flow is fully turbulent.
+With $\theta_{cr} = 0.045$ the bed is stressed at **2.4 times the threshold**, so it is mobile. The flow Reynolds number is $uH/\nu = 0.6\times1.5/10^{-6} = 9\times10^{5}$, so the flow is fully turbulent.
 
 The mode follows from the **Rouse number**,
 $$
@@ -44,7 +44,7 @@ The largest grain that this flow could move at all is found by setting $\theta =
 $$
 d_{cr} = \frac{\tau_0}{(\rho_s - \rho_f) g\,\theta_{cr}} = \frac{0.44}{1650\times9.81\times0.045} = 0.61\ \mathrm{mm},
 $$
-so the flow could move granules up to 0.6 mm and nothing coarser. A gravel bar of 20-mm pebbles in the same channel is therefore **relict**, a deposit of a flood that has not returned in a thousand years, and reading it as a modern bed would give a palaeohydraulic reconstruction too large by an order of magnitude.
+so the flow could move grains up to 0.6 mm and nothing coarser. A gravel bar of 20-mm pebbles in the same channel is therefore **relict**, a deposit of a flood that has not returned in a thousand years, and reading it as a modern bed would give a palaeohydraulic reconstruction too large by an order of magnitude.
 :::
 :::
 
@@ -53,13 +53,13 @@ f: 0.045*(1+0.15/x+0.3/(x*x))
 x: 0.5, 100
 y: 0.03, 0.30
 labels: \text{critical Shields parameter}
-caption: The critical Shields parameter as a function of particle Reynolds number, in the form of the classical Shields curve. The minimum of about 0.045 lies at $\mathrm{Re}_* \approx 10$–$100$, which is the sand range; the curve rises steeply to the left, where interparticle cohesion and electrostatic attraction become important relative to the grain's weight, and gently to the right, where the bed becomes rough and the grains shield one another. The rise to the left is the reason that a mud, whose grains are individually weightless, requires a **higher** shear stress for erosion than a fine sand does, and why muds are eroded only by the largest floods and are then preserved as the laminated drapes of a turbidite's upper part.
+caption: The critical Shields parameter as a function of particle Reynolds number, in a simplified form of the classical Shields curve. The curve levels off at about 0.045 beyond $\mathrm{Re}_* \approx 10$, the range of coarse sand and gravel; it rises steeply to the left, where the grains lie within the viscous sublayer and where interparticle cohesion and electrostatic attraction become important relative to the grain's weight. (The measured curve also has a shallow minimum near $\mathrm{Re}_* \approx 10$, which this form omits.) The rise to the left is the reason that a mud, whose grains are individually weightless, requires a **higher** shear stress for erosion than a fine sand does, and why muds are eroded only by the largest floods and are then preserved as the laminated drapes of a turbidite's upper part.
 :::
 
 ## Modes of transport
 
 ::: definition Suspension, saltation and solution {#def-modes}
-Sediment moves in three mechanical modes and one chemical one. **Dissolved load** is the ionic product of weathering and is not a sedimentological process in the sense used here. **Suspension** is transport within the flow, supported by turbulent eddies, and requires a Rouse number $P = w/(\kappa u_*) \lesssim 2.5$; suspended grains follow the fluid and are deposited only when the flow dies. **Saltation** is a succession of short hops along the bed, each hop launched by a turbulent burst and terminated by impact, and it is the dominant mode for sand between 0.1 and 1 mm; saltating grains do the work of entrainment, and a bed of saltating sand is many times more efficient at moving more sand than a stationary one. **Bedload** is rolling, sliding and creeping in continuous contact with the bed, and it dominates for coarse sand and gravel. **Traction** in the classical sense — the continuous rolling that produces imbrication and the chevron cross-bedding of a gravel bar — is the coarsest case of bedload.
+Sediment moves in three mechanical modes and one chemical one. **Dissolved load** is the ionic product of weathering and is not a sedimentological process in the sense used here. **Suspension** is transport within the flow, supported by turbulent eddies, and requires a Rouse number $P = w/(\kappa u_*) \lesssim 2.5$; suspended grains follow the fluid and are deposited only when the flow dies. **Saltation** is a succession of short hops along the bed, each hop launched by a turbulent burst and terminated by impact, and it is the dominant mode for sand between 0.1 and 1 mm; saltating grains do the work of entrainment, and a bed of saltating sand is many times more efficient at moving more sand than a stationary one. **Bedload** is rolling, sliding and creeping in continuous contact with the bed, and it dominates for coarse sand and gravel. **Traction** in the classical sense — the continuous rolling that produces the imbrication and crude flat bedding of a gravel bar — is the coarsest case of bedload.
 :::
 
 ::: proposition The Rouse profile {#prop-rouse}
@@ -71,29 +71,29 @@ where $a$ is a reference height, $h$ the flow depth and $\kappa = 0.4$ the von K
 :::
 
 ::: proof
-Equate the downward flux of grains by settling, $w c$, with the upward diffusive flux, $-\varepsilon_s\, dc/dz$, where the sediment diffusion coefficient is taken equal to the momentum eddy viscosity $\varepsilon_s = \kappa u_* z$. Then
+Equate the downward flux of grains by settling, $w c$, with the upward diffusive flux, $-\varepsilon_s\, dc/dz$, where the sediment diffusion coefficient is taken equal to the momentum eddy viscosity $\varepsilon_s = \kappa u_* z\,(1 - z/h)$, which vanishes at the bed and at the free surface. Then
 $$
-w c = \kappa u_* z\frac{dc}{dz} \quad\Longrightarrow\quad \frac{dc}{c} = -P\,\frac{dz}{z},
+w c = -\kappa u_* z\left(1 - \frac{z}{h}\right)\frac{dc}{dz} \quad\Longrightarrow\quad \frac{dc}{c} = -P\,\frac{h\,dz}{z\,(h - z)},
 $$
-which integrates to $c \propto z^{-P}$. Applying the boundary condition of zero net flux at the free surface, $w c = \kappa u_*(h - z)\,dc/dz$, gives the full Rouse form above. The proof rests on the assumption that sediment diffuses at the same rate as momentum, which is roughly true for sand and badly wrong for flocculated mud, whose aggregates are porous, break up in turbulence, and have an effective settling velocity that depends on the concentration itself.
+which integrates to $c \propto \left[(h - z)/z\right]^{P}$, and dividing by the value at $z = a$ gives the Rouse form above. Near the bed it reduces to $c \propto z^{-P}$. The proof rests on the assumption that sediment diffuses at the same rate as momentum, which is roughly true for sand and badly wrong for flocculated mud, whose aggregates are porous, break up in turbulence, and have an effective settling velocity that depends on the concentration itself.
 :::
 
 ::: example Wash load, suspended load and bedload {#ex-rouse}
 Three materials are carried by the flow of [[#ex-shields]]: a 2-µm clay, a 62-µm silt and the 250-µm sand of the bed. Compute the Rouse number and the ratio of the concentration at mid-depth to that near the bed for each, taking $\kappa u_* = 0.0084\ \mathrm{m\,s^{-1}}$.
 ::: solution
-Settling velocities from the Ferguson–Church formula are $3.4\times10^{-7}$, $3.1\times10^{-6}$ and $3.0\times10^{-2}\ \mathrm{m\,s^{-1}}$, giving
+Settling velocities from the Ferguson–Church formula are $3.6\times10^{-6}$, $3.2\times10^{-3}$ and $3.0\times10^{-2}\ \mathrm{m\,s^{-1}}$, giving
 $$
-P_\text{clay} = \frac{3.4\times10^{-7}}{0.0084} = 4\times10^{-5}, \quad
-P_\text{silt} = \frac{3.1\times10^{-6}}{0.0084} = 3.7\times10^{-4}, \quad
+P_\text{clay} = \frac{3.6\times10^{-6}}{0.0084} = 4\times10^{-4}, \quad
+P_\text{silt} = \frac{3.2\times10^{-3}}{0.0084} = 0.38, \quad
 P_\text{sand} = \frac{0.030}{0.0084} = 3.6 .
 $$
-For $P \ll 1$ the Rouse profile is essentially uniform, so clay and silt are **wash load**: their concentration is the same at every depth and is set not by the flow's competence but by the supply from the catchment. For the sand, taking $a = 0.05h$ and $z = 0.5h$,
+For $P \ll 1$ the Rouse profile is essentially uniform, so the clay is **wash load**: its concentration is the same at every depth and is set not by the flow's competence but by the supply from the catchment. For the silt, taking $a = 0.05h$ and $z = 0.5h$, the ratio is $(0.111)^{0.38} = 0.43$, so it is **suspended load**, present throughout the flow but denser near the bed. For the sand,
 $$
 \frac{c(0.5h)}{c(0.05h)} = \left(\frac{0.05\times0.5}{0.5\times0.45}\right)^{3.6} = (0.111)^{3.6} = 4\times10^{-4},
 $$
 so the sand concentration at mid-depth is **two and a half thousand times lower** than near the bed. The sand is a bedload material confined to the lowest few per cent of the flow.
 
-This is the mechanical basis of the field distinction between **washover** and **bedload** deposits. A deposit of wash load is a mud whose thickness records the supply of fines from the land and nothing whatever about the flow that laid it, which is why mud rhythmites are a rain gauge and not a current meter. A deposit of bedload is a sand whose grain size records the flow's stress at the bed and nothing about the supply, which is why a sand body's grain-size trend is a palaeohydraulic instrument. The two carry opposite and complementary information, and a stratigraphic column is read by alternating between them.
+This is the mechanical basis of the field distinction between **wash-load** and **bedload** deposits. A deposit of wash load is a mud whose thickness records the supply of fines from the land and nothing whatever about the flow that laid it, which is why mud rhythmites are a rain gauge and not a current meter. A deposit of bedload is a sand whose grain size records the flow's stress at the bed and nothing about the supply, which is why a sand body's grain-size trend is a palaeohydraulic instrument. The two carry opposite and complementary information, and a stratigraphic column is read by alternating between them.
 :::
 :::
 
@@ -109,7 +109,7 @@ Threshold is not a function of grain size alone. Below about 0.1 mm the critical
 :::
 
 ::: history
-The quantitative study of sediment transport begins with the experiments of Fréminville and du Buysson in the 1860s on the movement of sand and gravel in flumes, and with Gilbert's (Gilbert) monographs of 1877 and 1914, which established from the field that a stream's competence and its capacity are separate properties and that both vary through a flood. The dimensionless threshold curve was measured by Albert Shields (Shields) in his 1936 dissertation, and it remains the most reproduced diagram in the subject; the empirical entrainment-and-deposition curve of Krynine and Hjulström (Hjulström) of 1935, drawn in velocity units, became the standard teaching figure. The Rouse equation is from Hunter Rouse's (Rouse) 1937 paper, and the Meyer–Peter and Müller (Müller) formula of 1948 was fitted to Swiss alpine stream data and is still the bedload equation of engineering practice. The turbulence-based synthesis of Einstein, of Bagnold — whose 1941 and 1966 books made sediment transport a branch of fluid mechanics rather than of hydraulic engineering — and of Yalin established the physics, and the modern era of field measurement, acoustic sediment profiling and numerical modelling began with the recognition in the 1970s that the thresholds measured in a laboratory flume systematically over-predict the movement of natural beds, because natural beds are sorted, armoured, biologically bonded and full of pre-existing failures.
+The quantitative study of sediment transport begins with du Buat's flume experiments of the 1780s on the velocities that move sand and gravel, with du Boys' tractive-force theory of bedload in 1879, and with Gilbert's monographs of 1877 and 1914, which established from the field and from the flume that a stream's competence and its capacity are separate properties and that both vary through a flood. The dimensionless threshold curve was measured by Albert Shields in his 1936 dissertation, and it remains the most reproduced diagram in the subject; the empirical entrainment-and-deposition curve of Filip Hjulström of 1935, drawn in velocity units, became the standard teaching figure. The Rouse equation is from Hunter Rouse's 1937 paper, and the Meyer–Peter and Müller formula of 1948 was fitted to flume experiments in Zürich and is still the bedload equation of engineering practice. The turbulence-based synthesis of Einstein, of Bagnold — whose 1941 book and 1966 paper made sediment transport a branch of fluid mechanics rather than of hydraulic engineering — and of Yalin established the physics, and the modern era of field measurement, acoustic sediment profiling and numerical modelling began with the recognition in the 1970s that the thresholds measured in a laboratory flume systematically over-predict the movement of natural beds, because natural beds are sorted, armoured, biologically bonded and full of pre-existing failures.
 :::
 
 ## How much sediment moves
@@ -119,7 +119,7 @@ For a bed of uniform sand or gravel stressed above its threshold, the bedload fl
 $$
 q_b = 8\,\bigl(R g d^3\bigr)^{1/2}\,\bigl(\theta - \theta_{cr}\bigr)^{3/2},
 $$
-in $\mathrm{m^2\,s^{-1}}$. The transport rate is therefore a **strongly nonlinear** function of the excess stress: doubling the shear stress above threshold raises the flux by a factor of about $2^{3/2} = 2.8$ if the excess also doubles, and by much more if the stress is far above threshold.
+in $\mathrm{m^2\,s^{-1}}$. The transport rate is therefore a **strongly nonlinear** function of the excess stress: doubling the excess stress raises the flux by a factor of $2^{3/2} = 2.8$, and doubling the total stress raises it by about the same factor when the stress is far above threshold but by much more when the bed was only just moving.
 :::
 
 ::: example A gravel bed in flood {#ex-mpm}
@@ -130,7 +130,7 @@ $$
 \theta - \theta_{cr} = 0.0168 ,
 $$
 $$
-\bigl(R g d^3\bigr)^{1/2} = \bigl(1.65\times9.81\times10^{-6}\bigr)^{1/2} = 4.02\times10^{-3}\ \mathrm{m\,s^{-1/2}},
+\bigl(R g d^3\bigr)^{1/2} = \bigl(1.65\times9.81\times10^{-6}\bigr)^{1/2} = 4.02\times10^{-3}\ \mathrm{m^2\,s^{-1}},
 $$
 $$
 q_b = 8\times4.02\times10^{-3}\times(0.0168)^{3/2} = 8\times4.02\times10^{-3}\times2.18\times10^{-3} = 7.0\times10^{-5}\ \mathrm{m^2\,s^{-1}} .
@@ -200,9 +200,9 @@ $\theta = 0.73/(1650\times9.81\times10^{-3}) = 0.73/16.2 = 0.045$. The bed is **
 :::
 
 ::: exercise Rouse number {level=1 check="1.0"}
-A silt grain with $w = 0.008\ \mathrm{m\,s^{-1}}$ is carried by a flow with $u_* = 0.02\ \mathrm{m\,s^{-1}}$. Find the Rouse number and the mode of transport.
+A very fine sand grain with $w = 0.008\ \mathrm{m\,s^{-1}}$ is carried by a flow with $u_* = 0.02\ \mathrm{m\,s^{-1}}$. Find the Rouse number and the mode of transport.
 ::: solution
-$P = 0.008/(0.4\times0.02) = 1.0$. With $P$ between 0.06 and 1.2 the grain is **in suspension** with a strong vertical concentration gradient — concentrated near the bed but present throughout the flow. This is the classic suspended-load condition.
+$P = 0.008/(0.4\times0.02) = 1.0$. With $P$ between about 0.8 and 1.2 the grain is **in suspension** with a strong vertical concentration gradient — concentrated near the bed but present throughout the flow. This is the classic suspended-load condition.
 :::
 :::
 
@@ -228,9 +228,9 @@ The message is that a modest increase in flood magnitude produces a large increa
 :::
 
 ::: exercise Relict deposits {level=2}
-On the inner shelf 30 m deep off a large river, divers find a lag of 20-mm pebbles and well-preserved shallow-water shells. Modern current meters record bottom stresses of 0.3 Pa, and the pebbles require 1.5 Pa to move. Interpret.
+On the inner shelf 30 m deep off a large river, divers find a lag of 20-mm pebbles and well-preserved shallow-water shells. Modern current meters record bottom stresses of 0.3 Pa, and the pebbles require about 15 Pa to move. Interpret.
 ::: solution
-The pebbles are **relict**. They require five times the stress the modern ocean delivers, so they were emplaced by a flow that no longer exists. The two candidates are a storm of a magnitude not seen in the instrumental record, and — far more likely on an inner shelf — a **lowerstand** deposit laid down when sea level was 100 m lower and this site was a river bed or a beach. The well-preserved shells argue against a high-energy origin for the shells themselves, so the shells are probably younger than the pebbles and have colonised the lag since it was abandoned.
+The pebbles are **relict**. They require fifty times the stress the modern ocean delivers, so they were emplaced by a flow that no longer exists. The two candidates are a storm of a magnitude not seen in the instrumental record, and — far more likely on an inner shelf — a **lowstand** deposit laid down when sea level was 100 m lower and this site was a river bed or a beach. The well-preserved shells argue against a high-energy origin for the shells themselves, so the shells are probably younger than the pebbles and have colonised the lag since it was abandoned.
 
 The general rule is that an inner shelf is a giant relict surface, because the last glacial-interglacial cycle moved the shoreline across it and left its coarsest deposits behind. Modern-process studies on such a shelf must first establish that the bed is **facially modern**, which is why the standard practice is to date the shells, to look for burrowing and for a modern fauna, and to compare the clast imbrication with the present drift direction.
 :::
@@ -243,17 +243,17 @@ $$
 \tau_\text{base} = 0.045\times1650\times9.81\times10^{-3} = 0.73\ \mathrm{Pa}, \qquad
 \tau_\text{top} = 0.045\times1650\times9.81\times5\times10^{-5} = 0.036\ \mathrm{Pa}.
 $$
-The stress fell by a factor of twenty between the base and the top of the bed. The mean grain size of the bed, about 0.2 mm on a linear average and coarser on a $\phi$ average, corresponds to a stress of about 0.15 Pa — a value the flow attained only briefly and never again, and one that describes neither its peak nor its end.
+The stress fell by a factor of twenty between the base and the top of the bed. The mean grain size of the bed, about 0.5 mm on a linear average but only 0.22 mm on a $\phi$ average, corresponds on the latter to a stress of about 0.16 Pa — a value the flow attained only briefly and never again, and one that describes neither its peak nor its end.
 
-The correct procedure is to use the **basal** grain size as the estimator of peak competence and the **bed thickness** as the estimator of the flow's duration and total mass, and to accept that the two together are a poor constraint on the flow velocity unless the bed's thickness and the flow's deposit thickness are separately known. This is why the quantitative palaeohydraulics of turbidites has moved away from grain size and toward the direct measurement of the flows themselves, which became possible only in 1987, when the timing of a 2000-km submarine cable break on the Congo Deep Sea Fan revealed that the flow that caused it had travelled some 1400 km in 25 hours and had reached a velocity of order 10 m/s at the head of the fan — the first direct measurement of a turbidity current's velocity, and one that came from a telecommunications fault report.
+The correct procedure is to use the **basal** grain size as the estimator of peak competence and the **bed thickness** as the estimator of the flow's duration and total mass, and to accept that the two together are a poor constraint on the flow velocity unless the bed's thickness and the flow's deposit thickness are separately known. This is why the quantitative palaeohydraulics of turbidites has moved away from grain size and toward the direct measurement of the flows themselves, which began in 1952, when Heezen and Ewing used the times at which submarine telegraph cables had broken after the 1929 Grand Banks earthquake to show that a flow had travelled more than 500 km in some 13 hours and had reached a velocity of order 20 m/s on the steep upper part of its path — the first measurement of a turbidity current's velocity in the ocean, and one that came from telegraph fault reports.
 :::
 :::
 
 ::: exercise A synthesis {level=3}
 A fluvial sandbody has a $d_{50}$ that fines from 0.6 mm at its axis to 0.1 mm at 4 km from it, a sorting that improves from 1.1 $\phi$ to 0.35 $\phi$ in the same direction, and a skewness that changes from $-0.15$ to $+0.20$. Propose a depositional model and identify the observation that would distinguish it from a shoreline sand.
 ::: solution
-All three trends are consistent with **decreasing flow competence away from a channel axis**: the grain size falls, the sorting improves as the flow becomes more winnowing relative to its total load, and the skewness becomes positive as the fines are progressively removed. The model that produces this pattern is a **channel-fill and overbank or crevasse-splay system**, in which the axis is the active channel and the flanks are the waning deposits of its floods, or a **submarine channel and its levees and spillover deposits**.
+All three trends are consistent with **decreasing flow competence away from a channel axis**: the grain size falls, the sorting improves as the flow becomes more winnowing relative to its total load, and the skewness becomes positive as the coarse tail is progressively lost. The model that produces this pattern is a **channel-fill and overbank or crevasse-splay system**, in which the axis is the active channel and the flanks are the waning deposits of its floods, or a **submarine channel and its levees and spillover deposits**.
 
-A shoreline sand gives the same three trends in the same directions — seaward the waves winnow, the sorting improves and the skewness becomes coarser. The distinguishing observations are three. **Sedimentary structures**: a fluvial sand has trough and tabular cross-bedding with unidirectional or bimodal palaeocurrents and mud drapes of flood waning, while a shoreface sand has hummocky and wave-ripple cross-lamination with oscillatory parting lineations. **The bounding surfaces**: a channel is incised into its own overbank mud with a scoured base, and a shoreface sand passes upward and landward into offshore mud with a gradational, bioturbated base and no incision. **The palaeontological and palaeocurrent geometry**: a shoreface sand has a fauna of marine infauna and a palaeocurrent field aligned with the palaeoshoreline and with the wave-dominated transport direction, whereas a channel has a freshwater or brackish fauna and a palaeocurrent field aligned with the drainage. The grain-size trends alone cannot distinguish them, and the whole of facies analysis is the refusal to interpret a grain size without its sedimentary structures.
+A shoreline sand gives the same three trends in the same directions — seaward the waves winnow, the sand fines, the sorting improves and the skewness shifts from coarse to fine. The distinguishing observations are three. **Sedimentary structures**: a fluvial sand has trough and tabular cross-bedding with unidirectional palaeocurrents and mud drapes of flood waning, while a shoreface sand has hummocky cross-stratification and wave-ripple cross-lamination with symmetrical crests. **The bounding surfaces**: a channel is incised into its own overbank mud with a scoured base, and a shoreface sand passes downward and seaward into offshore mud with a gradational, bioturbated base and no incision. **The palaeontological and palaeocurrent geometry**: a shoreface sand has a fauna of marine infauna and a palaeocurrent field aligned with the palaeoshoreline and with the wave-dominated transport direction, whereas a channel has a freshwater or brackish fauna and a palaeocurrent field aligned with the drainage. The grain-size trends alone cannot distinguish them, and the whole of facies analysis is the refusal to interpret a grain size without its sedimentary structures.
 :::
 :::
