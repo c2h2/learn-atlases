@@ -1,0 +1,64 @@
+{
+ "route_note": "口服片剂或混悬用颗粒，每日两次，共10天（也采用延长脉冲方案）。",
+ "tagline": "在肠道内起效的窄谱抗生素，用于艰难梭菌感染，复发较少",
+ "summary": "非达霉素是一种窄谱大环类抗生素，在肠道内对抗艰难梭菌，同时基本不影响正常菌群。它于2011年获批，与万古霉素相比可降低复发率，多部指南优先推荐其用于初发和复发性艰难梭菌感染。",
+ "mechanism": [
+  "非达霉素与细菌RNA聚合酶的“开关区”结合，该位点不同于利福霉素类的位点；它阻止钳状结构围绕启动子DNA闭合，从而阻断转录起始。它对艰难梭菌有杀菌作用，并抑制芽孢形成和毒素产生。",
+  "全身吸收极少，且对拟杆菌及其他共生厌氧菌活性低，有助于保持定植抵抗力，一般认为这是其复发率较低的原因。"
+ ],
+ "uses": [
+  "成人和儿童的艰难梭菌感染（初发和复发）"
+ ],
+ "history": [
+  {
+   "title": "Lipiarmycin",
+   "detail": "Lepetit的研究人员报告lipiarmycin，后来证明它与tiacumicin B相同。"
+  },
+  {
+   "title": "美国和欧盟批准",
+   "detail": "两项III期试验显示其复发少于万古霉素，随后FDA批准Dificid（5月），欧盟批准Dificlir（12月）。"
+  },
+  {
+   "title": "Cubist收购",
+   "detail": "Cubist Pharmaceuticals收购Optimer。"
+  },
+  {
+   "title": "默沙东收购",
+   "detail": "默沙东收购Cubist，包括Dificid。"
+  },
+  {
+   "title": "儿科批准",
+   "detail": "FDA批准非达霉素用于6个月及以上儿童。"
+  },
+  {
+   "title": "指南优先推荐",
+   "detail": "IDSA/SHEA重点更新推荐，对初发和复发性艰难梭菌感染，非达霉素优先于万古霉素。"
+  }
+ ],
+ "discovery": {
+  "by": "雅培（tiacumicin类）；由Optimer Pharmaceuticals开发",
+  "note": "放线菌Dactylosporangium aurantiacum的发酵产物。年份为雅培tiacumicin专利（US 4,918,174）的优先权日。"
+ },
+ "pk": {
+  "half_life": "约8–10小时",
+  "bioavailability": "全身吸收极少",
+  "metabolism": "水解为活性代谢物OP-1118",
+  "excretion": "经粪便（>90%）"
+ },
+ "safety": {
+  "common": [
+   "恶心",
+   "呕吐",
+   "腹痛",
+   "便秘"
+  ],
+  "serious": [
+   "超敏反应（血管性水肿、呼吸困难）",
+   "胃肠道出血（有报告）",
+   "贫血和中性粒细胞减少（有报告）"
+  ]
+ },
+ "facts": [
+  "非达霉素比口服万古霉素昂贵得多，尽管指南优先推荐，其使用仍受到影响。"
+ ]
+}
