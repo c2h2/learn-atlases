@@ -109,15 +109,15 @@
     {
       "year": 1956,
       "title": "The first general circulation model of the climate",
-      "detail": "Norman Phillips integrates the primitive equations over a simplified, seasonally varying Earth at the Institute for Advanced Study in Princeton for a simulated month, and reproduces the broad features of the observed circulation and the jet streams — the first time a climate was produced by a machine rather than assumed.",
+      "detail": "Norman Phillips, at the Institute for Advanced Study in Princeton, integrates a two-layer quasi-geostrophic model of an idealised, channel-shaped hemisphere without seasons for about a simulated month, and obtains growing cyclones, a jet stream and the observed pattern of surface winds — the first time a general circulation was produced by a machine rather than assumed.",
       "people": [
         "Norman Phillips"
       ]
     },
     {
       "year": 1963,
-      "title": "The atmosphere and the ocean are coupled",
-      "detail": "Syukuro Manabe and, separately, Smagorinsky's group at the Geophysical Fluid Dynamics Laboratory build the first general circulation models with a simple land and radiation scheme; Smagorinsky's 1963 paper also introduces the turbulence closure that carries his name and the idea of a model as a research instrument.",
+      "title": "A general circulation model with the primitive equations",
+      "detail": "Joseph Smagorinsky, at the laboratory that becomes the Geophysical Fluid Dynamics Laboratory, publishes general circulation experiments with the primitive equations; with Syukuro Manabe the group adds radiation, moisture and a simple land surface by 1965. The 1963 paper also introduces the turbulence closure that carries his name and the idea of a model as a research instrument.",
       "people": [
         "Syukuro Manabe",
         "Joseph Smagorinsky"
@@ -126,18 +126,19 @@
     {
       "year": 1969,
       "title": "A coupled ocean–atmosphere model",
-      "detail": "Manabe and Kirk Bryan combine an atmospheric general circulation model with a coarse ocean general circulation model and integrate the coupled system to equilibrium, finding a thermohaline circulation and a heat transport that are recognisably the real ones.",
+      "detail": "Manabe and Kirk Bryan combine an atmospheric general circulation model with a coarse ocean general circulation model on an idealised geography of land and sea. The run is far too short for the deep ocean to reach equilibrium, but it shows how the heat transport of the ocean changes the climate of the air above it.",
       "people": [
         "Syukuro Manabe",
         "Kirk Bryan"
       ]
     },
     {
-      "year": 1977,
-      "title": "CLIMPACTS: the carbon cycle joins the climate model",
-      "detail": "The Royal Swedish Academy of Sciences' report *Climate Models and the Impact of Carbon Dioxide* couples a simple atmospheric carbon-cycle model to a general circulation model for the first time, and introduces the term 'climate impact' into the assessment literature.",
+      "year": 1975,
+      "title": "Doubled carbon dioxide in three dimensions",
+      "detail": "Manabe and Richard Wetherald double the carbon dioxide in a general circulation model for the first time. The surface warms by about 2.9 °C on average and much more at high latitudes, the stratosphere cools and the hydrological cycle intensifies — the pattern that every later model has confirmed.",
       "people": [
-        "Bert Bolin"
+        "Syukuro Manabe",
+        "Richard Wetherald"
       ]
     },
     {
@@ -159,7 +160,7 @@
     {
       "year": 2000,
       "title": "The carbon cycle becomes part of the model",
-      "detail": "Cox, Betts, Jones, Spall and colleagues couple a dynamic terrestrial carbon cycle to the Hadley Centre model and show that the carbon–climate feedback adds roughly 15 % to the carbon dioxide rise by 2100 under one scenario — the beginning of the Earth system model as the standard instrument.",
+      "detail": "Cox, Betts, Jones, Spall and colleagues couple a dynamic terrestrial carbon cycle to the Hadley Centre model and find that the carbon–climate feedback leaves about 250 ppm more carbon dioxide in the air by 2100 under one scenario and raises the warming over that time from 4 to 5.5 °C, a strong result that later models have mostly found smaller — the beginning of the Earth system model as the standard instrument.",
       "people": [
         "Peter Cox",
         "Richard Betts",
@@ -168,7 +169,7 @@
     },
     {
       "year": 2019,
-      "title": "CMIP6 and the deep-pause problem",
+      "title": "CMIP6 and the hot-model problem",
       "detail": "The sixth coupled model intercomparison exercise delivers high-resolution runs with aerosol microphysics and palaeoclimate periods, and its higher equilibrium sensitivities force the community to confront the disagreement with the historical record — resolved by combining models with observations and palaeoclimate evidence rather than by choosing a side.",
       "people": []
     },
@@ -187,13 +188,13 @@
       "note": "The gentlest route into the hierarchy, with the simple models written out and code to run; the right first book for this course."
     },
     {
-      "title": "A First Course in Climate",
-      "authors": "Norman Loeb and Bennett Maring",
-      "year": 2019,
+      "title": "Global Physical Climatology",
+      "authors": "Dennis L. Hartmann",
+      "year": 2016,
       "note": "The physical background — radiation, convection, dynamics, the carbon cycle — at exactly the level the modelling chapters assume."
     },
     {
-      "title": "An Introduction to Numerical Weather Prediction",
+      "title": "Numerical Prediction and Dynamic Meteorology",
       "authors": "F. J. Haltiner and R. T. Williams",
       "year": 1980,
       "note": "Older, but the clearest derivation of the discretisations, the stability conditions and the filter problems that every model still uses."
@@ -208,7 +209,7 @@
       "title": "Physics of Climate",
       "authors": "Jorge L. Peixoto and Abraham H. Oort",
       "year": 1992,
-      "note": "Jorge L. Peixoto and Abraham H. Oort, *Physics of Climate*, 1992: the observed energy and angular-momentum budget that every model must reproduce."
+      "note": "The observed energy and angular-momentum budget that every model must reproduce."
     },
     {
       "title": "Principles of Planetary Climate",
@@ -220,7 +221,7 @@
       "title": "Climate Change 2021: The Physical Science Basis, Chapter 4 and Chapter 10",
       "authors": "IPCC AR6 Working Group I",
       "year": 2021,
-      "note": "Chapter 4 for the scenario-based projections and how they are produced; Chapter 10 for how model spread, internal variability and scenario uncertainty are separated."
+      "note": "Chapter 4 for the scenario-based projections and how they are produced; it also separates model spread, internal variability and scenario uncertainty. Chapter 10 for the way from global models to regional information."
     }
   ],
   "next": [
