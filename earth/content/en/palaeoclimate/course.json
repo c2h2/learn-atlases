@@ -138,9 +138,9 @@
       ]
     },
     {
-      "year": 1957,
-      "title": "Drilling begins at Vostok",
-      "detail": "The Soviet Antarctic Expedition begins drilling at Vostok, in the deepest part of the East Antarctic ice sheet; the borehole eventually reaches 3753 m in 1983 and yields the first long record of the gas occluded in glacial ice.",
+      "year": 1970,
+      "title": "Deep drilling begins at Vostok",
+      "detail": "The Soviet Antarctic Expedition, at Vostok since 1957, begins deep drilling there, high on the East Antarctic ice sheet; the borehole eventually reaches 3623 m in 1998 and yields the first long record of the gas occluded in glacial ice.",
       "people": [
         "Andrei Kapitsa"
       ]
@@ -162,7 +162,7 @@
       "people": [
         "Hans Oeschger",
         "Urs Siegenthaler",
-        "Willie Dansgaard"
+        "Willi Dansgaard"
       ]
     },
     {
@@ -176,7 +176,7 @@
     {
       "year": 1999,
       "title": "Reconstructing a millennium of temperature",
-      "detail": "Mann, Bradley and Hughes use a network of tree rings, ice cores, corals and sediments to reconstruct Northern Hemisphere temperature over the past six centuries and argue that the 1990s were anomalous in that context; the resulting debate transforms proxy-climate statistics, and the methods improve accordingly.",
+      "detail": "Mann, Bradley and Hughes use a network of tree rings, ice cores, corals and sediments to reconstruct Northern Hemisphere temperature over the past millennium and argue that the 1990s were anomalous in that context; the resulting debate transforms proxy-climate statistics, and the methods improve accordingly.",
       "people": [
         "Michael Mann",
         "Raymond Bradley",
@@ -184,11 +184,11 @@
       ]
     },
     {
-      "year": 2007,
+      "year": 2008,
       "title": "Eight hundred thousand years of air",
       "detail": "The EPICA Dome C team publishes the 800 000-year record of atmospheric carbon dioxide, methane and nitrous oxide from the EDML and EDC cores, with the deuterium temperature record: carbon dioxide stayed between 172 and 300 ppm for that entire span.",
       "people": [
-        "Étienne Jouzel",
+        "Jean Jouzel",
         "Valérie Masson-Delmotte",
         "Thomas Stocker"
       ]
@@ -196,7 +196,7 @@
     {
       "year": 2020,
       "title": "An astronomical timescale for the Cenozoic",
-      "detail": "Westerhold and colleagues tune the benthic foraminiferal isotope record of Ocean Drilling Program Site 1209 to a solution for the orbits, giving a continuous astronomically tuned record of the past 66 million years and a common timescale for the whole Cenozoic.",
+      "detail": "Westerhold and colleagues tune a composite benthic foraminiferal isotope record from 14 ocean-drilling sites to a solution for the orbits, giving a continuous astronomically tuned record of the past 66 million years and a common timescale for the whole Cenozoic.",
       "people": [
         "Thomas Westerhold"
       ]
@@ -216,7 +216,7 @@
       "note": "Older but conceptually the best: the physics of the proxies and of the climate models used to interpret them, in one argument."
     },
     {
-      "title": "Earth System History",
+      "title": "The Earth System",
       "authors": "Steven M. Kump, James F. Kasting and Robert G. Crane",
       "year": 2009,
       "note": "The deep-time half of the course: the tectonic, chemical and biological evolution of the Earth system, with the numbers."
@@ -240,9 +240,9 @@
       "note": "The dating methods this course needs — uranium–thorium, argon–argon, radiocarbon — with the decay physics and the pitfalls."
     },
     {
-      "title": "The Great Dying: Cosmic Catastrophe, Dinosaurs and the Theory of Mass Extinction",
+      "title": "The Worst of Times: How Life on Earth Survived Eighty Million Years of Extinctions",
       "authors": "Paul B. Wignall",
-      "year": 2016,
+      "year": 2015,
       "note": "A readable, evidence-led account of the end-Permian extinction and of how the geochemical and fossil evidence are combined."
     }
   ],
