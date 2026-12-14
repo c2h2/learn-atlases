@@ -83,7 +83,7 @@ A database shared by many users must cope with changes that happen at the same m
 ::: widget tracer
 code: places = 1 | a_seen = places | b_seen = places | if a_seen > 0: |     places = a_seen - 1 |     print("A booked") | if b_seen > 0: |     places = b_seen - 1 |     print("B booked") | print("places left:", places)
 vars: places; a_seen; b_seen
-caption: Two users' programs interleaved: both read `places` before either writes. Step through and watch both `if` conditions use a stale copy. Both pupils are told they are booked, yet `places` ends at 0, not −1 — the database never even saw that it was asked for two places. Now imagine the two reads happening *after* the writes: the second user would see 0 and be refused.
+caption: Two users' programs interleaved: both read `places` before either writes. Step through and watch both `if` conditions use a stale copy. Both pupils are told they are booked, yet `places` ends at 0, not −1 — the database never even saw that it was asked for two places. Now imagine the second read happening *after* the first write: the second user would see 0 and be refused.
 :::
 
 ::: example A lost update, and the fix {#ex-lost-update}
