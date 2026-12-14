@@ -1,15 +1,15 @@
-The deepest hole ever dug reached $12{,}262\ \mathrm{m}$ on the Kola Peninsula in 1989, after twenty years of drilling, and stopped at $180\ ^\circ\mathrm{C}$ rather than at any limit of technology. That is $0.19\%$ of the way to the centre of the Earth — less, in proportion, than the thickness of the skin on an apple. Everything in this chapter is known without drilling: the radius of the core to within a few kilometres, its density, the speed of sound through it, whether it is solid or liquid, what minerals the mantle is made of at $600\ \mathrm{km}$ depth, and how fast the whole planet is cooling.
+The deepest hole ever dug reached $12{,}262\ \mathrm{m}$ on the Kola Peninsula in 1989, after nearly twenty years of drilling, and stopped when the rock, at $180\ ^\circ\mathrm{C}$, proved too hot and too plastic to drill. That is $0.19\%$ of the way to the centre of the Earth — less, in proportion, than the thickness of the skin on an apple. Everything in this chapter is known without drilling: the radius of the core to within a few kilometres, its density, the speed of sound through it, whether it is solid or liquid, what minerals the mantle is made of at $600\ \mathrm{km}$ depth, and how fast the whole planet is cooling.
 
-The method is that of a physician with a stethoscope. We cannot see the interior, but the interior rings when struck, and the ringing tells us what it is made of. In 1909 Andrija Mohorovičić noticed that seismic waves from the Zagreb earthquake arrived in two sets, a fast set and a slow set, and that the only explanation was a boundary in the Earth's crust at about $54\ \mathrm{km}$ depth. In 1926 Beno Gutenberg used the disappearance of P waves beyond $103^\circ$ to fix the radius of the core at $3480\ \mathrm{km}$, a number that has moved by less than $10\ \mathrm{km}$ since. In 1936 Inge Lehmann, sorting through the seismograms of a Dutch earthquake, found a faint arrival that could only have come from a solid ball inside the liquid core. All three deductions were made from stopwatches and paper records, and all three have survived.
+The method is that of a physician with a stethoscope. We cannot see the interior, but the interior rings when struck, and the ringing tells us what it is made of. In 1909 Andrija Mohorovičić noticed that seismic waves from the Zagreb earthquake arrived in two sets, a fast set and a slow set, and that the only explanation was a boundary at the base of the Earth's crust at about $54\ \mathrm{km}$ depth. In 1913 Beno Gutenberg used the disappearance of P waves beyond about $103^\circ$ to fix the depth of the core at $2900\ \mathrm{km}$, a number that has moved by less than $10\ \mathrm{km}$ since. In 1936 Inge Lehmann, sorting through the seismograms of a 1929 New Zealand earthquake, found a faint arrival that could only have come from a solid ball inside the liquid core. All three deductions were made from stopwatches and paper records, and all three have survived.
 
 ## The layers, and how each was found
 
 ::: definition The structure in one paragraph {#def-layers}
-The **crust** is $5$–$10\ \mathrm{km}$ of basaltic oceanic rock or $30$–$70\ \mathrm{km}$ of granitic continental rock, with $V_P = 6$–$7\ \mathrm{km\,s^{-1}}$, resting on the **Moho** at $V_P = 8.0\ \mathrm{km\,s^{-1}}$. The **mantle** extends to $2891\ \mathrm{km}$ depth: olivine and its polymorphs down to $660\ \mathrm{km}$, then bridgmanite plus ferropericlase. The **outer core** is liquid, $2200\ \mathrm{km}$ thick, excludes S waves entirely, and is mostly iron. The **inner core** is solid, radius $1221\ \mathrm{km}$, and deforms as if it were a single crystal or nearly so. Between the crust and the mantle's transition zone lies the **asthenosphere**, a low-velocity layer $50$–$250\ \mathrm{km}$ deep beneath the oceans, in which the rock is close enough to its solidus that it flows easily.
+The **crust** is $5$–$10\ \mathrm{km}$ of basaltic oceanic rock or $30$–$70\ \mathrm{km}$ of granitic continental rock, with $V_P = 6$–$7\ \mathrm{km\,s^{-1}}$, resting on the **Moho** at $V_P = 8.0\ \mathrm{km\,s^{-1}}$. The **mantle** extends to $2891\ \mathrm{km}$ depth: olivine and its polymorphs down to $660\ \mathrm{km}$, then bridgmanite plus ferropericlase. The **outer core** is liquid, $2260\ \mathrm{km}$ thick, excludes S waves entirely, and is mostly iron. The **inner core** is solid, radius $1221\ \mathrm{km}$, and carries waves slightly faster along the rotation axis than across it, as if its crystals were aligned. Between the crust and the mantle's transition zone lies the **asthenosphere**, a low-velocity layer $50$–$250\ \mathrm{km}$ deep beneath the oceans, in which the rock is close enough to its solidus that it flows easily.
 :::
 
 ::: svg
-caption: Seismic-wave velocity against depth for the reference Earth model PREM, with the major discontinuities marked. The crust is the thin spike at the top. The jump at the Moho to $8.0\ \mathrm{km\,s^{-1}}$ defines the top of the mantle; the steps at $410$ and $520\ \mathrm{km}$ are the olivine $\rightarrow$ wadsleyite and wadsleyite $\rightarrow$ ringwoodite transitions, and the large step at $660\ \mathrm{km}$ is the breakdown of ringwoodite to bridgmanite plus ferropericlase. At the core–mantle boundary P velocity drops from $13.7$ to $8.0\ \mathrm{km\,s^{-1}}$ and S velocity goes to zero — the liquid core does not support shear. At $5150\ \mathrm{km}$ the inner core appears: S returns, and P jumps. The dashed line is the density, which rises from $3.3$ to $13.0\ \mathrm{g\,cm^{-3}}$ because of compression.
+caption: Seismic-wave velocity against depth for the reference Earth model PREM, with the major discontinuities marked, drawn to scale. The crust is the thin step at the top. The jump at the Moho to $8.0\ \mathrm{km\,s^{-1}}$ defines the top of the mantle; the step at $410\ \mathrm{km}$ is the olivine $\rightarrow$ wadsleyite transition; the wadsleyite $\rightarrow$ ringwoodite transition at $520\ \mathrm{km}$ is too weak to appear in PREM; and the large step at $660\ \mathrm{km}$ is the breakdown of ringwoodite to bridgmanite plus ferropericlase. At the core–mantle boundary P velocity drops from $13.7$ to $8.0\ \mathrm{km\,s^{-1}}$ and S velocity goes to zero — the liquid core does not support shear. At $5150\ \mathrm{km}$ the inner core appears: S returns, and P jumps. The dotted line is the density, which rises from $3.4$ to $13.1\ \mathrm{g\,cm^{-3}}$, partly by compression and partly by the jump from rock to iron at the core–mantle boundary.
 <svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seismic velocity and density versus depth">
   <style>
     .ax { stroke: var(--ink-2); stroke-width: 1.2; fill: none; }
@@ -21,40 +21,34 @@ caption: Seismic-wave velocity against depth for the reference Earth model PREM,
     .sub { fill: var(--ink-2); font-size: 11px; }
     .key { fill: var(--ink); font-size: 12px; }
   </style>
-  <line class="grid" x1="120" y1="40" x2="120" y2="330"/>
-  <line class="grid" x1="240" y1="40" x2="240" y2="330"/>
-  <line class="grid" x1="360" y1="40" x2="360" y2="330"/>
-  <line class="grid" x1="480" y1="40" x2="480" y2="330"/>
+  <!-- x = 120 + 34 v (km/s or g/cm3), y = 40 + depth*290/6371; values from PREM -->
+  <line class="grid" x1="256" y1="40" x2="256" y2="330"/>
+  <line class="grid" x1="392" y1="40" x2="392" y2="330"/>
+  <line class="grid" x1="528" y1="40" x2="528" y2="330"/>
   <line class="ax" x1="120" y1="330" x2="620" y2="330"/>
   <line class="ax" x1="120" y1="40" x2="120" y2="330"/>
-  <text class="sub" x="112" y="348">0</text><text class="sub" x="232" y="348">4</text>
-  <text class="sub" x="352" y="348">8</text><text class="sub" x="472" y="348">12</text>
-  <text class="sub" x="586" y="348">km/s</text>
-  <!-- P velocity profile: x = 120 + 30*V -->
-  <path class="vp" d="M240,40 L300,44 L300,60 L360,62 L360,120 L378,124 L378,150 L390,152
-                        L390,190 L411,193 L411,215 L411,215 L435,218 L435,250 L459,252
-                        L459,262 L264,266 L264,300 L276,300 L276,330"/>
-  <!-- S velocity profile -->
-  <path class="vs" d="M210,40 L240,44 L240,60 L270,62 L270,120 L282,124 L282,150 L288,152
-                      L288,190 L300,193 L300,215 L312,218 L312,262 L312,266 L312,300 L348,300 L348,330"/>
-  <!-- density (scaled) -->
-  <path class="rho" d="M150,40 L162,60 L180,120 L204,190 L228,262 L300,266 L360,300 L400,330"/>
-  <!-- discontinuities -->
-  <line class="grid" x1="120" y1="62" x2="620" y2="62" stroke-dasharray="3 3"/>
-  <line class="grid" x1="120" y1="120" x2="620" y2="120" stroke-dasharray="3 3"/>
-  <line class="grid" x1="120" y1="150" x2="620" y2="150" stroke-dasharray="3 3"/>
-  <line class="grid" x1="120" y1="215" x2="620" y2="215" stroke-dasharray="3 3"/>
-  <line class="grid" x1="120" y1="262" x2="620" y2="262" stroke-dasharray="3 3"/>
-  <line class="grid" x1="120" y1="300" x2="620" y2="300" stroke-dasharray="3 3"/>
-  <text class="sub" x="628" y="66">Moho 0–70 km</text>
-  <text class="sub" x="628" y="124">410 km</text>
-  <text class="sub" x="628" y="154">520 km</text>
-  <text class="sub" x="628" y="219">660 km</text>
-  <text class="sub" x="628" y="266">CMB 2891 km</text>
-  <text class="sub" x="628" y="304">ICB 5150 km</text>
-  <text class="key" x="150" y="30">P velocity</text>
-  <text class="key" x="300" y="30">S velocity (zero in the outer core)</text>
-  <text class="key" x="520" y="30">density</text>
+  <text class="sub" x="116" y="348">0</text>
+  <text class="sub" x="252" y="348">4</text>
+  <text class="sub" x="388" y="348">8</text>
+  <text class="sub" x="524" y="348">12</text>
+  <text class="sub" x="560" y="348">km/s, g/cm³</text>
+  <line class="grid" x1="120" y1="41.1" x2="620" y2="41.1" stroke-dasharray="3 3"/>
+  <line class="grid" x1="120" y1="58.7" x2="620" y2="58.7" stroke-dasharray="3 3"/>
+  <line class="grid" x1="120" y1="63.7" x2="620" y2="63.7" stroke-dasharray="3 3"/>
+  <line class="grid" x1="120" y1="70.0" x2="620" y2="70.0" stroke-dasharray="3 3"/>
+  <line class="grid" x1="120" y1="171.6" x2="620" y2="171.6" stroke-dasharray="3 3"/>
+  <line class="grid" x1="120" y1="274.4" x2="620" y2="274.4" stroke-dasharray="3 3"/>
+  <path class="vp" d="M317,40.0 L317,40.7 L351,40.7 L351,41.1 L396,41.1 L392,50.0 L411,50.0 L423,58.7 L430,58.7 L465,67.3 L469,70.0 L486,70.0 L501,78.5 L512,87.0 L521,95.4 L530,103.9 L539,112.4 L547,120.8 L554,129.3 L562,137.7 L569,146.2 L576,154.7 L584,163.1 L586,171.6 L394,171.6 L410,184.4 L423,197.3 L434,210.2 L444,223.0 L453,235.9 L460,248.7 L466,261.6 L472,274.4 L495,274.4 L499,290.4 L502,308.6 L503,330.0"/>
+  <path class="vs" d="M229,40.0 L229,40.7 L253,40.7 L253,41.1 L273,41.1 L270,50.0 L278,50.0 L282,58.7 L288,58.7 L308,67.3 L309,70.0 L322,70.0 L334,78.5 L338,87.0 L342,95.4 L346,103.9 L349,112.4 L352,120.8 L355,129.3 L358,137.7 L361,146.2 L364,154.7 L366,163.1 L367,171.6 L120,171.6 L120,274.4 L239,274.4 L242,290.4 L244,308.6 L245,330.0"/>
+  <path class="rho" d="M208,40.0 L208,40.7 L219,40.7 L219,41.1 L235,41.1 L234,50.0 L237,50.0 L240,58.7 L246,58.7 L255,67.3 L256,70.0 L269,70.0 L273,78.5 L276,87.0 L280,95.4 L283,103.9 L287,112.4 L290,120.8 L293,129.3 L297,137.7 L300,146.2 L303,154.7 L306,163.1 L309,171.6 L457,171.6 L471,184.4 L484,197.3 L496,210.2 L506,223.0 L514,235.9 L522,248.7 L528,261.6 L534,274.4 L554,274.4 L559,290.4 L563,308.6 L565,330.0"/>
+  <text class="sub" x="628" y="43">Moho 5–70 km</text>
+  <text class="sub" x="628" y="68">410, 520, 660 km</text>
+  <text class="sub" x="628" y="176">CMB 2891 km</text>
+  <text class="sub" x="628" y="278">ICB 5150 km</text>
+  <text class="key" x="556" y="110" style="fill: var(--series-1)">P velocity</text>
+  <text class="key" x="372" y="135" style="fill: var(--series-3)">S velocity</text>
+  <text class="key" x="196" y="135" style="fill: var(--series-2)">density</text>
+  <text class="sub" x="128" y="225">S velocity is zero in the outer core</text>
   <text class="sub" x="120" y="374">depth increases downwards; the outer core has no shear strength, which is</text>
   <text class="sub" x="120" y="390">why no direct S wave is ever recorded beyond 103° from an epicentre</text>
 </svg>
@@ -71,7 +65,7 @@ $$
 $$
 For the grazing ray $\theta_i = 90^\circ$, so $\theta_t = 35.7^\circ$: the ray is bent sharply towards the radius, and the ray that would have continued to the surface at $103^\circ$ is deflected into the core. Tracing the family of rays that turn above the core and those that enter it leaves an angular gap at the surface — the shadow zone — whose observed inner edge of $103^\circ$ fixes $r_c/R = 0.546$, and whose outer edge of $142^\circ$ fixes the velocity jump. Both numbers are measured, and both are consistent with $r_c = 3480\ \mathrm{km}$.
 
-That the outer core is liquid is confirmed independently three times over: S waves do not cross it; the normal modes of the Earth (its free ringing after a great earthquake) include modes that only exist if a fluid layer is present; and the tidal Love number $k_2 = 0.30$ requires a planet that is rigid in shear near its centre. ∎
+That the outer core is liquid is confirmed independently three times over: S waves do not cross it; the normal modes of the Earth (its free ringing after a great earthquake) include modes that only exist if a fluid layer is present; and the tidal Love number $k_2 = 0.30$ is larger than a planet solid throughout would show. ∎
 :::
 
 ::: example The core radius from the mean density {#ex-core-radius}
@@ -83,11 +77,11 @@ $$
 $$
 so $r_c = 3430\ \mathrm{km}$, within $1.5\%$ of the seismological value of $3480\ \mathrm{km}$. Two numbers as different as a stopwatch and a balance scale give the same radius, which is the kind of agreement that makes a model believable.
 
-For the moment of inertia of two uniform spheres,
+For the moment of inertia of the two-layer Earth, with the seismological $k = 0.546$,
 $$
 \frac{I}{MR^2} = \frac{2}{5}\cdot\frac{11{,}000\,k^5 + 4500(1-k^5)}{11{,}000\,k^3 + 4500(1-k^3)} = \frac{2}{5}\cdot\frac{4818}{5563} = 0.346 ,
 $$
-against an observed $0.3308$. The model is too mass-convex, so the real Earth must be *denser still at the centre* than a uniform core: compression raises the core's density from $9.9$ at the top to $12.8\ \mathrm{g\,cm^{-3}}$ at the centre. The discrepancy is not a failure but a measurement of the density gradient.
+against an observed $0.3308$. The model puts too much mass far from the axis, so the density of the real Earth must increase with depth *inside each layer*: in the core it rises from $9.9$ at the top to $13.1\ \mathrm{g\,cm^{-3}}$ at the centre. The discrepancy is not a failure but a measurement of the density gradient.
 :::
 :::
 
@@ -95,10 +89,10 @@ against an observed $0.3308$. The model is too mass-convex, so the real Earth mu
 f: 0.4*(rc*x^5+4500*(1-x^5))/(rc*x^3+4500*(1-x^3))
 x: 0.2, 0.8
 y: 0.1, 0.5
-sliders: rc=11000:8000:14000
+sliders: rc=11000:8000:14000:100
 points: 0.547, 0.331
-labels: two-layer Earth
-caption: The moment of inertia factor $I/MR^2$ of a two-layer Earth as a function of the core radius ratio $k$, for a mantle density of $4500\ \mathrm{kg\,m^{-3}}$ and a core density set by the slider. The marked point is the observed $0.3308$ at $k = 0.547$. With a uniform core of $11{,}000\ \mathrm{kg\,m^{-3}}$ the curve passes above the observation, so the core cannot be of uniform density; raise the slider to $13{,}000$ — the density at the centre of the real Earth — and the curve passes through it. This is how a number measured from the precession of the equinoxes constrains the density $2900\ \mathrm{km}$ down.
+labels: \text{two-layer Earth}
+caption: The moment of inertia factor $I/MR^2$ of a two-layer Earth as a function of the core radius ratio $k$, for a mantle density of $4500\ \mathrm{kg\,m^{-3}}$ and a core density set by the slider. The marked point is the observed $0.3308$ at $k = 0.547$. With a uniform core of $11{,}000\ \mathrm{kg\,m^{-3}}$ the curve passes above the observation. Raise the slider to about $13{,}500$ and the curve passes through it, but the mean density is then $6000\ \mathrm{kg\,m^{-3}}$, well above the observed $5515$: no pair of uniform layers fits both numbers, so density must increase with depth inside them. This is how a number measured from the precession of the equinoxes constrains the density $2900\ \mathrm{km}$ down.
 :::
 
 ## What the mantle is made of: mineral physics
@@ -114,11 +108,11 @@ A phase boundary in $P$–$T$ space has slope
 $$
 \frac{\mathrm{d}P}{\mathrm{d}T} = \frac{\Delta S}{\Delta V},
 $$
-so a discontinuity with a positive slope sits *deeper* where the mantle is cold and *shallower* where it is hot, and a discontinuity with a negative slope does the opposite. The $410$-km discontinuity has $\mathrm{d}P/\mathrm{d}T \approx +3.3\ \mathrm{MPa\,K^{-1}}$ and the $660$-km one $\approx -2.0\ \mathrm{MPa\,K^{-1}}$, and their opposing signs are the reason the pair is used to test whether mantle convection is layered or whole-mantle.
+so a discontinuity with a positive slope sits *shallower* where the mantle is cold and *deeper* where it is hot, and a discontinuity with a negative slope does the opposite. The $410$-km discontinuity has $\mathrm{d}P/\mathrm{d}T \approx +3.3\ \mathrm{MPa\,K^{-1}}$ and the $660$-km one $\approx -2.0\ \mathrm{MPa\,K^{-1}}$, and their opposing signs are the reason the pair is used to test whether mantle convection is layered or whole-mantle.
 :::
 
 ::: proof
-Along a phase boundary the two phases have equal Gibbs free energy, $G_1 = G_2$. Differentiating, $-S_1\mathrm{d}T + V_1\mathrm{d}P = -S_2\mathrm{d}T + V_2\mathrm{d}P$, which rearranges to the Clausius–Clapeyron relation above. The sign of the slope is the sign of $\Delta S/\Delta V$: since the denser phase is always the more ordered one for these silicate transitions, $\Delta S$ and $\Delta V$ have the same sign and the slope is positive — except for the ringwoodite $\rightarrow$ bridgmanite transition, where the volume collapse is unusually large and the slope is negative.
+Along a phase boundary the two phases have equal Gibbs free energy, $G_1 = G_2$. Differentiating, $-S_1\mathrm{d}T + V_1\mathrm{d}P = -S_2\mathrm{d}T + V_2\mathrm{d}P$, which rearranges to the Clausius–Clapeyron relation above. The sign of the slope is the sign of $\Delta S/\Delta V$: since the denser phase is usually also the more ordered one, $\Delta S$ and $\Delta V$ have the same sign and the slope is positive — except for the breakdown of ringwoodite to bridgmanite plus ferropericlase, where the entropy rises although the volume falls, and the slope is negative.
 
 Convert a slope into a depth shift by dividing by the lithostatic gradient $\rho g \approx 3500\times9.8 = 34.3\ \mathrm{kPa\,m^{-1}}$:
 $$
@@ -126,7 +120,7 @@ $$
 $$
 For the $410$ beneath a slab $200\ \mathrm{K}$ colder than average, $\Delta P = 3.3\times10^{6}\times(-200) = -6.6\times10^{8}\ \mathrm{Pa}$, so $\Delta z = -19\ \mathrm{km}$: the boundary stands $19\ \mathrm{km}$ *shallower*. For the $660$, whose slope is negative, the same cold anomaly gives $+12\ \mathrm{km}$ deeper. ∎
 
-The observation is that beneath cold ocean and subduction zones the $410$ rises and the $660$ deepens, exactly as the two slopes predict, and that the amplitudes match the temperature anomalies measured from tomography. Where the two discontinuities do *not* behave this way — where the $660$ appears flattened or absent — there is either a compositional anomaly or partial melt.
+The observation is that beneath subduction zones the $410$ rises and the $660$ deepens, exactly as the two slopes predict, and that the amplitudes match the temperature anomalies measured from tomography. Where the two discontinuities do *not* behave this way — where the $660$ appears flattened or absent — there is either a compositional anomaly or partial melt.
 :::
 
 ::: example How much does a slab pull the $660$ down? {#ex-660}
@@ -137,28 +131,28 @@ $$
 \qquad
 \Delta z = \frac{8.0\times10^{8}}{3.43\times10^{7}} = +23\ \mathrm{km}.
 $$
-The $660$ is depressed by about $23\ \mathrm{km}$ beneath cold slabs, which is observed in global stacks of seismic profiles. Because the slope is negative, cold rock transforms to the denser lower-mantle assemblage *deeper* than warm rock does, so the phase change that would help the slab sink is delayed where the slab is coldest and densest. This is the origin of the "660 as a slab barrier" hypothesis, and of the observation that some slabs flatten at $660\ \mathrm{km}$ (the Tonga slab is the classic case) while others — beneath the Pacific and beneath old, cold, fast-subducting margins — are imaged by tomography in the lower mantle all the way to the $D''$ layer. The present consensus is that the $660$ is a partial, transient barrier rather than an absolute one, which means mantle convection is *mostly* whole-mantle with sluggish exchange across the transition zone.
+The $660$ is depressed by about $23\ \mathrm{km}$ beneath cold slabs, which is observed in global stacks of seismic profiles. Because the slope is negative, cold rock transforms to the denser lower-mantle assemblage *deeper* than warm rock does, so the phase change that would help the slab sink is delayed where the slab is coldest and densest. This is the origin of the "660 as a slab barrier" hypothesis, and of the observation that some slabs flatten at $660\ \mathrm{km}$ (the Izu–Bonin slab is the classic case) while others — the old Farallon slab beneath the Americas is the best known — are imaged by tomography deep in the lower mantle, some of them down towards the $D''$ layer. The present consensus is that the $660$ is a partial, transient barrier rather than an absolute one, which means mantle convection is *mostly* whole-mantle with sluggish exchange across the transition zone.
 :::
 :::
 
 ## The core, and the problem of its density
 
 ::: proposition The outer core is too light to be pure iron {#prop-core-light}
-At the pressure of the core–mantle boundary ($136\ \mathrm{GPa}$) pure iron has a density of about $13.0\ \mathrm{g\,cm^{-3}}$; the outer core there is $9.9$–$10.0\ \mathrm{g\,cm^{-3}}$, and the deficit grows to about $10\%$ at the top of the core. The core therefore contains several per cent of light element. The candidates, ranked by the experiments, are silicon, oxygen, sulphur, carbon and hydrogen — and the mixture matters, because it determines the core's density, its sound speed, its viscosity, how much heat it can give up, and therefore how long the geodynamo can run.
+At the pressure of the core–mantle boundary ($136\ \mathrm{GPa}$) pure liquid iron has a density of about $11.0\ \mathrm{g\,cm^{-3}}$; the outer core there is $9.9\ \mathrm{g\,cm^{-3}}$, a deficit of about $10\%$. The core therefore contains several per cent of light element. The candidates, ranked by the experiments, are silicon, oxygen, sulphur, carbon and hydrogen — and the mixture matters, because it determines the core's density, its sound speed, its viscosity, how much heat it can give up, and therefore how long the geodynamo can run.
 :::
 
 ::: example The density deficit of the core {#ex-deficit}
-Pure liquid iron at the top of the outer core ($136\ \mathrm{GPa}$, $4000\ \mathrm{K}$) has $\rho = 12.4\ \mathrm{g\,cm^{-3}}$ and $V_P = 8.9\ \mathrm{km\,s^{-1}}$; the observed outer core there is $\rho = 9.9\ \mathrm{g\,cm^{-3}}$, $V_P = 8.0\ \mathrm{km\,s^{-1}}$. Shock and diamond-anvil experiments give a density deficit of roughly $1.5$ per cent per atomic per cent of oxygen, so that $x$ atomic per cent of light element gives $\rho = 12.4(1 - 0.015x)$. Estimate $x$, and the mass of light element in the core if it is all oxygen.
+Pure liquid iron at the top of the outer core ($136\ \mathrm{GPa}$, $4000\ \mathrm{K}$) has $\rho \approx 11.0\ \mathrm{g\,cm^{-3}}$; the observed outer core there is $\rho = 9.9\ \mathrm{g\,cm^{-3}}$. Take a density deficit of roughly $0.5$ per cent per atomic per cent of oxygen, so that $x$ atomic per cent of light element gives $\rho = 11.0(1 - 0.005x)$. Estimate $x$, and the mass of light element in the core if it is all oxygen.
 ::: solution
 $$
-\frac{9.9}{12.4} = 0.798 = 1 - 0.015x \Longrightarrow x = 13.5\ \mathrm{at\%}.
+\frac{9.9}{11.0} = 0.90 = 1 - 0.005x \Longrightarrow x = 20\ \mathrm{at\%}.
 $$
-Converting to weight per cent for an Fe–O alloy, $0.135\times16/(0.865\times55.85 + 0.135\times16) = 4.3\ \mathrm{wt\%}$ — in the accepted range of $5$–$10\ \mathrm{wt\%}$, though oxygen alone makes the sound speed too low, which is why the modern view is a mixture of oxygen, silicon, sulphur, carbon and hydrogen. The mass of light element is then $0.06\times1.85\times10^{24} \approx 1.1\times10^{23}\ \mathrm{kg}$, some $20$ times the mass of the whole crust, and its chemical potential is one of the two or three things driving the geodynamo: as the inner core grows, the light element is excluded from the crystallising iron and rises, and that compositional convection is at least as important as thermal convection.
+Converting to weight per cent for an Fe–O alloy, $0.20\times16/(0.80\times55.85 + 0.20\times16) = 6.7\ \mathrm{wt\%}$ — in the accepted range of $5$–$10\ \mathrm{wt\%}$, though no single element matches the density and the sound speed of the core at once, which is why the modern view is a mixture of oxygen, silicon, sulphur, carbon and hydrogen. The mass of light element is then $0.067\times1.85\times10^{24} \approx 1.2\times10^{23}\ \mathrm{kg}$, four to five times the mass of the whole crust, and its chemical potential is one of the two or three things driving the geodynamo: as the inner core grows, the light element is excluded from the crystallising iron and rises, and that compositional convection is at least as important as thermal convection.
 :::
 :::
 
 ::: warning "The mantle is rock like the crust, only deeper"
-Below about $200\ \mathrm{km}$ the minerals are not the ones in any hand specimen: ringwoodite, bridgmanite and ferropericlase are high-pressure phases that exist only above $14\ \mathrm{GPa}$ and turn back to olivine and enstatite when brought to the surface — which is why the mantle has never been *seen*, only sampled in xenoliths that are almost always shallow. Conversely, the mantle is not molten: the low-velocity zone is a rock within a per cent or two of melt, and it flows not because it is liquid but because it is hot, wet and slowly deforming. The most persistent error in this subject is to confuse "ductile" with "molten", and the second most persistent is to imagine the core as molten lava — it is liquid *iron*, at $4000$–$6000\ \mathrm{K}$, under $135$–$330\ \mathrm{GPa}$.
+Below about $410\ \mathrm{km}$ the minerals are not the ones in any hand specimen: ringwoodite, bridgmanite and ferropericlase are high-pressure phases that exist only above $14\ \mathrm{GPa}$ and turn back to olivine and enstatite when brought to the surface — which is why the mantle has never been *seen*, only sampled in xenoliths that are almost always shallow. Conversely, the mantle is not molten: the low-velocity zone is a rock within a per cent or two of melt, and it flows not because it is liquid but because it is hot, wet and slowly deforming. The most persistent error in this subject is to confuse "ductile" with "molten", and the second most persistent is to imagine the core as molten lava — it is liquid *iron*, at $4000$–$6000\ \mathrm{K}$, under $135$–$330\ \mathrm{GPa}$.
 :::
 
 ## Heat: the Earth is still cooling
@@ -170,9 +164,9 @@ The non-radiogenic heat loss is $27\ \mathrm{TW}$, of which perhaps $10$–$12\ 
 $$
 \frac{\mathrm{d}T}{\mathrm{d}t} = \frac{1.5\times10^{13}}{4.8\times10^{27}} = 3.1\times10^{-15}\ \mathrm{K\,s^{-1}} = 9.8\times10^{-8}\ \mathrm{K\,yr^{-1}},
 $$
-which is $0.1\ \mathrm{K}$ per million years and $440\ \mathrm{K}$ over the age of the Earth. The Earth is cooling, but slowly: the mantle has probably cooled by a few hundred degrees since $3\ \mathrm{Gyr}$ ago, which is enough to have changed everything about the crust it produces — the komatiites of the Archaean require mantle potential temperatures $200$–$300\ \mathrm{K}$ above today's, and they disappear from the record when the continents became large ([[earth-history/early-earth]]).
+which is $0.1\ \mathrm{K}$ per million years and $440\ \mathrm{K}$ over the age of the Earth. The Earth is cooling, but slowly: the mantle has probably cooled by a few hundred degrees since $3\ \mathrm{Gyr}$ ago, which is enough to have changed everything about the crust it produces — the komatiites of the Archaean require mantle potential temperatures $200$–$300\ \mathrm{K}$ above today's, and they all but disappear from the record after the end of that eon ([[earth-history/early-earth]]).
 
-The heat budget is the reason the subject is contentious: $20\ \mathrm{TW}$ of radiogenic heat in a mantle containing $20$ parts per billion of the incompatible elements is the "Urey ratio" problem, and the difference between a high and a low value decides whether the early Earth was much hotter than today or only slightly.
+The heat budget is the reason the subject is contentious: $20\ \mathrm{TW}$ of radiogenic heat in a mantle containing about $20$ parts per billion of uranium is the "Urey ratio" problem, and the difference between a high and a low value decides whether the early Earth was much hotter than today or only slightly.
 :::
 :::
 
@@ -194,7 +188,7 @@ Seismology is not the only channel. The **normal modes** of the Earth — the wh
 **Geoneutrinos** — antineutrinos from the decay chains of uranium and thorium in the rock — have been counted at the KamLAND and Borexino detectors, and give a direct, if statistically thin, measurement of the radiogenic heat production: about $20\ \mathrm{TW}$, consistent with the geochemical budget. **Geomagnetic secular variation** and the **palaeomagnetic record** constrain the core's motion and the age of the inner core, and **high-pressure experiments** close the loop by measuring what the waves should do.
 
 ::: history
-The interior was built from almost nothing. Oldovius in 1773 and then Poisson and Green showed how elastic waves travel through a sphere; the practical start was the invention of the seismograph in the 1890s. Andrija Mohorovičić used the 1909 Zagreb event to find the crust–mantle boundary, which still carries his name. Richard Dixon Oldham identified the core in 1906 from the distorted seismograms of the 1906 San Francisco earthquake, and Beno Gutenberg gave its depth in 1912 and refined it in his 1926 monograph. Harold Jeffreys's *The Earth* (1924, fourth edition 1970) assembled the whole subject — seismology, gravity, isostasy, tides, heat — into a single quantitative model, and set the standard for the field. Inge Lehmann's 1936 note on the inner core was written while she was a 48-year-old woman in a Copenhagen office, and reversed a conclusion of Jeffreys's that had stood for a decade. The mineral-physics era begins with Percy Bridgman's high-pressure work of the 1940s and, for the mantle specifically, with the synthesis of the garnet and spinel transformations in the 1960s; the reference Earth model PREM (Dziewonski and Anderson, 1981) is still in daily use, and the current frontier is not the location of the layers but their mineralogy, their water content and the flow between them.
+The interior was built from almost nothing. Poisson, around 1830, and then Green and Stokes showed that an elastic solid carries two kinds of wave; the practical start was the invention of the seismograph in the 1890s. Andrija Mohorovičić used the 1909 Zagreb event to find the crust–mantle boundary, which still carries his name. Richard Dixon Oldham identified the core in 1906 from the delayed arrivals of large distant earthquakes, and Beno Gutenberg gave its depth, $2900\ \mathrm{km}$, in 1913. Harold Jeffreys's *The Earth* (1924, sixth edition 1976) assembled the whole subject — seismology, gravity, isostasy, tides, heat — into a single quantitative model, and set the standard for the field. Inge Lehmann's 1936 note on the inner core was written when she was 48 and ran the seismological department of the Danish Geodetic Institute, and it reversed a conclusion of Jeffreys's that had stood for a decade. The mineral-physics era begins with Percy Bridgman's high-pressure work in the first half of the twentieth century and, for the mantle specifically, with the synthesis of the garnet and spinel transformations in the 1960s; the reference Earth model PREM (Dziewonski and Anderson, 1981) is still in daily use, and the current frontier is not the location of the layers but their mineralogy, their water content and the flow between them.
 :::
 
 ## Where this leads
@@ -217,7 +211,7 @@ Wave theory, ray tracing and the inversion to velocity are in [[geophysics/elast
 ::: exercise The crust as a rind {level=1 check="0.19"}
 Find the Kola borehole's depth as a percentage of the Earth's radius.
 ::: solution
-$12.262/6371 = 0.0019$, i.e. $0.19\%$. If the Earth were an apple of radius $7\ \mathrm{cm}$, the hole would be $0.14\ \mathrm{mm}$ — less than the skin.
+$12.262/6371 = 0.0019$, i.e. $0.19\%$. If the Earth were an apple of radius $4\ \mathrm{cm}$, the hole would be $0.08\ \mathrm{mm}$ — less than the skin.
 :::
 :::
 
@@ -229,7 +223,7 @@ $103^\circ$, the angular distance to the tangent of the core. Any S ray reaching
 :::
 
 ::: exercise Layer volumes {level=1 check="16"}
-What fraction of the Earth's volume is in the core (radius $3480\ \mathrm{km}$, $R = 6371\ \mathrm{km}$)?
+What percentage of the Earth's volume is in the core (radius $3480\ \mathrm{km}$, $R = 6371\ \mathrm{km}$)?
 ::: solution
 $(3480/6371)^3 = 0.546^3 = 0.163$, so $16\%$ of the volume and $32\%$ of the mass — the core is twice as dense as the mean planet, and the mantle is correspondingly lighter than the mean.
 :::
@@ -249,10 +243,10 @@ $\Delta P = 3.3\times10^{6}\times350 = 1.16\times10^{9}\ \mathrm{Pa}$, so $\Delt
 :::
 :::
 
-::: exercise Moment of inertia {level=2 check="0.33"}
+::: exercise Moment of inertia {level=2 check="0.40"}
 Compute $I/MR^2$ for a uniform-density Earth, and explain why the real value of $0.3308$ rules that model out.
 ::: solution
-For a uniform sphere $I = \tfrac{2}{5}MR^2$, so $I/MR^2 = 0.40$. The Earth's $0.33$ means mass is concentrated towards the centre; a two-layer model with a $3480\ \mathrm{km}$ core of $11{,}000\ \mathrm{kg\,m^{-3}}$ gives $0.346$, and only a core whose density rises to $13{,}000\ \mathrm{kg\,m^{-3}}$ at the centre reproduces $0.33$. Rotation, measured from the precession of the equinoxes, is thus a probe of the deepest $1000\ \mathrm{km}$.
+For a uniform sphere $I = \tfrac{2}{5}MR^2$, so $I/MR^2 = 0.40$. The Earth's $0.33$ means mass is concentrated towards the centre; a two-layer model with a $3480\ \mathrm{km}$ core of $11{,}000\ \mathrm{kg\,m^{-3}}$ gives $0.346$, and only a model whose density increases with depth inside both layers, reaching $13{,}000\ \mathrm{kg\,m^{-3}}$ at the centre, reproduces $0.33$. Rotation, through the precession of the equinoxes, is thus a probe of the density of the deep interior.
 :::
 :::
 
@@ -261,16 +255,16 @@ The surface heat flow is $47\ \mathrm{TW}$; radiogenic production in the crust i
 ::: solution
 Sources: $8 + 12 = 20\ \mathrm{TW}$ radiogenic, plus $10\ \mathrm{TW}$ from the core, of which $5\ \mathrm{TW}$ is primordial and latent heat of the core. Total accounted: $30\ \mathrm{TW}$. The residual, $17\ \mathrm{TW}$, must be secular cooling of the mantle plus primordial heat still being released.
 
-The residual is the interesting number. If it is all mantle cooling, the mantle cools at $0.11\ \mathrm{K\,Myr^{-1}}$ and would have been $500\ \mathrm{K}$ hotter $4.5\ \mathrm{Gyr}$ ago — too hot, because that would make the Archaean crust mafic and thick in a way the rock record does not entirely support. The usual reconciliations are a lower core heat flow (a thermally insulating layer at the base of the mantle, or a stably stratified outer-core layer), a higher radiogenic budget (rejected by the geoneutrino measurements), or a mantle whose viscosity rises as it cools, so that heat loss slows down as the planet ages. All three are active research, and all three are testable with the same data: the cooling rate of the core, measured from the palaeomagnetic record of the field's intensity through the Proterozoic.
+The residual is the interesting number. If it is all mantle cooling, the mantle cools at $0.11\ \mathrm{K\,Myr^{-1}}$ and would have been $500\ \mathrm{K}$ hotter $4.5\ \mathrm{Gyr}$ ago — too hot, because Archaean lavas record a mantle only $200$–$300\ \mathrm{K}$ hotter than today's. The usual reconciliations are a higher core heat flow (which leaves less for the mantle to supply), a higher radiogenic budget (disfavoured by the geoneutrino measurements), or plate motions that were slower, not faster, when the mantle was hotter, so that the heat loss of the past was no greater than today's. All three are active research; one test is the cooling history of the core, read from the palaeomagnetic record of the field's intensity through the Proterozoic.
 :::
 :::
 
 ::: exercise Deriving the shadow zone {level=3}
-For a sphere of radius $R$ with a sharp velocity decrease at radius $r_c$ and constant velocity above it, show that a ray grazing the core reaches an angular distance $\Delta_0 = 2\arcsin(r_c/R)$, and evaluate $\Delta_0$ for $r_c/R = 0.546$. Why is the observed inner edge of the shadow zone $103^\circ$ rather than this value, and how is the core radius actually obtained from it?
+For a sphere of radius $R$ with a sharp velocity decrease at radius $r_c$ and constant velocity above it, show that a ray grazing the core reaches an angular distance $\Delta_0 = 2\arccos(r_c/R)$, and evaluate $\Delta_0$ for $r_c/R = 0.546$. Why is the observed inner edge of the shadow zone $103^\circ$ rather than this value, and how is the core radius actually obtained from it?
 ::: solution
-For a ray grazing the core the geometry of the sphere gives an angular distance from the source of $\arcsin(r_c/R)$ to the tangent point on either side, so the innermost distance at which a mantle-only ray can arrive is $\Delta = 2\arcsin(r_c/R)$ measured along the refracted path. With $r_c/R = 0.546$ this gives $\Delta = 2\times33.1^\circ = 66^\circ$ for a ray that never enters the core, and the observed $103^\circ$ is larger because the mantle's velocity gradient bends the rays downward before they reach the core; the correct treatment integrates the spherical Snell invariant $p = r\sin\theta/V(r)$ through the mantle's velocity profile.
+With constant velocity the rays are straight. The grazing ray is perpendicular to the radius at the tangent point, so the triangle formed by the centre, the tangent point and the source has $\cos(\Delta_0/2) = r_c/R$, and by symmetry the greatest distance at which a mantle-only ray can arrive is $\Delta_0 = 2\arccos(r_c/R)$. With $r_c/R = 0.546$ this gives $\Delta_0 = 2\times56.9^\circ = 114^\circ$. The observed $103^\circ$ is smaller because velocity increases with depth in the mantle, so the rays are curved, concave upwards: the grazing ray leaves the source more steeply and comes back to the surface sooner. The correct treatment integrates the spherical Snell invariant $p = r\sin\theta/V(r)$ through the mantle's velocity profile.
 
-The clean way to see what the observation constrains is to invert the problem: for a given mantle velocity profile, compute $\Delta_\text{shadow}(r_c)$ and find the $r_c$ that reproduces $103^\circ$. Gutenberg did exactly this in 1926 and obtained $3470\ \mathrm{km}$; modern free-oscillation data give $3480.0 \pm 0.9\ \mathrm{km}$. The exercise's real lesson is that a shadow-zone angle is not a direct measurement of a radius but of a radius *and* a velocity profile together — which is why the interior was only pinned down once the whole velocity profile, not one discontinuity, had been inverted.
+The clean way to see what the observation constrains is to invert the problem: for a given mantle velocity profile, compute $\Delta_\text{shadow}(r_c)$ and find the $r_c$ that reproduces $103^\circ$. Gutenberg did exactly this in 1913 and obtained a core depth of $2900\ \mathrm{km}$, that is a radius of about $3470\ \mathrm{km}$; modern travel-time and free-oscillation data give $3480\ \mathrm{km}$ to within a few kilometres. The exercise's real lesson is that a shadow-zone angle is not a direct measurement of a radius but of a radius *and* a velocity profile together — which is why the interior was only pinned down once the whole velocity profile, not one discontinuity, had been inverted.
 :::
 :::
 
@@ -286,8 +280,8 @@ $$
 0.9\ \mathrm{Gyr} & \dot Q = 50\ \mathrm{TW}.
 \end{cases}
 $$
-At the low end the core can barely have cooled enough for an inner core to exist at all before the present day, which makes the inner core younger than the dynamo by a factor of several; at the high end the inner core is as old as the Earth and the core should have frozen solid by now unless the light element and latent heat have supplied a compensating source. The paradox is real and is called the "age of the inner core problem": the core must have cooled by roughly $1000\ \mathrm{K}$, but a conductive lid at the base of the mantle limits the heat flow to values that make this awkward.
+At the low end the core can barely have cooled enough for an inner core to exist at all before the present day, which makes the inner core younger than the dynamo by a factor of several; at the high end the inner core is as old as the Earth and the core should have frozen solid by now unless the light element and latent heat have supplied a compensating source. The difficulty is real, and is closely related to what is now called the "new core paradox": the core must have cooled by roughly $1000\ \mathrm{K}$, but a conductive lid at the base of the mantle limits the heat flow to values that make this awkward.
 
-Three resolutions are current. The core may have been much hotter, and the liquidus correspondingly higher, so that the inner core is young — perhaps only $0.5$–$1.5\ \mathrm{Gyr}$, which is consistent with the appearance of a strong, modern-style dynamo in the Proterozoic record after a long interval of weak, enigmatic fields. The core's thermal conductivity may have been lower in the past, or the light-element inventory larger, so that compositional convection began early and thermal convection late. Or the "lid" at the base of the mantle may be much more insulating than assumed, in which case the mantle cooled slowly and the core is still hot. The uncertainty is a factor of several, and it matters beyond the core: the inner core's age sets when the geodynamo's energy budget changed, which is recorded in the palaeosecular variation and in the true polar wander of the continents.
+Three resolutions are current. The core may have been much hotter, and the liquidus correspondingly higher, so that the inner core is young — perhaps only $0.5$–$1.5\ \mathrm{Gyr}$, which is consistent with the appearance of a strong, modern-style dynamo in the Proterozoic record after a long interval of weak, enigmatic fields. The core's thermal conductivity may have been lower in the past, or the light-element inventory larger, so that compositional convection began early and thermal convection late. Or the "lid" at the base of the mantle may be much more insulating than assumed, in which case the mantle cooled slowly and the core is still hot. The uncertainty is a factor of several, and it matters beyond the core: the inner core's age sets when the geodynamo's energy budget changed, which may be recorded in the palaeointensity and the palaeosecular variation.
 :::
 :::

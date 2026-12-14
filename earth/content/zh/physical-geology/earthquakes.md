@@ -75,15 +75,15 @@ caption: 影区是怎样形成的。P波在核幔边界向低速介质一侧折�
   <circle class="mantle" cx="240" cy="165" r="140"/>
   <circle class="oc" cx="240" cy="165" r="76"/>
   <circle class="ic" cx="240" cy="165" r="26"/>
-  <!-- P shadow: 103 to 142 degrees from the source, on both sides -->
+  <!-- P shadow -->
   <path class="sh" d="M376.4,196.5 L393.9,200.5 A158,158 0 0 1 337.3,289.5 L326.2,275.3 A140,140 0 0 0 376.4,196.5 Z"/>
   <path class="sh" d="M103.6,196.5 L86.1,200.5 A158,158 0 0 0 142.7,289.5 L153.8,275.3 A140,140 0 0 1 103.6,196.5 Z"/>
-  <!-- P rays: two in the mantle, one through the core, one straight down -->
+  <!-- P rays -->
   <path class="ray" d="M240,25 Q284.4,88.2 361.2,95"/>
   <path class="ray" d="M240,25 Q290.8,124.7 376.4,196.5"/>
   <path class="ray" d="M240,25 Q220,62 207,96 L180,211 Q173,250 170,286"/>
   <path class="ray" d="M240,25 L240,305"/>
-  <!-- S rays: one grazing the core, one stopping at it -->
+  <!-- S rays -->
   <path class="sray" d="M240,25 Q189.2,124.7 103.6,196.5"/>
   <path class="sray" d="M240,25 Q212,68 190,108"/>
   <circle class="src" cx="240" cy="25" r="5"/>
