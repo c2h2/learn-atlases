@@ -1,0 +1,60 @@
+{
+ "route_note": "皮下自动注射笔，每月一次。",
+ "tagline": "首个用于预防偏头痛的CGRP通路抗体",
+ "summary": "Erenumab是一种全人源单克隆抗体，可阻断降钙素基因相关肽（CGRP）受体。它于2018年获批，是首个专为预防偏头痛而设计的药物。",
+ "mechanism": [
+  "偏头痛发作时，三叉神经末梢释放的CGRP引起脑膜血管扩张并促进疼痛信号传递。Erenumab与CGRP受体复合物（降钙素受体样受体与RAMP1）结合，阻止CGRP将其激活。",
+  "它是唯一获批的靶向受体的CGRP抗体；fremanezumab、galcanezumab和eptinezumab结合的是CGRP配体。阻断CGRP的血管扩张作用或可解释便秘和高血压的报告。"
+ ],
+ "uses": [
+  "成人偏头痛的预防性治疗"
+ ],
+ "history": [
+  {
+   "title": "STRIVE",
+   "detail": "3期结果（Goadsby等，NEJM）显示，与安慰剂相比每月偏头痛天数减少。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "5月，Aimovig成为FDA批准的首个抗CGRP疗法；欧盟于7月批准。"
+  },
+  {
+   "title": "说明书更新与合作方纠纷",
+   "detail": "说明书增加伴严重并发症的便秘；安进与诺华就双方合作展开诉讼。"
+  },
+  {
+   "title": "高血压警告",
+   "detail": "FDA在警告部分增加高血压。"
+  },
+  {
+   "title": "HER-MES",
+   "detail": "一项头对头试验发现，erenumab预防偏头痛的耐受性和疗效均优于托吡酯。"
+  }
+ ],
+ "discovery": {
+  "by": "安进",
+  "note": "一种利用转基因小鼠开发的全人源IgG2抗体，针对经典CGRP受体；与诺华共同开发。年份为安进CGRP受体抗体专利（US 9,102,731）的优先权日所在年份。"
+ },
+ "pk": {
+  "half_life": "约28天",
+  "bioavailability": "约82%（皮下）",
+  "metabolism": "可饱和的靶点介导结合和蛋白水解",
+  "excretion": "不经肾排泄"
+ },
+ "safety": {
+  "common": [
+   "注射部位反应",
+   "便秘",
+   "肌肉痉挛",
+   "瘙痒"
+  ],
+  "serious": [
+   "严重便秘",
+   "高血压或高血压加重",
+   "超敏反应，包括过敏反应"
+  ]
+ },
+ "facts": [
+  "CGRP通路在偏头痛中的作用由Lars Edvinsson和Peter Goadsby于20世纪80至90年代提出；他们是2021年大脑奖（Brain Prize）四位获奖偏头痛研究者中的两位。"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "route_note": "经腰椎穿刺鞘内注射：四次负荷剂量，之后每四个月维持给药一次。",
+ "tagline": "首个获批治疗脊髓性肌萎缩症的药物，为纠正剪接的反义药物",
+ "summary": "诺西那生是首个脊髓性肌萎缩症（SMA）的疾病修正治疗药物。它通过改变备份基因SMN2的剪接，增加全长SMN蛋白的产生，改善运动里程碑和生存，早期开始治疗效果尤为明显。",
+ "mechanism": [
+  "SMA由SMN1基因缺失引起。与之几乎相同的SMN2基因因剪接时跳过外显子7，主要产生截短、不稳定的蛋白。",
+  "诺西那生结合SMN2前体mRNA内含子7中的内含子剪接沉默子N1（ISS-N1），置换抑制蛋白（hnRNP A1/A2），使外显子7得以纳入。这会增加运动神经元中的全长SMN蛋白。由于该寡核苷酸不能透过血脑屏障，须鞘内给药。"
+ ],
+ "uses": [
+  "儿童和成人的脊髓性肌萎缩症（5q SMA）"
+ ],
+ "history": [
+  {
+   "title": "SMN1基因",
+   "detail": "Lefebvre等确认SMN1为SMA决定基因。"
+  },
+  {
+   "title": "ENDEAR提前终止与FDA批准",
+   "detail": "婴儿起病型SMA的中期结果促使试验提前终止；FDA于12月批准Spinraza。"
+  },
+  {
+   "title": "欧盟批准与论文发表",
+   "detail": "欧盟批准Spinraza；ENDEAR（Finkel等）和CHERISH（Mercuri等，2018年）发表于NEJM。"
+  },
+  {
+   "title": "突破奖",
+   "detail": "Adrian Krainer和Frank Bennett因开发诺西那生获生命科学突破奖。"
+  },
+  {
+   "title": "NURTURE",
+   "detail": "症状前治疗结果显示，多数婴儿能够行走，支持对SMA开展新生儿筛查。"
+  }
+ ],
+ "discovery": {
+  "by": "Adrian Krainer（冷泉港）和Frank Bennett（Isis Pharmaceuticals）",
+  "note": "一种2'-O-甲氧乙基硫代磷酸酯反义寡核苷酸，设计用于阻断内含子剪接沉默子，促进SMN2外显子7的纳入。"
+ },
+ "pk": {
+  "half_life": "脑脊液中约135–177天",
+  "bioavailability": "鞘内给药",
+  "metabolism": "经核酸外切酶介导的水解（不经CYP）",
+  "excretion": "以代谢物形式经肾"
+ },
+ "safety": {
+  "common": [
+   "下呼吸道感染",
+   "便秘",
+   "腰椎穿刺后头痛和背痛",
+   "呕吐"
+  ],
+  "serious": [
+   "血小板减少和凝血异常",
+   "肾毒性（蛋白尿）",
+   "脑积水"
+  ]
+ },
+ "facts": [
+  "其在美国上市时每次注射定价12.5万美元，使诺西那生成为当时最昂贵的药物之一。",
+  "诺西那生是全球最早获批的剪接转换反义药物之一。"
+ ]
+}
