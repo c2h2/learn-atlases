@@ -357,7 +357,7 @@ Use the learned tree (moisture < 39, then temperature > 26) to decide three new 
 ::: solution
 (a) $36 < 39$: **water**. (b) $41 < 39$ is false; $30 > 26$ is true: **water**. (c) $60 < 39$ is false; $25 > 26$ is false: **leave**.
 
-Morning (b) is the one to check: 30 °C is hotter than any day in the training data except one (29 °C), so the robot is working outside what it has seen. Morning (a) is also worth a thought — 12 °C is colder than every training day. A learned rule is least trustworthy on cases unlike its training examples.
+Morning (b) is the one to check: 30 °C is hotter than every day in the training data (the hottest was 29 °C), so the robot is working outside what it has seen. Morning (a) is also worth a thought — 12 °C is colder than every training day. A learned rule is least trustworthy on cases unlike its training examples.
 :::
 :::
 

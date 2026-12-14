@@ -219,7 +219,7 @@ Even with all this, computer vision fails in ways that a person would not.
 
 **Tiny changes.** Researchers have shown that changing pixels by amounts too small for a person to notice — carefully chosen — can make a classifier change its answer completely, say from "panda" to "gibbon", with high confidence. A few stickers placed on a stop sign have made experimental systems read it as a different sign. Engineers now test vision systems against such tricks, but it shows that the network is not seeing the way we do.
 
-**Unfairness.** If some groups of people are rare in the training photos, a face system will usually work worse for them. The next chapter, [[ai-basics/ai-mistakes-and-bias]], looks at this in detail.
+**Unfairness.** If some groups of people are rare in the training photos, a face system will usually work worse for them. A later chapter, [[ai-basics/ai-mistakes-and-bias]], looks at this in detail.
 
 ::: example Spotting a shortcut {#ex-shortcut}
 A class trains a classifier to tell apples from oranges, using 50 photos of each. All the apple photos were taken on a wooden table, and all the orange photos on a white plate. It gets 100% of the test photos right. Then someone photographs an apple on a white plate, and it says "orange". Explain what happened, and how to make a better training set.
