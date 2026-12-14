@@ -209,7 +209,7 @@ If every surface in an enclosure is black, every ray that arrives is absorbed, a
 
 $$q _ { i \rightarrow j } = A _ { i } F _ { i j } \, \sigma T _ { i } ^ { 4 } \qquad \Longrightarrow \qquad q _ { 1 2 , \text{net } } = A _ { 1 } F _ { 1 2 } \, \sigma ( T _ { 1 } ^ { 4 } - T _ { 2 } ^ { 4 } ) = { \frac { \sigma T _ { 1 } ^ { 4 } - \sigma T _ { 2 } ^ { 4 } } { 1 / ( A _ { 1 } F _ { 1 2 } ) } }$$
 
-**The driving potential is a difference of blackbody emissive powers, $\sigma T ^ { 4 }$ , not a difference of temperatures, and the resistance $1 / ( A _ { 1 } F _ { 1 2 } )$ is called the **space resistance** — it is the cost of the geometry, of the two surfaces not facing each other, and it is present even when both surfaces are perfect blackbodies.** **Two directly opposed parallel black squares, $1 \ \mathrm { m }$ by $1 \ \mathrm { m }$ and $1 \ \mathrm { m }$ apart ($F _ { 1 2 } = 0 . 2 0$ ), at $1 0 0 0$ and $5 0 0 \ \mathrm { K }$ exchange**
+**The driving potential is a difference of blackbody emissive powers, $\sigma T ^ { 4 }$ , not a difference of temperatures, and the resistance $1 / ( A _ { 1 } F _ { 1 2 } )$ is called the space resistance — it is the cost of the geometry, of the two surfaces not facing each other, and it is present even when both surfaces are perfect blackbodies.** **Two directly opposed parallel black squares, $1 \ \mathrm { m }$ by $1 \ \mathrm { m }$ and $1 \ \mathrm { m }$ apart ($F _ { 1 2 } = 0 . 2 0$ ), at $1 0 0 0$ and $5 0 0 \ \mathrm { K }$ exchange**
 
 $$q = \sigma ( 1 0 0 0 ^ { 4 } - 5 0 0 ^ { 4 } ) \times 1 \times 0 . 2 0 = 1 0 . 6 \ \mathrm { k W } \qquad \text{but with } F = 1 \text{ (plates very close together) } q = 5 3 . 2 \ \mathrm { k W }$$
 

@@ -93,7 +93,7 @@ Python 的文档就是这样定义 `randint` 的。你可以用实验来检验�
 :::
 
 ::: warning randint 和 range 不一致
-`range(1, 6)` 在6*之前*停下，但 `random.randint(1, 6)` *包括*6。用 `random.randint(0, len(items))` 来选取随机下标，是一个经典的错误：平均每运行 `len(items) + 1` 次，就有一次给出超过末尾一位的下标，程序以 `IndexError` 崩溃。要随机选一个元素，就用 `random.choice(items)`，它不会出错。
+`range(1, 6)` 在6之前停下，但 `random.randint(1, 6)` 包括6。用 `random.randint(0, len(items))` 来选取随机下标，是一个经典的错误：平均每运行 `len(items) + 1` 次，就有一次给出超过末尾一位的下标，程序以 `IndexError` 崩溃。要随机选一个元素，就用 `random.choice(items)`，它不会出错。
 :::
 
 ::: example 游戏的一个回合 {#ex-turn}

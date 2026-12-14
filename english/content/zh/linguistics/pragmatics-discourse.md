@@ -342,6 +342,6 @@ caption: 四种常见的相邻对第一部分（邀请、提供、评价、请�
 ::: solution
 一个范例译文：*My younger sister graduated from university last year. She now works in a hospital and is very busy every day, but she loves the job.*
 
-解释（范文）：*The Mandarin passage introduces the topic 我妹妹 once and then omits it in three further clauses, a typical topic chain. English needs a subject for every finite clause, so the topic has to be expressed either with a pronoun (*She now works …*) or with coordinated verb phrases that share one subject (*works in a hospital and is very busy*). I started a new sentence at* She now works *because the time shifts from last year to now, and coordinated the next clauses under one* she*. A literal version without subjects (✗* … last year. Now works in a hospital*) would be ungrammatical in written English.*
+解释（范文）：*The Mandarin passage introduces the topic 我妹妹 once and then omits it in three further clauses, a typical topic chain. English needs a subject for every finite clause, so the topic has to be expressed either with a pronoun (*She now works …*) or with coordinated verb phrases that share one subject (*works in a hospital and is very busy*). I started a new sentence at* She now works *because the time shifts from last year to now, and coordinated the next clauses under one* she*. A literal version without subjects (✗ “… last year. Now works in a hospital”) would be ungrammatical in written English.*
 :::
 :::

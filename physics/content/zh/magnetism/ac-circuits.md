@@ -309,7 +309,7 @@ $$
 P(t) = \mathcal{E}(t) I(t) = \mathcal{E}_0 \cos\omega t \cdot \frac{\mathcal{E}_0}{\omega L}\sin\omega t = \frac{\mathcal{E}_0^2}{\omega L}\cos\omega t\, \sin\omega t = \frac{\mathcal{E}_0^2}{2\omega L}\sin 2\omega t.
 $$
 
-对 $2\omega t$ 取一个周期的平均为零，因为 $\sin 2\omega t$ 的平均值为零。峰值为 $\mathcal{E}_0^2/(2\omega L)$**, 即 $\sin 2\omega t$ 项的振幅：能量在四分之一周期内从电源流出、进入电感的场，又在下四分之一周期内原路返回，一个周期内没有净转移。这就是无功功率 $\tfrac12 \mathcal{E}_0 I_0 \sin\varphi$，其中 $\varphi = \pi/2$、$I_0 = \mathcal{E}_0/(\omega L)$，得 $\tfrac12 \mathcal{E}_0^2/(\omega L)$，与 $P(t)$ 的峰值相符。
+对 $2\omega t$ 取一个周期的平均为零，因为 $\sin 2\omega t$ 的平均值为零。峰值为 $\mathcal{E}_0^2/(2\omega L)$，即 $\sin 2\omega t$ 项的振幅：能量在四分之一周期内从电源流出、进入电感的场，又在下四分之一周期内原路返回，一个周期内没有净转移。这就是无功功率 $\tfrac12 \mathcal{E}_0 I_0 \sin\varphi$，其中 $\varphi = \pi/2$、$I_0 = \mathcal{E}_0/(\omega L)$，得 $\tfrac12 \mathcal{E}_0^2/(\omega L)$，与 $P(t)$ 的峰值相符。
 :::
 :::
 

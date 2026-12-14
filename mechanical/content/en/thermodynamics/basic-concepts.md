@@ -253,7 +253,7 @@ $$
 \text{Energy purchased } 131.0\ \mathrm{GJ}, \qquad \text{exergy purchased } 118.6\ \mathrm{GJ}, \qquad
 \frac{\text{exergy}}{\text{energy}} = 0.91
 $$
-**The point.** **$91\ \%$ of the energy the household buys is **work-capable**, and if about $95\ \%$ of it ends as **heat at $20\ {}^{\circ}\mathrm{C}$**, that is a service whose exergy content, against a $273\ \mathrm{K}$ winter outdoors, is only $1 - 273 / 293 \approx 7\ \%$.** The house destroys exergy at a rate of roughly
+**The point.** $91\ \%$ of the energy the household buys is **work-capable**, and if about $95\ \%$ of it ends as **heat at $20\ {}^{\circ}\mathrm{C}$**, that is a service whose exergy content, against a $273\ \mathrm{K}$ winter outdoors, is only $1 - 273 / 293 \approx 7\ \%$. The house destroys exergy at a rate of roughly
 $$
 \frac{0.95 \times 118.6\ \mathrm{GJ} - 0.95 \times 131.0\ \mathrm{GJ} \times 0.068}{3.15 \times 10^{7}\ \mathrm{s}} \approx 3.3\ \mathrm{kW}
 $$

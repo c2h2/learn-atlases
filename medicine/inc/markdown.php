@@ -797,9 +797,12 @@ function md_inline(string $s, ?MdDoc $doc = null, int $line = 0): string
 
 function md_emph(string $s): string
 {
+    $s = str_replace('\\*', '&#42;', $s); // \* is a literal asterisk
     $s = preg_replace('/\*\*(?=\S)(.+?)(?<=\S)\*\*/su', '<strong>$1</strong>', $s);
     // intraword asterisks stay literal in alphabetic scripts; Chinese has no spaces between words, so a Han
     // character next to the asterisk does not block emphasis (\w would match it under /u)
+    // emphasis on part of a word: *Eco*RI, *milli*ohm, *um*s, *r*²
+    $s = preg_replace('/(?<![*\\\\\p{L}\p{N}_])\*(\p{Latin}{1,16})\*(?=[\p{Latin}\p{Greek}₀-₉²³_])/u', '<em>$1</em>', $s);
     return preg_replace('/(?<![*\p{Latin}\p{Greek}\p{Cyrillic}\p{N}_])\*(?=[^\s*])(.+?)(?<=[^\s*])\*(?![*\p{Latin}\p{Greek}\p{Cyrillic}\p{N}_])/su', '<em>$1</em>', $s);
 }
 

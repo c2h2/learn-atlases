@@ -128,7 +128,7 @@ $0.70/0.10 = 7$ — the factor that turned a certification cheat into five milli
 ::: exercise {level=3 check="9"}
 Using $2\times10^{4}$ deaths/yr, 15 life-years per death averted and $3\times10^{4}$ per life-year, find the annual benefit in billions of dollars.
 ::: solution
-$2\times10^{4}\times15\times3\times10^{4} = 9\times10^{9}$ — **$9 billion**, against a $6 billion programme: the arithmetic every air-quality appraisal runs, and the reason the field keeps winning on numbers while losing on headlines.
+$2\times10^{4}\times15\times3\times10^{4} = 9\times10^{9}$ — **9 billion dollars**, against a 6-billion-dollar programme: the arithmetic every air-quality appraisal runs, and the reason the field keeps winning on numbers while losing on headlines.
 :::
 :::
 

@@ -44,7 +44,7 @@ The conjugation energy is the shortfall: $-253.6 - (-238.9) = -14.7$, i.e. buta-
 :::
 :::
 
-One structural consequence deserves a moment's attention because it returns constantly: rotation about the central single bond gives two planar conformers, **s-*cis** and **s-*trans** (the $s$ specifies the *single* bond). The s-*trans* form is more stable by about $4\ \mathrm{kJ\,mol^{-1}}$ — the chain ends are further apart — but the s-*cis* form is the one that reacts in ring-forming reactions, because only there are the two ends close enough to bond to the same partner. A diene locked s-*trans*, as in most cyclic dienes, is correspondingly sluggish in exactly those reactions.
+One structural consequence deserves a moment's attention because it returns constantly: rotation about the central single bond gives two planar conformers, **s-cis** and **s-trans** (the $s$ specifies the *single* bond). The s-*trans* form is more stable by about $4\ \mathrm{kJ\,mol^{-1}}$ — the chain ends are further apart — but the s-*cis* form is the one that reacts in ring-forming reactions, because only there are the two ends close enough to bond to the same partner. A diene locked s-*trans*, as in most cyclic dienes, is correspondingly sluggish in exactly those reactions.
 
 ::: example How much of the reactive conformer is there? {#ex-scis}
 The s-*cis* conformer of buta-1,3-diene lies about $4\ \mathrm{kJ\,mol^{-1}}$ above the s-*trans* conformer. What fraction of molecules occupies the reactive s-*cis* form in an equilibrium mixture at $25\ \mathrm{^\circ C}$?

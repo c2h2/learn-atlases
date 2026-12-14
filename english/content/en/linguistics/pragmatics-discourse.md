@@ -342,6 +342,6 @@ Translate this Mandarin passage into natural English and explain in 80–120 wor
 ::: solution
 A model translation: *My younger sister graduated from university last year. She now works in a hospital and is very busy every day, but she loves the job.*
 
-Explanation (model): *The Mandarin passage introduces the topic 我妹妹 once and then omits it in three further clauses, a typical topic chain. English needs a subject for every finite clause, so the topic has to be expressed either with a pronoun (*She now works …*) or with coordinated verb phrases that share one subject (*works in a hospital and is very busy*). I started a new sentence at* She now works *because the time shifts from last year to now, and coordinated the next clauses under one* she*. A literal version without subjects (✗* … last year. Now works in a hospital*) would be ungrammatical in written English.*
+Explanation (model): *The Mandarin passage introduces the topic 我妹妹 once and then omits it in three further clauses, a typical topic chain. English needs a subject for every finite clause, so the topic has to be expressed either with a pronoun (*She now works …*) or with coordinated verb phrases that share one subject (*works in a hospital and is very busy*). I started a new sentence at* She now works *because the time shifts from last year to now, and coordinated the next clauses under one* she*. A literal version without subjects (✗ “… last year. Now works in a hospital”) would be ungrammatical in written English.*
 :::
 :::

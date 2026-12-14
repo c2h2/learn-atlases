@@ -106,7 +106,7 @@ $$
 $$
 D = C _ { f } \times { \frac { 1 } { 2 } } \rho U ^ { 2 } A = 4 . 1 7 \times 1 0 ^ { - 3 } \times 0 . 5 \times 1 . 1 8 4 \times 6 4 \times 0 . 0 4 0 0 = \mathbf { 6 . 3 \ m N }
 $$
-**Six millinewtons — the weight of about two thirds of a gram, on a panel $2 0 0 \ \mathrm { m m }$ square, in a $2 9 \ \mathrm { k m / h }$ wind.** **Two things make this worth doing. First, it is the only way to get the drag of a surface whose heat-transfer coefficient you happen to know and whose friction you do not. Second, the number is a useful calibration: $6 \ \mathrm{mN }$ of skin friction against a $2 5 \ \mathrm{ W / m ^ { 2 } K } $ coefficient means that in air at moderate speed, **drag is never the problem and heat always is** — you can cool almost anything by blowing at it, and the force you pay is negligible until the speed goes up as the square.**
+**Six millinewtons — the weight of about two thirds of a gram, on a panel $2 0 0 \ \mathrm { m m }$ square, in a $2 9 \ \mathrm { k m / h }$ wind.** **Two things make this worth doing. First, it is the only way to get the drag of a surface whose heat-transfer coefficient you happen to know and whose friction you do not. Second, the number is a useful calibration: $6 \ \mathrm{mN }$ of skin friction against a $2 5 \ \mathrm{ W / m ^ { 2 } K } $ coefficient means that in air at moderate speed, drag is never the problem and heat always is — you can cool almost anything by blowing at it, and the force you pay is negligible until the speed goes up as the square.**
 :::
 :::
 

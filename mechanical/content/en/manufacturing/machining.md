@@ -293,7 +293,7 @@ $$
 \end{array}
 $$
 
-**Read the two ladders together and one sentence comes out: tolerance and roughness are bought with the same currency, and the exchange rate is brutal below $\pm 0 . 0 1 \ \mathrm { m m }$ and $R _ { a } \ 0 . 4 .$ ** The other thing the ladder says is that **a process is a sequence, not a choice**: a bore is drilled, then bored, then reamed, then honed, and each step exists to correct the previous one's error and to leave a stock the next one can cut. A designer who specifies a $\pm 0 . 0 1 \ \mathrm { m m }$ , $R _ { a } \ 0 . 4$ bore on a $4 0 \ \mathrm { m m }$ thick flange has specified four machines and a fixture that can present the part to all four on the same datum — and the fixture is more expensive than the cutting.
+**Read the two ladders together and one sentence comes out: tolerance and roughness are bought with the same currency, and the exchange rate is brutal below $\pm 0 . 0 1 \ \mathrm { m m }$ and $R _ { a } \ 0 . 4 .$** The other thing the ladder says is that **a process is a sequence, not a choice**: a bore is drilled, then bored, then reamed, then honed, and each step exists to correct the previous one's error and to leave a stock the next one can cut. A designer who specifies a $\pm 0 . 0 1 \ \mathrm { m m }$ , $R _ { a } \ 0 . 4$ bore on a $4 0 \ \mathrm { m m }$ thick flange has specified four machines and a fixture that can present the part to all four on the same datum — and the fixture is more expensive than the cutting.
 :::
 
 ::: example Choosing the feed {#ex-finish level=3 check="0.18"}

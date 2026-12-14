@@ -143,7 +143,7 @@ pH 10.00缓冲下的$50.00\ \mathrm{cm^3}$、$0.0400\ \mathrm{mol\,dm^{-3}}$的$
 $$
 \frac{0.02667 - x}{x^2} = 1.34\times10^{10} \quad\Rightarrow\quad x = \sqrt{\frac{0.02667}{1.34\times10^{10}}} = 1.41\times10^{-6}, \qquad \mathrm{pCa} = 5.85 .
 $$
-*化学计量点之后，$30.00\ \mathrm{cm^3}$。*EDTA过量：$2.400 - 2.000 = 0.400\ \mathrm{mmol}$在$80.00\ \mathrm{cm^3}$中，$[\mathrm{EDTA}] = 5.00\times10^{-3}$，且$[\mathrm{CaY^{2-}}] = 0.02500$。由[[#eq-conditional-kf]]，$[\mathrm{Ca^{2+}}] = 0.02500/(1.34\times10^{10}\times5.00\times10^{-3}) = 3.74\times10^{-10}$，$\mathrm{pCa} = 9.43$。
+*化学计量点之后，$30.00\ \mathrm{cm^3}$*。EDTA过量：$2.400 - 2.000 = 0.400\ \mathrm{mmol}$在$80.00\ \mathrm{cm^3}$中，$[\mathrm{EDTA}] = 5.00\times10^{-3}$，且$[\mathrm{CaY^{2-}}] = 0.02500$。由[[#eq-conditional-kf]]，$[\mathrm{Ca^{2+}}] = 0.02500/(1.34\times10^{10}\times5.00\times10^{-3}) = 3.74\times10^{-10}$，$\mathrm{pCa} = 9.43$。
 
 在$\pm5\ \mathrm{cm^3}$之内从2.24跳到9.43，突跃是大的；若在pH 8，$K_\mathrm{f}'$只有$10^{8.27}$，化学计量点之后的分支会低两个单位，突跃也就远没有那么敏锐了。
 :::
