@@ -255,7 +255,7 @@ print(sum(accumulate(sorted([5, 2, 8, 1, 4]))))
 The adjacent-swap argument works for ordering problems. For *pairing* problems the exchange is between partners.
 
 ::: example Rowing boats {#ex-boats}
-A rowing club takes $n$ people across a lake. Each boat holds at most two people, with a total weight of at most $W$. Find the fewest boats needed for weights $70, 50, 80, 50, 40, 90$ kg with $W = 120$, and prove the method correct.
+A rowing club takes $n$ people across a lake. Each boat holds at most two people, with a total weight of at most $W$. Find the fewest boats needed for weights $70, 50, 80, 50, 40, 90$ kg with $W = 130$, and prove the method correct.
 ::: solution
 **Greedy:** sort the weights. Repeatedly take the heaviest person still on the shore; if the lightest can go with them, send both, otherwise send the heaviest alone.
 
@@ -271,7 +271,7 @@ def boats(weights, limit):
         count += 1
     return count
 
-print(boats([70, 50, 80, 50, 40, 90], 120))
+print(boats([70, 50, 80, 50, 40, 90], 130))
 print(boats([70, 50, 80, 50, 40, 90], 100))
 ```
 
@@ -282,7 +282,7 @@ Output:
 5
 ```
 
-With $W = 120$ the boats are $90 + 40$, $80 + 50$, $70 + 50$. With $W = 100$, only $50 + 40$ can share, so five boats are needed.
+With $W = 130$ the boats are $90 + 40$, $80 + 50$, $70 + 50$. With $W = 100$, the people of $90$, $80$ and $70$ kg must each go alone, and the other three need two more boats ($50 + 40$ and $50$): five in all.
 
 **Proof (exchange argument).** Let $h$ be the heaviest and $l$ the lightest person. If $l + h > W$, nobody can share with $h$, so $h$ is alone in *every* solution, and the greedy step agrees. Otherwise, take any optimal solution in which $h$ and $l$ are not together.
 

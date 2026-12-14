@@ -257,7 +257,7 @@ The gcd turns up in surprising places. The jug puzzle of [[olympiad-problem-solv
 Three buses leave the station together at 8:00. They return every $12$, $18$ and $30$ minutes. When do all three next leave together?
 - [ ] 8:60, that is 9:00, since $12 + 18 + 30 = 60$
 - [x] 11:00, since $\operatorname{lcm}(12, 18, 30) = 180$ minutes
-- [ ] 2:28 the next day, since $12 \cdot 18 \cdot 30 = 6480$ minutes
+- [ ] 20:00 four days later, since $12 \cdot 18 \cdot 30 = 6480$ minutes
 ::: solution
 They are together at every common multiple of the three periods, and the first is $\operatorname{lcm}(12, 18, 30)$. With $12 = 2^2 \cdot 3$, $18 = 2 \cdot 3^2$, $30 = 2 \cdot 3 \cdot 5$, the lcm takes each prime to its highest power: $2^2 \cdot 3^2 \cdot 5 = 180$ minutes, three hours. The product $6480$ is a common multiple, but not the least.
 :::

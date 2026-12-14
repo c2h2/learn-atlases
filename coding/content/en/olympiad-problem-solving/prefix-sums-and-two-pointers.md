@@ -2,7 +2,7 @@ A school weather station has recorded the rainfall, in millimetres, on each of $
 
 The cure is to do a little work *once*, before any question arrives, so that every question takes a single subtraction. The trick is the **prefix sum**, and it is one of the most useful ideas in contest programming — simple enough to learn in ten minutes, and general enough to appear, in disguise, in a large share of problems about arrays.
 
-This chapter develops prefix sums and their mirror image, **difference arrays**, in one and two dimensions, and then a second linear-time idea for arrays: the **two-pointer** technique, in which two positions move through the array in the same direction, never moving backwards, so that the whole scan takes $O(n)$ steps. Its most common form, the **sliding window**, answers questions about the best stretch of consecutive items.
+This chapter develops prefix sums and their mirror image, **difference arrays**, in one and two dimensions, and then a second linear-time idea for arrays: the **two-pointer** technique, in which two positions move through the array, each in one direction only and never turning back, so that the whole scan takes $O(n)$ steps. Its most common form, the **sliding window**, answers questions about the best stretch of consecutive items.
 
 ## Prefix sums {#sec-prefix}
 

@@ -262,7 +262,7 @@ Output:
 
 There are $92$ solutions for the ordinary chessboard. For $n = 8$, `place` was called only $2057$ times. Compare the alternatives: placing $8$ queens anywhere on $64$ squares gives $\binom{64}{8} \approx 4.4 \times 10^9$ candidates; one queen per row gives $8^8 \approx 1.7 \times 10^7$; one per row and column gives $8! = 40\,320$. Pruning at every row does far better than all of them. We confirmed the counts for $n \le 8$ with a plain search over all permutations.
 
-Notice the three lines after the recursive call: they **undo** the choice, so that the sets describe the current partial board again when the loop tries the next column. Forgetting the undo is the most common backtracking bug ([[#ex-undo]]).
+Notice the three statements after the recursive call: they **undo** the choice, so that the sets describe the current partial board again when the loop tries the next column. Forgetting the undo is the most common backtracking bug ([[#ex-undo]]).
 :::
 :::
 
