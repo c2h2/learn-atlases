@@ -8,7 +8,7 @@
   "tagline": "Snow and firn, mass and energy balance, ice flow and basal sliding, ice sheets and ice shelves, sea ice, permafrost and observing the cryosphere",
   "summary": "Ice covers about a tenth of the land and much of the polar oceans, and the ice sheets hold enough water to raise sea level by tens of metres. This course covers how snow becomes glacier ice, the mass and energy balance of glaciers, the physics of ice flow and basal sliding, the Greenland and Antarctic ice sheets and their ice shelves, sea ice, permafrost, and how the cryosphere is observed and how it is changing.",
   "overview": [
-    "At the last glacial maximum, ice more than three kilometres thick lay over London and sea level stood 120 m lower. Today the Greenland and Antarctic ice sheets hold 65 % of the world's fresh water and, if both melted, about 65 m of sea level; the glaciers of mountains and subpolar regions hold less than half a millimetre of sea-equivalent but supply water to a sixth of humanity, and Arctic sea-ice extent in September has shrunk by roughly a quarter since 1979. Glaciology is the study of ice as a geological and climatic agent: how snow becomes ice, how ice deforms and slides, how it gains and loses mass, how it responds to climate on timescales from a season to a millennium, and how it records and drives climate.",
+    "At the last glacial maximum, ice some three kilometres thick lay over Hudson Bay and sea level stood 120 m lower. Today the Greenland and Antarctic ice sheets hold 65 % of the world's fresh water and, if both melted, about 65 m of sea level; the glaciers of mountains and subpolar regions hold only about 0.3 m of sea-level equivalent but supply water to a sixth of humanity, and Arctic sea-ice extent in September has shrunk by roughly 40 per cent since 1979. Glaciology is the study of ice as a geological and climatic agent: how snow becomes ice, how ice deforms and slides, how it gains and loses mass, how it responds to climate on timescales from a season to a millennium, and how it records and drives climate.",
     "The course follows the physical chain. Snow accumulates, buries itself, and turns to firn and then to ice by the closure of air pores — a process that also traps the atmosphere above the ice sheet and makes the ice core an archive. The surface **mass and energy balance** determines whether ice grows or wastes, and it is a radiation and turbulence problem with a strong elevation feedback: melt rises with altitude lapse rate and with cloud, and the albedo of snow is the highest and most variable in the system. Ice is a soft solid whose **flow** obeys Glen's empirical power law, so an ice sheet is a gravity current whose thickness and slope set its velocity; where the bed is at pressure-melting point, water lubricates it and **basal sliding** can dominate, producing the ice streams of West Antarctica and the seasonal speed-ups of alpine and Greenlandic glaciers. **Ice sheets** are then treated as systems: their dynamics, the marine ice-sheet instability, the sediment and topographic controls, the isostatic response of the crust beneath them, and the reconstructions and the modelling of their collapse. **Ice shelves** float, and their buttressing is what keeps the interior of West Antarctica where it is; their melt and calving are ocean-driven, which puts the ocean at the centre of the ice problem. **Sea ice** is a different material and a different problem — thermodynamic growth, ridging, deformation, leads, and the albedo and insulation it provides. **Permafrost** is the frozen ground, and its thaw is a heat-conduction problem with a latent-heat and a carbon consequence. The last chapter is **observation**: mass balance from the field, from repeat altimetry and gravimetry, from input–output; velocity from feature tracking and InSAR; thickness from radar; and the record of the cryosphere in the observing systems that now monitor it.",
     "The physics is elementary — viscosity, creep, heat conduction, hydrostatics — but applied with care to systems whose properties are poorly known and whose boundaries are the ocean floor and the bed. The exercises ask for real numbers: a velocity from Glen's law, a flux through a gate, a mass balance from altimetry, a retreat rate from a climate sensitivity.",
     "Two things make this course timely. The cryosphere is the part of the climate system whose observed change is most directly connected to a global, measurable consequence — sea level — and it is also the part whose future is least constrained, because the instabilities that matter operate on scales that models still resolve poorly. The course says which numbers are solid, which are debated, and why."
@@ -130,7 +130,7 @@
     {
       "year": 1952,
       "title": "A flow law for ice",
-      "detail": "John Nye, working on the deformation of Alpine glaciers, proposes the power-law relation between strain rate and stress that bears his name and derives the velocity profile of a glacier over a rigid bed; the exponent of about three has been measured ever since.",
+      "detail": "John Nye, working on the deformation of Alpine glaciers, applies the power-law relation between strain rate and stress measured by John Glen and derives the velocity profile of a glacier over a rigid bed; the exponent of about three has been measured ever since.",
       "people": [
         "John Nye"
       ]
@@ -138,7 +138,7 @@
     {
       "year": 1957,
       "title": "Sliding and the effective pressure",
-      "detail": "Johannes Weertman derives a sliding law in which regelation at the upstream side of a bedrock bump and melting downstream set the slip rate, and shows that basal sliding can exceed internal deformation — the beginning of the modern understanding of fast-flowing ice.",
+      "detail": "Johannes Weertman derives a sliding law in which melting at the upstream side of a bedrock bump and regelation downstream set the slip rate, and shows that basal sliding can exceed internal deformation — the beginning of the modern understanding of fast-flowing ice.",
       "people": [
         "Johannes Weertman"
       ]
@@ -146,7 +146,7 @@
     {
       "year": 1969,
       "title": "The ice core becomes a climate record",
-      "detail": "Dansgaard and colleagues report the isotope and dust stratigraphy of the 2164 m Camp Century core, including the abrupt terminal change of the Younger Dryas, and demonstrate that an ice sheet preserves a long, dated record of temperature and circulation.",
+      "detail": "Dansgaard and colleagues report the isotope and dust stratigraphy of the 1387 m Camp Century core, including the abrupt terminal change of the Younger Dryas, and demonstrate that an ice sheet preserves a long, dated record of temperature and circulation.",
       "people": [
         "Willie Dansgaard",
         "Chester Langway"
@@ -163,7 +163,7 @@
     {
       "year": 1993,
       "title": "GISP2 reaches bedrock",
-      "detail": "The Greenland Ice Sheet Project 2 borehole reaches 3028.5 m at Summit, recovering more than 100 000 years of layered ice with annual resolution through the last glacial, and with it the record of abrupt climate change that anchors the palaeoclimate literature.",
+      "detail": "The Greenland Ice Sheet Project 2 borehole reaches bedrock at 3053 m at Summit, recovering more than 100 000 years of layered ice with annual resolution through the last glacial, and with it the record of abrupt climate change that anchors the palaeoclimate literature.",
       "people": [
         "Chester Langway",
         "Paul Mayewski",
@@ -192,13 +192,13 @@
   "references": [
     {
       "title": "The Physics of Glaciers",
-      "authors": "Richard Cuffey and W. Stanley Paterson",
+      "authors": "Kurt M. Cuffey and W. Stanley Paterson",
       "year": 2010,
       "note": "The reference text for the physics of this course: flow, deformation, sliding, thermodynamics, mass balance and dynamics, with the derivations."
     },
     {
       "title": "Glaciers and Glaciation",
-      "authors": "Andrew M. Benn and David I. Glasser",
+      "authors": "Douglas I. Benn and David J. A. Evans",
       "year": 2010,
       "note": "The other half — the processes seen in the field, the landforms, the landsystems and the Quaternary record."
     },
@@ -216,7 +216,7 @@
     },
     {
       "title": "Sea Ice",
-      "authors": "Horner, Ackley, Dieckmann, Gerbi and Tison (eds.)",
+      "authors": "David N. Thomas (ed.)",
       "year": 2017,
       "note": "The standard advanced text on sea ice: growth, deformation, biogeochemistry, remote sensing and the observed decline."
     },

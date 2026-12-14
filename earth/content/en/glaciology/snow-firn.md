@@ -9,7 +9,7 @@ Fresh snow falls at $50$–$100\ \mathrm{kg\,m^{-3}}$ — nine-tenths air — as
 ::: example Porosity and the close-off {#ex-porosity}
 Find the porosity (air volume fraction) of fresh snow at $100\ \mathrm{kg\,m^{-3}}$, of firn at close-off ($830\ \mathrm{kg\,m^{-3}}$), and the volume of air (at surface pressure) trapped in one cubic metre of ice at close-off.
 ::: solution
-Porosity is $\phi = 1 - \rho/917$: fresh snow $\phi = 1 - 100/917 = 0.89$; close-off $\phi = 1 - 830/917 = 0.095$. One cubic metre of close-off firn therefore holds $0.095\ \mathrm{m^{3}}$ of air, and since the pores are still at atmospheric pressure at the moment of sealing, that is $95$ litres of **past atmosphere per cubic metre** — which, spread over the $3\ \mathrm{km}$ of the East Antarctic ice sheet, is why Antarctica alone stores an air inventory comparable to a tenth of the modern atmosphere's, one sampleable with a drill and a clean trench.
+Porosity is $\phi = 1 - \rho/917$: fresh snow $\phi = 1 - 100/917 = 0.89$; close-off $\phi = 1 - 830/917 = 0.095$. One cubic metre of close-off firn therefore holds $0.095\ \mathrm{m^{3}}$ of air, and since the pores are still at atmospheric pressure at the moment of sealing, that is $95$ litres of **past atmosphere per cubic metre** — which, spread over the $3\ \mathrm{km}$ of the East Antarctic ice sheet, is why Antarctica alone stores an air inventory of some $3\times10^{15}\ \mathrm{kg}$, about 0.06 per cent of the modern atmosphere's, all of it sampleable with a drill and a clean trench.
 :::
 :::
 
@@ -44,30 +44,29 @@ A glacier is distinguished from a snowpatch by **flow**: once the ice exceeds $\
 :::
 
 ::: example The energy cost of melting {#ex-melt-energy}
-A clean-glacier surface absorbs a net radiant energy of $100\ \mathrm{W\,m^{-2}}$ through the summer. Find the melt rate in mm of water equivalent per day, and explain why dirty ice melts faster than clean ice at the same latitude.
+A clean-glacier surface absorbs a net radiant energy of $100\ \mathrm{W\,m^{-2}}$ through the summer. Find the melt rate in mm of ice per day, and explain why dirty ice melts faster than clean ice at the same latitude.
 ::: solution
 Melting $1\ \mathrm{m^{3}}$ of ice requires $\rho L = 917\times334{,}000 = 3.06\times10^{8}\ \mathrm{J}$, so
 $$
-\dot m = \frac{100}{3.06\times10^{8}} = 3.3\times10^{-7}\ \mathrm{m\,s^{-1}} = 28\ \mathrm{mm\,water\,equivalent\ per\ day}.
+\dot m = \frac{100}{3.06\times10^{8}} = 3.3\times10^{-7}\ \mathrm{m\,s^{-1}} = 28\ \mathrm{mm\,of\,ice\ per\ day}\ (26\ \mathrm{mm\,w.e.}).
 $$
-Fresh snow reflects 85–90 per cent of sunlight, bare ice 40–60, dirty ice 20–30: the same $100\ \mathrm{W\,m^{-2}}$ absorbed figure would be three times larger on dirty ice at the same insolation, because absorption is $(1-\alpha)I$. This is the **ice–albedo feedback** in miniature and it is why dust, black carbon and the dark "glacier moss" communities accelerate melt — and why the Greenland melt season now begins weeks earlier than in the 1980s record: the surface darkens, absorbs, melts, exposes more ice, and darkens further.
+Fresh snow reflects 85–90 per cent of sunlight, bare ice 40–60, dirty ice 20–30: the same $100\ \mathrm{W\,m^{-2}}$ absorbed figure, if it describes bare ice, would be about one and a half times larger on dirty ice at the same insolation, and about a quarter as large on fresh snow, because absorption is $(1-\alpha)I$. This is the **ice–albedo feedback** in miniature and it is why dust, black carbon and the dark "glacier moss" communities accelerate melt — and why the Greenland melt season now begins weeks earlier than in the 1980s record: the surface darkens, absorbs, melts, exposes more ice, and darkens further.
 :::
 :::
 
 ::: example How much ice the poles hold {#ex-sealevel}
 The Antarctic ice sheet contains $26.5\times10^{6}\ \mathrm{km^{3}}$ of ice, Greenland $2.7\times10^{6}\ \mathrm{km^{3}}$. Convert these to sea-level equivalent using the ocean's area $3.61\times10^{8}\ \mathrm{km^{2}}$, and explain why the two numbers carry such different risk.
 ::: solution
-Meltwater volume is $V\times917/1000$: Antarctica $24.3\times10^{6}\ \mathrm{km^{3}}$, Greenland $2.5\times10^{6}\ \mathrm{km^{3}}$. Dividing by the ocean area,
+Meltwater volume is $V\times917/1000$: Antarctica $24.3\times10^{6}\ \mathrm{km^{3}}$, Greenland $2.48\times10^{6}\ \mathrm{km^{3}}$. Dividing by the ocean area,
 $$
-\Delta h = \frac{24.3\times10^{6}}{3.61\times10^{8}} = 67\ \mathrm{m}, \qquad \frac{2.5\times10^{6}}{3.61\times10^{8}} = 6.8\ \mathrm{m},
+\Delta h = \frac{24.3\times10^{6}}{3.61\times10^{8}} = 67\ \mathrm{m}, \qquad \frac{2.48\times10^{6}}{3.61\times10^{8}} = 6.9\ \mathrm{m},
 $$
-(the accepted figures, after isostasy and thermal expansion corrections, are about 58 m and 7.4 m). The risk asymmetry is geological: Greenland's ice sits on bedrock mostly **above** sea level and is melting at the surface, while much of West Antarctica's ice — a third of the total, some 3–4 m of sea level — rests hundreds of metres **below** sea level on beds that slope downward inland, so its retreat is self-deepening and ocean-attack-driven rather than sun-driven. When the media say "the West Antarctic ice sheet is the climate problem's sleeper," this geometry, not the volume, is what they mean.
+(the accepted figures, after subtracting the Antarctic ice that only displaces seawater and with an updated Greenland volume, are about 58 m and 7.4 m). The risk asymmetry is geological: Greenland's ice sits on bedrock mostly **above** sea level and is melting at the surface, while much of West Antarctica's ice — some 3–4 m of sea level — rests hundreds of metres **below** sea level on beds that slope downward inland, so its retreat is self-deepening and ocean-attack-driven rather than sun-driven. When the media say "the West Antarctic ice sheet is the climate problem's sleeper," this geometry, not the volume, is what they mean.
 :::
 :::
 
-::: warning Firn is not "old snow"
-, the ELA is not the snowline, and cold does not mean frozen
-Five errors. **Firn is a distinct material** with its own mechanics and hydrology — and its own economics: firn aquifers of liquid water, first mapped in Greenland in 2013, store tens of cubic kilometres of melt that will reach the ocean over decades. **The equilibrium line is not the seasonal snowline**: the ELA is a balance concept that survives the year; the August snowline on a glacier with a massive winter snowfall can sit far below the ELA, and confusing the two misreads every historical glacier photograph. **"Glacier ice is frozen water" inverts the material**: ice is a **rock** that happens to melt — polycrystalline, foliated, deforming by crystal creep like hot metals — and the metaphor of "flowing like water" is quantitatively wrong by ten orders of magnitude in viscosity. **Cold does not mean frozen**: temperate glaciers at the pressure-melting point exist at $0\ ^\circ\mathrm{C}$ with liquid water at every grain boundary, and cold-based ice at $-30\ ^\circ\mathrm{C}$ can still slide on a film of pressure-melted water; the hot/cold classification of glaciers is about **water at the bed**, not about air temperature. **And a glacier's mass is not its volume**: mass balance is measured in water equivalent per square metre per year, and a glacier can lose half its thickness while its area barely changes — the retreat of the world's glaciers this century is mostly **thinning**, invisible to maps that only track snout positions.
+::: warning Firn is not "old snow", the ELA is not the snowline, and cold does not mean frozen
+Five errors. **Firn is a distinct material** with its own mechanics and hydrology — and its own economics: firn aquifers of liquid water, first mapped in Greenland in 2013, store tens of cubic kilometres of melt that will reach the ocean over decades. **The equilibrium line is not the seasonal snowline**: the ELA is a balance concept that survives the year; the August snowline on a glacier with a massive winter snowfall can sit far below the ELA, and confusing the two misreads every historical glacier photograph. **"Glacier ice is frozen water" inverts the material**: ice is a **rock** that happens to melt — polycrystalline, foliated, deforming by crystal creep like hot metals — and the metaphor of "flowing like water" is quantitatively wrong by some sixteen orders of magnitude in viscosity. **Cold does not mean frozen**: temperate glaciers at the pressure-melting point exist at $0\ ^\circ\mathrm{C}$ with liquid water at every grain boundary, and cold-based ice at $-30\ ^\circ\mathrm{C}$ can still slide on a film of pressure-melted water; the hot/cold classification of glaciers is about **water at the bed**, not about air temperature. **And a glacier's mass is not its volume**: mass balance is measured in water equivalent per square metre per year, and a glacier can lose half its thickness while its area barely changes — the retreat of the world's glaciers this century is mostly **thinning**, invisible to maps that only track snout positions.
 :::
 
 ::: history
@@ -92,16 +91,16 @@ The transition is defined by **pore close-off**: below 830 kg m⁻³ the air pas
 - One cubic metre of close-off firn seals ~95 litres of past atmosphere; below ~650 m the bubbles convert to clathrate hydrates.
 - Firn filters the record: diffusion damps the isotope signal, gases disperse, and the gas age lags the ice age by decades to ~2000 years (Δage).
 - A glacier's anatomy — accumulation zone, ELA, ablation zone, crevasses, ogives, meltwater drainage — is flow made visible; the ELA is the climate's most sensitive glacier indicator.
-- Melt is energy-limited: 100 W m⁻² melts 28 mm w.e. day⁻¹, and the albedo difference between snow, ice and dirty ice triples that at the same sun — the ice–albedo feedback.
+- Melt is energy-limited: 100 W m⁻² melts 28 mm of ice (26 mm w.e.) per day, and the albedo differences between snow, ice and dirty ice change the absorbed energy several-fold at the same sun — the ice–albedo feedback.
 - Ice is a rock that melts: a polycrystalline, creeping solid, and its mass balance is a water-equivalent budget, not a map outline.
 :::
 
 ## Exercises
 
 ::: exercise Snow water equivalent {level=1 check="120"}
-A snowpitt reveals $1.5\ \mathrm{m}$ of snow of mean density $80\ \mathrm{kg\,m^{-3}}$. Find its water equivalent in mm. (Enter the number.)
+A snowpit reveals $1.5\ \mathrm{m}$ of snow of mean density $80\ \mathrm{kg\,m^{-3}}$. Find its water equivalent in mm. (Enter the number.)
 ::: solution
-$1.5\times80 = 120\ \mathrm{kg\,m^{-2}} = 120\ \mathrm{mm}$ water equivalent. The snowpitt — a marked tube, a scale and a balance — remains the global standard for accumulation measurement, and its units (water equivalent) are the currency in which all accumulation, melt and mass balance are quoted.
+$1.5\times80 = 120\ \mathrm{kg\,m^{-2}} = 120\ \mathrm{mm}$ water equivalent. The snowpit — a marked tube, a scale and a balance — remains the global standard for accumulation measurement, and its units (water equivalent) are the currency in which all accumulation, melt and mass balance are quoted.
 :::
 :::
 
@@ -134,7 +133,7 @@ $A/A_0 = e^{-1} = 0.37$. One damping length leaves a third of the signal — whi
 :::
 
 ::: exercise Melt from a warm air mass {level=2 check="14"}
-Warm rain at $2\ ^\circ\mathrm{C}$ falls on a glacier at $50\ \mathrm{mm\,day^{-1}}$. Find the additional melt it causes in mm w.e. day⁻¹ beyond its own (zero) heat content, given sensible+latent turbulent fluxes equivalent to $50\ \mathrm{W\,m^{-2}}$ (use $\rho L = 3.06\times10^{8}\ \mathrm{J\,m^{-3}}$). (Enter to the nearest integer.)
+Warm rain at $2\ ^\circ\mathrm{C}$ falls on a glacier at $50\ \mathrm{mm\,day^{-1}}$. Find the additional melt it causes in mm of ice per day beyond its own (zero) heat content, given sensible+latent turbulent fluxes equivalent to $50\ \mathrm{W\,m^{-2}}$ (use $\rho L = 3.06\times10^{8}\ \mathrm{J\,m^{-3}}$). (Enter to the nearest integer.)
 ::: solution
 $50\ \mathrm{W\,m^{-2}} = 4.32\times10^{6}\ \mathrm{J\,m^{-2}\,day^{-1}}$, melting $4.32\times10^{6}/3.06\times10^{8} = 14\ \mathrm{mm}$ of ice per day. Turbulent heat from warm, cloudy, rainy weather — not sunlight — dominates melt on maritime glaciers, which is why the great melt events of Greenland and the European Alps occur under **cloudy** conditions, and why melt forecasts are humidity forecasts as much as temperature forecasts.
 :::
@@ -150,6 +149,6 @@ $95\ \mathrm{L}$ per cubic metre; the core volume is $\pi\times0.05^{2}\times200
 ::: exercise The Δage correction {level=3 check="1000"}
 On a cold Antarctic plateau site, accumulation is $60\ \mathrm{mm\,w.e.\,yr^{-1}}$ and close-off occurs at $120\ \mathrm{m}$. Estimate the mean age of the ice at close-off, taking a mean firn density of $500\ \mathrm{kg\,m^{-3}}$ and ignoring thinning, in years. (Enter the number.)
 ::: solution
-$60\ \mathrm{mm\,w.e.\,yr^{-1}} = 60\ \mathrm{kg\,m^{-2}\,yr^{-1}}$, which at $500\ \mathrm{kg\,m^{-3}}$ gives an annual layer thickness of $0.12\ \mathrm{m\,yr^{-1}}$, so the ice at $120\ \mathrm{m}$ fell $120/0.12 = 1000$ years ago. The gas sealed with it is younger still — by roughly **half** the burial time, about 500 years, because the air that seals at depth entered the pores over the whole interval since the snow fell — giving a gas age near 1500 years where the ice records the year 1000 before present. Every ice-core statement "CO₂ was $X$ when temperature was $Y$" is made after subtracting this offset, and the 800-year phase-lag question of the last glacial cycle — does CO₂ lead or lag temperature? — was only answerable once Δage was modelled to within a century.
+$60\ \mathrm{mm\,w.e.\,yr^{-1}} = 60\ \mathrm{kg\,m^{-2}\,yr^{-1}}$, which at $500\ \mathrm{kg\,m^{-3}}$ gives an annual layer thickness of $0.12\ \mathrm{m\,yr^{-1}}$, so the ice at $120\ \mathrm{m}$ fell $120/0.12 = 1000$ years ago. The gas sealed with it is far younger — only **decades** old, because air in the open pores keeps exchanging with the atmosphere until close-off — so Δage is close to the full 1000 years: the bubbles sealed today hold nearly today's air in ice that fell a millennium ago. Every ice-core statement "CO₂ was $X$ when temperature was $Y$" is made after subtracting this offset, and the 800-year phase-lag question of the last glacial cycle — does CO₂ lead or lag temperature? — was only answerable once Δage was modelled to within a century.
 :::
 :::

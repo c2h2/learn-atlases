@@ -17,7 +17,7 @@ The feedback that restores balance after a perturbation is purely geometric: war
 ::: example Reading a balance profile {#ex-profile}
 A glacier's measured balance profile is $B(z) = 0.007\,(z - z_{\mathrm{ELA}})$ in m w.e. yr⁻¹ with $z$ in metres. If warming raises the ELA by $200\ \mathrm{m}$ while the glacier still occupies $1800$–$2600\ \mathrm{m}$ uniformly in area, find the mean balance and the implied thinning rate.
 ::: solution
-The mean balance over the fixed geometry becomes $\bar B = 0.007\times(-200) = -1.4\ \mathrm{m\,w.e.\,yr^{-1}}$, so the glacier loses $1.4\ \mathrm{m}$ of ice thickness per year (about $1.5\ \mathrm{m}$ of ice) averaged over its area. Real glaciers respond: the snout retreats, the area distribution shifts upslope, and the mean deficit relaxes over the response time — but the exercise captures why a $+1\ ^\circ\mathrm{C}$ decade produces metre-per-year losses at the global mean, and why the observed thinning rates of Alpine, Norwegian and Caucasus glaciers this century (0.5–1.5 m/yr) are exactly this arithmetic.
+The mean balance over the fixed geometry becomes $\bar B = 0.007\times(-200) = -1.4\ \mathrm{m\,w.e.\,yr^{-1}}$, so the glacier loses $1.4\ \mathrm{m}$ w.e. of thickness per year (about $1.5\ \mathrm{m}$ of ice) averaged over its area. Real glaciers respond: the snout retreats, the area distribution shifts upslope, and the mean deficit relaxes over the response time — but the exercise captures why a $+1\ ^\circ\mathrm{C}$ decade produces metre-per-year losses at the global mean, and why the observed thinning rates of Alpine, Norwegian and Caucasus glaciers this century (0.5–1.5 m/yr) are exactly this arithmetic.
 :::
 :::
 
@@ -36,7 +36,7 @@ Melting is an accounting problem in energy, not temperature: the heat available 
 $$
 Q^{*} = (1-\alpha)K^{\downarrow} + L^{\downarrow} - L^{\uparrow} + H + LE + G ,
 $$
-shortwave absorbed (albedo $\alpha$: 0.85 fresh snow, 0.4 bare ice, 0.1 dirty ice), net longwave (usually $-30$ to $-70\ \mathrm{W\,m^{-2}}$, the ice radiating away heat under cold, dry air), turbulent sensible and latent heat, and a small conductive flux $G$. The snowpack's insulation holds the ice below at near-zero annual mean, so $Q^{*}$ integrates directly to melt at $334\ \mathrm{kJ}$ per kilogram. The practical workhorse is the **degree-day model**: melt is proportional to the cumulative days above freezing, $M = \mathrm{DDF}\times\mathrm{PDD}$, with degree-day factors of $5$–$20\ \mathrm{mm\,^\circ C^{-1}\,d^{-1}}$ for snow and $25$–$45$ for ice — the factor's spread encoding everything the radiation terms do that air temperature merely witnesses. Three regimes complicate the textbook. **Maritime glaciers** melt mostly under clouds and rain, from turbulent heat, and can melt at air temperatures below zero. **Continental and high-mountain glaciers** are radiation- and humidity-driven, and there **sublimation** — the same latent term that delivers melt in humid air — can remove metres of ice-equivalent directly to dry air, so that in the Andes and Tibet the largest glaciers are born on debris and dust, not snow, and ablation by dust and sublimation exceeds melt. **Debris-covered glaciers** (a quarter of the Himalaya's ablation area) are insulated where the debris exceeds a few centimetres and accelerated where it is thinner — the "sterile cover" effect that makes the highest debris-covered ice nearly immune to summer sun, and the thin-dust patches on Alpine glaciers worth tens of per cent more melt.
+shortwave absorbed (albedo $\alpha$: 0.85 fresh snow, 0.4 bare ice, 0.1 dirty ice), net longwave (usually $-30$ to $-70\ \mathrm{W\,m^{-2}}$, the ice radiating away heat under cold, dry air), turbulent sensible and latent heat, and a small conductive flux $G$. The snowpack's insulation holds the ice below at near-zero annual mean, so $Q^{*}$ integrates directly to melt at $334\ \mathrm{kJ}$ per kilogram. The practical workhorse is the **degree-day model**: melt is proportional to the cumulative days above freezing, $M = \mathrm{DDF}\times\mathrm{PDD}$, with degree-day factors of typically $3$–$6\ \mathrm{mm\,^\circ C^{-1}\,d^{-1}}$ for snow and $6$–$10$ for ice — the factor's spread encoding everything the radiation terms do that air temperature merely witnesses. Three regimes complicate the textbook. **Maritime glaciers** melt mostly under clouds and rain, from turbulent heat, and can melt at air temperatures below zero. **Continental and high-mountain glaciers** are radiation- and humidity-driven, and there **sublimation** — the same latent term that delivers melt in humid air — can remove metres of ice-equivalent directly to dry air, so that in the Andes and Tibet the largest glaciers are born on debris and dust, not snow, and ablation by dust and sublimation exceeds melt. **Debris-covered glaciers** (a quarter of the Himalaya's ablation area) are insulated where the debris exceeds a few centimetres and accelerated where it is thinner — the "sterile cover" effect that makes the highest debris-covered ice nearly immune to summer sun, and the thin-dust patches on Alpine glaciers worth tens of per cent more melt.
 :::
 
 ::: example Sublimation, the invisible ablation {#ex-sublimation}
@@ -53,14 +53,14 @@ running year-round into dry, windy air — larger than most temperate glaciers' 
 ## Measuring the ledger
 
 ::: definition Three ways to weigh a glacier {#def-measuring}
-The **glaciological method** — stakes for flow, snow pits for accumulation, ablation stakes and melt pipes for loss, read annually and interpolated over the glacier by elevation — is the direct measurement and the calibration standard, kept at about 120 reference glaciers since Ahlmann's era; its errors are local (avalanche zones, dust, crevasses) but its fatal weakness is that it measures the glaciers we can reach. The **geodetic method** differences digital elevation models from aerial photogrammetry (decades-deep), SPOT-5 (2000s), TanDEM-X and ICESat/ICESat-2 altimetry, measuring volume change over entire glacierised regions without visiting them; converting to mass requires the density assumption ($\sim 850\ \mathrm{kg\,m^{-3}}$ for thinning snow and ice, not $917$), and the two methods now agree within their error bars on every region surveyed by both — the cross-validation that makes the global numbers trustworthy. **GRACE and GRACE-FO** gravimetry weighs whole regions (ice sheets, Alaska, High Asia) monthly at $300\ \mathrm{km}$ resolution, and its descendant products, combined with flow velocities from satellite interferometry, give the **flux-discharge method**: mass change = inflow − outflow across a grounding line, the only method that works for calving glaciers that never see a stake. The synthesis — regionally scaled, inter-method-calibrated — is the number quoted in sea-level budgets: mountain glaciers and ice caps lost $267\ \mathrm{Gt\,yr^{-1}}$ on average in 2000–2019, contributing $0.74\ \mathrm{mm\,yr^{-1}}$ to sea level, more than a quarter of the total rise.
+The **glaciological method** — stakes for flow, snow pits for accumulation, ablation stakes and melt pipes for loss, read annually and interpolated over the glacier by elevation — is the direct measurement and the calibration standard, kept at about 120 reference glaciers since Ahlmann's era; its errors are local (avalanche zones, dust, crevasses) but its fatal weakness is that it measures the glaciers we can reach. The **geodetic method** differences digital elevation models from aerial photogrammetry (decades-deep), SPOT-5 (2000s), TanDEM-X and ICESat/ICESat-2 altimetry, measuring volume change over entire glacierised regions without visiting them; converting to mass requires the density assumption ($\sim 850\ \mathrm{kg\,m^{-3}}$ for thinning snow and ice, not $917$), and the two methods now agree within their error bars on every region surveyed by both — the cross-validation that makes the global numbers trustworthy. **GRACE and GRACE-FO** gravimetry weighs whole regions (ice sheets, Alaska, High Asia) monthly at $300\ \mathrm{km}$ resolution, and its descendant products, combined with flow velocities from satellite interferometry, give the **flux-discharge method**: mass change = inflow − outflow across a grounding line, the only method that works for calving glaciers that never see a stake. The synthesis — regionally scaled, inter-method-calibrated — is the number quoted in sea-level budgets: mountain glaciers and ice caps lost $267\ \mathrm{Gt\,yr^{-1}}$ on average in 2000–2019, contributing $0.74\ \mathrm{mm\,yr^{-1}}$ to sea level, about a fifth of the total rise.
 :::
 
 ::: example From gravimetry to sea level {#ex-grace}
 GRACE measures a mass loss of $150\ \mathrm{Gt\,yr^{-1}}$ for Greenland's surface balance. Convert to sea-level rise in mm per year (ocean area $3.61\times10^{8}\ \mathrm{km^{2}}$), and explain why the observed total Greenland contribution is larger than this surface figure alone.
 ::: solution
 $$
-\Delta h = \frac{150\times10^{12}\ \mathrm{kg}}{3.61\times10^{14}\ \mathrm{m^{2}}\times1025\ \mathrm{kg\,m^{-3}}} = 4.1\times10^{-4}\ \mathrm{m} = 0.41\ \mathrm{mm\,yr^{-1}} .
+\Delta h = \frac{150\times10^{12}\ \mathrm{kg}}{3.61\times10^{14}\ \mathrm{m^{2}}\times1000\ \mathrm{kg\,m^{-3}}} = 4.2\times10^{-4}\ \mathrm{m} = 0.42\ \mathrm{mm\,yr^{-1}} .
 $$
 The total Greenland contribution runs higher because the surface balance is only half the ledger: the other half is **dynamical discharge** — ice lost as icebergs at the marine margins, which doubled in the 1990s–2000s as the warming ocean thinned the buttressing floating tongues. A glacier system whose outflow is set by ocean temperature at a calving front 100 km from anywhere is not a surface-melt system, and no amount of firn data will tell you its budget: this is the mass-balance lesson scaled to ice sheets, and the reason both Greenland and Antarctica are monitored by radar altimetry, interferometry and gravimetry at once.
 :::
@@ -75,7 +75,7 @@ A glacier is a thick, slow system: its **response time** — the interval over w
 ::: example Paterson's rule at work {#ex-response}
 Find the response time of (a) a $100\ \mathrm{m}$-thick Alpine glacier with $1500\ \mathrm{mm\,w.e.\,yr^{-1}}$ accumulation at its ELA, and (b) a $2000\ \mathrm{m}$-thick Antarctic ice-stream catchment with $300\ \mathrm{mm}$ accumulation. What does the ratio imply for attribution of their losses?
 ::: solution
-With $f = 0.6$: (a) $\tau = 100\times1.6/1.5 = 107$ years; (b) $\tau = 2000\times1.6/0.3 = 10{,}700$ years. Three orders of magnitude separate the two: the Alpine glacier is within a decade or two of its post-1980 equilibrium, so its recent losses are **attributable to recent warming** with little lag confusion, while the Antarctic catchment is responding to the last deglaciation — its present thinning may be mostly the **long goodbye** of the Holocene transition, with the anthropogenic signal superimposed on a natural relaxation that takes a millennium to play out. Separating the two is the central problem of ice-sheet attribution, and it is why "Antarctica is losing mass because it is warming now" requires the flux measurements of the previous section, not the temperature record, to be defensible.
+With $f = 0.6$: (a) $\tau = 100\times1.6/1.5 = 107$ years; (b) $\tau = 2000\times1.6/0.3 = 10{,}700$ years. Two orders of magnitude separate the two: the Alpine glacier is within a decade or two of its post-1980 equilibrium, so its recent losses are **attributable to recent warming** with little lag confusion, while the Antarctic catchment is responding to the last deglaciation — its present thinning may be mostly the **long goodbye** of the Holocene transition, with the anthropogenic signal superimposed on a natural relaxation that takes a millennium to play out. Separating the two is the central problem of ice-sheet attribution, and it is why "Antarctica is losing mass because it is warming now" requires the flux measurements of the previous section, not the temperature record, to be defensible.
 :::
 :::
 
@@ -84,7 +84,7 @@ Five errors. **A glacier can have negative balance and advance** — the surge-t
 :::
 
 ::: history
-The quantitative study of glacier budgets begins with the **International Glacier Commission** founded at the 1894 International Geological Congress and the stake-readings of its first network; **Hans W:son Ahlmann**, directing the Swedish–Norwegian expeditions of the 1930s–50s, established the annual mass-balance method and the idea of a reference-glacier network, and the Alaskan glacier investigations** of the 1950s–60s — the Hubbard–Brooks glacier programme, running continuously since 1957 — proved the long series. **W. F. (Wilfrid) Paterson**'s *The Physics of Glaciers* (1981) set the response-time scaling and the material science; the WGMS *Glacier Mass Balance* synthesis volumes tracked the global signal, and the satellite era — the first GRACE ice-sheet weights (2002–), TanDEM-X's 12-m global DEM (2010–), **ICESat-2** (2018) — turned the field from a stake-and-pit discipline into a planetary one. The **Global Glacier Change Bulletin** (2018–) now reports the ledger annually, and the 2019–2024 Andes and Himalaya campaigns showed the High Asian small glaciers losing mass faster than any region the network had ever monitored.
+The quantitative study of glacier budgets begins with the **International Glacier Commission** founded at the 1894 International Geological Congress and the stake-readings of its first network; **Hans W:son Ahlmann**, directing the Swedish–Norwegian expeditions of the 1930s–50s, established the annual mass-balance method and the idea of a reference-glacier network, and the Alaskan glacier investigations of the 1950s–60s — the Hubbard–Brooks glacier programme, running continuously since 1957 — proved the long series. **W. S. B. (Stanley) Paterson**'s *The Physics of Glaciers* (1981) set the response-time scaling and the material science; the WGMS *Glacier Mass Balance* synthesis volumes tracked the global signal, and the satellite era — the first GRACE ice-sheet weights (2002–), TanDEM-X's 12-m global DEM (2010–), **ICESat-2** (2018) — turned the field from a stake-and-pit discipline into a planetary one. The **Global Glacier Change Bulletin** (2018–) now reports the ledger annually, and the 2019–2024 Andes and Himalaya campaigns showed the High Asian small glaciers losing mass faster than any region the network had ever monitored.
 :::
 
 The densification that sets accumulation records is in [[glaciology/snow-firn]], the flow that redistributes the balance is in [[glaciology/ice-flow]], the meltwater and its routing in [[hydrology/snow]] and [[glaciology/basal-sliding]], the ice-sheet application of the flux method in [[glaciology/ice-sheets]] and [[glaciology/ice-shelves]], the sea-ice analogue of the energy balance in [[glaciology/sea-ice]], the altimetry and gravimetry themselves in [[glaciology/observing-ice]] and [[remote-sensing/radar-lidar]], the observed retreat in [[climate-change/observed-change]] and its sea-level consequence in [[climate-change/sea-level-rise]], and the glacier records of past balances in [[palaeoclimate/holocene]].
@@ -103,8 +103,8 @@ An AAR far below the equilibrium value (~0.6–0.7) means the area-weighted bala
 ::: summary
 - Mass balance — accumulation minus ablation in m w.e. yr⁻¹ — is the glacier's climate ledger; the ELA divides its two signs and the balance gradient (5–10 mm m⁻¹ yr⁻¹) is the glacier's climate sensitivity.
 - Warming of +1 °C raises the ELA 100–200 m and removes ~1 m w.e. yr⁻¹ from ablation zones — the arithmetic behind global thinning rates.
-- Melt is energy-limited: radiation, turbulent heat and (in dry mountains) sublimation, summarised practically by degree-day factors 5–20 (snow) and 25–45 (ice) mm °C⁻¹ d⁻¹.
-- Three methods weigh ice — stakes (glaciological), DEM differencing (geodetic), gravimetry and flux gates — and they agree within errors; glaciers and ice caps now lose ~267 Gt yr⁻¹, a quarter of sea-level rise.
+- Melt is energy-limited: radiation, turbulent heat and (in dry mountains) sublimation, summarised practically by degree-day factors 3–6 (snow) and 6–10 (ice) mm °C⁻¹ d⁻¹.
+- Three methods weigh ice — stakes (glaciological), DEM differencing (geodetic), gravimetry and flux gates — and they agree within errors; glaciers and ice caps now lose ~267 Gt yr⁻¹, a fifth of sea-level rise.
 - Response time scales as thickness/balance: decades for small glaciers (committed retreat of 20–50 per cent already booked), 10⁴–10⁵ years for ice sheets, whose present losses mix anthropogenic forcing with millennial-scale adjustment.
 - Balance, area and length are three signals with three lags; reading a glacier's future requires its geometry, its gradient and its method-appropriate measurement.
 :::
@@ -118,17 +118,17 @@ $2.0\times917/1000 = 1.83\ \mathrm{m}$ w.e. The conversion is the field's smalle
 :::
 :::
 
-::: exercise Degree-day melt {level=1 check="15"}
-A summer accumulates $500$ positive degree-days on bare ice with $\mathrm{DDF} = 30\ \mathrm{mm\,^\circ C^{-1}\,d^{-1}}$. Find the melt in metres. (Enter to the nearest integer.)
+::: exercise Degree-day melt {level=1 check="4"}
+A summer accumulates $500$ positive degree-days on bare ice with $\mathrm{DDF} = 8\ \mathrm{mm\,^\circ C^{-1}\,d^{-1}}$. Find the melt in metres. (Enter to the nearest integer.)
 ::: solution
-$M = 30\times500 = 15{,}000\ \mathrm{mm} = 15\ \mathrm{m}$ of ice-equivalent — the kind of summer total that makes Greenland's bare-ice zones produce rivers and lakes, and that a single warm, clear, windy week can deliver a tenth of.
+$M = 8\times500 = 4000\ \mathrm{mm} = 4\ \mathrm{m}$ w.e. — the kind of summer total that makes Greenland's bare-ice zones produce rivers and lakes, and that a single warm, clear, windy week can deliver a tenth of.
 :::
 :::
 
 ::: exercise GRACE to sea level {level=1 check="0.74"}
-Mountain glaciers lose $267\ \mathrm{Gt\,yr^{-1}}$. Find the sea-level contribution in mm yr⁻¹ (ocean area $3.61\times10^{8}\ \mathrm{km^{2}}$, water density $1025\ \mathrm{kg\,m^{-3}}$). (Enter to two decimals.)
+Mountain glaciers lose $267\ \mathrm{Gt\,yr^{-1}}$. Find the sea-level contribution in mm yr⁻¹ (ocean area $3.61\times10^{8}\ \mathrm{km^{2}}$, meltwater density $1000\ \mathrm{kg\,m^{-3}}$). (Enter to two decimals.)
 ::: solution
-$267\times10^{12}/(3.61\times10^{14}\times1025) = 0.72\times10^{-3}\ \mathrm{m} = 0.72\ \mathrm{mm\,yr^{-1}}$ — the published value, after the small corrections for crustal water storage, is $0.74$. The conversion factor to remember: $361\ \mathrm{Gt}$ of ice melt is $1.0\ \mathrm{mm}$ of sea level.
+$267\times10^{12}/(3.61\times10^{14}\times1000) = 0.74\times10^{-3}\ \mathrm{m} = 0.74\ \mathrm{mm\,yr^{-1}}$ — the published value. The conversion factor to remember: $361\ \mathrm{Gt}$ of ice melt is $1.0\ \mathrm{mm}$ of sea level.
 :::
 :::
 
@@ -140,9 +140,9 @@ $\Delta\bar B = -0.007\times150 = -1.05\ \mathrm{m\,w.e.\,yr^{-1}}$. The glacier
 :::
 
 ::: exercise Net radiation melt {level=2 check="25"}
-Bare glacier ice absorbs a net $90\ \mathrm{W\,m^{-2}}$ in summer. Find the melt rate in mm w.e. per day ($\rho L = 3.06\times10^{8}\ \mathrm{J\,m^{-3}}$). (Enter to the nearest integer.)
+Bare glacier ice absorbs a net $90\ \mathrm{W\,m^{-2}}$ in summer. Find the melt rate in mm of ice per day ($\rho L = 3.06\times10^{8}\ \mathrm{J\,m^{-3}}$). (Enter to the nearest integer.)
 ::: solution
-$90\times86{,}400/3.06\times10^{8} = 0.025\ \mathrm{m} = 25\ \mathrm{mm\,day^{-1}}$. Clean ice under clear skies melts about a quarter of a metre per week from radiation alone; the ablation zone of a temperate glacier is built by summer fluxes of exactly this order, and the snow that once covered it — with its 0.85 albedo — decided which years the ledger balanced.
+$90\times86{,}400/3.06\times10^{8} = 0.025\ \mathrm{m} = 25\ \mathrm{mm\,day^{-1}}$. Clean ice under clear skies melts about 18 cm per week from radiation alone; the ablation zone of a temperate glacier is built by summer fluxes of exactly this order, and the snow that once covered it — with its 0.85 albedo — decided which years the ledger balanced.
 :::
 :::
 
@@ -156,7 +156,7 @@ $\tau = 150\times1.6/1.5 = 160$ years. A glacier of this size that last equilibr
 ::: exercise The balance ratio {level=3 check="0.6"}
 A glacier in equilibrium has mean accumulation $+1.8\ \mathrm{m\,w.e.}$ over its accumulation area and mean ablation $-2.7\ \mathrm{m\,w.e.}$ over its ablation area. Find the accumulation-area fraction (the equilibrium AAR) implied. (Enter to two decimals.)
 ::: solution
-Balance requires $A_c\times1.8 = (1-A_c)\times2.7$, so $A_c = 2.7/4.5 = 0.6$. The equilibrium AAR near 0.6 — the accumulation zone doing a third less work per square metre over a third more area — is why August AARs of 0.3 observed worldwide are so damning: they imply the glacier is at roughly **half** its equilibrium area already in budget terms, and the map will eventually agree with the ledger.
+Balance requires $A_c\times1.8 = (1-A_c)\times2.7$, so $A_c = 2.7/4.5 = 0.6$. The equilibrium AAR near 0.6 — the accumulation zone doing a third less work per square metre over half as much area again — is why August AARs of 0.3 observed worldwide are so damning: they imply the glacier is at roughly **half** its equilibrium area already in budget terms, and the map will eventually agree with the ledger.
 :::
 :::
 
