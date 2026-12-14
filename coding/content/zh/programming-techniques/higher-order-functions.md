@@ -663,6 +663,6 @@ for position, t in enumerate(table, start=1):
 4 Badgers 10
 ```
 
-Foxes 有$12$分。Badgers、Kestrels 和 Otters 都是$10$分。在它们之中，`-t["won"]` 让胜场*更多*的排在前面，所以 Kestrels 和 Otters（各胜$3$场）排在 Badgers（胜$2$场）上面，而 Kestrels 和 Otters 之间由队名决定先后。`enumerate(table, start=1)` 从$1$开始给名次编号。设计上有一点值得注意：只用 `key=points` 排序，也会把 Foxes 排在最前面，但由于排序是稳定的，三支$10$分的球队会保持原来的先后次序——即使对，也只是碰巧，输入的次序一变就错了。
+Foxes 有$12$分。Badgers、Kestrels 和 Otters 都是$10$分。在它们之中，`-t["won"]` 让胜场*更多*的排在前面，所以 Kestrels 和 Otters（各胜$3$场）排在 Badgers（胜$2$场）上面，而 Kestrels 和 Otters 之间由队名决定先后。`enumerate(table, start=1)` 从$1$开始给名次编号。设计上有一点值得注意：只用 `key=points, reverse=True` 排序，也会把 Foxes 排在最前面，但由于排序是稳定的，三支$10$分的球队会保持输入时的先后次序（Kestrels、Badgers、Otters）——于是 Badgers 就错误地排到了 Otters 上面。
 :::
 :::

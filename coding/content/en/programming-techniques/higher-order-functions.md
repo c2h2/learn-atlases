@@ -663,6 +663,6 @@ Output:
 4 Badgers 10
 ```
 
-Foxes have $12$ points. Badgers, Kestrels and Otters all have $10$. Among them, `-t["won"]` puts *more* wins first, so Kestrels and Otters ($3$ wins each) come above Badgers ($2$ wins), and the name breaks the tie between Kestrels and Otters. `enumerate(table, start=1)` numbers the positions from $1$. A design point: sorting by `key=points` alone would also put Foxes first, but would leave the three teams on $10$ points in their original order, because the sort is stable — correct by accident, and wrong as soon as the input order changes.
+Foxes have $12$ points. Badgers, Kestrels and Otters all have $10$. Among them, `-t["won"]` puts *more* wins first, so Kestrels and Otters ($3$ wins each) come above Badgers ($2$ wins), and the name breaks the tie between Kestrels and Otters. `enumerate(table, start=1)` numbers the positions from $1$. A design point: sorting by `key=points, reverse=True` alone would also put Foxes first, but would leave the three teams on $10$ points in their input order (Kestrels, Badgers, Otters), because the sort is stable — so Badgers would wrongly come above Otters.
 :::
 :::
