@@ -82,7 +82,7 @@ Every value read from a text file is a string. A program must convert each numbe
 :::
 
 ::: proof
-A text file is a sequence of characters; it stores no information about which characters were meant as numbers. `split` only cuts the string into smaller strings. Adding two strings joins them (`"12" + "25"` is `"1225"`), adding a string to a number is a `TypeError`, and comparing the string `"9"` with the number `9` gives `False`, because values of different types are never equal. So the program, which knows what each column means, must do the converting.
+A text file is a sequence of characters; it stores no information about which characters were meant as numbers. `split` only cuts the string into smaller strings. Adding two strings joins them (`"12" + "25"` is `"1225"`), adding a string to a number is a `TypeError`, and comparing the string `"9"` with the number `9` gives `False`, because a string is never equal to a number. So the program, which knows what each column means, must do the converting.
 :::
 
 ::: widget tracer
@@ -397,7 +397,7 @@ The United States census of 1880 took about eight years to count by hand, and th
 ## Try it yourself
 
 1. Make `survey.csv` (copy the twelve records above into your Python editor and save them with that name) and run every program in this chapter on it.
-2. Add a thirteenth line to the file for a new pupil, and run the programs again. Which answers change? Did you need to change any program?
+2. Add a line for a thirteenth pupil at the end of the file, and run the programs again. Which answers change? Did you need to change any program?
 3. Write a program that prints the mean journey time for each travel type (walk, cycle, bus, car). Check one of them by hand.
 4. Export a table of your own from a spreadsheet as CSV — the survey you planned in [[working-with-data/collecting-data]], or a table of marks — and write a program that prints the total, mean, largest and smallest of one column, and a frequency table of another.
 5. Write a program that reads `survey.csv` and writes a new CSV file, `long.csv`, containing the header and only the rows with journeys of 20 minutes or more. Open `long.csv` in a spreadsheet to check it.

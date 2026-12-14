@@ -134,7 +134,7 @@ Group A's test scores have mean 61 and range 20 to 98. Group B's have mean 63 an
 - [ ] Group A is better, because it has the highest score.
 - [ ] Nothing can be said without the medians.
 ::: solution
-A difference of 2 marks between means is tiny compared with ranges of nearly 80 marks within each group; with only 10 pupils each, a few different pupils could easily reverse it. Comparing only the highest scores ignores everyone else.
+A difference of 2 marks between means is tiny compared with ranges of 70 marks or more within each group; with only 10 pupils each, a few different pupils could easily reverse it. Comparing only the highest scores ignores everyone else.
 :::
 :::
 
@@ -332,7 +332,7 @@ Would you expect a positive, negative or no correlation between: (a) the number 
 Five pupils' hours of sleep are 7, 9, 8, 6 and 15. Find the mean and the median. (Enter the mean.) Which is the better summary, and why?
 
 ::: solution
-Mean: $(7 + 9 + 8 + 6 + 15) \div 5 = 45 \div 5 = 9$ hours. Sorted: 6, 7, 8, 9, 15, so the median is 8 hours. The value 15 is suspicious — perhaps a typing mistake, or a pupil who was ill — and it pulls the mean up above four of the five values. The median, 8, is a better picture of a typical pupil; the 15 should also be checked, as in [[working-with-data/cleaning-data]].
+Mean: $(7 + 9 + 8 + 6 + 15) \div 5 = 45 \div 5 = 9$ hours. Sorted: 6, 7, 8, 9, 15, so the median is 8 hours. The value 15 is suspicious — perhaps a typing mistake, or a pupil who was ill — and it pulls the mean up above three of the five values. The median, 8, is a better picture of a typical pupil; the 15 should also be checked, as in [[working-with-data/cleaning-data]].
 :::
 :::
 

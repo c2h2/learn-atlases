@@ -8,7 +8,7 @@ Real data is always messy. People mistype, skip questions, write "Bus" or "bus "
 Data is **dirty** if it contains values that are missing, wrong, inconsistent, duplicated or in the wrong format, so that calculations on it give misleading results. **Data cleaning** is the process of finding these problems and correcting them, or marking the values that cannot be corrected, in a careful and recorded way.
 :::
 
-Here is part of the council's spreadsheet as it was typed in. Every row contains at least one kind of problem that turns up in almost every real data set.
+Here is part of the council's spreadsheet as it was typed in. Almost every row contains at least one kind of problem that turns up in almost every real data set.
 
 | ID | Year | Travel | Minutes | Shed |
 |---|---|---|---|---|
