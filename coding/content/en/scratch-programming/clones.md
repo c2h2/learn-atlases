@@ -87,7 +87,7 @@ delete this clone
 ::: solution
 The original hides and then makes a new clone every 0.2 seconds: 5 clones a second, for ever. Each clone starts hidden (because it is a copy of a hidden sprite), jumps to a random place along the top of the stage, shows itself and falls 10 steps at a time. When it gets near the bottom it deletes itself.
 
-The player sees rain: drops appearing at random places along the top, falling and disappearing at the bottom. There is only one raindrop sprite in the sprite pane, but there may be about 30 drops on the stage at once, because each drop takes a few seconds to fall. Want faster rain? Change `-10` to `-15` in **one** place, and every drop obeys.
+The player sees rain: drops appearing at random places along the top, falling and disappearing at the bottom. There is only one raindrop sprite in the sprite pane, but there are about 6 drops on the stage at once, because 5 new ones appear each second and each takes a little over a second to fall. Want faster rain? Change `-10` to `-15` in **one** place, and every drop obeys.
 :::
 :::
 
