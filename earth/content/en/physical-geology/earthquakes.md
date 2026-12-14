@@ -1,25 +1,25 @@
-On the morning of All Saints' Day, 1 November 1755, the great churches of Lisbon were full. At about 09:40 the ground shook violently for, by the best accounts, three to six minutes; walls cracked and fell; the chimneys came down into the hearths and set the timber houses alight; and those who fled to the quay, reasoning correctly that open ground was safer than a building, watched the sea withdraw a kilometre or more and then return as waves that drowned them. Three days of fire followed. The death toll in a city of perhaps 230,000–270,000 is usually put at 30,000–50,000.
+On the morning of All Saints' Day, 1 November 1755, the great churches of Lisbon were full. At about 09:40 the ground shook violently for, by the best accounts, three to six minutes; walls cracked and fell; the chimneys came down into the hearths and set the timber houses alight; and those who fled to the quay, reasoning correctly that open ground was safer than a building, watched the sea withdraw a kilometre or more and then return as waves that drowned them. About five days of fire followed. The death toll in a city of perhaps 230,000–270,000 is usually put at 30,000–50,000.
 
-The earthquake created seismology as a subject almost overnight — the Marquis of Pombal circulated a questionnaire to every parish asking how long the shaking lasted, which way the buildings fell and whether the sea moved, which is a felt-intensity survey in all but the name — and it created the problem that this chapter is about. Lisbon was nowhere near a plate boundary as we now draw them; the fault was a hundred kilometres offshore; and the city had been built as a Renaissance capital on soft river sediments. Three centuries later we can compute the magnitude of that earthquake from its tsunami and its intensities, and we can say which of those three factors killed whom. Earthquake science is the study of a source we cannot see, in rocks we cannot reach, on a timescale we cannot observe directly, and its first principle is that everything we know comes from ground motion.
+The earthquake created seismology as a subject almost overnight — the Marquis of Pombal circulated a questionnaire to every parish asking how long the shaking lasted, which way the buildings fell and whether the sea moved, which is a felt-intensity survey in all but the name — and it created the problem that this chapter is about. Lisbon was not on any sharply defined plate boundary as we now draw them; the fault was probably some two hundred kilometres or more offshore; and the city had been built as a Renaissance capital on soft river sediments. More than two and a half centuries later we can estimate the magnitude of that earthquake from its tsunami and its intensities, and we can say which of those three factors killed whom. Earthquake science is the study of a source we cannot see, in rocks we cannot reach, on a timescale we cannot observe directly, and its first principle is that everything we know comes from ground motion.
 
 ## The source: a fault that sticks and slips
 
 ::: definition Hypocentre, epicentre, strike, dip, rake {#def-quake-geometry}
-The **hypocentre** (focus) is the point where rupture begins; the **epicentre** is its projection on the surface; the **focal depth** is the depth of the hypocentre. A fault plane is oriented by its **strike** (the compass direction of a horizontal line in it), its **dip** (the angle it makes with the horizontal) and the **rake** of the slip (the angle of the slip vector below the strike line, measured in the fault plane). The **rupture area** $A$ is the surface that actually slipped, and the **average slip** $D$ is the displacement across it.
+The **hypocentre** (focus) is the point where rupture begins; the **epicentre** is its projection on the surface; the **focal depth** is the depth of the hypocentre. A fault plane is oriented by its **strike** (the compass direction of a horizontal line in it), its **dip** (the angle it makes with the horizontal) and the **rake** of the slip (the angle between the slip vector and the strike line, measured in the fault plane). The **rupture area** $A$ is the surface that actually slipped, and the **average slip** $D$ is the displacement across it.
 :::
 
 ::: proposition Elastic rebound: an earthquake is the failure of a locked fault, not the creation of a new one {#prop-rebound}
-Where two blocks slide past one another on a fault that is locked by friction, strain accumulates in the surrounding rock at the geodetic rate. When the shear stress on the fault exceeds the frictional strength, the fault fails, the rock rebounds elastically, and the elastic strain energy released appears as heat, as fracture energy and, a few per cent of it, as seismic waves. The 1906 San Francisco earthquake was the demonstration: geodetic surveys made before 1906 and repeated after it showed that the blocks on either side of the San Andreas had moved several metres *towards* their pre-1906 positions and then jumped.
+Where two blocks slide past one another on a fault that is locked by friction, strain accumulates in the surrounding rock at the geodetic rate. When the shear stress on the fault exceeds the frictional strength, the fault fails, the rock rebounds elastically, and the elastic strain energy released appears as heat, as fracture energy and, a few per cent of it, as seismic waves. The 1906 San Francisco earthquake was the demonstration: geodetic surveys made before 1906 and repeated after it showed that distant points on either side of the San Andreas had been drifting past each other for decades, bending the rock between them, and that the ground at the fault itself then jumped by several metres *back into line* with them.
 :::
 
 ::: proof
 The elastic strain energy per unit volume in shear is $u = \tau^2/(2\mu)$, where $\tau$ is the shear stress and $\mu$ the rigidity. If a fault at depth is locked, the far field continues to deform at the plate rate and the stress on the fault rises until $\tau = \tau_\text{friction}$; failure drops the stress to a residual value, and the stress drop $\Delta\tau$ is released over the rupture area $A$ and the slip $D$.
 
-The work done is the average of the initial and final stress times the slip times the area, so the available energy is
+The work done is the average of the initial and final stress times the slip times the area. Most of it is spent on sliding against friction; the part set by the stress drop, which is available to break rock and to radiate waves, is
 $$
 E \approx \tfrac{1}{2}\,\Delta\tau\, D\, A .
 $$
-For a typical crustal earthquake $\Delta\tau \sim 1$–$10\ \mathrm{MPa}$, $D \sim 1\ \mathrm{m}$, $A \sim 10^{9}\ \mathrm{m^2}$, giving $E \sim 10^{15}\ \mathrm{J}$, of which only a few per cent leaves as seismic waves — the rest heats the fault and breaks rock. That the observed radiated energy is a small fraction of the available energy is the reason the mechanism is credible: a frictional slip converts most of its energy to frictional heat, and only a small part to the waves we record. ∎
+For a typical crustal earthquake $\Delta\tau \sim 1$–$10\ \mathrm{MPa}$, $D \sim 1\ \mathrm{m}$, $A \sim 10^{9}\ \mathrm{m^2}$, giving $E \sim 10^{15}\ \mathrm{J}$. The total work is ten or more times larger, so only a few per cent of it leaves as seismic waves — the rest heats the fault and breaks rock. That the observed radiated energy is a small fraction of the total is what the mechanism predicts: a frictional slip converts most of its energy to frictional heat, and only a small part to the waves we record. ∎
 :::
 
 ::: example The energy of a magnitude 7 earthquake {#ex-energy}
@@ -35,7 +35,7 @@ Available energy $\tfrac{1}{2}\Delta\tau D A = 0.5\times3\times10^{6}\times2\tim
 $$
 E_r = \frac{\sigma_a M_0}{\mu} = \frac{1.5\times10^{6}\times6\times10^{19}}{3\times10^{10}} = 3\times10^{15}\ \mathrm{J},
 $$
-which here equals the available energy — so an apparent stress of $1.5\ \mathrm{MPa}$ implies a stress drop of about $3\ \mathrm{MPa}$ and near-complete stress release. Real earthquakes have $E_r/M_0$ corresponding to apparent stresses of $0.5$–$3\ \mathrm{MPa}$, and the ratio is used as a proxy for how efficiently an earthquake radiates, which matters for shaking and for tsunami generation.
+which here equals the available energy — so an apparent stress of half the stress drop is the upper limit of this simple model, with nothing left over for fracture. Real earthquakes mostly have $E_r/M_0$ corresponding to apparent stresses of $0.1$–$3\ \mathrm{MPa}$, and the ratio is used as a proxy for how efficiently an earthquake radiates, which matters for shaking and for tsunami generation.
 :::
 :::
 
@@ -59,7 +59,7 @@ One station gives a circle of possible epicentres; two give two intersections; *
 :::
 
 ::: svg
-caption: Why there are shadow zones. P waves are refracted towards the slower medium at the core–mantle boundary and are therefore deflected away from the band $103^\circ$–$142^\circ$ from the epicentre, where no direct P arrives; S waves are not transmitted into the liquid outer core at all, so no direct S is recorded beyond $103^\circ$. The existence, size and sharpness of these two zones are the original evidence for a core of radius $3480\ \mathrm{km}$, part of it liquid, and they were measured from records like those of the 1906 India and 1909 Zagreb earthquakes.
+caption: Why there are shadow zones. P waves are refracted towards the slower medium at the core–mantle boundary and are therefore deflected away from the band $103^\circ$–$142^\circ$ from the epicentre, where no direct P arrives; S waves are not transmitted into the liquid outer core at all, so no direct S is recorded beyond $103^\circ$. The existence, size and sharpness of these two zones are the original evidence for a core of radius $3480\ \mathrm{km}$, part of it liquid, and they were measured from seismograms of large distant earthquakes by Richard Oldham (1906) and Beno Gutenberg (1913).
 <svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seismic shadow zones in a cross-section of the Earth">
   <style>
     .mantle { fill: var(--accent-wash); stroke: var(--ink-2); stroke-width: 1.4; }
@@ -75,20 +75,28 @@ caption: Why there are shadow zones. P waves are refracted towards the slower me
   <circle class="mantle" cx="240" cy="165" r="140"/>
   <circle class="oc" cx="240" cy="165" r="76"/>
   <circle class="ic" cx="240" cy="165" r="26"/>
+  <!-- P shadow: 103 to 142 degrees from the source, on both sides -->
+  <path class="sh" d="M376.4,196.5 L393.9,200.5 A158,158 0 0 1 337.3,289.5 L326.2,275.3 A140,140 0 0 0 376.4,196.5 Z"/>
+  <path class="sh" d="M103.6,196.5 L86.1,200.5 A158,158 0 0 0 142.7,289.5 L153.8,275.3 A140,140 0 0 1 103.6,196.5 Z"/>
+  <!-- P rays: two in the mantle, one through the core, one straight down -->
+  <path class="ray" d="M240,25 Q284.4,88.2 361.2,95"/>
+  <path class="ray" d="M240,25 Q290.8,124.7 376.4,196.5"/>
+  <path class="ray" d="M240,25 Q220,62 207,96 L180,211 Q173,250 170,286"/>
+  <path class="ray" d="M240,25 L240,305"/>
+  <!-- S rays: one grazing the core, one stopping at it -->
+  <path class="sray" d="M240,25 Q189.2,124.7 103.6,196.5"/>
+  <path class="sray" d="M240,25 Q212,68 190,108"/>
   <circle class="src" cx="240" cy="25" r="5"/>
-  <path class="ray" d="M240,25 Q200,90 175,140 Q160,165 150,190"/>
-  <path class="ray" d="M240,25 Q250,110 232,150 Q225,175 210,205"/>
-  <path class="sray" d="M240,25 Q215,80 200,110"/>
-  <path class="sray" d="M240,25 Q262,85 272,118"/>
-  <text class="sub" x="150" y="120">P refracted</text>
-  <text class="sub" x="286" y="104">S stops at the core</text>
-  <!-- shadow zone wedge on the right -->
-  <path class="sh" d="M240,165 L600,60 A200,200 0 0 1 600,270 Z"/>
-  <text class="lab" x="560" y="150">P shadow</text>
-  <text class="sub" x="548" y="166">103°–142°</text>
-  <text class="sub" x="548" y="182">no direct P or S</text>
-  <text class="sub" x="150" y="300">core radius 3480 km; inner core 1220 km</text>
-  <text class="sub" x="150" y="316">S is not transmitted into the liquid outer core</text>
+  <text class="sub" x="256" y="20">earthquake</text>
+  <text class="sub" x="399" y="205">103°</text>
+  <text class="sub" x="345" y="306">142°</text>
+  <text class="lab" x="450" y="80" style="fill: var(--series-1)">P waves (solid)</text>
+  <text class="sub" x="450" y="97">refracted at the core–mantle boundary</text>
+  <text class="sub" x="450" y="113">P shadow (shaded): 103°–142°</text>
+  <text class="lab" x="450" y="150" style="fill: var(--series-3)">S waves (dashed)</text>
+  <text class="sub" x="450" y="167">not transmitted into the liquid outer core</text>
+  <text class="sub" x="450" y="183">S shadow: everything beyond 103°</text>
+  <text class="sub" x="450" y="220">core radius 3480 km; inner core 1220 km</text>
 </svg>
 :::
 
@@ -103,7 +111,7 @@ and is the only magnitude scale that does not saturate at large sizes. Richter's
 :::
 
 ::: warning "A magnitude 9 earthquake is twice as big as a magnitude 8"
-Magnitude is logarithmic in amplitude and, through the moment, in the size of the source: one magnitude unit is a factor of about $32$ in energy and a factor of $10$ in the product of rupture area and slip. A $M_\text{w}\ 9.0$ earthquake releases about a thousand times the energy of a $M_\text{w}\ 7.0$ — the difference between the 2010 Haiti earthquake ($M_\text{w}\ 7.0$, some 100,000–160,000 deaths) and the 2011 Tōhoku earthquake ($M_\text{w}\ 9.0$, ~22,000 deaths from the tsunami it generated). And because the *intensity* pattern also depends on depth, soil and construction, the two numbers are not interchangeable: Port-au-Prince was destroyed by a moderate, shallow, close earthquake, while a $M_\text{w}\ 8.0$ at the same depth under Japan's transport infrastructure would have killed far fewer people.
+Magnitude is logarithmic in amplitude and, through the moment, in the size of the source: one magnitude unit is a factor of $10$ in ground-motion amplitude and a factor of about $32$ in energy and in the product of rupture area and slip. A $M_\text{w}\ 9.0$ earthquake releases about a thousand times the energy of a $M_\text{w}\ 7.0$ — the difference between the 2010 Haiti earthquake ($M_\text{w}\ 7.0$, some 100,000–160,000 deaths) and the 2011 Tōhoku earthquake ($M_\text{w}\ 9.0$, ~22,000 deaths from the tsunami it generated). And because the *intensity* pattern also depends on depth, soil and construction, the two numbers are not interchangeable: Port-au-Prince was destroyed by a moderate, shallow, close earthquake, while a $M_\text{w}\ 8.0$ at the same depth under Japan's transport infrastructure would have killed far fewer people.
 :::
 
 ::: example Comparing two earthquakes {#ex-compare}
@@ -115,18 +123,18 @@ For the slip, take $M_0 = 10^{(1.5\times9.1+9.1)} = 10^{22.75} = 5.6\times10^{22
 $$
 D = \frac{M_0}{\mu A} = \frac{5.6\times10^{22}}{3\times10^{10}\times2.6\times10^{11}} = 7.2\ \mathrm{m}.
 $$
-Published estimates give $10$–$15\ \mathrm{m}$ of slip in the shallowest part and an average nearer $15\ \mathrm{m}$, so the arithmetic is low by a factor of two — which is exactly the effect of using $\mu = 30\ \mathrm{GPa}$ for a shallow, hot, partially saturated megathrust, where the effective rigidity is smaller. Getting the order right and knowing which assumption is soft is the whole skill.
+Published slip models give $15$–$20\ \mathrm{m}$ on the strongest patches and an average of several metres, so the arithmetic is about right. The soft assumption is $\mu = 30\ \mathrm{GPa}$: the effective rigidity is smaller on the shallow, fluid-rich part of a megathrust and larger at depth. Getting the order right and knowing which assumption is soft is the whole skill.
 :::
 :::
 
 ::: widget plot
-f: 8.3 - b*x
+f: 4.3 - b*(x - 4)
 x: 4, 9.5
 y: -1, 6
 sliders: b=1:0.6:1.4:0.05
-points: 7, 1.26; 8, 0.26
-labels: log10 of the number per year
-caption: The Gutenberg–Richter law, $\log_{10} N = a - bM$, for global seismicity with $a = 8.3$: about $18$ earthquakes of $M_\text{w} \ge 7$ a year (the marked point), $1.8$ of $M_\text{w} \ge 8$, and one of $M_\text{w} \ge 9$ every five or six years. The slope $b$ is the slider. Set $b = 0.8$ and read the number of $M \ge 8$ events: the same number of small earthquakes now implies *more* big ones, because a flatter distribution puts relatively more of the total in large events. Real $b$ values cluster near $1.0$ for global catalogues and fall to $0.6$–$0.8$ in some swarm and fluid-injection sequences, where the deviation is a genuine physical signal.
+points: 7, 1.2; 8, 0
+labels: \log_{10} N\text{ per year}
+caption: The Gutenberg–Richter law, $\log_{10} N = a - bM$, for global seismicity; with $b = 1$ the line has $a = 8.3$ and gives about $20$ earthquakes of $M_\text{w} \ge 7$ a year, $2$ of $M_\text{w} \ge 8$, and one of $M_\text{w} \ge 9$ every five years. The marked points are the observed rates, about $16$ and $1$ a year: the real distribution falls below the straight line at the largest sizes. The slope $b$ is the slider, and the line turns about the fixed number of $M \ge 4$ events. Set $b = 0.8$ and read the number of $M \ge 8$ events: the same number of small earthquakes now implies *more* big ones, because a flatter distribution puts relatively more of the total in large events. Real $b$ values cluster near $1.0$ for global catalogues and rise to $1.5$ or more in some volcanic swarms and fluid-injection sequences, where the deviation is a genuine physical signal.
 :::
 
 ## Where earthquakes are, and why it matters
@@ -136,7 +144,7 @@ The global distribution is the map that convinced the world: shallow earthquakes
 The **Wadati–Benioff zone** — earthquakes dipping from a trench to depths of $600$–$700\ \mathrm{km}$, at angles of $10$–$75^\circ$ — is the subducting slab, seen by its own earthquakes. Below about $700\ \mathrm{km}$ earthquakes stop, which bounds the temperature and the rheology of the descending slab: at greater depth rock becomes ductile enough to deform without fracturing.
 
 ::: svg
-caption: Earthquakes of a subduction system. The interface between the two plates ruptures in the great megathrust events, and its seismogenic zone — the patch shallow enough and cool enough to stick — is usually $80$–$150\ \mathrm{km}$ wide and ends where temperature exceeds about $350$–$450\ ^\circ\mathrm{C}$. Bending of the incoming plate produces outer-rise normal faulting; the descending slab produces deep events by dehydration embrittlement and, below about $300\ \mathrm{km}$, by transformational faulting of olivine polymorphs; and the overriding plate hosts shallow crustal earthquakes that can be larger and closer to cities than the megathrust itself.
+caption: Earthquakes of a subduction system. The interface between the two plates ruptures in the great megathrust events, and its seismogenic zone — the patch shallow enough and cool enough to stick — is usually $80$–$150\ \mathrm{km}$ wide and ends where temperature exceeds about $350$–$450\ ^\circ\mathrm{C}$. Bending of the incoming plate produces outer-rise normal faulting; the descending slab produces deep events by dehydration embrittlement and, below about $300\ \mathrm{km}$, by transformational faulting of olivine polymorphs; and the overriding plate hosts shallow crustal earthquakes that are smaller than the great megathrust events but can be shallower and closer to cities.
 <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Subduction zone with the types of earthquake it produces">
   <style>
     .mantle { fill: var(--warm-wash); }
@@ -171,16 +179,18 @@ caption: Earthquakes of a subduction system. The interface between the two plate
 </svg>
 :::
 
-Intraplate earthquakes are the ones that surprise. The 1811–1812 New Madrid sequence in the central United States produced three $M_\text{w}\ 7$-class shocks that rang church bells in Boston, reversed the Mississippi for hours, and produced liquefaction features across $10^5\ \mathrm{km^2}$ — in the middle of a plate, far from any boundary. Stable continental interiors are not strong; they are merely quiet, and their earthquakes occur on ancient zones of weakness reactivated by far-field stresses from ridge push, from topography and from glacial-isostatic adjustment. Because old cratonic rock is cold, thick and brittle to great depth, the same magnitude produces a rupture area several times larger and ground shaking over an area several times larger again than at a plate boundary: this is why central and eastern North America, and northern Europe, have moderate seismicity with high hazard.
+Intraplate earthquakes are the ones that surprise. The 1811–1812 New Madrid sequence in the central United States produced three $M_\text{w}\ 7$-class shocks that rang church bells in Boston, reversed the Mississippi for hours, and produced liquefaction features across some $10^4\ \mathrm{km^2}$ — in the middle of a plate, far from any boundary. Stable continental interiors are not strong; they are merely quiet, and their earthquakes occur on ancient zones of weakness reactivated by far-field stresses from ridge push, from topography and from glacial-isostatic adjustment. Because old cratonic rock is cold, thick and brittle to great depth, it transmits seismic waves with little loss, and the same magnitude shakes an area up to ten times larger than at a plate boundary: this is why central and eastern North America, and northern Europe, have moderate seismicity with high hazard.
 
 ::: example How many large earthquakes, and how often? {#ex-return}
 Take the Gutenberg–Richter law with $a = 8.3$ and $b = 1.0$ for the whole Earth. Find the expected number of $M_\text{w} \ge 8$ earthquakes in a century, and the probability that at least one $M_\text{w} \ge 9$ earthquake occurs in fifty years.
 ::: solution
-$N(M \ge 8) = 10^{8.3-8} = 2.0\ \mathrm{yr^{-1}}$, so about $20$ in a century. For $M \ge 9$, $N = 10^{-0.7} = 0.20\ \mathrm{yr^{-1}}$, a mean recurrence of $5$ years globally; the probability of at least one in fifty years, treating the occurrences as a Poisson process, is
+$N(M \ge 8) = 10^{8.3-8} = 2.0\ \mathrm{yr^{-1}}$, so about $200$ in a century. For $M \ge 9$, $N = 10^{-0.7} = 0.20\ \mathrm{yr^{-1}}$, a mean recurrence of $5$ years globally; the probability of at least one in fifty years, treating the occurrences as a Poisson process, is
 $$
 P = 1 - e^{-0.20\times50} = 1 - e^{-10} \approx 1 .
 $$
-So a great earthquake within fifty years is a near-certainty *somewhere* — which is the point, and also the trap. The global rate tells you nothing about a particular fault; the useful number for a city is the rate on the fault that threatens it, and that comes from the palaeoseismic record of prehistoric surface ruptures, not from the instrumental catalogue, which covers a century against recurrence intervals of centuries to a millennium.
+The straight line is generous at the top end: the instrumental record since 1900 holds roughly one $M_\text{w} \ge 8$ event a year and only five of $M_\text{w} \ge 9$, about one every $25$ years, which still gives a probability of $1 - e^{-2} \approx 0.86$.
+
+So a giant earthquake within fifty years is very likely *somewhere* — which is the point, and also the trap. The global rate tells you nothing about a particular fault; the useful number for a city is the rate on the fault that threatens it, and that comes from the palaeoseismic record of prehistoric surface ruptures, not from the instrumental catalogue, which covers a century against recurrence intervals of centuries to a millennium.
 :::
 :::
 
@@ -190,11 +200,11 @@ Ground motion is not a single number. What matters for a low building is the pea
 
 - **Depth.** A $M_\text{w}\ 7.0$ at $10\ \mathrm{km}$ depth shakes an area a tenth the size of the same event at $100\ \mathrm{km}$, with intensities several units higher at the centre.
 - **Soil.** Soft sediment amplifies and prolongs shaking, and resonates. In the 1985 $M_\text{w}\ 8.0$ Michoacán earthquake, ground motion in the old lake-bed districts of Mexico City, $350\ \mathrm{km}$ from the fault, was amplified several times over the firm-rock hill zones, and its dominant period of about $2\ \mathrm{s}$ matched the natural period of 10–15-storey buildings; more than 400 buildings collapsed and estimates of the dead run to 10,000.
-- **Construction.** This is the dominant term. The 2010 $M_\text{w}\ 7.0$ Haiti earthquake, with unreinforced masonry and a densely packed capital, killed perhaps 100,000–160,000 people; the 2010 $M_\text{w}\ 7.1$ Yushu earthquake in Qinghai, of comparable magnitude and much shallower, killed about 2,200 in a sparsely populated basin; and the 2011 $M_\text{w}\ 5.8$ Virginia earthquake, felt by tens of millions of people along the American east coast, killed none directly. The differences are in building stock, enforcement of codes, population density and the time of day, not in the physics of the source.
-- **Time of day.** The 1976 Tangshan earthquake ($M_\text{w}\ 7.5$, industrial city, 03:42, brick construction) is one of the deadliest of the century, with official figures of 242,000 deaths and higher estimates; the 2023 $M_\text{w}\ 7.8$ and $7.5$ earthquakes in south-central Türkiye and northern Syria, also at night, killed more than 50,000 people.
+- **Construction.** This is the dominant term. The 2010 $M_\text{w}\ 7.0$ Haiti earthquake, with unreinforced masonry and a densely packed capital, killed perhaps 100,000–160,000 people; the 2010 $M_\text{w}\ 6.9$ Yushu earthquake in Qinghai, of comparable magnitude and depth, killed about 2,700 in a sparsely populated region; and the 2011 $M_\text{w}\ 5.8$ Virginia earthquake, felt by tens of millions of people along the American east coast, killed none directly. The differences are in building stock, enforcement of codes, population density and the time of day, not in the physics of the source.
+- **Time of day.** The 1976 Tangshan earthquake ($M_\text{w}\ 7.5$, industrial city, 03:42, brick construction) is one of the deadliest of the century, with official figures of 242,000 deaths and higher estimates; the 2023 earthquakes in south-central Türkiye and northern Syria, $M_\text{w}\ 7.8$ at 04:17 and $7.5$ nine hours later, killed more than 50,000 people.
 
 ::: application Liquefaction, and the cost of a soil type {#app-liquefaction}
-Saturated, loose, ice-age sand and silt lose strength when shaken: the grains rearrange, pore pressure rises until the effective stress falls to near zero, and the soil behaves like a fluid. The evidence is unmistakable — sand-and-water craters in fields, ships in a harbour tilted upright in liquefied silt, buildings that sank rather than toppled. The engineering countermeasure is to remove the soil, to compact or grout it, or to bridge the weak layer with piles, and the reason it is affordable in some countries and not in others is not geology. Liquefaction also causes lateral spreading of slopes towards a free face, which is what broke the pipelines and the waterfront at Niigata in 1964 and again in the 2018 Christchurch earthquakes.
+Saturated, loose, geologically young sand and silt lose strength when shaken: the grains rearrange, pore pressure rises until the effective stress falls to near zero, and the soil behaves like a fluid. The evidence is unmistakable — sand-and-water craters in fields, buried tanks and manholes that floated up to the surface, buildings that sank rather than toppled. The engineering countermeasure is to remove the soil, to compact or grout it, or to bridge the weak layer with piles, and the reason it is affordable in some countries and not in others is not geology. Liquefaction also causes lateral spreading of slopes towards a free face, which is what broke the pipelines and the waterfront at Niigata in 1964 and devastated whole suburbs in the 2010–2011 Christchurch earthquakes.
 :::
 
 ::: quiz
@@ -209,7 +219,7 @@ Basin amplification is one of the best-documented effects in engineering seismol
 :::
 
 ::: history
-The study of earthquakes began with questionnaires and ended with superconductors. After Lisbon in 1755 the Marquis of Pombal's survey gathered parish-by-parish observations of shaking, fire and sea behaviour, and the resulting account is the first macroseismic study; Immanuel Kant published one of the first theoretical papers on the cause the same year. John Milne at the Imperial College of Engineering in Tokyo built the first practical seismographs in the 1880s and, with the network of stations he established, produced the first epicre maps; the elastic-rebound theory came from Harry Fielding Reid's analysis, published in 1911, of the geodetic surveys across the San Andreas before and after 1906. Andrija Mohorovičić used the 1909 Zagreb earthquake to find the crust–mantle boundary; Beno Gutenberg and Charles Richter wrote the *Seismicity of the Earth* in 1941 and defined the magnitude scales still in use; Hiroo Kanamori replaced amplitude with moment in 1977, giving a magnitude that does not saturate. The instrumentation revolution of the 1990s — broadband digital sensors, GPS, satellite interferometry — turned a science of single records into one of continuous fields, and made possible the early-warning systems that now give cities tens of seconds.
+The study of earthquakes began with questionnaires and now runs on satellites. After Lisbon in 1755 the Marquis of Pombal's survey gathered parish-by-parish observations of shaking, fire and sea behaviour, and the resulting account is the first macroseismic study; Immanuel Kant published one of the first theoretical papers on the cause the following year. John Milne at the Imperial College of Engineering in Tokyo built, with James Ewing and Thomas Gray, the first practical seismographs in the 1880s and, with the worldwide network of stations he later established, produced some of the first global epicentre maps; the elastic-rebound theory came from Harry Fielding Reid's analysis, published in 1911, of the geodetic surveys across the San Andreas before and after 1906. Andrija Mohorovičić used the 1909 Zagreb earthquake to find the crust–mantle boundary; Beno Gutenberg and Charles Richter wrote the *Seismicity of the Earth* in 1941 and defined the magnitude scales still in use; Hiroo Kanamori replaced amplitude with moment in 1977, giving a magnitude that does not saturate. The instrumentation revolution of the 1990s — broadband digital sensors, GPS, satellite interferometry — turned a science of single records into one of continuous fields, and made possible the early-warning systems that now give cities tens of seconds.
 :::
 
 ## Where this leads
@@ -223,8 +233,8 @@ Wave propagation, source theory and the statistics of catalogues are developed w
 - Moment magnitude $M_\text{w} = \tfrac{2}{3}(\log_{10}M_0 - 9.1)$ with $M_0 = \mu A D$; magnitude is logarithmic, so one unit is a factor of about 32 in energy.
 - Intensity is what a place experiences and depends on depth, soil and buildings; magnitude is a property of the source. Never confuse them.
 - Earthquakes map the plate boundaries; the Wadati–Benioff zone is a subducting slab seen by its own seismicity, and stable continental interiors are quiet but not strong.
-- Gutenberg–Richter gives the global rate — about $18$ events of $M_\text{w} \ge 7$ a year, one of $M_\text{w} \ge 9$ every few years — but hazard is a property of a specific fault.
-- Deaths are set by depth, soil, construction and the time of day, in that rough order of controllability: the last two are the ones a society can change.
+- Gutenberg–Richter gives the global rate — about $16$ events of $M_\text{w} \ge 7$ a year, one of $M_\text{w} \ge 9$ every few decades — but hazard is a property of a specific fault.
+- Deaths are set by depth, soil, construction and the time of day; construction, and the choice of which soils to build on, are the ones a society can change.
 :::
 
 ## Exercises
@@ -239,7 +249,7 @@ $D = 8.4\times15 = 126\ \mathrm{km}$. If the same event is recorded at $15\ \mat
 ::: exercise Moment and magnitude {level=1 check="8.0"}
 An earthquake ruptures $180\times60\ \mathrm{km}$ with $4\ \mathrm{m}$ of slip; take $\mu = 30\ \mathrm{GPa}$. Find $M_0$ and $M_\text{w}$.
 ::: solution
-$M_0 = 3\times10^{10}\times1.08\times10^{10}\times4 = 1.3\times10^{21}\ \mathrm{N\,m}$, and $M_\text{w} = \tfrac{2}{3}(21.11-9.1) = 8.0$. Note how insensitive the magnitude is to the slip: halving the slip to $2\ \mathrm{m}$ gives $M_\text{w}\ 7.8$, a difference of scientific magnitude and of a factor of $5.7$ in energy.
+$M_0 = 3\times10^{10}\times1.08\times10^{10}\times4 = 1.3\times10^{21}\ \mathrm{N\,m}$, and $M_\text{w} = \tfrac{2}{3}(21.11-9.1) = 8.0$. Note how insensitive the magnitude is to the slip: halving the slip to $2\ \mathrm{m}$ gives $M_\text{w}\ 7.8$, a difference of only $0.2$, for a factor of $2$ in moment and energy.
 :::
 :::
 
@@ -257,19 +267,19 @@ $\Delta I = 3\log_{10}(160/10) = 3\times1.2 = 3.6$, so $I \approx 8 - 3.6 = 4.4$
 :::
 :::
 
-::: exercise Site amplification {level=2 check="3.4"}
-In the 1985 Michoacán earthquake the peak ground velocity on firm rock in Mexico City was $3.5\ \mathrm{cm\,s^{-1}}$ and in the lake-bed district $12\ \mathrm{cm\,s^{-1}}$. Find the amplification factor, and explain why buildings of 10–15 storeys were the ones that failed.
+::: exercise Site amplification {level=2 check="4.4"}
+In the 1985 Michoacán earthquake the peak ground acceleration on firm ground in Mexico City was $38\ \mathrm{cm\,s^{-2}}$ and in the lake-bed district $168\ \mathrm{cm\,s^{-2}}$. Find the amplification factor, and explain why buildings of 10–15 storeys were the ones that failed.
 ::: solution
-Amplification $= 12/3.5 = 3.4$. The lake bed also lengthened the strong shaking to more than a minute and put its energy near a period of $2\ \mathrm{s}$, which is the fundamental period of a 10–15-storey building ($T \approx 0.1 N$ seconds for $N$ storeys of concrete frame). Resonance, not peak amplitude alone, is what breaks a structure: the same ground motion would have done far less damage to one- or two-storey houses or to a 40-storey tower.
+Amplification $= 168/38 = 4.4$. The lake bed also lengthened the strong shaking to more than a minute and put its energy near a period of $2\ \mathrm{s}$, close to the fundamental period of a 10–15-storey building ($T \approx 0.1 N$ seconds for $N$ storeys of concrete frame, longer on soft ground and once the frame begins to crack). Resonance, not peak amplitude alone, is what breaks a structure: the same ground motion would have done far less damage to one- or two-storey houses or to a 40-storey tower.
 :::
 :::
 
 ::: exercise Gutenberg–Richter for a region {level=2 check="1.2"}
 A region records $120$ earthquakes of $M_\text{w} \ge 4.5$ per year with $b = 1.0$. Estimate the annual rate of $M_\text{w} \ge 6.5$ events and the mean recurrence interval.
 ::: solution
-$\log_{10}N = a - bM$ with $a = \log_{10}120 + 4.5 = 6.58$. For $M \ge 6.5$: $N = 10^{6.58-6.5} = 10^{0.08} = 1.2\ \mathrm{yr^{-1}}$, a mean recurrence of $1/N = 0.85\ \mathrm{yr}$.
+$\log_{10}N = a - bM$ with $a = \log_{10}120 + 4.5 = 6.58$. For $M \ge 6.5$: $N = 10^{6.58-6.5} = 10^{0.08} = 1.2\ \mathrm{yr^{-1}}$, a mean recurrence of $1/N = 0.83\ \mathrm{yr}$.
 
-The point of the numbers is the sensitivity to $b$: with $b = 0.8$ the same small-earthquake rate gives $N = 10^{6.58-0.8\times6.5} = 10^{1.38} = 24\ \mathrm{yr^{-1}}$, twenty times more. Any hazard estimate extrapolated from small to large earthquakes inherits the uncertainty in $b$ as its dominant error, which is why good assessments use the geology of the fault as well as the catalogue.
+The point of the numbers is the sensitivity to $b$: with $b = 0.8$ the same small-earthquake rate gives $N = 120\times10^{-0.8\times2} = 3.0\ \mathrm{yr^{-1}}$, two and a half times more. Any hazard estimate extrapolated from small to large earthquakes inherits the uncertainty in $b$ as its dominant error, which is why good assessments use the geology of the fault as well as the catalogue.
 :::
 :::
 
@@ -278,7 +288,7 @@ Derive the relation between epicentral distance and S–P arrival-time differenc
 ::: solution
 For a straight ray through a layer of thickness $z$ at vertical incidence the difference is $\Delta t = z(1/V_S - 1/V_P)$; for a ray at incidence $i$, both path lengths are multiplied by $\sec i$, so $\Delta t$ still grows linearly with distance. Linearity therefore holds for a *uniform* medium at any geometry, and fails when velocity increases with depth.
 
-In a real crust and upper mantle, $V_P$ rises from about $6$ to $8\ \mathrm{km\,s^{-1}}$ across the Moho, so rays that have travelled far have sampled faster rock and arrive earlier than a constant-velocity model predicts: the travel-time curve steepens less than linearly, and the S–P growth rate falls from $8.4\ \mathrm{km\,s^{-1}}$ near the source to about $10\ \mathrm{km\,s^{-1}}$ and then further. Beyond a few hundred kilometres the flat-earth approximation also breaks and the curvature of the sphere matters, which is why seismologists use tabulated travel-time curves from a spherical velocity model (the IASPEI or ak135 models) rather than a rule of thumb — and why the rule of thumb is still worth knowing, because it is the only way to know when the table is wrong.
+In a real crust and upper mantle, $V_P$ rises from about $6$ to $8\ \mathrm{km\,s^{-1}}$ across the Moho, so rays that have travelled far have sampled faster rock and arrive earlier than a constant-velocity model predicts: the travel-time curve rises less than linearly, and the distance per second of S–P time grows from $8.4\ \mathrm{km}$ near the source to about $10\ \mathrm{km}$ for rays in the uppermost mantle, and then further. Beyond a few hundred kilometres the flat-earth approximation also breaks and the curvature of the sphere matters, which is why seismologists use tabulated travel-time curves from a spherical velocity model (the iasp91 or ak135 models) rather than a rule of thumb — and why the rule of thumb is still worth knowing, because it is the only way to know when the table is wrong.
 :::
 :::
 
@@ -289,15 +299,15 @@ Slip deficit $= 0.8\times7\times10^{-2}\times325 = 18.2\ \mathrm{m}$. With $A = 
 $$
 M_0 = 3\times10^{10}\times1.8\times10^{11}\times18.2 = 9.8\times10^{22}\ \mathrm{N\,m}, \qquad M_\text{w} = \tfrac{2}{3}(22.99-9.1) = 9.3 .
 $$
-That is larger than any earthquake since 1900 except the 1960 Chilean event, and the assumptions are doing a lot of work: that the whole width is locked (the shallowest and deepest tens of kilometres usually creep), that $\mu$ is $30\ \mathrm{GPa}$ at $10$–$40\ \mathrm{km}$ depth in overpressured sediment, that the rupture will be a single event rather than two or three partial ones, and that the 1700 date and extent are right. The honest statement is that the segment is capable of $M_\text{w}\ 9$ and is overdue on the calendar average — which is exactly how the Cascadia and Nankai forecasts are made, and why they are expressed as probabilities over decades rather than as predictions.
+That is larger than any earthquake since 1900 except the 1960 Chilean event, and the assumptions are doing a lot of work: that the whole width is locked (the shallowest and deepest tens of kilometres usually creep), that $\mu$ is $30\ \mathrm{GPa}$ at $10$–$40\ \mathrm{km}$ depth in overpressured sediment, that the rupture will be a single event rather than two or three partial ones, and that the 1700 date and extent are right. The honest statement is that the segment is capable of $M_\text{w}\ 9$ and has stored a large part of the slip that such an event needs — which is exactly how the Cascadia and Nankai forecasts are made, and why they are expressed as probabilities over decades rather than as predictions.
 :::
 :::
 
 ::: exercise Reading a catalogue {level=3}
 A catalogue of $M_\text{w} \ge 5.0$ earthquakes in a region since 1900 contains 240 events, and the region's magnitude of completeness is $M_\text{c} = 5.0$ for 1964 onwards and $M_\text{c} = 6.0$ before that. Explain how you would estimate $b$ and $a$, and why using all 240 events with a single $M_\text{c}$ would bias the answer.
 ::: solution
-Estimate $b$ from the frequency–magnitude distribution of the *complete* part of the catalogue only — here $M \ge 5.0$ from 1964 — by fitting $\log_{10}N = a - bM$ above $M_\text{c}$, by maximum likelihood rather than by least squares on binned counts (the standard Aki–Utsu estimator, $\hat b = [\log_{10} e]^{-1}/(\bar M - (M_\text{c}-\Delta M/2))$). Then use the whole catalogue, with the time-varying $M_\text{c}$, only for the rate $a$, by counting events above a threshold that is complete for the whole period.
+Estimate $b$ from the frequency–magnitude distribution of the *complete* part of the catalogue only — here $M \ge 5.0$ from 1964 — by fitting $\log_{10}N = a - bM$ above $M_\text{c}$, by maximum likelihood rather than by least squares on binned counts (the standard Aki–Utsu estimator, $\hat b = \log_{10} e/(\bar M - (M_\text{c}-\Delta M/2))$). Then use the whole catalogue, with the time-varying $M_\text{c}$, only for the rate $a$, by counting events above a threshold that is complete for the whole period.
 
-Using all 240 events with $M_\text{c} = 5.0$ would treat the pre-1964 record as if it detected every $M\ 5$ event, when it missed most of them. The deficit of small events in the early part of the record makes the distribution look steeper, so $b$ is biased high — and a high $b$ extrapolates to *fewer* large earthquakes, which is the direction of bias that makes a hazard estimate look reassuring. This is the commonest technical error in seismic-hazard work, and it is why catalogues are published with completeness information rather than as a single list.
+Using all 240 events with $M_\text{c} = 5.0$ would treat the pre-1964 record as if it detected every $M\ 5$ event, when it missed most of them. The deficit of small events in the early part of the record makes the distribution look flatter, so $b$ is biased low — and a low $b$ exaggerates the proportion of large earthquakes, while the rate of small ones is underestimated. This is the commonest technical error in seismic-hazard work, and it is why catalogues are published with completeness information rather than as a single list.
 :::
 :::

@@ -1,4 +1,4 @@
-Every rock you have ever stood on was, at some point, a liquid that could flow. Ninety per cent of the volume of igneous rock in the crust crystallised slowly, kilometres underground, where nobody has ever seen it; the remaining tenth poured out of a vent, and most of that fell back into the sea. The rocks of the ocean floor — basalt and the layered gabbro beneath it, some $7\ \mathrm{km}$ thick and renewed along $60{,}000\ \mathrm{km}$ of ridge — are the largest single igneous body on the planet, and they are being made now, at a rate of about $20\ \mathrm{km^3\,yr^{-1}}$, in water $2{,}500\ \mathrm{m}$ deep and in complete darkness.
+The material of almost every rock you have ever stood on was, at some point, a liquid that could flow. Ninety per cent of the volume of igneous rock in the crust crystallised slowly, kilometres underground, where nobody has ever seen it; the remaining tenth poured out of a vent, most of it on the sea floor. The rocks of the ocean floor — basalt and the layered gabbro beneath it, some $7\ \mathrm{km}$ thick and renewed along $60{,}000\ \mathrm{km}$ of ridge — are the largest single igneous body on the planet, and they are being made now, at a rate of about $20\ \mathrm{km^3\,yr^{-1}}$, in water $2{,}500\ \mathrm{m}$ deep and in complete darkness.
 
 Igneous petrology asks two questions of any such rock. *What was the liquid, and where did it come from?* — a question of chemistry and of thermodynamics. *How fast did it cool, and where?* — a question of heat transfer, answered by the texture under your feet. This chapter takes the two in order, and along the way explains why a basalt and a gabbro can be chemically identical, why granite is the most silica-rich common rock rather than the most silica-rich possible rock, and why the same volcano can produce a gentle lava fountain on Tuesday and a column of ash $30\ \mathrm{km}$ high on Friday.
 
@@ -13,13 +13,13 @@ Since melting occurs when the geotherm exceeds the solidus, and the geotherm and
 :::
 
 ::: proof
-Consider the pressure–temperature plane. A rock of fixed dry composition occupies a point $(P,T)$, and melting requires $T$ to lie above the solidus curve $T_s(P)$. If the rock's path in the plane crosses that curve, one of three things must have happened: $P$ fell at nearly constant $T$ (the path moved left); $T$ rose at nearly constant $P$ (the path moved up); or the curve itself moved down onto the rock, which happens when the composition changes — by the addition of water, or of $\mathrm{CO_2}$, or by the loss of a hydrous mineral. There is no fourth term in the inequality $T > T_s(P, X_\mathrm{H_2O})$. ∎
+Consider the pressure–temperature plane. A rock of fixed dry composition occupies a point $(P,T)$, and melting requires $T$ to lie above the solidus curve $T_s(P)$. If the rock's path in the plane crosses that curve, one of three things must have happened: $P$ fell at nearly constant $T$ (the path moved left); $T$ rose at nearly constant $P$ (the path moved up); or the curve itself moved down onto the rock, which happens when the composition changes — by the addition of water, or of $\mathrm{CO_2}$, or by the breakdown of a hydrous mineral. There is no fourth term in the inequality $T > T_s(P, X_\mathrm{H_2O})$. ∎
 :::
 
 Which mechanism operates is a matter of tectonic setting, and the three map onto the three great magma types almost perfectly.
 
-- **Decompression melting of upwelling peridotite** makes basalt. Beneath mid-ocean ridges the mantle rises because the plate is being pulled apart; its temperature falls by only $0.4\ \mathrm{K\,km^{-1}}$ as it decompresses adiabatically, while the peridotite solidus rises with depth at roughly $4\ \mathrm{K\,km^{-1}}$, so the rising rock crosses its own solidus at $60$–$70\ \mathrm{km}$ and melts continuously until it stops rising. The integrated melting is $F \approx 0.2$–$0.25$, and the extracted liquid is a mid-ocean-ridge basalt (MORB). The same process, acting on a hotter, deeper upwelling, makes ocean-island basalts.
-- **Flux melting** makes the andesites and arc basalts of subduction zones. Water carried down in the slab is expelled from hydrous minerals between $80$ and $150\ \mathrm{km}$ depth; rising into the overlying wedge it lowers the peridotite solidus by $100$–$200\ ^\circ\mathrm{C}$, and the wedge melts at a temperature the wedge already has. Water-saturated granitic systems melt $200$–$300\ ^\circ\mathrm{C}$ cooler than dry ones, which is why the deep crust beneath magmatic arcs is wet and melt-prone.
+- **Decompression melting of upwelling peridotite** makes basalt. Beneath mid-ocean ridges the mantle rises because the plate is being pulled apart; its temperature falls by only $0.4\ \mathrm{K\,km^{-1}}$ as it decompresses adiabatically, while the peridotite solidus rises with depth at roughly $4\ \mathrm{K\,km^{-1}}$, so the rising rock crosses its own solidus at $60$–$70\ \mathrm{km}$ and melts continuously until it stops rising. The melt fraction reaches $F \approx 0.2$ at the top of the melting column and averages about $0.1$, and the extracted liquid is a mid-ocean-ridge basalt (MORB). The same process, acting on a hotter, deeper upwelling, makes ocean-island basalts.
+- **Flux melting** makes the andesites and arc basalts of subduction zones. Water carried down in the slab is expelled from hydrous minerals between $80$ and $150\ \mathrm{km}$ depth; rising into the overlying wedge it lowers the peridotite solidus by as much as several hundred degrees, and the wedge melts at a temperature the wedge already has. Water-saturated granitic systems melt $200$–$300\ ^\circ\mathrm{C}$ cooler than dry ones, which is why the deep crust beneath magmatic arcs is wet and melt-prone.
 - **Heat-driven melting** makes the large silicic provinces and the crustal granites. A basaltic magma rising into the lower crust carries roughly $1\times10^{18}\ \mathrm{J}$ per $\mathrm{km^3}$ of latent heat alone, enough to melt several tenths of a cubic kilometre of country rock for every cubic kilometre it emplaces.
 
 ::: example How much energy does it take to make a cubic kilometre of magma? {#ex-heat}
@@ -31,7 +31,7 @@ $$
 $$
 so $1.8\times10^{18}\ \mathrm{J}$ per $\mathrm{km^3}$ — about $0.3\%$ of the world's annual primary energy consumption, delivered by nature into a few cubic kilometres of crust.
 
-One cubic kilometre of crystallising basalt supplies $2700\times10^{9}\times\left(4\times10^{5} + 1100\times400\right) = 2.1\times10^{18}\ \mathrm{J}$. The two numbers are within $15\%$ of each other, which is the whole reason heat-driven crustal melting is credible: one cubic kilometre of intruding basalt can melt roughly one cubic kilometre of crust, and the geology of layered intrusions and of the contact aureoles of batholiths shows that it happens. What it cannot do is melt *ten* cubic kilometres without a sustained supply of basalt — which is why large silicic magmas are found above long-lived hotspots and arcs, not in single events.
+One cubic kilometre of crystallising basalt supplies $2700\times10^{9}\times\left(4\times10^{5} + 1100\times400\right) = 2.3\times10^{18}\ \mathrm{J}$. The two numbers are within about $25\%$ of each other, which is the whole reason heat-driven crustal melting is credible: one cubic kilometre of intruding basalt can melt roughly one cubic kilometre of crust, and the geology of layered intrusions and of the contact aureoles of batholiths shows that it happens. What it cannot do is melt *ten* cubic kilometres without a sustained supply of basalt — which is why large silicic magmas are found above long-lived hotspots and arcs, not in single events.
 :::
 :::
 
@@ -42,29 +42,29 @@ One cubic kilometre of crystallising basalt supplies $2700\times10^{9}\times\lef
 :::
 
 ::: proposition Crystal size records time, not temperature {#prop-grainsize}
-In the diffusion-controlled regime relevant to crustal melts, the radius a crystal can reach in time $t$ scales as
+In the diffusion-controlled regime, the radius a crystal can reach in time $t$ scales as
 $$
 R \sim \sqrt{D t},
 $$
-where $D \sim 10^{-18}\ \mathrm{m^2\,s^{-1}}$ is a typical diffusion coefficient for network-forming cations in a cooling melt or a wet crystal mush. Grains of a millimetre therefore require about $10^5$ years of growth, and centimetre-scale grains $10^6$–$10^7$ years.
+where $D$ is the diffusion coefficient of the slowest species the crystal needs; $D \sim 10^{-14}\ \mathrm{m^2\,s^{-1}}$ is a representative value for network-forming cations in a wet silicic melt. Grains of a millimetre therefore require years to decades of growth, and centimetre-scale grains centuries.
 :::
 
 ::: proof
-Growth limited by diffusion of the slowest necessary species gives the parabolic law $R^2 = kDt$ with $k$ a dimensionless growth factor of order unity (a diffusion-controlled growth law of this form is the same mathematics as Fourier cooling of a hot plate, developed in the [Physics Atlas](/a/physics/)). With $D = 10^{-18}\ \mathrm{m^2\,s^{-1}}$ and $t = 10^5\ \mathrm{yr} = 3.2\times10^{12}\ \mathrm{s}$, $R = \sqrt{3.2\times10^{-6}} = 1.8\ \mathrm{mm}$; for $10^6\ \mathrm{yr}$, $R = 5.6\ \mathrm{mm}$. To grow a $1\ \mathrm{cm}$ crystal needs about $3\times10^6\ \mathrm{yr}$.
+Growth limited by diffusion of the slowest necessary species gives the parabolic law $R^2 = kDt$ with $k$ a dimensionless growth factor of order unity (a diffusion-controlled growth law of this form is the same mathematics as Fourier cooling of a hot plate, developed in the [Physics Atlas](/a/physics/)). With $D = 10^{-14}\ \mathrm{m^2\,s^{-1}}$ and $t = 10\ \mathrm{yr} = 3.2\times10^{8}\ \mathrm{s}$, $R = \sqrt{3.2\times10^{-6}} = 1.8\ \mathrm{mm}$; for $100\ \mathrm{yr}$, $R = 5.6\ \mathrm{mm}$. To grow a $1\ \mathrm{cm}$ crystal needs about $300\ \mathrm{yr}$.
 
-Two consequences. First, a hand specimen with centimetre crystals is a *clock*: its host intrusion was hot for millions of years, which rules out any model in which batholiths are emplaced in decades. Second, crystal size is set by the time available, not by how hot it was: a hot rock that cooled fast is fine-grained, and a cool one that cooled slowly is coarse. Where you see both coarse crystals and glass in one outcrop — a porphyritic obsidian, a granite with megacrysts — you are seeing two timescales in one hand specimen, and the petrologist's job is to separate them. ∎
+Two consequences. First, a hand specimen with centimetre crystals is a *clock*: its host intrusion stayed partly molten for centuries at least, which rules out any model in which the rock froze within months. (Water-rich pegmatites, in which diffusion is far faster and nuclei are few, are the exception.) Second, crystal size is set by the time available, not by how hot it was: a hot rock that cooled fast is fine-grained, and a cool one that cooled slowly is coarse. Where you see both coarse crystals and glass in one outcrop — a porphyritic obsidian, a granite with megacrysts — you are seeing two timescales in one hand specimen, and the petrologist's job is to separate them. ∎
 :::
 
 ::: example How long does a sill take to freeze? {#ex-cooling}
-:::
 Estimate the conductive cooling time of a magma body of half-thickness $L$ using $t \sim L^2/\kappa$ with thermal diffusivity $\kappa = 10^{-6}\ \mathrm{m^2\,s^{-1}}$, for $L = 1\ \mathrm{m}$, $100\ \mathrm{m}$ and $1\ \mathrm{km}$.
 ::: solution
 $$
-t \approx \frac{L^2}{\kappa} = \{3\times10^{4},\ 3\times10^{8},\ 3\times10^{9}\}\ \mathrm{s} = \{0.03,\ 300,\ 30{,}000\}\ \mathrm{yr}.
+t \approx \frac{L^2}{\kappa} = \{10^{6},\ 10^{10},\ 10^{12}\}\ \mathrm{s} = \{0.03,\ 300,\ 30{,}000\}\ \mathrm{yr}.
 $$
-A metre-wide dyke freezes in weeks, which is why dyke margins are glassy and their centres aphanitic. A $200\ \mathrm{m}$ sill takes centuries, and a $2\ \mathrm{km}$ pluton takes tens of thousands of years — consistent with the crystal sizes of [[#prop-grainsize]], and with the U–Pb crystallisation ages measured across large layered intrusions, which resolve cooling intervals of $10^5$ years or more.
+A dyke two metres wide freezes in about two weeks, which is why dyke margins are glassy and their centres aphanitic. A $200\ \mathrm{m}$ sill takes centuries, and a $2\ \mathrm{km}$ pluton takes tens of thousands of years — consistent with the crystal sizes of [[#prop-grainsize]], and with the U–Pb crystallisation ages measured across large layered intrusions, which resolve cooling intervals of $10^5$ years or more.
 
 The scaling is the useful part: cooling time goes as the *square* of size. A body ten times thicker takes a hundred times longer to freeze, which is why only large intrusions are coarse-grained and why the whole of the oceanic crust — whose lower $5\ \mathrm{km}$ is a gabbro that cooled over centuries to millennia near a ridge axis — is the exception that proves the rule: it is being reheated from below as fast as it loses heat above.
+:::
 :::
 
 ::: svg
@@ -107,7 +107,7 @@ caption: A shallow magmatic system, drawn to a vertical scale of a few kilometre
   <text class="lab" x="250" y="322">pluton (gabbro/granite)</text>
   <text class="thin" x="8" y="20">glass, ash: quenched in seconds to days</text>
   <text class="thin" x="8" y="36">aphyric to porphyritic: years to centuries</text>
-  <text class="thin" x="572" y="200">coarse: 10⁵–10⁶ yr</text>
+  <text class="thin" x="572" y="200">coarse: 10⁴–10⁶ yr</text>
 </svg>
 :::
 
@@ -132,14 +132,14 @@ and it is the single best index of how much a basalt has evolved: mantle-derived
 | silica-undersaturated | any, no quartz | nephelinite, leucitite | essexite, nepheline syenite | feldspathoids instead of feldspar/quartz |
 
 ::: example Magnesium number, and what it means {#ex-mgno}
-:::
 A basalt contains $8.0\%$ $\mathrm{MgO}$ and $10.0\%$ $\mathrm{FeO}$ (total iron reported as $\mathrm{FeO}$). Compute its $\mathrm{Mg}\#$ and say whether it is a primary mantle liquid.
 ::: solution
 Moles per $100\ \mathrm{g}$: $\mathrm{Mg} = 8.0/40.30 = 0.199$; $\mathrm{Fe} = 10.0/71.85 = 0.139$. Hence
 $$
 \mathrm{Mg}\# = 100\times\frac{0.199}{0.199+0.139} = 59 .
 $$
-A liquid in equilibrium with mantle olivine ($F_{\#}\approx0.90$) has $\mathrm{Mg}\# \approx 70$, because magnesium is preferred into olivine by a factor of about five. At 59 this basalt has lost roughly a fifth of its magnesium and iron to olivine crystallisation: it is a differentiated, not a primary, liquid. The point of the exercise is that a single number, computed in thirty seconds from an analysis, tells you how far the rock is from its parent — which is why $\mathrm{Mg}\#$ appears on almost every igneous plot you will ever see.
+A liquid in equilibrium with mantle olivine ($\mathrm{Fo}\approx90$) has $\mathrm{Mg}\# \approx 70$, because olivine prefers magnesium to iron by a factor of about three. At 59 this basalt has lost roughly half of its magnesium, but only about a fifth of its iron, to olivine crystallisation: it is a differentiated, not a primary, liquid. The point of the exercise is that a single number, computed in thirty seconds from an analysis, tells you how far the rock is from its parent — which is why $\mathrm{Mg}\#$ appears on almost every igneous plot you will ever see.
+:::
 :::
 
 ::: warning "Dark-coloured rocks are mafic, light-coloured rocks are felsic"
@@ -149,33 +149,33 @@ Colour is a useful first impression and a frequent lie. A fine-grained basalt ca
 ## Bowen's reaction series: why one magma makes many rocks
 
 ::: theorem Bowen's reaction series {#thm-bowen}
-As a basaltic liquid cools, minerals crystallise in a definite sequence: olivine first, then Ca-rich plagioclase and clinopyroxene, then Fe–Ti oxides, amphibole, and finally biotite, muscovite and quartz; the residual liquid moves steadily from mafic to felsic in composition. Two series run together — a *discontinuous* series in the structures of the ferromagnesian minerals (isolated tetrahedra → chains → sheets → framework) and a *continuous* series in plagioclase, whose composition changes from anorthite $\mathrm{CaAl_2Si_2O_8}$ to albite $\mathrm{NaAlSi_3O_8}$.
+As a basaltic liquid cools, minerals crystallise in a definite sequence: olivine first, then Ca-rich plagioclase and clinopyroxene, then Fe–Ti oxides, amphibole, and finally biotite, alkali feldspar, muscovite and quartz; the residual liquid moves steadily from mafic to felsic in composition. Two series run together — a *discontinuous* series in the structures of the ferromagnesian minerals (isolated tetrahedra → chains → sheets → framework) and a *continuous* series in plagioclase, whose composition changes from anorthite $\mathrm{CaAl_2Si_2O_8}$ to albite $\mathrm{NaAlSi_3O_8}$.
 :::
 
 ::: proof
-This is an experimental result, established by Norman Bowen between 1914 and 1928 by heating and quenching powdered rocks and counting the phases that appeared, and it follows thermodynamically from the phase rule of [[physical-geology/minerals#thm-phaserule]] applied to a multi-component system: at each temperature the assemblage with the lowest Gibbs energy is stable, and as $T$ falls the stability fields are crossed in a fixed order at fixed pressure. The *direction* of the chemical evolution can be seen without thermodynamics. Olivine, $(\mathrm{Mg,Fe})_2\mathrm{SiO_4}$, takes up magnesium and iron but no silicon, aluminium, sodium or potassium; so does pyroxene, which takes a little more silicon. Every kilogram of these minerals that is removed from the liquid therefore leaves the liquid relatively enriched in silica and in the alkalis, and the residual melt must move towards the feldspar and quartz compositions. The reaction series is the statement of that book-keeping, mineral by mineral. ∎
+This is an experimental result, established by Norman Bowen between 1914 and 1928 by heating and quenching powdered rocks and counting the phases that appeared, and it follows thermodynamically from the phase rule of [[physical-geology/minerals#thm-phaserule]] applied to a multi-component system: at each temperature the assemblage with the lowest Gibbs energy is stable, and as $T$ falls the stability fields are crossed in a fixed order at fixed pressure. The *direction* of the chemical evolution can be seen without thermodynamics. Olivine, $(\mathrm{Mg,Fe})_2\mathrm{SiO_4}$, takes up magnesium and iron with relatively little silicon and no aluminium, sodium or potassium; so does pyroxene, which takes rather more silicon. Every kilogram of these minerals that is removed from the liquid therefore leaves the liquid relatively enriched in silica and in the alkalis, and the residual melt must move towards the feldspar and quartz compositions. The reaction series is the statement of that book-keeping, mineral by mineral. ∎
 :::
 
-The consequence is **fractional crystallisation**: if crystals settle out or are mechanically separated from the liquid, the liquid's composition evolves along a *liquid line of descent*, and one parent magma yields a suite of rocks. This is the mechanism of the great layered intrusions — the Bushveld, Skaergaard, Stillwater — where the sequence of layers is the reaction series frozen in place, tens of kilometres across, and where chromitite and magnetite layers are the world's sources of chromium and platinum.
+The consequence is **fractional crystallisation**: if crystals settle out or are mechanically separated from the liquid, the liquid's composition evolves along a *liquid line of descent*, and one parent magma yields a suite of rocks. This is the mechanism of the great layered intrusions — the Bushveld, Skaergaard, Stillwater — where the sequence of layers is the reaction series frozen in place, up to hundreds of kilometres across, and where chromitite layers and sulphide-bearing reefs are the world's main sources of chromium and platinum.
 
 ::: example Reading a liquid line of descent {#ex-liquidline}
-:::
-A basaltic liquid is $50\%$ $\mathrm{SiO_2}$. It crystallises olivine of composition $(\mathrm{Mg}_{0.9}\mathrm{Fe}_{0.1})_2\mathrm{SiO}_{4}$, which contains $29.6\%$ $\mathrm{SiO_2}$ by weight. If $10\%$ of the liquid crystallises as that olivine and is removed, what is the silica content of the residual liquid?
+A basaltic liquid is $50\%$ $\mathrm{SiO_2}$. It crystallises olivine of composition $(\mathrm{Mg}_{0.9}\mathrm{Fe}_{0.1})_2\mathrm{SiO}_{4}$, which contains $40.9\%$ $\mathrm{SiO_2}$ by weight. If $10\%$ of the liquid crystallises as that olivine and is removed, what is the silica content of the residual liquid?
 ::: solution
-Work per $100\ \mathrm{g}$ of liquid: $50\ \mathrm{g}$ of $\mathrm{SiO_2}$ initially. $10\ \mathrm{g}$ of olivine is removed, containing $2.96\ \mathrm{g}$ of $\mathrm{SiO_2}$. The residual $90\ \mathrm{g}$ of liquid therefore contains $47.04\ \mathrm{g}$ of $\mathrm{SiO_2}$, i.e.
+Work per $100\ \mathrm{g}$ of liquid: $50\ \mathrm{g}$ of $\mathrm{SiO_2}$ initially. $10\ \mathrm{g}$ of olivine is removed, containing $4.09\ \mathrm{g}$ of $\mathrm{SiO_2}$. The residual $90\ \mathrm{g}$ of liquid therefore contains $45.91\ \mathrm{g}$ of $\mathrm{SiO_2}$, i.e.
 $$
-\mathrm{SiO_2} = \frac{47.04}{90} = 52.3\% .
+\mathrm{SiO_2} = \frac{45.91}{90} = 51.0\% .
 $$
-Ten per cent of olivine crystallisation has moved the liquid across the mafic/intermediate boundary. Remove $30\%$ of olivine and the liquid reaches $57\%$; add pyroxene, which is richer in silica still, and the liquid can reach granitic compositions only if the *whole* mafic fraction has been removed somewhere. That is the mass-balance reason for the existence of layered intrusions and for the observation that the Earth's crust is andesitic rather than basaltic: for every cubic kilometre of evolved magma there is a cubic kilometre of hidden mafic cumulate.
+Ten per cent of olivine crystallisation has moved the liquid half of the way to the mafic/intermediate boundary. Remove $30\%$ of olivine and the liquid reaches $54\%$; add pyroxene, which is richer in silica still, and the liquid can reach granitic compositions only if the *whole* mafic fraction has been removed somewhere. That is the mass-balance reason for the existence of layered intrusions and for the observation that the Earth's crust is andesitic rather than basaltic: for every cubic kilometre of evolved magma there is a cubic kilometre of hidden mafic cumulate.
+:::
 :::
 
 ::: widget plot
-f: (50 - s*x)/(100 - x)*100
+f: (50 - s*x/100)/(100 - x)*100
 x: 0, 60
 y: 45, 70
-sliders: s=30:10:60:1
-labels: SiO2 of the residual liquid
-caption: Silica content of a residual liquid as a function of the weight per cent of crystals removed, for crystals containing $s\%$ $\mathrm{SiO_2}$ (the slider). With $s = 30$ — olivine plus a little plagioclase — the curve rises from $50\%$ to $60\%$ by $40\%$ crystallisation. Set $s = 50$, the silica content of the liquid itself: the curve goes flat, and you have just discovered why the composition of a rock does not change if the crystals have the same composition as the liquid. Fractional crystallisation is only a differentiation mechanism when the crystals are *different* from the melt.
+sliders: s=41:10:60:1
+labels: \mathrm{SiO_2}\text{ of the residual liquid}
+caption: Silica content of a residual liquid as a function of the weight per cent of crystals removed, for crystals containing $s\%$ $\mathrm{SiO_2}$ (the slider). With $s = 41$ — magnesian olivine — the curve rises from $50\%$ to $56\%$ by $40\%$ crystallisation. Set $s = 50$, the silica content of the liquid itself: the curve goes flat, and you have just discovered why the composition of a rock does not change if the crystals have the same composition as the liquid. Fractional crystallisation is only a differentiation mechanism when the crystals are *different* from the melt.
 :::
 
 ## Where magmas are made, and what they become
@@ -208,7 +208,7 @@ Water does two jobs at once: it depresses the solidus, so melting begins deeper 
 :::
 
 ::: history
-The problem of igneous rocks was the first great argument of geology. The Neptunists, led by Abraham Werner at Freiberg, held that all rocks including basalt and granite had precipitated from a global ocean; the Vulcanists, of whom James Hutton was the first to argue it from field evidence at Salisbury Crags in the 1780s, held that granite had been molten. Hutton's case was observational — granite intrudes the sedimentary piles, sends veins into them, and bakes them — and it won. But the mechanism had to wait for the laboratory. Norman Lloyd Bowen, working at the Geophysical Laboratory in Washington with thermocouples and furnaces that reached $1400\ ^\circ\mathrm{C}$, spent 1914 to 1928 heating powders of natural and synthetic rock, quenching them in mercury, and counting phases under the microscope; his *Reaction in Silicate Melts* (1928) is the founding text of experimental petrology and one of the very few cases in which a whole subdiscipline is the work of one person's benchcraft. Reginald Daly's *Igneous Rocks and the Depths of the Earth* (1933) then assembled the world's chemical analyses into the patterns — the abundance of andesite in arcs, the scarcity of intermediate compositions on ocean floors — that plate tectonics explained thirty-five years later.
+The problem of igneous rocks was the first great argument of geology. The Neptunists, led by Abraham Werner at Freiberg, held that all rocks including basalt and granite had precipitated from a global ocean; the Plutonists, led by James Hutton, who argued from field evidence at Glen Tilt and Salisbury Crags in the 1780s, held that granite and basalt had been molten. Hutton's case was observational — granite intrudes the sedimentary piles, sends veins into them, and bakes them — and it won. But the mechanism had to wait for the laboratory. Norman Lloyd Bowen, working at the Geophysical Laboratory in Washington with thermocouples and furnaces that reached $1400\ ^\circ\mathrm{C}$, spent 1914 to 1928 heating powders of natural and synthetic rock, quenching them in mercury, and counting phases under the microscope; his *The Evolution of the Igneous Rocks* (1928) is the founding text of experimental petrology and one of the very few cases in which a whole subdiscipline is the work of one person's benchcraft. Reginald Daly's *Igneous Rocks and the Depths of the Earth* (1933) then assembled the world's chemical analyses into the patterns — the abundance of andesite in arcs, the scarcity of intermediate compositions on ocean floors — that plate tectonics explained thirty-five years later.
 :::
 
 ## Where this leads
@@ -219,7 +219,7 @@ Texture and composition are the vocabulary for [[physical-geology/volcanoes]], w
 - Igneous rocks are frozen liquids, and their two independent messages are composition (source and process) and texture (cooling rate and depth).
 - Rocks melt by decompression, by flux with water, or by heating — and those three mechanisms map onto ridges and plumes, subduction zones, and crustal granites respectively.
 - Melting is a range, not a temperature; always state pressure and water activity with a solidus.
-- Crystal size is a clock: millimetre grains need about $10^5$ years, centimetre grains $10^6$, and cooling time scales as the square of the body's thickness.
+- Crystal size is a clock: millimetre grains need years to decades, centimetre grains centuries, and cooling time scales as the square of the body's thickness.
 - Naming a rock means naming texture and composition; $\mathrm{Mg}\#$ and $\mathrm{SiO_2}$ do most of the work, and colour does neither reliably.
 - Bowen's reaction series explains how one magma yields many rocks: crystals that are chemically different from their liquid, removed from it, drive the residual liquid towards granite.
 - For every cubic kilometre of evolved magma there is a hidden cubic kilometre of mafic cumulate — a mass-balance requirement, not a guess.
@@ -229,9 +229,9 @@ Texture and composition are the vocabulary for [[physical-geology/volcanoes]], w
 ## Exercises
 
 ::: exercise Naming rocks {level=1 check="2"}
-Match each description to a rock name — basalt, gabbro, rhyolite, peridotite — and state how many textural and how many compositional decisions you used: (a) coarse-grained, dark, olivine + pyroxene, no feldspar visible; (b) aphanitic, black, with olivine phenocrysts; (c) coarse-grained, pink, quartz and feldspar; (d) aphanitic, glassy groundmass, flow banding.
+Match each description to a rock name — basalt, gabbro, granite, rhyolite, peridotite — and state how many decisions (textural plus compositional) each name took: (a) coarse-grained, dark, olivine + pyroxene, no feldspar visible; (b) aphanitic, black, with olivine phenocrysts; (c) coarse-grained, pink, quartz and feldspar; (d) aphanitic, glassy groundmass, flow banding.
 ::: solution
-(a) peridotite — ultramafic composition, phaneritic. (b) basalt — mafic, porphyritic aphanitic. (c) granite, not rhyolite: the texture is coarse, so it is the plutonic name. (d) rhyolite (or obsidian if essentially glassy) — felsic texture and glassy quench. Two decisions each time: composition and texture. Note that (c) is the trap: "granite" and "rhyolite" can have identical chemistry.
+(a) peridotite — ultramafic composition, phaneritic. (b) basalt — mafic, porphyritic aphanitic. (c) granite, not rhyolite: the texture is coarse, so it is the plutonic name. (d) rhyolite (or obsidian if essentially glassy) — felsic composition and glassy quench. Two decisions each time: composition and texture. Note that (c) is the trap: "granite" and "rhyolite" can have identical chemistry.
 :::
 :::
 
@@ -243,14 +243,14 @@ $t = 2.5^2/(5\times10^{-7}) = 1.25\times10^{7}\ \mathrm{s} = 0.40\ \mathrm{yr}$.
 :::
 
 ::: exercise Magnesium number {level=1 check="71"}
-A picrite contains $16.0\%$ $\mathrm{MgO}$ and $7.0\%$ $\mathrm{FeO}$ (total iron as $\mathrm{FeO}$). Compute its $\mathrm{Mg}\#$.
+A picrite contains $16.0\%$ $\mathrm{MgO}$ and $11.7\%$ $\mathrm{FeO}$ (total iron as $\mathrm{FeO}$). Compute its $\mathrm{Mg}\#$.
 ::: solution
-Moles per $100\ \mathrm{g}$: $\mathrm{Mg} = 0.397$, $\mathrm{Fe} = 0.0974$. $\mathrm{Mg}\# = 100\times0.397/0.494 = 71$. This is in the range of a primary liquid in equilibrium with mantle olivine, which is consistent with the picrite's olivine-rich phenocryst cargo.
+Moles per $100\ \mathrm{g}$: $\mathrm{Mg} = 0.397$, $\mathrm{Fe} = 0.163$. $\mathrm{Mg}\# = 100\times0.397/0.560 = 71$. This is in the range of a primary liquid in equilibrium with mantle olivine, which is consistent with the picrite's olivine-rich phenocryst cargo.
 :::
 :::
 
 ::: exercise Viscosity and eruption {level=2 check="4.1"}
-Model the viscosity of a rhyolitic melt by an Arrhenius law with activation energy $E = 500\ \mathrm{kJ\,mol^{-1}}$. By what factor does viscosity increase when the melt cools from $1200\ ^\circ\mathrm{C}$ to $800\ ^\circ\mathrm{C}$?
+Model the viscosity of a rhyolitic melt by an Arrhenius law with activation energy $E = 500\ \mathrm{kJ\,mol^{-1}}$. By what factor does viscosity increase when the melt cools from $1200\ ^\circ\mathrm{C}$ to $800\ ^\circ\mathrm{C}$? (Enter the factor in units of $10^6$.)
 ::: solution
 $$
 \frac{\eta_2}{\eta_1} = \exp\left[\frac{E}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right)\right] = \exp\left[\frac{5\times10^{5}}{8.314}\left(\frac{1}{1073} - \frac{1}{1473}\right)\right] = e^{15.2} = 4.1\times10^{6}.
@@ -260,26 +260,26 @@ A drop of $400\ ^\circ\mathrm{C}$ raises the viscosity by nearly seven orders of
 :::
 
 ::: exercise Buoyancy of a melt {level=2 check="123"}
-Mafic melt has $\rho = 2650\ \mathrm{kg\,m^{-3}}$ and the surrounding mantle peridotite $2900\ \mathrm{kg\,m^{-3}}$. Find the excess pressure a $50\ \mathrm{km}$ column of such melt would generate, and explain why melt nevertheless accumulates in long-lived mush zones rather than rising to the surface in a continuous stream.
+Mafic melt has $\rho = 2650\ \mathrm{kg\,m^{-3}}$ and the surrounding mantle peridotite $2900\ \mathrm{kg\,m^{-3}}$. Find the excess pressure a $50\ \mathrm{km}$ column of such melt would generate, in $\mathrm{MPa}$, and explain why melt nevertheless accumulates in long-lived mush zones rather than rising to the surface in a continuous stream.
 ::: solution
 $$
 \Delta P = \Delta\rho\, g\, h = 250\times9.81\times5\times10^{4} = 1.23\times10^{8}\ \mathrm{Pa} = 123\ \mathrm{MPa}.
 $$
-That is far more than the fracture toughness of the crust requires, so ascent by dyking is easy once a melt fraction is connected. What limits continuous ascent is *extraction*: at melt fractions below about $15$–$20\%$ the liquid is isolated at grain corners and cannot form an interconnected network, so it migrates only by slow compaction or by fracturing of the mush. Magma ascent is therefore episodic and controlled by the permeability threshold, not by the buoyancy, which is why eruptions are pulses rather than a drizzle.
+That is far more than the tensile strength of the crust, so ascent by dyking is easy once a melt fraction is connected. What limits continuous ascent is *extraction*: at melt fractions of a few per cent the liquid sits in thin, poorly connected channels along the grain edges, so it migrates only by slow compaction or by fracturing of the mush. Magma ascent is therefore episodic and controlled by the permeability of the mush, not by the buoyancy, which is why eruptions are pulses rather than a drizzle.
 :::
 :::
 
-::: exercise Fractional crystallisation, quantitatively {level=2 check="58.7"}
-Using the method of [[#ex-liquidline]], find the silica content of the liquid remaining after $30\%$ of olivine ($29.6\%$ $\mathrm{SiO_2}$) has crystallised from a $50\%$ $\mathrm{SiO_2}$ basaltic liquid.
+::: exercise Fractional crystallisation, quantitatively {level=2 check="53.9"}
+Using the method of [[#ex-liquidline]], find the silica content of the liquid remaining after $30\%$ of olivine ($40.9\%$ $\mathrm{SiO_2}$) has crystallised from a $50\%$ $\mathrm{SiO_2}$ basaltic liquid.
 ::: solution
-Per $100\ \mathrm{g}$: $50\ \mathrm{g}$ of $\mathrm{SiO_2}$, minus $30\times0.296 = 8.88\ \mathrm{g}$, leaves $41.12\ \mathrm{g}$ in $70\ \mathrm{g}$ of liquid: $58.7\%$. The liquid has crossed into the andesite field, and this is exactly the composition that dominates the exposed crust of the continents — which is the strongest single argument that continental crust is not primary mantle melt but the differentiated residue of basalt.
+Per $100\ \mathrm{g}$: $50\ \mathrm{g}$ of $\mathrm{SiO_2}$, minus $30\times0.409 = 12.27\ \mathrm{g}$, leaves $37.73\ \mathrm{g}$ in $70\ \mathrm{g}$ of liquid: $53.9\%$. The liquid has just crossed into the intermediate field, as a basaltic andesite. The average continental crust, at about $60\%$, lies further along the same path — which is a strong argument that continental crust is not primary mantle melt but the differentiated product of basalt.
 :::
 :::
 
 ::: exercise Deriving the phase-rule consequence {level=3}
 For a system of $C$ components and $P$ phases, show that at fixed pressure a eutectic (three phases, two components) has no degrees of freedom, and use this to explain why the "melting temperature of granite" is not a well-posed question while the solidus of a specified rock at specified pressure and water activity is.
 ::: solution
-$F = C - P + 2$; fixing pressure removes one degree, so $F = C - P + 1$. For $C = 2$, $P = 3$: $F = 0$, an invariant point — one temperature, one liquid composition. For a real crustal rock, $C \approx 8$–$10$ (the oxides $\mathrm{SiO_2}$, $\mathrm{Al_2O_3}$, $\mathrm{FeO}$, $\mathrm{MgO}$, $\mathrm{CaO}$, $\mathrm{Na_2O}$, $\mathrm{K_2O}$, $\mathrm{H_2O}$), and with five or six phases coexisting $F \approx 3$–$5$ even at fixed pressure: melting occurs over a range of temperature, with the liquid composition changing continuously along it.
+$F = C - P + 2$; fixing pressure removes one degree, so $F = C - P + 1$. For $C = 2$, $P = 3$: $F = 0$, an invariant point — one temperature, one liquid composition. For a real crustal rock, $C \approx 8$–$10$ (the oxides $\mathrm{SiO_2}$, $\mathrm{Al_2O_3}$, $\mathrm{FeO}$, $\mathrm{MgO}$, $\mathrm{CaO}$, $\mathrm{Na_2O}$, $\mathrm{K_2O}$, $\mathrm{H_2O}$), and with five or six phases coexisting $F \approx 3$–$6$ even at fixed pressure: melting occurs over a range of temperature, with the liquid composition changing continuously along it.
 
 So the question "at what temperature does granite melt?" has no answer unless the pressure, the water activity and the position along the melting interval are specified — the last because "melting" can mean the first drop of liquid or the last crystal to disappear, and those differ by $100\ ^\circ\mathrm{C}$ or more. The well-posed version is: "the temperature of the solidus of this analysed rock, at $P_\mathrm{H_2O} = 3\ \mathrm{kbar}$, water-saturated", which is a measurement that different laboratories reproduce to a few degrees.
 :::
@@ -288,9 +288,9 @@ So the question "at what temperature does granite melt?" has no answer unless th
 ::: exercise A crystal-size dataset {level=3}
 The radii of olivine crystals in a suite of layered cumulates were measured, and the squares of the radii are plotted against the crystallisation ages of the layers (from U–Pb on zircon). The points define a straight line of slope $3.1\times10^{-11}\ \mathrm{m^2\,yr^{-1}}$ through the origin. Interpret the slope, and estimate $D$.
 ::: solution
-$R^2 = kDt$ with $k$ of order unity predicts exactly a straight line through the origin in $R^2$ against $t$, so the data support diffusion-controlled growth. The slope gives $kD = 3.1\times10^{-11}\ \mathrm{m^2\,yr^{-1}} = 9.8\times10^{-19}\ \mathrm{m^2\,s^{-1}}$.
+$R^2 = kDt$ with $k$ of order unity predicts exactly a straight line through the origin in $R^2$ against $t$, so the data are consistent with diffusion-controlled growth. The slope gives $kD = 3.1\times10^{-11}\ \mathrm{m^2\,yr^{-1}} = 9.8\times10^{-19}\ \mathrm{m^2\,s^{-1}}$.
 
-Taking $k \approx 1$ gives $D \approx 1\times10^{-18}\ \mathrm{m^2\,s^{-1}}$, the value used in [[#prop-grainsize]] — and that agreement is the puzzle, not the payoff. Diffusion of network cations through a silicate melt at magmatic temperature is $10^{-9}$–$10^{-12}\ \mathrm{m^2\,s^{-1}}$, a thousand to a million times faster, so crystal growth in a cumulate is *not* limited by transport through the liquid: it is limited by the interface reaction at the growing face, or by diffusion through the boundary layer of already-grown crystal, or the crystals are coarsening (Ostwald ripening) rather than growing freely. The transferable lesson is that the *exponent* is the robust information — $R^2 \propto t$ diagnoses a diffusion- or interface-controlled regime whatever the constant — and that an apparent diffusion coefficient measured from a texture is a statement about the slowest step in the chain, not about the melt.
+Taking $k \approx 1$ gives $D \approx 1\times10^{-18}\ \mathrm{m^2\,s^{-1}}$, ten thousand times smaller than the value used in [[#prop-grainsize]] — and that mismatch is the point. Diffusion of network cations through a basaltic melt at magmatic temperature is $10^{-10}$–$10^{-12}\ \mathrm{m^2\,s^{-1}}$, a million or more times faster than the slope implies, so crystal growth in these cumulates was *not* limited by transport through the liquid: it was limited by diffusion through already-grown crystal, or the crystals were coarsening (Ostwald ripening) rather than growing freely. The transferable lesson is that the *exponent* is the robust information — $R^2 \propto t$ points to diffusion control or to interface-limited coarsening, whereas free growth limited by the interface would give $R \propto t$ — and that an apparent diffusion coefficient measured from a texture is a statement about the slowest step in the chain, not about the melt.
 :::
 :::
 
