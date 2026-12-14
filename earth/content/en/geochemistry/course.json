@@ -107,7 +107,7 @@
     {
       "year": 1913,
       "title": "Soddy invents the isotope",
-      "detail": "Frederick Soddy, working with Ernest Rutherford and William Ramsay on the radioactive elements, proposes that atoms of the same element may differ in mass and names them isotopes; the concept makes possible every radiometric date ever measured.",
+      "detail": "Frederick Soddy, who had worked with Ernest Rutherford and William Ramsay on the radioactive elements, proposes that atoms of the same element may differ in mass and names them isotopes; the concept makes possible every radiometric date ever measured.",
       "people": [
         "Frederick Soddy",
         "Ernest Rutherford"
@@ -140,7 +140,7 @@
     {
       "year": 1956,
       "title": "The age of the Earth, and the chondritic reference",
-      "detail": "Clair Patterson determines the lead isotope evolution of the Earth and, using the Canyon Diablo troilite as a cogenetic reference, obtains 4.55 billion years for the age of the Solar System — and in the same work demonstrates the lead contamination of the modern environment.",
+      "detail": "Clair Patterson determines the lead isotope evolution of the Earth and, using the Canyon Diablo troilite as a cogenetic reference, obtains 4.55 billion years for the age of the Earth and the Solar System; his later work demonstrates the lead contamination of the modern environment.",
       "people": [
         "Clair Patterson"
       ]
@@ -150,12 +150,12 @@
       "title": "Rare earth elements become a tool",
       "detail": "Haskin and colleagues publish a consistent set of rare-earth abundances and normalisation values, and Frey and colleagues show how the resulting patterns fingerprint partial melting and crystallisation in basalts — a tracer robust to alteration and easy to compare between suites.",
       "people": [
-        "Louise Haskin",
+        "Larry Haskin",
         "Frederick Frey"
       ]
     },
     {
-      "year": 1974,
+      "year": 1976,
       "title": "Isotope systematics turns to the mantle",
       "detail": "The development of Rb–Sr and Sm–Nd isochron work on whole-rock suites, and the first applications of neodymium isotopes to basalts, establish radiogenic isotopes as tracers of mantle reservoirs and of crust–mantle differentiation through time.",
       "people": [
@@ -166,10 +166,10 @@
     {
       "year": 1983,
       "title": "The ion microprobe dates single grains",
-      "detail": "Froude and colleagues use the Australian National University's sensitive high-resolution ion microprobe to identify Archean zircons without dissolving them; by the 1990s SHRIMP and then laser-ablation methods are dating the oldest crust on Earth and resolving zoned grains.",
+      "detail": "Froude and colleagues use the Australian National University's sensitive high-resolution ion microprobe to find 4.1–4.2 billion-year-old detrital zircons at Mount Narryer, Western Australia, without dissolving them; by the 1990s SHRIMP and then laser-ablation methods are dating the oldest crust on Earth and resolving zoned grains.",
       "people": [
-        "Peter Froude",
-        "Ian Compston",
+        "D. O. Froude",
+        "William Compston",
         "Ian Williams"
       ]
     },
@@ -180,20 +180,21 @@
       "people": [
         "Simon Wilde",
         "John Valley",
-        "Ian Williams"
+        "William Peck",
+        "Colin Graham"
       ]
     }
   ],
   "references": [
     {
       "title": "Geochemistry",
-      "authors": "Garth White",
+      "authors": "William M. White",
       "year": 2013,
       "note": "The best one-volume introduction, and the text this course follows: abundances, thermodynamics, trace elements, isotopes and the Earth system."
     },
     {
-      "title": "Principles of Isotope Geology",
-      "authors": "Anthony L. Faure and Thomas M. Mensing",
+      "title": "Isotopes: Principles and Applications",
+      "authors": "Gunter Faure and Teresa M. Mensing",
       "year": 2005,
       "note": "The standard treatment of decay, isochrons, closure temperature and each isotope system in turn, with the worked age calculations."
     },
@@ -206,7 +207,7 @@
     {
       "title": "Aquatic Chemistry",
       "authors": "Werner Stumm and James J. Morgan",
-      "year": 2013,
+      "year": 1996,
       "note": "Speciation, ionic strength, activity, solubility, redox and surface complexation: the physical chemistry of natural waters, done rigorously."
     },
     {
@@ -216,22 +217,22 @@
       "note": "How to plot and interpret trace-element and rare-earth data, and how not to be misled by normalisation and by alteration."
     },
     {
-      "title": "Igneous Rock Systems: A Geochemical Approach",
-      "authors": "Bruce R. Frost and Barbara V. Frost",
-      "year": 2022,
-      "note": "Petrology and geochemistry together, with the worked melting, mixing and fractionation calculations that the exercises here imitate."
+      "title": "Essentials of Igneous and Metamorphic Petrology",
+      "authors": "B. Ronald Frost and Carol D. Frost",
+      "year": 2019,
+      "note": "Petrology and geochemistry together: phase diagrams, melting, fractionation and the tectonic settings of magmas and metamorphic rocks."
     },
     {
-      "title": "Environmental Isotope Hydrology",
-      "authors": "Edwin P. Clark and François Fritz (eds.)",
+      "title": "Environmental Isotopes in Hydrogeology",
+      "authors": "Ian D. Clark and Peter Fritz",
       "year": 1997,
       "note": "Aqueous and environmental isotope applications: tritium, carbon-14 ages, stable isotopes of water and groundwater evolution."
     },
     {
-      "title": "Chemical Weathering of the Earth's Surface",
-      "authors": "Brian White",
-      "year": 2013,
-      "note": "The quantitative field treatment of weathering profiles, solute fluxes, and the CO₂–silicate feedback, with global data."
+      "title": "Chemical Weathering Rates of Silicate Minerals",
+      "authors": "Arthur F. White and Susan L. Brantley (eds.)",
+      "year": 1995,
+      "note": "The quantitative treatment of silicate dissolution in the laboratory and the field: rates, weathering profiles, solute fluxes, and the CO₂–silicate feedback."
     }
   ],
   "next": [
