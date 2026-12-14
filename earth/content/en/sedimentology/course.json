@@ -107,37 +107,36 @@
   ],
   "history": [
     {
-      "year": 1863,
+      "year": 1851,
       "title": "Sorby puts sediment under the microscope",
-      "detail": "Henry Clifton Sorby applies the petrographic microscope to English sandstones and grits, and shows that the cements, the overgrowths and the corroded grains record events long after deposition — the beginning of sedimentary petrography and of paragenesis.",
+      "detail": "Henry Clifton Sorby describes a thin section of the Calcareous Grit of the Yorkshire coast, and in later work on sandstones shows that the cements, the overgrowths and the corroded grains record events long after deposition — the beginning of sedimentary petrography.",
       "people": [
         "Henry Clifton Sorby"
       ]
     },
     {
-      "year": 1911,
+      "year": 1914,
       "title": "Ripples, bars and the mechanics of bedforms",
-      "detail": "G. K. Gilbert's study of the Lake Bonneville deltas, and his earlier work on the ripples and bars of rivers and lakes, establishes that bedforms are hydraulic features whose shape records flow conditions — the foundation of sedimentary dynamics.",
+      "detail": "G. K. Gilbert's flume study of the transport of debris by running water, which followed his field work on the shores and deltas of Lake Bonneville, establishes that bedforms are hydraulic features whose shape records flow conditions — the foundation of sedimentary dynamics.",
       "people": [
         "Grove Karl Gilbert"
       ]
     },
     {
-      "year": 1936,
-      "title": "The graded turbidite and the origin of greywacke",
-      "detail": "Arnold Kuenen and R. R. B. Coombs argue that the great flysch and greywacke successions were deposited from density currents, and in 1950 Kuenen and D. V. Migliori reproduce graded bedding and sole markings with a turbidity current in a laboratory stream table.",
-      "people": [
-        "Arnold Kuenen",
-        "R. R. B. Coombs",
-        "D. V. Migliori"
-      ]
-    },
-    {
-      "year": 1941,
+      "year": 1949,
       "title": "Sedimentary Rocks becomes a textbook",
       "detail": "F. J. Pettijohn's *Sedimentary Rocks* brings together grain-size analysis, petrography, provenance and the classification of sandstones into a single advanced text that defines the subject for a generation.",
       "people": [
-        "Frederick J. Pettijohn"
+        "Francis J. Pettijohn"
+      ]
+    },
+    {
+      "year": 1950,
+      "title": "The graded turbidite and the origin of greywacke",
+      "detail": "Philip Kuenen and Carlo Migliorini combine Kuenen's laboratory experiments with Migliorini's field observations in the Apennines to show that turbidity currents produce graded bedding, and that the great flysch and greywacke successions were deposited from them.",
+      "people": [
+        "Philip Kuenen",
+        "Carlo Migliorini"
       ]
     },
     {
@@ -149,31 +148,30 @@
       ]
     },
     {
-      "year": 1963,
-      "title": "Sand composition as a tectonic indicator",
-      "detail": "Roland Dott argues that the framework composition of a sandstone records the terrain it drained from and the basin it entered into, so that sandstones can be used as tectonic discriminants; the idea is made quantitative by Dickinson and Suczek's provenance re-evaluation of 1979.",
+      "year": 1977,
+      "title": "Seismic stratigraphy and eustatic cycles",
+      "detail": "Vail, Mitchum, Todd, Widmier, Thompson, Sangree, Bubb and Hatlelid publish the Exxon series of papers on seismic stratigraphy, arguing that onlap and downlap surfaces seen in seismic record global cycles of sea-level change — and launching sequence stratigraphy.",
       "people": [
-        "Roland Dott",
-        "William Dickinson",
-        "George Suczek"
+        "Peter Vail",
+        "Robert Mitchum"
       ]
     },
     {
-      "year": 1977,
-      "title": "Seismic stratigraphy and eustatic cycles",
-      "detail": "Vail, Mitchum, Todd, Widmier, Thompson, Sangree, Bubb and Pyeke publish the fourth part of the Exxon seismic stratigraphy series, arguing that onlap and downlap surfaces seen in seismic record global cycles of sea-level change — and launching sequence stratigraphy.",
+      "year": 1979,
+      "title": "Sand composition as a tectonic indicator",
+      "detail": "William Dickinson and Christopher Suczek show that the framework composition of a sandstone records the plate-tectonic setting of the terrain it drained from, so that sandstones can be used as tectonic discriminants; their diagrams plot the same framework counts as the sandstone classifications of Robert Dott (1964) and Robert Folk (1968).",
       "people": [
-        "Peter Vail",
-        "L. L. Mitchum"
+        "William Dickinson",
+        "Christopher Suczek"
       ]
     },
     {
       "year": 1988,
       "title": "Systems tracts and the sequence",
-      "detail": "Van Wagoner, Posamentier, Mitchum, Miall, Armentrout, Suguie and Haq set out the sequence-stratigraphic model in its modern form — lowstand, transgressive and highstand systems tracts bounded by surfaces of erosion or non-deposition — as both a predictive framework and a contested one.",
+      "detail": "Van Wagoner, Posamentier, Mitchum, Vail, Sarg, Loutit and Hardenbol set out the sequence-stratigraphic model in its modern form — lowstand, transgressive and highstand systems tracts bounded by surfaces of erosion or non-deposition — as both a predictive framework and a contested one.",
       "people": [
-        "Erle Van Wagoner",
-        "Mark Posamentier",
+        "John Van Wagoner",
+        "Henry Posamentier",
         "Peter Vail"
       ]
     }
@@ -192,21 +190,21 @@
       "note": "Comprehensive and quantitative: grain transport, provenance, diagenesis and basin analysis in one volume."
     },
     {
-      "title": "Sedimentary Environments and Facies",
-      "authors": "Peter Reading (ed.)",
+      "title": "Sedimentary Environments: Processes, Facies and Stratigraphy",
+      "authors": "Harold G. Reading (ed.)",
       "year": 1996,
       "note": "The reference work on environments, chapter by chapter, written by the people who defined each model."
     },
     {
       "title": "The Geology of Fluvial Deposits",
-      "authors": "Michael R. Miall",
+      "authors": "Andrew D. Miall",
       "year": 1996,
       "note": "The rivers volume of the facies-model literature: architectures, styles, and the sedimentology of ancient river deposits."
     },
     {
       "title": "Carbonate Sedimentology",
-      "authors": "Maurice E. Tucker and Viv P. Wright",
-      "year": 2009,
+      "authors": "Maurice E. Tucker and V. Paul Wright",
+      "year": 1990,
       "note": "Carbonate platforms, facies belts, early marine cements and the sequence stratigraphy of platform and slope."
     },
     {

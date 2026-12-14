@@ -51,7 +51,7 @@ caption: 理想化的叠置样式。正弦项表示各准层序依次向上变�
 :::
 
 ::: history
-沉积相的概念由格雷斯利（Gressly）于1838年在侏罗山提出。相律由瓦尔特（Johannes Walther）于1894年在其《作为历史科学的地质学导论》中提出，依据的是他对海底和沙漠现代沉积物的研究。在英语文献中，瓦尔特相律长期受到忽视，直到1965年才由维舍尔（Visher）、1973年由米德尔顿（Middleton）重新引起重视。斯洛斯（Sloss）1963年提出以不整合为界的层序，杰维（Jervey）对可容纳空间作了定量处理，两者都融入了层序地层学的综合体系；这一体系始于维尔（Vail）、米彻姆（Mitchum）和汤普森（Thompson）1977年的系列论文，又经埃克森公司20世纪80年代的层序地层模式发展成为可以检验的方法。沉积层序的定义由米彻姆给出；准层序术语和体系域模式由范瓦戈纳（Van Wagoner）、波萨门蒂尔（Posamentier）、米彻姆、维尔等人于1988年提出；恩布里（Embry）和约翰内森（Johannessen）的海侵-海退层序，以及加洛韦（Galloway）以最大海泛面为界的成因层序，则是与之并存、至今仍在使用的框架。现代意义上的相模式，来自雷丁（Reading）1978年主编的沉积环境文集，以及沃克（Walker）和詹姆斯（James）1992年的《相模式》；后者是标准参考书，它明确指出，模式就是预测。遗迹学在环境分析中的应用由塞拉赫（Seilacher）开创，他1964年和1967年的论文确立了遗迹相及其按深度和能量的分带；弗赖（Frey）和彭伯顿（Pemberton）对此作了完善，埃克代尔（Ekdale）、布罗姆利（Bromley）、德罗瑟（Droser）和博特杰（Bottjer）又把它发展为现代的遗迹组构方法。本课提到的遗迹属*Skolithos*、*Cruziana*、*Glossifungites*、*Thalassinoides*、*Trypanites*、*Nereites*和*Zoophycos*都是传统遗迹化石命名中的形态属，本身也用作环境术语。
+沉积相的概念由格雷斯利（Gressly）于1838年在侏罗山提出。相律由瓦尔特（Johannes Walther）于1894年在其《作为历史科学的地质学导论》中提出，依据的是他对海底和沙漠现代沉积物的研究。在英语文献中，瓦尔特相律长期受到忽视，直到1965年才由Visher、1973年由米德尔顿（Middleton）重新引起重视。斯洛斯（Sloss）1963年提出以不整合为界的层序，Jervey对可容纳空间作了定量处理，两者都融入了层序地层学的综合体系；这一体系始于维尔（Vail）、Mitchum和Thompson 1977年的系列论文，又经埃克森公司20世纪80年代的层序地层模式发展成为可以检验的方法。沉积层序的定义由Mitchum给出；准层序术语和体系域模式由Van Wagoner、Posamentier、Mitchum、维尔等人于1988年提出；Embry和Johannessen的海侵-海退层序，以及加洛韦（Galloway）以最大海泛面为界的成因层序，则是与之并存、至今仍在使用的框架。现代意义上的相模式，来自雷丁（Reading）1978年主编的沉积环境文集，以及沃克（Walker）和詹姆斯（James）1992年的《相模式》；后者是标准参考书，它明确指出，模式就是预测。遗迹学在环境分析中的应用由塞拉赫（Seilacher）开创，他1964年和1967年的论文确立了遗迹相及其按深度和能量的分带；Frey和Pemberton对此作了完善，Ekdale、Bromley、Droser和Bottjer又把它发展为现代的遗迹组构方法。本课提到的遗迹属*Skolithos*、*Cruziana*、*Glossifungites*、*Thalassinoides*、*Trypanites*、*Nereites*和*Zoophycos*都是传统遗迹化石命名中的形态属，本身也用作环境术语。
 :::
 
 ::: example 三口井中的相镶嵌 {#ex-mosaic}
