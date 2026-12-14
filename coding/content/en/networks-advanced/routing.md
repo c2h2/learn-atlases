@@ -264,7 +264,7 @@ nodes: A@0,1; B@1,2; C@1,0; D@2,1; E@3,0
 edges: A-B:1; A-C:4; B-C:2; B-D:5; C-D:1; D-E:3; C-E:6
 algorithm: dijkstra
 start: A
-caption: The five routers of the distance-vector simulation, as router A sees them in a link-state protocol. Step through Dijkstra's algorithm from $A$: it settles B ($1$), C ($3$), D ($4$) and E ($7$) — exactly the distances the distance-vector simulation reached after four rounds. The first hop on every shortest path is B, so A's routing table sends everything except its direct traffic to C via B. Change the start to $E$ and work out E's table.
+caption: The five routers of the distance-vector simulation, as router A sees them in a link-state protocol. Step through Dijkstra's algorithm from $A$: it settles B ($1$), C ($3$), D ($4$) and E ($7$) — exactly the distances the distance-vector simulation reached after four rounds. The first hop on every shortest path is B, so A's routing table sends everything via B — even packets for its neighbour C, because the direct link costs $4$. Change the start to $E$ and work out E's table.
 :::
 
 ### Between organisations
@@ -408,7 +408,7 @@ The third byte decides between the `/16`, `/17` and `/24` entries. A `/17` keeps
 :::
 
 ::: exercise A NAT table {level=2}
-A school's router has public address `198.51.100.9`. Three devices inside — `10.0.0.5:52000`, `10.0.0.6:52000` and `10.0.0.5:52001` — each open a connection to `203.0.113.10:443`. The router gives out public ports starting at $61000$ in the order the connections open. (a) Fill in the translation table. (b) A packet arrives from `203.0.113.10:443` addressed to `198.51.100.9:61001`. Where does the router send it? (c) A packet arrives addressed to `198.51.100.9:61500`, which is not in the table. What happens, and why is this sometimes described as a security benefit?
+A school's router has public address `198.51.100.9`. Two devices inside use three sockets — `10.0.0.5:52000`, `10.0.0.6:52000` and `10.0.0.5:52001` — and each opens a connection to `203.0.113.10:443`. The router gives out public ports starting at $61000$ in the order the connections open. (a) Fill in the translation table. (b) A packet arrives from `203.0.113.10:443` addressed to `198.51.100.9:61001`. Where does the router send it? (c) A packet arrives addressed to `198.51.100.9:61500`, which is not in the table. What happens, and why is this sometimes described as a security benefit?
 ::: solution
 (a)
 
@@ -427,7 +427,7 @@ A school's router has public address `198.51.100.9`. Three devices inside — `1
 ::: exercise Count to infinity {level=3}
 Three routers are joined in a line, A — B — C, each link costing $1$, and the distance-vector tables have converged: A reaches C at distance $2$ via B, and B reaches C at $1$. Now the link B — C fails. B sees that its direct route has gone, but in the next exchange it hears A's vector, which still says "C at $2$". (a) What does B conclude, and why is it wrong? (b) Show the next few exchanges. (c) How does split horizon prevent this?
 ::: solution
-(a) B applies the Bellman–Ford equation: via A it could reach C at $1 + 2 = 3$. So B records "C at $3$ via A". This is wrong because A's route to C went **through B**; A does not know that, and B does not know that A's route depends on B.
+(a) B applies the Bellman–Ford equation: via A it could reach C at $1 + 2 = 3$. So B records "C at $3$ via A". This is wrong because A's route to C went **through B**; nothing in the vector that A sends says so, and B does not know that A's route depends on B.
 
 (b) A now hears B's "C at $3$" and, since B is A's next hop for C, updates to $1 + 3 = 4$. B hears A's $4$ and updates to $5$; A goes to $6$; and so on. Packets for C bounce between A and B until their TTL runs out, while the distances count upwards by $2$ each round. RIP stops the count when the distance reaches $16$, its value for "unreachable" — so it takes several rounds for both routers to give up.
 

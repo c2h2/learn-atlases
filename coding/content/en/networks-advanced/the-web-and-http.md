@@ -257,7 +257,7 @@ Output, with our server running:
 ```
 
 ::: example Following a redirect {#ex-redirect}
-Explain the second line of output: the program asked for `/old-menu`, whose response is `301`, but it printed `200` and a different URL.
+Explain the `/old-menu` line of output: the program asked for `/old-menu`, whose response is `301`, but it printed `200` and a different URL.
 ::: solution
 The server answered `/old-menu` with `301 Moved Permanently` and the header `Location: /api/menu`. `urlopen` saw a redirect, so instead of returning that response it sent a **second** request, `GET /api/menu`, and returned the response to that one: `200 OK`, with `reply.url` set to the address it finally reached. Browsers do the same, which is how old links keep working after a website is reorganised. (A `301` tells clients and search engines that the move is permanent, so they may update their records; a `302` is a temporary redirect.)
 :::
