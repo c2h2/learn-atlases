@@ -1,4 +1,4 @@
-Every compass on Earth points along a field that is generated in a sphere of liquid iron 3480 km below the surface, and the field is the only direct evidence we have that the outer core is **convecting**. It is also the only geophysical field that reverses its own sign, that wanders by a degree a year, that has decayed by 5 per cent a century, and that leaves a 4-billion-year written record in the magnetic minerals of lava, sediment and clay. Geomagnetism is at once the most practical of the geophysical sciences — no navigation, no aviation, no mineral exploration, no smartphone map works without its models — and one of the least understood, because the **geodynamo** has never been reproduced in a laboratory and its governing equations cannot be solved at the Earth's parameters.
+Every compass on Earth points along a field that is generated in a sphere of liquid iron 2890 km below the surface, and the field is the only direct evidence we have that the outer core is **convecting**. It is also the only geophysical field that reverses its own sign, that wanders by a fraction of a degree a year, that has decayed by 5 per cent a century, and that leaves a 4-billion-year written record in the magnetic minerals of lava, sediment and clay. Geomagnetism is at once the most practical of the geophysical sciences — no navigation, no aviation, no mineral exploration, no smartphone map works without its models — and one of the least understood, because the **geodynamo** has never been reproduced in a laboratory and its governing equations cannot be solved at the Earth's parameters.
 
 ## The field and its description
 
@@ -7,9 +7,9 @@ Outside the core the magnetic field is **potential**, so it is expanded in **sph
 $$
 V(r,\theta,\phi) = a\sum_{n=1}^{N}\sum_{m=0}^{n}\left(\frac{a}{r}\right)^{n+1}\left[g_n^m\cos m\phi + h_n^m\sin m\phi\right]P_n^m(\cos\theta),
 $$
-with $a$ the reference radius, the **Gauss coefficients** $g_n^m$, $h_n^m$ determined from satellite and observatory data every five years by the **International Geomagnetic Reference Field**, and the degree $n$ separating the spatial scales: $n = 1$ is the **axial dipole**, $n = 2$–$3$ the **non-dipole** and **quadrupole** field, and $n > 14$ the **crustal** field. At the core–mantle boundary the spectrum is dominated by the dipole, whose coefficient is $g_1^0 = -29.6\ \mu\mathrm{T}$, and the dipole accounts for about **80 per cent** of the field's variance; the field is therefore, to first order, a **tilted geocentric dipole** whose axis is $9.6^\circ$ from the rotation axis and whose **magnetic moment** is
+with $a$ the reference radius, the **Gauss coefficients** $g_n^m$, $h_n^m$ determined from satellite and observatory data every five years by the **International Geomagnetic Reference Field**, and the degree $n$ separating the spatial scales: $n = 1$ is the **axial dipole**, $n = 2$–$3$ the **non-dipole** and **quadrupole** field, and $n > 14$ the **crustal** field. At the surface the spectrum is dominated by the dipole, whose coefficient is $g_1^0 = -29.6\ \mu\mathrm{T}$, and the dipole accounts for about **80 per cent** of the field's variance; the field is therefore, to first order, a **tilted geocentric dipole** whose axis is $9.6^\circ$ from the rotation axis and whose **magnetic moment** is
 $$
-m = \frac{4\pi a^3}{2\mu_0}\,|g_1^0| = 7.8\times10^{22}\ \mathrm{A\,m^2}.
+m = \frac{4\pi a^3}{\mu_0}\sqrt{(g_1^0)^2+(g_1^1)^2+(h_1^1)^2} = 7.8\times10^{22}\ \mathrm{A\,m^2}.
 $$
 The **intensity** at the surface follows from the dipole geometry,
 $$
@@ -19,7 +19,7 @@ rising from $30\ \mu\mathrm{T}$ at the magnetic equator to $60\ \mu\mathrm{T}$ a
 :::
 
 ::: definition Secular variation, drift and the frozen-flux hypothesis {#def-secular}
-The field changes on every timescale from milliseconds to millennia. The observed **secular variation** at the surface is about $60\ \mathrm{nT\,yr^{-1}}$, and its three dominant features are the **westward drift** of the non-dipole field at $0.2$–$0.3^\circ$ of longitude per year, the **decay and growth** of the axial dipole at about 5 per cent per century, and the **South Atlantic Anomaly** — a region of anomalously low intensity, currently $24\ \mu\mathrm{T}$, beneath the South Atlantic and southern South America, whose area has quadrupled since 1970 and which is the surface expression of a region of **reversed** or **weak** flux at the top of the core.
+The field changes on every timescale from milliseconds to millennia. The observed **secular variation** at the surface is about $60\ \mathrm{nT\,yr^{-1}}$, and its three dominant features are the **westward drift** of the non-dipole field at $0.2$–$0.3^\circ$ of longitude per year, the **decay and growth** of the axial dipole at about 5 per cent per century, and the **South Atlantic Anomaly** — a region of anomalously low intensity, currently $22.6\ \mu\mathrm{T}$, beneath the South Atlantic and southern South America, whose area has quadrupled since 1970 and which is the surface expression of a region of **reversed** or **weak** flux at the top of the core.
 
 **Backus** (Backus) formulated the **frozen-flux hypothesis**, which states that because the **magnetic diffusivity** of liquid iron is only $\eta = 1/\mu_0\sigma \approx 0.8\ \mathrm{m^2\,s^{-1}}$ and the core's **conductivity** is $\sigma \approx 10^6\ \mathrm{S\,m^{-1}}$, the magnetic field is carried with the flow rather than diffusing through it, so the **flux** through a core-surface element is conserved. The hypothesis is the basis of every **core-flow inversion** from the secular variation, and its validity is measured by the **magnetic Reynolds number**
 $$
@@ -50,11 +50,11 @@ $$
 $$
 B = 4\ \mathrm{mT}: \quad E = 1.1\times10^{21}\ \mathrm{J}.
 $$
-The two estimates differ by a factor of **115**, and the difference is the central quantitative uncertainty of dynamo theory.
+The two estimates differ by a factor of **117**, and the difference is the central quantitative uncertainty of dynamo theory.
 
 The reason the internal field is expected to be much larger than the **surface-observed** dipole field is **cancellation**: the small-scale field generated by the turbulent core flow has a spherical-harmonic spectrum that is **peaked at high degree**, and each degree is attenuated at the surface by $(a/r)^{n+2}$, so a 4-mT field of degree 30 at the core–mantle boundary contributes essentially nothing at the surface. The **inference** of 2–5 mT comes from three independent arguments that agree: the **magnetostrophic** balance between the Coriolis, pressure-gradient and Lorentz forces required by the observed secular variation; the **ohmic dissipation** required to sustain the field against diffusion at the observed rate; and the **numerical dynamos**, which only reproduce the observed surface field when their internal field is 10–30 times the surface dipole.
 
-The energy matters because it constrains the **power**. A 4-mT field stores $10^{21}$ J, and the **ohmic dissipation** of a field at the core's diffusivity is of order $B^2 U L/\mu_0$, which is $0.3$–$3\ \mathrm{TW}$, which is 2–20 per cent of the core's total heat loss. A 0.37-mT field would dissipate 100 times less and could be driven by a much weaker flow, so the internal field strength determines whether the dynamo is **energetically marginal** — which is the standard interpretation of why the field reverses so readily.
+The energy matters because it constrains the **power**. A 4-mT field stores $10^{21}$ J, and the **ohmic dissipation** of a field at the core's diffusivity is of order $\eta B^2 V_c/(\mu_0\ell^2)$, with $V_c$ the core volume, which for field scales $\ell$ of 25–75 km is $0.3$–$3\ \mathrm{TW}$, or 2–20 per cent of the core's total heat loss. A 0.37-mT field would dissipate 100 times less and could be driven by a much weaker flow, so the internal field strength determines whether the dynamo is **energetically marginal** — which is the standard interpretation of why the field reverses so readily.
 :::
 :::
 
@@ -76,12 +76,12 @@ $$
 \text{secular cooling} & \text{cooling of the core and the mantle} & 30\text{--}50\ \% \\
 \text{latent heat} & \text{solidification of the inner core} & 10\text{--}20\ \% \\
 \text{compositional convection} & \text{exclusion of light elements at the ICB} & 30\text{--}50\ \% \\
-\text{radiogenic heating} & {}^{40}\mathrm{K}\ \text{or}\ {}^{41}\mathrm{K}\ \text{in the core} & 0\text{--}30\ \%
+\text{radiogenic heating} & {}^{40}\mathrm{K}\ \text{in the core} & 0\text{--}30\ \%
 \end{array}
 $$
 The decisive constraint is **thermodynamic**, not magnetic: a dynamo requires a minimum **entropy production**, and **Nimmo, Roberts and Gubbins** (Nimmo) showed that the **core–mantle heat flow** must exceed a threshold of order $15$–$20\ \mathrm{mW\,m^{-2}}$ for a **compositionally** driven dynamo and $40$–$60\ \mathrm{mW\,m^{-2}}$ for a purely **thermal** one. The observed total core heat flow of $5$–$15\ \mathrm{TW}$ corresponds, over a core–mantle boundary area of $1.5\times10^{14}\ \mathrm{m^2}$, to $33$–$99\ \mathrm{mW\,m^{-2}}$, so the dynamo is **running but not comfortably** — and the **adiabatic** heat flow down the core's own geotherm, $4$–$6\ \mathrm{TW}$, is uncomfortably close to the threshold, which means that a large part of the core's heat loss is **not** available to run the dynamo.
 
-The consequence is one of the most consequential inferences in the field. If the core's heat flow has been roughly constant, the entropy available to the dynamo was **lower** in the past because the core was cooler and the inner core smaller, and the dynamo could only have been **strong** for a limited time — the argument by which **Labrosse, Aubert and Poitou** (Labrosse) and **Driscoll** (Driscoll) dated the **nucleation of the inner core** at $0.5$–$1.5\ \mathrm{Ga}$, with recent estimates clustering near $0.5$–$1.0\ \mathrm{Ga}$. An inner core that young explains the **jump** in the palaeosecular-variation rate and in the palaeointensity near 1.0–1.5 Ga, and it means that the **Archaean** dynamo was **thermally** driven and much weaker than today's.
+The consequence is one of the most consequential inferences in the field. If the core's heat flow has been roughly constant, the entropy available to the dynamo was **lower** in the past because the inner core was smaller or absent, and the dynamo could only have been **strong** for a limited time — the argument by which **Labrosse, Aubert and Poitou** (Labrosse) and **Driscoll** (Driscoll) dated the **nucleation of the inner core** at $0.5$–$1.5\ \mathrm{Ga}$, with recent estimates clustering near $0.5$–$1.0\ \mathrm{Ga}$. An inner core that young explains the **jump** in the palaeosecular-variation rate and in the palaeointensity near 1.0–1.5 Ga, and it means that the **Archaean** dynamo was **thermally** driven and much weaker than today's.
 :::
 
 ::: definition Reversals, excursions and the polarity time scale {#def-reversals}
@@ -93,30 +93,30 @@ $$
 \text{Matuyama (reversed)} & 0.78\text{--}2.58 & \text{includes the Jaramillo and Olduvai normal subchrons} \\
 \text{Gauss (normal)} & 2.58\text{--}3.60 & \\
 \text{Cretaceous Normal Superchron} & 121\text{--}83 & \text{38 Myr without a single reversal} \\
-\text{Kiaman Superchron} & 318\text{--}299 & \text{20 Myr of reversed polarity}
+\text{Kiaman Superchron} & 318\text{--}262 & \text{over 50 Myr of reversed polarity}
 \end{array}
 $$
-The **reversal rate** has varied by an order of magnitude, from about 0.2 per Myr during the superchrons to 4–5 per Myr in the last 1 Myr, and the **average** over the last 165 Myr is about 3 per Myr. The **transition** takes 1000–5000 years, during which the dipole moment falls to 10–20 per cent of its present value and the field becomes **multipolar**, and the **virtual axial dipole moment** during a reversal is indistinguishable from that during an excursion — the two differ only in whether the field recovers its original sign.
+The **reversal rate** has varied enormously, from effectively zero during the superchrons to 4–5 per Myr in the last 1 Myr, and the **average** over the last 165 Myr is about 3 per Myr. The **transition** takes 1000–5000 years, during which the dipole moment falls to 10–20 per cent of its present value and the field becomes **multipolar**, and the **virtual axial dipole moment** during a reversal is indistinguishable from that during an excursion — the two differ only in whether the field recovers its original sign.
 
 No mechanism has been demonstrated for **triggering** a reversal, and the **correlation** claimed between reversals and marine-extinction events, with large igneous provinces, and with the flood basalts of the Columbia River and Deccan has never survived a proper statistical test. What **is** established is that the reversal process is **intrinsic** to the dynamo: numerical dynamos at the lowest accessible magnetic Prandtl number reverse **spontaneously** without any external forcing, and their reversal frequency scales with the **electromagnetic inertia** of the tangent cylinder.
 :::
 
 ::: example Why the field cannot be fossil, and what powers it {#ex-power}
-The outer core has a mass of $1.9\times10^{26}\ \mathrm{kg}$ and a specific heat of $800\ \mathrm{J\,kg^{-1}\,K^{-1}}$. (a) Find the energy released by cooling it by 1 K and the time in which 10 TW of core heat flow would consume it. (b) If the core has lost heat at a mean 10 TW over 4.5 Gyr, find the total cooling this implies, and interpret.
+The outer core has a mass of $1.9\times10^{24}\ \mathrm{kg}$ and a specific heat of $800\ \mathrm{J\,kg^{-1}\,K^{-1}}$. (a) Find the energy released by cooling it by 1 K and the time in which 10 TW of core heat flow would consume it. (b) If the core has lost heat at a mean 10 TW over 4.5 Gyr, find the total cooling this implies, and interpret.
 ::: solution
-**(a)** The heat capacity is $Mc_p = 1.9\times10^{26}\times800 = 1.52\times10^{29}\ \mathrm{J\,K^{-1}}$, and 10 TW consumes it in
+**(a)** The heat capacity is $Mc_p = 1.9\times10^{24}\times800 = 1.52\times10^{27}\ \mathrm{J\,K^{-1}}$, and 10 TW consumes it in
 $$
-\frac{1.52\times10^{29}}{1.0\times10^{13}} = 1.52\times10^{16}\ \mathrm{s} = 4.8\times10^{8}\ \mathrm{yr\ per\ kelvin}.
+\frac{1.52\times10^{27}}{1.0\times10^{13}} = 1.52\times10^{14}\ \mathrm{s} = 4.8\times10^{6}\ \mathrm{yr\ per\ kelvin}.
 $$
 **(b)** The total heat lost in 4.5 Gyr at 10 TW is
 $$
 4.5\times10^{9}\times3.16\times10^{7}\times1.0\times10^{13} = 1.42\times10^{30}\ \mathrm{J},
 $$
-which corresponds to a cooling of $1.42\times10^{30}/1.52\times10^{29} = 9.3\ \mathrm{K}$.
+which corresponds to a cooling of $1.42\times10^{30}/1.52\times10^{27} = 930\ \mathrm{K}$.
 
-The interpretation is the whole of modern core energetics. A core that has cooled by only **9 K** since accretion is essentially **isothermal in time**, and its **secular cooling** therefore supplies almost none of the entropy the dynamo needs — the 10 TW of heat **flow** is not the same as 10 TW of **usable** power, because a core that is barely cooling is barely producing buoyancy. The remaining sources must therefore supply nearly all of the dynamo's power, and only two are available: the **latent heat** released as the inner core grows and the **gravitational energy** released as light elements — sulfur, silicon, oxygen, carbon or hydrogen — are **excluded** from the freezing iron and rise. Both require an **inner core**, and both are therefore **young**, which is the **Labrosse–Aubert–Poitou** and **Driscoll** argument for an inner core no older than 1–1.5 Ga.
+The interpretation is the whole of modern core energetics. A core that has cooled by up to **900 K** since accretion, some 200 K per billion years, has lost a great deal of heat, but its **secular cooling** supplies much less of the entropy the dynamo needs — the 10 TW of heat **flow** is not the same as 10 TW of **usable** power, because the part conducted down the core's own adiabat drives no convection and the rest is converted with a low thermal efficiency. Other sources must therefore supply much of the dynamo's power, and only two are available: the **latent heat** released as the inner core grows and the **gravitational energy** released as light elements — sulfur, silicon, oxygen, carbon or hydrogen — are **excluded** from the freezing iron and rise. Both require an **inner core**, and both are therefore **young**, which is the **Labrosse–Aubert–Poitou** and **Driscoll** argument for an inner core no older than 1–1.5 Ga.
 
-The alternative escape routes have each been examined and each has a cost. A **radiogenic** core, with 1–2 per cent of the Earth's potassium-40, would supply ample power but requires the core-forming metal to have been **oxidised** enough to dissolve potassium, which the **iron-isotope** and **silicon-isotope** constraints on core formation make unlikely. A **hotter** core, 500–1000 K above the mantle, would have cooled fast enough early on to run a thermal dynamo for a billion years, but the **seismic velocity** and **density** of the inner core constrain its temperature to within 300–800 K of the mantle's. And a **thermally** driven Archaean dynamo requires a core–mantle heat flow of 40–60 mW m⁻², which the **mantle's** own thermal evolution permits only if the mantle was 200–300 K hotter than today — which it probably was, so the escape route is not excluded, only uncomfortable.
+The alternative escape routes have each been examined and each has a cost. A **radiogenic** core, with 20–30 per cent of the Earth's potassium-40, would supply about 1 TW but requires the core-forming metal to have been **oxidised** enough to dissolve potassium, which the **iron-isotope** and **silicon-isotope** constraints on core formation make unlikely. A **hotter** core, 500–1000 K above the mantle, would have cooled fast enough early on to run a thermal dynamo for a billion years, but the **seismic velocity** and **density** of the inner core constrain its temperature to within 300–800 K of the mantle's. And a **thermally** driven Archaean dynamo requires a core–mantle heat flow of 40–60 mW m⁻², which the **mantle's** own thermal evolution permits only if the mantle was 200–300 K hotter than today — which it probably was, so the escape route is not excluded, only uncomfortable.
 
 The **observation** that anchors all of it is the **3.5-billion-year** palaeomagnetic field recorded in barite and in komatiitic hematite, and the **3.45-Ga** detrital zircon record, both of which require a **magnetosphere** and therefore a **dynamo** — and both of which are contested on the ground that a **solar-wind** induced field or a **chemical** remanence could mimic them. The **2.5-Ga** and **1.9-Ga** palaeointensities are uncontested, and they establish a dipole moment within a factor of two of the present value by the Palaeoproterozoic.
 :::
@@ -165,7 +165,7 @@ Five errors account for most misinterpretation of palaeomagnetic and environment
 :::
 
 ::: history
-**Gilbert** (Gilbert) established that the Earth is a magnet in *De Magnete* in 1600; **Gauss** (Gauss) and **Weber** (Weber) made the first **spherical-harmonic** analysis of the field in 1839 and founded the **Göttingen Magnetic Association**, and **Sabine** (Sabine) and the **Royal Society's Global Magnetic Crusade** of the 1840s built the first global network of observatories. **Hudson** (Hudson) identified the long-period **secular variation** in 1849, **Schuster** (Schuster) proved in 1889 that the **daily** variation is **externally** (ionospherically) generated by his spherical-harmonic test, and the **westward drift** of the non-dipole field was established from the nineteenth-century observatory series in the 1950s. **Larmor** (Larmor) proposed the **self-exciting dynamo** in 1919, **Elsasser** (Elsasser) wrote down the magnetohydrodynamic equations of the core in 1939–1946, **Bullard and Gellman** (Bullard) showed in 1954 that a plausible flow could not amplify a field by more than a factor of a few — the **negative result** that discouraged the subject for a decade — and **Parker** (Parker) and **Steenbeck, Krause and Rädler** (Steenbeck) built the **mean-field** and **alpha-effect** dynamos in 1955–1966. **Backus** (Backus) formulated the **frozen-flux** hypothesis in 1958 and **Roberts and Scott** (Roberts) and **Hide** (Hide) the **magnetostrophic** and **geostrophic** theories of the core. **Blackett** (Blackett) proposed, and **Bullard, Irving and Runcorn** (Runcorn) disproved, the hypothesis that ferromagnetism of the whole Earth generates the field, in the work that founded **palaeomagnetism** and, with **Vine and Matthews** (Vine) and independently **Morley** (Morley), **plate tectonics**. **Cox and Dalrymple** (Dalrymple) and **McDougall** (McDougall) built the **geomagnetic polarity time scale** in 1963–1966 and **Heirtzler, Drake, Paton and the Lamont group** (Heirtzler) tied it to the **seafloor anomalies** in 1968. **Glatzmaier and Roberts** (Roberts) produced the first self-consistent three-dimensional **numerical dynamo** in 1995, and **Busse, Olson, Christensen, Aubert, Jones and Kuang** (Christensen) brought the simulations to the parameter regime where they reproduce the observed field, its secular variation and its reversals. **Gubbins, Roberts, Stevenson, Buffett, Nimmo, Labrosse, Aubert, Driscoll and Evans** (Stevenson) established the **energetic** and **entropy** constraints and the **age of the inner core**, and **Korte, Constable, Tauxe, McElhinny, Channell, Mazaud, Laj, Kent and Cande** (Constable) built the palaeomagnetic field models and the **PINT** and **geomag** palaeointensity databases.
+**Gilbert** (Gilbert) established that the Earth is a magnet in *De Magnete* in 1600; **Gauss** (Gauss) and **Weber** (Weber) made the first **spherical-harmonic** analysis of the field in 1839 and founded the **Göttingen Magnetic Association**, and **Sabine** (Sabine) and the **Royal Society's Global Magnetic Crusade** of the 1840s built the first global network of observatories. **Gellibrand** (Gellibrand) had identified the **secular variation** as early as 1635, **Schuster** (Schuster) proved in 1889 that the **daily** variation is **externally** (ionospherically) generated by his spherical-harmonic test, and the **westward drift** of the non-dipole field was established from the nineteenth-century observatory series in the 1950s. **Larmor** (Larmor) proposed the **self-exciting dynamo** in 1919, **Elsasser** (Elsasser) wrote down the magnetohydrodynamic equations of the core in 1939–1946, **Bullard and Gellman** (Bullard) showed in 1954 that a plausible flow could not amplify a field by more than a factor of a few — the **negative result** that discouraged the subject for a decade — and **Parker** (Parker) and **Steenbeck, Krause and Rädler** (Steenbeck) built the **mean-field** and **alpha-effect** dynamos in 1955–1966. **Backus** (Backus) formulated the **frozen-flux** hypothesis in 1958 and **Roberts and Scott** (Roberts) and **Hide** (Hide) the **magnetostrophic** and **geostrophic** theories of the core. **Blackett** (Blackett) proposed, and **Bullard, Irving and Runcorn** (Runcorn) disproved, the hypothesis that ferromagnetism of the whole Earth generates the field, in the work that founded **palaeomagnetism** and, with **Vine and Matthews** (Vine) and independently **Morley** (Morley), **plate tectonics**. **Cox and Dalrymple** (Dalrymple) and **McDougall** (McDougall) built the **geomagnetic polarity time scale** in 1963–1966 and **Heirtzler, Dickson, Herron, Pitman and Le Pichon** (Heirtzler) tied it to the **seafloor anomalies** in 1968. **Glatzmaier and Roberts** (Roberts) produced the first self-consistent three-dimensional **numerical dynamo** in 1995, and **Busse, Olson, Christensen, Aubert, Jones and Kuang** (Christensen) brought the simulations to the parameter regime where they reproduce the observed field, its secular variation and its reversals. **Gubbins, Roberts, Stevenson, Buffett, Nimmo, Labrosse, Aubert, Driscoll and Evans** (Stevenson) established the **energetic** and **entropy** constraints and the **age of the inner core**, and **Korte, Constable, Tauxe, McElhinny, Channell, Mazaud, Laj, Kent and Cande** (Constable) built the palaeomagnetic field models and the **PINT** and **geomag** palaeointensity databases.
 :::
 
 ## Where this leads
@@ -184,11 +184,11 @@ The dipole moment has risen and fallen repeatedly over the last 2000 years, incl
 :::
 
 ::: summary
-- The field is a tilted geocentric dipole to first order, with a moment of 7.8∘10²² A m² and a surface intensity of 30–60 μT.
+- The field is a tilted geocentric dipole to first order, with a moment of 7.8×10²² A m² and a surface intensity of 30–60 μT.
 - The core's magnetic diffusivity gives a diffusion time of 190 000 years, so a 3.5-Gyr-old field must be self-excited.
 - The magnetic Reynolds number of the core is of order 500, which justifies the frozen-flux hypothesis and the core-flow inversions built on it.
 - The internal field is probably 2–5 mT, an order of magnitude above the surface dipole, because small-scale field is cancelled at the surface.
-- Secular cooling supplies little of the dynamo's entropy; latent heat and compositional convection require an inner core, and date its nucleation at 0.5–1.5 Ga.
+- Secular cooling supplies much heat but little usable entropy for the dynamo; latent heat and compositional convection require an inner core, and date its nucleation at 0.5–1.5 Ga.
 - Reversals are intrinsic to the dynamo, occur 3–5 times per Myr on average, and have never been correlated with anything at all convincingly.
 :::
 
@@ -197,28 +197,28 @@ The dipole moment has risen and fallen repeatedly over the last 2000 years, incl
 ::: exercise Dipole field {level=1 check="60"}
 Find the polar field strength of a dipole whose equatorial field is 30 μT.
 ::: solution
-The polar field of a dipole is twice the equatorial: 60 μT. The observed range at the ground is 24–68 μT, and the highest values are over the Canadian and Siberian magnetic anomalies where the **crustal** field adds to the core field.
+The polar field of a dipole is twice the equatorial: 60 μT. The observed range at the ground is 24–68 μT, and the highest values are over northern Canada, Siberia and the region south of Australia, where concentrated patches of flux at the top of the core add to the dipole.
 :::
 :::
 
 ::: exercise Inclination {level=1 check="63"}
 Find the magnetic inclination at a magnetic latitude of 45°.
 ::: solution
-$\tan I = 2\tan 45^\circ = 2$, so $I = 63.4^\circ$. The relation is the basis of the **palaeolatitude** equation $\tan\lambda = \tfrac{1}{2}\tan I$, and its sensitivity is greatest near the equator: a 1° error in $I$ at $I = 10^\circ$ is a 2° error in $\lambda$, and at $I = 70^\circ$ only 0.4°.
+$\tan I = 2\tan 45^\circ = 2$, so $I = 63.4^\circ$. The relation is the basis of the **palaeolatitude** equation $\tan\lambda = \tfrac{1}{2}\tan I$, and it is least affected by error near the equator: a 1° error in $I$ at $I = 10^\circ$ is only a 0.5° error in $\lambda$, and at $I = 70^\circ$ a 1.5° error.
 :::
 :::
 
 ::: exercise Diffusion time {level=1 check="190000"}
 Find the magnetic diffusion time across a 2200-km length scale at $\eta = 0.8\ \mathrm{m^2\,s^{-1}}$.
 ::: solution
-$\tau = L^2/\eta = 4.84\times10^{12}/0.8 = 6.05\times10^{12}\ \mathrm{s} = 190{,}000\ \mathrm{yr}$. The observed **60-year** decay of the dipole is therefore **not** free diffusion — it is a **dynamo** process, and its rate is set by the flow, not by the diffusivity.
+$\tau = L^2/\eta = 4.84\times10^{12}/0.8 = 6.05\times10^{12}\ \mathrm{s} = 190{,}000\ \mathrm{yr}$. The observed decay of the dipole, about 5 per cent per century, is therefore **not** free diffusion — it is a **dynamo** process, and its rate is set by the flow, not by the diffusivity.
 :::
 :::
 
 ::: exercise Magnetic Reynolds number {level=2 check="550"}
 Find $Rm$ for a core flow of $0.2\ \mathrm{mm\,s^{-1}}$ over 2200 km at $\eta = 0.8\ \mathrm{m^2\,s^{-1}}$, and state the criterion for dynamo action.
 ::: solution
-$Rm = VL/\eta = 2\times10^{-4}\times2.2\times10^{6}/0.8 = 550$. Dynamo action requires $Rm$ above a **critical** value of order $10^1$–$10^2$, so the core is comfortably supercritical — but the **hydrodynamic** Reynolds number is $Re = VL/\nu \sim 5\times10^{3}$ with $\nu \sim 10^{-6}\ \mathrm{m^2\,s^{-1}}$, and the **magnetic Prandtl number** $Pm = \nu/\eta \sim 10^{-6}$ is six orders of magnitude below the smallest value any numerical dynamo has reached, which is the central difficulty of the subject.
+$Rm = VL/\eta = 2\times10^{-4}\times2.2\times10^{6}/0.8 = 550$. Dynamo action requires $Rm$ above a **critical** value of order $10^1$–$10^2$, so the core is comfortably supercritical — but the **hydrodynamic** Reynolds number is $Re = VL/\nu \sim 4\times10^{8}$ with $\nu \sim 10^{-6}\ \mathrm{m^2\,s^{-1}}$, and the **magnetic Prandtl number** $Pm = \nu/\eta \sim 10^{-6}$ is four to five orders of magnitude below the smallest value any numerical dynamo has reached, which is the central difficulty of the subject.
 :::
 :::
 
@@ -229,7 +229,7 @@ The mean interval is $1/3.7 = 270\ \mathrm{kyr}$. The Poisson probability of zer
 $$
 P(0) = e^{-3.7\times0.2} = e^{-0.74} = 0.48 .
 $$
-Nearly a **coin-toss**, which is the correct answer to the question "is it overdue for a reversal?" — the polarity chron length distribution is close to **exponential**, so the probability of a reversal in the next interval is **independent** of how long the present chron has lasted. The present Brunhes chron, at 0.78 Myr, is **not** "overdue" in any statistical sense, though it is longer than about 60 per cent of chronos.
+Nearly a **coin-toss**, which is the correct answer to the question "is it overdue for a reversal?" — the polarity chron length distribution is close to **exponential**, so the probability of a reversal in the next interval is **independent** of how long the present chron has lasted. The present Brunhes chron, at 0.78 Myr, is **not** "overdue" in any statistical sense, though it is longer than about 94 per cent of chrons would be under this law.
 :::
 :::
 
@@ -240,7 +240,7 @@ $A = 4\pi r^2 = 4\pi(3.48\times10^{6})^2 = 1.52\times10^{14}\ \mathrm{m^2}$, so
 $$
 q = \frac{1.0\times10^{13}}{1.52\times10^{14}} = 0.066\ \mathrm{W\,m^{-2}} = 66\ \mathrm{mW\,m^{-2}}.
 $$
-Against a minimum of 15–20 mW m⁻² for a compositionally driven dynamo and 40–60 for a thermal one, the present core is **above** both thresholds — but the **adiabatic** heat flow down the core's own gradient, 4–6 TW, is not available to do work, so the **usable** heat flow is 4–11 TW, or 26–72 mW m⁻², and the dynamo is **marginal** rather than comfortable.
+Against a minimum of 15–20 mW m⁻² for a compositionally driven dynamo and 40–60 for a thermal one, the present core is **above** both thresholds — but the **adiabatic** heat flow down the core's own gradient, 4–6 TW, is not available to do work, so the **usable** heat flow is 4–6 TW, or 26–39 mW m⁻², and the dynamo is **marginal** rather than comfortable.
 :::
 :::
 
@@ -253,10 +253,10 @@ E_B = \frac{B^2}{2\mu_0}V = \frac{(4\times10^{-3})^2}{2\times1.257\times10^{-6}}
 $$
 The kinetic energy of the mean flow, taking a core density of $1.1\times10^{4}\ \mathrm{kg\,m^{-3}}$, is
 $$
-E_K = \tfrac{1}{2}\rho U^2 V = 0.5\times1.1\times10^{4}\times(2\times10^{-4})^2\times1.76\times10^{20} = 3.9\times10^{17}\ \mathrm{J}.
+E_K = \tfrac{1}{2}\rho U^2 V = 0.5\times1.1\times10^{4}\times(2\times10^{-4})^2\times1.76\times10^{20} = 3.9\times10^{16}\ \mathrm{J}.
 $$
 
-The magnetic energy is therefore **2800 times** the kinetic energy of the mean flow, which cannot be right for a **saturated** dynamo, and the resolution is that the two energies are compared at the wrong **scale**. The **equipartition** argument applies to the **flow and field at the same length scale**, and the field is dominated by **small scales** at which the flow is much faster than the 0.2 mm s⁻¹ mean. The standard estimate is that the **total** field energy is within one or two orders of magnitude of the **total** kinetic energy when both are integrated over all scales, and that the **large-scale** field that reaches the surface carries only $10^{-3}$–$10^{-2}$ of either — which is why the surface field is so weak, why the dynamo is so inefficient, and why the field reverses.
+The magnetic energy is therefore about **29 000 times** the kinetic energy of the mean flow. **Equipartition** of the two energies would give a field of only about 0.02 mT, and it fails because in a rapidly rotating core the Lorentz force is balanced not by inertia but by the **Coriolis** force — the **magnetostrophic** balance — so the field can grow far beyond equipartition before it reacts on the flow. The **large-scale** field that reaches the surface carries only $10^{-3}$–$10^{-2}$ of the total field energy, which is why the surface field is so weak.
 :::
 :::
 
@@ -265,7 +265,7 @@ The intensity at the centre of the South Atlantic Anomaly has fallen from 24.0 t
 ::: solution
 The fall is $1.4/24.0 = 5.8$ per cent over 50 years, or **1.2 per cent per decade**.
 
-Three reasons make it poor reversal evidence. The anomaly is a **non-dipole** feature, and the non-dipole field **migrates and decays** on a 300–1000-year timescale without any reversal: the anomaly of 1840, mapped by Gauss, lay over southern Africa and has drifted **westward** by 3° of longitude since, so the "growth" of the anomaly is in part its **motion** across the region being measured. The **global dipole** is what collapses in a reversal, and the dipole's rate of fall has been **constant** at 5 per cent per century since 1840 with no acceleration. And the **palaeomagnetic** record shows that the virtual axial dipole moment oscillated by 30–50 per cent throughout the last three chronos without reversing, so a 6 per cent fall over 50 years is **unremarkable**.
+Three reasons make it poor reversal evidence. The anomaly is a **non-dipole** feature, and the non-dipole field **migrates and decays** on a 300–1000-year timescale without any reversal: the anomaly of 1840, mapped by Gauss, lay over southern Africa and has drifted **westward** by some tens of degrees of longitude since, so the "growth" of the anomaly is in part its **motion** across the region being measured. The **global dipole** is what collapses in a reversal, and the dipole's rate of fall has been **constant** at 5 per cent per century since 1840 with no acceleration. And the **palaeomagnetic** record shows that the virtual axial dipole moment oscillated by 30–50 per cent throughout the last three chrons without reversing, so a 6 per cent fall over 50 years is **unremarkable**.
 
 The anomaly does have a real consequence: at 22.6 μT the **inner radiation belt** dips to 200-km altitude over South America, so satellites passing through it are struck by **trapped protons** and must shut down their instruments — the reason the Hubble Space Telescope, the International Space Station and most Earth-observation missions lose several per cent of their observing time, and the reason single-event upsets in avionics are a **South Atlantic** design problem.
 :::
