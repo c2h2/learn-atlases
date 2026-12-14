@@ -217,7 +217,7 @@ $t = \delta/\Delta n = 680/0.009 = 75\,600\ \mathrm{nm} \approx 76\ \mu\mathrm{m
 :::
 :::
 
-::: exercise 方解石的光性符号 {level=1 check="negative"}
+::: exercise 方解石的光性符号 {level=1}
 方解石有 $n_\omega = 1.658$、$n_\varepsilon = 1.486$。它的光性符号与重折射率是多少？
 ::: solution
 $n_\varepsilon < n_\omega$，所以方解石是**一轴晶负**的，而 $\Delta n = 1.658 - 1.486 = 0.172$，是任何常见造岩矿物中最大的。
@@ -252,7 +252,7 @@ $\Delta n = \delta/t = 550/3\times10^{4} = 0.018$。小心这个歧义：一级�
 :::
 :::
 
-::: exercise 二轴晶符号 {level=2 check="positive"}
+::: exercise 二轴晶符号 {level=2}
 一个矿物有 $n_\alpha = 1.544$、$n_\beta = 1.550$、$n_\gamma = 1.553$、$2V_z = 50^\circ$。它的光性符号是什么？
 ::: solution
 **正的。**只要 $2V_z < 90^\circ$，锐角等分线就是 $Z$，而这里 $2V_z = 50^\circ$。等价地说，$n_\beta$ 离 $n_\alpha$ 远比离 $n_\gamma$ 近（$0.006$ 对 $0.003$），这把锐角等分线放在 $Z$ 附近。如果 $2V_z$ 大于 $90^\circ$，锐角等分线就会是 $X$、而矿物是负的。
