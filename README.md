@@ -23,7 +23,7 @@ Every topic is explained in depth, with figures you can play with. Live at <http
 | **[Biology Atlas](biology/)** | 21 courses and 187 chapters: molecules and cells, genetics and genomics, microbes, plants and animals, neuroscience and behaviour, evolution, ecology and quantitative biology. All but two lessons (in microbiology) are written, in English and Chinese. |
 | **[Economics and Finance Atlas](economics/)** | 25 courses and 220 chapters, for education only (not investment advice): micro- and macroeconomics, econometrics, game theory, finance, trade, development, and public and behavioural economics. Every lesson is written, in English and Chinese. |
 | **[Peptide Atlas](peptides/)** | 49 therapeutic and research peptides (semaglutide, insulin, tirzepatide, BPC-157 …) drawn residue by residue, with 3D structures, history, regulation and worldwide attention. |
-| **[Drug Atlas](drugs/)** | 500 medicines grouped by area, class, modality, route (oral / injected / inhaled / topical), target, origin, originator, owner, approval decade, generic and WHO-essential status. All 500 records written (English). |
+| **[Drug Atlas](drugs/)** | 500 medicines grouped by area, class, modality, route (oral / injected / inhaled / topical), target, origin, originator, owner, approval decade, generic and WHO-essential status. All 500 records written in English and Chinese. |
 
 All are plain PHP sites: no framework, no database, no build step needed to serve them, and every
 script, font and library is self-hosted. The seventeen course atlases share one lesson engine (each keeps
