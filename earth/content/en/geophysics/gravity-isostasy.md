@@ -7,13 +7,13 @@ The Earth's surface is approximated by an **oblate spheroid** (the **reference e
 $$
 f = \frac{a-b}{a} = \frac{1}{298.257} .
 $$
-The **geoid** is the equipotential surface of the real gravity field that coincides with the mean sea surface extended through the continents; it departs from the ellipsoid by $-106$ to $+85\ \mathrm{m}$, a relief of only 19 cm on a 12 742-km globe, which is the origin of the (misleading) saying that the Earth is "smoother than a billiard ball" — it is smoother than a billiard ball **at the scale of the billiard ball's own imperfections**, and rougher at the scale relevant to a geodesist.
+The **geoid** is the equipotential surface of the real gravity field that coincides with the mean sea surface extended through the continents; it departs from the ellipsoid by $-106$ to $+85\ \mathrm{m}$, a relief of only 191 m on a 12 742-km globe, which is the origin of the (misleading) saying that the Earth is "smoother than a billiard ball" — it is smoother than a billiard ball **at the scale of the billiard ball's own imperfections**, and rougher at the scale relevant to a geodesist.
 
 The **normal gravity** on the ellipsoid, in milligals, is given by the International Gravity Formula
 $$
 g(\varphi) = 978{,}032.7\left(1 + 0.0053024\sin^2\varphi - 0.0000059\sin^2 2\varphi\right),
 $$
-which rises by 5 138 mGal from the equator to the poles for two reasons: the poles are 21 km **closer** to the centre of mass, and the **centrifugal** acceleration vanishes there. The two effects are related by **Clairaut's theorem**, which for a fluid in hydrostatic equilibrium gives the **zonal harmonic**
+which rises by 5 186 mGal from the equator to the poles for two reasons: the poles are 21 km **closer** to the centre of mass, and the **centrifugal** acceleration vanishes there. The two effects are related by **Clairaut's theorem**, which for a fluid in hydrostatic equilibrium gives the **zonal harmonic**
 $$
 J_2 = \tfrac{2}{3}f - \tfrac{1}{3}m, \qquad m = \frac{\omega^2 a^3}{GM} = 0.003461 ,
 $$
@@ -27,7 +27,7 @@ $$
 \text{correction} & \text{magnitude} & \text{removes} \\ \hline
 \text{drift and tide} & \text{varies} & \text{instrumental drift, Earth and ocean tides} \\
 \text{free-air (FA)} & +0.3086\ \mathrm{mGal\,m^{-1}} & \text{height above the datum } (\partial g/\partial r = -2g/R) \\
-\text{Bouguer (BC)} & -0.1119\,\rho\ \mathrm{mGal\,m^{-1}} & \text{the slab of rock between station and datum } (2\pi G\rho h) \\
+\text{Bouguer (BC)} & -0.0419\,\rho\ \mathrm{mGal\,m^{-1}} & \text{the slab of rock between station and datum } (2\pi G\rho h,\ \rho\ \text{in}\ \mathrm{Mg\,m^{-3}}) \\
 \text{terrain (TC)} & \text{up to } \pm 50\ \mathrm{mGal} & \text{nearby topographic masses (Hammer zones, digital elevation models)} \\
 \text{air (AC)} & -0.0001\ \mathrm{mGal\,m^{-1}} & \text{the atmospheric column above the station}
 \end{array}
@@ -54,7 +54,7 @@ $$
 The coefficient $0.1119\ \mathrm{mGal\,m^{-1}}$ already contains the density $2.67\ \mathrm{g\,cm^{-3}}$, so no further density factor is applied; for a crust of $2500\ \mathrm{kg\,m^{-3}}$ the coefficient is $0.1048$ and the correction $188.6\ \mathrm{mGal}$.
 Both anomalies are **positive**, and that is diagnostic. A high-standing region in **local Airy isostasy** has a free-air anomaly near **zero** and a strongly **negative** Bouguer anomaly, because the root replaces mantle with crust. Here the free-air anomaly is $+256$ mGal, which means the mass of the plateau is **not** compensated by a root of the Airy type, and the Bouguer anomaly is **positive**, which means there is **no** deep crustal root at all.
 
-The interpretation is that the plateau is supported by the **flexural strength** of a thick, cold lithosphere and by **dynamic** support from mantle flow, not by local isostasy — the signature of the **Altiplano**, the **Dinaric** plateau and the **Erta Ale** swell, and the opposite of the Tibetan signature. The alternative reading, that the station sits on a **dense intrusive body** at shallow depth, is excluded by the **regional** extent of the anomaly and by the absence of a corresponding magnetic anomaly, and confirmed by the **seismic** constraint that the Moho is at normal depth.
+The interpretation is that the plateau is supported by the **flexural strength** of a thick, cold lithosphere and by **dynamic** support from mantle flow, not by local isostasy — the opposite of the signature of Tibet and the Altiplano. The alternative reading, that the station sits on a **dense intrusive body** at shallow depth, is excluded by the **regional** extent of the anomaly and by the absence of a corresponding magnetic anomaly, and confirmed by the **seismic** constraint that the Moho is at normal depth.
 
 The arithmetic trap in this example is the one that catches every student: the free-air correction is **added** and the Bouguer correction **subtracted**, and the free-air correction is $+0.3086$ per metre of **elevation** whether the station is on a mountain or in a mine. A sign error produces a Bouguer anomaly in error by twice the Bouguer term, which for 1800 m is 400 mGal — larger than any anomaly the method can detect.
 :::
@@ -70,7 +70,7 @@ $$
 $$
 For $h = 5\ \mathrm{km}$, $\rho_c = 2800$ and $\rho_m = 3300\ \mathrm{kg\,m^{-3}}$, the Airy root is $5\times2800/500 = 28\ \mathrm{km}$, giving a total crustal thickness of about $70\ \mathrm{km}$ — the observed depth of the Moho beneath Tibet and the Andes, and the single most successful quantitative prediction in the history of the subject. The **observed** free-air anomaly over a region in perfect local isostasy is **exactly zero**, and the departure of the observed free-air anomaly from zero measures the **fraction of the load supported by something other than local isostasy** — by flexure, by dynamic flow, or by the buoyancy of a thermal anomaly.
 
-The **Bouguer** correction density is itself an isostatic parameter, and the choice is not free: **Vening Meinesz** showed that the density that makes the Bouguer anomaly of a region vanish is the **isostatic reduction density**, empirically $2600$–$2900\ \mathrm{kg\,m^{-3}}$ for the continents and empirically $2600$ to $2900\ \mathrm{kg\,m^{-3}}$, which is the density of the **average** crust rather than of any particular rock. A reduction density of $1600\ \mathrm{kg\,m^{-3}}$ that makes the anomaly vanish over a sedimentary basin is therefore a statement about the **compensation** of the basin, not about the density of its fill.
+The **Bouguer** correction density is itself an isostatic parameter, and the choice is not free: **Vening Meinesz** showed that the density that makes the Bouguer anomaly of a region vanish is the **isostatic reduction density**, empirically $2600$–$2900\ \mathrm{kg\,m^{-3}}$ for the continents, which is the density of the **average** crust rather than of any particular rock. A reduction density of $1600\ \mathrm{kg\,m^{-3}}$ that makes the anomaly vanish over a sedimentary basin is therefore a statement about the **compensation** of the basin, not about the density of its fill.
 :::
 
 ::: widget plot
@@ -78,7 +78,7 @@ f: 5.6*x
 x: 0, 6
 y: 0, 35
 labels: \text{root}
-caption: The Airy root $r = h\,\rho_c/(\rho_m-\rho_c)$ for $\rho_c = 2800$ and $\rho_m = 3300\ \mathrm{kg\,m^{-3}}$, giving a root-to-elevation ratio of **5.6**. The ratio is a **strongly nonlinear function of the density contrast**, and a mantle 50 kg m⁻³ denser (3350) lowers it to 4.9 and a crust 100 kg m⁻³ less dense (2700, a granitic or hydrothermally altered crust) lowers it to 5.4 — so a Moho depth estimated from an elevation is uncertain by several kilometres even when the elevation is known exactly. The line is used in both directions: an **elevation** predicts a Moho depth, and a **seismic** Moho depth predicts the elevation at which the region would be in isostatic equilibrium, whose difference from the observed elevation is the **dynamic topography** — the quantity that mantle-convection models actually predict and that is now the standard comparison between geodynamics and observation.
+caption: The Airy root $r = h\,\rho_c/(\rho_m-\rho_c)$ for $\rho_c = 2800$ and $\rho_m = 3300\ \mathrm{kg\,m^{-3}}$, giving a root-to-elevation ratio of **5.6**. The ratio is a **strongly nonlinear function of the density contrast**, and a mantle 50 kg m⁻³ denser (3350) lowers it to 5.1 and a crust 100 kg m⁻³ less dense (2700, a granitic or hydrothermally altered crust) lowers it to 4.5 — so a Moho depth estimated from an elevation is uncertain by several kilometres even when the elevation is known exactly. The line is used in both directions: an **elevation** predicts a Moho depth, and a **seismic** Moho depth predicts the elevation at which the region would be in isostatic equilibrium, whose difference from the observed elevation is the **dynamic topography** — the quantity that mantle-convection models actually predict and that is now the standard comparison between geodynamics and observation.
 :::
 
 ## Flexure and the strength of the lithosphere
@@ -108,17 +108,17 @@ Inverting the flexural parameter,
 $$
 D = \frac{\Delta\rho\, g\, \alpha^{4}}{4}
    = \frac{600\times9.81\times(7.0\times10^{4})^{4}}{4}
-   = \frac{5886\times2.401\times10^{19}}{4} = 3.54\times10^{22}\ \mathrm{N\,m},
+   = \frac{5886\times2.401\times10^{19}}{4} = 3.53\times10^{22}\ \mathrm{N\,m},
 $$
 and inverting the rigidity,
 $$
 t_e = \left[\frac{12(1-\nu^2)D}{E}\right]^{1/3}
-    = \left[\frac{12\times0.9375\times3.54\times10^{22}}{7.0\times10^{10}}\right]^{1/3}
+    = \left[\frac{12\times0.9375\times3.53\times10^{22}}{7.0\times10^{10}}\right]^{1/3}
     = \left(5.68\times10^{12}\right)^{1/3} = 17.8\ \mathrm{km}.
 $$
 An elastic thickness of **18 km** at 30 Myr is at the **low** end of the observed range, and the interpretation depends on which of the two competing models of oceanic flexure is accepted. The **elastic plate** model gives a $t_e$ that **increases** with the age of the plate as the thermal boundary layer thickens, roughly $t_e \propto \sqrt{\text{age}}$, and predicts 10 km at 5 Myr and 30 km at 100 Myr. The **yield-strength-envelope** model gives a $t_e$ that **saturates** at 20–30 km because the plate **yields** at its base, and predicts a nearly constant value. The observations support the **envelope** model for old plates and the **elastic** model for young ones, and the 18 km here is consistent with either.
 
-Three systematic errors dominate. **The load is not a point**: a 40-km-wide seamount loads a region comparable to $\alpha$ itself, and the point-load solution overestimates $t_e$ by 20–30 per cent. **Infill**: the sediment-filled **moat** around the seamount adds mass that was not in the original load and that partly fills the depression, and if it is ignored the modelled deflection is too shallow and $t_e$ too large. **And the "oceanic" $\Delta\rho$ is not 600**: the density contrast between the load, the crust and the mantle varies with the age and the thermal state, and a 20 per cent error in $\Delta\rho$ is a 5 per cent error in $t_e$ because $t_e \propto \Delta\rho^{1/3}$.
+Three systematic errors dominate. **The load is not a point**: a 40-km-wide seamount loads a region comparable to $\alpha$ itself, and the point-load solution overestimates $t_e$ by 20–30 per cent. **Infill**: the sediment-filled **moat** around the seamount adds mass that was not in the original load and that partly fills the depression, and if it is ignored the modelled deflection is too shallow and $t_e$ too large. **And the "oceanic" $\Delta\rho$ is not 600**: the density contrast between the load, the crust and the mantle varies with the age and the thermal state, and a 20 per cent error in $\Delta\rho$ is a 6 per cent error in $t_e$ because $t_e \propto \Delta\rho^{1/3}$.
 
 The reason the number matters is that $t_e$ controls the **geoid** and the **gravity** signature of subduction zones, the **stress** field that drives intraplate deformation, and the **rate** at which a loaded lithosphere relaxes. A $t_e$ of 40 km beneath a continental interior means that a mountain belt loads its **foreland** across hundreds of kilometres and that the **foreland basin** is a flexural feature; a $t_e$ of 10 km means the load is compensated locally and the basin is narrow.
 :::
@@ -127,14 +127,14 @@ The reason the number matters is that $t_e$ controls the **geoid** and the **gra
 ::: example Post-glacial rebound and the mantle's viscosity {#ex-gia}
 Fennoscandia was deglaciated 10 000 years ago, leaving a former ice-load centre of about 1000-km half-wavelength. The present uplift rate at the centre is $9\ \mathrm{mm\,yr^{-1}}$. Taking a mantle viscosity of $10^{21}\ \mathrm{Pa\,s}$, a density of $3300\ \mathrm{kg\,m^{-3}}$ and $g = 9.81\ \mathrm{m\,s^{-2}}$, find the relaxation time, the uplift rate immediately after deglaciation, and the uplift still to come.
 ::: solution
-For a sinusoidal load of wavenumber $k = 2\pi/L$ with $L = 1000\ \mathrm{km}$, the **Maxwell** relaxation time of the mantle is
+For a sinusoidal load of half-wavelength $L = 1000\ \mathrm{km}$ and wavenumber $k = \pi/L$, the **viscous** relaxation time of the mantle is
 $$
-\tau = \frac{\eta k}{\rho g} = \frac{10^{21}\times6.283\times10^{-6}}{3300\times9.81}
+\tau = \frac{2\eta k}{\rho g} = \frac{2\times10^{21}\times3.142\times10^{-6}}{3300\times9.81}
     = \frac{6.283\times10^{15}}{3.237\times10^{4}} = 1.94\times10^{11}\ \mathrm{s} = 6{,}150\ \mathrm{yr}.
 $$
 The uplift decays exponentially, so the rate immediately after deglaciation was
 $$
-u_0 = u(t)\,e^{t/\tau} = 9\times e^{10000/6150} = 9\times5.06 = 46\ \mathrm{mm\,yr^{-1}},
+u_0 = u(t)\,e^{t/\tau} = 9\times e^{10000/6150} = 9\times5.08 = 46\ \mathrm{mm\,yr^{-1}},
 $$
 and the uplift **still to come** is the integral of the remaining decay,
 $$
@@ -144,7 +144,7 @@ The **total** post-glacial uplift is $u_0\tau = 46\times6150 = 280\ \mathrm{m}$,
 
 The agreement is good enough that the calculation is the **classical determination of the mantle's viscosity**, and the three caveats are the reason the modern number is quoted as a **range** of $0.5$–$5\times10^{21}\ \mathrm{Pa\,s}$ rather than a value. The load is **not** sinusoidal, and the real ice history — its thickness, its margins and its timing — is itself an unknown that trades off against viscosity. The mantle is **not** a half-space of uniform viscosity: the **670-km discontinuity** is a viscosity increase of one to two orders of magnitude, and a model with $10^{21}$ above and $10^{22}$ below fits the **relative sea-level curves** far better than a uniform model, which is the origin of the "two-layer" viscosity model. And the **lithosphere** has a finite thickness of 100–120 km that **delays** the early response and is the reason the **Fennoscandian** uplift pattern has a **peripheral bulge** that migrated through the Holocene.
 
-The number matters far beyond Scandinavia. The same viscosity controls the **eustatic** correction to the tide-gauge record of modern sea level — the **glacial isostatic adjustment** correction that must be applied to every tide gauge on a formerly glaciated margin, and which turns a measured $+1.5\ \mathrm{mm\,yr^{-1}}$ in Stockholm into a global-eustatic $+3.2\ \mathrm{mm\,yr^{-1}}$ — the **gravity-field** change $J_2$ trend measured by satellite, the **true polar wander** of the whole planet, and the **relative sea-level** record from which the ice-sheet history is reconstructed in the first place. The circularity — viscosity from ice history, ice history from sea level, sea level from viscosity — is broken by the **space-borne** measurements of the present-day gravity change from GRACE, which measure the mass change directly and independently.
+The number matters far beyond Scandinavia. The same viscosity controls the **eustatic** correction to the tide-gauge record of modern sea level — the **glacial isostatic adjustment** correction that must be applied to every tide gauge on a formerly glaciated margin, and which turns a measured **fall** of sea level in Stockholm into a global-eustatic rise of $+3.2\ \mathrm{mm\,yr^{-1}}$ — the **gravity-field** change $J_2$ trend measured by satellite, the **true polar wander** of the whole planet, and the **relative sea-level** record from which the ice-sheet history is reconstructed in the first place. The circularity — viscosity from ice history, ice history from sea level, sea level from viscosity — is broken by the **space-borne** measurements of the present-day gravity change from GRACE, which measure the mass change directly and independently.
 :::
 :::
 
@@ -155,20 +155,20 @@ A volcanic seamount rises 1200 m above the surrounding oceanic crust and has a m
 $$
 \Delta g = 2\pi G\rho h = \frac{4.193\times10^{-10}\times2600\times1200}{10^{-5}} = 131\ \mathrm{mGal}.
 $$
-**(b)** A load supported by **flexure** pushes the lithosphere down by $w$, replacing rock of density $\rho_m - \rho_{\mathrm{sw}} \approx 3200\ \mathrm{kg\,m^{-3}}$ by water and sediment, so the compensation is **partial** and distributed over a width of order the flexural parameter $\alpha$. For a load on a plate with $\alpha = 70\ \mathrm{km}$ and a load width of 40 km, the central deflection is a substantial fraction of the load height and the **net** free-air anomaly over the summit falls to a few tens of mGal, while a **positive ring** appears at a distance of about $\alpha$ where the **peripheral bulge** raises the seafloor.
+**(b)** A load supported by **flexure** pushes the lithosphere down by $w$, replacing mantle rock by water and sediment (a contrast of up to $\rho_m - \rho_{\mathrm{sw}} \approx 2270\ \mathrm{kg\,m^{-3}}$), so the compensation is **partial** and distributed over a width of order the flexural parameter $\alpha$. For a load on a plate with $\alpha = 70\ \mathrm{km}$ and a load width of 40 km, the load is narrow compared with the flexural wavelength $2\pi\alpha \approx 440\ \mathrm{km}$, so the central deflection is only a small fraction of the load height and the **net** free-air anomaly over the summit stays close to the uncompensated value, while a **negative ring** appears over the surrounding moat and a weak positive one beyond it, where the **peripheral bulge** raises the seafloor.
 
-The **observed** free-air anomaly over a mature Pacific seamount is a central value of $+10$ to $+40\ \mathrm{mGal}$ with a ring of $+30$ to $+60\ \mathrm{mGal}$ at 60–120 km — a factor of three to ten less than the uncompensated value, and the classic demonstration that the oceanic lithosphere supports **most** of its topography by **flexure** rather than by local isostasy or by strength.
+The **observed** free-air anomaly over a mature Pacific seamount is a central high of order $+100\ \mathrm{mGal}$ with a surrounding low of a few tens of mGal — far from the near-zero value that local compensation would give, and the classic demonstration that the oceanic lithosphere supports its seamounts by **flexure** rather than by local isostasy.
 
 Three consequences make the observation quantitative. The **ratio** of the observed to the uncompensated anomaly is a direct estimate of the **compensation fraction**, and hence, with the bathymetry, of $\alpha$ and $t_e$. The **wavelength** of the peripheral bulge is a **direct** measurement of $\alpha$ independent of the amplitude, and is the reason the gravity-and-bathymetry method works: the bulge's wavelength is set by the flexural parameter alone and is insensitive to the load's shape and to the density. And the **geoid** step across the trench or seamount, of order a few tens of centimetres, is measurable by satellite altimetry to 1 cm and is how the **global** map of the lithosphere's elastic thickness was made from **satellite gravity** alone, without a single ship track.
 :::
 :::
 
 ::: warning A gravity anomaly is an integral, and integrals do not have unique answers
-Gravity is the most **non-unique** of all geophysical methods, and the fact is worth stating before any interpretation. **The fundamental non-uniqueness**: any mass distribution can be replaced by another that produces the same external field, so a 20-mGal Bouguer low can be a 5-km-thick sedimentary basin at 2 km depth, a 20-km-thick one at 20 km, a low-density mantle, or the edge of a **dense** body — and the **upward-continuation** and **wavelength** of the anomaly constrain its **depth** but not its **nature**. **The density problem**: the Bouguer correction requires a density, and the density of the crust varies from 2500 to 3000 kg m⁻³, so a Bouguer anomaly map computed with a single density contains a **spurious** long-wavelength anomaly of up to 40 mGal over any region where the crustal density changes by 100 kg m⁻³ — which is more than most of the signal being interpreted. **The terrain problem**: a single 100-m cliff 2 km from a station produces a 20-mGal terrain effect, and a gravity map made from a coarse digital elevation model contains **artefacts** at every escarpment. **And the isostasy problem**: the free-air anomaly is near zero over a compensated region **whatever the compensation mechanism**, so a "zero free-air anomaly" is **not** evidence for Airy isostasy, and the discrimination between Airy, Pratt, flexure and dynamic support requires the **wavelength** of the anomaly, the **geoid**, and independent constraints on the Moho and the mantle density. The discipline is to publish the **density assumed, the terrain model and its resolution, the tidal and drift corrections, and the reduction density**, and to present a gravity interpretation as a **set of models consistent with the data** with their misfits, never as a single cross-section.
+Gravity is the most **non-unique** of all geophysical methods, and the fact is worth stating before any interpretation. **The fundamental non-uniqueness**: any mass distribution can be replaced by another that produces the same external field, so a 20-mGal Bouguer low can be a 5-km-thick sedimentary basin at 2 km depth, a 20-km-thick one at 20 km, a low-density mantle, or the edge of a **dense** body — and the **upward-continuation** and **wavelength** of the anomaly constrain its **depth** but not its **nature**. **The density problem**: the Bouguer correction requires a density, and the density of the crust varies from 2500 to 3000 kg m⁻³, so a Bouguer anomaly map computed with a single density contains a **spurious** long-wavelength anomaly of up to 40 mGal over any region where the crustal density changes by 100 kg m⁻³ — which is more than most of the signal being interpreted. **The terrain problem**: a single 100-m cliff beside a station produces a terrain effect of several mGal, and a gravity map made from a coarse digital elevation model contains **artefacts** at every escarpment. **And the isostasy problem**: the free-air anomaly is near zero over a compensated region **whatever the compensation mechanism**, so a "zero free-air anomaly" is **not** evidence for Airy isostasy, and the discrimination between Airy, Pratt, flexure and dynamic support requires the **wavelength** of the anomaly, the **geoid**, and independent constraints on the Moho and the mantle density. The discipline is to publish the **density assumed, the terrain model and its resolution, the tidal and drift corrections, and the reduction density**, and to present a gravity interpretation as a **set of models consistent with the data** with their misfits, never as a single cross-section.
 :::
 
 ::: history
-The **plumb-line** deflections that first revealed isostasy are the work of the **Great Trigonometrical Survey of India** under **Lambton** (Lambton) and **Everest** (Everest), whose 1852 measurement of the deviation of the vertical near the Himalaya could not be explained by any crustal model then available; **Airy** (Airy) proposed the root in 1855 and **Pratt** (Pratt) the density variant in the same year, and **Clarke and Airy** (Clarke) computed the first **reduction tables**. **Bouguer** (Bouguer) carried the first pendulum gravity measurements to the Andes in 1737 and the method is named for him; **Laplace**, **Clairaut** (Clairaut) and **Stokes** (Stokes) established the figure-of-the-Earth theory in 1743–1849, and **Stokes'** (Stokes) 1849 integral remains the basis of physical geodesy. **Vening Meinesz** (Meinesz) invented the **zenith-angle** method of measuring the vertical deflections of the plumb line from a submarine in the 1920s, discovered the large free-air anomalies over the mid-ocean ridges, and formulated the **flexure** theory of the lithosphere in 1941. **Heiskanen and Vening Meinesz** (Heiskanen) wrote the standard *The Earth and Its Gravity Field* in 1958, **Worzel** (Worzel) established the **regional isostasy** of the continents, and **Oldenburg** (Oldenburg) and **Turcotte and Sandwell** (Sandwell) developed the **gravity-and-geoid** method for the oceanic lithosphere's elastic thickness. **Walcott** (Walcott) established the **yield-strength envelope** in 1970, **Molnar and Lyon-Caen** (Molnar) and **Burov and Diament** (Burov) the **knee** and the **strength paradox**, and **Watts** (Watts) wrote *Isostasy and Flexure of the Lithosphere* in 2001. Satellite gravimetry is the work of **Tapley and the GRACE consortium** (Tapley), of **Drinkwater and the GOCE mission** (Drinkwater), and of **Pavlis, Holmes and the EGM2008 and XGM2019 teams** (Pavlis).
+The **plumb-line** deflections that first revealed isostasy are the work of the **Great Trigonometrical Survey of India** under **Lambton** (Lambton) and **Everest** (Everest), whose 1852 measurement of the deviation of the vertical near the Himalaya could not be explained by any crustal model then available; **Airy** (Airy) proposed the root in 1855 and **Pratt** (Pratt) the density variant in the same year, and **Clarke and Airy** (Clarke) computed the first **reduction tables**. **Bouguer** (Bouguer) carried the first pendulum gravity measurements to the Andes in 1737 and the method is named for him; **Laplace**, **Clairaut** (Clairaut) and **Stokes** (Stokes) established the figure-of-the-Earth theory in 1743–1849, and **Stokes'** (Stokes) 1849 integral remains the basis of physical geodesy. **Vening Meinesz** (Meinesz) invented the **multiple-pendulum** method of measuring gravity from a submarine in the 1920s, discovered the large negative anomalies over the deep-sea trenches, and formulated the **flexure** theory of the lithosphere in 1941. **Heiskanen and Vening Meinesz** (Heiskanen) wrote the standard *The Earth and Its Gravity Field* in 1958, **Worzel** (Worzel) established the **regional isostasy** of the continents, and **Oldenburg** (Oldenburg) and **Turcotte and Sandwell** (Sandwell) developed the **gravity-and-geoid** method for the oceanic lithosphere's elastic thickness. **Walcott** (Walcott) estimated the **flexural rigidity** of the lithosphere in 1970, **Goetze and Evans** (Goetze) established the **yield-strength envelope** in 1979, **Molnar and Lyon-Caen** (Molnar) and **Burov and Diament** (Burov) the **knee** and the **strength paradox**, and **Watts** (Watts) wrote *Isostasy and Flexure of the Lithosphere* in 2001. Satellite gravimetry is the work of **Tapley and the GRACE consortium** (Tapley), of **Drinkwater and the GOCE mission** (Drinkwater), and of **Pavlis, Holmes and the EGM2008 and XGM2019 teams** (Pavlis).
 :::
 
 ## Where this leads
@@ -187,7 +187,7 @@ A free-air anomaly of zero over elevated terrain is the definition of isostatic 
 :::
 
 ::: summary
-- Normal gravity rises 5138 mGal from equator to pole, and Clairaut's theorem links the flattening, the rotation and the zonal harmonic — which proves the Earth is nearly in hydrostatic equilibrium.
+- Normal gravity rises 5186 mGal from equator to pole, and Clairaut's theorem links the flattening, the rotation and the zonal harmonic — which proves the Earth is nearly in hydrostatic equilibrium.
 - The free-air anomaly tests isostasy; the Bouguer anomaly images deep structure; the two together constrain the Moho.
 - Airy compensation puts the low-density mass in a root of 5.6 times the elevation; Pratt puts it in a laterally varying density.
 - Real lithosphere bends rather than flows locally, and the flexural parameter — 60–110 km for elastic thicknesses of 15–30 km — measures its strength.
@@ -197,14 +197,14 @@ A free-air anomaly of zero over elevated terrain is the definition of isostatic 
 
 ## Exercises
 
-::: exercise Normal gravity {level=1 check="981919"}
+::: exercise Normal gravity {level=1 check="981918"}
 Find the normal gravity at latitude $60^\circ$ in mGal using $g = 978{,}032.7(1 + 0.0053024\sin^2\varphi - 0.0000059\sin^2 2\varphi)$.
 ::: solution
-$\sin^2 60^\circ = 0.75$ and $\sin^2 120^\circ = 0.75$, so the bracket is $1 + 0.003977 - 0.0000044 = 1.003973$ and
+$\sin^2 60^\circ = 0.75$ and $\sin^2 120^\circ = 0.75$, so the bracket is $1 + 0.003977 - 0.0000044 = 1.0039724$ and
 $$
-g = 978{,}032.7\times1.003973 = 981{,}919\ \mathrm{mGal} \approx 981.9\ \mathrm{Gal}.
+g = 978{,}032.7\times1.0039724 = 981{,}918\ \mathrm{mGal} \approx 981.9\ \mathrm{Gal}.
 $$
-The 39-Gal difference from the equator is the combined effect of the smaller radius and the absent centrifugal acceleration.
+The 3.9-Gal difference from the equator is the combined effect of the smaller radius and the absent centrifugal acceleration.
 :::
 :::
 
@@ -218,18 +218,18 @@ $0.3086\times500 = 154\ \mathrm{mGal}$. The correction is **added** to the obser
 ::: exercise Bouguer slab {level=1 check="201"}
 Find the Bouguer correction for 1800 m of crust at $\rho = 2670\ \mathrm{kg\,m^{-3}}$.
 ::: solution
-$2\pi G\rho h = 0.1119\times1800 = 201\ \mathrm{mGal}$. The coefficient $0.1119\ \mathrm{mGal\,m^{-1}}$ is for $\rho = 2.67\ \mathrm{g\,cm^{-3}}$; for a sedimentary basin at $\rho = 2300$ it is $0.0965$, and using the wrong density is a 14 per cent error in the Bouguer anomaly of any elevated region.
+$2\pi G\rho h = 0.1119\times1800 = 201\ \mathrm{mGal}$. The coefficient $0.1119\ \mathrm{mGal\,m^{-1}}$ is for $\rho = 2.67\ \mathrm{g\,cm^{-3}}$; for a sedimentary basin at $\rho = 2300$ it is $0.0964$, and using the wrong density is a 14 per cent error in the Bouguer anomaly of any elevated region.
 :::
 :::
 
 ::: exercise Airy root {level=2 check="16.8"}
 Find the Airy root beneath a 3-km plateau with $\rho_c = 2800$ and $\rho_m = 3300\ \mathrm{kg\,m^{-3}}$, and the resulting Moho depth if the reference Moho is at 35 km.
 ::: solution
-$r = 3\times2800/500 = 16.8\ \mathrm{km}$, so the Moho lies at $35 + 16.8 = 52\ \mathrm{km}$. The **total** crustal thickness is 52 km and the **root** is 16.8 km; confusing the two is a common error, and the seismic Moho beneath the Altiplano at 55–65 km is consistent with a somewhat denser or thicker crust than assumed here.
+$r = 3\times2800/500 = 16.8\ \mathrm{km}$, so the Moho lies at $35 + 16.8 = 52\ \mathrm{km}$. The **total** crustal thickness is $3 + 52 = 55$ km and the **root** is 16.8 km; confusing the two is a common error, and the seismic Moho beneath the Altiplano at 55–65 km is consistent with a somewhat denser or thicker crust than assumed here.
 :::
 :::
 
-::: exercise Pratt compensation {level=2 check="2.6"}
+::: exercise Pratt compensation {level=2 check="2773"}
 Two columns of crust stand at 0 and 2 km with a common compensation depth 30 km below sea level. If the higher column has $\rho = 2600\ \mathrm{kg\,m^{-3}}$, find the density of the lower one.
 ::: solution
 Equal mass per unit area: $\rho_1(2+30) = \rho_2(0+30)$, so $\rho_2 = 2600\times32/30 = 2773\ \mathrm{kg\,m^{-3}}$ — about $2.8\ \mathrm{Mg\,m^{-3}}$. A 2-km elevation difference in Pratt's scheme requires a 170 kg m⁻³ density contrast, which is a **large** fraction of the crustal density and is not observed; this is why Pratt compensation is restricted to **young, hot, oceanic** lithosphere and to **sedimentary** margins, where the density really does vary with the thermal state.
@@ -247,7 +247,7 @@ $\alpha = (4D/\Delta\rho g)^{1/4} = (6.72\times10^{23}/4905)^{1/4} = (1.37\times
 Using $f = 1/298.257$ and $m = \omega^2 a^3/GM = 0.003461$, compute the hydrostatic $J_2$ and compare with the observed 0.0010826.
 ::: solution
 $$
-J_2 = \tfrac{2}{3}f - \tfrac{1}{3}m = 0.0022352 - 0.0011538 = 0.0010814 ,
+J_2 = \tfrac{2}{3}f - \tfrac{1}{3}m = 0.0022352 - 0.0011537 = 0.0010815 ,
 $$
 against the observed 0.0010826 — an agreement to **0.1 per cent**. The implication is one of the most important in planetary science: the Earth's gravity field is **hydrostatic**, so its figure records its **rotation and density distribution** and not its tectonic history, and the **non-hydrostatic** residual of 1 part in 100 is the whole of the signal from mantle convection, glacial isostatic adjustment and lateral density structure.
 
@@ -267,7 +267,7 @@ A density deficit of 14 kg m⁻³ in the upper 200 km of the mantle is equivalen
 $$
 \Delta T = \frac{14}{3300\times3\times10^{-5}} = 141\ \mathrm{K}.
 $$
-A **140-K thermal anomaly in the top 200 km of the mantle** is the dynamic support of 1 km of extra elevation, and it is supplied by **mantle upwelling** — a plume head, an edge-convection cell, or the return flow beneath a rift. The alternative mechanisms are a **compositionally** lighter mantle (melt-depleted harzburgite is about 2 per cent less dense than fertile peridotite, which is far too much and would give 10 km of elevation) and the **dynamic pressure** of a convecting flow, $\eta U/\ell$, which for a mantle viscosity of $10^{21}\ \mathrm{Pa\,s}$, a velocity of $5\ \mathrm{cm\,yr^{-1}}$ and a length of 1000 km is only $0.8\ \mathrm{MPa}$ and supports tens of metres rather than kilometres.
+A **140-K thermal anomaly in the top 200 km of the mantle** is the dynamic support of 1 km of extra elevation, and it is supplied by **mantle upwelling** — a plume head, an edge-convection cell, or the return flow beneath a rift. The alternative mechanisms are a **compositionally** lighter mantle (melt-depleted harzburgite is about 2 per cent less dense than fertile peridotite, which is far too much and would give about 5 km of elevation) and the **dynamic pressure** of a convecting flow, $\eta U/\ell$, which for a mantle viscosity of $10^{21}\ \mathrm{Pa\,s}$, a velocity of $5\ \mathrm{cm\,yr^{-1}}$ and a length of 1000 km is only $1.6\ \mathrm{MPa}$ and supports tens of metres rather than kilometres.
 
 The number is the reason the **dynamic topography** of the Earth is estimated at only $\pm 500$ to $\pm1000\ \mathrm{m}$ from isostatic residuals, and why the whole of the **African** and **Icelandic** swells and the **East African** plateau are attributed to mantle flow rather than to crustal processes.
 :::

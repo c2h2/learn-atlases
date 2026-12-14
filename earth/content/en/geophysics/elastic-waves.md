@@ -15,13 +15,13 @@ $$
 $$
 K = \rho\left(V_P^2 - \tfrac{4}{3}V_S^2\right), \qquad
 \mu = \rho V_S^2, \qquad
-\lambda = K - \tfrac{4}{3}\mu .
+\lambda = K - \tfrac{2}{3}\mu .
 $$
 The ratio $V_P/V_S$ depends on **nothing but the Poisson ratio**,
 $$
 \frac{V_P}{V_S} = \sqrt{\frac{2(1-\nu)}{1-2\nu}},
 $$
-and is therefore the cleanest **lithological and phase** diagnostic available, because it is independent of density, of pressure and of the absolute velocity. Its values are $1.414$ at $\nu = 0$, the **root-mean-square** $1.732$ at $\nu = 0.25$ typical of most dry rocks, $1.87$ at $\nu = 0.30$ typical of cracked or partially molten rock, and **infinity** in a fluid, where $V_S = 0$.
+and is therefore the cleanest **lithological and phase** diagnostic available, because it is independent of density, of pressure and of the absolute velocity. Its values are $1.414$ at $\nu = 0$, $\sqrt{3} = 1.732$ at $\nu = 0.25$ typical of most dry rocks, $1.87$ at $\nu = 0.30$ typical of cracked or partially molten rock, and **infinity** in a fluid, where $V_S = 0$.
 :::
 
 ::: definition The wave equation, and the waves it allows {#def-wave-eq}
@@ -30,17 +30,17 @@ $$
 \frac{\partial^2 \boldsymbol{\varphi}}{\partial t^2} = V_P^2\,\nabla^2\boldsymbol{\varphi}, \qquad
 \frac{\partial^2 \boldsymbol{\psi}}{\partial t^2} = V_S^2\,\nabla^2\boldsymbol{\psi},
 $$
-describing a **primary** (compressional, dilatational, particle motion parallel to propagation) wave and a **secondary** (shear, distortional, particle motion perpendicular to propagation) wave. Because $V_P > V_S$ always, with $V_P/V_S \geq \sqrt{3}$ for any material with $\nu \geq 0$, the P wave always arrives first — hence the names. Four further families of waves exist only because the Earth has **surfaces, layers and gradients**:
+describing a **primary** (compressional, dilatational, particle motion parallel to propagation) wave and a **secondary** (shear, distortional, particle motion perpendicular to propagation) wave. Because $V_P > V_S$ always, with $V_P/V_S \geq \sqrt{2}$ for any material with $\nu \geq 0$, the P wave always arrives first — hence the names. Four further families of waves exist only because the Earth has **surfaces, layers and gradients**:
 $$
 \begin{array}{l|l|l}
 \text{wave} & \text{existence requires} & \text{particle motion / speed} \\ \hline
 \text{Rayleigh (R)} & \text{a free surface} & \text{retrograde ellipse}, \ V_R \approx 0.92\,V_S \\
 \text{Love (G)} & \text{a low-velocity layer on a half-space} & \text{transverse horizontal}, \ V_S < V_G < V_S' \\
 \text{Stoneley} & \text{a welded interface} & \text{trapped to the interface} \\
-\text{normal modes} & \text{a finite body} & \text{standing waves, periods } 20\text{--}60\ \mathrm{min}
+\text{normal modes} & \text{a finite body} & \text{standing waves, periods up to } 54\ \mathrm{min}
 \end{array}
 $$
-The **Rayleigh wave** is a coupled P–SV interference that decays exponentially with depth over about one wavelength, carries its energy at 92 per cent of the local shear velocity, and rolls a particle through a **retrograde** ellipse; the **Love wave** is a shear wave trapped by total internal reflection in a surface layer and is **dispersive**, so that its different frequencies arrive at different times and a surface-wave record is a **dispersion curve** from which the shear-velocity profile is inverted. The **free oscillations** of the whole Earth, excited by the largest earthquakes, are the standing-wave limit of the same physics, and the period of the gravest spheroidal mode $_0S_2$ — 20.53 minutes — is a measurement of the Earth's **whole-body** shear stiffness that no travelling wave can provide.
+The **Rayleigh wave** is a coupled P–SV interference that decays exponentially with depth over about one wavelength, carries its energy at 92 per cent of the local shear velocity, and rolls a particle through a **retrograde** ellipse; the **Love wave** is a shear wave trapped by total internal reflection in a surface layer and is **dispersive**, so that its different frequencies arrive at different times and a surface-wave record is a **dispersion curve** from which the shear-velocity profile is inverted. The **free oscillations** of the whole Earth, excited by the largest earthquakes, are the standing-wave limit of the same physics, and the period of the gravest spheroidal mode $_0S_2$ — 53.9 minutes — is a measurement of the Earth's **whole-body** shear stiffness that no travelling wave can provide.
 :::
 
 ::: example The elastic moduli of a rock from its velocities {#ex-moduli}
@@ -56,7 +56,7 @@ $$
 \lambda = K - \tfrac{2}{3}\mu = 44.8 - 18.4 = 26.4\ \mathrm{GPa}, \qquad
 \nu = \frac{\lambda}{2(\lambda+\mu)} = \frac{26.4}{2\times54.0} = 0.24 .
 $$
-The check is the velocity ratio, which must give the same answer: $V_P/V_S = 5.50/3.20 = 1.72$ and $\sqrt{2(1-0.24)/(1-0.48)} = 1.75$. The three-tenths-of-a-kilometre discrepancy is the rounding of the quoted velocities, and it is a useful reminder that a velocity quoted to two significant figures supports a Poisson ratio to two decimal places at most.
+The check is the velocity ratio, which must give the same answer: $V_P/V_S = 5.50/3.20 = 1.72$ and $\sqrt{2(1-0.24)/(1-0.48)} = 1.71$. The difference of 0.01 is the rounding of $\nu$ to two figures, and it is a useful reminder that a velocity quoted to two significant figures supports a Poisson ratio to two decimal places at most.
 
 For **water**, $\mu = 0$ and $V_S = 0$, so $K = \rho V_P^2 = 1000\times(1500)^2 = 2.25\ \mathrm{GPa}$ — a bulk modulus 20 times smaller than granite's, which is why water is called "incompressible" only in comparison with air. For **molten iron**, $\mu = 0$ and $V_P = 8.0\ \mathrm{km\,s^{-1}}$ at the core–mantle boundary requires $K = \rho V_P^2 = 11{,}000\times64\times10^{6} = 700\ \mathrm{GPa}$, which is **fifteen times** the bulk modulus of granite and is the reason the core, though liquid, is the stiffest part of the Earth in compression.
 
@@ -93,9 +93,9 @@ $$
 $$
 R = \frac{0.66-1.60}{0.66+1.60} = -0.415, \qquad R^2 = 0.17 .
 $$
-The Moho reflects only **2.3 per cent** of the energy and transmits 98 per cent, which is why the whole Earth can be sounded from a single earthquake and why the Moho is nevertheless visible on a good section — the reflector is **sharp** (a few tens of metres against a 30-m wavelength) and **laterally continuous**, so the 2 per cent arrives coherently and sums over thousands of sources.
+The Moho reflects only **2.3 per cent** of the energy and transmits 98 per cent, which is why the whole Earth can be sounded from a single earthquake and why the Moho is nevertheless visible on a good section — the reflector is **sharp** (a few tens of metres against a wavelength of about 300 m) and **laterally continuous**, so the 2 per cent arrives coherently and sums over thousands of sources.
 
-The basalt reflects **17 per cent** of the energy with a **negative** coefficient, and the consequences are severe. Seventeen per cent of the down-going energy is returned at the top of the flow, and the same fraction of the energy that has travelled **through** the flow is returned **again** at its base, so the section is dominated by a pair of strong, closely spaced reflectors and by their **multiples** — reverberations that bounce between the two interfaces and arrive at the times of deeper, real, reflectors. Worse, the basalt's velocity of 5.5 km s⁻¹ against the sediments' 3.0 means that rays are **refracted** steeply downward on entering the flow and **defocused**, so the illumination beneath it is poor; and the flow's **rough top** scatters energy laterally. The result is the classic "**basalt veil**" of the Rockall, the Deccan and the Faroe margins, where the sub-basalt structure is unknown after fifty years of surveying.
+The basalt reflects **17 per cent** of the energy with a **negative** coefficient, and the consequences are severe. Seventeen per cent of the down-going energy is returned at the top of the flow, and the same fraction of the energy that has travelled **through** the flow is returned **again** at its base, so the section is dominated by a pair of strong, closely spaced reflectors and by their **multiples** — reverberations that bounce between the two interfaces and arrive at the times of deeper, real, reflectors. Worse, the basalt's velocity of 5.5 km s⁻¹ against the sediments' 3.0 means that rays are **refracted** away from the vertical on entering the flow and **defocused**, so the illumination beneath it is poor; and the flow's **rough top** scatters energy laterally. The result is the classic "**basalt veil**" of the Rockall, the Deccan and the Faroe margins, where the sub-basalt structure is unknown after fifty years of surveying.
 
 The remedies are all aimed at the same three problems. **Wide-azimuth and long-offset acquisition** improves the illumination and separates the multiples by their different moveout. **Multiple attenuation** by surface-wave decomposition, by inverse scattering and by **reverse-time migration** removes the reverberations. And **joint inversion** of the amplitude-versus-angle information with the velocity analysis distinguishes a basalt from a hydrocarbon-charged sandstone, both of which can produce a strong negative reflection.
 :::
@@ -121,7 +121,7 @@ T_{Ps} = 35\left[\sqrt{0.06575-0.00381} - \sqrt{0.02163-0.00381}\right]
 $$
 and at vertical incidence, where $p=0$, the simpler $T_{Ps} = h(V_S^{-1}-V_P^{-1}) = 35(0.2564-0.1471) = 3.8$ s. A delay of 4 s is measurable to a few hundredths of a second, and therefore a Moho depth to a few hundred metres.
 
-Three properties make the method decisive where reflection seismology cannot reach. The conversion occurs at **any** impedance contrast, so a **gradual** Moho that gives no reflection still gives a conversion, and the **shape** of the receiver function records the gradient. The method uses **teleseismic** energy, so it needs no source and works beneath a continent's interior. And the **converted** wave is uniquely identified by its **particle motion** — the Ps arrives on the **vertical** component while the direct P is mostly radial — so the signal is extracted by deconvolving the vertical from the radial component and the noise is the seismic noise rather than the site.
+Three properties make the method decisive where reflection seismology cannot reach. The conversion occurs at **any** impedance contrast, so a **gradual** Moho that gives no reflection still gives a conversion, and the **shape** of the receiver function records the gradient. The method uses **teleseismic** energy, so it needs no source and works beneath a continent's interior. And the **converted** wave is uniquely identified by its **particle motion** — the Ps arrives mainly on the **radial** component while the direct P is mostly vertical — so the signal is extracted by deconvolving the vertical from the radial component and the noise is the seismic noise rather than the site.
 
 The weakness is a **multiplicity of interpretations**: a delay of 3.8 s can be 35 km of crust with a sharp Moho, or 30 km of crust with a **low-velocity zone** at its base, or 40 km of crust with a **gradient** rather than a step, and the three are separated only by the **angle dependence** of the delay and by the **multiple** conversions that reverberate between the Moho and the surface. This is why a modern receiver-function study uses hundreds of stations, several periods, and a forward model constrained by the surface-wave dispersion and the refraction velocity.
 :::
@@ -132,7 +132,7 @@ Real rocks are not isotropic. A crystal is elastically anisotropic because its b
 $$
 \delta t = d\left(\frac{1}{V_{\mathrm{slow}}} - \frac{1}{V_{\mathrm{fast}}}\right),
 $$
-and the **polarisation** of the fast wave and the **delay time** together give the **orientation** and the **strength** of the anisotropy and hence the **flow direction** and the **melt fraction** of the rock that produced it. Shear-wave splitting is the only measurement that images the **fabric** of the deforming mantle, and its delay times of 0.5–1.5 s for oceanic paths and near-zero values for old, cold continental cratons are the strongest single piece of evidence that the oceanic upper mantle is **sheared by plate motion**.
+and the **polarisation** of the fast wave and the **delay time** together give the **orientation** and the **strength** of the anisotropy and hence the **flow direction** and the **melt fraction** of the rock that produced it. Shear-wave splitting is the only measurement that images the **fabric** of the deforming mantle, and its delay times of 0.5–1.5 s for oceanic paths, with fast directions that follow the plate motion, are the strongest single piece of evidence that the oceanic upper mantle is **sheared by plate motion**.
 :::
 
 ::: example Shear-wave splitting beneath an oceanic plate {#ex-splitting}
@@ -151,7 +151,7 @@ The quantitative content is the **percentage anisotropy** $\Delta V/V = \delta t
 :::
 
 ::: warning A seismic velocity is not a rock property
-Four confusions account for most misreadings of a seismic section or a tomographic model. **Velocity is not lithology**: a $V_P$ of 6.0 km s⁻¹ is consistent with a gabbro, an amphibolite, a quartz diorite, a highly compacted sandstone at 8 km depth, or a basalt at 200 °C, and the only way to choose is the **ratio** $V_P/V_S$, the **density** from gravity, and the **geology**. **Anomaly is not temperature**: in tomographic models the conversion from velocity perturbation to temperature perturbation uses $\partial\ln V/\partial\ln T$, which is $-0.5$ to $-1.5\times10^{-3}\ \mathrm{K^{-1}}$ for $V_S$ in the upper mantle and **positive** for $V_P$ in a melt-bearing region, so a **slow** $V_S$ anomaly can be hot, melt-bearing, volatile-rich or simply a **artefact of the parameterisation** — and the "slow" mid-ocean-ridge signature in $V_P$ is commonly **faster**, not slower, than average. **Resolution is not depth**: a tomographic model's resolving kernel is hundreds of kilometres wide in the deep mantle and the apparent "structure" at 2500 km may be a **smearing** of the core–mantle boundary; the honest statement is the **resolution length**, not the image. **And a reflection is not a layer**: a seismic reflector is an **impedance contrast** at a scale finer than the tuning thickness (one quarter of the wavelength, about 15 m at 25 Hz), and a "layer" on a section may be a **single interface**, a **sequence boundary** with a porosity change, a **fluid contact**, a **lithology change**, or a **processing artefact** — a multiple, a pull-up, a migration smile or a footprint. The discipline is to state the **frequency, the resolution length, the parameterisation, the reference model and the conversion assumed** for every velocity statement, and to treat a velocity anomaly as a **hypothesis about rock or temperature** that requires an independent test.
+Four confusions account for most misreadings of a seismic section or a tomographic model. **Velocity is not lithology**: a $V_P$ of 6.0 km s⁻¹ is consistent with a gabbro, an amphibolite, a quartz diorite, a highly compacted sandstone at 8 km depth, or a basalt at 200 °C, and the only way to choose is the **ratio** $V_P/V_S$, the **density** from gravity, and the **geology**. **Anomaly is not temperature**: in tomographic models the conversion from velocity perturbation to temperature perturbation uses $\partial\ln V/\partial T$, which is $-0.5$ to $-1.5\times10^{-4}\ \mathrm{K^{-1}}$ for $V_S$ in the upper mantle and smaller in magnitude for $V_P$, so a **slow** $V_S$ anomaly can be hot, melt-bearing, volatile-rich or simply an **artefact of the parameterisation** — and the "slow" mid-ocean-ridge signature is commonly much weaker in $V_P$ than in $V_S$. **Resolution is not depth**: a tomographic model's resolving kernel is hundreds of kilometres wide in the deep mantle and the apparent "structure" at 2500 km may be a **smearing** of the core–mantle boundary; the honest statement is the **resolution length**, not the image. **And a reflection is not a layer**: a seismic reflector is an **impedance contrast** at a scale finer than the tuning thickness (one quarter of the wavelength, about 30 m at 25 Hz in rock of 3 km s⁻¹), and a "layer" on a section may be a **single interface**, a **sequence boundary** with a porosity change, a **fluid contact**, a **lithology change**, or a **processing artefact** — a multiple, a pull-up, a migration smile or a footprint. The discipline is to state the **frequency, the resolution length, the parameterisation, the reference model and the conversion assumed** for every velocity statement, and to treat a velocity anomaly as a **hypothesis about rock or temperature** that requires an independent test.
 :::
 
 ::: history
@@ -169,7 +169,7 @@ A rock has $V_P = 6.0$ km s⁻¹ and $V_S = 3.0$ km s⁻¹. What is the most not
 - [ ] It is a fluid.
 - [ ] It is unusually stiff.
 ::: solution
-$V_P/V_S = 2.0$, which corresponds to a Poisson ratio of about 0.37 — far above the 0.25 of a dry, uncracked rock. A high ratio means that the rigidity is low relative to the bulk modulus, which is what a little melt, a little fluid, or a population of aligned cracks does to a rock. The density and the absolute stiffness are **not** constrained by the ratio at all, which is why the ratio is quoted alongside, not instead of, the velocities.
+$V_P/V_S = 2.0$, which corresponds to a Poisson ratio of about 0.33 — well above the 0.25 of a dry, uncracked rock. A high ratio means that the rigidity is low relative to the bulk modulus, which is what a little melt, a little fluid, or a population of aligned cracks does to a rock. The density and the absolute stiffness are **not** constrained by the ratio at all, which is why the ratio is quoted alongside, not instead of, the velocities.
 :::
 :::
 
@@ -205,17 +205,17 @@ With $\mu = 0$, $K = \rho V_P^2 = 1000\times(1500)^2 = 2.25\times10^{9} = 2.25\ 
 :::
 :::
 
-::: exercise Impedance {level=1 check="0.3"}
+::: exercise Impedance {level=1 check="0.33"}
 Find the normal-incidence reflection coefficient where the impedance doubles across an interface.
 ::: solution
-$R = (2Z - Z)/(2Z + Z) = 1/3 = 0.30$, and the reflected energy is $R^2 = 0.09$, or 9 per cent. A doubling of impedance is a **strong** reflector by exploration standards, where 0.05 is a "bright spot".
+$R = (2Z - Z)/(2Z + Z) = 1/3 = 0.33$, and the reflected energy is $R^2 = 0.11$, or 11 per cent. A doubling of impedance is a **strong** reflector by exploration standards, where 0.05 is a "bright spot".
 :::
 :::
 
 ::: exercise Rayleigh waves {level=2 check="3.7"}
 Find the Rayleigh-wave velocity where the shear velocity is $4.0\ \mathrm{km\,s^{-1}}$.
 ::: solution
-$V_R \approx 0.92\,V_S = 3.7\ \mathrm{km\,s^{-1}}$. The ratio 0.92 varies only between 0.862 and 0.955 over the whole physical range of Poisson's ratio, which is why the Rayleigh velocity is such a robust estimate of the near-surface shear velocity — and why the **microtremor** and **multichannel analysis of surface waves** methods are the standard site-response techniques in engineering seismology.
+$V_R \approx 0.92\,V_S = 3.7\ \mathrm{km\,s^{-1}}$. The ratio 0.92 varies only between 0.874 and 0.955 over the whole physical range of Poisson's ratio, which is why the Rayleigh velocity is such a robust estimate of the near-surface shear velocity — and why the **microtremor** and **multichannel analysis of surface waves** methods are the standard site-response techniques in engineering seismology.
 :::
 :::
 
@@ -240,7 +240,7 @@ $Z_{\mathrm{sand}} = 2400\times3600 = 0.864\times10^{7}$ and $Z_{\mathrm{shale}}
 $$
 R = \frac{0.864 - 0.865}{0.864 + 0.865} \approx 0 .
 $$
-The sandstone is **seismically invisible**. Its lithology, its porosity, its hydrocarbon saturation and its reservoir quality are all invisible too, because the reflection coefficient depends on the **product** $\rho V$ and the two vary in **opposite** directions — the sand is less dense and faster, and the product is unchanged.
+The sandstone is **seismically invisible**. Its lithology, its porosity, its hydrocarbon saturation and its reservoir quality are all invisible too, because the reflection coefficient depends on the **product** $\rho V$ and the two vary in **opposite** directions — the sand is denser and slower, and the product is unchanged.
 
 The consequences are the substance of **direct hydrocarbon detection** and its limits. A reservoir is visible only if the fluid changes the impedance, which requires the **rock** framework to be already close to the shale's and the fluid to lower the velocity and the density — the classic "bright spot" of a gas sand. Where the impedance contrast is absent, the reservoir must be predicted from **sequence stratigraphy, from amplitude-versus-angle analysis, from spectral decomposition, or from a well tie**, and the seismic section will show nothing.
 
@@ -248,14 +248,14 @@ The second consequence is **tuning**. At 25 Hz the wavelength in the sand is $36
 :::
 :::
 
-::: exercise The whole-Earth constraint {level=3 check="16.3"}
-The gravest spheroidal normal mode of the Earth, $_0S_2$, has a period of 20.53 min. Estimate the shear velocity of a uniform sphere of the Earth's radius (6371 km) that would have this period, taking the mode wavelength to be the circumference divided by 2 and the period to be the travel time of a shear wave around half the circumference.
+::: exercise The whole-Earth constraint {level=3 check="6.2"}
+The gravest spheroidal normal mode of the Earth, $_0S_2$, has a period of 53.9 min. Estimate the shear velocity of a uniform sphere of the Earth's radius (6371 km) that would have this period, taking the mode wavelength to be the circumference divided by 2 and the period to be the travel time of a shear wave around half the circumference.
 ::: solution
-The wavelength is $2\pi R/2 = 20{,}015$ km and the travel time for one period at that wavelength is 20.53 min = 1232 s, so
+The wavelength is $2\pi R/2 = 20{,}015$ km and the travel time for one period at that wavelength is 53.9 min = 3234 s, so
 $$
-V_S \approx \frac{20{,}015}{1232} = 16.3\ \mathrm{km\,s^{-1}} \quad\text{(wavelength/period)}.
+V_S \approx \frac{20{,}015}{3234} = 6.2\ \mathrm{km\,s^{-1}} \quad\text{(wavelength/period)}.
 $$
-The estimate is a factor of four too high, and the reason is instructive: the $_0S_2$ mode is not a travelling wave and its energy samples the **whole** radius, with the period set by the **integral** of $1/V_S$ over the mantle weighted by the mode's kinetic and potential energy. The correct relation for the gravest toroidal and spheroidal modes is a **whole-Earth average**, and the observed 20.53 min constrains the **mass-averaged shear velocity** of the mantle to about $4.5\ \mathrm{km\,s^{-1}}$ — which is exactly what the mode was used for before digital inversion, and which is why the free oscillations remain the **only** measurement of the Earth's shear stiffness that is independent of the assumption of a laterally homogeneous reference model.
+The estimate is close to the average shear velocity of the mantle, about $6\ \mathrm{km\,s^{-1}}$, which is better than so crude an argument deserves: the $_0S_2$ mode is not a travelling wave and its energy samples the **whole** radius, with the period set by the **integral** of $1/V_S$ over the mantle weighted by the mode's kinetic and potential energy. The correct relation for the gravest toroidal and spheroidal modes is a **whole-Earth average**, and the observed 53.9 min constrains the **mass-averaged shear velocity** of the mantle — which is exactly what the mode was used for before digital inversion, and which is why the free oscillations remain the **only** measurement of the Earth's shear stiffness that is independent of the assumption of a laterally homogeneous reference model.
 
 The practical importance is that the free oscillations give the **density and gravity** normalisation of the whole Earth, and hence the **pressure** at the core–mantle boundary, without any assumption about composition. Every mineral-physics prediction of the core's density is compared against that number, and the 5–10 per cent light-element deficit of the core that it implies is one of the two or three most important facts in the geochemistry of the Earth.
 :::
