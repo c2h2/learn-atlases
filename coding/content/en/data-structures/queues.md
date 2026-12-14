@@ -472,7 +472,7 @@ def is_full(self):
 
 Enqueue moves `rear` on by one (with `% capacity`), dequeue moves `front` on by one. What goes wrong, and give one way to fix it.
 ::: solution
-When the queue is empty the pointers are equal; but after `capacity` enqueues with no dequeues, `rear` has gone all the way round the ring and is equal to `front` again. So both functions return `True` in both situations: an empty queue reports that it is full, and a full queue reports that it is empty — the second program would then refuse to dequeue items that are really there, or a new enqueue would overwrite the front item.
+When the queue is empty the pointers are equal; but after `capacity` enqueues with no dequeues, `rear` has gone all the way round the ring and is equal to `front` again. So both functions return `True` in both situations: an empty queue reports that it is full, and a full queue reports that it is empty — in the second case the program would then refuse to dequeue items that are really there, or a new enqueue would overwrite the front item.
 
 Fixes: keep a `count` of items, with `is_empty` meaning `count == 0` and `is_full` meaning `count == capacity` (as in this chapter); or never let the queue become completely full, and define `is_full` as `(self.rear + 1) % capacity == self.front`, giving up one slot so that "equal pointers" can only mean empty.
 :::

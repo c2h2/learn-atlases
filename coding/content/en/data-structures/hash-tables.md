@@ -91,7 +91,7 @@ x: 0, 80
 y: 0, 1
 hlines: 0.5
 labels: chance of at least one collision, 365 buckets
-caption: The probability that at least two of n keys collide when each is put into one of 365 buckets at random (the "birthday problem"; the curve is a very close approximation to the exact value). Hover over the curve: it passes 0.5 at about n = 23 and is above 0.97 by n = 50, when the table is still mostly empty. In general a collision becomes likely once n is about the square root of the number of buckets.
+caption: The probability that at least two of n keys collide when each is put into one of 365 buckets at random (the "birthday problem"; the curve is a very close approximation to the exact value). Hover over the curve: it passes 0.5 at about n = 23 and is about 0.97 by n = 50, when the table is still mostly empty. In general a collision becomes likely once n is about the square root of the number of buckets.
 :::
 
 So a hash table must have a plan for collisions. There are two standard plans: keep a small list in each bucket (**chaining**), or look for another free bucket (**open addressing**).
@@ -111,6 +111,7 @@ PROCEDURE Put(key, value)
         ENDIF
     ENDFOR
     append (key, value) to chain        // new key
+ENDPROCEDURE
 
 FUNCTION Get(key)
     chain ← buckets[h(key)]
@@ -302,7 +303,7 @@ A chained hash table holds $600$ keys in $800$ buckets. Which statement is true?
 - [ ] The table must be resized, because the load factor is above $0.5$.
 - [ ] A search must examine $600$ keys.
 ::: solution
-$\alpha = 600/800 = 0.75$, the average number of keys per bucket. Some buckets will hold two or more and some none — the birthday effect makes collisions certain at this load. Whether to resize at $0.75$ is a design choice; chaining still works well above $1$. A search examines only one bucket's chain: about $0.75$ keys on average.
+$\alpha = 600/800 = 0.75$, the average number of keys per bucket. Some buckets will hold two or more and some none — the birthday effect makes collisions practically certain at this load. Whether to resize at $0.75$ is a design choice; chaining still works well above $1$. A search examines only one bucket's chain: about $0.75$ keys on average.
 :::
 :::
 

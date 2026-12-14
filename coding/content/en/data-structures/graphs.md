@@ -335,7 +335,7 @@ Output:
 ['Ben', 'Eli']
 ```
 
-Ava's friends are Ben, Chloe and Dev; Eli's are Ben and Chloe; they share Ben and Chloe. Dev's friends, Ava and Chloe, between them know Ben, Chloe, Dev and Eli; removing Dev and his friends leaves Ben and Eli. These are exactly the vertices at distance $2$ from Dev. Finding the vertices at *every* distance is breadth-first search, the first algorithm of [[algorithms-2/graph-search]].
+Ava's friends are Ben, Chloe and Dev; Eli's are Ben and Chloe; they share Ben and Chloe. Dev's friends, Ava and Chloe, between them know Ava, Ben, Chloe, Dev and Eli; removing Dev and his friends leaves Ben and Eli. These are exactly the vertices at distance $2$ from Dev. Finding the vertices at *every* distance is breadth-first search, the first algorithm of [[algorithms-2/graph-search]].
 :::
 :::
 

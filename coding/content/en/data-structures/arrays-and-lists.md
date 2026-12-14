@@ -517,7 +517,7 @@ for row in range(len(grid)):
     for col in range(len(grid[row])):
 ```
 
-Now it prints `14` and `25`. The bug hid because the grid is not square; on a square grid the wrong length happens to be right. This is why test data should include non-square grids.
+Now it prints `14` and `25`. The bug shows only because the grid is not square; on a square grid the wrong length happens to be right, and the bug stays hidden. This is why test data should include non-square grids.
 :::
 :::
 

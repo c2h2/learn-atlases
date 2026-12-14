@@ -142,7 +142,7 @@ ENDPROCEDURE
 ```
 :::
 
-Here is the list $5, 12, 25, 31$ with $28$ being inserted after $25$, part way through: step 1 is done, step 2 is not.
+Here is the list $5, 12, 25, 31$ with $28$ being inserted after $25$, one step at a time. The figure below it stops after step 1.
 
 ```text
 before:   5 ──▶ 12 ──▶ 25 ──▶ 31 ──▶ ╳
@@ -527,7 +527,7 @@ The recursive version follows the shape of the definition: a list is either empt
 :::
 
 ::: exercise Find the bug {level=2}
-This function is meant to insert a value at the **end** of a list, but `show` of the result shows that only the new node survives. Explain why and fix it.
+This function is meant to insert a value at the **end** of a list, but `show` of the result shows that only the old last node and the new node survive. Explain why and fix it.
 
 ```python
 def append(head, value):

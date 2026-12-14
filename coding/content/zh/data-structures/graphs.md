@@ -335,7 +335,7 @@ print(sorted(suggest))
 ['Ben', 'Eli']
 ```
 
-Ava 的朋友是 Ben、Chloe 和 Dev；Eli 的朋友是 Ben 和 Chloe；他们的共同朋友是 Ben 和 Chloe。Dev 的朋友 Ava 和 Chloe 合起来认识 Ben、Chloe、Dev 和 Eli；去掉 Dev 和他的朋友，剩下 Ben 和 Eli。这些恰好就是与 Dev 距离为 $2$ 的顶点。找出*每个*距离上的顶点就是广度优先搜索，即[[algorithms-2/graph-search]]中的第一个算法。
+Ava 的朋友是 Ben、Chloe 和 Dev；Eli 的朋友是 Ben 和 Chloe；他们的共同朋友是 Ben 和 Chloe。Dev 的朋友 Ava 和 Chloe 合起来认识 Ava、Ben、Chloe、Dev 和 Eli；去掉 Dev 和他的朋友，剩下 Ben 和 Eli。这些恰好就是与 Dev 距离为 $2$ 的顶点。找出*每个*距离上的顶点就是广度优先搜索，即[[algorithms-2/graph-search]]中的第一个算法。
 :::
 :::
 
