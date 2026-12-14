@@ -1,0 +1,73 @@
+{
+ "route_note": "口服片剂，随晚餐服用；缓释剂型睡前服用",
+ "tagline": "全球首个获批的他汀，来自土曲霉（Aspergillus terreus）的真菌代谢物",
+ "summary": "洛伐他汀是由土曲霉（Aspergillus terreus）产生的天然他汀，1987年成为首个获批用于临床的HMG-CoA还原酶抑制剂。它可降低LDL胆固醇，也是红曲米的主要活性成分。",
+ "mechanism": [
+  "洛伐他汀是无活性的内酯，水解后生成β-羟基酸；后者结构上模拟HMG-CoA，可竞争性抑制HMG-CoA还原酶。",
+  "细胞内胆固醇下降会激活SREBP-2，使肝细胞LDL受体表达增加。受体增多后可从血液中清除更多LDL颗粒，从而降低LDL胆固醇；他汀类还可小幅降低甘油三酯并升高HDL。"
+ ],
+ "uses": [
+  "冠心病的一级预防",
+  "延缓冠状动脉粥样硬化",
+  "原发性高胆固醇血症",
+  "青少年杂合子型家族性高胆固醇血症"
+ ],
+ "history": [
+  {
+   "title": "Compactin",
+   "detail": "三共的远藤章（Akira Endo）在桔青霉（Penicillium citrinum）中发现首个他汀美伐他汀（compactin）。"
+  },
+  {
+   "title": "分离洛伐他汀",
+   "detail": "默沙东从土曲霉中分离出mevinolin（洛伐他汀）。"
+  },
+  {
+   "title": "试验中止",
+   "detail": "有报告称服用compactin的犬出现肿瘤，默沙东暂停开发；后来恢复研究。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "Mevacor成为首个获FDA批准的他汀（8月）。"
+  },
+  {
+   "title": "AFCAPS/TexCAPS",
+   "detail": "在胆固醇水平处于平均值的人群中，洛伐他汀减少首次冠状动脉事件。"
+  },
+  {
+   "title": "仿制药",
+   "detail": "洛伐他汀仿制药在美国上市。"
+  },
+  {
+   "title": "远藤章逝世",
+   "detail": "首个他汀的发现者远藤章于6月逝世。"
+  }
+ ],
+ "discovery": {
+  "by": "默沙东的Alfred Alberts及其同事",
+  "note": "从土曲霉中分离；远藤章在红色红曲霉（Monascus ruber）中独立发现同一化合物（monacolin K）。"
+ },
+ "pk": {
+  "half_life": "约1–2小时（活性酸）",
+  "bioavailability": "<5%",
+  "metabolism": "经CYP3A4广泛首过代谢",
+  "excretion": "约83%经粪便，约10%经尿"
+ },
+ "safety": {
+  "common": [
+   "肌痛",
+   "头痛",
+   "胃肠道不适",
+   "肝酶升高"
+  ],
+  "serious": [
+   "肌病和横纹肌溶解",
+   "肝毒性（罕见）",
+   "新发糖尿病小幅增加",
+   "免疫介导的坏死性肌病（罕见）"
+  ]
+ },
+ "facts": [
+  "红曲米补充剂含有monacolin K，其化学结构与洛伐他汀完全相同。",
+  "远藤章因发现他汀类药物于2008年获拉斯克-狄贝基临床医学研究奖。"
+ ]
+}

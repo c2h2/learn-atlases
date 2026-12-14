@@ -1,0 +1,56 @@
+{
+ "route_note": "由医护人员皮下注射，于第0天、第3个月给药，之后每6个月一次",
+ "tagline": "每年注射两次的siRNA，使肝脏的PCSK9生成沉默",
+ "summary": "英克司兰是一种与GalNAc偶联的小干扰RNA，可关闭肝细胞中PCSK9的生成。完成初始剂量后每年注射两次，可使LDL胆固醇降低约50%。",
+ "mechanism": [
+  "该siRNA与N-乙酰半乳糖胺偶联，后者与去唾液酸糖蛋白受体结合，将药物选择性递送至肝细胞。",
+  "进入细胞后，其反义链被装载到RNA诱导沉默复合体中，由该复合体切割PCSK9信使RNA。PCSK9蛋白生成减少，更多LDL受体得以再循环至细胞表面，LDL清除增加。",
+  "由于装载后的沉默复合体可持续数月，药物离开血浆后很久作用仍然存在。"
+ ],
+ "uses": [
+  "原发性高胆固醇血症（包括杂合子型家族性高胆固醇血症）或混合型血脂异常，作为饮食治疗的辅助用药，可合用或不合用他汀"
+ ],
+ "history": [
+  {
+   "title": "授权",
+   "detail": "Alnylam将PCSK9 siRNA项目授权给The Medicines Company。"
+  },
+  {
+   "title": "ORION-10和ORION-11",
+   "detail": "III期试验显示，每年给药两次可使LDL降低约50%。"
+  },
+  {
+   "title": "诺华收购与欧盟批准",
+   "detail": "诺华完成对The Medicines Company的收购；欧盟于12月批准Leqvio。"
+  },
+  {
+   "title": "FDA批准",
+   "detail": "此前因生产检查问题而推迟，12月在美国获批。"
+  },
+  {
+   "title": "适应证扩大",
+   "detail": "美国说明书更新，允许在原发性高脂血症中更早使用。"
+  }
+ ],
+ "discovery": {
+  "by": "Alnylam Pharmaceuticals",
+  "note": "2013年授权给The Medicines Company，后者于2020年被诺华收购。"
+ },
+ "pk": {
+  "half_life": "血浆中约9小时（药效持续数月）",
+  "bioavailability": "皮下注射；迅速被肝脏摄取",
+  "metabolism": "经核酸酶降解",
+  "excretion": "约16%以原形经肾"
+ },
+ "safety": {
+  "common": [
+   "注射部位反应",
+   "关节痛",
+   "支气管炎"
+  ]
+ },
+ "facts": [
+  "它是首个获批用于常见病而非罕见病的siRNA。",
+  "截至撰写时，心血管结局试验（ORION-4、VICTORION-2 PREVENT）仍在进行。"
+ ]
+}
