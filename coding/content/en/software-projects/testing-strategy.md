@@ -276,8 +276,8 @@ Show the test-log entries for the boundary test of `band` from [[#ex-unittest]],
 ::: solution
 | no. | date | test | data | expected | actual | pass? | evidence |
 |---|---|---|---|---|---|---|---|
-| U14 | 3 Feb | `band` lower boundary of "developing" | 50 | `developing` | `needs practice` | **fail** | unittest output, fig. 4.12 |
-| U14 (retest) | 3 Feb | as above, after changing `>` to `>=` in `band` (commit `e41c0a2`) | 50 | `developing` | `developing` | pass | unittest output, fig. 4.13; all 7 regression tests pass |
+| U16 | 3 Feb | `band` lower boundary of "developing" | 50 | `developing` | `needs practice` | **fail** | unittest output, fig. 4.12 |
+| U16 (retest) | 3 Feb | as above, after changing `>` to `>=` in `band` (commit `e41c0a2`) | 50 | `developing` | `developing` | pass | unittest output, fig. 4.13; all 7 regression tests pass |
 
 The failing result is kept, not deleted. Together, the two rows show the examiner that testing found a real bug, how it was fixed (with the commit, so the change can be seen), and that the fix was checked and broke nothing else. This is far stronger evidence than a log in which every test passes first time, which an experienced reader tends not to believe.
 :::

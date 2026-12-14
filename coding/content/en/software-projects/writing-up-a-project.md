@@ -106,7 +106,7 @@ Write up the start of Quizzer's iteration 2 (questions loaded from a file), foll
 ::: solution
 > **Iteration 2: loading questions from a file (weeks 4–6)**
 >
-> **Aim.** Let Ms Okafor change the questions without editing code (requirement R4; success criterion SC7). At the end of iteration 1 the ten questions were written into the program, which she could not change.
+> **Aim.** Let Ms Okafor change the questions without editing code (requirement R4). At the end of iteration 1 the ten questions were written into the program, which she could not change.
 >
 > **Design.** The question bank is stored as a CSV file with columns `name`, `symbol` and `topic` (data dictionary, section 2.3), because Ms Okafor writes questions in a spreadsheet. Invalid rows are reported with their line numbers and skipped, so that one mistake does not stop the quiz (design decision D6, made with Ms Okafor on 2 February).
 >

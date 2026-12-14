@@ -237,7 +237,7 @@ Priya lists five risks for Quizzer, with her estimates of probability and impact
 ::: solution
 ```python
 risks = [
-    ("Club laptops cannot install Pygame", 0.5, 8),
+    ("School tablets cannot run Pygame", 0.5, 8),
     ("Client too busy to test before March", 0.3, 6),
     ("Question file format changes", 0.2, 3),
     ("I fall ill for two weeks", 0.1, 10),
@@ -254,14 +254,14 @@ Output:
 
 ```text
 Risk                                        P   I  Exposure
-Club laptops cannot install Pygame        0.5   8       4.0
+School tablets cannot run Pygame          0.5   8       4.0
 Scoring rules misunderstood               0.4   5       2.0
 Client too busy to test before March      0.3   6       1.8
 I fall ill for two weeks                  0.1  10       1.0
 Question file format changes              0.2   3       0.6
 ```
 
-The `key` function computes $p \times I$ for each risk, and `reverse=True` puts the largest first. The top risk, with exposure $0.5 \times 8 = 4.0$, is the one Priya already met the hard way: the platform. She should deal with it first, by building a tiny prototype on a club laptop in week 1 (or choosing a platform that needs no installation, such as a web page). The second, misunderstood scoring rules, is reduced by writing the rules down and asking Ms Okafor to check them. Being ill has the largest impact but a small probability; she cannot prevent it, but she can reduce its impact by keeping a spare iteration in her plan and her work in an online repository ([[software-projects/version-control]]).
+The `key` function computes $p \times I$ for each risk, and `reverse=True` puts the largest first. The top risk, with exposure $0.5 \times 8 = 4.0$, is the one Priya already met the hard way: the platform. She should deal with it first, by building a tiny prototype on a school tablet in week 1 (or choosing a platform that needs no installation, such as a web page). The second, misunderstood scoring rules, is reduced by writing the rules down and asking Ms Okafor to check them. Being ill has the largest impact but a small probability; she cannot prevent it, but she can reduce its impact by keeping a spare iteration in her plan and her work in an online repository ([[software-projects/version-control]]).
 
 The numbers are estimates, and two people might score the same risk differently. Their value is in making Priya think about each risk and compare them honestly.
 :::

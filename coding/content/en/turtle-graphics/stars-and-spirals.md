@@ -229,7 +229,7 @@ grid: false
 size: 400
 speed: 20
 drawn: true
-caption: The round spiral. The figure's repeat has no counter, so it keeps its own: set i 0 before the loop and add i 1 at the end of it count 0, 1, 2, … 59, just as range(60) does. With a = 20 it is the program above. Try 10, 45, 90 and 121: which turns make a round spiral, and which make arms?
+caption: The round spiral. The figure's repeat has no counter, so it keeps its own: set i 0 before the loop and add i 1 at the end of it count 0, 1, 2, … 59, just as range(60) does. With a = 20 it is the program above. Try 10, 45, 90 and 120: which turns make a round spiral, and which make arms?
 :::
 
 ::: history

@@ -52,7 +52,7 @@ turtle.done()
 ::: solution
 Each time round the loop, the turtle draws a square, turns 15°, and the rule makes the next square 5 steps bigger. All the squares share one corner, the start, like the ring of squares in [[turtle-graphics/repeat-inside-repeat#ex-ring]], but now each one is a little bigger and a little more turned than the last. The squares sweep round and grow, like a twisting tunnel or a shell.
 
-The turns add up to 24 × 15 = 360°, so the last square comes round to the start, facing right. The squares go 10, 15, 20, …; the 24th is 10 + 23 × 5 = **125** steps.
+The turns add up to 24 × 15 = 360°, so after the last square the turtle is facing right again, as at the start. The squares go 10, 15, 20, …; the 24th is 10 + 23 × 5 = **125** steps.
 :::
 :::
 

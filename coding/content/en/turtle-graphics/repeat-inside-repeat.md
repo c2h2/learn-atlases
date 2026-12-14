@@ -36,7 +36,7 @@ Each time round the **outer** loop, two things happen:
 
 So the outer loop draws a square, turns 30°, draws a square, turns 30° … twelve times. Each square is turned 30° further round than the one before. All twelve squares share one corner, the starting point, and together they make a round pattern like a flower.
 
-The turns between squares add up to 12 × 30 = 360°, a whole turn. So after the twelfth square the turtle is facing right again, at the start, and the last square lands exactly where the first one was drawn.
+The turns between squares add up to 12 × 30 = 360°, a whole turn. So after the twelfth square the turtle is facing right again, at the start. A thirteenth square would land exactly on the first one.
 :::
 :::
 

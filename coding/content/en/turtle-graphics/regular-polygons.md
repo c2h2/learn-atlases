@@ -190,7 +190,7 @@ Output:
 
 `sides = 7` makes a **variable**: a name with a value stored in it. Python reads `range(sides)` as `range(7)` and `360 / sides` as `360 / 7`. The `/` sign means "divided by". 360 ÷ 7 is not a whole number, but Python works with decimals, so the turtle turns 51.428… degrees each time and the 7-sided shape (a **heptagon**) still closes.
 
-Now, to draw a hexagon, we change only the first line, to `sides = 6`. Everything else follows.
+Now, to draw a hexagon, we change only the line that sets the number of sides, to `sides = 6`. Everything else follows.
 :::
 :::
 
