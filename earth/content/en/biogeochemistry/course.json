@@ -113,7 +113,7 @@
     {
       "year": 1772,
       "title": "Plants restore the air",
-      "detail": "Joseph Priestley reports that a sprig of mint kept under a bell jar for eight days makes the air again fit to burn a candle and to keep a mouse alive, and concludes that vegetation repairs what respiration and combustion spoil — the first experiment in the oxygen half of the carbon cycle.",
+      "detail": "Joseph Priestley reports that a sprig of mint kept under a bell jar for some days makes the air again fit to burn a candle and to keep a mouse alive, and concludes that vegetation repairs what respiration and combustion spoil — the first experiment in the oxygen half of the carbon cycle.",
       "people": [
         "Joseph Priestley"
       ]
@@ -143,39 +143,40 @@
       ]
     },
     {
-      "year": 1979,
+      "year": 1981,
       "title": "Coupled carbon and sulfur cycles over the Phanerozoic",
-      "detail": "Robert Berner and Lee Rye reconstruct the isotopic mass balance of carbon and sulfur burial and show that the oxygen history of the atmosphere can be computed from the sedimentary record of the two cycles — the founding calculation of deep-time biogeochemical modelling.",
+      "detail": "Robert Garrels and Abraham Lerman use the carbon and sulfur isotopes of sedimentary rocks to follow the burial of organic carbon and pyrite through the Phanerozoic and show that the two reservoirs change in opposite directions — the starting point for computing the oxygen history of the atmosphere from the sedimentary record.",
       "people": [
-        "Robert Berner",
-        "Lee Rye"
+        "Robert Garrels",
+        "Abraham Lerman"
       ]
     },
     {
       "year": 1990,
       "title": "The iron hypothesis",
-      "detail": "John Martin, fitting iron concentrations and phytoplankton biomass in the subarctic Pacific, proposes that the glacial ocean's high dust supply fertilized the Southern Ocean and drew down atmospheric carbon dioxide; the hypothesis and the iron-enrichment experiments that tested it reorganise ocean carbon-cycle science.",
+      "detail": "John Martin, from measurements of iron and iron-addition experiments in the subarctic Pacific and the Southern Ocean, proposes that the glacial ocean's high dust supply fertilized the Southern Ocean and drew down atmospheric carbon dioxide; the hypothesis and the iron-enrichment experiments that tested it reorganise ocean carbon-cycle science.",
       "people": [
         "John Martin"
       ]
     },
     {
-      "year": 2001,
-      "title": "Oxygen and the Cambrian",
-      "detail": "Canfield and Pearson use iron speciation and sulfur isotopes in rocks spanning the Neoproterozoic to Cambrian to argue for a two-stage oxygenation of the ocean, and connect the second stage to the appearance of large, active animals.",
-      "people": [
-        "Donald Canfield",
-        "Simon Poulton"
-      ]
-    },
-    {
       "year": 2006,
       "title": "The carbon cycle is put into the models",
-      "detail": "The C4MIP intercomparison brings coupled climate–carbon-cycle models together to quantify the feedback: for every degree of warming, the natural carbon sinks release enough extra carbon dioxide to add roughly another half a degree, with a spread that has narrowed only slowly since.",
+      "detail": "The C4MIP intercomparison brings eleven coupled climate–carbon-cycle models together to quantify the feedback: in all of them warming weakens the natural carbon sinks, leaving 20 to 200 ppm more carbon dioxide in the air by 2100 and adding 0.1 to 1.5 °C of warming, a spread that has narrowed only slowly since.",
       "people": [
         "Pierre Friedlingstein",
         "Peter Cox",
         "Chris Jones"
+      ]
+    },
+    {
+      "year": 2007,
+      "title": "Oxygen and the first large animals",
+      "detail": "Donald Canfield, Simon Poulton and Guy Narbonne use iron speciation in Newfoundland rocks to show that the deep ocean became oxygenated after the Gaskiers glaciation, about 580 million years ago, shortly before the first large Ediacaran organisms appear there.",
+      "people": [
+        "Donald Canfield",
+        "Simon Poulton",
+        "Guy Narbonne"
       ]
     }
   ],
@@ -188,15 +189,15 @@
     },
     {
       "title": "Global Environment: Water, Air, and Geochemical Cycles",
-      "authors": "Ekkehard Berner and Robert A. Berner",
+      "authors": "Elizabeth Kay Berner and Robert A. Berner",
       "year": 2012,
-      "note": "The natural cycles without the anthropogenic overlay, and the best account of the sedimentary and weathering terms."
+      "note": "The natural cycles and how people have changed them, with the best account of the sedimentary and weathering terms."
     },
     {
-      "title": "The Global Sulfur Cycle on the Scale of Geologic Time",
+      "title": "The Phanerozoic Carbon Cycle: CO₂ and O₂",
       "authors": "Robert A. Berner",
       "year": 2004,
-      "note": "The sulfur isotopes, pyrite burial, and the coupling of sulfur and oxygen over hundreds of millions of years."
+      "note": "The weathering thermostat, the burial of organic carbon and pyrite, and the models of carbon dioxide and oxygen over hundreds of millions of years."
     },
     {
       "title": "Oxygen: A Four Billion Year History",
@@ -211,8 +212,8 @@
       "note": "The biological half of the ocean cycles: the organisms, their pigments, their stoichiometry and their evolution."
     },
     {
-      "title": "Earth System History",
-      "authors": "Steven M. Kump, James F. Kasting and Robert G. Crane",
+      "title": "The Earth System",
+      "authors": "Lee R. Kump, James F. Kasting and Robert G. Crane",
       "year": 2009,
       "note": "The long-term cycles and the deep-time record, with the models of the carbonate–silicate thermostat worked out."
     }
