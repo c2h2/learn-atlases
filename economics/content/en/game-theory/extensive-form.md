@@ -205,7 +205,7 @@ $q_2 = (10 - q_1)/2 = 5 - q_1/2$. Leader profit: $q_1 \bigl(12 - q_1 - (5 - q_1/
 ::: exercise Three-player line {level=2}
 Player 1 chooses In or Out. If Out, payoffs are $(1, 0, 0)$ for players $(1,2,3)$. If In, player 2 chooses Left or Right. If Left, payoffs $(0, 3, 0)$. If Right, player 3 chooses Up or Down, with payoffs $(2, 2, 2)$ for Up and $(4, 1, 0)$ for Down. Find the unique SPE.
 ::: solution
-Player 3, if reached, prefers Down ($0 = 0$ for player 3? Up pays player 3 a payoff of $2$, Down pays $0$, so player 3 prefers **Up**). Payoffs at that node: Up $(2, 2, 2)$, Down $(4, 1, 0)$. Player 3 maximises the third component: $2 > 0$, so Up.
+Player 3, if reached, chooses between Up $(2, 2, 2)$ and Down $(4, 1, 0)$. Player 3 maximises the third component: $2 > 0$, so Up.
 
 Player 2 then compares Left $(0, 3, 0)$ with Right-then-Up $(2, 2, 2)$. Player 2's payoffs: $3 > 2$, so Left.
 

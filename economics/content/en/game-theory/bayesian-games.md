@@ -40,17 +40,17 @@ Type Opera:
 | Opera | $2, 1$ | $0, 0$ |
 | Match | $0, 0$ | $1, 2$ |
 
-Type Match: swap player 1's payoffs — meeting at Match pays player 1 a $2$, meeting at Opera a $1$. Player 2's payoffs are unchanged: $1$ for Opera, $2$ for Match, $0$ for mismatch. (So player 2 always prefers Match if they meet.) Find a BNE in which player 1 plays their preferred venue for sure.
+Type Match: swap player 1's payoffs — meeting at Match pays player 1 a $2$, meeting at Opera a $1$. Player 2's payoffs are unchanged: $1$ for Opera, $2$ for Match, $0$ for mismatch. (So player 2 always prefers Match if they meet.) Is there a BNE in which each type of player 1 goes to their preferred venue and player 2 plays a pure strategy? Find all pure-strategy BNE.
 ::: solution
-Player 1 of type Opera has a dominant action Opera if we look only at matching payoffs... not dominant, but in the proposed BNE player 1 plays Opera when type Opera and Match when type Match. Player 2 then faces Opera with probability $1/2$ and Match with probability $1/2$. Expected payoff of Opera: $\tfrac12 \cdot 1 + \tfrac12 \cdot 0 = 1/2$. Of Match: $\tfrac12 \cdot 0 + \tfrac12 \cdot 2 = 1$. So player 2's unique best response is Match.
+Suppose each type of player 1 goes to their preferred venue: Opera when type Opera, Match when type Match. Player 2 then faces Opera with probability $1/2$ and Match with probability $1/2$. Expected payoff of Opera: $\tfrac12 \cdot 1 + \tfrac12 \cdot 0 = 1/2$. Of Match: $\tfrac12 \cdot 0 + \tfrac12 \cdot 2 = 1$. So player 2's unique best response is Match.
 
 Given that player 2 plays Match, player 1 of type Opera gets $0$ from Opera and $1$ from Match, so *deviates* to Match. The proposed profile is not a BNE: player 1 of type Opera would match player 2 at Match rather than go to Opera alone.
 
-A BNE: player 1 of *both* types plays Match, and player 2 plays Match. Type Opera gets $1$ (the worse meeting) rather than $0$; type Match gets $2$; player 2 gets $2$. No type wants to deviate to Opera, which would mismatch. This is the inefficient pooling equilibrium: the Opera type gives up their preferred venue because player 2, not observing the type, goes to Match. There is no equilibrium in which player 2 plays Opera, because player 2 prefers Match whenever the probability of type Match is at least $1/3$. With prior $1/2$, player 2 always plays Match in a pure BNE.
+The same argument works for any pure strategy of player 2: both types of player 1 prefer meeting to missing, so both go wherever player 2 goes. The pure BNE are therefore pooling. In one, both types and player 2 play Match: type Opera gets $1$ (the worse meeting) rather than $0$, type Match gets $2$, player 2 gets $2$. In the other, both types and player 2 play Opera: type Opera gets $2$, type Match gets $1$, player 2 gets $1$, and a player who switched to Match would be alone and get $0$. In either equilibrium one type of player 1 gives up their preferred venue, because player 2 cannot observe the type and go there.
 :::
 :::
 
-The example is a warning: incomplete information can destroy a complete-information equilibrium (Opera, Opera) that would have been Nash if player 1's type were known to be Opera.
+The example is a warning. If player 1's type were known, the players could always meet at the venue that type prefers: (Opera, Opera) is a Nash equilibrium against type Opera, and (Match, Match) against type Match. With the type hidden, no pure BNE lets the venue depend on the type.
 
 ## Cournot with unknown cost
 
@@ -65,7 +65,7 @@ $$
 
 so $q_1 = \bigl(12 - \E[q_2]\bigr)/2$. Let $q_L = (12 - q_1)/2$ for the low-cost type and $q_H = (6 - q_1)/2$ for the high-cost type. Then $\E[q_2] = (q_L + q_H)/2 = (18 - 2q_1)/4 = (9 - q_1)/2$. Hence $q_1 = \bigl(12 - (9-q_1)/2\bigr)/2$. Multiply: $2q_1 = 12 - 4.5 + q_1/2$, so $(3/2)q_1 = 7.5$, $q_1 = 5$. Then $q_L = (12-5)/2 = 3.5$, $q_H = (6-5)/2 = 0.5$. Expected $q_2 = 2$. Price is $12 - 5 - 3.5 = 3.5$ if firm 2 is low-cost, and $12-5-0.5 = 6.5$ if high-cost.
 
-Check firm 1's FOC: $\E[q_2] = 2$, $q_1 = (12-2)/2 = 5$. Check both types of firm 2 are interior. The BNE is $q_1 = 5$, $q_2(0) = 3.5$, $q_2(6) = 0.5$. Firm 1 produces more than Cournot-with-$c_2=0$ would have firm 1 produce against a known low-cost rival (that would be the asymmetric Cournot with $c_2=0$, $q_1 = 4$), and less than against a known high-cost rival. Incomplete information *averages* the two complete-information Cournot games, but not in quantities linearly in a naive way: firm 1 plays a best response to the *average* $q_2$, while each type of firm 2 best-responds to that single $q_1$.
+Check firm 1's FOC: $\E[q_2] = 2$, $q_1 = (12-2)/2 = 5$. Check both types of firm 2 are interior. The BNE is $q_1 = 5$, $q_2(0) = 3.5$, $q_2(6) = 0.5$. Firm 1 produces more than against a known low-cost rival (Cournot with $c_2 = 0$ gives $q_1 = 4$, $q_2 = 4$) and less than against a known high-cost rival (with $c_2 = 6$, $q_1 = 6$, $q_2 = 0$). Because demand is linear, $q_1 = 5$ is exactly the average of $4$ and $6$. The quantities of firm 2 are not those of the two complete-information games: firm 1 plays a best response to the *average* $q_2$, and each type of firm 2 best-responds to that single $q_1$, so the low-cost type produces less than $4$ and the high-cost type more than $0$.
 :::
 :::
 
@@ -74,11 +74,11 @@ f: (12-x)/2; (6-x)/2; 12-2*x
 x: 0, 12
 y: 0, 8
 labels: \text{low-cost BR of firm 2}; \text{high-cost BR of firm 2}; \text{firm 1 Cournot BR vs a known } q_2
-points: 5,3.5; 5,0.5
-caption: Firm 2's two best-response lines (low cost flatter-intercept $6$, high cost intercept $3$). Firm 1 chooses one $q_1$ (here $5$), and the two types of firm 2 sit on their own BR lines at that $q_1$: the marked points $(5, 3.5)$ and $(5, 0.5)$. Firm 1 is responding to the average of those two $q_2$ values, not to either one.
+points: 5,3.5; 5,0.5; 5,2
+caption: Firm 2's two best-response lines (parallel, with intercept $6$ for low cost and $3$ for high cost). Firm 1 chooses one $q_1$ (here $5$), and the two types of firm 2 sit on their own BR lines at that $q_1$: the marked points $(5, 3.5)$ and $(5, 0.5)$. Firm 1 is responding to the average of those two $q_2$ values, not to either one.
 :::
 
-The third function 12-2*x is firm 1's BR written as q2 in terms of q1? Firm 1 BR: q1 = (12-q2)/2 so q2 = 12-2 q1. Yes. At q1=5, that would say q2=2, which is exactly E[q2]. Nice - the third line through (5,2) isn't marked but the idea is there. Maybe add point 5,2. Optional.
+The third line is firm 1's best response $q_1 = (12-q_2)/2$, rewritten as $q_2 = 12 - 2q_1$. At $q_1 = 5$ it gives $q_2 = 2$, which is exactly $\E[q_2]$: the point $(5, 2)$ lies midway between the two type-contingent quantities.
 
 ## First-price auctions
 
@@ -153,7 +153,7 @@ John Harsanyi's three papers "Games with incomplete information played by 'Bayes
 
 ::: summary
 - A Bayesian game has types, a common prior, and type-contingent strategies ([[#def-bayesian]]). BNE requires every type to best-respond to the others' strategies ([[#def-bne]]).
-- Incomplete information can destroy a complete-information Nash equilibrium: an unobserved preference may be pooled away.
+- Incomplete information can prevent play from adapting to the type, as it would under complete information: an unobserved preference may be pooled away.
 - Cournot with an unknown cost has a BNE in which the uninformed firm best-responds to the *average* informed quantity, and each informed type best-responds to that single quantity.
 - In a two-bidder uniform IPV first-price auction, $b(v) = v/2$ ([[#prop-fp]]). Shading is strategic, not a winner's curse.
 - Public-good contribution with hidden costs yields a threshold BNE: only low-cost types contribute.
@@ -176,13 +176,13 @@ Let $p$ be the highest rival bid. If you bid $v$: you win and get $v-p$ when $p 
 :::
 
 ::: exercise Meeting game, another prior {level=2}
-In [[#ex-bayes-meeting]], change the prior to $\Prob(\text{type Opera}) = 0.9$. Is there a BNE in which player 2 plays Opera and player 1 of type Opera plays Opera?
+In [[#ex-bayes-meeting]], change the prior to $\Prob(\text{type Opera}) = 0.9$. Is there a BNE in which each type of player 1 goes to their preferred venue? Is there one in which player 2 plays Opera? Does pooling on Match survive?
 ::: solution
-If player 1 of type Opera plays Opera and type Match plays Match, player 2's expected payoff of Opera is $0.9 \cdot 1 + 0.1 \cdot 0 = 0.9$; of Match, $0.9 \cdot 0 + 0.1 \cdot 2 = 0.2$. Player 2 plays Opera. Given Opera, type Opera of player 1 prefers Opera ($2 > 0$); type Match prefers Opera too? Type Match gets $1$ from meeting at Opera and $2$ from meeting at Match, but player 2 is at Opera, so Match mismatches and pays $0 < 1$. Type Match also plays Opera. Then player 2 faces Opera for sure, and Opera vs Match: $1 < 2$, so player 2 would *deviate* to Match. Inconsistency.
+If type Opera plays Opera and type Match plays Match, player 2's expected payoff of Opera is $0.9 \cdot 1 + 0.1 \cdot 0 = 0.9$; of Match, $0.9 \cdot 0 + 0.1 \cdot 2 = 0.2$. Player 2 now plays Opera. But given Opera, type Match of player 1 gets $1$ from Opera and $0$ from Match, so type Match deviates to Opera. The separating profile is not a BNE.
 
-A BNE: both types of player 1 play Opera, player 2 plays Opera? Given Opera, type Match gets $1$ from Opera and $0$ from Match, so yes type Match plays Opera. Player 2, facing Opera for sure, prefers Match ($2 > 1$). Player 2 deviates. Both-Opera is not a BNE.
+Pooling on Opera is a BNE: given that player 2 plays Opera, both types of player 1 prefer Opera ($2 > 0$ and $1 > 0$), and given that both types play Opera, player 2 prefers Opera ($1 > 0$).
 
-The BNE at this prior is the pooling-on-Match equilibrium of the text, still, wait: player 2 given both types play Match prefers Match. Type Opera given Match prefers Match ($1>0$). Yes pooling on Match remains a BNE even at $0.9$. There is also a mixed BNE, not asked. A high probability of the Opera type is not enough to get player 2 to Opera if player 1's Match type would then deviate... actually we just found pooling on Opera fails because player 2 prefers Match when sure of Opera — *because player 2's payoffs always rank Match above Opera when they meet*. Player 2 never plays Opera in a pure BNE, at any prior. The example's player 2 is a Match-lover. To get a separating BNE one would need player 2 to prefer Opera when the type is likely Opera, which requires player 2's own payoffs to rank Opera above Match.
+Pooling on Match is still a BNE as well, even though $90$ per cent of types would rather meet at Opera: given Match, both types prefer Match ($1 > 0$ and $2 > 0$), and player 2 prefers Match ($2 > 0$). The prior does not enter either check, because in a pooling profile player 2 faces the same action from both types. It matters only when the types behave differently. There is also a mixed BNE, not asked.
 :::
 :::
 
@@ -201,12 +201,20 @@ Wins with probability $v$, margin $v - v/2 = v/2$, so $v \cdot (v/2) = v^2/2$. E
 :::
 
 ::: exercise Reserve price, a first look {level=3}
-Two bidders, uniform $[0, 1]$, first-price. The seller sets a reserve $r = 1/2$: bids below $r$ lose. Guess that types $v \ge 1/2$ bid $b(v) = (v+1/2)/2$ (the two-bidder formula shifted to the interval $[1/2, 1]$). Check that a type $v = 3/4$ does not want to bid as if they were type $1$. What is the probability the object goes unsold?
+Two bidders, uniform $[0, 1]$, first-price. The seller sets a reserve $r = 1/2$: bids below $r$ lose. Show that types $v \ge 1/2$ bidding $b(v) = \dfrac{v}{2} + \dfrac{1}{8v}$, and lower types not bidding, is a symmetric BNE. Compare the payoff of type $v = 3/4$ with what they would get by bidding as if they were type $1$. What is the probability the object goes unsold?
 ::: hint
-If you bid as type $z \ge 1/2$, you win with probability $z$ (the other value is below $z$) wait — rivals may be below $1/2$ and not bid. Winning probability is $F(z) = z$ still, for $z \ge 1/2$, because a rival with $w < 1/2$ bids below $r$ if they bid at all.
+If you bid as type $z \ge 1/2$, you win exactly when the rival’s value is below $z$, because a rival with a value below $1/2$ does not bid. So you win with probability $F(z) = z$.
 :::
 ::: solution
-The suggested $b(v) = (v + r)/2$ with $r = 1/2$ is the standard formula on $[r, 1]$ for uniform IPV, $n=2$. Type $v = 3/4$ bidding as type $1$ bids $b(1) = (1+1/2)/2 = 3/4$, wins with probability $1$, payoff $(3/4 - 3/4)\cdot 1 = 0$. Bidding as self: $b(3/4) = (3/4+1/2)/2 = 5/8 = 0.625$, wins with probability $3/4$, payoff $(0.75-0.625)\cdot 0.75 = 0.09375 > 0$. So no, type $3/4$ does not mimic type $1$. Unsold probability: both values below $1/2$, which is $(1/2)^2 = 1/4$.
+A type $v$ who bids as type $z \in [1/2, 1]$ wins with probability $z$ and pays $b(z)$, so the expected payoff is
+
+$$
+z\bigl(v - b(z)\bigr) = zv - \tfrac12 z^2 - \tfrac18 .
+$$
+
+This is concave in $z$ with derivative $v - z$, so it is maximised at $z = v$: types $v \ge 1/2$ bid according to $b(v)$, and bidding above $b(1)$ only raises the price paid. The equilibrium payoff is $\tfrac12 v^2 - \tfrac18$, which is $0$ at $v = 1/2$ and would be negative below it, so lower types stay out. At $v = 1/2$ the bid is $b(1/2) = 1/2$, the reserve itself.
+
+Type $3/4$ bids $b(3/4) = 3/8 + 1/6 = 13/24 \approx 0.542$, wins with probability $3/4$, and gets $(0.75 - 0.542)\cdot 0.75 = 5/32 \approx 0.156$. Bidding as type $1$ means bidding $b(1) = 5/8$, winning for sure and getting $1/8 = 0.125$, which is less. Without a reserve, type $3/4$ would bid only $3/8$: the reserve raises bids above $v/2$. Unsold probability: both values below $1/2$, which is $(1/2)^2 = 1/4$.
 :::
 :::
 

@@ -236,6 +236,6 @@ A $99\%$ one-day VaR, if i.i.d. and correctly calibrated, has exception probabil
 Expected count is $250 \times 0.01$. Twelve exceptions is a binomial tail.
 :::
 :::solution
-$250 \times 0.01 = 2.5$. Twelve exceptions: under $\mathrm{Bin}(250, 0.01)$, $\E = 2.5$, $\Var = 2.475$, and $12$ is $(12-2.5)/\sqrt{2.475} \approx 6.0$ standard deviations above the mean, or a Poisson tail $\Prob(N \ge 12)$ with $\lambda = 2.5$ of about $2 \times 10^{-5}$. A Kupiec test rejects at any conventional level. Twelve exceptions in 2008, recorded at several banks, were a rejection of the i.i.d. $1\%$ model in force, not a run of bad luck inside it. The $2.5$ is the model's expectation, not a recommendation of how many losses a desk should have.
+$250 \times 0.01 = 2.5$. Twelve exceptions: under $\mathrm{Bin}(250, 0.01)$, $\E = 2.5$, $\Var = 2.475$, and $12$ is $(12-2.5)/\sqrt{2.475} \approx 6.0$ standard deviations above the mean, or a Poisson tail $\Prob(N \ge 12)$ with $\lambda = 2.5$ of about $1.3 \times 10^{-5}$ (the exact binomial tail is $1.1 \times 10^{-5}$). A Kupiec test rejects at any conventional level. Twelve exceptions in 2008, recorded at several banks, were a rejection of the i.i.d. $1\%$ model in force, not a run of bad luck inside it. The $2.5$ is the model's expectation, not a recommendation of how many losses a desk should have.
 :::
 :::

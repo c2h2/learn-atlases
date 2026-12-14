@@ -41,7 +41,7 @@ The Laurent expansion $1/\phi(z) = \sum_{j=0}^{\infty}\psi_j z^j$ converges on a
 ::: example An AR(2) triangle {#ex-ar2}
 Is $Y_t = 0.6 Y_{t-1} + 0.2 Y_{t-2} + \varepsilon_t$ causal? What about $Y_t = 1.1 Y_{t-1} - 0.3 Y_{t-2} + \varepsilon_t$? Compute the roots of $\phi(z)$ in the second case.
 ::: solution
-For $(\phi_1,\phi_2) = (0.6, 0.2)$: $|\phi_2| = 0.2 < 1$, $\phi_1+\phi_2 = 0.8 < 1$, $\phi_2-\phi_1 = -0.4 < 1$. All three inequalities in [[#eq-ar2-tri]] hold, so the process is causal (and weakly stationary). For $(1.1, -0.3)$: $|-0.3|<1$, $1.1-0.3 = 0.8 < 1$, $-0.3-1.1 = -1.4 < 1$. The triangle is satisfied. The polynomial is $\phi(z) = 1 - 1.1z + 0.3z^2$. The roots of $0.3z^2 - 1.1z + 1 = 0$ are $z = 2$ and $z = 5/3 \approx 1.667$, both outside the unit circle, confirming causality. (The product of the roots is $1/0.3$ wait — actually $\phi(z) = 0.3(z-2)(z-5/3)$ would have constant term $0.3\cdot 2\cdot 5/3 = 1$, matching the constant term of $\phi$ written as $0.3z^2 - 1.1z + 1$.)
+For $(\phi_1,\phi_2) = (0.6, 0.2)$: $|\phi_2| = 0.2 < 1$, $\phi_1+\phi_2 = 0.8 < 1$, $\phi_2-\phi_1 = -0.4 < 1$. All three inequalities in [[#eq-ar2-tri]] hold, so the process is causal (and weakly stationary). For $(1.1, -0.3)$: $|-0.3|<1$, $1.1-0.3 = 0.8 < 1$, $-0.3-1.1 = -1.4 < 1$. The triangle is satisfied. The polynomial is $\phi(z) = 1 - 1.1z + 0.3z^2$. The roots of $0.3z^2 - 1.1z + 1 = 0$ are $z = 2$ and $z = 5/3 \approx 1.667$, both outside the unit circle, confirming causality. (As a check, $\phi(z) = 0.3(z-2)(z-5/3)$ has constant term $0.3\cdot 2\cdot 5/3 = 1$, as it should.)
 :::
 :::
 

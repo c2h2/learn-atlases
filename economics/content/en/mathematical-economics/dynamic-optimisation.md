@@ -77,7 +77,7 @@ $$
 A + B \ln w = \ln\Bigl(\frac{w}{1+\beta B}\Bigr) + \beta A + \beta B \ln\Bigl(\frac{\beta B\, w}{1+\beta B}\Bigr).
 $$
 
-Equating coefficients of $\ln w$: $B = 1 + \beta B$, so $B = 1/(1-\beta)$. Then $c = (1-\beta) w$: the household eats a constant fraction of the remaining cake. The constant $A$ is $\bigl(\ln(1-\beta) + \tfrac{\beta}{1-\beta} \ln \beta\bigr)/(1-\beta)$, which we do not need for the policy. Check: with $\beta = 0.9$ and $w = 10$, $c = 1$ and the remainder is 9, then $0.9$, then $0.81$, a geometric sequence. Along the path $c_t = (1-\beta)\beta^t w = 0.9^t$, and $V(10) = A + B \ln 10$ with $B = 10$.
+Equating coefficients of $\ln w$: $B = 1 + \beta B$, so $B = 1/(1-\beta)$. Then $c = (1-\beta) w$: the household eats a constant fraction of the remaining cake. The constant $A$ is $\bigl(\ln(1-\beta) + \tfrac{\beta}{1-\beta} \ln \beta\bigr)/(1-\beta)$, which we do not need for the policy. Check: with $\beta = 0.9$ and $w = 10$, consumption is $1$, then $0.9$, then $0.81$, and the cake remaining is $10$, then $9$, then $8.1$: both are geometric sequences with ratio $\beta$. Along the path $c_t = (1-\beta)\beta^t w = 0.9^t$, and $V(10) = A + B \ln 10$ with $B = 10$.
 :::
 :::
 

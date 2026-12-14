@@ -39,7 +39,7 @@ Theta of the put replaces the second term by $+ r K e^{-rT} N(-d_2)$. Rho of the
 Differentiate [[derivatives/black-scholes#eq-call]] with respect to $S$. The terms that come from $\partial d_1/\partial S$ and $\partial d_2/\partial S$ cancel, because $S n(d_1) = K e^{-rT} n(d_2)$ (a direct check from the definitions of $d_1$ and $d_2$). What remains is $N(d_1)$. Differentiating again in $S$ produces $\Gamma = n(d_1)/(S\sigma\sqrt{T})$. Differentiating in $\sigma$ produces $S n(d_1)\sqrt{T}$ after the same cancellation. Differentiating in $t$ (through $T = T_{\mathrm{cal}} - t$) and in $r$ gives theta and rho. The put Greeks follow from parity $P = C - S + K e^{-rT}$: $\Delta_{\mathrm{put}} = \Delta_{\mathrm{call}} - 1$, and $\Gamma$ and vega, which differentiate a quantity that parity says is independent of $\sigma$ and of $S$ in the second derivative, agree for call and put.
 :::
 
-The cancellation $S n(d_1) = K e^{-rT} n(d_2)$ is the reason the formulas are short. It is also the reason a finite-difference bump in $S$ of size $1$ already recovers delta to three decimals on the house numbers, as the next chapter checks.
+The cancellation $S n(d_1) = K e^{-rT} n(d_2)$ is the reason the formulas are short. It is also the reason a finite-difference bump in $S$ of size $1$ already recovers delta to three decimals on the house numbers, as [[#ex-bump]] checks.
 
 :::example House-number Greeks {#ex-house-greeks}
 $S = K = 100$, $r = 0.05$, $q = 0$, $\sigma = 0.20$, $T = 1$, so $d_1 = 0.35$, $d_2 = 0.15$, $C = 10.4506$. Compute $\Delta$, $\Gamma$, vega per percent, theta per year and per day, and rho per percent, for the call. Then $\Delta$ of the corresponding put.
@@ -66,10 +66,10 @@ The same call, recomputed at $S = 101$ and $S = 99$ by the Black–Scholes formu
 :::solution
 $$
 \Delta_{\mathrm{fd}} = \frac{11.0967 - 9.8232}{2} = 0.63675,\qquad
-\Gamma_{\mathrm{fd}} = 11.0967 - 2\times 10.4506 + 9.8232 = 0.01876.
+\Gamma_{\mathrm{fd}} = 11.0967 - 2\times 10.4506 + 9.8232 = 0.0187.
 $$
 
-The closed forms were $0.63683$ and $0.01876$. A one-dollar bump on a $100$ underlying is already a fine approximation here because the fourth derivative is not large. The stencil is the definition of the Greek on a tree or a Monte Carlo, where no closed form exists.
+The closed forms were $0.63683$ and $0.01876$; with unrounded prices the stencil gives $\Gamma_{\mathrm{fd}} = 0.01876$ too. A one-dollar bump on a $100$ underlying is already a fine approximation here because the fourth derivative is not large. The stencil is the definition of the Greek on a tree or a Monte Carlo, where no closed form exists.
 :::
 :::
 
@@ -224,7 +224,7 @@ Using $C(101) = 11.0967$, $C(99) = 9.8232$, compute the central-difference delta
 Central delta is $(C(S+h)-C(S-h))/(2h)$ with $h = 1$. Gamma is $(C(S+h) - 2C(S) + C(S-h))/h^2$.
 :::
 :::solution
-$\Delta_{\mathrm{fd}} = (11.0967-9.8232)/2 = 0.63675$, error $0.63675 - 0.636831 = -0.00008$. $\Gamma_{\mathrm{fd}} = 11.0967 - 2\times 10.4506 + 9.8232 = 0.0187$, or more precisely $11.0967 + 9.8232 - 20.9012 = 0.0187$; with the unrounded values of [[#ex-bump]], $\Gamma_{\mathrm{fd}} = 0.01876$ and the error is in the sixth decimal. A one-dollar bump is a small $h$ relative to $S = 100$. On a tree with a $10\%$ move per step, $h$ is no longer small and the difference quotient is a different object, still called delta, with a larger bias.
+$\Delta_{\mathrm{fd}} = (11.0967-9.8232)/2 = 0.63675$, error $0.63675 - 0.636831 = -0.00008$. $\Gamma_{\mathrm{fd}} = 11.0967 - 2\times 10.4506 + 9.8232 = 0.0187$, against $0.018762$. Nearly all of that error comes from the rounding of the prices to four decimals: with unrounded prices $\Gamma_{\mathrm{fd}} = 0.018760$, and the error is about $-0.000002$. A one-dollar bump is a small $h$ relative to $S = 100$. On a tree with a $10\%$ move per step, $h$ is no longer small and the difference quotient is a different object, still called delta, with a larger bias.
 :::
 :::
 

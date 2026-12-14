@@ -193,7 +193,7 @@ $$
 
 无差异曲线与等产量线是[[microeconomics/preferences-and-utility]]以及企业理论的几何。一旦令全微分等于零，它就是[[mathematical-economics/unconstrained-optimisation]]中的一阶条件；一旦令它**沿着约束**等于零，它就是[[mathematical-economics/constrained-optimisation]]中的一阶条件。齐次性组织起规模报酬、要素价格边界以及马歇尔需求的零次齐次性质。隐函数求导升级为隐函数定理后，就是[[mathematical-economics/comparative-statics]]的引擎。
 
-**替代弹性**是沿着等产量线，投入之比对边际产量之比的对数导数。对于二阶可导的生产函数，在位似的两投入情形下（一般公式涉及$F$的加边黑塞矩阵），它等于
+**替代弹性**是沿着等产量线，投入之比对边际产量之比的对数导数。对于二阶可导的生产函数，在规模报酬不变的两投入情形下（一般公式涉及$F$的加边黑塞矩阵），它等于
 
 $$
 \sigma = \frac{F_K F_L}{F \cdot F_{KL}}

@@ -115,7 +115,7 @@ Buyers’ willingness to pay for a random car from the full pool is 27, computed
 The two-type market jumps from “all trade” to “only lemons” as $\lambda$ crosses $1/2$. With many qualities the same force produces a sequence of withdrawals — Akerlof’s “bad driving out the not-so-bad”. A transparent discrete illustration is a line of cars with qualities $1, 2, \dots, 100$, one of each, seller valuation $\theta$, buyer valuation $(3/2)\theta$.
 
 ::: example Qualities one to a hundred {#ex-one-to-hundred}
-There are 100 cars, of qualities $\theta = 1, 2, \dots, 100$, one of each. Seller valuation is $\theta$, buyer valuation is $(3/2)\theta$. Buyers observe only the price. For a candidate integer price $p$, the cars offered are those with $\theta \le p$, with average quality $(1+p)/2$ if $p$ of them are offered. Show that $p = 3$ is an equilibrium, that $p = 50$ is not, and that the public-quality gains from trade are $2{,}525/2$ while equilibrium gains are $3$.
+There are 100 cars, of qualities $\theta = 1, 2, \dots, 100$, one of each. Seller valuation is $\theta$, buyer valuation is $(3/2)\theta$. Buyers observe only the price. For a candidate integer price $p$, the cars offered are those with $\theta \le p$, with average quality $(1+p)/2$ if $p$ of them are offered. Show that $p = 3$ is an equilibrium, that $p = 50$ is not, and that the public-quality gains from trade are $2{,}525$ while equilibrium gains are $3$.
 ::: solution
 At price $p$ (assume $p$ integer between 1 and 100) the offered cars are $1, \dots, p$, with average quality $(1+p)/2$. Buyers will pay
 
@@ -127,14 +127,14 @@ Equilibrium requires $p = 3(1+p)/4$, which rearranges to $4p = 3 + 3p$, or $p = 
 
 Gains from trade on a car of quality $\theta$ are $(1/2)\theta$. Under public quality all 100 cars trade and total gains are $\frac12 \sum_{\theta=1}^{100} \theta = \frac12 \cdot 100 \cdot 101 / 2 = 2{,}525$. In the $p = 3$ equilibrium only three cars trade, with gains $\frac12(1+2+3) = 3$. Almost all of the surplus is lost.
 
-(Other prices can be equilibria if one is careful about who is indifferent. At $p = 2$, average quality is $1.5$ and willingness to pay is $2.25 > 2$, so buyers would bid the price up. At $p = 4$, average quality is $2.5$ and willingness to pay is $3.75 < 4$, so the price is too high. The competitive equilibrium with free entry of buyers is $p = 3$.)
+(Neighbouring prices fail. At $p = 2$, average quality is $1.5$ and willingness to pay is $2.25 > 2$, so buyers would bid the price up. At $p = 4$, average quality is $2.5$ and willingness to pay is $3.75 < 4$, so the price is too high. The competitive equilibrium with free entry of buyers is $p = 3$.)
 :::
 :::
 
 The calculation is the discrete analogue of [[#prop-unravel]]. Starting from a high price, owners of the best cars withdraw, the average falls, willingness to pay falls, the next-best owners withdraw, and the process stops only when the remaining average, scaled by $k$, matches the price — here, at the very bottom of the quality ladder.
 
 ::: proposition A sufficient condition for complete unravelling {#prop-sufficient}
-In the market of [[#def-lemons]], suppose $\underline{\theta} = 0$, $F$ has a positive density on $[0, \overline{\theta}]$, and $k \mu(p) < p$ for every $p \in (0, \overline{\theta}]$, where $\mu(p) = \E[\theta \mid \theta \le p]$. Then the unique equilibrium is no trade. A sufficient condition is that $\mu(p)/p$ be non-increasing (as it is for any $F$ with decreasing reverse hazard rate, and in particular for the uniform) and $k \mu(\overline{\theta}) < \overline{\theta}$.
+In the market of [[#def-lemons]], suppose $\underline{\theta} = 0$, $F$ has a positive density on $[0, \overline{\theta}]$, and $k \mu(p) < p$ for every $p \in (0, \overline{\theta}]$, where $\mu(p) = \E[\theta \mid \theta \le p]$. Then the unique equilibrium is no trade. A sufficient condition is that $\mu(p)/p$ be non-decreasing (as it is whenever $p f(p)/F(p)$ is non-decreasing; for the uniform both are constant) and $k \mu(\overline{\theta}) < \overline{\theta}$.
 :::
 
 ::: proof
@@ -341,6 +341,6 @@ $$
 
 The factor $p - \mu(p)$ is positive for $p$ in the interior of the support because $\mu(p)$ is an average of numbers $\le p$, not all equal to $p$. Thus $\mu(p) < p$. Buyers pay $k\mu(p) \le \mu(p) < p$ if $k \le 1$, so no $p > 0$ can be an equilibrium. (If $k < 1$, public quality would not produce trade either, because $k\theta < \theta$ for every $\theta$; the interesting case in this chapter is $k > 1$, in which public quality *would* produce trade.)
 
-The ratio $f(p)/F(p)$ is the **reverse hazard rate**. It is the density of quality at the marginal seller, relative to the mass already in the pool, and it governs how fast average quality improves as the price brings in the next seller. Distributions with a decreasing reverse hazard rate (the uniform, the exponential, many others) have $\mu(p)/p$ decreasing, which is the condition used in [[#prop-sufficient]].
+The ratio $f(p)/F(p)$ is the **reverse hazard rate**. It is the density of quality at the marginal seller, relative to the mass already in the pool, and it governs how fast average quality improves as the price brings in the next seller. Multiplied by $p$ it becomes an elasticity, $p f(p)/F(p)$: the percentage growth of the pool when the price rises by one per cent. If that elasticity is non-decreasing in $p$, so is $\mu(p)/p$, which is the condition used in [[#prop-sufficient]]. For the uniform on $[0, \overline{\theta}]$ the elasticity is $1$ and $\mu(p)/p = 1/2$ at every $p$.
 :::
 :::

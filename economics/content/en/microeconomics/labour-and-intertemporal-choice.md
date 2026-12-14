@@ -140,14 +140,14 @@ Let $u = \ln c_1 + \beta \ln c_2$, $m_1 = 100$, $m_2 = 50$, $r = 0.25$. (a) Find
 
 (b) $c_1 = W/(1+\beta) = 140/1.8 \approx 77.78$, $c_2 = 0.8\cdot 1.25\cdot 77.78 \approx 77.78$, $s \approx 22.22$. Impatience cuts saving. (And $c_2 = c_1$ here because $\beta(1+r) = 1$.)
 
-(c) At $r = 1$, $W' = 100 + 50/2 = 125$, $c_1' = 62.5$, $c_2' = 125$, $s' = 37.5$. Current consumption falls from 70 to 62.5. Substitution: the future is cheaper, so compensated $c_1$ falls. Wealth: the consumer was a saver, so a higher $r$ makes her richer, which *raises* $c_1$ (normal). The substitution effect dominates in this log example — $c_1 = W/2$ and $W$ *falls* with $r$ for a saver who has positive $m_2$, because future income is discounted more heavily. For a pure endowment of current income ($m_2 = 0$), $W = m_1$ is independent of $r$, the wealth effect on $W$ vanishes, and $c_1$ still falls because relative prices moved. The endowment-Slutsky term is more subtle than "savers get richer": it has to be taken through $W(r)$.
+(c) At $r = 1$, $W' = 100 + 50/2 = 125$, $c_1' = 62.5$, $c_2' = 125$, $s' = 37.5$. Current consumption falls from 70 to 62.5. Substitution: the future is cheaper, so compensated $c_1$ falls. Holding utility at its original level means $c_1c_2 = 70\times 87.5 = 6125$, and at $r = 1$ the FOC is $c_2 = 2c_1$, so compensated $c_1 = \sqrt{3062.5}\approx 55.34$, a fall of $14.66$. Wealth: the consumer was a saver, so a higher $r$ makes her better off, which *raises* $c_1$ (normal) from $55.34$ to $62.5$, a rise of $7.16$. The substitution effect dominates and the total change is $-7.5$. The same total can be read from $c_1 = W/2$: $W$ *falls* with $r$ when $m_2 > 0$, because future income is discounted more heavily. If all income came in the first period ($m_2 = 0$), $W = m_1$ would not depend on $r$, and neither would $c_1$: the two effects would cancel exactly, as the next example shows.
 :::
 :::
 
 ::: example A pure current endowment {#ex-pure-current}
-Keep $u = \ln c_1 + \ln c_2$ and $r = 0.25$, but set $m_1 = 140$, $m_2 = 0$. Compute $W$, $c_1$, $c_2$ and $s$. Then raise $r$ to $1$ and recompute. Why is the change in $c_1$ a pure substitution effect?
+Keep $u = \ln c_1 + \ln c_2$ and $r = 0.25$, but set $m_1 = 140$, $m_2 = 0$. Compute $W$, $c_1$, $c_2$ and $s$. Then raise $r$ to $1$ and recompute. Why does $c_1$ not change, although the price of future consumption has fallen?
 ::: solution
-$W = 140$ at every $r$, because there is no future income to discount. At $r = 0.25$, $c_1 = 70$, $c_2 = 87.5$, $s = 70$. At $r = 1$, $c_1 = 70$ still? No: $c_1 = W/2 = 70$ for log with $\beta = 1$, *independent of $r$*. Then $c_2 = (1+r)c_1 = 140$, $s = 70$. Current consumption does not move; all of the relative-price change shows up as more future consumption from the same saving. Log with $\beta = 1$ has income and substitution effects on $c_1$ that cancel when $W$ is independent of $r$. (The substitution effect alone would cut $c_1$; the wealth effect of being a saver raises $c_1$ by the same amount.) Compare with [[#ex-two-period]], where $W$ itself fell with $r$ because $m_2 > 0$, so $c_1$ fell. The two examples together are the endowment Slutsky equation in intertemporal clothing.
+$W = 140$ at every $r$, because there is no future income to discount. At $r = 0.25$, $c_1 = 70$, $c_2 = 87.5$, $s = 70$. At $r = 1$, $c_1 = 70$ again, because $c_1 = W/2$ for log utility with $\beta = 1$ and $W$ is *independent of $r$*. Then $c_2 = (1+r)c_1 = 140$, $s = 70$. Current consumption does not move; all of the relative-price change shows up as more future consumption from the same saving. With log utility, the income and substitution effects on $c_1$ cancel when $W$ is independent of $r$. (The substitution effect alone would cut $c_1$; the wealth effect of being a saver raises $c_1$ by the same amount.) Compare with [[#ex-two-period]], where $W$ itself fell with $r$ because $m_2 > 0$, so $c_1$ fell. The two examples together are the endowment Slutsky equation in intertemporal clothing.
 :::
 :::
 
@@ -160,14 +160,13 @@ labels: s(\beta)
 caption: Saving $s = m_1 - W/(1+\beta)$ from [[#ex-two-period]] with $r=0.25$ and $m_2=50$, so $W = m_1 + 40$. The horizontal axis is the discount factor $\beta$. Raise $\beta$ (more patient) and saving rises; at $m_1=100$ and $\beta=1$, $s=30$. Raise $m_1$ and the consumer, richer today, saves more. These are illustrative paths for a fictional household, not a forecast of anyone's saving.
 :::
 
-For borrowers versus savers: if the consumer is a borrower ($s<0$), a rise in $r$ makes her poorer, so the wealth effect *cuts* $c_1$ further. Both effects reduce current consumption; saving (which is negative) rises (becomes less negative) from substitution but the income effect on a borrower reduces $c_1$ hence increases s (makes it less negative)? Let's be careful.
+A rise in $r$ therefore affects savers and borrowers differently. Since $s = m_1 - c_1$ and $m_1$ is given, saving moves one for one against $c_1$:
 
-s = m1 - c1. Rise in r:
-- Substitution: c1 falls, s rises
-- If saver: wealth up, c1 up, s down. Ambiguous net saving.
-- If borrower: wealth down, c1 down, s up (less borrowing). Both effects raise s.
+- **Substitution effect, for everyone.** The future is cheaper, so $c_1$ falls and $s$ rises.
+- **Wealth effect, saver ($s > 0$).** A higher $r$ makes a saver richer, so $c_1$ rises and $s$ falls. The net effect on saving is ambiguous.
+- **Wealth effect, borrower ($s < 0$).** A higher $r$ makes a borrower poorer, so $c_1$ falls and $s$ rises towards zero. Both effects work in the same direction.
 
-So borrowers unambiguously borrow less when r rises; savers may save more or less. That's the standard result.
+When $c_1$ is normal, then, a borrower unambiguously borrows less when $r$ rises (and may become a saver), while a saver may save more or less.
 
 ::: application Fisher separation, in one paragraph
 If the consumer is also a firm, owning a production plan that transforms $m_1$ into $m_2$, Irving Fisher's separation theorem (1930, *The Theory of Interest*) says: with a perfect capital market at rate $r$, the production plan is chosen to maximise $W$, independently of $\beta$, and the consumption plan is then chosen as above given that $W$. Preferences do not affect the production decision; the interest rate does. The theorem fails as soon as the consumer cannot borrow freely, which is why development economics and corporate finance spend so much time on credit constraints. It is a benchmark, not a description of every household.

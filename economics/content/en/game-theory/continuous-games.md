@@ -237,10 +237,10 @@ $X^* = 4\cdot 12 / 5 = 9.6$, $x_i^* = 2.4$. Yield $a - bX^* = 2.4$, payoff $2.4 
 ::: exercise Hotelling with a corner {level=3}
 Two vendors on $[0, 1]$, prices fixed. Suppose vendor 2 is committed to locate at $x_2 = 0$ (a corner). Where does vendor 1 locate in a best response, and what share does each get? Is $(x_1, x_2) = (1/2, 0)$ an equilibrium of the two-sided location game?
 ::: hint
-Vendor 1 wants the midpoint of $x_1$ and $0$ to sit as far right as possible, without jumping over... actually with $x_2$ fixed at $0$, vendor 1 can locate just to the right of $0$ and take almost the whole beach.
+With $x_2$ fixed at $0$, vendor 1 serves everyone to the right of the midpoint $x_1/2$. What happens to that midpoint as $x_1$ moves toward $0$?
 :::
 ::: solution
-With $x_2$ fixed at $0$, any $x_1 > 0$ gives vendor 1 the interval $[(x_1+0)/2, 1]$, of length $1 - x_1/2$. This is maximised by taking $x_1$ as small as possible: $x_1 \downarrow 0$, length $\uparrow 1$. There is no best response in the open interval $(0, 1]$; in the closed interval, $x_1 = 0$ gives a tie (share $1/2$ by the coin-flip rule), which is worse than any $x_1 > 0$. So on $[0, 1]$ vendor 1 has no best response if we use the strict "just next to $0$" logic — a standard illustration that compact strategy sets and *upper semicontinuous* payoffs are needed for existence. If locations must be at least $\eps$ apart, vendor 1 locates at $\eps$ and takes $1 - \eps/2$.
+With $x_2$ fixed at $0$, any $x_1 > 0$ gives vendor 1 the interval $[(x_1+0)/2, 1]$, of length $1 - x_1/2$. This is maximised by taking $x_1$ as small as possible: $x_1 \downarrow 0$, length $\uparrow 1$. The supremum $1$ is not attained by any $x_1 > 0$, and $x_1 = 0$ gives a tie (share $1/2$ by the coin-flip rule), which is no better than any $x_1 > 0$. So vendor 1 has no best response on $[0, 1]$ — a standard illustration that compact strategy sets and *upper semicontinuous* payoffs are needed for existence. If locations must be at least $\eps$ apart, vendor 1 locates at $\eps$ and takes $1 - \eps/2$.
 
 The pair $(1/2, 0)$ is not an equilibrium of the two-sided game: vendor 2, at $0$, gets only $1/4$ and would move toward $1/2$.
 :::

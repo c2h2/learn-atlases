@@ -263,7 +263,7 @@ Write $F = \delta_{10}$, $G = \tfrac12 \delta_0 + \tfrac12 \delta_{30}$, and $H 
 :::
 
 ::: exercise DARA and insurance {level=3}
-Show that if $u$ displays decreasing absolute risk aversion, a rise in wealth $w$ (holding $L$, $\pi$ and an unfair $p$ fixed) reduces the optimal *uninsured* amount $L - I$. (A verbal argument using Pratt is enough: richer consumers are less risk averse in the absolute sense, so they retain more risk.)
+Show that if $u$ displays decreasing absolute risk aversion, a rise in wealth $w$ (holding $L$, $\pi$ and an unfair $p$ fixed) increases the optimal *uninsured* amount $L - I$. (A verbal argument using Pratt is enough: richer consumers are less risk averse in the absolute sense, so they retain more risk.)
 ::: solution
 DARA means $r_A(w)$ falls with $w$. By Pratt, the consumer at higher wealth is less absolutely risk averse, so the risk premium she will pay per unit of variance is smaller. At an unfair price $p > \pi$, the optimum trades a loading cost against a risk-reduction benefit; the benefit is proportional (locally) to $r_A$. A smaller $r_A$ therefore yields a smaller $I$ and a larger retained loss $L-I$. (Formally, differentiate the FOC of [[#prop-mossin]] with respect to $w$ and use $r_A' < 0$; see Mossin 1968.) This is a comparative-static of the model, not a claim about any particular household's policy.
 :::

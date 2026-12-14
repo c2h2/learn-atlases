@@ -207,9 +207,9 @@ The FOCs become $\tfrac{20}{3} K^{-2/3} L^{1/3} = 5$ and $\tfrac{20}{3} K^{1/3} 
 :::
 
 ::: exercise An inconclusive second derivative {level=2}
-Let $f(x) = -x^4 + 2x^2$. Find the critical points, evaluate $f''$ at each, and determine which are maxima by inspecting $f$ (or $f''$ is not enough at one of them).
+Let $f(x) = -x^4 + 2x^2$. Find the critical points, evaluate $f''$ at each, and classify them. Is the second-derivative test conclusive at every one? Give functions for which $f''(0) = 0$ and the test cannot decide, and say what to do then.
 ::: solution
-$f'(x) = -4x^3 + 4x = -4x(x^2-1)$, so $x = 0, \pm 1$. Then $f''(x) = -12x^2 + 4$, so $f''(\pm 1) = -8 < 0$ (local maxima) and $f''(0) = 4 > 0$ (local minimum). Here the test is conclusive at every critical point. For a contrast, $g(x) = -x^4$ has $g'(0) = g''(0) = 0$ and a maximum at $0$; $h(x) = x^4$ has a minimum; $k(x) = x^3$ has a point of inflection. When $f''(a) = 0$, look at the first non-vanishing derivative, or at the sign of $f(x)-f(a)$ nearby.
+$f'(x) = -4x^3 + 4x = -4x(x^2-1)$, so $x = 0, \pm 1$. Then $f''(x) = -12x^2 + 4$, so $f''(\pm 1) = -8 < 0$ (local maxima) and $f''(0) = 4 > 0$ (local minimum). The test is conclusive at every critical point. By contrast, $g(x) = -x^4$ has $g'(0) = g''(0) = 0$ and a maximum at $0$; $h(x) = x^4$ has a minimum; $k(x) = x^3$ has a point of inflection. When $f''(a) = 0$, look at the first non-vanishing derivative, or at the sign of $f(x)-f(a)$ nearby.
 :::
 :::
 
@@ -219,14 +219,14 @@ Let $F(K,L) = K^{2/3} L^{2/3}$, $p = 1$, $r = w = 1$. Show that the first-order 
 The first-order conditions can be solved, but check the Hessian against [[#thm-soc]], and compare $\pi(t,t)$ as $t \to \infty$.
 :::
 ::: solution
-$F_K = \tfrac23 K^{-1/3} L^{2/3}$, $F_L = \tfrac23 K^{2/3} L^{-1/3}$. Setting $F_K = 1 = F_L$ gives $L = K$ and $\tfrac23 K^{1/3} = 1$, so $K = L = (2/3)^3 = 8/27$. That is a critical point. But $F$ is homogeneous of degree $4/3 > 1$, so $\pi(t,t) = t^{4/3} - 2t$, which tends to $+\infty$ as $t \to \infty$: profit is unbounded and there is no maximum. The Hessian of $\pi$ at $8/27$ cannot be negative definite — increasing returns make $H\pi$ indefinite or positive in the scaling direction. [[#thm-soc]] is a *local* sufficient condition; even if it held, it would not prevent profit from rising at large scale. (In fact along the ray, $\pi(t,t)$ has a local *minimum* near the critical scale, not a maximum.)
+$F_K = \tfrac23 K^{-1/3} L^{2/3}$, $F_L = \tfrac23 K^{2/3} L^{-1/3}$. Setting $F_K = 1 = F_L$ gives $L = K$ and $\tfrac23 K^{1/3} = 1$, so $K = L = (3/2)^3 = 27/8$. That is a critical point. But $F$ is homogeneous of degree $4/3 > 1$, so $\pi(t,t) = t^{4/3} - 2t$, which tends to $+\infty$ as $t \to \infty$: profit is unbounded and there is no maximum. The Hessian of $\pi$ at that point is not negative definite: $F_{KK} = F_{LL} = -\tfrac29 K^{-2/3}$ and $F_{KL} = \tfrac49 K^{-2/3}$ when $L = K$, so $\det H\pi < 0$ and $H\pi$ is indefinite, positive in the scaling direction. [[#thm-soc]] is a *local* sufficient condition; even if it held, it would not prevent profit from rising at large scale. (Along the ray, $\pi(t,t)$ has its *minimum* at the critical scale $t = 27/8$, not a maximum.)
 :::
 :::
 
 ::: exercise Concavity from the Hessian {level=3}
-Let $f(x,y) = ax - \tfrac12 b x^2 + cy - \tfrac12 d y^2 - k xy$ with $b > 0$, $d > 0$. Find the condition on $(b,d,k)$ for $f$ to be strictly concave on $\R^2$, and interpret $k$ as a complementarity parameter in a two-product profit function.
+Let $f(x,y) = ax - \tfrac12 b x^2 + cy - \tfrac12 d y^2 - k xy$ with $b > 0$, $d > 0$. Find the condition on $(b,d,k)$ for $f$ to be strictly concave on $\R^2$, and interpret the sign of $k$ in a two-product profit function.
 ::: solution
-The Hessian is constant, $H = \begin{pmatrix} -b & -k \\ -k & -d \end{pmatrix}$. Negative definite iff $-b < 0$ (already) and $\det H = bd - k^2 > 0$, i.e. $\abs{k} < \sqrt{bd}$. If $k > 0$ the products are complements in demand (or rivals in cost): extra $x$ raises the marginal profit of $y$. If $k < 0$ they are substitutes. Strict concavity, and a unique unconstrained maximum, survive moderate complementarity; if $\abs{k} > \sqrt{bd}$ the Hessian is indefinite and the "profit" function is a saddle — the firm would want to go to infinity along one ray and minus infinity along another, which is not a well-posed product-mix problem.
+The Hessian is constant, $H = \begin{pmatrix} -b & -k \\ -k & -d \end{pmatrix}$. Negative definite iff $-b < 0$ (already) and $\det H = bd - k^2 > 0$, i.e. $\abs{k} < \sqrt{bd}$. Since $f_{xy} = -k$, extra $x$ lowers the marginal profit of $y$ when $k > 0$: the products are substitutes in demand, or compete for the same capacity in production. If $k < 0$, extra $x$ raises the marginal profit of $y$ and they are complements. Strict concavity, and a unique unconstrained maximum, survive a moderate interaction of either sign; if $\abs{k} > \sqrt{bd}$ the Hessian is indefinite and the "profit" function is a saddle that rises without bound along some direction, so the product-mix problem has no solution.
 :::
 :::
 

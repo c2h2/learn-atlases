@@ -67,7 +67,7 @@ $$ {#eq-shephard}
 包络：EMP的拉格朗日函数为$\mathbf{p}\cdot\mathbf{x} + \mu(u - u(\mathbf{x}))$；在$\mathbf{x}$与$\mu$保持其最优值的情况下，它对$p_i$的导数为$x_i = h_i$。齐次性：$e(\lambda\mathbf{p}, u) = \lambda e(\mathbf{p}, u)$，因为EMP的可行集不依赖于价格，而目标函数按比例缩放。将这一恒等式在$\lambda = 1$处对$\lambda$求导并利用谢泼德引理，得到$\mathbf{p}\cdot h = e$，这我们已经知道；对$p$求导则得到$D_p h\,\mathbf{p} = \mathbf{0}$（希克斯需求关于$\mathbf{p}$零次齐次）。关于$\mathbf{p}$的凹性：$e(\mathbf{p}, u) = \min_{\mathbf{x}: u(\mathbf{x})\ge u} \mathbf{p}\cdot\mathbf{x}$是$\mathbf{p}$的一族线性函数的最小值，因而是凹的。凹的$C^2$函数有半负定的黑塞矩阵；这个黑塞矩阵就是$D_p h$，并且由杨定理，它是对称的。
 :::
 
-$D_p h$的半负定性就是**补偿需求定律**：在效用保持不变时，$h_i$不会随$p_i$上升。自替代项$\partial h_i/\partial p_i \le 0$。非对角项$\partial h_i/\partial p_j$可正可负（希克斯意义上的总替代品或互补品），但对称性$\partial h_i/\partial p_j = \partial h_j/\partial p_i$是马歇尔交叉导数并不遵守的一个限制。
+$D_p h$的半负定性就是**补偿需求定律**：在效用保持不变时，$h_i$不会随$p_i$上升。自替代项$\partial h_i/\partial p_i \le 0$。非对角项$\partial h_i/\partial p_j$可正可负（为正时是净替代品，为负时是净互补品），但对称性$\partial h_i/\partial p_j = \partial h_j/\partial p_i$是马歇尔交叉导数并不遵守的一个限制。
 
 ::: warning 希克斯需求不可观测
 没有人会报告自己走进商店时带着多少效用。$h(\mathbf{p}, u)$是构造出来的，或者由$x(\mathbf{p}, m)$加上收入调整得到，或者由设定的$u$得到。把市场需求曲线当作福利分析中“那条”需求曲线的图，是把马歇尔需求$x(\mathbf{p}, m)$当作希克斯需求来用。只有当收入效应为零时（拟线性效用），这一误差才为零。接下来两节将量化这一差距。

@@ -143,12 +143,12 @@ $$
 with $G = \E[\partial g/\partial\theta\T]$ and $S = \sum_{j=-\infty}^{\infty}\E[g_t g_{t-j}\T]$ the long-run variance of the moments. The efficient $W$ is $S^{-1}$. The **overidentification** (Hansen $J$) statistic $T Q_T(\hat\theta)$ at the efficient $W$ is asymptotically $\chi^2_{m-k}$ under $H_0$ and the correct $S$.
 :::
 
-For the CAPM in excess returns, $g_t(\alpha,\beta)$ is not the usual GMM packaging; the SDF packaging is $g_{i,t} = m_t(\theta) R_{i,t}$ with $m_t = a - b R_{m,t}$ and $\theta = (a,b)$. Then $m = N$ assets, $k = 2$ parameters, and $J$ tests the $N-2$ extra pricing restrictions — a GMM version of GRS. Serial correlation and heteroskedasticity enter through $S$, which is why GMM and HAC are the same family of tools. Weak identification (Stock and Wright 2000) — an SDF that barely prices the factors — produces $J$ tests that over-reject and standard errors that cannot be trusted, the time-series cousin of weak instruments in [[econometrics/instrumental-variables]].
+For the CAPM in excess returns, $g_t(\alpha,\beta)$ is not the usual GMM packaging; the SDF packaging is $g_{i,t} = m_t(\theta) R_{i,t}$ with $m_t = 1 - b R_{m,t}$ and $\theta = b$. The constant is normalised to $1$ because excess returns cannot identify the scale of the SDF: if $\E[m_t R_{i,t}] = 0$, the same holds for any multiple of $m_t$. Then $m = N$ assets, $k = 1$ parameter, and $J$ tests the $N-1$ extra pricing restrictions — a GMM version of GRS. Serial correlation and heteroskedasticity enter through $S$, which is why GMM and HAC are the same family of tools. Weak identification (Stock and Wright 2000) — an SDF that barely prices the factors — produces $J$ tests that over-reject and standard errors that cannot be trusted, the time-series cousin of weak instruments in [[econometrics/instrumental-variables]].
 
 ::: example Counting $J$ degrees of freedom {#ex-j}
-A linear SDF $m_t = a - b_1 f_{1t} - b_2 f_{2t}$ is estimated on $N = 10$ excess returns. What is $k$, what is $m$, and what is the $J$ distribution under the null that the SDF prices all ten assets?
+A linear SDF $m_t = a - b_1 f_{1t} - b_2 f_{2t}$ is estimated on $N = 10$ excess returns, with the normalisation $a = 1$. What is $k$, what is $m$, and what is the $J$ distribution under the null that the SDF prices all ten assets?
 ::: solution
-Two slopes and an intercept in $m$ give $k = 3$ (or $k = 2$ if $a$ is normalised another way; the usual excess-return normalisation $E[m R^e] = 0$ uses $k = 2$ factor loadings and absorbs $a$ into scale). With $m = 10$ moment conditions (one per asset), $J \to_d \chi^2_{10-3} = \chi^2_7$ if $k = 3$, or $\chi^2_8$ if $k = 2$. A $J$ of $22$ on $\chi^2_7$ (5% critical value $14.07$) would reject. Rejection means the two-factor SDF does not price this cross-section, not that a particular portfolio should be shorted.
+The two slopes are the free parameters, so $k = 2$. The intercept is not a third one: the conditions $\E[m_t R^e_{i,t}] = 0$ are unchanged when $m_t$ is multiplied by a constant, so the scale must be fixed, here by $a = 1$. There are $m = 10$ moment conditions, one per asset, and $J \to_d \chi^2_{10-2} = \chi^2_8$. A $J$ of $22$ (5% critical value $15.51$) would reject. With gross returns the conditions are $\E[m_t R_{i,t}] = 1$, the scale is identified, $k = 3$, and the distribution is $\chi^2_7$. Rejection means the two-factor SDF does not price this cross-section, not that a particular portfolio should be shorted.
 :::
 :::
 
@@ -219,10 +219,10 @@ $F_{N, T-N-1} = F_{5, 114}$.
 :::
 :::
 
-::: exercise Predictability $R^2$ {level=2 check="0.029"}
-In [[#ex-pred]], the residual variance is about $0.04^2 = 0.0016$ and $\Var(R)$ is about $0.0016 + 0.04^2\Var(x)$. Given the reported $R^2 = 0.029$, what $R^2$ (to three decimals) did OLS actually print? (Enter $0.029$.)
+::: exercise Predictability $R^2$ {level=2 check="0.04"}
+In the data-generating process of [[#ex-pred]], compute the stationary variance of $x_t$, then $\Var(R)$, then the population $R^2$ of the predictive regression. (Enter the population $R^2$ as a decimal, to two decimals.)
 ::: solution
-$0.029$, as reported. The exercise is a reminder that a “significant” $t_b = 2.41$ coexists with $R^2 \approx 3\%$.
+$\Var(x) = 0.08^2/(1-0.92^2) = 0.0064/0.1536 \approx 0.0417$. Then $\Var(R) = 0.04^2\Var(x) + 0.04^2 \approx 0.0000667 + 0.0016 = 0.0016667$, and $R^2 = 0.0000667/0.0016667 = 0.04$. The sample value $0.029$ differs from it by sampling error. Even the true slope, known exactly, would explain only about 4% of the variance of returns: a “significant” $t_b = 2.41$ coexists with a small $R^2$.
 :::
 :::
 

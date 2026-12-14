@@ -68,7 +68,7 @@ Coase (1937) asked why a firm, as a command structure, exists at all if markets 
 
 There are two parties, $A$ and $B$, and one physical asset. Each makes a specific investment, $a$ and $b$, at cost $a$ and $b$. After investments are sunk, the parties bargain over the use of the asset. Bargaining is Nash, with equal power, but *disagreement payoffs* depend on who owns the asset, because the owner can walk away and use it with her own investment only.
 
-- **Non-integration** (say, $A$ owns): on disagreement, $A$ gets her stand-alone payoff $u_A(a)$ and $B$ gets $u_B(b)$, typically smaller than the joint payoff $v(a,b)$ inside the relationship.
+- **Non-integration** (say, the supplier $B$ keeps the asset): on disagreement, $A$ gets her stand-alone payoff $u_A(a)$ without the asset and $B$ gets $u_B(b)$ with it, typically smaller than the joint payoff $v(a,b)$ inside the relationship.
 - **Integration by $A$**: $A$ owns, and on disagreement $A$ can use the asset *and* exclude $B$, so $A$’s disagreement payoff is higher (she has more control) and $B$’s is lower (he has less).
 
 The Nash split gives each party her disagreement payoff plus half of the quasi-rent $v - u_A - u_B$. A party’s private incentive to invest is then a blend of the effect on her disagreement payoff and the effect on the quasi-rent. Ownership, by shifting disagreement payoffs, shifts those incentives.
@@ -194,7 +194,7 @@ Quasi-rent is $v$ minus the two disagreement payoffs. Compare $A$’s payoff whe
 ::: solution
 *A owns, B invests.* If $A$ invests: $v = 8$, disagreement $(u_A, u_B) = (2, 0)$, quasi-rent $6$, $A$’s payoff $2 + 3 - 1 = 4$ (including her cost). If $A$ does not: $v = 3$, disagreement $(0, 0)$, quasi-rent $3$, $A$’s payoff $1.5$. So $A$ invests (4 > 1.5).
 
-*B owns, B invests.* If $A$ invests: $v = 8$, disagreement $(0, 2)$, quasi-rent $6$, $A$’s payoff $0 + 3 - 1 = 2$. If $A$ does not: $v = 3$, disagreement $(0, 2)$ if $B$ invested… $B$ as owner has disagreement 2, $A$ has 0, quasi-rent $1$, $A$’s payoff $0.5$. So $A$ still invests (2 > 0.5), but her *gain* from investing is $2 - 0.5 = 1.5$, against $4 - 1.5 = 2.5$ when she owns. Ownership by $A$ gives $A$ a stronger incentive. By symmetry, if the two investments are equally important, either ownership structure can be efficient provided both still invest; if $A$’s investment were a knife-edge, $A$ should own.
+*B owns, B invests.* If $A$ invests: $v = 8$, disagreement $(0, 2)$, quasi-rent $6$, $A$’s payoff $0 + 3 - 1 = 2$. If $A$ does not: $v = 3$, disagreement is still $(0, 2)$ because $B$ owns and has invested, quasi-rent $1$, $A$’s payoff $0.5$. So $A$ still invests (2 > 0.5), but her *gain* from investing is $2 - 0.5 = 1.5$, against $4 - 1.5 = 2.5$ when she owns. Ownership by $A$ gives $A$ a stronger incentive. With these numbers both parties invest under either regime (the same calculation applies to $B$), joint surplus is $8 - 2 = 6$ either way, and ownership does not matter. It would matter if investing cost $A$ more: before her own cost, investing is worth $3.5$ to $A$ as owner and $2.5$ as non-owner, so with a cost between $2.5$ and $3.5$ she invests only if she owns.
 :::
 :::
 

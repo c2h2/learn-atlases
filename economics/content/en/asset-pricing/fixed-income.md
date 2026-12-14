@@ -20,7 +20,7 @@ $$
 A **yield to maturity** $y$ of a coupon bond is the constant rate that prices its cash flows: $p = \sum_{\tau} c_{\tau}/(1+y)^{\tau}$. Yield to maturity equals the spot rate only for zeros; for coupon bonds it is a blend of the spots along the cash-flow schedule.
 :::
 
-The **yield curve** is $z_T$ (or the par-coupon yield) against $T$. An **upward-sloping** curve has $z_T$ increasing in $T$, so that forwards lie above spots; a **inverted** curve has $z_T$ decreasing, and forwards below spots. The curve is a set of prices. It becomes a set of expected future short rates only given a model of $m$, which is the content of the last section of this chapter.
+The **yield curve** is $z_T$ (or the par-coupon yield) against $T$. An **upward-sloping** curve has $z_T$ increasing in $T$, so that forwards lie above spots; an **inverted** curve has $z_T$ decreasing, and forwards below spots. The curve is a set of prices. It becomes a set of expected future short rates only given a model of $m$, which is the content of the last section of this chapter.
 
 ::: proposition Factorisation of a zero {#prop-factor}
 A long zero is a product of one-period forwards:
@@ -139,7 +139,7 @@ Why would $z_{10}$ exceed $z_1$? Three classical accounts, none of which this co
 
 **Pure expectations.** Forward rates *are* expected future spots: $1+f_{T,T+1} = \E[1+z_1^{(T)}]$, in the risk-neutral or the physical measure according to the statement. An upward curve then means that the short rate is expected to rise. The account is a statement that term premia are zero, i.e. that $m$ does not, at the margin, distinguish long bonds from rolled shorts. It is a useful null. It is rejected, in most samples of US Treasuries, by the finding that high forwards do not, one-for-one, precede high future spots (Fama and Bliss 1987; Campbell and Shiller 1991): the expectations hypothesis fails in its strong form.
 
-**Liquidity (term) premium.** Hicks (1939) and Kaldor: long bonds have more interest-rate risk, risk-averse holders demand a premium, and forwards exceed expected spots by that premium. An upward curve is then a mix of expected rate rises and a positive term premium. The sign of the premium is an assumption about who is the marginal holder and what else is in their portfolio; a holder who *liabilities* are long may pay a premium to hold longs, which is the opposite sign.
+**Liquidity (term) premium.** Hicks (1939) and Kaldor: long bonds have more interest-rate risk, risk-averse holders demand a premium, and forwards exceed expected spots by that premium. An upward curve is then a mix of expected rate rises and a positive term premium. The sign of the premium is an assumption about who is the marginal holder and what else is in their portfolio; a holder whose *liabilities* are long may pay a premium to hold longs, which is the opposite sign.
 
 **Preferred habitat.** Culbertson (1957) and Modigliani and Sutch (1966): different clienteles inhabit different maturities, and supplies in those habitats move relative prices. The modern version is Vayanos and Vila (2021): arbitrageurs with limited capital transmit supply shocks along the curve, and term premia vary with the amount of duration the arbitrageurs have to hold. Preferred habitat is compatible with no arbitrage (there is still an $m$); it is not compatible with a term premium that is constant across maturities and time.
 

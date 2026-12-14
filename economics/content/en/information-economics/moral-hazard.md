@@ -84,7 +84,7 @@ Implementing $e = 0$ at the second-best is the same as the first-best (no incent
 The numbers are chosen so that IC and IR can be read off without a calculator: $\sqrt{w_H} - \sqrt{w_L} = 3$ and $\Delta p \times 3 = 1 = \psi$; the expected utility of money is $(2/3)\times 9 + (1/3)\times 6 = 8 = \bar u + \psi$.
 
 ::: widget plot
-f: 8 + 2*(x-2/3); 8
+f: 8 + 3*(x-2/3); 8
 x: 0, 1
 y: 4, 12
 labels: \text{binding IC through FB}; \text{first-best utility}
@@ -102,7 +102,7 @@ $$ {#eq-likelihood}
 where $\lambda, \mu \ge 0$ are multipliers on IR and IC, and $f_e/f$ is the **likelihood ratio** of the signal. (Mirrlees, Holmström 1979, and Rogerson 1985 give conditions under which the first-order approach is valid; the monotone likelihood-ratio property, $f_e/f$ increasing in $x$, is the headline one, and it makes $w(x)$ increasing.)
 
 ::: theorem Informativeness principle {#thm-informativeness}
-Let $x$ be output and $s$ an additional signal, with joint density $f(x, s \mid e)$. In the first-order characterisation [[#eq-likelihood]], the optimal wage $w(x, s)$ is independent of $s$ if and only if $f(x, s \mid e)$ factors so that $s$ is uninformative about $e$ given $x$ — that is, $s$ is a **sufficient statistic** for $e$ together with $x$, or is independent of $e$ given $x$. Any signal that is informative about the action, even if it is not itself valuable output, has positive value in the contract.
+Let $x$ be output and $s$ an additional signal, with joint density $f(x, s \mid e)$. In the first-order characterisation [[#eq-likelihood]], the optimal wage $w(x, s)$ is independent of $s$ if and only if the density factors as $f(x, s \mid e) = g(x, s)\,h(x \mid e)$ — that is, $x$ alone is a **sufficient statistic** for $e$ in the pair $(x, s)$, so that $s$ is uninformative about $e$ given $x$. Any signal that is informative about the action given $x$, even if it is not itself valuable output, has positive value in the contract.
 :::
 
 ::: proof
@@ -195,7 +195,7 @@ In Holmström's informativeness principle, a signal $s$ should enter the wage if
 - [x] $s$ is informative about effort given $x$ (it shifts the likelihood ratio)
 - [ ] $s$ is observed by the agent
 ::: solution
-The wage can depend on $x$ already. An extra $s$ is useful only if, given $x$, it still changes the posterior on effort — i.e. if $f(s,x\mid e)$ is not a product $g(s,x)\,h(x\mid e)$ that makes $s$ a garbling of $x$. Correlation with $x$ is neither necessary nor sufficient. Observation by the *principal* (and verifiability) is required for contracting; observation by the agent alone is not.
+The wage can depend on $x$ already. An extra $s$ is useful only if, given $x$, it still changes the posterior on effort — i.e. if $f(s,x\mid e)$ is not a product $g(s,x)\,h(x\mid e)$, the factorisation that makes $x$ alone sufficient for $e$. Correlation with $x$ is neither necessary nor sufficient. Observation by the *principal* (and verifiability) is required for contracting; observation by the agent alone is not.
 :::
 :::
 

@@ -177,7 +177,7 @@ An empirical comparative static is a derivative estimated from data. Difference-
 ## Exercises
 
 ::: exercise A linear tax {level=1 check="-0.5"}
-In the market $p = 30 - q$, $p = 6 + q + t$, compute $dq^*/dt$. (Enter $dq^*/dt$ as a decimal, for example `-0.5`.)
+In the market $p = 30 - q$, $p = 6 + q + t$, compute $dq^*/dt$. (Enter $dq^*/dt$ as a decimal, with its sign.)
 ::: solution
 $F(q,t) = 30 - q - (6 + q + t) = 24 - 2q - t$. Then $F_q = -2$, $F_t = -1$, so $dq^*/dt = -(-1)/(-2) = -1/2$. Closed form: $q^* = (24-t)/2$, same derivative.
 :::

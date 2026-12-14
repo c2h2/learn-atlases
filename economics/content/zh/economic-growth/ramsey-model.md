@@ -170,7 +170,7 @@ $r=\rho+\theta g=0.02+2\times 0.02=0.06$。然后$f'(\tilde k)=r+\delta=0.11$，
 ## 习题
 
 ::: exercise 修正黄金律 {level=1 check="39.0625"}
-令$f(k)=\sqrt{k}$，$\rho=0.03$，$\delta=0.05$，$n=0$。$k_{\mathrm{rck}}$是多少？（输入精确小数，例如39.0625。）
+令$f(k)=\sqrt{k}$，$\rho=0.03$，$\delta=0.05$，$n=0$。$k_{\mathrm{rck}}$是多少？（输入精确小数。）
 ::: solution
 $f'(k)=0.5 k^{-1/2}=\rho+\delta=0.08$，故$k^{1/2}=0.5/0.08=6.25$且$k_{\mathrm{rck}}=39.0625$。
 :::

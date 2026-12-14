@@ -63,9 +63,9 @@ Oil as a cost shock shifts SRAS up (a positive $v$ on the Phillips curve). The s
 :::
 
 ::: example A negative demand shock {#ex-demand}
-Starting from $Y=Y_n=1000$, $P=P^e=10$, AD shifts left. The short-run crossing is $Y=960$, $P=9$. Describe the long-run point if the shock is a fall in $M$ of 10 per cent, and if instead it is a fall in $I_0$ with $M$ unchanged.
+Starting from $Y=Y_n=1000$, $P=P^e=10$, AD shifts left. The short-run crossing is $Y=960$, $P=9.6$. Describe the long-run point if the shock is a fall in $M$ of 10 per cent, and if instead it is a fall in $I_0$ with $M$ unchanged.
 ::: solution
-A 10 per cent fall in $M$, with neutrality, gives long-run $(Y,P)=(1000,9)$. $P^e$ falls from $10$ toward $9$, SRAS shifts down, $Y$ recovers, $P$ falls a little further from $9$ toward $9$ — here the short-run $P$ already *is* the long-run $P$, which is a coincidence of the numbers, not a general fact; typically short-run $P$ undershoots the long-run $P$ on the way down. A fall in $I_0$ with $M$ fixed: long-run $Y=1000$ still, but $r$ is lower (investment demand has fallen) and $P$ must fall until $M/P$ has risen enough to clear the money market at that lower $r$. The long-run $P$ is then below $9$ if the short-run crossing already used some of the real-balance channel. In both cases $u$ returns to $u_n$; the composition of $Y$ differs.
+A 10 per cent fall in $M$, with neutrality, gives long-run $(Y,P)=(1000,9)$. $P^e$ falls from $10$ toward $9$, SRAS shifts down, $Y$ recovers, and $P$ falls further, from $9.6$ to $9$: in the short run the price level makes only part of its long-run adjustment, and output bears the rest. A fall in $I_0$ with $M$ fixed: long-run $Y=1000$ still, but $r$ is lower (investment demand has fallen) and $P$ must fall until $M/P$ has risen enough to clear the money market at that lower $r$. The long-run $P$ is again below the short-run $9.6$, because at that price demand is only $960$; how far below depends on the slopes of IS and LM, not on neutrality. In both cases $u$ returns to $u_n$; the composition of $Y$ differs.
 :::
 :::
 
@@ -187,7 +187,7 @@ The FOC in $\pi$, taking $\pi^e$ as given, is $\pi+\lambda(y-k)\alpha=0$. Ration
 ::: exercise Lags {level=2}
 A shock lowers $Y$ below $Y_n$ for two quarters and then vanishes on its own. The inside lag of a discretionary fiscal package is two quarters and the outside lag is two quarters. Does the package stabilise $Y$ or not, in this parable? What would an automatic stabiliser have done?
 ::: solution
-The package is decided as the shock ends and hits as the economy is already back at $Y_n$ (or expanding). It is then itself a demand shock, destablising in this timing. An automatic stabiliser would have moved with $Y$ in the two shock quarters and unwound when $Y$ recovered — the attraction of the inside-lag argument. If the shock had lasted eight quarters, the same discretionary package could have been stabilising. Friedman’s claim is about *variable* lags, not about a lag that is always too long.
+The package is decided as the shock ends and hits as the economy is already back at $Y_n$ (or expanding). It is then itself a demand shock, destabilising in this timing. An automatic stabiliser would have moved with $Y$ in the two shock quarters and unwound when $Y$ recovered — the attraction of the inside-lag argument. If the shock had lasted eight quarters, the same discretionary package could have been stabilising. Friedman’s claim is about *variable* lags, not about a lag that is always too long.
 :::
 :::
 

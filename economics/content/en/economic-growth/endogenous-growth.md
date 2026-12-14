@@ -41,7 +41,7 @@ $\dot K/K = sY/K - \delta = sA-\delta$. Then $\dot Y/Y=\dot K/K$. If a spillover
 ::: example An AK arithmetic {#ex-ak}
 Take $A=0.4$, $s=0.2$, $\delta=0.05$, $n=0.01$. What is growth of output per person? What happens to $g$ if $s$ rises to $0.25$?
 ::: solution
-$g_y = sA - \delta - n = 0.08 - 0.05 - 0.01 = 0.02$. If $s=0.25$, $g_y=0.10-0.05-0.01=0.04$. Four extra points of saving buy two extra points of growth, forever. That is the AK promise, and it is why the model is so different from Solow, where the same experiment raises $y^*$ by a few per cent and leaves $g$ at $0$.
+$g_y = sA - \delta - n = 0.08 - 0.05 - 0.01 = 0.02$. If $s=0.25$, $g_y=0.10-0.05-0.01=0.04$. Five extra points of saving buy two extra points of growth, forever. That is the AK promise, and it is why the model is so different from Solow, where the same experiment raises the level $y^*$ once (by about 12 per cent if $\alpha = 1/3$) and leaves $g$ at $0$.
 :::
 :::
 

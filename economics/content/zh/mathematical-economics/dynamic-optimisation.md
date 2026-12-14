@@ -77,7 +77,7 @@ $$
 A + B \ln w = \ln\Bigl(\frac{w}{1+\beta B}\Bigr) + \beta A + \beta B \ln\Bigl(\frac{\beta B\, w}{1+\beta B}\Bigr).
 $$
 
-比较$\ln w$的系数：$B = 1 + \beta B$，所以$B = 1/(1-\beta)$。于是$c = (1-\beta) w$：家庭吃掉剩余蛋糕的一个固定比例。常数$A$为$\bigl(\ln(1-\beta) + \tfrac{\beta}{1-\beta} \ln \beta\bigr)/(1-\beta)$，对策略而言我们不需要它。验证：取$\beta = 0.9$与$w = 10$，$c = 1$，剩余为9，然后是$0.9$，然后是$0.81$，这是一个几何数列。沿着该路径$c_t = (1-\beta)\beta^t w = 0.9^t$，且$V(10) = A + B \ln 10$，其中$B = 10$。
+比较$\ln w$的系数：$B = 1 + \beta B$，所以$B = 1/(1-\beta)$。于是$c = (1-\beta) w$：家庭吃掉剩余蛋糕的一个固定比例。常数$A$为$\bigl(\ln(1-\beta) + \tfrac{\beta}{1-\beta} \ln \beta\bigr)/(1-\beta)$，对策略而言我们不需要它。验证：取$\beta = 0.9$与$w = 10$，消费依次为$1$、$0.9$、$0.81$，剩余蛋糕依次为$10$、$9$、$8.1$：两者都是公比为$\beta$的几何数列。沿着该路径$c_t = (1-\beta)\beta^t w = 0.9^t$，且$V(10) = A + B \ln 10$，其中$B = 10$。
 :::
 :::
 

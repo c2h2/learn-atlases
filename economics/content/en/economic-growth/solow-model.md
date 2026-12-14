@@ -292,7 +292,7 @@ The elasticity of $y^*$ with respect to $s$ is $\alpha/(1-\alpha)=1/2$. A 10 per
 :::
 
 ::: exercise Half-life {level=2 check="17.3"}
-Take $\alpha=1/3$, $n+\delta=0.06$. What is the half-life of a small gap from $k^*$, in years, to one decimal place? (Enter 17.3 if that is your answer.)
+Take $\alpha=1/3$, $n+\delta=0.06$. What is the half-life of a small gap from $k^*$, in years, to one decimal place? (Enter the number of years.)
 ::: solution
 $\ln 2 / ((1-\alpha)(n+\delta)) = 0.693147/( (2/3)\times 0.06 ) = 0.693147/0.04 = 17.3$ years.
 :::

@@ -53,7 +53,7 @@ OLS on the three columns $(1, e, e^2)$ gives $\hat\beta_0 = 7.917$, $\hat\beta_1
 :::
 :::
 
-A test of $H_0$: $\beta_2 = 0$ is the $t$ test of the quadratic term, or the $F$ comparison of the quadratic with the linear model. In [[#ex-quadratic]] the linear SSE is much larger and the $F$ is enormous; with real wage data the quadratic term is usually significant and the peak is typically in the fifties, not at $21$ — these seven numbers are a sketch, not a labour-economics finding. Mincer's equation includes both $e$ and $e^2$ for this reason.
+A test of $H_0$: $\beta_2 = 0$ is the $t$ test of the quadratic term, or the $F$ comparison of the quadratic with the linear model. In [[#ex-quadratic]] the linear SSE is much larger and the $F$ is enormous; with real wage data the quadratic term is usually significant and the peak typically comes after about thirty years of experience, when workers are in their fifties, not after $21$ years — these seven numbers are a sketch, not a labour-economics finding. Mincer's equation includes both $e$ and $e^2$ for this reason.
 
 ::: warning Do not drop the linear term
 A regression of $y$ on $x^2$ alone, omitting $x$, forces the turning point to $x = 0$ (or makes the effect monotone on one side of zero, depending on the sign). Unless theory says the effect is symmetric about zero — a deviation from a target, perhaps — include both $x$ and $x^2$. The same warning applies to a cubic: include the lower-order terms.

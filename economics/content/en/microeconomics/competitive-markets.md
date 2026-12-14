@@ -87,10 +87,10 @@ x0: 1
 steps: 20
 x: 0, 8
 y: 0, 8
-caption: Cobweb dynamics on quantity: demand $p=12-q$ and supply $q=p/2$ give the map $q_{t+1} = (12-q_t)/2 = 6 - q_t/2$. Equilibrium $q=4$, $p=8$. Start at $q_0=1$ and watch the orbit spiral in. The slope of supply is flatter than demand in this scaling, so the cobweb is stable. The figure is a *dynamic* curiosity about lagged supply; the equilibrium of [[#def-sr-eq]] does not need a cobweb story to exist.
+caption: Cobweb dynamics on quantity: demand $p=12-q$ and supply $q=p/2$ give the map $q_{t+1} = (12-q_t)/2 = 6 - q_t/2$. Equilibrium $q=4$, $p=8$. Start at $q_0=1$ and watch the orbit spiral in. Inverse supply ($p=2q$, slope $2$) is steeper than inverse demand (slope $-1$), so the cobweb is stable. The figure is a *dynamic* curiosity about lagged supply; the equilibrium of [[#def-sr-eq]] does not need a cobweb story to exist.
 :::
 
-Demand p=12-q, supply q=p/2 so p=2q. Inverse supply slope 2, inverse demand slope -1. The map on quantity: producers last period received p_t = 12 - q_t, supply q_{t+1} = p_t/2 = 6 - q_t/2. Fixed point q=6-q/2 => (3/2)q=6, q=4. |slope of g| = 1/2 < 1, stable. Good.
+The map comes from letting producers respond to last period’s price. The quantity $q_t$ sells at $p_t = 12 - q_t$, and producers then supply $q_{t+1} = p_t/2 = 6 - q_t/2$. The fixed point solves $q = 6 - q/2$, so $q = 4$ and $p = 8$. The slope of the map is $-1/2$: each period the gap from equilibrium changes sign and halves, so the orbit converges.
 
 ## Long-run equilibrium
 

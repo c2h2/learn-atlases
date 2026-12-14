@@ -41,7 +41,7 @@ $$
 e^{-0.05}\bigl(0.98020 \times 100 + (1-0.98020)\times 40\bigr) = 0.951229 \times (98.020 + 0.792) = 93.993.
 $$
 
-The continuous yield is $y = -\ln(0.93993) = 0.06195$, and the spread is $y - r = 0.01195$, or about $120$ basis points. The approximation $\lambda(1-R) = 0.02 \times 0.60 = 0.01200$ is $12$ basis points in a thousand, on a one-year zero. The $93.993$ is a model price, not a quoted bond.
+The continuous yield is $y = -\ln(0.93993) = 0.06195$, and the spread is $y - r = 0.01195$, or about $120$ basis points. The approximation $\lambda(1-R) = 0.02 \times 0.60 = 0.01200$ is $120$ basis points, within half a basis point of the exact spread on this one-year zero. The $93.993$ is a model price, not a quoted bond.
 :::
 :::
 

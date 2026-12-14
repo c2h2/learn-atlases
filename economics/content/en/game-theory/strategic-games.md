@@ -128,7 +128,7 @@ Eliminate strictly dominated strategies until none remain. What profile survives
 ::: solution
 Compare player 1's rows. Against $L$, payoffs are $3, 2, 1$; against $C$, $2, 3, 0$; against $R$, $4, 1, 3$. Row $T$ strictly dominates $B$ because $3 > 1$, $2 > 0$ and $4 > 3$. Row $M$ does not dominate or be dominated by $T$: $2 < 3$ against $L$ but $3 > 2$ against $C$. So at the first round we delete $B$ only.
 
-In the reduced game with rows $T, M$ and columns $L, C, R$, look at player 2. Column $L$ gives $3, 4$; $C$ gives $1, 2$; $R$ gives $2, 3$. Now $L$ strictly dominates both $C$ ($3 > 1$ and $4 > 2$) and $R$ ($3 > 2$ and $4 > 3$). (Before $B$ was deleted this was not so: against $B$, column $C$ gave $5 > 0$.) Delete $C$ and $R$.
+In the reduced game with rows $T, M$ and columns $L, C, R$, look at player 2. Column $L$ gives $3, 4$; $C$ gives $1, 2$; $R$ gives $2, 3$. Now $L$ strictly dominates both $C$ ($3 > 1$ and $4 > 2$) and $R$ ($3 > 2$ and $4 > 3$). (Before $B$ was deleted this was not so: against $B$, column $C$ gave $5 > 0$.) Delete $C$ and $R$. With only column $L$ left, $T$ gives player 1 a payoff of $3$ and $M$ gives $2$, so $T$ strictly dominates $M$. Delete $M$.
 
 The remaining game is a single cell: $(T, L)$ with payoffs $(3, 3)$. Against $L$, player 1's best response in the original game is $T$ (payoff $3 > 2 > 1$). Against $T$, player 2's best response is $L$ (payoff $3 > 2 > 1$). So the surviving profile is a mutual best response — a Nash equilibrium, in the language of the next chapter.
 :::
@@ -322,7 +322,7 @@ Re-check whether $B$ is still strictly dominated, and whether $C$ is dominated *
 ::: solution
 The new cell $(B, C)$ is $(0, 0)$. Player 1's payoffs are unchanged, so $T$ still strictly dominates $B$ ($3 > 1$, $2 > 0$, $4 > 3$). First-round deletion of $B$ is unchanged.
 
-Player 2's columns in the *original* game are now $L \mapsto (3, 4, 0)$, $C \mapsto (1, 2, 0)$, $R \mapsto (2, 3, 1)$. Does $L$ dominate $C$? Yes: $3 > 1$, $4 > 2$, $0 = 0$ — this is only *weak* dominance, because of the tie against $B$. Strict dominance requires a strict inequality in every row, so $C$ is **not** strictly dominated in the full game. Does $L$ dominate $R$? $3 > 2$, $4 > 3$, but $0 < 1$ against $B$, so no. Does $C$ dominate $R$? $1 < 2$, $2 < 3$, $0 < 1$ — $R$ is better everywhere, so $R$ strictly dominates $C$. First-round deletion now includes $C$ (by $R$), as well as $B$ (by $T$).
+Player 2's columns in the *original* game are now $L \mapsto (3, 4, 0)$, $C \mapsto (1, 2, 0)$, $R \mapsto (2, 3, 1)$. Does $L$ dominate $C$? Only weakly: $3 > 1$ and $4 > 2$, but $0 = 0$ against $B$. Strict dominance requires a strict inequality in every row, so $C$ is **not** strictly dominated by $L$ in the full game. Does $L$ dominate $R$? $3 > 2$, $4 > 3$, but $0 < 1$ against $B$, so no. Does $C$ dominate $R$? $1 < 2$, $2 < 3$, $0 < 1$ — $R$ is better everywhere, so $R$ strictly dominates $C$. First-round deletion now includes $C$ (by $R$), as well as $B$ (by $T$).
 
 After deleting $B$ and $C$, the game is rows $T, M$ and columns $L, R$:
 
@@ -355,7 +355,7 @@ Take the prisoner's dilemma of [[#ex-pd]] and replace the row player's payoffs $
 ::: solution
 The new row payoffs are: $2(-1)+7 = 5$ in $(\text{C},\text{C})$; $2(-5)+7 = -3$ in $(\text{C},\text{D})$; $2(0)+7 = 7$ in $(\text{D},\text{C})$; $2(-3)+7 = 1$ in $(\text{D},\text{D})$. Comparing Defect with Cooperate: $7 > 5$ against Cooperate, and $1 > -3$ against Defect. Defect remains strictly dominant for the row player. The column player's payoffs are unchanged, so Defect remains strictly dominant for the column player too. An affine transformation $u \mapsto \alpha u + \beta$ with $\alpha > 0$ preserves the ranking of a player's strategies against every opposing profile, hence preserves strict dominance.
 
-If instead the row payoffs are multiplied by $-1$, the ranking *reverses*: Cooperate then strictly dominates Defect for the row player (because $-(-1) > -0$ is false wait — originally Defect was better, so after multiplying by $-1$ Cooperate is better). Explicitly, row payoffs become $1$ in $(\text{C},\text{C})$, $5$ in $(\text{C},\text{D})$, $0$ in $(\text{D},\text{C})$, $3$ in $(\text{D},\text{D})$. Cooperate gives $1 > 0$ against Cooperate and $5 > 3$ against Defect. A decreasing transformation does **not** preserve dominance. This is why one may not treat "years in prison" and "utility" as interchangeable without flipping the objective from minimise to maximise.
+If instead the row payoffs are multiplied by $-1$, the ranking *reverses*: Defect was strictly better against every action of the column player, so after multiplying by $-1$ Cooperate strictly dominates Defect for the row player. Explicitly, row payoffs become $1$ in $(\text{C},\text{C})$, $5$ in $(\text{C},\text{D})$, $0$ in $(\text{D},\text{C})$, $3$ in $(\text{D},\text{D})$. Cooperate gives $1 > 0$ against Cooperate and $5 > 3$ against Defect. A decreasing transformation does **not** preserve dominance. This is why one may not treat "years in prison" and "utility" as interchangeable without flipping the objective from minimise to maximise.
 :::
 :::
 
@@ -404,6 +404,6 @@ Number of abaters $k \in \{0, 1, 2\}$. Damage to each country is $6 - 4k$. Cost 
 | Abate | $-3, -3$ | $-7, -2$ |
 | Emit | $-2, -7$ | $-6, -6$ |
 
-For $A$, Emit gives $-2 > -3$ against Abate and $-6 > -7$ against Emit. Emit strictly dominates Abate. The dominant-strategy equilibrium is $(\text{Emit}, \text{Emit})$ with payoffs $(-6, -6)$, which both countries rank below $(-3, -3)$. The private cost of abatement ($5$) exceeds the private damage reduction ($4$), so abatement is strictly dominated even though it is jointly beneficial ($8$ of damage reduction for a total cost of $10$ wait — two countries abating cost $10$ and cut damages by $8$ *each*, i.e. $16$ of damage reduction in total, so the joint surplus rises by $6$). The game is a prisoner's dilemma. International climate policy, in this cartoon, cannot rely on a dominant strategy to abate.
+For $A$, Emit gives $-2 > -3$ against Abate and $-6 > -7$ against Emit. Emit strictly dominates Abate. The dominant-strategy equilibrium is $(\text{Emit}, \text{Emit})$ with payoffs $(-6, -6)$, which both countries rank below $(-3, -3)$. The private cost of abatement ($5$) exceeds the private damage reduction ($4$), so abatement is strictly dominated even though it is jointly beneficial: when both countries abate, the total cost is $10$ and damages fall by $8$ in *each* country, $16$ in total, so the joint surplus rises by $6$. The game is a prisoner's dilemma. International climate policy, in this cartoon, cannot rely on a dominant strategy to abate.
 :::
 :::

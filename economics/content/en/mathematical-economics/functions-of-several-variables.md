@@ -199,7 +199,7 @@ $$
 \sigma = \frac{F_K F_L}{F \cdot F_{KL}}
 $$
 
-in the homothetic two-input case (the general formula involves the bordered Hessian of $F$). Cobb–Douglas has $\sigma = 1$; a linear technology has $\sigma = \infty$; Leontief (fixed proportions) has $\sigma = 0$. CES, $F = A\bigl(\alpha K^{\rho} + (1-\alpha) L^{\rho}\bigr)^{1/\rho}$, is the family that holds $\sigma = 1/(1-\rho)$ constant. The elasticity of substitution is the parameter that decides, in a competitive model, how a change in the wage–rental ratio is split between a change in the capital–labour ratio and a change in factor shares. It is a property of $F$, computable from partials, and it is estimated, not assumed, whenever the question is empirical.
+in the two-input case with constant returns to scale (the general formula involves the bordered Hessian of $F$). Cobb–Douglas has $\sigma = 1$; a linear technology has $\sigma = \infty$; Leontief (fixed proportions) has $\sigma = 0$. CES, $F = A\bigl(\alpha K^{\rho} + (1-\alpha) L^{\rho}\bigr)^{1/\rho}$, is the family that holds $\sigma = 1/(1-\rho)$ constant. The elasticity of substitution is the parameter that decides, in a competitive model, how a change in the wage–rental ratio is split between a change in the capital–labour ratio and a change in factor shares. It is a property of $F$, computable from partials, and it is estimated, not assumed, whenever the question is empirical.
 
 ::: history
 **1874, Léon Walras.** *Éléments d'économie politique pure* writes demand as a function of every price, not just its own, and treats equilibrium as a system of simultaneous equations — several variables, by necessity.

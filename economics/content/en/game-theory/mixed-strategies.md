@@ -31,10 +31,10 @@ let $p = \Prob(\text{player 1 plays Heads})$ and $q = \Prob(\text{player 2 plays
 Player 1's payoff from Heads is $1\cdot q + (-1)(1-q) = 2q - 1$; from Tails, $-1\cdot q + 1\cdot(1-q) = 1 - 2q$. So
 
 $$
-u_1(p, q) = p(2q - 1) + (1-p)(1 - 2q) = (2p - 1)(2q - 1) + \text{terms that cancel} = (2q-1)(2p-1).
+u_1(p, q) = p(2q - 1) + (1-p)(1 - 2q) = (2p - 1)(2q - 1).
 $$
 
-More directly: $u_1 = p(2q-1) + (1-p)(1-2q)$. Player 1 prefers Heads if $2q-1 > 1-2q$, i.e. $q > 1/2$; prefers Tails if $q < 1/2$; and is indifferent if $q = 1/2$. Only when player 2 mixes fifty-fifty is player 1 willing to mix. By symmetry, player 2 is willing to mix only when $p = 1/2$. The unique candidate for a mixed equilibrium is $p = q = 1/2$, with expected payoffs $u_1 = 0$, $u_2 = 0$. Direct check: against $q = 1/2$, Heads and Tails both pay $0$, so any $p$ is a best response, in particular $p = 1/2$; similarly for player 2. It *is* an equilibrium.
+Player 2 gets the negative, $u_2 = -(2p-1)(2q-1)$. Player 1 prefers Heads if $2q-1 > 1-2q$, i.e. $q > 1/2$; prefers Tails if $q < 1/2$; and is indifferent if $q = 1/2$. Only when player 2 mixes fifty-fifty is player 1 willing to mix. By symmetry, player 2 is willing to mix only when $p = 1/2$. The unique candidate for a mixed equilibrium is $p = q = 1/2$, with expected payoffs $u_1 = 0$, $u_2 = 0$. Direct check: against $q = 1/2$, Heads and Tails both pay $0$, so any $p$ is a best response, in particular $p = 1/2$; similarly for player 2. It *is* an equilibrium.
 :::
 :::
 
@@ -73,7 +73,7 @@ A worker chooses Work or Shirk; an inspector chooses Check or Not. Payoffs:
 ::: solution
 (a) Against Check, Work pays $2 > 0$; against Not, Shirk pays $3 > 2$. Against Work, Not pays $3 > 1$; against Shirk, Check pays $2 > 0$. Every cell has a profitable deviation.
 
-(b) Worker indifferent: $u_W(\text{Work}) = 2$ for any $q$ (the worker's payoff when working does not depend on inspection, in this specification). That cannot be right for mixing — if Work pays $2$ against both columns, Work pays $2$ for sure, and Shirk pays $0\cdot q + 3(1-q) = 3-3q$. Indifference: $2 = 3 - 3q$, so $3q = 1$, $q = 1/3$. Inspector indifferent: Check pays $1\cdot p + 2(1-p) = 2 - p$; Not pays $3p + 0\cdot(1-p) = 3p$. Set $2 - p = 3p$, so $2 = 4p$, $p = 1/2$.
+(b) Worker indifferent: Work pays $2$ whatever the inspector does, and Shirk pays $0\cdot q + 3(1-q) = 3-3q$. Indifference: $2 = 3 - 3q$, so $3q = 1$, $q = 1/3$. Inspector indifferent: Check pays $1\cdot p + 2(1-p) = 2 - p$; Not pays $3p + 0\cdot(1-p) = 3p$. Set $2 - p = 3p$, so $2 = 4p$, $p = 1/2$.
 
 Check the supports: against $q = 1/3$, Work and Shirk both pay $2$; against $p = 1/2$, Check and Not both pay $3/2$. Neither player has a third strategy. So $\bigl(\tfrac12, \tfrac12\bigr)$ for the worker and $\bigl(\tfrac13, \tfrac23\bigr)$ for the inspector is a mixed-strategy Nash equilibrium.
 
@@ -254,9 +254,9 @@ Player 1 is indifferent when $3q + 0(1-q) = 1\cdot q + 2(1-q)$, i.e. $3q = 2 - q
 :::
 
 ::: exercise Penalty-kick value {level=2 check="0.775"}
-Using the scoring-rate matrix in the text (kicker Left/Right, keeper Left/Right; entries $0.65, 0.95; 0.90, 0.60$), compute the equilibrium scoring rate to three decimals. (Enter the rate, for example 0.775.)
+Using the scoring-rate matrix in the text (kicker Left/Right, keeper Left/Right; entries $0.65, 0.95; 0.90, 0.60$), compute the equilibrium scoring rate to three decimals. (Enter the rate as a decimal.)
 ::: solution
-The keeper dives left with probability $q = 7/12$. The kicker's Left expected scoring rate is $0.65\cdot\tfrac{7}{12} + 0.95\cdot\tfrac{5}{12} = (4.55 + 4.75)/12 = 9.3/12 = 0.775$. The same number is $0.90\cdot\tfrac12 + 0.60\cdot\tfrac12$ wait — that would be the rate if the kicker mixed $1/2$ and the keeper always... Directly: with $p = 1/2$ and $q = 7/12$,
+The keeper dives left with probability $q = 7/12$. The kicker's Left expected scoring rate is $0.65\cdot\tfrac{7}{12} + 0.95\cdot\tfrac{5}{12} = (4.55 + 4.75)/12 = 9.3/12 = 0.775$. As a check, the rate over all four cells, with $p = 1/2$ and $q = 7/12$, is
 
 $$
 0.5\cdot 0.65\cdot\tfrac{7}{12} + 0.5\cdot 0.95\cdot\tfrac{5}{12} + 0.5\cdot 0.90\cdot\tfrac{7}{12} + 0.5\cdot 0.60\cdot\tfrac{5}{12} = 0.775,
@@ -279,19 +279,19 @@ Row $T$ has minimum $-1$; row $B$ has minimum $-1$. Pure maximin is $-1$. Pure m
 ::: exercise A three-strategy mixture {level=3}
 Rock–paper–scissors has payoffs $1$ for a win, $-1$ for a loss, $0$ for a draw, with Rock beating Scissors, Scissors beating Paper, Paper beating Rock. Argue that the unique mixed-strategy Nash equilibrium is uniform, $(1/3, 1/3, 1/3)$ for each player, and that the value is $0$. Why can there be no equilibrium in which a player puts probability zero on one action?
 ::: hint
-If player 2 puts probability zero on Rock, player 1's unique best response is Scissors (which never loses and sometimes beats Paper). Then player 2 would want to play Rock.
+If player 2 puts probability zero on Rock, Scissors pays player 1 more than Paper does, so player 1 never plays Paper. Which of player 2's actions is then inferior to Rock?
 :::
 ::: solution
 The game is symmetric and zero-sum, so $v = 0$ if an equilibrium exists, and a symmetric equilibrium exists by [[#thm-nash-existence]] plus symmetry. Uniform mixing yields expected payoff $0$ against every pure strategy (each action wins, loses and draws with probability $1/3$), so it is a best response to itself.
 
-Suppose, for a contradiction, that player 2 puts probability zero on Rock and positive probability on Paper and Scissors. Then player 1's payoff from Scissors is $0\cdot\sigma_2(R) + 1\cdot\sigma_2(P) + 0\cdot\sigma_2(S) = \sigma_2(P) > 0$; from Paper, $0\cdot\sigma_2(R) + 0\cdot\sigma_2(P) + (-1)\sigma_2(S) = -\sigma_2(S) < 0$; from Rock, $0\cdot\sigma_2(R) + (-1)\sigma_2(P) + 1\cdot\sigma_2(S) = \sigma_2(S) - \sigma_2(P)$. Scissors uniquely maximises if $\sigma_2(P) > 0$, which it is. Player 1 then plays Scissors for sure, against which player 2's unique best response is Rock — contradicting that Rock was unused. Any hole in the support unravels. Hence both players use all three actions, and indifference forces equal probabilities.
+Suppose, for a contradiction, that player 2 puts probability zero on Rock. Then player 1's payoff from Scissors is $\sigma_2(P) \ge 0$ and from Paper $-\sigma_2(S) \le 0$, and the two cannot both be zero because $\sigma_2(P) + \sigma_2(S) = 1$. So Scissors beats Paper strictly, and player 1 puts probability zero on Paper. Against a player 1 who uses only Rock and Scissors, Rock does strictly better than Scissors for player 2: it draws with Rock, where Scissors loses, and beats Scissors, where Scissors only draws. So player 2 does not play Scissors either, and is left with Paper for sure. Player 1's unique best response to Paper is Scissors, and player 2's unique best response to Scissors is Rock — contradicting that Rock was unused. By symmetry the same holds for each action and each player. Hence both players use all three actions, and indifference forces equal probabilities.
 :::
 :::
 
 ::: exercise Comparative statics of mixing {level=2}
 In the inspection game of [[#ex-inspection]], the worker's payoff from Shirk against Not rises from $3$ to $3+\alpha$ with $\alpha > 0$ (a more tempting shirk). Inspector payoffs are unchanged. Show that in the mixed equilibrium the inspector Checks *more* often, while the worker's mixture is unchanged. What happens to each player's expected payoff?
 ::: solution
-Worker indifference: Work still pays $2$; Shirk pays $0\cdot q + (3+\alpha)(1-q) = (3+\alpha)(1-q)$. Set $2 = (3+\alpha)(1-q)$, so $1-q = 2/(3+\alpha)$ and $q = 1 - 2/(3+\alpha) = (1+\alpha)/(3+\alpha)$, which is larger than $1/3$ for $\alpha > 0$. Inspector indifference uses inspector payoffs, which have not changed, so $p = 1/2$ as before. The worker's expected payoff equals Work's payoff, which is $2$ still. The inspector's expected payoff equals $2 - p = 2 - 1/2 = 3/2$, also unchanged. A more tempting shirk is fully offset, in equilibrium, by more frequent inspection; neither expected payoff moves. That is typical of strictly mixed $2\times 2$ games: each player's payoff is pinned down by the *other* player's indifference, hence by the *other* player's payoff matrix.
+Worker indifference: Work still pays $2$; Shirk pays $0\cdot q + (3+\alpha)(1-q) = (3+\alpha)(1-q)$. Set $2 = (3+\alpha)(1-q)$, so $1-q = 2/(3+\alpha)$ and $q = 1 - 2/(3+\alpha) = (1+\alpha)/(3+\alpha)$, which is larger than $1/3$ for $\alpha > 0$. Inspector indifference uses inspector payoffs, which have not changed, so $p = 1/2$ as before. The worker's expected payoff equals Work's payoff, which is $2$ still. The inspector's expected payoff equals $2 - p = 2 - 1/2 = 3/2$, also unchanged. A more tempting shirk is fully offset, in equilibrium, by more frequent inspection; neither expected payoff moves. That part depends on this specification: Work pays $2$ in both columns, so the worker's equilibrium payoff stays at $2$ whatever $q$ is. What is general in strictly mixed $2\times 2$ games is that a change in one player's payoffs moves only the *other* player's mixture, and so leaves the other player's payoff unchanged.
 :::
 :::
 

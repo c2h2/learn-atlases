@@ -99,9 +99,9 @@ Helios can build at most one of two plants, A and B, each costing $80$ units tod
 
 At $r = 10$ percent, which has the higher NPV? Which has the higher IRR? At what rate do the NPVs cross?
 ::: solution
-$\mathrm{NPV}_A(0.10) \approx 15.10$ and $\mathrm{NPV}_B(0.10) \approx 16.65$, so B has the higher NPV at $10$ percent. A’s cash flows are a scale of Helios’s original plant: IRR of A is again about $21.86$ percent. B’s IRR is the root of $\mathrm{NPV}_B(\rho) = 0$; Newton’s method gives about $18.0$ percent, *below* A’s IRR. The IRR rule would pick A; the NPV rule at $10$ percent picks B.
+$\mathrm{NPV}_A(0.10) \approx 15.10$ and $\mathrm{NPV}_B(0.10) \approx 16.65$, so B has the higher NPV at $10$ percent. IRR of A is the root of $\mathrm{NPV}_A(\rho) = 0$, about $18.45$ percent. B’s IRR is the root of $\mathrm{NPV}_B(\rho) = 0$; Newton’s method gives about $17.07$ percent, *below* A’s IRR. The IRR rule would pick A; the NPV rule at $10$ percent picks B.
 
-The crossing rate solves $\mathrm{NPV}_A(r) = \mathrm{NPV}_B(r)$, or $\mathrm{NPV}_{A-B}(r) = 0$, where $A-B$ has cash flows $(0, 20, 10, -10, -30)$. That IRR is about $12.63$ percent. For discount rates below $12.63$ percent, B has the higher NPV; above it, A does. IRR, being a single number per project, cannot see the crossing. Scale and timing are why: A front-loads cash, B back-loads it, and a low discount rate cares about the tail.
+The crossing rate solves $\mathrm{NPV}_A(r) = \mathrm{NPV}_B(r)$, or $\mathrm{NPV}_{A-B}(r) = 0$, where $A-B$ has cash flows $(0, 20, 10, -10, -30)$. That IRR is about $12.63$ percent. For discount rates below $12.63$ percent, B has the higher NPV; above it, A does. IRR, being a single number per project, cannot see the crossing. Timing is why: the outlays are equal, but A front-loads cash, B back-loads it, and a low discount rate cares about the tail.
 :::
 :::
 
@@ -157,7 +157,7 @@ Projects of different lives, if they are repeatable, are not ranked by the NPV o
 :::
 
 ::: application Equivalent annual cost
-A fictional municipality can buy a machine that costs $90$ units, lasts three years, and has no salvage, or a machine that costs $140$ units, lasts five years, and has no salvage. Operating costs are identical. At $r = 8$ percent the present-cost of the three-year machine is $90$, with EAA of cost $90 \times 0.08 / \bigl(1-1.08^{-3}\bigr) \approx 34.90$ per year; the five-year machine has EAA of cost $140 \times 0.08 / \bigl(1-1.08^{-5}\bigr) \approx 35.06$ per year. The three-year machine has the lower equivalent annual cost in this illustration. The comparison assumes each machine can be replaced on the same terms at the end of its life. It is not a procurement recommendation.
+A fictional municipality can buy a machine that costs $90$ units, lasts three years, and has no salvage, or a machine that costs $140$ units, lasts five years, and has no salvage. Operating costs are identical. At $r = 8$ percent the present-cost of the three-year machine is $90$, with EAA of cost $90 \times 0.08 / \bigl(1-1.08^{-3}\bigr) \approx 34.92$ per year; the five-year machine has EAA of cost $140 \times 0.08 / \bigl(1-1.08^{-5}\bigr) \approx 35.06$ per year. The three-year machine has the lower equivalent annual cost in this illustration. The comparison assumes each machine can be replaced on the same terms at the end of its life. It is not a procurement recommendation.
 :::
 
 ## Sensitivity, scenarios and the limits of a spreadsheet
@@ -228,14 +228,14 @@ Present value of inflows is $126.79$, outlay $100$, so $\mathrm{PI} = 1.2679$, w
 ::: exercise A larger copy {level=2 check="64.97"}
 A project has cash flows $(-200, 80, 80, 80, 80)$ — Helios scaled by two. What is NPV at $8$ percent, rounded to two decimal places?
 ::: solution
-$-200 + 80(1-1.08^{-4})/0.08 = -200 + 264.9701 = 64.9701$, which rounds to $64.97$. IRR is unchanged at about $21.86$ percent; NPV has doubled relative to Helios at the same rate only if the rate is $10$ percent. At $8$ percent the original Helios NPV is $32.49$ and this project is exactly twice that.
+$-200 + 80(1-1.08^{-4})/0.08 = -200 + 264.9701 = 64.9701$, which rounds to $64.97$. IRR is unchanged at about $21.86$ percent; NPV is exactly twice the Helios NPV at every discount rate, here $2\times 32.485 = 64.97$. IRR ignores scale; NPV does not.
 :::
 :::
 
 ::: exercise Mutually exclusive NPVs {level=2}
 For plants A and B in [[#ex-mutex]], confirm that $\mathrm{NPV}_B(0.10) > \mathrm{NPV}_A(0.10)$ and that A has the higher IRR. Which plant does the NPV rule pick at $10$ percent?
 ::: solution
-$\mathrm{NPV}_A(0.10) \approx 15.10$, $\mathrm{NPV}_B(0.10) \approx 16.65$. IRR of A is about $21.86$ percent; IRR of B is about $18$ percent. The NPV rule at $10$ percent picks B. The IRR ranking picks A and disagrees.
+$\mathrm{NPV}_A(0.10) \approx 15.10$, $\mathrm{NPV}_B(0.10) \approx 16.65$. IRR of A is about $18.45$ percent; IRR of B is about $17.07$ percent. The NPV rule at $10$ percent picks B. The IRR ranking picks A and disagrees.
 :::
 :::
 

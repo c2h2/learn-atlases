@@ -183,7 +183,7 @@ For education only — not investment or financial advice. A convergence regress
 ## Exercises
 
 ::: exercise Half-life arithmetic {level=1 check="34.7"}
-At $\lambda=0.02$, what is the half-life of a log-income gap, in years to one decimal place? (Enter 34.7 if that is your answer.)
+At $\lambda=0.02$, what is the half-life of a log-income gap, in years to one decimal place? (Enter the number of years.)
 ::: solution
 $\ln 2 / 0.02 = 0.6931/0.02 = 34.7$ years.
 :::

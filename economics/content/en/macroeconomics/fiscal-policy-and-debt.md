@@ -168,7 +168,7 @@ The four views share [[#eq-gbc]]. They disagree about the short-run $\partial Y/
 ::: exercise A primary surplus {level=1 check="30"}
 $D_{t-1}=200$, $r=0.05$, $G_t=80$, $T_t=110$. What is the primary surplus? (Enter $T-G$.)
 ::: solution
-$T-G=30$. The total surplus is $30-rD_{t-1}=30-10=20$, and $D_t=1.05\times 200-20=190$.
+$T-G=30$. The total surplus is $30-rD_{t-1}=30-10=20$, so debt falls to $D_t=200-20=180$.
 :::
 :::
 

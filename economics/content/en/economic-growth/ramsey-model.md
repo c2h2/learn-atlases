@@ -170,7 +170,7 @@ For education only — not investment or financial advice. The Euler equation is
 ## Exercises
 
 ::: exercise Modified golden rule {level=1 check="39.0625"}
-Let $f(k)=\sqrt{k}$, $\rho=0.03$, $\delta=0.05$, $n=0$. What is $k_{\mathrm{rck}}$? (Enter the exact decimal, for example 39.0625.)
+Let $f(k)=\sqrt{k}$, $\rho=0.03$, $\delta=0.05$, $n=0$. What is $k_{\mathrm{rck}}$? (Enter the exact decimal.)
 ::: solution
 $f'(k)=0.5 k^{-1/2}=\rho+\delta=0.08$, so $k^{1/2}=0.5/0.08=6.25$ and $k_{\mathrm{rck}}=39.0625$.
 :::

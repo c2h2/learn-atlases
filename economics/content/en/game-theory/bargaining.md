@@ -119,7 +119,7 @@ The formula is worth sitting with.
 ::: example Equal patience {#ex-rubinstein-equal}
 $\delta_1 = \delta_2 = 0.9$. Compute the SPE shares. How long would player 2 wait, in periods, to get as much as player 1 gets today, if delay were the only difference? Why is that the wrong comparison?
 ::: solution
-$x^* = 1/1.9 \approx 0.526$, so player 1 gets $0.526$ and player 2 gets $0.474$, immediately. The first-mover advantage is $0.026$, about one-twentieth of the pie. Player 2's discounted value of receiving $0.526$ *next* period is $0.9 \times 0.526 = 0.474$, which is exactly player 2's SPE payoff: the responder is indifferent between accepting $0.474$ now and rejecting, becoming the proposer next period, and getting $0.526$ then. That indifference *is* the comparison; waiting to "get as much as player 1" is already priced into $x^*$.
+$x^* = 1/1.9 \approx 0.526$, so player 1 gets $0.526$ and player 2 gets $0.474$, immediately. The first mover gets $0.053$ more than the second, about one-twentieth of the pie. Player 2's discounted value of receiving $0.526$ *next* period is $0.9 \times 0.526 = 0.474$, which is exactly player 2's SPE payoff: the responder is indifferent between accepting $0.474$ now and rejecting, becoming the proposer next period, and getting $0.526$ then. That indifference *is* the comparison; waiting to "get as much as player 1" is already priced into $x^*$.
 :::
 :::
 
@@ -139,7 +139,7 @@ caption: Rubinstein SPE shares when $\delta_1 = \delta_2 = \delta$. Horizontal a
 :::
 
 ::: warning Discounting is not a preference for fairness
-The Rubinstein split $1:(1+\delta)$ is not a fairness norm. It is the unique SPE of a particular protocol with a particular cost of delay. Change the protocol — simultaneous offers, a deadline, a risk of breakdown rather than discounting — and the split changes. The Nash product, by contrast, does not name a protocol; it names axioms. Connecting them requires a limit argument (Binmore–Rubinstein–Wolinsky), not a claim that people "should" split fifty-fifty.
+The Rubinstein split $1:\delta$ is not a fairness norm. It is the unique SPE of a particular protocol with a particular cost of delay. Change the protocol — simultaneous offers, a deadline, a risk of breakdown rather than discounting — and the split changes. The Nash product, by contrast, does not name a protocol; it names axioms. Connecting them requires a limit argument (Binmore–Rubinstein–Wolinsky), not a claim that people "should" split fifty-fifty.
 :::
 
 ::: quiz
@@ -189,14 +189,14 @@ $u_1^N = 1/2$, by symmetry or by maximising $u_1(1-u_1)$.
 :::
 
 ::: exercise A disagreement point {level=1 check="0.7"}
-Pie of size $1$, $d = (0.4, 0)$. Find player 1's Nash share. (Enter a decimal, for example 0.7.)
+Pie of size $1$, $d = (0.4, 0)$. Find player 1's Nash share. (Enter a decimal.)
 ::: solution
 Remaining surplus $0.6$, split equally, so player 1 gets $0.4 + 0.3 = 0.7$. FOC: maximise $(u_1-0.4)(1-u_1)$; $1-u_1 - (u_1-0.4) = 0$, $1.4 = 2u_1$, $u_1 = 0.7$.
 :::
 :::
 
 ::: exercise Rubinstein, equal $\delta$ {level=1 check="0.625"}
-$\delta = 0.6$ for both. Find player 1's SPE share to three decimals. (Enter 0.625 if that is the value.)
+$\delta = 0.6$ for both. Find player 1's SPE share to three decimals. (Enter a decimal.)
 ::: solution
 $x^* = 1/(1+0.6) = 1/1.6 = 0.625$. Player 2 gets $0.375$. First-mover advantage is larger than at $\delta = 0.9$ because delay is more costly.
 :::
@@ -212,7 +212,7 @@ Gains sum to $30$, $d = (0, 0)$, equal split of $15$ each. Price $p = 40 + 15 = 
 ::: exercise Asymmetric Nash {level=2 check="2/3"}
 Maximise $u_1^{2} u_2$ on $u_1 + u_2 = 1$, $u_i \ge 0$. What is $u_1$? (Enter a fraction.)
 ::: solution
-This is $\alpha = 2/3$ in [[#ex-asymmetric-nash]], because $(u_1-d_1)^{\alpha}(u_2-d_2)^{1-\alpha}$ with $\alpha = 2/3$ is $u_1^{2/3} u_2^{1/3}$, which is *not* $u_1^2 u_2$. For $u_1^2 u_2 = u_1^2 (1-u_1)$, take log derivative $2/u_1 - 1/(1-u_1) = 0$, so $2(1-u_1) = u_1$, $2 = 3u_1$, $u_1 = 2/3$. Yes: the exponents $2$ and $1$ sum to $3$, and the share is $2/3$. The general rule: maximising $u_1^{a} u_2^{b}$ on the unit pie gives $u_1 = a/(a+b)$.
+Maximise $u_1^2 (1-u_1)$. The log derivative is $2/u_1 - 1/(1-u_1) = 0$, so $2(1-u_1) = u_1$, $2 = 3u_1$, $u_1 = 2/3$. This is $\alpha = 2/3$ in [[#ex-asymmetric-nash]]: $u_1^{2/3} u_2^{1/3}$ is the cube root of $u_1^2 u_2$, and an increasing transformation does not move the maximiser. The general rule: maximising $u_1^{a} u_2^{b}$ on the unit pie gives $u_1 = a/(a+b)$.
 :::
 :::
 

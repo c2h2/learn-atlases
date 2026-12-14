@@ -141,7 +141,7 @@ where $A=C_0-cT+I_0+G$. Then $\partial Y/\partial G = \bigl(1/(1-c)\bigr) / \big
 ::: example A fiscal expansion {#ex-fiscal}
 In the economy of [[#ex-is]]–[[#ex-lm]], raise $G$ from $100$ to $150$, holding $T$ and $M/P$ fixed. Compute the new $(Y,r)$ and the implied crowding-out of $I$. Compare with the Keynesian-cross prediction.
 ::: solution
-IS becomes $Y=1300+4\times 150-100r=1900-100r$. Set $1900-100r=500+50r$: $1400=150r$, $r=28/3\approx 9.333$, $Y=500+50\times 28/3=2900/3\approx 966.67$. Output has risen by about $67$, not by the cross’s $4\times 50=200$. Investment: originally $I=200-25\times 8=0$; after, $I=200-25\times 28/3=200-700/3=-33.33$. The fall in $I$ of $33$ is the crowding-out; extra $G$ of $50$ plus extra $C=0.75\times 67\approx 50$ minus extra $I$ of $-33$ accounts for $\Delta Y\approx 67$. (Original $I=0$ is an artefact of the numbers, not a claim about any economy.)
+IS becomes $Y=1300+4\times 150-100r=1900-100r$. Set $1900-100r=500+50r$: $1400=150r$, $r=28/3\approx 9.333$, $Y=500+50\times 28/3=2900/3\approx 966.67$. Output has risen by about $67$, not by the cross’s $4\times 50=200$. Investment: originally $I=200-25\times 8=0$; after, $I=200-25\times 28/3=200-700/3=-33.33$. The fall in $I$ of $33$ is the crowding-out; extra $G$ of $50$ plus extra $C=0.75\times 67\approx 50$ plus the change in $I$ of $-33$ accounts for $\Delta Y\approx 67$. (Original $I=0$ is an artefact of the numbers, not a claim about any economy.)
 :::
 :::
 

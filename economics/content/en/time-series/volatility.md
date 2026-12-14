@@ -117,13 +117,13 @@ The test rejects conditional homoskedasticity at 1%. The $R^2$ is small, $0.021$
 ::: example One-step $\sigma_t$ at the end of the sample {#ex-last-sigma}
 The last five simulated returns of [[#ex-garch-path]] are $0.020$, $-0.244$, $0.008$, $0.973$, $0.728$, and the matching $\sigma_t$ (square roots of the DGP conditional variances) are $0.700$, $0.665$, $0.640$, $0.615$, $0.668$. Check that the last step obeys [[#eq-garch]] with the stated parameters, up to rounding.
 ::: solution
-Entering the fourth-from-last $\sigma = 0.615$ and $r = 0.973$ into the recursion for the *last* variance:
+Entering the second-to-last pair, $\sigma = 0.615$ and $r = 0.973$, into the recursion for the *last* variance:
 
 $$
 \sigma_{\mathrm{last}}^2 = 0.05 + 0.10(0.973)^2 + 0.80(0.615)^2 = 0.05 + 0.0947 + 0.3026 = 0.4473,
 $$
 
-so $\sigma_{\mathrm{last}} = \sqrt{0.4473} = 0.669$, matching $0.668$ to three decimals (the table's $0.615$ and $0.668$ are already rounded). After the quiet observations $0.020$, $-0.244$, $0.008$, $\sigma_t$ had fallen toward the floor $\sqrt{\omega/(1-\beta)}$ direction; the $0.973$ move pushed it back up. That is clustering as a recursion, not as a narrative about a market.
+so $\sigma_{\mathrm{last}} = \sqrt{0.4473} = 0.669$, agreeing with $0.668$ up to rounding (the table's $0.615$ and $0.668$ are themselves rounded). After the quiet observations $0.020$, $-0.244$, $0.008$, $\sigma_t$ had fallen toward its floor $\sqrt{\omega/(1-\beta)} = 0.5$; the $0.973$ move pushed it back up. That is clustering as a recursion, not as a narrative about a market.
 :::
 :::
 
@@ -153,7 +153,7 @@ Andersen, Bollerslev, Diebold and Labys (2003, *Econometrica*) showed that $\log
 A useful diagnostic is to treat $\mathrm{RV}_t$ as a proxy for $\sigma_t^2$ and to ask whether a GARCH $\hat\sigma_t^2$ moves with it. Mincer–Zarnowitz regressions of $\mathrm{RV}_t$ on $\hat\sigma_t^2$ (the forecast evaluation of [[time-series/forecasting]]) are how that question is asked. $R^2$s are typically modest at the daily horizon and higher after a weekly aggregation.
 
 ::: application Risk measurement is not a recommendation
-Value-at-risk and expected-shortfall numbers computed from a GARCH filter — $\mathrm{VaR}_{t+1}^{0.05} = -\hat\mu_{t+1} - 1.65\hat\sigma_{t+1}$ under Gaussian $z_t$, or a heavier quantile under $t_\nu$ — are *model-implied* quantiles of a stated process. They are used in the industry as risk reports; in this atlas they are an exercise in mapping $(\hat\mu,\hat\sigma,\text{a law for }z)$ to a number. Changing $z_t$ from Gaussian to $t_5$ changes the 5% quantile from $1.65\sigma$ to about $2.02\sigma$ (scaled $t_5$), a 20% increase, with no change in $\hat\sigma$. That sensitivity is the educational point. It is not a recommendation of a capital number, a hedge, or a portfolio.
+Value-at-risk and expected-shortfall numbers computed from a GARCH filter — $\mathrm{VaR}_{t+1}^{0.05} = -\hat\mu_{t+1} - 1.65\hat\sigma_{t+1}$ under Gaussian $z_t$, or the corresponding quantile of a standardised $t_\nu$ — are *model-implied* quantiles of a stated process. They are used in the industry as risk reports; in this atlas they are an exercise in mapping $(\hat\mu,\hat\sigma,\text{a law for }z)$ to a number. Changing $z_t$ from Gaussian to a $t_5$ scaled to variance one changes the 1% quantile from $2.33\sigma$ to about $2.61\sigma$, a 12% increase, with no change in $\hat\sigma$; at 5% it goes the other way, from $1.65\sigma$ to about $1.56\sigma$, because heavy tails move probability further out. That sensitivity is the educational point. It is not a recommendation of a capital number, a hedge, or a portfolio.
 :::
 
 ::: widget sequence
@@ -253,9 +253,9 @@ $\E[r_t r_{t-k}\mid\mathcal{F}_{t-1}] = \sigma_t r_{t-k}\E[z_t\mid\mathcal{F}_{t
 :::
 
 ::: exercise Changing the innovation law {level=3}
-A one-step 5% Gaussian VaR number is $1.65\sigma_t$. For a standardised $t_5$ (variance $1$), the 5% quantile is approximately $2.02$. By what percentage does the VaR number increase if you switch from Gaussian $z_t$ to $t_5$, holding $\sigma_t$ fixed? What educational point does that make?
+One-step Gaussian VaR numbers are $1.645\sigma_t$ at 5% and $2.326\sigma_t$ at 1%. An ordinary $t_5$ has variance $5/3$ and (in absolute value) 5% and 1% quantiles $2.015$ and $3.365$. Rescale it to variance $1$, as a GARCH innovation must be. By what percentage does each VaR number change if you switch from Gaussian $z_t$ to the standardised $t_5$, holding $\sigma_t$ fixed? What educational point does that make?
 ::: solution
-$2.02/1.65 - 1 \approx 0.224$, a $22\%$ increase. The same GARCH filter, with the same $\sigma_t$, produces a substantially different quantile once the tail law changes. A reported VaR is therefore a joint statement about $(\sigma_t, \text{the law of }z)$, not a measurement of “the” risk. That is a reason to report the innovation assumption, not a reason to pick a number and trade on it.
+Multiply the $t_5$ quantiles by $\sqrt{3/5} = 0.7746$: they become $1.561$ and $2.606$. At 5%, $1.561/1.645 - 1 \approx -0.051$, a $5\%$ *decrease*; at 1%, $2.606/2.326 - 1 \approx 0.120$, a $12\%$ increase. With the variance held fixed, heavy tails put less probability at moderate distances and more far out. (Using $2.015$ without rescaling would suggest a $22\%$ increase at 5%, but that compares variables with different variances.) The same GARCH filter, with the same $\sigma_t$, produces a different quantile once the tail law changes. A reported VaR is therefore a joint statement about $(\sigma_t, \text{the law of }z)$, not a measurement of “the” risk. That is a reason to report the innovation assumption, not a reason to pick a number and trade on it.
 :::
 :::
 
