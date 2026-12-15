@@ -3,21 +3,21 @@ A fold is what a stack of layers does when it is shortened, and almost everythin
 ## Describing a fold
 
 ::: definition Fold geometry {#def-fold-geometry}
-The **hinge line** is the line of maximum curvature on a folded surface and the **hinge zone** the region around it; the **limbs** are the flanking surfaces of lower curvature. The **axial surface** (or axial plane) is the surface that divides a fold into approximately symmetrical halves, and the **axial trace** is its line of intersection with a map. The **interlimb angle** is the angle between the limbs measured perpendicular to the axial surface, and the **wavelength** $\lambda$ is the distance between successive hinges of the same sense measured parallel to the axial surface. A fold is **open** for interlimb angles above $90^\circ$, **tight** below $30^\circ$, and a **chevron** if its limbs are planar and hinged.
+The **hinge line** is the line of maximum curvature on a folded surface and the **hinge zone** the region around it; the **limbs** are the flanking surfaces of lower curvature. The **axial surface** (or axial plane) is the surface that divides a fold into approximately symmetrical halves, and the **axial trace** is its line of intersection with a map. The **interlimb angle** is the angle between the limbs measured perpendicular to the axial surface, and the **wavelength** $\lambda$ is the distance between successive hinges of the same sense measured perpendicular to the axial surface. A fold is **open** for interlimb angles of $70^\circ$–$120^\circ$, **close** for $30^\circ$–$70^\circ$, **tight** below $30^\circ$, and a **chevron** if its limbs are planar and its hinges sharp.
 :::
 
 ::: definition Parallel, similar and tangential folds {#def-fold-classes}
-A **parallel** (concentric) fold preserves the orthogonal thickness of the bed everywhere: the beds are bent but not thinned, and the hinge is thicker than the limb measured vertically. A **similar** fold preserves the shape of the profile at every level, so that the layer thickness measured parallel to the axial surface is constant and the hinge is thinned in the same proportion as the limb. A **tangential-longitudinal maintenance** fold preserves the length of lines drawn perpendicular to the bedding. Real folds fall between the end members, and Ramsay's classification by the ratio of orthogonal to axial-surface thickness, $t_\alpha/t_\beta$, orders them on a continuous scale from class 1A (strongly thickened hinge) through class 2 (similar) to class 3 (strongly thinned hinge).
+A **parallel** (concentric) fold preserves the orthogonal thickness of the bed everywhere: the beds are bent but not thinned, and the hinge is thicker than the limb measured parallel to the axial surface. A **similar** fold preserves the shape of the profile at every level, so that the layer thickness measured parallel to the axial surface is constant and the hinge is thinned in the same proportion as the limb. Real folds fall between the end members, and Ramsay's classification by the orthogonal thickness $t_\alpha$ of the layer where it dips at $\alpha$ to the hinge, relative to the hinge thickness $t_0$, $t'_\alpha = t_\alpha/t_0$, orders them on a continuous scale: class 1A ($t'_\alpha > 1$, thinned hinge), class 1B ($t'_\alpha = 1$, parallel), class 1C ($\cos\alpha < t'_\alpha < 1$), class 2 ($t'_\alpha = \cos\alpha$, similar) and class 3 ($t'_\alpha < \cos\alpha$, strongly thickened hinge).
 :::
 
 ::: example Measuring a fold from a map {#ex-fold-map}
-A resistant limestone forms a 900-m-wide outcrop band on a horizontal plain, and the bed dips $35^\circ$ throughout. Find the orthogonal thickness of the bed. A borehole drilled on the same limb, 1.5 km up-dip along the surface from the band's northern edge, hits the top of the bed at what depth? And if the band is the limb of a chevron fold with vertical axial planes, what shortening does the dip imply?
+A resistant limestone forms a 900-m-wide outcrop band on a horizontal plain, and the bed dips $35^\circ$ throughout. Find the orthogonal thickness of the bed. A borehole drilled on the same limb, 1.5 km down-dip along the surface from the outcrop of the top of the bed, hits the top of the bed at what depth? And if the band is the limb of a chevron fold with vertical axial planes, what shortening does the dip imply?
 ::: solution
-On horizontal ground the outcrop width of a band is the thickness divided by the sine of the dip, $w = t/\sin\delta$, because the band is the hypotenuse of a right triangle whose vertical side is the thickness. Therefore
+On horizontal ground the outcrop width of a band is the thickness divided by the sine of the dip, $w = t/\sin\delta$, because the band is the hypotenuse of a right triangle whose side perpendicular to the bed is the thickness. Therefore
 $$
 t = w\sin\delta = 900\times\sin35^\circ = 900\times0.574 = 516\ \mathrm{m}.
 $$
-Along the limb the bed descends at the dip angle, so a surface distance of $1500\ \mathrm{m}$ up-dip corresponds to a depth of
+Along the limb the bed descends at the dip angle, so a surface distance of $1500\ \mathrm{m}$ down-dip corresponds to a depth of
 $$
 z = 1500\tan35^\circ = 1500\times0.700 = 1050\ \mathrm{m}.
 $$
@@ -29,27 +29,27 @@ Three cautions are built into these numbers. The outcrop-width formula assumes h
 
 ::: quiz
 The hinge of a tight fold in a thick limestone is crowded with quartz veins perpendicular to the bedding, and the same bed on its limbs has none. What does that record?
-- [x] Tangential-longitudinal extension at the hinge, which opened the beds perpendicular to themselves.
+- [x] Tangential-longitudinal extension of the outer arc of the hinge, which stretched the bed along its length.
 - [ ] Layer-parallel shortening, which squeezed fluid out of the limbs.
 - [ ] A later fault that happened to pass through the hinge.
 - [ ] Compaction during burial, focused where the bed was thickest.
 ::: solution
-In a parallel fold the arc length along the bed is preserved, so a line drawn across the bed through the hinge must lengthen by $t/\rho$. That extension is perpendicular to the bedding and is concentrated where the curvature is greatest, and it opens veins exactly there. The absence of veins on the limbs, where $t/\rho$ vanishes, is the diagnostic observation: a regional or compactional cause would not be so precisely geometric.
+When a competent bed bends by tangential-longitudinal strain, its outer arc is stretched parallel to the bedding, by an amount that grows with $t/\rho$ and is concentrated where the curvature is greatest; the stretching opens veins perpendicular to the bedding exactly there. The absence of veins on the limbs, where the curvature and the stretching vanish, is the diagnostic observation: a regional or compactional cause would not be so precisely geometric.
 :::
 :::
 
 ## Tangential-longitudinal strain
 
 ::: proposition Tangential-longitudinal extension {#prop-tl}
-In a **parallel** fold, the arc length measured along a bed through the hinge is preserved, because the bed neither stretches nor shortens along itself. A line drawn perpendicular to the bed through the hinge — a **tangential-longitudinal** line, TL — must therefore lengthen to accommodate the curvature, and its extension is
+When a competent bed is folded by **tangential-longitudinal** (TL) strain, lines parallel to the bed are stretched on the outer arc of the hinge and shortened on the inner arc, about a **neutral surface** that keeps its length, while lines perpendicular to the bed stay perpendicular to it. The outer arc then exceeds the inner arc by the fraction
 $$
 e_{TL} = \frac{t}{\rho},
 $$
-where $t$ is the orthogonal layer thickness and $\rho$ the radius of curvature of the hinge. The extension is greatest where the curvature is greatest, and it vanishes on the limbs.
+where $t$ is the orthogonal layer thickness and $\rho$ the radius of curvature of the hinge; if the neutral surface is the mid-surface, the outer arc is stretched by $t/2\rho$ and the inner arc shortened by the same amount. The strain is greatest where the curvature is greatest, and it vanishes on the limbs.
 :::
 
 ::: proof
-Take a bed of thickness $t$ bent into a circular arc of radius $\rho$ measured to its mid-surface, subtending an angle $\phi$. The inner surface has arc length $\rho_-\phi = (\rho - t/2)\phi$ and the outer $(\rho + t/2)\phi$, so the difference in arc length between the two surfaces is $t\phi$. Since the mid-surface arc length $\rho\phi$ is preserved, the outer surface must have been stretched relative to the inner by $t\phi$ over a length $\rho\phi$, giving a shear of $t/\rho$ between adjacent layers. Because the layers cannot slide freely past one another in a stack, that shear appears as a lengthening of the lines that cross the layers: the TL lines. Equivalently, the outer arc is longer than the inner by the fraction $t/\rho$ of the mid-surface arc, and this is the extension that must be taken up by TL stretching.
+Take a bed of thickness $t$ bent into a circular arc of radius $\rho$ measured to its mid-surface, subtending an angle $\phi$. The inner surface has arc length $\rho_-\phi = (\rho - t/2)\phi$ and the outer $(\rho + t/2)\phi$, so the difference in arc length between the two surfaces is $t\phi$. The outer arc is therefore longer than the inner by the fraction $t\phi/\rho\phi = t/\rho$ of the mid-surface arc. Before folding all three surfaces had the same length; if the mid-surface keeps its length (it is the neutral surface), the outer surface has been stretched by $t/2\rho$ and the inner shortened by $t/2\rho$, and a layer-parallel line at a distance $y$ from the neutral surface has a strain $y/\rho$. Because the layers do not slide past one another, this difference must be taken up by stretching and shortening within the bed: that is TL strain.
 :::
 
 ::: example How much does a fold hinge open? {#ex-tl}
@@ -58,7 +58,7 @@ A 60-m-thick competent bed is folded into an anticline with a hinge radius of cu
 $$
 e_{TL} = \frac{t}{\rho} = \frac{60}{120} = 0.50,
 $$
-fifty per cent extension at the hinge, decreasing to nothing along the limbs. That is far more than any rock can take by homogeneous stretching, so it is localised: **extension veins** and **tension gashes** open perpendicular to the bedding on the outer arc of the hinge, and the fold hinge becomes a site of mineralisation, of stylolite-free limestone, and of enhanced permeability. The classic examples are the quartz veins in the hinges of tight folds in the Swiss Alps and the Appalachians, and the ore shoots of many vein deposits lie exactly where $t/\rho$ was largest.
+so the outer arc of the hinge is stretched by twenty-five per cent and the inner arc shortened by twenty-five per cent, decreasing to nothing along the limbs. That is far more than any rock can take by homogeneous stretching, so it is localised: **extension veins** and **tension gashes** open perpendicular to the bedding on the outer arc of the hinge, and the fold hinge becomes a site of mineralisation, of stylolite-free limestone, and of enhanced permeability. The classic examples are the quartz veins in the hinges of tight folds in the Swiss Alps and the Appalachians, and the ore shoots of many vein deposits lie exactly where $t/\rho$ was largest.
 
 The construction also gives a way of measuring curvature in the field. Where a fold has extension veins whose aperture can be measured, and the bed thickness is known, $e_{TL}$ gives $\rho$ directly, and the radius of curvature of a fold is otherwise a nuisance to measure.
 :::
@@ -70,11 +70,11 @@ x: 20, 1000
 y: 0, 3
 sliders: t=60:5:400:5
 labels: \text{hinge extension}
-caption: The tangential-longitudinal extension $e_{TL} = t/\rho$ at the hinge of a parallel fold, plotted against the hinge radius of curvature $\rho$ for a layer thickness $t$ set by the slider. The relation is a rectangular hyperbola, so a fold becomes exponentially harder to tighten as it closes: a 60-m bed folded to a 120-m radius needs fifty per cent hinge extension, and folded to a 30-m radius needs two hundred per cent. Beyond about $t/\rho \approx 1$ the assumption of a parallel fold fails altogether, the hinge must thin, and the fold becomes class 2 or class 3 — which is why tight folds in thick competent beds are rare and why tight folds are usually found in thin beds or in weak rocks.
+caption: The tangential-longitudinal extension $e_{TL} = t/\rho$ at the hinge of a parallel fold, plotted against the hinge radius of curvature $\rho$ for a layer thickness $t$ set by the slider. The relation is a rectangular hyperbola, so a fold becomes rapidly harder to tighten as it closes: a 60-m bed folded to a 120-m radius needs an outer arc fifty per cent longer than its inner arc, and folded to a 30-m radius two hundred per cent longer. Beyond about $t/\rho \approx 1$ the assumption of a parallel fold fails altogether, the limbs must thin relative to the hinge, and the fold becomes class 2 or class 3 — which is why tight folds in thick competent beds are rare and why tight folds are usually found in thin beds or in weak rocks.
 :::
 
 ::: history
-Folds were the first structures to be argued about. Horace-Bénédict de Saussure and then Albrecht von Haller described the great recumbent folds of the Alps, and the nineteenth-century dispute over whether they were primary or the product of later flattening was not settled for a century. Edward Suess (Suess) gave the first mechanical account in terms of a contracting Earth and a crust that wrinkled under its own weight, and his term *Bausand* — a swelling — survives in the concept of a swelling or flow fold. The decisive observational work was done in the field: Rich's 1934 analysis of the Pennsylvania coal fields established chevron folding as a distinct style, and the Swiss and Austrian schools — the Aubert, the Argand, and above all the Bernhard Stoiber and Arnold Altschacher school of saltdome tectonics — established the role of evaporites and of detachment. The theoretical apparatus arrived from engineering in the 1950s and 1960s: Maurice Biot (Biot) solved the buckling of a viscous layer in a viscous matrix in 1957 and 1961, and his dominant-wavelength formula is still the equation a structural geologist writes down first; Currie, Patnode and Ford gave the elastic treatment in 1962; and John Ramsay (Ramsay) supplied in *The Formation of Folds* of 1967 the descriptive vocabulary, the tangent graphical construction, the classification by $t_\alpha/t_\beta$, and the strain analysis that made folds quantitative. The final synthesis, and the one that still governs the practice of the subject, is the 1994 treatise of Martin Johnson and David Fletcher, which showed that the whole range of fold geometries follows from a handful of rheological end members and a set of boundary conditions.
+Folds were the first structures to be argued about. Horace-Bénédict de Saussure described the contorted strata of the Alps in his *Voyages dans les Alpes* (1779–1796), and Sir James Hall reproduced folds in 1812 by squeezing layers of cloth and clay sideways. Eduard Suess (Suess) explained mountain folds by the contraction of a cooling Earth, an account that held the field until continental drift. The decisive observational work was done in the field: Albert Heim, Marcel Bertrand and Émile Argand established the recumbent folds and nappes of the Alps; August Buxtorf showed in 1916 that the folds of the Jura are detached on Triassic evaporites, establishing the role of evaporites and of detachment; and John Rich's 1934 analysis of the Pine Mountain thrust block in the Appalachians showed that the folds above a thrust form where it steps up from one flat to another. The theoretical apparatus arrived from engineering in the 1950s and 1960s: Maurice Biot (Biot) solved the buckling of a viscous layer in a viscous matrix in 1957 and 1961, and his dominant-wavelength formula is still the equation a structural geologist writes down first; Currie, Patnode and Trump gave the elastic treatment in 1962; and John Ramsay (Ramsay) supplied in *Folding and Fracturing of Rocks* of 1967 the descriptive vocabulary, the dip-isogon construction, the classification by $t'_\alpha$, and the strain analysis that made folds quantitative. The final synthesis, and the one that still governs the practice of the subject, is the 1994 treatise of Arvid Johnson and Raymond Fletcher, *Folding of Viscous Layers*, which showed that the whole range of fold geometries follows from a handful of rheological end members and a set of boundary conditions.
 :::
 
 ## Why folds have the wavelength they have
@@ -102,7 +102,7 @@ The caveats are severe and worth stating. The formula gives the wavelength of **
 ## Superposition and interference
 
 ::: definition Refolded and interference structures {#def-interference}
-A fold that deforms an earlier fold is a **refolded** or **superposed** fold, and the geometry of the interference pattern records the angle between the two shortening directions and the amount of each. Ghosh's classification orders the patterns by the relative competence of the two events: type 1 interference gives dome-and-basin patterns of the classic "egg-box" type when the two shortening directions are at right angles and the second fold is gentle; type 2 gives the hook and boomerang patterns of a tight second fold; and type 3 gives the complex patterns of two tight folds. A **sheath fold**, in which the hinge line lies in the foliation and the fold closes on itself, records non-coaxial flow in a shear zone.
+A fold that deforms an earlier fold is a **refolded** or **superposed** fold, and the geometry of the interference pattern records the angle between the two shortening directions and the amount of each. Ramsay's classification orders the patterns by the orientation of the second folds relative to the first: type 1 interference gives dome-and-basin patterns of the classic "egg-box" type where two upright fold sets cross at a high angle; type 2 gives the crescent, mushroom and boomerang patterns where the axial surfaces of tight first folds are themselves folded across their hinges; and type 3 gives the hook-shaped patterns of coaxial refolding, where the two sets of hinges are parallel. A **sheath fold**, in which the hinge line lies in the foliation and the fold closes on itself, records non-coaxial flow in a shear zone.
 :::
 
 ::: example Reading an interference pattern {#ex-interference}
@@ -110,7 +110,7 @@ A terrain maps closed elliptical outcrop patterns 2 km across, plunging gently e
 ::: solution
 Two deformations. The **first** produced the east–west trending, gently plunging tight folds and the axial-planar foliation; the closed elliptical outcrops and the gentle plunge make them **dome-and-basin** structures, which means the first shortening was roughly horizontal in a north–south direction and the fold population is doubly plunging. The **second** produced open north–south folds with steep east-dipping axial planes, which requires a horizontal shortening trending east–west, and it **refolded the first-generation foliation**, so it is younger.
 
-The two shortenings are at right angles, and the pattern is Ghosh type 1 or 2 depending on the tightness. Geologically this is the classic signature of orthogonal convergence or of a change in boundary conditions during a single orogeny — the Alps, the Himalaya and the Caledonides of northern Scotland all show it. The practical consequence is that a map of such a terrain cannot be read as one structure: the fold hinges of the first generation are themselves folded, so their apparent trend and plunge are not their original ones, and a structural analysis must restore the second deformation before the first can be measured.
+The two shortenings are at right angles, and the pattern is Ramsay type 1 or 2 depending on the tightness. Geologically this is the classic signature of orthogonal convergence or of a change in boundary conditions during a single orogeny — the Alps, the Himalaya and the Caledonides of northern Scotland all show it. The practical consequence is that a map of such a terrain cannot be read as one structure: the fold hinges of the first generation are themselves folded, so their apparent trend and plunge are not their original ones, and a structural analysis must restore the second deformation before the first can be measured.
 :::
 :::
 
@@ -126,7 +126,7 @@ The buckling mechanics are worked out from the rheology in [[structural-geology/
 
 ::: summary
 - A fold is described by its hinge, limbs, axial surface, interlimb angle and wavelength; parallel folds preserve bed thickness, similar folds preserve profile shape.
-- Tangential-longitudinal extension at a fold hinge is $t/\rho$, and it is the reason fold hinges are the sites of veins, ore shoots and fracture permeability.
+- Tangential-longitudinal strain at a fold hinge makes the outer arc longer than the inner by $t/\rho$, and it is the reason fold hinges are the sites of veins, ore shoots and fracture permeability.
 - The dominant buckling wavelength is $2\pi h(\eta_1/6\eta_m)^{1/3}$, so wavelength measures layer thickness and the cube root of the viscosity contrast, not shortening.
 - Folds grow through layer-parallel shortening, then buckling, then limb rotation and hinge migration; the stage they reached records the amount of shortening and the rheology.
 - Superposed folds record changes in the shortening direction and must be separated before either generation can be measured.
@@ -138,14 +138,14 @@ The buckling mechanics are worked out from the rheology in [[structural-geology/
 ::: exercise Fold terminology {level=1}
 A fold has an interlimb angle of 25°. Is it open, close or tight, and what class of fold is it likely to be?
 ::: solution
-With an interlimb angle of $25^\circ$ it is **tight**. Tight folds require either a small layer thickness relative to the radius of curvature, or a weak or mobile layer that can flow, or a class 2 or class 3 geometry in which the hinge has thinned; a thick competent bed cannot be folded tight without either extending its hinge by more than 100 % or faulting.
+With an interlimb angle of $25^\circ$ it is **tight**. Tight folds require either a small layer thickness relative to the radius of curvature, or a weak or mobile layer that can flow, or a class 2 or class 3 geometry in which the limbs have thinned relative to the hinge; a thick competent bed cannot be folded tight without either extending its hinge by more than 100 % or faulting.
 :::
 :::
 
 ::: exercise Tangential-longitudinal strain {level=1 check="0.25"}
 A 40-m bed is folded with a hinge radius of 160 m. Find $e_{TL}$.
 ::: solution
-$e_{TL} = t/\rho = 40/160 = 0.25$, twenty-five per cent extension at the hinge.
+$e_{TL} = t/\rho = 40/160 = 0.25$: the outer arc of the hinge is twenty-five per cent longer than the inner arc, so with the neutral surface at mid-bed the outer arc is stretched by 12.5 per cent.
 :::
 :::
 
@@ -163,17 +163,17 @@ $\lambda = 2\pi h(\eta_1/6\eta_m)^{1/3} = 2\pi\times6\times(1000/6)^{1/3} = 37.7
 :::
 :::
 
-::: exercise Radius of curvature {level=2 check="80"}
-Extension veins at the hinge of a folded 20-m bed record 25 per cent tangential-longitudinal extension. What is the hinge radius of curvature, in metres?
+::: exercise Radius of curvature {level=2 check="40"}
+Extension veins on the outer arc of the hinge of a folded 20-m bed record 25 per cent extension of the outer arc. Taking the neutral surface as the mid-surface of the bed, what is the hinge radius of curvature, in metres?
 ::: solution
-$\rho = t/e_{TL} = 20/0.25 = 80\ \mathrm{m}$. The measurement is a genuine curvature gauge, provided the veins opened by TL extension and not by a later, unrelated fracture event — which is tested by checking that the vein density falls to nothing along the limbs, exactly where $t/\rho$ does.
+The outer arc is stretched by $t/2\rho$, so $\rho = t/(2\times0.25) = 20/0.50 = 40\ \mathrm{m}$. The measurement is a genuine curvature gauge, provided the veins opened by TL extension and not by a later, unrelated fracture event — which is tested by checking that the vein density falls to nothing along the limbs, exactly where $t/\rho$ does.
 :::
 :::
 
 ::: exercise Fold class {level=2}
-Measured orthogonal layer thicknesses in a fold are 1.00 m at the hinge and 0.70 m on the limb, measured perpendicular to the axial surface. What is the fold class and what does it imply about the mechanism?
+The orthogonal thickness of a layer in a fold is 1.00 m at the hinge and 0.90 m on a limb that dips $40^\circ$ relative to the hinge. What is the fold class and what does it imply about the mechanism?
 ::: solution
-The ratio $t_\alpha/t_\beta$ of orthogonal to axial-surface thickness is $1.00/0.70 = 1.43$, which is greater than one and therefore **class 1**: the hinge is thicker than the limb measured parallel to the axial surface, and the fold is approximately parallel (concentric). The mechanism must have involved flexural slip or flexural flow, because a parallel fold requires no layer-parallel extension or shortening — the beds slide past one another on the limbs, which is why slickensides and drag folds along bed contacts are the diagnostic evidence of class 1 folding.
+The ratio is $t'_\alpha = 0.90/1.00 = 0.90$. A parallel fold would give 1 and a similar fold $\cos40^\circ = 0.77$; the value lies between them, so the fold is **class 1C**: close to parallel (concentric), with the limbs slightly thinned. The mechanism must have involved flexural slip or flexural flow, because a parallel fold requires no layer-parallel extension or shortening — the beds slide past one another on the limbs, which is why slickensides and drag folds along bed contacts are the diagnostic evidence of class 1 folding.
 :::
 :::
 
@@ -196,14 +196,14 @@ The exponential stage ends for three reasons, and all three are visible in the f
 ::: exercise Three-dimensional geometry {level=3}
 A bed dips $40^\circ$ due north at locality A, $40^\circ$ due south at locality B, 3 km due south of A, and $40^\circ$ toward N 5° W at locality C, 2 km due east of A. Interpret the structure and find the plunge of the hinge.
 ::: solution
-Equal and opposite dips on a north–south line mean the hinge trends east–west between the two localities, and because the beds dip **away** from the intervening strip the structure is an **anticline**. The wavelength is at least 6 km, since the two hinges lie beyond A and B.
+Equal and opposite dips on a north–south line mean the hinge trends east–west between the two localities, and because the beds dip **away** from the intervening strip the structure is an **antiform** — an anticline if the beds young outwards. The wavelength is at least 6 km, since the two hinges lie beyond A and B.
 
-At C, which lies on the same limb and on a line parallel to the hinge, the dip has the same magnitude but its direction has swung $5^\circ$ to the west of north. The dip vector therefore has a northward component of $40^\circ$ and a westward component $\beta$ with
+At C, which lies on the northern limb, the dip has the same magnitude but its direction has swung $5^\circ$ to the west of north. If the fold is cylindrical, its hinge is the line common to both limbs: the intersection of the plane at C (dip $40^\circ$ towards $355^\circ$) with the plane at B (dip $40^\circ$ towards $180^\circ$), which is perpendicular to both poles:
 $$
-\tan 5^\circ = \frac{\beta}{40} \quad\Longrightarrow\quad \beta = 40\times0.0875 = 3.5^\circ .
+\mathbf{h} = \mathbf{n}_B \times \mathbf{n}_C , \qquad \text{plunge } 2.1^\circ \text{ towards } 267.5^\circ .
 $$
-A westward component of dip on a limb means the hinge **plunges west** at about $3.5^\circ$. The construction is the standard dip-vector or pole-to-a-plane method, and the exact treatment plots the two poles on an equal-angle net and measures the angle between them; the small-angle arithmetic above is good to a few tenths of a degree for a plunge this gentle.
+The hinge therefore **plunges west** at about $2^\circ$. On a stereonet the same answer comes from the great circle through the two poles, whose pole is the fold axis; with only two readings the result is sensitive to a degree or two of error in either dip direction.
 
-Note what the three readings do **not** give: the amplitude, the true wavelength, or whether the structure is an anticline rather than a syncline. The last requires a younging direction, a facing criterion, or a borehole, and it is the single most consequential fact to establish before any interpretation is attempted.
+Note what the three readings do **not** give: the amplitude, the true wavelength, or whether the antiform is an anticline rather than an overturned syncline. The last requires a younging direction, a facing criterion, or a borehole, and it is the single most consequential fact to establish before any interpretation is attempted.
 :::
 :::
