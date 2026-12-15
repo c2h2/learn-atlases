@@ -1,15 +1,15 @@
-For two billion years the ocean was green-brown and the sky a dull pink-orange, and nothing that breathed oxygen existed. Then, in a geological instant at $2.45\ \mathrm{Ga}$, the sulfur isotope record switched, the first red beds appeared, the detrital grains of uranium and pyrite stopped surviving transport, and the atmosphere became oxidising. The organisms responsible had been at work for at least a billion years, and probably two: cyanobacteria, whose oxygenic photosynthesis had been pumping out a waste gas that the planet's chemistry absorbed as fast as it was made, until the sinks were full and the gas began to accumulate.
+For two billion years the ocean was green-brown and the sky a dull pink-orange, and nothing that breathed oxygen existed. Then, in a geological instant at about $2.4\ \mathrm{Ga}$, the sulfur isotope record switched, the first red beds appeared, the detrital grains of uranium and pyrite stopped surviving transport, and the atmosphere became oxidising. The organisms responsible had probably been at work for hundreds of millions of years before that: cyanobacteria, whose oxygenic photosynthesis had been pumping out a waste gas that the planet's chemistry absorbed as fast as it was made, until the sinks were full and the gas began to accumulate.
 
-The event is called the Great Oxidation, and it is the most important chemical change in the Earth's surface environment since the oceans condensed. It caused the first mass extinction, of the anaerobic life that the oxygen poisoned; it caused the first snowball Earth, by destroying the methane that had warmed a fainter Sun; it made possible the eukaryote, the multicellular organism and the animal, all of which are, in the plain physical sense, machines for exploiting oxygen's high redox potential; and it left a mineral deposit — the banded iron formation — that supplies most of the world's steel. This chapter is about why it took so long, how we know the timing to within a few tens of millions of years, and what the two billion years of the Proterozoic did with the new atmosphere.
+The event is called the Great Oxidation, and it is the most important chemical change in the Earth's surface environment since the oceans condensed. It probably caused the first mass extinction, of the anaerobic life that the oxygen poisoned; it probably caused the first snowball Earth, by destroying the methane that had warmed a fainter Sun; it made possible the eukaryote, the multicellular organism and the animal, all of which are, in the plain physical sense, machines for exploiting oxygen's high redox potential; and it left a mineral deposit — the banded iron formation — that supplies most of the world's steel. This chapter is about why it took so long, how we know the timing to within a few tens of millions of years, and what the two billion years of the Proterozoic did with the new atmosphere.
 
 ## Why oxygen did not accumulate for two billion years
 
 ::: definition Sources and sinks {#def-o2-budget}
-Atmospheric oxygen is a **disequilibrium** maintained by a net flux. The sources are the burial of reduced carbon (photosynthesis that is not respired), the burial of pyrite (which buries reduced sulfur instead of oxidising it), and the escape of hydrogen to space. The sinks are the oxidation of rocks at the surface — of iron, of sulfur, of the carbon in them — of volcanic and hydrothermal gases ($\mathrm{H_2}$, $\mathrm{H_2S}$, $\mathrm{SO_2}$, $\mathrm{CH_4}$, $\mathrm{CO}$), and of the reduced species dissolved in the ocean. In the modern ocean the net burial flux is about $1\times10^{13}\ \mathrm{mol\ O_2\ yr^{-1}}$ and the volcanic and crustal sink is about $8\times10^{12}$, so the margin that maintains $21\%$ oxygen is a factor of only about two.
+Atmospheric oxygen is a **disequilibrium** maintained by a net flux. The sources are the burial of reduced carbon (photosynthesis that is not respired), the burial of pyrite (which buries reduced sulfur instead of oxidising it), and the escape of hydrogen to space. The sinks are the oxidation of rocks at the surface — of iron, of sulfur, of the carbon in them — of volcanic and hydrothermal gases ($\mathrm{H_2}$, $\mathrm{H_2S}$, $\mathrm{SO_2}$, $\mathrm{CH_4}$, $\mathrm{CO}$), and of the reduced species dissolved in the ocean. Today the net burial source is about $1\times10^{13}\ \mathrm{mol\ O_2\ yr^{-1}}$ and the oxidation of rocks and of volcanic gases consumes nearly as much; at steady state the two balance, and a modest change in either moves the oxygen level away from $21\%$.
 :::
 
 ::: proposition Oxygen accumulates only when the sinks are saturated or shrunk, not when the source rises {#prop-why-lag}
-The Archaean ocean and crust were enormous reductant reservoirs, and the volcanic flux of reduced gases was several times the modern value because the mantle was hotter and the crust more mafic. A source that doubles while the sinks also double changes nothing. The geological evidence is that the Archaean produced oxygen — the isotopic and biomarker evidence for cyanobacteria and for organic carbon burial is older than $2.7\ \mathrm{Ga}$ — and that the oxygen simply did not accumulate, because the sinks were larger than the source by a factor of a few. What changed at $2.45\ \mathrm{Ga}$ was the balance: the crust had matured to a granitic, less reducible composition; the continental area and the burial of organic carbon in basins between the cratons had grown; and the ocean's inventory of dissolved ferrous iron was being drawn down.
+The Archaean ocean and crust were enormous reductant reservoirs, and the volcanic flux of reduced gases was several times the modern value because the mantle was hotter and the crust more mafic. A source that doubles while the sinks also double changes nothing. The geological evidence is that the Archaean produced oxygen — isotopic and trace-metal evidence for organic carbon burial and for local "whiffs" of oxygen is older than $2.7\ \mathrm{Ga}$ — and that the oxygen simply did not accumulate, because the sinks were larger than the source by a factor of a few. What changed at about $2.4\ \mathrm{Ga}$ was the balance: the crust had matured to a granitic, less reducible composition; the continental area and the burial of organic carbon in basins between the cratons had grown; and the ocean's inventory of dissolved ferrous iron was being drawn down.
 :::
 
 ::: example How big is the oxygen reservoir, and how fast does it turn over? {#ex-o2-residence}
@@ -23,7 +23,7 @@ $$
 $$
 The whole oxygen atmosphere would be consumed in a few million years if burial stopped. That is the quantitative form of the point that oxygen is not a stable feature of a planet with life but a continuous, expensive product of it — and it is why the Proterozoic oxygen level could swing by orders of magnitude in a few tens of millions of years, and why the Cretaceous oceans could anoxify within a few hundred thousand years.
 
-It also bounds the Archaean problem. If the sinks were $3\times$ the modern value, the source would have had to be $4\times$ modern before any net accumulation, and the source is limited by the area of the continental shelves available for organic carbon burial.
+It also bounds the Archaean problem. If the sinks were $3\times$ the modern value, the source would have had to be more than twice the modern value before any net accumulation (see the exercises), and the source is limited by the area of the continental shelves available for organic carbon burial.
 :::
 :::
 
@@ -37,12 +37,12 @@ n_{\mathrm{O_2}} = \frac{n_\mathrm{Fe}}{4} = 4.9\times10^{15}\ \mathrm{mol},
 $$
 which is $0.013\%$ of one present atmospheric level. Even at $100\ \mu\mathrm{mol\,L^{-1}}$ the ocean's iron is only $0.09\%$ of the reservoir.
 
-So the ocean's iron was never the thing that held oxygen down, and neither were the BIFs: precipitating the entire iron content of a ferruginous ocean would have used a thousandth of the oxygen that the atmosphere now holds. The sinks that mattered were **fluxes**, not reservoirs — the continuous supply of $\mathrm{H_2}$, $\mathrm{CH_4}$, $\mathrm{H_2S}$ and reduced iron from the mantle and from the weathering of a mafic crust, which Holland calculated at several times the modern value. This is the single most misunderstood point in the whole subject, and it is why the rise of oxygen is a story about the Earth's interior and the growth of the continents, not about the invention of photosynthesis.
+So the ocean's iron was never the thing that held oxygen down, and neither were the BIFs: precipitating the entire iron content of a ferruginous ocean at one time would have used about a thousandth of the oxygen that the atmosphere now holds. The sinks that mattered were **fluxes**, not reservoirs — the continuous supply of $\mathrm{H_2}$, $\mathrm{CH_4}$, $\mathrm{H_2S}$ and reduced iron from the mantle and from the weathering of a mafic crust, which Holland calculated at several times the modern value. This is the single most misunderstood point in the whole subject, and it is why the rise of oxygen is a story about the Earth's interior and the growth of the continents, not about the invention of photosynthesis.
 :::
 :::
 
 ::: svg
-caption: How a banded iron formation is made, and why it stopped. Hydrothermal circulation through Archaean and Palaeoproterozoic oceanic crust carried dissolved ferrous iron and silica to a deep, anoxic, essentially iron-free sea; photosynthesis in the shallow shelf produced oxygen in patches; where the two met, iron was oxidised and precipitated as hematite or magnetite, alternating with silica, in bands whose periodicity of centimetres is still unexplained. The deposits end at about $1.8\ \mathrm{Ga}$, when the ocean's iron was gone and the deep sea had become sulphidic or oxygenated, and they return briefly in the Sturtian and Marinoan snowball glaciations, when the ice cut off the oxygen supply and hydrothermal iron built up again.
+caption: How a banded iron formation is made, and why it stopped. Hydrothermal circulation through Archaean and Palaeoproterozoic oceanic crust carried dissolved ferrous iron and silica into a deep, anoxic, iron-rich sea; photosynthesis in the shallow shelf produced oxygen in patches; where the two met, iron was oxidised and precipitated as hematite or magnetite, alternating with silica, in bands of centimetre scale whose origin is still debated. The deposits end at about $1.8\ \mathrm{Ga}$, when the ocean's iron was gone and the deep sea had become sulphidic or oxygenated, and they return briefly in the Sturtian and Marinoan snowball glaciations, when the ice cut off the oxygen supply and hydrothermal iron built up again.
 <svg viewBox="0 0 760 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Banded iron formation deposition">
   <style>
     .air { fill: var(--accent-wash); }
@@ -69,38 +69,38 @@ caption: How a banded iron formation is made, and why it stopped. Hydrothermal c
   <text class="lab" x="470" y="40">anoxic deep water: Fe2+, SiO2</text>
   <text class="lab" x="560" y="290">hydrothermal vent</text>
   <text class="lab" x="300" y="230">iron oxidised and banded</text>
-  <text class="sub" x="20" y="316">bands are 1–10 cm; the periodicity is still debated and is not varve-scale</text>
+  <text class="sub" x="20" y="316">bands are 1–10 cm; the origin of the banding is still debated</text>
 </svg>
 :::
 
 ## Dating the rise: five proxies that agree
 
-The Great Oxidation is not dated from one measurement but from five independent ones, all of which change within the interval $2.50$–$2.45\ \mathrm{Ga}$:
+The Great Oxidation is not dated from one measurement but from five independent ones, all of which change between about $2.5$ and $2.2\ \mathrm{Ga}$, the sulfur signal first and most sharply:
 
-1. **Mass-independent sulfur isotopes** ($\Delta^{33}\mathrm{S} \ne 0$) disappear at $2.45\ \mathrm{Ga}$, which requires an ozone layer and therefore oxygen above about $10^{-5}$ of present.
+1. **Mass-independent sulfur isotopes** ($\Delta^{33}\mathrm{S} \ne 0$) begin to disappear at $2.45\ \mathrm{Ga}$ and are gone by about $2.3\ \mathrm{Ga}$, which requires an ozone layer and therefore oxygen above about $10^{-5}$ of present.
 2. **Detrital uraninite and pyrite** grains, which do not survive transport in oxidising water, vanish from the palaeo-sandstones at about $2.4\ \mathrm{Ga}$.
 3. **Red beds** — sandstones cemented with hematite rather than with green chlorite and pyrite — appear for the first time at about $2.4\ \mathrm{Ga}$, though they remain rare for another billion years.
-4. **Manganese deposits** of the kind that requires oxidising Mn(II) appear at $2.3\ \mathrm{Ga}$, and large ones at $2.2\ \mathrm{Ga}$ (the Kalahari manganese field).
-5. **Chromium isotopes** ($\delta^{53}\mathrm{Cr}$) become positive, which requires Cr(VI), which requires an oxidising surface weathering environment; the excursion begins at about $2.8\ \mathrm{Ga}$, peaks at $1.9\ \mathrm{Ga}$, and is the one proxy that hints at oxygen before the sulfur signal.
+4. **Manganese deposits** of the kind that requires oxidising Mn(II) appear at $2.3\ \mathrm{Ga}$, and very large ones in the Kalahari manganese field of South Africa, deposited soon after $2.4\ \mathrm{Ga}$.
+5. **Chromium isotopes** ($\delta^{53}\mathrm{Cr}$) become positive, which requires Cr(VI), which requires an oxidising surface weathering environment; positive values appear in some iron formations as early as about $2.8\ \mathrm{Ga}$, and this is the one proxy that hints at oxygen before the sulfur signal.
 
 ::: theorem The carbon isotope mass balance measures organic carbon burial {#thm-d13c}
-Marine carbonate precipitates with the carbon isotope composition of the dissolved inorganic carbon, $\delta^{13}\mathrm{C}_\text{DIC}$, while photosynthetic organic matter is depleted by about $25\%$ because Rubisco discriminates against $^{13}\mathrm{C}$. If a fraction $f$ of the carbon entering the ocean–sediment system is buried as organic matter, then
+Marine carbonate precipitates with the carbon isotope composition of the dissolved inorganic carbon, $\delta^{13}\mathrm{C}_\text{DIC}$, while photosynthetic organic matter is depleted by about $25$‰ because Rubisco discriminates against $^{13}\mathrm{C}$. If a fraction $f$ of the carbon entering the ocean–sediment system (from volcanoes and weathering, with $\delta^{13}\mathrm{C}_\text{in} \approx -5$‰) is buried as organic matter, then
 $$
-\delta^{13}\mathrm{C}_\text{carb} = \delta^{13}\mathrm{C}_\text{DIC} + f\times\Delta,
+\delta^{13}\mathrm{C}_\text{carb} = \delta^{13}\mathrm{C}_\text{in} + f\times\Delta,
 $$
-where $\Delta \approx 25\%$ is the fractionation, so a positive excursion in the $\delta^{13}\mathrm{C}$ of carbonate is a direct measure of an increase in the burial of organic carbon — and therefore of a net source of oxygen.
+where $\Delta \approx 25$‰ is the fractionation, so a positive excursion in the $\delta^{13}\mathrm{C}$ of carbonate is a direct measure of an increase in the burial of organic carbon — and therefore of a net source of oxygen.
 :::
 
 ::: proof
-The isotope mass balance for the sedimentary sink is
+At steady state the carbon leaving the ocean equals the carbon entering it, and is partitioned between the two sinks, so the isotope mass balance is
 $$
-\delta_\text{DIC} = f\,\delta_\text{org} + (1-f)\,\delta_\text{carb},
+\delta_\text{in} = f\,\delta_\text{org} + (1-f)\,\delta_\text{carb}.
 $$
-since the carbon leaving the ocean is partitioned between the two sinks. Writing $\delta_\text{org} = \delta_\text{carb} - \Delta$ and rearranging,
+Writing $\delta_\text{org} = \delta_\text{carb} - \Delta$ and rearranging,
 $$
-\delta_\text{DIC} = \delta_\text{carb} - f\Delta \Longrightarrow \delta_\text{carb} = \delta_\text{DIC} + f\Delta .
+\delta_\text{in} = \delta_\text{carb} - f\Delta \Longrightarrow \delta_\text{carb} = \delta_\text{in} + f\Delta .
 $$
-With $\Delta = 25\%$ and $f$ in the range $0.1$–$0.3$, a doubling of $f$ from $0.2$ to $0.4$ raises $\delta^{13}\mathrm{C}_\text{carb}$ by $5\%$, which is exactly the size of the largest Proterozoic excursions. The Lomagundo-Jatuli carbonate of Zambia, at $2.22$–$2.10\ \mathrm{Ga}$, records a rise from $+1\%$ to $+9\%$ sustained for $100\ \mathrm{Myr}$, the longest and one of the largest carbon isotope anomalies in Earth history, and the interpretation — a great pulse of organic carbon burial, and therefore of oxygen production — is confirmed by the molybdenum and uranium isotope records of the black shales deposited at the same time. ∎
+With $\Delta = 25$‰ and $f$ near $0.2$ today (which gives $\delta_\text{carb} \approx 0$‰), a doubling of $f$ from $0.2$ to $0.4$ raises $\delta^{13}\mathrm{C}_\text{carb}$ by $5$‰, which is the size of many of the large Proterozoic excursions. The Lomagundi–Jatuli excursion, named from carbonates in Zimbabwe and Karelia, records values of about $+9$‰ or more from about $2.22$ to $2.06\ \mathrm{Ga}$, the longest and one of the largest carbon isotope anomalies in Earth history, and the interpretation — a great pulse of organic carbon burial, and therefore of oxygen production — is supported by the molybdenum and uranium isotope records of the black shales deposited at the same time. ∎
 :::
 
 ::: widget plot
@@ -108,8 +108,8 @@ f: 0.001 + 0.029*if(x>t0,0,1) + 0.97*if(x>0.7,0,1)
 x: 0, 4
 y: 0, 1.2
 sliders: t0=2.45:1.5:3.0
-labels: atmospheric O2 (present levels)
-caption: A two-step model of the rise of oxygen. Before the first step the atmosphere holds a trace of oxygen, buffered by the crustal and volcanic sinks; at $t_0$ (the slider, in Ga) the sinks are overcome and oxygen rises towards a first plateau of about $1\%$ of present levels, where it stays for a billion and a half years; a second, faster step in the Neoproterozoic, near $0.7\ \mathrm{Ga}$, brings it towards the present level. The shape is not a smooth ramp: the proxies — molybdenum isotopes, chromium isotopes, cerium anomalies, the sulfur cycle and the size of the sulfate reservoir — give a low, fluctuating Palaeoproterozoic and Mesoproterozoic oxygen level, and the "boring billion" is boring partly because oxygen was too scarce to support a large aerobic biosphere.
+labels: \text{atmospheric }\mathrm{O_2}\text{ (present levels)}
+caption: A two-step model of the rise of oxygen. Before the first step the atmosphere holds a trace of oxygen, buffered by the crustal and volcanic sinks; at $t_0$ (the slider, in Ga) the sinks are overcome and oxygen rises towards a first plateau of a few per cent of present levels (drawn here at $3\%$; the proxies allow anything from a fraction of a per cent to about ten per cent), where it stays for a billion and a half years; a second, faster step in the Neoproterozoic, near $0.7\ \mathrm{Ga}$, brings it towards the present level. The shape is not a smooth ramp: the proxies — molybdenum isotopes, chromium isotopes, cerium anomalies, the sulfur cycle and the size of the sulfate reservoir — give a low, fluctuating Palaeoproterozoic and Mesoproterozoic oxygen level, and the "boring billion" is boring partly because oxygen was too scarce to support a large aerobic biosphere.
 :::
 
 ## Eukaryotes, and the energy argument
@@ -119,29 +119,29 @@ An aerobic bacterium respires at a rate limited by its surface-to-volume ratio; 
 ::: solution
 Surface scales as the square of the radius, so a $10\times$ larger cell has $100\times$ the membrane and, if respiration is membrane-limited, $100\times$ the respiration. Volume scales as the cube, so it needs $1000\times$ the energy. A single-celled organism of that size is therefore energy-starved by a factor of ten.
 
-The solution that life found is to internalise the respiratory membrane: a eukaryote with $10^3$ mitochondria has $10^3$ times the bacterial membrane inside the same cell, and can afford to be $1000\times$ bigger. This is the quantitative content of the argument, due to Nick Lane and Martin, that the origin of the eukaryote was an **energy** event rather than a genetic one, and that the endosymbiosis of the mitochondrion — which supplied internal membranes with their own genomes and their own control — was the single bottleneck that kept the Earth microbial for two billion years. On this view the delay is not an accident of chemistry but a combinatorial improbability: the event requires an archaeon to engulf a bacterium and both to survive it, and it has happened exactly once.
+The solution that life found is to internalise the respiratory membrane: a eukaryote with $10^3$ mitochondria has $10^3$ times the bacterial membrane inside the same cell, and can afford to be $1000\times$ bigger. This is the quantitative content of the argument, due to Nick Lane and William Martin, that the origin of the eukaryote was an **energy** event rather than a genetic one, and that the endosymbiosis of the mitochondrion — which supplied internal membranes with their own genomes and their own control — was the single bottleneck that kept the Earth microbial for two billion years. On this view the delay is not an accident of chemistry but a combinatorial improbability: the event requires an archaeon to engulf a bacterium and both to survive it, and as far as we know it has happened only once.
 :::
 :::
 
-The fossil evidence for eukaryotes runs from the disputed $2.1\ \mathrm{Ga}$ acritarch-like bodies of the Huronian, through *Grypania spiralis* at $1.9\ \mathrm{Ga}$ (a coiled ribbon of uncertain biology), the Francevill biota of Gabon at $2.1\ \mathrm{Ga}$ (possibly the oldest multicellular organism, though possibly a mineral pattern), to the red alga *Bangiomorpha pubescens* at $1.05\ \mathrm{Ga}$, which is unambiguous — it has differentiated cells and what appear to be tetrasporangia — and to the Ediacaran megafossils at $575\ \mathrm{Ma}$. Molecular clocks put the last common ancestor of living eukaryotes at $1.8$–$1.0\ \mathrm{Ga}$ and the origin of the group earlier, and the sterane biomarkers put eukaryotic membranes at $1.65\ \mathrm{Ga}$ at the latest and, on the most contested measurement, $2.7\ \mathrm{Ga}$.
+The fossil evidence for eukaryotes runs from the Francevillian biota of Gabon at $2.1\ \mathrm{Ga}$ (possibly the oldest multicellular organisms, though possibly a mineral pattern), through *Grypania spiralis* at $1.9\ \mathrm{Ga}$ (a coiled ribbon of uncertain biology) and the first widely accepted eukaryotic microfossils at about $1.65\ \mathrm{Ga}$, to the red alga *Bangiomorpha pubescens* at $1.05\ \mathrm{Ga}$, which is unambiguous — it has differentiated cells and what appear to be tetrasporangia — and to the Ediacaran megafossils at $575\ \mathrm{Ma}$. Molecular clocks put the last common ancestor of living eukaryotes at $1.8$–$1.0\ \mathrm{Ga}$ and the origin of the group earlier, and the oldest accepted eukaryote biomarkers, primitive sterols, are about $1.64\ \mathrm{Ga}$ old; the steranes once reported from $2.7\ \mathrm{Ga}$ rocks proved to be contamination.
 
 ## Snowballs, and the boring billion
 
 ::: example A methane greenhouse collapses {#ex-methane-collapse}
-Before the Great Oxidation the atmosphere may have held $10^{-3}$ of methane, giving $15$–$25\ \mathrm{K}$ of greenhouse warming. Oxygen converts methane to carbon dioxide and water by reaction with the hydroxyl radical, with an atmospheric lifetime that falls from about $10$ years at $10^{-6}$ oxygen to months at higher levels. If the methane mixing ratio falls from $10^{-3}$ to $10^{-6}$, estimate the change in radiative forcing using $\Delta F = 5.35\ln(C/C_0) + 0.036(\sqrt{C}-\sqrt{C_0})$ for methane, and the resulting temperature change at $\lambda = 3.2\ \mathrm{W\,m^{-2}\,K^{-1}}$.
+Before the Great Oxidation the atmosphere may have held $10^{-3}$ of methane, giving of order $10\ \mathrm{K}$ of greenhouse warming. Oxygen converts methane to carbon dioxide and water by reaction with the hydroxyl radical, with an atmospheric lifetime that falls from about $10$ years at $10^{-6}$ oxygen to months at higher levels. If the methane mixing ratio falls from $10^{-3}$ to $10^{-6}$, estimate the change in radiative forcing using the simplified expression for methane $\Delta F = 0.036\,(\sqrt{M}-\sqrt{M_0})\ \mathrm{W\,m^{-2}}$, with $M$ in ppb (it was fitted to much lower concentrations, so the answer is only an order of magnitude), and the resulting temperature change at $\lambda = 3.2\ \mathrm{W\,m^{-2}\,K^{-1}}$.
 ::: solution
 $$
-\Delta F = 5.35\ln(10^{-6}/10^{-3}) + 0.036(\sqrt{1} - \sqrt{1000}) = 5.35\times(-6.91) + 0.036(1-31.6)
+\Delta F = 0.036\left(\sqrt{10^{3}} - \sqrt{10^{6}}\right) = 0.036\times(31.6 - 1000)
 $$
 $$
-= -37.0 - 1.1 = -38\ \mathrm{W\,m^{-2}}, \qquad \Delta T = -38/3.2 = -12\ \mathrm{K}.
+= -35\ \mathrm{W\,m^{-2}}, \qquad \Delta T = -35/3.2 = -11\ \mathrm{K}.
 $$
-A twelve-degree global cooling, on top of the $18\ \mathrm{K}$ deficit from the faint young Sun, is enough to put the planet into a runaway ice-albedo feedback, and the Huronian glacial deposits at $2.45$–$2.22\ \mathrm{Ga}$ — the Makganyene, the Gowganda, the Lakhaj — are found at palaeolatitudes that have been argued to be near the equator, with dropstones and with cap carbonates. Whether the Huronian was a full snowball or a "snowball-ish" series of glaciations is still argued, but the causal chain — oxygen rises, methane falls, the climate collapses, the glaciation buries the organic carbon that would otherwise have been respired, oxygen rises further — is the first clear case of biology driving the climate, and it is the template for every argument since about the coupling of the biosphere and the atmosphere.
+An eleven-degree global cooling, on top of the $18\ \mathrm{K}$ deficit from the faint young Sun, is enough to put the planet into a runaway ice-albedo feedback, and the Huronian glacial deposits at $2.45$–$2.22\ \mathrm{Ga}$ — the Makganyene in South Africa, and the Ramsay Lake, Bruce and Gowganda in Canada — are found at palaeolatitudes that have been argued to be near the equator, with dropstones and with cap carbonates. Whether the Huronian was a full snowball or a "snowball-ish" series of glaciations is still argued, but the causal chain — oxygen rises, methane falls, the climate collapses, the glaciation buries the organic carbon that would otherwise have been respired, oxygen rises further — is the first clear case of biology driving the climate, and it is the template for every argument since about the coupling of the biosphere and the atmosphere.
 :::
 :::
 
 ::: svg
-caption: A Neoproterozoic snowball Earth at the Sturtian or Marinoan glaciation. Ice reached sea level in the tropics, as shown by dropstones and iron formations in glacial diamictite at low palaeolatitudes; the ice sheet was kilometres thick over the ocean and the hydrological cycle largely stopped. Deglaciation took thousands of years and required carbon dioxide to build up to perhaps $0.1$ bar, because the weathering sink was shut off under the ice; when it melted, the result was the cap carbonate — a metre or two of isotopically light, dolomitic, stromatolitic limestone laid down directly on the glacial till — and then a pulse of oxygen and nutrient supply into an ocean that had been starved of both.
+caption: A Neoproterozoic snowball Earth at the Sturtian or Marinoan glaciation. Ice reached sea level in the tropics, as shown by dropstones and iron formations in glacial diamictite at low palaeolatitudes; the ice sheet was kilometres thick over the ocean and the hydrological cycle largely stopped. Deglaciation took thousands of years and required carbon dioxide to build up to perhaps $0.1$ bar, because the weathering sink was shut off under the ice; when it melted, the result was the cap carbonate — a few metres to tens of metres of isotopically light, laminated dolostone laid down directly on the glacial till — and then a pulse of oxygen and nutrient supply into an ocean that had been starved of both.
 <svg viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Snowball Earth with cap carbonate">
   <style>
     .space { fill: var(--sheet); }
@@ -165,17 +165,17 @@ caption: A Neoproterozoic snowball Earth at the Sturtian or Marinoan glaciation.
   <text class="sub" x="20" y="90">albedo ~0.6: the ice–climate feedback that makes a snowball stable</text>
   <text class="lab" x="330" y="140">dropstones fall through the sea ice</text>
   <text class="lab" x="20" y="222">glacial diamictite (tillite)</text>
-  <text class="lab" x="420" y="278">cap carbonate, d13C as low as -12 per mil</text>
+  <text class="lab" x="420" y="278">cap carbonate, d13C about -3 to -5 per mil</text>
   <text class="sub" x="20" y="300">the contact is sharp, often erosive, and there is no intervening sandstone</text>
 </svg>
 :::
 
-Between $1.8$ and $0.8\ \mathrm{Ga}$ the record is monotonous in a way that has become famous. No banded iron formations, no true red beds, no large carbon isotope excursions, no animal-grade fossils; stromatolites reach a diversity peak and then decline; the ocean appears to have been largely anoxic and, on the sulfur and molybdenum isotope evidence, ferruginous with a sulphidic deep reservoir — the "Canfield ocean". Eukaryotes were present and diversifying in the microfossil record, and the first fossils that can be assigned to living groups (the red alga at $1.05\ \mathrm{Ga}$, possible green algae and the first fungi at about $1.0\ \mathrm{Ga}$) appear late in it. Whether the boredom is a cause or a consequence of low oxygen is the question, and the current answer is that they are coupled: oxygen below a few per cent of present levels caps the size, the motility and the metabolic rate of any organism that relies on diffusion, and the ecosystems of the Proterozoic were, in a literal sense, starved.
+Between $1.8$ and $0.8\ \mathrm{Ga}$ the record is monotonous in a way that has become famous. No banded iron formations, no large carbon isotope excursions, no animal-grade fossils; stromatolites reach a diversity peak and then decline; the ocean appears to have been largely anoxic and, on the iron, sulfur and molybdenum evidence, ferruginous at depth with sulphidic water along productive margins — a revision of the wholly sulphidic deep "Canfield ocean" proposed in 1998. Eukaryotes were present and diversifying in the microfossil record, and the first fossils that can be assigned to living groups (the red alga at $1.05\ \mathrm{Ga}$, possible green algae and the first fungi at about $1.0\ \mathrm{Ga}$) appear late in it. Whether the boredom is a cause or a consequence of low oxygen is the question, and the current answer is that they are coupled: oxygen below a few per cent of present levels caps the size, the motility and the metabolic rate of any organism that relies on diffusion, and the ecosystems of the Proterozoic were, in a literal sense, starved.
 
-The second step in the oxygen rise comes in the Tonian and Cryogenian, between about $0.8$ and $0.55\ \mathrm{Ga}$, from the molybdenum and uranium isotope records, from the cerium anomaly of chemical sediments, and from the appearance of the first animals — sponges, whose requirement for oxygen has been measured and which cannot survive below about $0.08$ of present atmospheric levels. The Ediacaran biota appear at $575\ \mathrm{Ma}$, and the Cambrian fauna at $539\ \mathrm{Ma}$.
+The second step in the oxygen rise comes between the Tonian and the Ediacaran, between about $0.8$ and $0.55\ \mathrm{Ga}$, from the molybdenum and uranium isotope records, from the cerium anomaly of chemical sediments, and from the appearance of the first animals — sponges, whose requirement for oxygen has been measured: they survive at as little as a few per cent of present atmospheric levels, so oxygen may have permitted the animals without being the only trigger. The Ediacaran biota appear at $575\ \mathrm{Ma}$, and the Cambrian fauna at $539\ \mathrm{Ma}$.
 
 ::: warning "The rise of oxygen was a good thing"
-It was the largest mass extinction in Earth history, though we cannot count the victims because almost none of them fossilised. Oxygen and its derivative ozone are toxic to anaerobes, which by then were most of the planet's biomass; the methane that had warmed the planet was destroyed and the Huronian glaciation followed; and the new oxidising conditions removed the reduced chemicals — the nickel, the molybdenum in solution, the dissolved iron — on which much of the existing biosphere depended. The event is also a warning about proxies: for twenty years the $2.7\ \mathrm{Ga}$ age of cyanobacterial biomarkers rested on 2-methylhopanoids in shales of that age, and in 2023 Aviva Brocks and colleagues showed that those molecules in the older rocks were contaminant hydrocarbons introduced in the laboratory, and that the genuine cyanobacterial signal is no older than $1.65\ \mathrm{Ga}$. The rise of oxygen did not move, but the timing of its inventor did, by a billion years.
+It was the largest mass extinction in Earth history, though we cannot count the victims because almost none of them fossilised. Oxygen and its derivative ozone are toxic to anaerobes, which by then were most of the planet's biomass; the methane that had warmed the planet was destroyed and the Huronian glaciation followed; and the new oxidising conditions removed the reduced chemicals — dissolved iron, hydrogen sulphide, the reduced gases — on which much of the existing biosphere depended. The event is also a warning about proxies: for more than a decade the $2.7\ \mathrm{Ga}$ age of cyanobacterial and eukaryote biomarkers rested on 2-methylhopanes and steranes in shales of that age, until work culminating in 2015, on cores drilled and handled under clean conditions, showed that those molecules were contaminants introduced long after the rocks formed (and 2-methylhopanes had meanwhile turned out not to be specific to cyanobacteria). The rise of oxygen did not move, but the molecular evidence for the age of its inventors was lost.
 :::
 
 ::: quiz
@@ -190,7 +190,7 @@ BIFs require a water column that carries much dissolved iron and a mechanism to 
 :::
 
 ::: history
-The idea that the Precambrian atmosphere lacked oxygen was argued from geology long before it could be measured: Preston Cloud's 1968 paper "Inadequacy of atmospheric oxygen during the late Precambrian" assembled the absence of red beds, the detrital uranium and pyrite, and the iron formations into a single case. Heinz Lowenstam and, later, Geert Garrels and Robert Friend laid the chemical sedimentation groundwork. Erik and Marguerite Holland's *Oxygenation of the Atmosphere and Ocean* (1984, second edition 2006) is the book that made the subject quantitative, with its budget of sources and sinks and its insistence that the fluxes rather than the reservoirs control the oxygen level. James Farquhar, Huiming Bao and Mark Thiemens discovered mass-independent sulfur fractionation in Archaean sulphides in 2000, and with it a clock for the rise of ozone; Reinhard, plan and colleagues' chromium isotope work of 2009 added a second clock. Joseph Kirschvink proposed Snowball Earth in 1992, Paul Hoffman and Andy Knoll tested it in the Neoproterozoic carbonates of Namibia from 1998, and Gideon Rothman's 2003 model of the oscillating Proterozoic sulfur cycle gave the boring billion its mechanism. The 2023 redating of the cyanobacterial biomarkers, by Brocks and colleagues, is a reminder that in this subject the evidence is often younger than the rocks.
+The idea that the Precambrian atmosphere lacked oxygen was argued from geology long before it could be measured: Preston Cloud's papers of 1968 and 1972 assembled the absence of red beds, the detrital uranium and pyrite, and the iron formations into a single case. Robert Garrels and Fred Mackenzie laid the groundwork of geochemical cycles. Heinrich Holland's *The Chemical Evolution of the Atmosphere and Oceans* (1984) is the book that made the subject quantitative, with its budget of sources and sinks and its insistence that the fluxes rather than the reservoirs control the oxygen level. James Farquhar, Huiming Bao and Mark Thiemens discovered mass-independent sulfur fractionation in Archaean sulphides in 2000, and with it a clock for the rise of ozone; Robert Frei and colleagues' chromium isotope work of 2009 added a second clock. Joseph Kirschvink proposed Snowball Earth in 1992, Paul Hoffman and Daniel Schrag tested it in the Neoproterozoic carbonates of Namibia from 1998, and Donald Canfield's 1998 proposal of a sulphidic deep ocean gave the boring billion its first mechanism. The 2015 demonstration by Jessica French, Roger Summons and colleagues that the $2.7\ \mathrm{Ga}$ biomarkers were contaminants is a reminder that in this subject the evidence is often younger than the rocks.
 :::
 
 ## Where this leads
@@ -201,7 +201,7 @@ The isotope systems used as redox proxies are developed in [[geochemistry/stable
 - Oxygen is a maintained disequilibrium: the atmospheric reservoir turns over in a few million years, so its accumulation requires a persistent surplus of burial over weathering.
 - The two-billion-year lag is explained by sinks, not by a late invention of photosynthesis: the Archaean volcanic and crustal reductant fluxes were several times the modern value.
 - Oxidising the ocean's dissolved iron was worth only about one ten-thousandth of the present oxygen reservoir; fluxes, not reservoirs, control the atmosphere.
-- Five independent proxies — mass-independent sulfur, detrital uranium and pyrite, red beds, manganese deposits, chromium isotopes — all change between 2.50 and 2.45 Ga.
+- Five independent proxies — mass-independent sulfur, detrital uranium and pyrite, red beds, manganese deposits, chromium isotopes — all change between about 2.5 and 2.2 Ga.
 - Positive carbon isotope excursions measure organic carbon burial, and therefore oxygen production, by a simple mass balance.
 - The Great Oxidation destroyed the methane greenhouse and probably caused the Huronian glaciation: the first case of biology driving climate.
 - The eukaryote's origin was an energy event; mitochondria supply the internal membrane area that a big cell needs, and the event may have happened only once.
@@ -220,7 +220,7 @@ $\tau = 3.7\times10^{19}/5\times10^{12} = 7.4\times10^{6}\ \mathrm{yr}$, i.e. $7
 ::: exercise Proxies {level=1 check="2.45"}
 Which proxy for the rise of oxygen depends on ultraviolet photochemistry, and what is the minimum oxygen level it implies?
 ::: solution
-Mass-independent sulfur isotope fractionation ($\Delta^{33}\mathrm{S}$), which requires ultraviolet light below $220\ \mathrm{nm}$ to reach $\mathrm{SO_2}$. Its disappearance implies an ozone layer and therefore oxygen above about $10^{-5}$ of the present level. The signal switches off at $2.45\ \mathrm{Ga}$.
+Mass-independent sulfur isotope fractionation ($\Delta^{33}\mathrm{S}$), which requires ultraviolet light below $220\ \mathrm{nm}$ to reach $\mathrm{SO_2}$. Its disappearance implies an ozone layer and therefore oxygen above about $10^{-5}$ of the present level. The signal begins to switch off at $2.45\ \mathrm{Ga}$ and is gone by about $2.3\ \mathrm{Ga}$.
 :::
 :::
 
@@ -232,16 +232,16 @@ Because they require dissolved ferrous iron to be transported through the water 
 :::
 
 ::: exercise Carbon isotope mass balance {level=2 check="5"}
-Using the relation of [[#thm-d13c]], find the change in $\delta^{13}\mathrm{C}_\text{carb}$ if the fraction of carbon buried as organic matter rises from $0.20$ to $0.40$, with a fractionation of $25\%$.
+Using the relation of [[#thm-d13c]], find the change in $\delta^{13}\mathrm{C}_\text{carb}$ if the fraction of carbon buried as organic matter rises from $0.20$ to $0.40$, with a fractionation of $25$‰. (Enter the change in ‰.)
 ::: solution
-$\Delta\delta = \Delta\times\Delta f = 25\times0.20 = 5\%$. This is the size of the largest Neoproterozoic and Palaeoproterozoic excursions, and it is why a carbon isotope curve is read as a record of the carbon cycle's partitioning rather than of the carbon's abundance.
+$\Delta\delta = \Delta\times\Delta f = 25\times0.20 = 5$‰. This is the size of the largest Neoproterozoic and Palaeoproterozoic excursions, and it is why a carbon isotope curve is read as a record of the carbon cycle's partitioning rather than of the carbon's abundance.
 :::
 :::
 
-::: exercise Methane and climate {level=2 check="8"}
-Using the methane forcing formula of [[#ex-methane-collapse]], find the forcing and the temperature change for a fall in methane from $5\times10^{-4}$ to $5\times10^{-6}$.
+::: exercise Methane and climate {level=2 check="7.2"}
+Using the methane forcing formula of [[#ex-methane-collapse]], find the forcing and the temperature change for a fall in methane from $5\times10^{-4}$ to $5\times10^{-6}$. (Enter the size of the cooling in K.)
 ::: solution
-$\Delta F = 5.35\ln(0.01) + 0.036(\sqrt{5}-\sqrt{500}) = -24.6 + 0.036(2.24-22.36) = -24.6 - 0.72 = -25.3\ \mathrm{W\,m^{-2}}$, giving $\Delta T = -7.9\ \mathrm{K}$, about $8\ \mathrm{K}$. Note that the logarithmic term dominates and the square-root term contributes only $3\%$; for large changes in methane the simple logarithmic form is adequate.
+In ppb the fall is from $5\times10^{5}$ to $5\times10^{3}$, so $\Delta F = 0.036(\sqrt{5000}-\sqrt{500{,}000}) = 0.036\times(70.7-707.1) = -22.9\ \mathrm{W\,m^{-2}}$, giving $\Delta T = -22.9/3.2 = -7.2\ \mathrm{K}$. Note that a hundredfold fall here does less than the thousandfold fall of the example, but not ten times less: with a square-root law the largest concentrations dominate, and the result is only as good as the extrapolation of a formula fitted to modern concentrations.
 :::
 :::
 
@@ -253,17 +253,17 @@ The sink was $2.4\times10^{13}\ \mathrm{mol\ yr^{-1}}$, so burial had to exceed 
 :::
 
 ::: exercise Deriving the carbon isotope relation {level=3}
-Derive $\delta_\text{carb} = \delta_\text{DIC} + f\Delta$ from the two-reservoir mass balance, and then apply it: a Palaeoproterozoic carbonate records $\delta^{13}\mathrm{C} = +9\%$ while the coeval marine carbonate baseline is $+1\%$. Estimate $f$, the fraction of carbon buried as organic matter, taking $\Delta = 25\%$, and compare with the modern value of about $0.2$.
+Derive $\delta_\text{carb} = \delta_\text{in} + f\Delta$ from the two-reservoir mass balance, and then apply it: a Palaeoproterozoic carbonate records $\delta^{13}\mathrm{C} = +9$‰ while the coeval marine carbonate baseline is $+1$‰. Estimate $f$, the fraction of carbon buried as organic matter, during the excursion and before it, taking $\Delta = 25$‰ and $\delta_\text{in} = -5$‰, and compare with the modern value of about $0.2$.
 ::: solution
-From $\delta_\text{DIC} = f\delta_\text{org} + (1-f)\delta_\text{carb}$ and $\delta_\text{org} = \delta_\text{carb} - \Delta$:
+From $\delta_\text{in} = f\delta_\text{org} + (1-f)\delta_\text{carb}$ and $\delta_\text{org} = \delta_\text{carb} - \Delta$:
 $$
-\delta_\text{DIC} = \delta_\text{carb} - f\Delta \Longrightarrow f = \frac{\delta_\text{carb} - \delta_\text{DIC}}{\Delta}.
+\delta_\text{in} = \delta_\text{carb} - f\Delta \Longrightarrow f = \frac{\delta_\text{carb} - \delta_\text{in}}{\Delta}.
 $$
-Taking the baseline carbonates as recording $\delta_\text{DIC} = +1\%$, the excursion gives
+The baseline gives $f = (1+5)/25 = 0.24$, close to the modern value, and the excursion gives
 $$
-f = \frac{9-1}{25} = 0.32 ,
+f = \frac{9+5}{25} = 0.56 ,
 $$
-against a modern value of about $0.2$. More than three-tenths of the carbon entering the ocean was being buried as organic matter instead of as carbonate — a half again as much as today, sustained for $100\ \mathrm{Myr}$. That is why the Lomagundo anomaly is read as a genuine perturbation of the whole carbon cycle, sustained for $100\ \mathrm{Myr}$, and as the most likely source of the oxygen that produced the $2.22\ \mathrm{Ga}$ glaciation and the first manganese deposits.
+against a modern value of about $0.2$. More than half of the carbon entering the ocean was being buried as organic matter instead of as carbonate — well over twice as much as today — if the excursion is taken at face value; that so large a burial could be sustained for $100\ \mathrm{Myr}$ is itself debated. That is why the Lomagundi anomaly is read as a genuine perturbation of the whole carbon cycle, and as a major source of the oxygen that accumulated after the Great Oxidation.
 :::
 :::
 
