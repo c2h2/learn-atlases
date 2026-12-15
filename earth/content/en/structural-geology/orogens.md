@@ -122,6 +122,27 @@ The circularity is real and it is the central difficulty of the subject. The str
 The consequence for interpretation is uncomfortable. A structural geologist who restores an orogen to its "shortened state" without accounting for the erosion that has removed half of it is restoring to a geometry that never existed, and a basin analyst who treats sediment supply as independent of the tectonics is making the same error from the other side. The models that handle this — the coupled thermomechanical codes with an erosion law — reproduce the first-order shapes of real orogens, and they also show that the same boundary conditions can give several very different structures depending on the erosion parameters. Which is a warning and not a failure: the structure is not determined by the convergence rate alone.
 :::
 
+## Transform and strike-slip systems
+
+::: definition Transform faults, transcurrent faults and oblique motion {#def-transform}
+A **transform fault** is a strike-slip fault that is itself a plate boundary: it ends at a ridge, a trench or another transform, and it slips at the full relative velocity of the two plates. Most are short and join segments of mid-ocean ridges; a few, such as the San Andreas fault, the Alpine Fault of New Zealand and the Dead Sea fault, cut continents. A **transcurrent fault** is a strike-slip fault inside a plate, such as the Altyn Tagh fault north of Tibet; its slip dies out towards its ends, where it passes into thrusts, folds or normal faults. Where the plates do not move exactly parallel to the fault, the boundary is **transpressional** (strike-slip with shortening, giving ridges and fold belts) or **transtensional** (strike-slip with extension, giving basins).
+:::
+
+The cross-section of a large strike-slip zone is different from that of a thrust belt. At the surface the fault often splits upwards into several branches that join at depth, a **flower structure**: positive, with uplifted blocks, where there is transpression, and negative, with a sagging centre, where there is transtension. Below about $15\ \mathrm{km}$ the frictional fault passes into a vertical ductile shear zone with a horizontal stretching lineation ([[structural-geology/shear-zones]]). The small-scale fractures, and the basins and uplifts at steps between segments, are treated in [[structural-geology/fractures-faults#def-riedel]].
+
+::: example A small angle builds a mountain range {#ex-transpression}
+Along central California the Pacific plate moves past the Sierra Nevada block at $39\ \mathrm{mm\,yr^{-1}}$, in a direction that differs by $5^\circ$ from the strike of the San Andreas fault, so that the two sides also converge. Find the rate of motion parallel to the fault (which the San Andreas shares with its neighbours), the shortening rate across it, and the shortening accumulated in $4\ \mathrm{Myr}$.
+::: solution
+Resolve the velocity along and across the fault:
+$$
+v_\parallel = 39\cos5^\circ = 38.9\ \mathrm{mm\,yr^{-1}}, \qquad v_\perp = 39\sin5^\circ = 3.4\ \mathrm{mm\,yr^{-1}} .
+$$
+In $4\ \mathrm{Myr}$ the shortening is $3.4\times4 = 14\ \mathrm{km}$, against $156\ \mathrm{km}$ of strike-slip. The fault-parallel motion is hardly reduced by the obliquity, yet the small remainder is enough to fold and thrust the Coast Ranges, whose fold axes lie nearly parallel to the fault. Folds parallel to a strike-slip fault mean that the fault is weak: it takes up the shear, and the shortening is left to the rocks beside it.
+:::
+:::
+
+The offset of a strike-slip fault is measured by matching **piercing points**: features that the fault has cut in two, such as the edge of a volcanic field, an ultramafic belt or a river channel. The Pinnacles and Neenach volcanic rocks of California, about $23\ \mathrm{Myr}$ old, lie some $315\ \mathrm{km}$ apart on opposite sides of the San Andreas fault, and the Dun Mountain ophiolite belt of New Zealand is offset by about $480\ \mathrm{km}$ on the Alpine Fault. A vertical fault that moves horizontally does not repeat or cut out strata in a well, which is why such displacements were long doubted: the New Zealand offset was recognised by Harold Wellman only in the 1940s, and the San Andreas offset was argued in full by Mason Hill and Thomas Dibblee in 1953.
+
 ## Where this leads
 
 The structures described here are built from the parts in [[structural-geology/fractures-faults]], [[structural-geology/folds]] and [[structural-geology/shear-zones]]; the metamorphism they record is in [[mineralogy-petrology/metamorphic-reactions]] and [[mineralogy-petrology/pt-paths]]; the isostasy and flexure are in [[geophysics/gravity-isostasy]] and [[geophysics/flexure]]; the sediment they shed is in [[sedimentology/basins-sequences]]; and the erosion that shapes them is in [[geomorphology/landscape-evolution]].
@@ -133,6 +154,7 @@ The structures described here are built from the parts in [[structural-geology/f
 - Shallow and deep shortening are the same shortening at different levels; they must be combined in a balanced section, not added.
 - Near-isothermal decompression proves that a rock rose faster than heat could diffuse, which requires buoyancy or channel flow rather than erosion.
 - Erosion and tectonics are coupled: the structure shapes the topography and the topography drives the erosion that shapes the structure.
+- A transform fault is a plate boundary and slips at the full plate rate; a few degrees of obliquity add the shortening or extension that builds ranges or basins beside it.
 :::
 
 ## Exercises
@@ -196,5 +218,13 @@ A collisional orogen shows: a 400-km-wide plateau at 4.8 km elevation with a 68-
 The crustal thickness of 68 km should support 6.9 km by Airy isostasy, so the plateau at 4.8 km is 2.1 km low — the root or the mantle lithosphere beneath it is dense — and the thick, high crust tends to spread under its own weight. The low-velocity layer at 18–22 km is the mid-crustal channel: partially molten or brine-bearing, weak, and the décollement along which the upper crust is spreading. The 7 km of foreland sediment is the flexural load of the growing wedge and the mass that has been eroded off it, and its thickness requires an erosion rate of order 1–2 mm/yr sustained over the Neogene. The extensional grabens are the diagnostic structure: they record the **gravitational collapse** of the overthickened crust, with the upper crust extending east–west while the middle crust flows outward beneath it.
 
 The weakest link is the interpretation of the low-velocity layer. Partial melt at 18–22 km requires temperatures of 700–800 $^\circ$C at that depth, which implies a crustal geotherm far above conduction and implies that the middle crust is mechanically weak — the assumption on which the whole channel-flow or extrusion model rests. An alternative reading of the same low velocity is a layer of aqueous brine or of aligned micas in a rock that is strong and cold, in which case the middle crust is not weak, the channel-flow model fails, and the plateau's evolution must be explained by pure shear thickening and by erosion-driven collapse instead. The two readings are distinguished by the heat flow, by the magnetotelluric conductivity, and by the xenolith and earthquake evidence for the temperature at that depth — and they are not yet distinguished.
+:::
+:::
+
+::: exercise Rate from an offset {level=1 check="19"}
+The Dun Mountain ophiolite belt is offset by $480\ \mathrm{km}$ on the Alpine Fault. If the slip accumulated over $25\ \mathrm{Myr}$, what was the mean slip rate in $\mathrm{mm\,yr^{-1}}$? (Nearest whole number.)
+
+::: solution
+$480\ \mathrm{km}/25\ \mathrm{Myr} = 19.2\ \mathrm{km\,Myr^{-1}} = 19\ \mathrm{mm\,yr^{-1}}$. The present rate is higher, roughly $27\ \mathrm{mm\,yr^{-1}}$, so the fault has speeded up or the slip began later than assumed: an offset and an age give only an average.
 :::
 :::
