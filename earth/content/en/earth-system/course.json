@@ -9,9 +9,9 @@
   "summary": "Earth’s rocks, air, water, ice and life form one system, linked by flows of energy and matter. This course introduces the language of reservoirs, fluxes and feedbacks, the planet’s energy balance, the circulation of atmosphere and ocean, the water, rock and carbon cycles, the long partnership between life and the planet, and the scale of human influence — the framework for every other course in the atlas.",
   "overview": [
     "Stand on any hillside and you are standing at the meeting place of four things: rock, water, air and living matter. The Earth System is the study of how those four — together with ice — interact: how a molecule of carbon dioxide crosses a leaf, an ocean surface, a limestone cliff and a volcano in the course of its history; how the heat the tropics absorb is carried towards the poles by winds and currents; how rain falling on a mountain becomes, in a few million years, sediment on a seabed and then, perhaps, a mountain again. The unit of study is not the rock, the atmosphere or the ocean, but the planet as a single interacting whole.",
-    "This course supplies the vocabulary and the bookkeeping that every other course in the atlas uses. The central idea is the **box model**: a quantity of water, carbon or energy is stored in a **reservoir**, moves between reservoirs as a **flux**, and stays in a reservoir on average for a **residence time** equal to the size of the reservoir divided by the flux through it. Add the rule that a change which amplifies its own cause is a **positive feedback** and one which damps it a **negative feedback**, and you can already reason about the stability of the climate, the size of a carbon pool or the lifetime of a pollutant. From there the course works outwards through the planet's energy balance, the circulation of the atmosphere and ocean, the water cycle, the rock cycle and the carbon cycle, the three-and-a-half-billion-year partnership between life and the planet, and finally the scale of human alteration of all of it.",
+    "This course supplies the vocabulary and the bookkeeping that every other course in the atlas uses. The central idea is the **box model**: a quantity of water, carbon or energy is stored in a **reservoir**, moves between reservoirs as a **flux**, and stays in a reservoir on average for a **residence time** equal to the size of the reservoir divided by the flux through it. Add the rule that a change which amplifies its own cause is a **positive feedback** and one which damps it a **negative feedback**, and you can already reason about the stability of the climate, the size of a carbon pool or the lifetime of a pollutant. From there the course works outwards through the planet's energy balance, the circulation of the atmosphere and ocean, the water cycle, the rock cycle and the carbon cycle, the partnership of more than three and a half billion years between life and the planet, and finally the scale of human alteration of all of it.",
     "The course is deliberately quantitative. Almost every chapter asks you to balance a budget: so much energy in, so much out, therefore a temperature; so much carbon in this reservoir, these fluxes between them, therefore a residence time. The arithmetic is simple — multiplication and division, with a little algebra — but the reasoning is the skill that matters, and it is the skill that later chapters on climate sensitivity, ice sheets, groundwater and hazards all assume. Where a number is quoted you will be told where it comes from and what years it covers, because in this field the numbers move.",
-    "What makes the subject hard is scale. Reservoirs range from the atmosphere, holding carbon for five years, to the lower mantle, holding it for hundreds of millions; processes run from turbulence in seconds to plate motions over a billion years; and the evidence ranges from a thermometer to a fossil. Learn to ask, of every quantity, how big it is, how fast it turns over, and how we know. That habit is the whole of Earth system science."
+    "What makes the subject hard is scale. Reservoirs range from the atmosphere, holding carbon for about four years, to the lower mantle, holding it for hundreds of millions or longer; processes run from turbulence in seconds to plate motions over a billion years; and the evidence ranges from a thermometer to a fossil. Learn to ask, of every quantity, how big it is, how fast it turns over, and how we know. That habit is the whole of Earth system science."
   ],
   "prerequisites": [],
   "outcomes": [
@@ -102,8 +102,8 @@
   "history": [
     {
       "year": 1788,
-      "title": "Hutton reads his theory of the Earth",
-      "detail": "James Hutton presented a paper arguing that the Earth runs on circulating matter — weathering, burial, uplift, repetition — with 'no vestige of a beginning, no prospect of an end'. It is the first clear statement of the Earth as a self-sustaining system operating over immense time.",
+      "title": "Hutton's theory of the Earth is printed",
+      "detail": "James Hutton's paper, read to the Royal Society of Edinburgh in 1785 and printed in 1788, argued that the Earth runs on circulating matter — weathering, burial, uplift, repetition — with 'no vestige of a beginning, no prospect of an end'. It is one of the first clear statements of the Earth as a self-renewing system operating over immense time.",
       "people": [
         "James Hutton"
       ]
@@ -111,7 +111,7 @@
     {
       "year": 1824,
       "title": "Fourier states the planetary energy balance",
-      "detail": "Joseph Fourier showed that the Earth absorbs sunlight and radiates to space, and that its surface is warmer than a bare balance implies because the atmosphere is more transparent to visible light than to the terrestrial radiation it emits.",
+      "detail": "Joseph Fourier argued that the Earth's temperature is set by the balance between the sunlight it absorbs and the invisible heat it radiates to space, and that the atmosphere keeps the surface warmer because it lets sunlight in more easily than it lets that heat out.",
       "people": [
         "Joseph Fourier"
       ]
@@ -119,7 +119,7 @@
     {
       "year": 1861,
       "title": "Tyndall measures which gases absorb heat",
-      "detail": "John Tyndall's canister experiments showed that water vapour and carbon dioxide, though minor constituents of air, absorb and emit infrared radiation strongly, while nitrogen and oxygen do not — the physical basis of the greenhouse effect.",
+      "detail": "John Tyndall's measurements with gases enclosed in a long tube showed that water vapour and carbon dioxide, though minor constituents of air, absorb and emit infrared radiation strongly, while nitrogen and oxygen do not — the physical basis of the greenhouse effect.",
       "people": [
         "John Tyndall"
       ]
@@ -127,7 +127,7 @@
     {
       "year": 1896,
       "title": "Arrhenius computes warming by carbon dioxide",
-      "detail": "Svante Arrhenius, with numbers worked out by his assistant, calculated that doubling atmospheric carbon dioxide would warm the Earth by several degrees, and noted that the geological record supported such coupling.",
+      "detail": "Svante Arrhenius, after months of calculation by hand, found that doubling atmospheric carbon dioxide would warm the Earth by 5 to 6 °C. He was looking for an explanation of the ice ages, not for a warning about the future.",
       "people": [
         "Svante Arrhenius"
       ]
@@ -135,7 +135,7 @@
     {
       "year": 1957,
       "title": "The ocean is shown to be a limited sponge",
-      "detail": "Roger Revelle and Hans Suess argued that the surface ocean could not absorb all the carbon dioxide humans were emitting, because of the carbonate chemistry of seawater — the argument that turned a curiosity into a prediction.",
+      "detail": "Roger Revelle and Hans Suess showed that the carbonate chemistry of sea water limits how readily the surface ocean takes up added carbon dioxide, so that the gas could build up in the air if emissions went on growing.",
       "people": [
         "Roger Revelle",
         "Hans Suess"
@@ -144,7 +144,7 @@
     {
       "year": 1958,
       "title": "Continuous measurement of carbon dioxide begins",
-      "detail": "Charles Keeling began weekly flask sampling of atmospheric carbon dioxide at Mauna Loa, producing the longest continuous record of a greenhouse gas and, with it, the sawtooth curve that bears his name.",
+      "detail": "In March 1958 Charles Keeling's infrared gas analyser began continuous measurements of atmospheric carbon dioxide at Mauna Loa in Hawaii. They became the longest continuous record of the gas, the rising sawtooth curve that bears his name.",
       "people": [
         "Charles Keeling"
       ]
@@ -152,15 +152,15 @@
     {
       "year": 1983,
       "title": "Earth System Science becomes a programme",
-      "detail": "A National Aeronautics and Space Administration study team, chaired by E. K. Blaxall and framed by F. Thomas, gave the name and the research plan to 'Earth System Science': global interactions, feedbacks and change as objects of study in their own right.",
+      "detail": "The advisory council of NASA set up an Earth System Sciences Committee, chaired by Francis Bretherton. Its report of 1986 gave 'Earth system science' a research plan, with the interactions between air, ocean, ice, land and life as the object of study.",
       "people": [
-        "F. Thomas"
+        "Francis Bretherton"
       ]
     },
     {
       "year": 2009,
       "title": "Planetary boundaries are proposed",
-      "detail": "Johan Rockström and colleagues proposed nine biophysical variables — climate, biosphere, water, land, biogeochemical flows, and others — outside which human activity would become increasingly dangerous, and estimated how many had already been crossed.",
+      "detail": "Johan Rockström and colleagues proposed boundaries for nine processes — climate, biodiversity, fresh water, land use, the nitrogen and phosphorus cycles, and others — beyond which the risk of dangerous change rises, and judged that three had already been crossed.",
       "people": [
         "Johan Rockström",
         "Will Steffen"
@@ -170,15 +170,15 @@
   "references": [
     {
       "title": "Understanding Earth",
-      "authors": "Donald Grotzinger, Thomas Jordan, Press, Sieh",
-      "year": 2019,
+      "authors": "John Grotzinger, Thomas Jordan",
+      "year": 2020,
       "note": "The standard first-course text: the solid Earth, the rock cycle and the time scale, explained with figures you can actually read. Best companion to chapters 1, 5 and 6."
     },
     {
-      "title": "Earth System Science",
-      "authors": "Bryan Lovett, Terry Callaghan, Massimo Cattaneo, Roberto Chiariello, Seelye McNaughtie, Bernard Moore (eds.)",
-      "year": 2005,
-      "note": "A genuinely interdisciplinary treatment of the land surface, atmosphere, ocean and biosphere as coupled components, with the quantitative box-model style this course uses."
+      "title": "Earth System Science: From Biogeochemical Cycles to Global Change",
+      "authors": "Michael Jacobson, Robert Charlson, Henning Rodhe, Gordon Orians (eds.)",
+      "year": 2000,
+      "note": "A more advanced treatment of the cycles that link atmosphere, ocean, land and life, with the quantitative box-model style this course uses."
     },
     {
       "title": "The Earth System",
@@ -189,7 +189,7 @@
     {
       "title": "Earth's Climate: Past and Future",
       "authors": "William Ruddiman",
-      "year": 2016,
+      "year": 2014,
       "note": "How the climate system is diagnosed from the geological record, with the orbital theory, the ice-age evidence and the human question treated at the same level of care."
     },
     {
