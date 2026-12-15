@@ -14,9 +14,9 @@ where $\beta$ is the angle in plan between the direction of the apparent dip and
 If a plane is intersected at three points with known plan coordinates and elevations, its dip and strike are uniquely determined. Writing the elevation of the plane as $h = h_0 + p\,x + q\,y$ with $x$ eastward and $y$ northward, the two horizontal gradients $p$ and $q$ follow from three simultaneous equations, and
 $$
 \tan\delta = \sqrt{p^{2} + q^{2}}, \qquad
-\text{dip azimuth} = \left(360^\circ + \arctan\frac{-p}{-q}\right) \bmod 360^\circ,
+\text{dip azimuth} = \operatorname{atan2}(-p,\,-q),
 $$
-the azimuth being measured clockwise from north in the direction of steepest descent of the plane.
+the azimuth being measured clockwise from north in the direction of steepest descent of the plane, whose eastward and northward components are proportional to $-p$ and $-q$.
 :::
 
 ::: example Three boreholes {#ex-threepoint}
@@ -52,17 +52,17 @@ f: atan(tan(30*pi/180)*cos(x*pi/180))*180/pi
 x: 0, 90
 y: 0, 60
 labels: \text{apparent dip}
-caption: The apparent dip, in degrees, of a plane whose true dip is $30^\circ$, plotted against the angle $\beta$ between the section direction and the true dip direction. The apparent dip falls as $\cos\beta$ and vanishes at $\beta = 90^\circ$, which is the strike. The curve is flat near $\beta = 0$ — a section that is $10^\circ$ off the true dip direction underestimates a $30^\circ$ dip by only $0.5^\circ$ — and steep near $\beta = 90^\circ$, where a section $10^\circ$ off the strike reads an apparent dip of only $5^\circ$ for a true dip of $30^\circ$. This is why a single dip measurement in a gorge or a road cutting is nearly worthless unless the strike is known independently, and why the standard field practice is to measure the strike on a horizontal surface and the dip on a surface perpendicular to it.
+caption: The apparent dip, in degrees, of a plane whose true dip is $30^\circ$, plotted against the angle $\beta$ between the section direction and the true dip direction. The apparent dip falls as $\cos\beta$ and vanishes at $\beta = 90^\circ$, which is the strike. The curve is flat near $\beta = 0$ — a section that is $10^\circ$ off the true dip direction underestimates a $30^\circ$ dip by only $0.5^\circ$ — and steep near $\beta = 90^\circ$, where a section $10^\circ$ off the strike reads an apparent dip of only about $6^\circ$ for a true dip of $30^\circ$. This is why a single dip measurement in a gorge or a road cutting is nearly worthless unless the strike is known independently, and why the standard field practice is to measure the strike on a horizontal surface and the dip on a surface perpendicular to it.
 :::
 
 ::: quiz
 A bed is measured in a road cutting as dipping $22^\circ$ to the east. The cutting trends N 70° E. What can you say about the true dip?
 - [ ] It is $22^\circ$ to the east.
-- [x] It is at least $22^\circ$, and its direction is within $20^\circ$ of east.
+- [x] It is at least $22^\circ$, toward a direction within $90^\circ$ of the cutting's trend, N 70° E.
 - [ ] It is less than $22^\circ$, because the cutting is not perpendicular to the strike.
 - [ ] Nothing; the apparent dip gives no information about the true dip.
 ::: solution
-The apparent dip is always less than or equal to the true dip, so the true dip is at least $22^\circ$. Its direction must lie within the range permitted by the section orientation: the true dip direction is perpendicular to the strike, and the measured apparent dip constrains the strike to lie within about $20^\circ$ of the cutting's trend, so the dip direction lies within about $20^\circ$ of east. A second measurement in a cutting of different trend, or a strike measurement on a horizontal surface, closes the range to a point — which is why a fieldbook full of dips measured in one gully is much less useful than the same number of dips measured in gullies running different ways.
+The apparent dip is always less than or equal to the true dip, so the true dip is at least $22^\circ$. Its direction is only loosely constrained: the bed descends towards N 70° E along the cutting, so the true dip direction lies within $90^\circ$ of that trend, and the farther it lies from that trend, the steeper the true dip must be. A second measurement in a cutting of different trend, or a strike measurement on a horizontal surface, closes the range to a point — which is why a fieldbook full of dips measured in one gully is much less useful than the same number of dips measured in gullies running different ways.
 :::
 :::
 
@@ -105,11 +105,11 @@ This is the single most common quantitative error in subsurface structural geolo
 :::
 
 ::: definition Structure contours and the V rule {#def-structure-contour}
-A **structure contour** is a line of equal elevation on a chosen geological surface, drawn exactly as a topographic contour is drawn on the ground. Structure contours give the dip directly — the dip is the gradient of the contour field, perpendicular to the contours and in the direction of decreasing elevation — and they make the geometry of a fold or a fault readable without any assumption about outcrop. Where a geological boundary crosses a valley, the **V rule** applies: a dipping bed that crops out in a valley forms a V that points **upstream** if the bed dips upstream more steeply than the valley floor, **downstream** if it dips downstream, and **upstream at the valley gradient** if it dips upstream more gently than the valley floor. The rule is a special case of the geometry of intersections and is the reason a map reader can infer a dip direction from a valley alone.
+A **structure contour** is a line of equal elevation on a chosen geological surface, drawn exactly as a topographic contour is drawn on the ground. Structure contours give the dip directly — the dip is the gradient of the contour field, perpendicular to the contours and in the direction of decreasing elevation — and they make the geometry of a fold or a fault readable without any assumption about outcrop. Where a geological boundary crosses a valley, the **V rule** applies: a dipping bed that crops out in a valley forms a V that points **upstream** if the bed dips upstream, is horizontal, or dips downstream less steeply than the valley floor, and **downstream** if it dips downstream more steeply than the valley floor; a vertical bed crosses the valley in a straight line. The rule is a special case of the geometry of intersections and is the reason a map reader can infer a dip direction from a valley alone.
 :::
 
 ::: history
-The quantitative geometry of geological maps was worked out in the survey offices of the nineteenth century, and its classic statement is Robert Hill's and John Judd's school of field mapping and, above all, the 1881 treatise of Charles Hichcock (Hitchcock) and the practical manuals of the British Geological Survey, in which Andrew Ramsay's survey of Great Britain established the discipline of mapping from the ground with a compass-clinometer and a plane table. The problem of getting a dip from three boreholes — the "three-point problem" — was formalised by the mining engineers, whose need to predict the position of a coal seam between shafts was commercial, and the graphical solution by the method of apparent dips became standard in the manuals of the 1890s. The V rule was stated in its modern form by the American school, and the geometry of intersections of surfaces was treated as a branch of descriptive geometry in the textbooks of van Bemmelen and of Billings. The cross-section became an object of rigorous analysis only in the 1980s, with the recognition — from the work of Suppe, of Dahlstrom on the Canadian Rockies, and of the Texas school of Hossack and Groshong — that a section must conserve area and bed length, and that a section that does not is not merely untidy but wrong. The restoration of a section to its undeformed state, which turns structural interpretation into a testable calculation, is the practical fruit of that recognition, and it is now the standard method by which a subsurface interpretation is validated before a well is drilled.
+The quantitative geometry of geological maps was worked out in the survey offices of the nineteenth century: William Smith's map of England and Wales of 1815 showed that strata could be traced across a whole country, and the officers of the Geological Survey of Great Britain, founded under Henry De la Beche in 1835 and later directed by Andrew Ramsay, established the discipline of mapping from the ground with compass, clinometer and large-scale topographic sheets. The problem of getting a dip from three boreholes — the "three-point problem" — was formalised by the mining engineers, whose need to predict the position of a coal seam between shafts was commercial, and the graphical solution by the method of apparent dips became standard in the mining and survey manuals. The V rule and the geometry of intersecting surfaces were treated as descriptive geometry in the textbooks of Frank Lahee (*Field Geology*, 1916) and Marland Billings (*Structural Geology*, 1942). The cross-section became an object of rigorous analysis only from the late 1960s, with the recognition — from the work of Bally, Gordy and Stewart (1966) and of Dahlstrom (1969) in the Canadian Rockies, and later of Hossack, Suppe and Groshong — that a section must conserve area and bed length, and that a section that does not is not merely untidy but wrong. The restoration of a section to its undeformed state, which turns structural interpretation into a testable calculation, is the practical fruit of that recognition, and it is now the standard method by which a subsurface interpretation is validated before a well is drilled.
 :::
 
 ## Cross-sections and restoration
@@ -119,17 +119,17 @@ A cross-section is **balanced** when it satisfies three conditions simultaneousl
 :::
 
 ::: example An unbalanced section {#ex-balance}
-A section across a fold-and-thrust belt shows a competent bed of original thickness 100 m that is now 88 m thick measured perpendicular to bedding, and an outcrop belt that has shortened from an interpreted original width of 12 km to 8 km. Separate the two components of the shortening.
+A section across a fold-and-thrust belt shows a competent bed of original thickness 100 m that is now 114 m thick measured perpendicular to bedding, and an outcrop belt that has shortened from an interpreted original width of 12 km to 8 km. Separate the two components of the shortening.
 ::: solution
-The **horizontal** shortening across the belt is $(12 - 8)/12 = 33$ per cent. The bed has thinned by 12 per cent, and if that thinning is by layer-parallel shortening at constant volume then the bed has also shortened **along its own length** by 12 per cent, so its restored length is $0.88L_0$.
+The **horizontal** shortening across the belt is $(12 - 8)/12 = 33$ per cent. The bed has thickened by 14 per cent, and if that thickening is by layer-parallel shortening at constant area then the bed has shortened **along its own length** to $100/114 = 0.88$ of its original length, by 12 per cent.
 
 The two numbers are not the same thing and should never be added. Folding shortens the horizontal distance between two points without shortening the bed between them, so the horizontal shortening is the product of a bed-length factor and a folding factor:
 $$
 0.67 = 0.88 \times f \quad\Longrightarrow\quad f = 0.761,
 $$
-and the shortening taken up by folding is $1 - 0.761 = 24$ per cent. A third of the total shortening is layer-parallel shortening recorded in the bed itself, and three-quarters is folding recorded in its shape.
+and the shortening taken up by folding is $1 - 0.761 = 24$ per cent. Layer-parallel shortening recorded in the bed itself accounts for roughly a third of the total, and folding recorded in its shape for the rest.
 
-The three explanations of any residual mismatch between a restored section and its deformed state are the standard ones. **Layer-parallel shortening** before or during folding, which is recorded by bed thinning, by boudination of a competent marker, or by a measurable shortening of the bedding-parallel lineation. **Ductile thickening or thinning** of the whole section, which requires a volume change and therefore a mass transfer, recorded by pressure-solution seams or by veins. **An unrecognised fault or a detachment** at depth, which is the most common answer and the one that requires a deeper control to exclude.
+The three explanations of any residual mismatch between a restored section and its deformed state are the standard ones. **Layer-parallel shortening** before or during folding, which is recorded by bed thickening, by boudination of a competent marker, or by a measurable shortening of the bedding-parallel lineation. **Ductile thickening or thinning** of the whole section, which requires a volume change and therefore a mass transfer, recorded by pressure-solution seams or by veins. **An unrecognised fault or a detachment** at depth, which is the most common answer and the one that requires a deeper control to exclude.
 
 The arithmetic is worth doing carefully because it is the only test a section has. A section that balances is not proof that the geometry is right — several different geometries can balance — but a section that does not balance is proof that it is not.
 :::
@@ -163,7 +163,7 @@ The dip direction is due east, azimuth $090^\circ$; the cutting trends N 40° E,
 $$
 \tan\delta_a = \tan30^\circ\cos50^\circ = 0.577\times0.643 = 0.371, \qquad \delta_a = 20.4^\circ .
 $$
-The cutting shows a dip of about $20^\circ$ toward the east-south-east, and a geologist who recorded it as the true dip would underestimate the dip by a third.
+The cutting shows a dip of about $20^\circ$ toward the north-east (azimuth $040^\circ$), and a geologist who recorded it as the true dip would underestimate the dip by a third.
 :::
 :::
 
@@ -182,7 +182,7 @@ $p = (260-300)/500 = -0.080$ and $q = (380-300)/400 = +0.200$. Then $\tan\delta 
 :::
 
 ::: exercise Structure contours {level=2}
-On a structure-contour map of a faulted limestone the contours are 20 m apart and 150 m apart on the map. Find the dip. If the same surface is contoured at 20 m but the contours are 40 m apart on one side of a fault, what has changed?
+On a structure-contour map of a faulted limestone the contour interval is 20 m and the contours are 150 m apart on the map. Find the dip. If the same surface is contoured at 20 m but the contours are 40 m apart on one side of a fault, what has changed?
 ::: solution
 $\tan\delta = 20/150 = 0.133$, so $\delta = 7.6^\circ$. On the other side, $\tan\delta = 20/40 = 0.500$, so $\delta = 26.6^\circ$. The dip has changed across the fault, which means either that the two blocks have been rotated about the fault — a growth fault with rollover — or that the fault has brought a steeper structure up against a flatter one. The first is tested by mapping the fold geometry away from the fault, the second by finding a stratigraphic repetition.
 :::
@@ -207,7 +207,7 @@ A river flows north with a surface gradient of $3^\circ$. In which direction doe
 ::: solution
 **(a) Downstream (north).** The bed dips downstream more steeply than the valley floor, so the outcrop migrates down-valley as it descends.
 **(b) Upstream (south).** The bed dips upstream, and the outcrop always V's upstream in this case whatever the angles.
-**(c) Upstream (south), at exactly the valley gradient.** A horizontal bed V's upstream at an angle whose tangent is the stream gradient, and a vertical bed does the same.
+**(c) Upstream (south).** A horizontal bed follows the topographic contours and V's upstream; a vertical bed, by contrast, crosses the valley in a straight line.
 
 The two remaining cases complete the set: a bed dipping downstream **less steeply** than the valley gradient V's upstream, and a bed dipping downstream at **exactly** the valley gradient outcrops parallel to the river for kilometres. The rule is not a mnemonic but a construction — the intersection of two surfaces, one of which you can draw — and drawing the two cross-sections settles any case in ten seconds, which is why it is worth learning once rather than memorising six cases.
 :::
@@ -223,10 +223,10 @@ The candidates are a ductile unit that has flowed into the fold hinges, a weak u
 :::
 
 ::: exercise Uncertainty {level=3}
-A fault is penetrated by one borehole at 800 m depth and is inferred from a reflection to be at 1200 m depth 1.5 km away. If the fault is listric rather than planar, in which direction is the true depth at that point, and by roughly how much might a planar interpretation be wrong?
+A normal fault is penetrated by one borehole at 800 m depth, where it dips $60^\circ$. Its depth 500 m further on, measured horizontally in the dip direction, is predicted by extrapolating it as a plane. If the fault is in fact listric, in which direction is the true depth there, and by roughly how much might the planar prediction be wrong?
 ::: solution
-A listric fault flattens with depth, so its true dip decreases downward and its true depth at a given horizontal distance is **less** than a planar extrapolation from the shallow dip predicts. If the planar interpretation puts it at 1200 m and the true profile is listric, the fault may be at 900–1000 m — an error of 200–300 m, or twenty per cent.
+A listric fault flattens with depth, so its true dip decreases downward and its true depth at a given horizontal distance is **less** than a planar extrapolation from the shallow dip predicts. The planar prediction is $800 + 500\tan60^\circ = 1670\ \mathrm{m}$.
 
-The magnitude follows from the geometry. A listric profile that flattens from $60^\circ$ at 800 m to $30^\circ$ at 1500 m has, over 1.5 km of horizontal distance, a mean dip of about $45^\circ$ rather than the constant $60^\circ$ a planar fit would use, and the depth ratio is $\tan45^\circ/\tan60^\circ = 0.577$. The practical consequence is that a well placed on a planar interpretation of a listric normal fault will be **too deep and too far into the footwall**, which is the classic reason that exploration wells miss the up-dip corner of a rollover trap. The remedy is to interpret the fault as listric from the first, to use every reflection and borehole as a constraint on the curvature, and to quote the depth as a range bounded by the planar and listric end members.
+The magnitude follows from the geometry. A listric profile that flattens from $60^\circ$ to about $30^\circ$ over this distance has a mean dip of about $45^\circ$ rather than the constant $60^\circ$ a planar fit would use, so the depth gained is smaller by the ratio $\tan45^\circ/\tan60^\circ = 0.577$: the fault lies at about $800 + 500 = 1300\ \mathrm{m}$, and the planar prediction is some 370 m, or more than twenty per cent, too deep. The practical consequence is that a well placed on a planar interpretation of a listric normal fault will be **too deep and too far into the footwall**, which is the classic reason that exploration wells miss the up-dip corner of a rollover trap. The remedy is to interpret the fault as listric from the first, to use every reflection and borehole as a constraint on the curvature, and to quote the depth as a range bounded by the planar and listric end members.
 :::
 :::
