@@ -11,7 +11,7 @@ with units $\mathrm{m^{2}\,s^{-1}}$: the total spin of the fluid enclosed, weigh
 $$
 \frac{\mathrm{D}\Gamma}{\mathrm{D}t} = 0 .
 $$
-The proof is a two-line calculation: the acceleration is $-\rho^{-1}\nabla p - \nabla\Phi$, the material derivative of the line integral converts to an integral of the acceleration around a loop that moves with the fluid, and the integral of any gradient around a closed curve vanishes. Two consequences frame the subject. Fluid cannot acquire spin from nowhere: a parcel with zero circulation stays irrotational unless friction, a baroclinic term $\nabla\rho\times\nabla p$, or a non-conservative force acts on it — which is why thunderstorm rotation must be **generated**, by shear and pressure forces, and why wings and mountain wakes shed vorticity to satisfy the theorem. And circulation is a **currency**: whatever a loop loses near the surface it must gain elsewhere, and the bookkeeping of that exchange — the vorticity budget — is the arithmetic of this entire lesson.
+The proof is a two-line calculation: the acceleration is $-\rho^{-1}\nabla p - \nabla\Phi$, the material derivative of the line integral converts to an integral of the acceleration around a loop that moves with the fluid, and the integral of any gradient around a closed curve vanishes. Two consequences frame the subject. Fluid cannot acquire spin from nowhere: a parcel with zero circulation stays irrotational unless friction, a baroclinic term $\nabla\rho\times\nabla p$, or a non-conservative force acts on it — which is why thunderstorm rotation must be **generated**, by tilting the horizontal spin contained in the environmental wind shear and by baroclinic effects, and why wings and mountain wakes shed vorticity in ways that satisfy the theorem. And circulation is a **currency**: it changes only through those few terms, and the bookkeeping of the changes — the vorticity budget — is the arithmetic of this entire lesson.
 :::
 
 ## Vorticity, absolute and planetary
@@ -21,7 +21,7 @@ The **vorticity** $\boldsymbol{\zeta}_a = \nabla\times\mathbf{v}_a$ is the circu
 $$
 \zeta_a = \frac{\partial v}{\partial x} - \frac{\partial u}{\partial y} = \zeta + f, \qquad f = 2\Omega\sin\phi ,
 $$
-the sum of **relative vorticity** $\zeta$, the spin measured in the rotating laboratory, and **planetary vorticity** $f$, the vorticity the parcel inherits from the Earth's rotation simply by sitting still on it. The horizontal components of planetary vorticity, $\Omega\cos\phi$, matter for cross-isobaric circulations and for the spin-up of tornadoes, but the large-scale vorticity equation is governed by the vertical component. Typical numbers organise themselves: relative vorticity in synoptic flow is $\sim 10^{-5}\ \mathrm{s^{-1}}$, half of $f$; inside a severe mesocyclone it reaches $0.1\ \mathrm{s^{-1}}$, ten thousand times larger; and the ratio $\zeta/f$ is the Rossby number in disguise, telling you which approximation regime you are in.
+the sum of **relative vorticity** $\zeta$, the spin measured in the rotating laboratory, and **planetary vorticity** $f$, the vorticity the parcel inherits from the Earth's rotation simply by sitting still on it. The horizontal component of planetary vorticity, $2\Omega\cos\phi$, is neglected in the usual large-scale equations, which are governed by the vertical component. Typical numbers organise themselves: relative vorticity in synoptic flow is $\sim 10^{-5}\ \mathrm{s^{-1}}$, a tenth of $f$; inside a mesocyclone it reaches $10^{-2}\ \mathrm{s^{-1}}$, a thousand times larger, and in a tornado $0.1\ \mathrm{s^{-1}}$ or more; and the ratio $\zeta/f$ is the Rossby number in disguise, telling you which approximation regime you are in.
 :::
 
 ::: example Vorticity of simple flows {#ex-vort-simple}
@@ -46,13 +46,13 @@ the absolute vorticity per unit thickness of the layer the fluid occupies — th
 :::
 
 ::: example A column that stretches must spin {#ex-stretch}
-An air column between $850$ and $500\ \mathrm{hPa}$ of thickness $4.0\ \mathrm{km}$ and relative vorticity $+2\times10^{-5}\ \mathrm{s^{-1}}$ at $45\ ^\circ\mathrm{N}$ flows over rising terrain and its thickness increases to $5.0\ \mathrm{km}$, adiabatically and frictionlessly. Find the new relative vorticity and the tangential wind it implies around a circle of radius $10\ \mathrm{km}$.
+An air column between $850$ and $500\ \mathrm{hPa}$ of thickness $4.0\ \mathrm{km}$ and relative vorticity $+2\times10^{-5}\ \mathrm{s^{-1}}$ at $45\ ^\circ\mathrm{N}$ flows down the lee slope of a mountain range and its thickness increases to $5.0\ \mathrm{km}$, adiabatically and frictionlessly. Find the new relative vorticity and the tangential wind it implies around a circle of radius $10\ \mathrm{km}$.
 ::: solution
 Conservation of $q = (f+\zeta)/H$ with $f = 1.03\times10^{-4}\ \mathrm{s^{-1}}$ constant gives
 $$
-\zeta_2 = (f+\zeta_1)\frac{H_2}{H_1} - f = 1.23\times10^{-4}\times\frac{5.0}{4.0} - 1.03\times10^{-4} = 2.6\times10^{-5}\ \mathrm{s^{-1}} .
+\zeta_2 = (f+\zeta_1)\frac{H_2}{H_1} - f = 1.23\times10^{-4}\times\frac{5.0}{4.0} - 1.03\times10^{-4} = 5.1\times10^{-5}\ \mathrm{s^{-1}} .
 $$
-The circulation around a $10\ \mathrm{km}$-radius circle is $\Gamma = \pi r^{2}\zeta$, so $V = \zeta r/2 = 0.13\ \mathrm{m\,s^{-1}}$ — a trivial wind, and that is the lesson: synoptic stretching produces vorticities that matter for the **pressure field and the vertical motion** through balanced dynamics, not winds you could feel. The same arithmetic for a convective updraught — thickness doubling from $2$ to $4\ \mathrm{km}$ with $\zeta \gg f$ — multiplies the relative vorticity by two outright, and iterated through a storm's turbulent generations it is the mechanism by which a thunderstorm's modest background spin becomes a mesocyclone's $0.1\ \mathrm{s^{-1}}$.
+A 25 per cent stretch raises the absolute vorticity by 25 per cent and so more than doubles the relative vorticity — the lee trough. The circulation around a $10\ \mathrm{km}$-radius circle is $\Gamma = \pi r^{2}\zeta$, so $V = \zeta r/2 = 0.25\ \mathrm{m\,s^{-1}}$ — a trivial wind, and that is the lesson: synoptic stretching produces vorticities that matter for the **pressure field and the vertical motion** through balanced dynamics, not winds you could feel. The same arithmetic for a convective updraught — thickness doubling from $2$ to $4\ \mathrm{km}$ with $\zeta \gg f$ — multiplies the relative vorticity by two outright, and stretching of this kind, repeated as the updraught intensifies, is how vorticity first tilted into the vertical grows into a mesocyclone's $10^{-2}\ \mathrm{s^{-1}}$ and, near the ground, a tornado's $0.1\ \mathrm{s^{-1}}$.
 :::
 :::
 
@@ -62,7 +62,7 @@ A surface cyclone at $45\ ^\circ\mathrm{N}$ has a surface stress whose curl is $
 $$
 w_E = \frac{(\nabla\times\boldsymbol{\tau})_z}{\rho f} = \frac{10^{-7}}{1.03\times10^{-4}} \approx 10^{-3}\ \mathrm{m\,s^{-1}} = 1\ \mathrm{mm\,s^{-1}} .
 $$
-Cyclonic stress curl pumps **upward** out of the boundary layer; the ascent is forced where friction removes planetary vorticity from the inflowing air, and it is the same millimetre per second that underlies the stratiform rain of the warm sector. Friction is thus not merely a drag: through PV it is the **source and sink** that lets the atmosphere escape its own conservation law — the reason cyclones can spin up and spin down at all, and the reason a landfalling hurricane, cut off from its oceanic PV balance, fills.
+Cyclonic stress curl pumps **upward** out of the boundary layer: friction turns the boundary-layer wind across the isobars into the low, and the converging air must rise. Above the boundary layer that ascent squashes the vortex columns of the free atmosphere, removes their cyclonic vorticity and spins the cyclone **down** over a few days. Friction is thus not merely a drag: through PV it is a **source and sink** that lets the atmosphere escape its own conservation law — one reason cyclones decay at all, and part of the reason a landfalling hurricane, cut off from the evaporation that feeds it and exposed to the greater friction of land, fills.
 :::
 :::
 
@@ -73,7 +73,7 @@ Linearise the non-divergent vorticity equation $\partial\zeta/\partial t + \math
 $$
 \omega = kU - \frac{\beta k}{k^{2}+l^{2}}, \qquad c_x \equiv \frac{\omega}{k} = U - \frac{\beta}{k^{2}+l^{2}} .
 $$
-Every disturbance **shorter** than the planetary scale propagates westward relative to the basic flow at the **beta drift** $\beta/(k^{2}+l^{2})$: the wave's own velocity field advects the planetary vorticity it crosses, and the effect does not vanish however small the amplitude. But the **group velocity** $\partial\omega/\partial k = U + \beta(k^{2}-l^{2})/(k^{2}+l^{2})^{2}$ is eastward relative to the flow for zonal waves: a wavetrain's energy travels downwind while its crests walk upstream, the same division seen in water waves radiating from a fetch. With a westerly current $U$ the waves are **stationary** where $U = \beta/(k^{2}+l^{2})$: the observed quasi-stationary planetary waves of the northern winter are exactly the waves whose drift is cancelled by the westerlies, and this is why blocking patterns persist for weeks.
+Every Rossby wave propagates westward relative to the basic flow at the **beta drift** $\beta/(k^{2}+l^{2})$, the longest waves fastest: the wave's own velocity field advects the planetary vorticity it crosses, and the effect does not vanish however small the amplitude. But the **group velocity** $\partial\omega/\partial k = U + \beta(k^{2}-l^{2})/(k^{2}+l^{2})^{2}$ is eastward relative to the flow for zonal waves: a wavetrain's energy travels downwind while its crests walk upstream relative to the air. With a westerly current $U$ the waves are **stationary** where $U = \beta/(k^{2}+l^{2})$: the quasi-stationary planetary waves of the northern winter, forced by mountains and by land–sea heating contrasts, are waves whose drift is largely cancelled by the westerlies, and this is one reason blocking patterns can persist for weeks.
 :::
 
 ::: example Rossby wave speeds {#ex-rossby-speed}
@@ -83,7 +83,7 @@ With $k = 2\pi/L = 1.26\times10^{-6}\ \mathrm{m^{-1}}$,
 $$
 c = -\frac{\beta}{k^{2}} = -\frac{1.6\times10^{-11}}{1.58\times10^{-12}} = -10.1\ \mathrm{m\,s^{-1}} ,
 $$
-so a $20\ \mathrm{m\,s^{-1}}$ westerly carries the wave eastward at $10\ \mathrm{m\,s^{-1}}$, and a $10\ \mathrm{m\,s^{-1}}$ current makes it stationary — long waves propagate eastward only in strong flow and stall in weak. For $L = 3000\ \mathrm{km}$ the drift is $-3.7\ \mathrm{m\,s^{-1}}$: shorter waves drift more slowly westward, which is why short waves on a vorticity map appear to ride east with the current while the long troughs hang back. The $\beta/k^{2}$ law explains, to first order, the migration speed of synoptic systems — the mean westerly minus about ten metres per second — and the westward creep of isolated cutoff lows.
+so a $20\ \mathrm{m\,s^{-1}}$ westerly carries the wave eastward at $10\ \mathrm{m\,s^{-1}}$, and a $10\ \mathrm{m\,s^{-1}}$ current makes it stationary — long waves propagate eastward only in strong flow and stall in weak. For $L = 3000\ \mathrm{km}$ the drift is $-3.6\ \mathrm{m\,s^{-1}}$: shorter waves drift more slowly westward, which is why short waves on a vorticity map appear to ride east with the current while the long troughs hang back. The $\beta/k^{2}$ law explains, to first order, the migration speed of synoptic systems — the mean westerly minus a few metres per second for short waves and about ten for long ones — and the westward creep of isolated cutoff lows.
 :::
 :::
 
@@ -92,25 +92,25 @@ f: -0.405*x*x; 20-0.405*x*x
 x: 1, 10
 y: -45, 25
 labels: c\ (\text{m/s}),\ U=0; c\ (\text{m/s}),\ U=20
-caption: Rossby-wave phase speed $c = U - \beta/k^{2}$ as a function of zonal wavelength $x$ in units of $1000\ \mathrm{km}$: the parabola $-0.405\,L^{2}\ \mathrm{m\,s^{-1}}$ (with $\beta = 1.6\times10^{-11}$) is the beta drift in the fluid frame; a $20\ \mathrm{m\,s^{-1}}$ westerly shifts the curve up. Read the **stationary wavelength** where the second curve crosses zero, near $L \approx 7000\ \mathrm{km}$ — wavenumber 5–6, the scale of the observed quasi-stationary planetary waves. Wavelengths longer than this move **westward even within the westerlies** — the fate of the great blocking ridges, which is why they persist.
+caption: Rossby-wave phase speed $c = U - \beta/k^{2}$ as a function of zonal wavelength $x$ in units of $1000\ \mathrm{km}$: the parabola $-0.405\,L^{2}\ \mathrm{m\,s^{-1}}$ (with $\beta = 1.6\times10^{-11}$) is the beta drift in the fluid frame; a $20\ \mathrm{m\,s^{-1}}$ westerly shifts the curve up. Read the **stationary wavelength** where the second curve crosses zero, near $L \approx 7000\ \mathrm{km}$ — wavenumber 4 around the $45\ ^\circ\mathrm{N}$ circle, the same order as the observed quasi-stationary planetary waves (mostly wavenumbers 1–3). Wavelengths longer than this move **westward even within the westerlies**; waves near the stationary length stand still, which is one ingredient of long-lived blocking ridges.
 :::
 
 ## The PV view: inversion, instability, and the Rhines scale
 
 ::: definition PV inversion and geostrophic turbulence {#def-pv-inversion}
-Because balanced dynamics is elliptic, the distribution of PV plus boundary information **determines** the balanced wind and mass fields — the program of **PV inversion**: given $q$ on interior surfaces and the surface temperature as lower boundary condition, solve an elliptic equation for the streamfunction and recover the balanced wind, temperature and vertical motion. A surface low reads as the balanced response to a positive PV anomaly aloft; a surface warm anomaly as negative PV; and the mutual orbiting of two PV anomalies is the mechanism of baroclinic wave growth. When the flow is nearly two-dimensional — large horizontal scale, strong stratification — the PV cascade runs **inverse**: not to smaller eddies as in three-dimensional turbulence but to larger ones, because columnar vorticity cannot be stretched into the missing dimension. The cascade runs upscale until the beta effect arrests it at the **Rhines scale**
+Because balanced dynamics is elliptic, the distribution of PV plus boundary information **determines** the balanced wind and mass fields — the program of **PV inversion**: given $q$ on interior surfaces and the surface temperature as lower boundary condition, solve an elliptic equation for the streamfunction and recover the balanced wind, temperature and vertical motion. A surface low reads as the balanced response to a positive PV anomaly aloft; a warm anomaly of surface temperature acts like positive PV just above the ground, and a cold one like negative PV; and the mutual amplification of an upper PV anomaly and a surface temperature anomaly, each strengthening the other through its circulation, is the mechanism of baroclinic wave growth. When the flow is nearly two-dimensional — large horizontal scale, strong stratification — the energy cascade runs **inverse**: not to smaller eddies as in three-dimensional turbulence but to larger ones, because columnar vortices cannot be stretched into the missing dimension. The cascade runs upscale until the beta effect arrests it at the **Rhines scale**
 $$
-L_R = \sqrt{\frac{U}{\beta}},
+L_{Rh} = \sqrt{\frac{U}{\beta}},
 $$
-where the Rossby-wave drift matches the eddy advection: $25\ \mathrm{km}$ for $U = 1\ \mathrm{cm\,s^{-1}}$ and $8\ \mathrm{km}$ for $1\ \mathrm{mm\,s^{-1}}$ in the ocean, and $2500\ \mathrm{km}$ for the atmosphere's $U \sim 10\ \mathrm{m\,s^{-1}}$ — the width of the jet streams themselves. The great zonal jets of atmosphere and ocean are not imposed directly by the forcing but are **turbulent condensates** of an inverse cascade arrested by planetary vorticity, which is why Jupiter's belts and the Earth's westerlies look alike.
+where the Rossby-wave drift matches the eddy advection: $25\ \mathrm{km}$ for $U = 1\ \mathrm{cm\,s^{-1}}$ and $8\ \mathrm{km}$ for $1\ \mathrm{mm\,s^{-1}}$ in the ocean, and about $800\ \mathrm{km}$ for the atmosphere's $U \sim 10\ \mathrm{m\,s^{-1}}$ — the same order as the width and spacing of the jet streams (the wavelength $2\pi L_{Rh}$ is about $5000\ \mathrm{km}$). The great zonal jets of atmosphere and ocean are not imposed directly by the forcing but are **turbulent condensates** of an inverse cascade arrested by planetary vorticity, which is why Jupiter's belts and the Earth's westerlies look alike.
 :::
 
 ::: warning Vorticity is not velocity, PV is not conserved everywhere, and crests are not energy
-Five errors to disarm. **Vorticity is not velocity**: the bathtub's irrotational vortex has zero vorticity everywhere outside its core, and a uniform shear has vorticity while its streamlines curve not at all — always compute $\nabla\times\mathbf{v}$; never eyeball "swirl". **PV conservation has hypotheses**: it fails wherever friction, diabatic heating or baroclinic torque act — which is to say, precisely where weather is made; the art is knowing which term breaks the conservation in a given problem, and over what time. **The beta drift is not the total motion**: systems are advected by the mean flow **and** drift westward relative to it; forgetting either contribution mispredicts everything from storm tracks to cutoff lows. **Phase speed is not energy speed**: Rossby-wave crests march westward relative to the flow while the energy propagates eastward — a wavetrain forced by an island or an aircraft sends its signal downwind, not upstream. **And a PV chart is not a vorticity chart**: a PV anomaly can exist with little relative vorticity at all, since a thickness anomaly threads the same vortex tube, and the sharp PV maxima at the edges of tropopause folds are **folds of the PV surface** — material structures that advect, break, and inject stratospheric air into the troposphere like a conveyor belt.
+Five errors to disarm. **Vorticity is not velocity**: the bathtub's irrotational vortex has zero vorticity everywhere outside its core, and a uniform shear has vorticity while its streamlines curve not at all — always compute $\nabla\times\mathbf{v}$; never eyeball "swirl". **PV conservation has hypotheses**: it fails wherever friction, diabatic heating or baroclinic torque act — which is to say, precisely where weather is made; the art is knowing which term breaks the conservation in a given problem, and over what time. **The beta drift is not the total motion**: systems are advected by the mean flow **and** drift westward relative to it; forgetting either contribution mispredicts everything from storm tracks to cutoff lows. **Phase speed is not energy speed**: Rossby-wave crests march westward relative to the flow while the energy propagates eastward — a wavetrain forced by a mountain range or a tropical heat source sends its energy downstream, not upstream. **And a PV chart is not a vorticity chart**: a PV anomaly can exist with little relative vorticity at all, since a thickness anomaly threads the same vortex tube, and the sharp PV maxima at the edges of tropopause folds are **folds of the PV surface** — material structures that advect, break, and inject stratospheric air into the troposphere like a conveyor belt.
 :::
 
 ::: history
-**Lord Kelvin** stated the circulation theorem in 1869, and **Hermann von Helmholtz** published the vortex theorems in the same year; **Ludwig Prandtl**'s 1904 boundary layer supplied the frictional source term that makes the bookkeeping complete. **C.-G. Rossby**'s 1939 paper on the variation of the Coriolis parameter with latitude and the waves named after him is the founding document of the Rossby-wave view of the atmosphere. **H. Ertel** proved the potential-vorticity conservation theorem in 1942, and **Jule Charney** and **A. Obukhov** independently derived the quasi-geostrophic potential vorticity equation in 1948–49, the equation on which operational balanced dynamics still runs. The modern PV worldview — inversion, isentropic PV maps, tropopause folding — was crystallised by **M. Hoskins**, **T. McIntyre** and **R. Robertson** in their 1985 paper on the use and significance of isentropic potential vorticity maps. The inverse cascade is **R. Kraichnan**'s 1967 prediction for two-dimensional turbulence, the beta-arrest scale **R. Rhines**'s 1975 argument, and the observational basis for both came from the **MODE** and mid-latitude current-meter experiments of the 1970s, which found the ocean's eddy field saturated at exactly the scales the theory predicts.
+**Lord Kelvin** stated the circulation theorem in 1869, building on the vortex theorems that **Hermann von Helmholtz** had published in 1858; **Ludwig Prandtl**'s 1904 boundary layer supplied the frictional source term that makes the bookkeeping complete. **C.-G. Rossby**'s 1939 paper on the variation of the Coriolis parameter with latitude and the waves named after him is the founding document of the Rossby-wave view of the atmosphere. **H. Ertel** proved the potential-vorticity conservation theorem in 1942, and **Jule Charney** and **A. Obukhov** independently derived the quasi-geostrophic potential vorticity equation in 1948–49, the equation on which operational balanced dynamics still runs. The modern PV worldview — inversion, isentropic PV maps, tropopause folding — was crystallised by **B. J. Hoskins**, **M. E. McIntyre** and **A. W. Robertson** in their 1985 paper on the use and significance of isentropic potential vorticity maps. The inverse cascade is **R. Kraichnan**'s 1967 prediction for two-dimensional turbulence, the beta-arrest scale **P. B. Rhines**'s 1975 argument, and the oceanographic background for both came from the **MODE** experiment of 1973 and the current-meter arrays of the 1970s, which revealed an ocean full of mesoscale eddies of the sizes the theory considers.
 :::
 
 The Coriolis parameter and the beta effect behind the whole theory are in [[atmospheric-dynamics/equations-of-motion]], the balanced flows that PV inversion recovers are in [[atmospheric-dynamics/balanced-flow]], the frictional sources and sinks of PV are in [[atmospheric-dynamics/boundary-layer]], the instability that converts mean available potential energy into Rossby waves is treated in [[atmospheric-dynamics/general-circulation]], the waves' role in storm tracks in [[meteorology/fronts-cyclones]], the oceanic eddies and jets in [[oceanography/wind-driven]] and [[oceanography/overturning]], and the stratospheric PV conveyor in [[atmospheric-chemistry/stratospheric-ozone]].
@@ -122,7 +122,7 @@ An air column flows into a region where $f$ is larger, with no change in thickne
 - [ ] stretching its thickness.
 - [ ] doing nothing — $f$ is not a real vorticity.
 ::: solution
-$(f+\zeta)/H$ conserved with $H$ fixed means $\zeta$ must fall as $f$ rises: the column turns **anticyclonically**. This is why poleward flow anywhere on the planet must acquire anticyclonic curvature — the reason the Gulf Stream separates from the North American coast, western boundary currents exist, and the atmosphere's poleward currents shear anticyclonically into the western flank of every ocean gyre.
+$(f+\zeta)/H$ conserved with $H$ fixed means $\zeta$ must fall as $f$ rises: the column turns **anticyclonically**. Poleward flow must therefore acquire anticyclonic vorticity unless something else — stretching, friction or the curl of the wind stress — supplies the difference. In the ocean that constraint is the vorticity balance of the wind-driven gyres, and it is why their return flow is concentrated in western boundary currents such as the Gulf Stream.
 :::
 :::
 
@@ -140,7 +140,7 @@ $(f+\zeta)/H$ conserved with $H$ fixed means $\zeta$ must fall as $f$ rises: the
 ::: exercise Vorticity of a shear {level=1 check="1"}
 The westerly wind decreases northward at $10\ \mathrm{m\,s^{-1}}$ per $1000\ \mathrm{km}$. Compute the relative vorticity in units of $10^{-5}\ \mathrm{s^{-1}}$. (Enter the number.)
 ::: solution
-$\zeta = \partial v/\partial x - \partial u/\partial y = -(-10/10^{6}) = +1\times10^{-5}\ \mathrm{s^{-1}}$. Half of $f$ at mid-latitudes: jet-scale shear is vorticity of synoptic importance, and a vorticity maximum on a chart is a shear maximum, nothing more mysterious.
+$\zeta = \partial v/\partial x - \partial u/\partial y = -(-10/10^{6}) = +1\times10^{-5}\ \mathrm{s^{-1}}$. A tenth of $f$ at mid-latitudes: jet-scale shear is vorticity of synoptic importance, and a vorticity maximum on a chart is a shear maximum, nothing more mysterious.
 :::
 :::
 
@@ -151,48 +151,48 @@ $\beta/k^{2} = 1.6\times10^{-11}/(1.26\times10^{-6})^{2} = 10\ \mathrm{m\,s^{-1}
 :::
 :::
 
-::: exercise Stretching {level=1 check="2.6"}
+::: exercise Stretching {level=1 check="5.1"}
 For the column of the worked example ($f = 1.03\times10^{-4}\ \mathrm{s^{-1}}$, $\zeta_1 = 2\times10^{-5}\ \mathrm{s^{-1}}$, $H: 4 \to 5\ \mathrm{km}$), find the final relative vorticity in units of $10^{-5}\ \mathrm{s^{-1}}$. (Enter to one decimal.)
 ::: solution
-$\zeta_2 = (f+\zeta_1)(H_2/H_1) - f = 1.23\times10^{-4}\times1.25 - 1.03\times10^{-4} = 2.6\times10^{-5}\ \mathrm{s^{-1}}$. A 25 per cent stretch buys 30 per cent more relative vorticity — the amplification factor of orographic and convective spin-up, at every scale from lee troughs to supercells.
+$\zeta_2 = (f+\zeta_1)(H_2/H_1) - f = 1.23\times10^{-4}\times1.25 - 1.03\times10^{-4} = 5.1\times10^{-5}\ \mathrm{s^{-1}}$. A 25 per cent stretch adds 25 per cent to the absolute vorticity, and because $f$ is the larger part, the relative vorticity grows by a factor of two and a half — the amplification behind orographic and convective spin-up, at every scale from lee troughs to supercells.
 :::
 :::
 
 ::: exercise Stationary waves {level=2 check="7"}
 With $U = 20\ \mathrm{m\,s^{-1}}$ at $45\ ^\circ\mathrm{N}$, find the zonal wavelength at which Rossby waves are stationary, in units of $1000\ \mathrm{km}$. (Enter to the nearest thousand km.)
 ::: solution
-$\beta/k^{2} = U \Rightarrow k = \sqrt{\beta/U} = \sqrt{1.6\times10^{-11}/20} = 8.9\times10^{-7}\ \mathrm{m^{-1}}$, so $L = 2\pi/k = 7000\ \mathrm{km}$. Wavenumber 5–6: the strongest observed quasi-stationary planetary waves of the northern winter sit exactly at this wavelength — the standing triumph of the beta-effect theory over the older "mountains only" view.
+$\beta/k^{2} = U \Rightarrow k = \sqrt{\beta/U} = \sqrt{1.6\times10^{-11}/20} = 8.9\times10^{-7}\ \mathrm{m^{-1}}$, so $L = 2\pi/k = 7000\ \mathrm{km}$. That is wavenumber 4 at $45\ ^\circ\mathrm{N}$, the same order as the quasi-stationary planetary waves of the northern winter. Mountains and heating contrasts force those waves; the beta effect decides which wavelengths can stand still against the westerlies and so respond most strongly.
 :::
 :::
 
 ::: exercise Ekman pumping {level=2 check="1.6"}
 For a stress curl of $2\times10^{-7}\ \mathrm{N\,m^{-3}}$ at $60\ ^\circ\mathrm{N}$ ($f = 1.26\times10^{-4}\ \mathrm{s^{-1}}$, $\rho = 1\ \mathrm{kg\,m^{-3}}$), find the Ekman pumping velocity in $\mathrm{mm\,s^{-1}}$. (Enter to one decimal.)
 ::: solution
-$w = 2\times10^{-7}/1.26\times10^{-4} = 1.6\ \mathrm{mm\,s^{-1}}$. Millimetres per second sustained for a day lift an entire cloud layer: boundary-layer friction, through this formula, is the rain-maker of the warm sector and the spin-down brake of every landfalling hurricane.
+$w = 2\times10^{-7}/(1.26\times10^{-4}) = 1.6\ \mathrm{mm\,s^{-1}}$. Sustained for a day, this lifts air by about $140\ \mathrm{m}$: a small contribution to the cyclone's cloud and rain, but through the squashing of the vortex columns above, the brake that spins cyclones down over a few days.
 :::
 :::
 
-::: exercise PV of a layer {level=2 check="2.6"}
-Compute the shallow-water PV $q = (f+\zeta)/H$ in units of $10^{-8}\ \mathrm{s^{-1}\,m^{-1}}$ for $f = 1.03\times10^{-4}$, $\zeta = 2.6\times10^{-5}\ \mathrm{s^{-1}}$, $H = 5000\ \mathrm{m}$. (Enter to one decimal.)
+::: exercise PV of a layer {level=2 check="3.1"}
+Compute the shallow-water PV $q = (f+\zeta)/H$ in units of $10^{-8}\ \mathrm{s^{-1}\,m^{-1}}$ for $f = 1.03\times10^{-4}$, $\zeta = 5.1\times10^{-5}\ \mathrm{s^{-1}}$, $H = 5000\ \mathrm{m}$. (Enter to one decimal.)
 ::: solution
-$q = 1.29\times10^{-4}/5000 = 2.6\times10^{-8}\ \mathrm{s^{-1}\,m^{-1}}$. The shallow-water $q$ and the Ertel $P$ differ in units but carry the same bookkeeping; converting between them through layer thickness and static stability is the routine that connects this lesson's layer thinking to the isentropic PV maps of operational practice.
+$q = 1.54\times10^{-4}/5000 = 3.1\times10^{-8}\ \mathrm{s^{-1}\,m^{-1}}$, the same as before the stretching, $1.23\times10^{-4}/4000$, as conservation requires. The shallow-water $q$ and the Ertel $P$ differ in units but carry the same bookkeeping; converting between them through layer thickness and static stability is the routine that connects this lesson's layer thinking to the isentropic PV maps of operational practice.
 :::
 :::
 
-::: exercise Deriving the Rossby wave {level=3 check="3.7"}
+::: exercise Deriving the Rossby wave {level=3 check="3.6"}
 Linearise $\partial\zeta/\partial t + U\,\partial\zeta/\partial x + \beta v = 0$ with $\zeta = \nabla^{2}\psi$ and $v = \partial\psi/\partial x$, insert $\psi = \hat\psi\,e^{i(kx+ly-\omega t)}$, derive $c = U - \beta/(k^{2}+l^{2})$, and evaluate the drift relative to the flow for $L = 3000\ \mathrm{km}$ zonal, in $\mathrm{m\,s^{-1}}$. (Enter the magnitude to one decimal.)
 ::: solution
 Substituting, $\zeta = -(k^{2}+l^{2})\psi \equiv -K^{2}\psi$ and $v = ik\psi$, so the equation becomes
 $$
 -i\omega(-K^{2}) + ikU(-K^{2}) + \beta\,ik = 0 \;\Longrightarrow\; \omega K^{2} = kUK^{2} - \beta k \;\Longrightarrow\; c = \frac{\omega}{k} = U - \frac{\beta}{K^{2}} .
 $$
-For $l = 0$ and $L = 3000\ \mathrm{km}$: $c - U = -1.6\times10^{-11}/(2.09\times10^{-6})^{2} = -3.7\ \mathrm{m\,s^{-1}}$. These four lines are the most-reproduced calculation in dynamic meteorology; every student of the subject has written them, and every seasonal forecast ultimately negotiates with their consequence.
+For $l = 0$ and $L = 3000\ \mathrm{km}$: $c - U = -1.6\times10^{-11}/(2.09\times10^{-6})^{2} = -3.6\ \mathrm{m\,s^{-1}}$. These four lines are the most-reproduced calculation in dynamic meteorology; every student of the subject has written them, and every seasonal forecast ultimately negotiates with their consequence.
 :::
 :::
 
 ::: exercise Rhines scale {level=3 check="25"}
-Find the Rhines scale $L_R = \sqrt{U/\beta}$ in km for $U = 10^{-2}\ \mathrm{m\,s^{-1}}$ (a typical ocean mesoscale eddy speed) at $45\ ^\circ\mathrm{N}$. (Enter to the nearest km.)
+Find the Rhines scale $L_{Rh} = \sqrt{U/\beta}$ in km for $U = 10^{-2}\ \mathrm{m\,s^{-1}}$ (a slow ocean current) at $45\ ^\circ\mathrm{N}$. (Enter to the nearest km.)
 ::: solution
-$L_R = \sqrt{10^{-2}/1.6\times10^{-11}} = \sqrt{6.25\times10^{8}} = 25\ \mathrm{km}$. The observed first-baroclinic deformation radii of $10$–$30\ \mathrm{km}$ and the eddy scales of $50$–$100\ \mathrm{km}$ measured from floats and altimetry bracket this value, and the order-of-magnitude agreement everywhere in the ocean is the evidence that mesoscale eddies are geostrophic turbulence arrested by the beta effect. For the atmosphere with $U \sim 10\ \mathrm{m\,s^{-1}}$, $L_R \approx 2500\ \mathrm{km}$ — the width of the jet streams, which is why the atmospheric inverse cascade ends in jets rather than in a single planetary vortex.
+$L_{Rh} = \sqrt{10^{-2}/(1.6\times10^{-11})} = \sqrt{6.25\times10^{8}} = 25\ \mathrm{km}$. With the more typical eddy speed of $0.1\ \mathrm{m\,s^{-1}}$ it is about $80\ \mathrm{km}$; mid-latitude deformation radii of $10$–$50\ \mathrm{km}$ and eddy scales of $50$–$100\ \mathrm{km}$, measured from floats and altimetry, are of the same order, which supports the view of mesoscale eddies as geostrophic turbulence arrested by the beta effect. For the atmosphere with $U \sim 10\ \mathrm{m\,s^{-1}}$, $L_{Rh} \approx 800\ \mathrm{km}$ — the scale of the jet streams' width and spacing, which is why the atmospheric inverse cascade ends in zonal jets rather than in a single planetary vortex.
 :::
 :::
