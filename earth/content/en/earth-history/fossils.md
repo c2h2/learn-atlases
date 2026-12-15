@@ -45,7 +45,7 @@ caption: The main modes of preservation, all drawn at the same scale from a biva
   </g>
   <g transform="translate(304,0)">
     <rect class="rock" x="10" y="30" width="140" height="140"/>
-    <path class="rock" d="M40,120 q30,-55 60,0 z" style="fill: var(--bg); stroke: var(--ink-2); stroke-dasharray: 4 3"/>
+    <path class="rock" d="M40,120 q30,-55 60,0 z" style="fill: var(--paper); stroke: var(--ink-2); stroke-dasharray: 4 3"/>
     <path class="fill" d="M44,118 q26,-46 52,0 z" style="opacity: 0.35"/>
     <text class="lab" x="14" y="24">mould and cast</text>
     <text class="sub" x="14" y="186">shape only</text>

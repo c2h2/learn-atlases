@@ -97,34 +97,49 @@ $$
 :::
 
 ::: svg
-caption: 探空曲线与气块。粗线是无线电探空仪测得的环境温度；细线是地面气块的路径：先沿干绝热线抬升到抬升凝结高度，再沿湿绝热线上升。气块比环境暖的地方，大气具有正浮力，这部分面积就是CAPE；自由对流高度以下的阴影区是必须先克服的对流抑制。右侧标出的是预报员每张图都要读的高度：云底、气块开始自由上升的高度、顶部的平衡高度，以及决定雨是不是雨的0 ℃层。
+caption: 探空曲线与气块。粗线是无线电探空仪测得的环境温度；虚线是地面气块的路径：先沿干绝热线抬升到抬升凝结高度，再沿湿绝热线上升。气块比环境暖的地方，大气具有正浮力，这部分面积就是CAPE；自由对流高度以下的阴影区是必须先克服的对流抑制。右侧标出的是预报员每张图都要读的高度：云底、气块开始自由上升的高度、顶部的平衡高度，以及决定雨是不是雨的0 ℃层。
 <svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="标出CAPE和CIN阴影的探空曲线">
   <style>
     .ax { stroke: var(--ink-2); stroke-width: 1.2; fill: none; }
+    .lev { stroke: var(--rule-2); stroke-width: 1; stroke-dasharray: 2 4; }
     .env { stroke: var(--series-1); stroke-width: 2.6; fill: none; }
     .par { stroke: var(--series-2); stroke-width: 2.2; fill: none; stroke-dasharray: 6 4; }
     .cape { fill: var(--good-wash); }
-    .cin { fill: var(--warn-wash); }
+    .cin { fill: var(--series-2); fill-opacity: 0.35; }
     .lab { fill: var(--ink); font-size: 12.5px; font-weight: 700; }
     .sub { fill: var(--ink-2); font-size: 11px; }
   </style>
-  <path class="cin" d="M180,330 L240,330 L252,290 L192,290 Z"/>
-  <path class="cape" d="M192,290 L252,290 L300,150 L340,60 L250,60 L215,150 Z"/>
-  <line class="ax" x1="120" y1="340" x2="700" y2="340"/>
-  <line class="ax" x1="120" y1="30" x2="120" y2="340"/>
-  <path class="env" d="M180,330 C200,300 210,270 214,240 C222,190 236,140 250,100 C262,66 268,48 272,36"/>
-  <path class="par" d="M180,330 L192,290 L215,150 L250,60"/>
-  <text class="lab" x="286" y="330">环境</text>
-  <text class="lab" x="330" y="120">气块</text>
-  <text class="sub" x="196" y="316">CIN 66 J/kg</text>
-  <text class="sub" x="262" y="200">CAPE 1100 J/kg</text>
-  <text class="sub" x="126" y="356">高度：0–12 km</text>
-  <text class="sub" x="126" y="46">温度</text>
-  <text class="sub" x="560" y="332">地面：30 °C，露点 22 °C</text>
-  <text class="sub" x="560" y="292">LCL 1 km：云底</text>
-  <text class="sub" x="560" y="252">LFC 2 km：自由对流</text>
-  <text class="sub" x="560" y="160">EL 10 km：云砧</text>
-  <text class="sub" x="560" y="120">0 ℃层 4 km</text>
+  <line class="lev" x1="90" y1="90" x2="560" y2="90"/>
+  <text class="sub" x="566" y="94">EL 10 km：云砧</text>
+  <line class="lev" x1="90" y1="244.1" x2="560" y2="244.1"/>
+  <text class="sub" x="566" y="248.1">0 ℃层，3.6 km</text>
+  <line class="lev" x1="90" y1="282" x2="560" y2="282"/>
+  <text class="sub" x="566" y="286">LFC 2 km：自由对流</text>
+  <line class="lev" x1="90" y1="306" x2="560" y2="306"/>
+  <text class="sub" x="566" y="310">LCL 1 km：云底</text>
+  <line class="lev" x1="90" y1="330" x2="560" y2="330"/>
+  <text class="sub" x="566" y="334">地面：30 °C，露点 22 °C</text>
+  <path class="cape" d="M411.0,282 L351.0,234 L261.0,162 L231.0,138 L171.0,90 L171.0,90 L221.0,138 L231.0,162 L321.0,234 L411.0,282 Z"/>
+  <path class="cin" d="M441.0,306 L446.0,294.0 L411.0,282 L411.0,282 L441.0,306 Z"/>
+  <line class="ax" x1="90" y1="330" x2="560" y2="330"/>
+  <line class="ax" x1="90" y1="34" x2="90" y2="330"/>
+  <text class="sub" x="140" y="347" text-anchor="middle">−40</text>
+  <text class="sub" x="240" y="347" text-anchor="middle">−20</text>
+  <text class="sub" x="340" y="347" text-anchor="middle">0</text>
+  <text class="sub" x="440" y="347" text-anchor="middle">20</text>
+  <text class="sub" x="540" y="347" text-anchor="middle">40</text>
+  <text class="sub" x="82" y="334" text-anchor="end">0</text>
+  <text class="sub" x="82" y="238" text-anchor="end">4</text>
+  <text class="sub" x="82" y="142" text-anchor="end">8</text>
+  <text class="sub" x="82" y="46" text-anchor="end">12</text>
+  <text class="sub" x="325" y="368" text-anchor="middle">温度（°C）</text>
+  <text class="sub" x="60" y="24">高度（km）</text>
+  <path class="env" d="M490,330 L441.0,306 L446.0,294.0 L411.0,282 L321.0,234 L231.0,162 L221.0,138 L171.0,90 L140,42"/>
+  <path class="par" d="M490,330 L441.0,306 L411.0,282 L351.0,234 L261.0,162 L231.0,138 L171.0,90 L111.0,42"/>
+  <text class="lab" x="238" y="195.6" text-anchor="end">环境</text>
+  <text class="lab" x="304" y="190.8">气块</text>
+  <text class="sub" x="360" y="219.6">CAPE 1100 J/kg</text>
+  <text class="sub" x="460" y="295.2">CIN 66 J/kg</text>
 </svg>
 :::
 

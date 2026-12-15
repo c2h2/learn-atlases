@@ -97,34 +97,49 @@ This is the diurnal history of a clear summer day in a continental interior, and
 :::
 
 ::: svg
-caption: The sounding and the parcel. The heavy line is the environmental temperature measured by a radiosonde, the light line the path of a surface parcel lifted dry-adiabatically to the lifting condensation level and then moist-adiabatically. Where the parcel is warmer than the environment the atmosphere is buoyant and the area is CAPE; the shaded region below the level of free convection is the inhibition that must be overcome first. The levels named on the right are the ones a forecaster reads off every chart: the cloud base, the level at which the parcel becomes free, the equilibrium level at the top, and the freezing level that decides whether the rain is rain.
+caption: The sounding and the parcel. The heavy line is the environmental temperature measured by a radiosonde, the dashed line the path of a surface parcel lifted dry-adiabatically to the lifting condensation level and then moist-adiabatically. Where the parcel is warmer than the environment the atmosphere is buoyant and the area is CAPE; the shaded region below the level of free convection is the inhibition that must be overcome first. The levels named on the right are the ones a forecaster reads off every chart: the cloud base, the level at which the parcel becomes free, the equilibrium level at the top, and the freezing level that decides whether the rain is rain.
 <svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sounding with CAPE and CIN shaded">
   <style>
     .ax { stroke: var(--ink-2); stroke-width: 1.2; fill: none; }
+    .lev { stroke: var(--rule-2); stroke-width: 1; stroke-dasharray: 2 4; }
     .env { stroke: var(--series-1); stroke-width: 2.6; fill: none; }
     .par { stroke: var(--series-2); stroke-width: 2.2; fill: none; stroke-dasharray: 6 4; }
-    .CAPE { fill: var(--good-wash); }
-    .CIN { fill: var(--warn-wash); }
+    .cape { fill: var(--good-wash); }
+    .cin { fill: var(--series-2); fill-opacity: 0.35; }
     .lab { fill: var(--ink); font-size: 12.5px; font-weight: 700; }
     .sub { fill: var(--ink-2); font-size: 11px; }
   </style>
-  <path class="CIN" d="M180,330 L240,330 L252,290 L192,290 Z"/>
-  <path class="CAPE" d="M192,290 L252,290 L300,150 L340,60 L250,60 L215,150 Z"/>
-  <line class="ax" x1="120" y1="340" x2="700" y2="340"/>
-  <line class="ax" x1="120" y1="30" x2="120" y2="340"/>
-  <path class="env" d="M180,330 C200,300 210,270 214,240 C222,190 236,140 250,100 C262,66 268,48 272,36"/>
-  <path class="par" d="M180,330 L192,290 L215,150 L250,60"/>
-  <text class="lab" x="286" y="330">environment</text>
-  <text class="lab" x="330" y="120">parcel</text>
-  <text class="sub" x="196" y="316">CIN 66 J/kg</text>
-  <text class="sub" x="262" y="200">CAPE 1100 J/kg</text>
-  <text class="sub" x="126" y="356">height: 0 to 12 km</text>
-  <text class="sub" x="126" y="46">temperature</text>
-  <text class="sub" x="560" y="332">surface: 30 C, dew point 22 C</text>
-  <text class="sub" x="560" y="292">LCL 1 km: the cloud base</text>
-  <text class="sub" x="560" y="252">LFC 2 km: free convection</text>
-  <text class="sub" x="560" y="160">EL 10 km: the anvil</text>
-  <text class="sub" x="560" y="120">freezing level 4 km</text>
+  <line class="lev" x1="90" y1="90" x2="560" y2="90"/>
+  <text class="sub" x="566" y="94">EL 10 km: the anvil</text>
+  <line class="lev" x1="90" y1="244.1" x2="560" y2="244.1"/>
+  <text class="sub" x="566" y="248.1">0 °C level, 3.6 km</text>
+  <line class="lev" x1="90" y1="282" x2="560" y2="282"/>
+  <text class="sub" x="566" y="286">LFC 2 km: free convection</text>
+  <line class="lev" x1="90" y1="306" x2="560" y2="306"/>
+  <text class="sub" x="566" y="310">LCL 1 km: the cloud base</text>
+  <line class="lev" x1="90" y1="330" x2="560" y2="330"/>
+  <text class="sub" x="566" y="334">surface: 30 °C, dew point 22 °C</text>
+  <path class="cape" d="M411.0,282 L351.0,234 L261.0,162 L231.0,138 L171.0,90 L171.0,90 L221.0,138 L231.0,162 L321.0,234 L411.0,282 Z"/>
+  <path class="cin" d="M441.0,306 L446.0,294.0 L411.0,282 L411.0,282 L441.0,306 Z"/>
+  <line class="ax" x1="90" y1="330" x2="560" y2="330"/>
+  <line class="ax" x1="90" y1="34" x2="90" y2="330"/>
+  <text class="sub" x="140" y="347" text-anchor="middle">−40</text>
+  <text class="sub" x="240" y="347" text-anchor="middle">−20</text>
+  <text class="sub" x="340" y="347" text-anchor="middle">0</text>
+  <text class="sub" x="440" y="347" text-anchor="middle">20</text>
+  <text class="sub" x="540" y="347" text-anchor="middle">40</text>
+  <text class="sub" x="82" y="334" text-anchor="end">0</text>
+  <text class="sub" x="82" y="238" text-anchor="end">4</text>
+  <text class="sub" x="82" y="142" text-anchor="end">8</text>
+  <text class="sub" x="82" y="46" text-anchor="end">12</text>
+  <text class="sub" x="325" y="368" text-anchor="middle">temperature (°C)</text>
+  <text class="sub" x="60" y="24">height (km)</text>
+  <path class="env" d="M490,330 L441.0,306 L446.0,294.0 L411.0,282 L321.0,234 L231.0,162 L221.0,138 L171.0,90 L140,42"/>
+  <path class="par" d="M490,330 L441.0,306 L411.0,282 L351.0,234 L261.0,162 L231.0,138 L171.0,90 L111.0,42"/>
+  <text class="lab" x="238" y="195.6" text-anchor="end">environment</text>
+  <text class="lab" x="304" y="190.8">parcel</text>
+  <text class="sub" x="360" y="219.6">CAPE 1100 J/kg</text>
+  <text class="sub" x="460" y="295.2">CIN 66 J/kg</text>
 </svg>
 :::
 
