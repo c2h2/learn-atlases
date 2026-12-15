@@ -125,10 +125,10 @@
     {
       "year": 1970,
       "title": "Nitrogen oxides catalyse ozone loss",
-      "detail": "Paul Crutzen and Gösta Nordlund, and independently Shih-Chieh Liu and colleagues, calculate the odd-nitrogen catalytic cycle and show that nitrous oxide from the soil is its stratospheric source, so that the ozone layer is sensitive to the nitrogen cycle of the surface.",
+      "detail": "Paul Crutzen shows that the nitrogen oxides catalytically destroy ozone and that nitrous oxide from the soil is their stratospheric source, so that the ozone layer is sensitive to the nitrogen cycle of the surface; in 1971 Harold Johnston warns that the exhaust of a fleet of supersonic aircraft could do the same.",
       "people": [
         "Paul Crutzen",
-        "Shih-Chieh Liu"
+        "Harold Johnston"
       ]
     },
     {
@@ -143,7 +143,7 @@
     {
       "year": 1985,
       "title": "The ozone hole is reported",
-      "detail": "Joseph Farman, Brian Gardiner and Jonathan Shanklin report in *Nature* that total ozone over Halley Bay in October has fallen by 40 % since 1977, and suggest a chlorine mechanism involving the polar stratosphere; the satellite record, already showing the same thing, had been filtered out as an instrument error.",
+      "detail": "Joseph Farman, Brian Gardiner and Jonathan Shanklin report in *Nature* that total ozone over Halley Bay in spring has fallen by about a third since the 1960s, and suggest a chlorine mechanism; the satellite instruments had recorded the same low values, but their software had flagged them as suspect.",
       "people": [
         "Joseph Farman",
         "Brian Gardiner",
@@ -153,7 +153,7 @@
     {
       "year": 1986,
       "title": "The mechanism is confirmed",
-      "detail": "Susan Solomon, Garcia, Rowland and Wuebbles show that the heterogeneous chemistry of polar stratospheric clouds converts reservoir chlorine into active forms, and a National Oceanic and Atmospheric Administration–NASA expedition to Chile measures the chlorine monoxide over the Antarctic in the exact pattern the theory predicts.",
+      "detail": "Susan Solomon, Garcia, Rowland and Wuebbles show that the heterogeneous chemistry of polar stratospheric clouds converts reservoir chlorine into active forms; Solomon's ground expedition to McMurdo (1986) and, in 1987, a NASA aircraft campaign flown from Chile, with James Anderson's instrument, measure the chlorine monoxide over the Antarctic in the pattern the theory predicts.",
       "people": [
         "Susan Solomon",
         "Mario Molina",
@@ -163,7 +163,7 @@
     {
       "year": 1987,
       "title": "The Montreal Protocol is agreed",
-      "detail": "Forty-six governments agree to control the production and consumption of the principal ozone-depleting substances; the protocol and its amendments, and the scientific assessments that feed them, become the case study in using an assessed chemical mechanism as the basis of an international agreement.",
+      "detail": "Twenty-four countries and the European Economic Community sign an agreement to control the production and consumption of the principal ozone-depleting substances; the protocol and its amendments, and the scientific assessments that feed them, become the case study in using an assessed chemical mechanism as the basis of an international agreement.",
       "people": []
     },
     {
@@ -181,8 +181,8 @@
       "title": "Nitrous oxide becomes the dominant ozone-depleting emission",
       "detail": "Ravishankara, Daniel and Portmann show that, with the chlorofluorocarbons controlled, nitrous oxide — from agriculture and fertiliser — has become the largest remaining anthropogenic emission of an ozone-depleting substance, an example of the assessment changing as the emissions do.",
       "people": [
-        "A. Ravishankara",
-        "Stephen Daniel"
+        "A. R. Ravishankara",
+        "John S. Daniel"
       ]
     }
   ],
@@ -213,14 +213,14 @@
     },
     {
       "title": "Scientific Assessment of Ozone Depletion: 2022",
-      "authors": "World Meteorological Organization and United Nations Environment Programme, Global Ozone Research and Monitoring Project Report 58",
+      "authors": "World Meteorological Organization and United Nations Environment Programme, Global Ozone Research and Monitoring Project Report No. 278",
       "year": 2023,
       "note": "The quadrennial assessment of the ozone layer, the chlorine and bromine loading and the recovery projections — the model for how to assess a chemical problem."
     },
     {
       "title": "Microphysics of Clouds and Precipitation",
       "authors": "Hans R. Pruppacher and James D. Klett",
-      "year": 2005,
+      "year": 1997,
       "note": "Aerosol activation, cloud processing and the aqueous chemistry that removes gases and particles."
     },
     {
