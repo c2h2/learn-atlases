@@ -158,7 +158,7 @@ title: Radiation's share of the loss from a hot surface in still air
 f: 0.9*5.67*pow(10,-8)*((x+273)+293)*(pow(x+273,2)+pow(293,2)); 7.6; 45
 x: 0, 500
 y: 0, 60
-labels: h_r for epsilon = 0.9 (walls at 20 C); free convection in air, typical; forced convection in air, 3 m/s
+labels: $h_r$ for $\varepsilon = 0.9$ (walls at 20 C); free convection in air, typical; forced convection in air, 3 m/s
 caption: The linearised radiation coefficient $h_r = \epsilon \sigma (T_s + T_{\mathrm{sur}})(T_s^2 + T_{\mathrm{sur}}^2)$ for an emissivity of $0.9$ in a room at $20\ {}^{\circ}\mathrm{C}$, against the surface temperature in Celsius, with two convection levels drawn for comparison. **At $20\ {}^{\circ}\mathrm{C}$, $h_r$ is already $5.1\ \mathrm{W/m^2 K}$ — larger than most free-convection coefficients in air.** It reaches $7.6$ at $100\ {}^{\circ}\mathrm{C}$, $18.3$ at $300\ {}^{\circ}\mathrm{C}$ and $37.2$ at $500\ {}^{\circ}\mathrm{C}$, so **radiation overtakes the typical free-convection level at about $100\ {}^{\circ}\mathrm{C}$ but is still below modest forced convection ($45\ \mathrm{W/m^2 K}$) at $500\ {}^{\circ}\mathrm{C}$**. **A rule of thumb for a designer: below about $100\ {}^{\circ}\mathrm{C}$ in still air, radiation and free convection are of comparable size and both must be counted; above that, radiation is the larger of the two natural mechanisms and grows steeply, while forced convection remains competitive only if the gas is moving.**
 :::
 
@@ -331,7 +331,7 @@ title: Junction temperature against heat-sink resistance, for 45 W in 40 C ambie
 f: 40+45*(1.0+x); 125
 x: 0, 2
 y: 40, 160
-labels: T_j = 40 + 45(1.0 + R_sink); the 125 C junction limit
+labels: $T_j = 40 + 45(1.0 + R_{\mathrm{sink}})$; the 125 C junction limit
 caption: The junction temperature of the module above as a function of the sink-to-ambient resistance it is given, with the fixed $1.0\ \mathrm{K/W}$ of junction-to-case and interface resistance built in and the $125\ {}^{\circ}\mathrm{C}$ limit drawn across. **The line is straight, because the resistances are in series, and its slope is the dissipation: $45\ \mathrm{W}$, or $45\ \mathrm{K}$ per $\mathrm{K/W}$.** It crosses the limit at $R_{\mathrm{sink}} = 0.889\ \mathrm{K/W}$, which is the whole design specification in one number. **Three readings.** The intercept at $R_{\mathrm{sink}} = 0$ is $85\ {}^{\circ}\mathrm{C}$, so **even a perfect heat sink leaves the junction $45\ \mathrm{K}$ above ambient, and no amount of sink can buy back what the package has taken.** The line is steep: $1\ \mathrm{K/W}$ is $45\ \mathrm{K}$, so at $45\ \mathrm{W}$ a $20\ \%$ error in $h$ near the limit is an $8\ \mathrm{K}$ error in $T_j$ — **which is why the accuracy of a convection correlation, typically $\pm 20\ \%$, is a design margin question and not an academic one.** And the only ways to move the line rather than slide along it are to reduce the power, reduce the ambient, or reduce the internal resistances — **which is why real high-power engineering is progressively less about heat sinks and more about packaging, and why the last decade's thermal literature is dominated by lids, solders, thermal interface materials and through-silicon vias.**
 :::
 

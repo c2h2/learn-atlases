@@ -154,7 +154,7 @@ $\tau = 2$：logits $(1, 0.5, 0)$：$2.718, 1.649, 1$，和 $5.367$：$(0.506, 0
 f: exp(3/x)/(exp(3/x)+exp(2.5/x)+exp(1/x)+exp(0.5/x)+exp(0/x)+exp(-1/x)); exp(2.5/x)/(exp(3/x)+exp(2.5/x)+exp(1/x)+exp(0.5/x)+exp(0/x)+exp(-1/x)); exp(1/x)/(exp(3/x)+exp(2.5/x)+exp(1/x)+exp(0.5/x)+exp(0/x)+exp(-1/x)); exp(-1/x)/(exp(3/x)+exp(2.5/x)+exp(1/x)+exp(0.5/x)+exp(0/x)+exp(-1/x))
 x: 0.1, 5
 y: 0, 1
-labels: mat (logit 3); rug (logit 2.5); sofa (logit 1); idea (logit −1)
+labels: mat（logit 3）; rug（logit 2.5）; sofa（logit 1）; idea（logit −1）
 vlines: 1
 caption: 清单示例六个词元中四个（logits $3, 2.5, 1, 0.5, 0, -1$）的概率随温度 $\tau$ 的变化。$\tau = 1$（虚线）时 “mat” 为 $0.53$。$\tau\to0$ 时全部质量归最上面的词元，就是贪心解码；$\tau$ 增大时每个词元——包括荒唐的 “idea”——都逼近 $1/6$。低温度给出安全而重复的文本；高温度给出多样却漂向胡言乱语的文本。
 :::

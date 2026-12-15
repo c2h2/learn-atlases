@@ -62,7 +62,7 @@ f: 303-9.8*min(x,1)-6*max(x-1,0) ; 303-g*x
 x: 0, 10
 y: 190, 310
 sliders: g=7:3:10
-labels: \text{temperature (K)}
+labels: parcel temperature (K); environment temperature (K)
 caption: A parcel of air at $30\ ^\circ\mathrm{C}$ with a lifting condensation level at $1\ \mathrm{km}$, lifted dry-adiabatically below it and moist-adiabatically above it at $6\ \mathrm{K\,km^{-1}}$ (first curve), against an environment whose lapse rate is set by the slider (second curve). Where the parcel curve lies to the warm side of the environment the area is CAPE; where it lies to the cold side, CIN. At the slider's low values the parcel is always cooler and nothing happens; at the middle values it is cooler for the first kilometre and warmer above — the "loaded gun" sounding, in which a lid must be broken before explosive convection follows; at high values the air is unstable from the surface upward and the storms come with the morning heating. The whole difference between a hot still day and a day of hail is the horizontal position of one line.
 :::
 

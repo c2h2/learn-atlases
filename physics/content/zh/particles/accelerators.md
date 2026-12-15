@@ -235,7 +235,7 @@ $$ {#eq-bethe}
 f: 0.1704 (1 + (10^x)^2)/(10^x)^2 (log(2*0.511e6 (10^x)^2/75) - (10^x)^2/(1 + (10^x)^2))
 x: -0.5, 4
 y: 0, 15
-labels: 水中的 −dE/dx, MeV cm^2/g (不含密度修正)
+labels: 水中的 $-\mathrm{d}E/\mathrm{d}x$, MeV cm²/g (不含密度修正)
 caption: 对水单价电荷粒子的贝特公式 [[#eq-bethe]]（$Z/A = 0.555$，$I = 75\,\mathrm{eV}$），对 $\log_{10}(\beta\gamma)$ 作图。找出 $\beta\gamma \approx 3$（$\log_{10}\beta\gamma \approx 0.5$）附近约 $2\,\mathrm{MeV\,cm^2/g}$ 处的极小。左边，粒子慢下来，损失陡升：这就是布拉格峰的由来。右边，它缓慢上升，即"相对论上升"；在真实材料中，密度修正 $\delta$ 把它压平成一个不比极小高多少的平台。由于 $\beta\gamma = p/mc$，同一动量的 π 介子与质子落在这条曲线的不同位置。
 :::
 

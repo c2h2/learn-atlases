@@ -105,7 +105,7 @@ f: (1/(1 + exp(-(x - 21))))^L; 1/(1 + exp(-(x - 21)))
 x: 17, 27
 y: 0, 1
 sliders: L=8:1:30:1
-labels: exact match on an $L$-token answer, $p^L$; per-token accuracy $p$
+labels: $L$ 个词元的答案精确匹配，$p^L$; 逐词元准确率 $p$
 caption: 逐词元准确率 $p$ 随训练算力的 $\log_{10}$ 平滑上升（这里是中心在 $10^{21}$ FLOPs 的 logistic 曲线），以及它对 $L$ 词元答案所隐含的精确匹配准确率 $p^L$。$L = 1$ 时两者重合；$L$ 增大时，精确匹配在更长的时间里贴近零，然后急剧爬升，看上去"涌现"了——尽管模型身上没有发生任何不连续的事。这就是 Schaeffer 等（2023）论证的核心。
 :::
 

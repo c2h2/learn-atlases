@@ -64,7 +64,7 @@ f: k*x; 70; 70 - g; 70 - g - k*log(m)/log(2)
 x: 0, 20
 y: 0, 100
 sliders: k=4:1:8:0.5; g=5:0:15:0.5; m=4:2:10:0.5
-labels: capability against doublings of effective compute; threshold $T$; $T - g$; warning level $W = T - g - k\log_2 m$
+labels: 能力随有效计算量翻倍次数的变化; 阈值 $T$; $T - g$; 预警水平 $W = T - g - k\log_2 m$
 caption: 一条每有效算力翻倍增长 $k$ 点的能力趋势、阈值 $T = 70$，以及[[#prop-buffer]]在引出差距 $g$、评测在算力每次增至 $m$ 倍时给出的预警水位。在默认值（$k = 4$、$g = 5$、$m = 4$）下预警水位为 $57$，约在越过阈值前 $3.2$ 个翻倍处达到。能力增长更快或引出差距更大，都会把预警水位压低；更频繁的评测（更小的 $m$）把它抬高。真实的能力趋势噪声大、会跳变，这些直线表现不出来。
 :::
 
@@ -188,7 +188,7 @@ f: ((1.645*sqrt(a*(1 - a)) + 0.8416*sqrt(x*(1 - x)))/(x - a))^2
 x: 0.05, 0.6
 y: 0, 1000
 sliders: a=0.2:0.01:0.5:0.01
-labels: tasks needed to detect true rate $p_1$ against threshold $p_0 = a$
+labels: 在阈值 $p_0 = a$ 下检测出真实比率 $p_1$ 所需的任务数
 vlines: 0.3
 caption: 按[[#prop-sample]]，在单侧 $5\%$ 检验、$80\%$ 功效下，为检出高于阈值比率 $p_0 = a$ 的真实成功率 $p_1$（横轴）所需的独立任务数。$a = 0.2$ 时，检出 $30\%$ 需要 $109$ 个任务（竖线），检出 $25\%$ 需要 $419$ 个；$p_1$ 逼近阈值时所需数量激增。这条曲线只在 $p_1 > a$ 时有意义。
 :::

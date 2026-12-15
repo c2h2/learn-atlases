@@ -222,7 +222,7 @@ f: (p - 1)/(x + p - 1); (p - 1)/(v*x + p - 1)
 x: 1, 64
 y: 0, 1
 sliders: p=8:2:32:1; v=2:1:8:1
-labels: GPipe / 1F1B; interleaved with $v$ chunks per device
+labels: GPipe / 1F1B; 交错式，每台设备 $v$ 块
 caption: 由[[#eq-bubble]]与[[#prop-interleaved]]得出的流水线气泡比例随每步微批次 $m$ 的变化，阶段数为 $p$。要把气泡压在约 $10\%$ 以内，不交错需要 $m\approx9(p-1)$——$p$ 大时这是很大的全局批次——交错则所需为 $1/v$。
 :::
 

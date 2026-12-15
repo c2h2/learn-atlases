@@ -72,7 +72,7 @@ f: sin(x) + 0.3*sin(7*x); sin(x)*sin(w/2)/(w/2) + 0.3*sin(7*x)*sin(7*w/2)/(7*w/2
 x: -6.3, 6.3
 y: -1.6, 1.6
 sliders: w=0.9:0.05:2:0.05
-labels: signal; after a moving-average filter of width $w$
+labels: 信号; 经宽度为 $w$ 的滑动平均滤波后
 caption: 卷积即滤波。一个含有慢分量与快分量的信号与宽度为$w$的矩形核（滑动平均）做卷积。每个正弦波出来后频率与相位不变，只是乘以频率与$w$之积对应的$\operatorname{sinc}$值：慢波留下，快波被抑制，且在$w = 2\pi/7\approx0.9$处完全消失。因为卷积与平移可交换，正弦函数是它的特征函数——这就是它能按频率分析的原因。
 :::
 
@@ -107,7 +107,7 @@ f: 1 + (k - 1)*x; 1 + (k - 1)*(2^x - 1)
 x: 0, 8
 y: 0, 120
 sliders: k=3:2:7:1
-labels: stride $1$ everywhere; stride $2$ in every layer (or dilations doubling)
+labels: 各层步幅均为 $1$; 每层步幅 $2$（或膨胀率逐层加倍）
 caption: 由[[#eq-receptive]]得到的、大小为$k$的卷积核下感受野边长$r_L$随深度$L$变化的图像。步幅为$1$时每层增长$k - 1$；当每层都让分辨率减半（或保持分辨率、把膨胀加倍）时，增长是几何级的，$1 + (k - 1)(2^L - 1)$。
 :::
 

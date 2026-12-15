@@ -81,7 +81,7 @@ f: (ln(x) + 0.5772)/(k*ln(10) + 0.5772); x/10^k
 x: 1, 10000
 y: 0, 1
 sliders: k=6:3:9:1
-labels: Zipf passwords \lambda_q \approx H_q / H_N; uniform passwords q/N
+labels: Zipf passwords $\lambda_q \approx H_q/H_N$; uniform passwords $q/N$
 caption: The probability $\lambda_q$ of guessing a password in $q$ tries, for $N = 10^k$ possible passwords, under the Zipf model of [[#ex-guessing]] (approximating $H_n \approx \ln n + 0.5772$) and under a uniform distribution. Increase $k$: the uniform curve collapses towards zero, because a bigger space really helps when users choose uniformly, but the Zipf curve barely moves — with skewed choices most of the risk is in the first few thousand guesses, which is why blocklists of common passwords matter more than the size of the space.
 :::
 

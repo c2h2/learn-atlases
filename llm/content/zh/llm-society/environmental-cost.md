@@ -97,7 +97,7 @@ emissions (tCO2e) by grid intensity and utilisation:
 f: 3406*x
 x: 0, 0.8
 y: 0, 3000
-labels: emissions (tCO_2e) at 40% utilisation
+labels: 利用率 40% 时的排放量（tCO₂e）
 points: 0.4,1362; 0.03,102
 caption: [[#ex-training]] 那次训练（$3{,}406$ MWh）的排放随电网碳强度（每 kWh 的 kg CO$_2$e）的变化。标记的两点是化石能源为主的电网（$0.4$）与低碳电网（$0.03$）。同一次训练在不同电网上的排放相差一个数量级以上；取不同的利用率 $u$ 只是把整条线按 $0.4/u$ 缩放，影响要小得多（见清单中的表）。
 :::
@@ -139,7 +139,7 @@ f: 3400 + q*0.3*x/1000; 3400
 x: 0, 365
 y: 0, 15000
 sliders: q=100:1:1000:1
-labels: cumulative energy, training + inference (MWh); training alone
+labels: 累计能耗，训练加推理（MWh）; 仅训练
 caption: [[#ex-training]] 那次训练加上按每次查询 $0.3$ Wh 的推理之后的累计能耗（MWh），随部署天数的变化；$q$ 为每天查询量（百万次，滑块）。按每天 $1$ 亿次查询，推理约 $113$ 天后超过训练（[[#ex-breakeven]]）；每天 $10$ 亿次则 $11$ 天。
 :::
 

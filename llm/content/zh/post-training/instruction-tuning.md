@@ -93,7 +93,7 @@ f: x/(x+a); 0.5 + 0*x
 x: 1, 500
 y: 0, 1
 sliders: a=100:1:500:1
-labels: weight under token averaging; weight under sequence averaging
+labels: 按词元平均时的权重; 按序列平均时的权重
 caption: 两条样例的批次中，长度为 $x$ 词元的样例在另一条长度为 $a$ 时的权重。按词元平均（[[#prop-weights]]）下权重为 $x/(x + a)$：一条 $4$ 词元的回答与一条 $60$ 词元的回答同批时只分到 $\frac{1}{16}$ 的梯度。按序列平均时，无论长度如何，两者各分一半。
 :::
 

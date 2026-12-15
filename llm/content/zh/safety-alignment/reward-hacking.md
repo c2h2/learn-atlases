@@ -92,7 +92,7 @@ x: 0, 30
 y: 0, 8
 sliders: n=1:1:30:1
 hlines: 1
-labels: Gaussian error, $e^{2x}$; Student-$t$ error with $\nu = n$ degrees of freedom
+labels: 高斯误差，$e^{2x}$; 自由度 $\nu = n$ 的学生 $t$ 误差
 caption: 似然比 $f_U(x - 1)/f_U(x + 1)$——代理分数 $x$ 在多大程度上偏向"优秀"（$V = 1$）而非"糟糕"（$V = -1$）——分别对高斯误差（几乎立即冲出图顶）与 Student-$t$ 误差（$n = 1$ 即 Cauchy 分布）画出。对重尾误差，比值在适中的分数处达到峰值，然后衰减回 $1$：极高的分数几乎不携带关于质量的信息。调大 $\nu$ 会减轻尾部，并把峰值推向右上方；当 $\nu\to\infty$ 时 $t$ 分布趋于高斯。
 :::
 
@@ -104,7 +104,7 @@ x: -3, 30
 y: -0.1, 0.4
 sliders: c=1:0.2:3:0.1
 hlines: 0
-labels: $\E[V\mid X > t]$, $V$ uniform on $[-1, 1]$, Cauchy error of scale $c$
+labels: $\E[V\mid X > t]$，$V$ 在 $[-1, 1]$ 上均匀分布，柯西误差的尺度为 $c$
 caption: 当代理的误差重尾时，所有超过代理阈值 $t$ 的东西的平均真实值（[[#thm-heavy]]）。$c = 1$ 时它在 $t = 0.6$ 附近升到约 $0.21$，随后衰减到 $0$——随机挑选的价值——大致按 $1/(3t)$ 衰减。噪声更大的代理（$c$ 更大）峰值更低、来得更晚。若是高斯误差，同一量会稳步升向 $1$。
 :::
 

@@ -78,7 +78,7 @@ f: (1/(1 + s^2))*x; x
 x: -4, 4
 y: -4, 4
 sliders: s=1:0:3:0.05
-labels: $\E[V\mid X = x]$ with error sd $\sigma_U = s$; the proxy itself, $x$
+labels: 误差标准差 $\sigma_U = s$ 时的 $\E[V\mid X = x]$; 代理指标本身，$x$
 caption: $\sigma_V = 1$ 的回归式古德哈特（[[#prop-regressional]]）。代理分数为 $x$ 的项，其期望真实价值是该分数的 $1/(1 + s^2)$ 这一比例。$s = 1$ 时（代理误差与信号一样大），表面改进中有一半是真的；$s = 2$ 时只有五分之一。$s = 0$ 时代理是精确的，两条线重合。
 :::
 

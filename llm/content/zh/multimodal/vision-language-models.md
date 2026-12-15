@@ -170,7 +170,7 @@ f: ceil(x/28)*ceil(x*r/28); (ceil(x/336)*ceil(x*r/336) + 1)*576
 x: 300, 3000
 y: 0, 20000
 sliders: r=1:0.25:3:0.05
-labels: native resolution, $28$ px per token; tiles of $336$ px with $576$ tokens each, plus thumbnail
+labels: 原生分辨率，每词元 $28$ px; $336$ px 的图块，每块 $576$ 个词元，外加缩略图
 caption: 视觉词元数随图像高度 $x$（像素）的变化，图像宽度为 $r\cdot x$。原生分辨率编码随面积平滑增长；切块按整块切片成台阶增长（这里没有真实系统会做的缩小与封顶）。无论如何，开销与像素数成正比——这就是 VLM 要为每张图像限定最大像素数或切片数的原因，也是视频（许多帧图像）通常在时间上和空间上下采样的原因。
 :::
 

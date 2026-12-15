@@ -163,7 +163,7 @@ f: max(0, min(x/w, 0.1 + 0.45*(1 + cos(pi*(x - w)/(100 - w))))); max(0, min(x/w,
 x: 0, 100
 y: 0, 1.1
 sliders: w=5:1:30:1
-labels: warm-up then cosine to $10\%$; warm-up–stable–decay
+labels: 预热后余弦衰减到 $10\%$; 预热–稳定–衰减
 caption: 在 $100$（千）步上的两种调度，以 $\eta_{\max}$ 的分数表示，预热 $w$ 步。余弦调度在预热结束后立刻开始衰减；WSD 把峰值保持到最后 $20\%$ 才线性衰减。WSD 的运行可以在任意时刻停下并转入衰减，所以在最终训练长度事先不固定时很方便。
 :::
 

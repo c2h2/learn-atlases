@@ -27,7 +27,7 @@
 f: x/(61035 + x); 2*x/(61035 + 2*x)
 x: 0, 262144
 y: 0, 1
-labels: share of prefill FLOPs in attention; share of decode FLOPs in attention
+labels: 预填充中注意力占 FLOPs 的比例; 解码中注意力占 FLOPs 的比例
 vlines: 61035; 30518
 caption: 注意力占 FLOPs 的比例，随提示长度$P$（预填充，$LdP/(N + LdP)$）或上下文长度$t$（解码，$2Ldt/(N + 2Ldt)$）的变化，取$N = 8\times10^9$、$L = 32$、$d = 4096$。虚线标出[[#prop-crossover-len]]中的交叉点$N/(Ld)$与$N/(2Ld)$。越过它们，注意力就成了主要开销，而它在预填充中的二次增长决定了长文档的首词元时间。
 :::

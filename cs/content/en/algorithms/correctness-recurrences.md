@@ -364,7 +364,7 @@ The figure compares the solutions of three recurrences with $a = 2$, $b = 2$, an
 f: 2*x - 1; x*log(x)/log(2) + x; 2*x^2 - x
 x: 1, 64
 y: 0, 1000
-labels: T = 2T(n/2) + 1 \;\Rightarrow\; 2n - 1; T = 2T(n/2) + n \;\Rightarrow\; n\log n + n; T = 2T(n/2) + n^2 \;\Rightarrow\; 2n^2 - n
+labels: T = 2T(n/2) + 1 \ \Rightarrow\  2n - 1; T = 2T(n/2) + n \ \Rightarrow\  n\log n + n; T = 2T(n/2) + n^2 \ \Rightarrow\  2n^2 - n
 points: 8,15; 16,31; 8,32; 16,80; 8,120; 16,496
 caption: Exact solutions for $n$ a power of $2$ and $T(1) = 1$ of three recurrences with the same split ($a = b = 2$, watershed $n^{\log_2 2} = n$). With $f = 1$ the leaves dominate (case 1, $\Theta(n)$); with $f = n$ all levels are equal (case 2, $\Theta(n\log n)$); with $f = n^2$ the root dominates (case 3, $\Theta(n^2)$). The dots are values computed from the recurrences at $n = 8$ and $16$. Hover to compare the curves at larger $n$.
 :::

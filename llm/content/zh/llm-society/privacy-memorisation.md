@@ -98,7 +98,7 @@ f: e/2*exp(-e*abs(x)); e/2*exp(-e*abs(x - 1))
 x: -6, 7
 y: 0, 1.05
 sliders: e=1:0.1:2:0.05
-labels: output density without Alice (count 0 + noise); with Alice (count 1 + noise)
+labels: 不含 Alice 的输出密度（计数 0 + 噪声）; 含 Alice（计数 1 + 噪声）
 caption: 敏感性为$1$的计数上的拉普拉斯机制，隐私参数为$\varepsilon$（滑块$e$）。两条密度是在相邻数据集上的输出。它们在任一点处的比都不超过$e^{\varepsilon}$，因此无论怎样观察输出，至多只能把"Alice 在数据中"这一事件的赔率乘以不超过该因子的倍数。$\varepsilon$小：两曲线几乎重合（隐私强，回答噪声大）。$\varepsilon$大：曲线分开（回答准确，隐私弱）。
 :::
 

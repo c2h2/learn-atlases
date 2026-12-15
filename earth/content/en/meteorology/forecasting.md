@@ -30,7 +30,7 @@ f: e0*exp(x/2.9) ; 100
 x: 0, 20
 y: 0, 110
 sliders: e0=1:0.1:20
-labels: \text{error (per cent of climatological variability)}
+labels: error (per cent of climatological variability); no more information than the average
 caption: The growth of forecast error, as a fraction of the climatological variability, from an initial error set by the slider, with the two-day doubling time of the proposition and the horizontal line at the point where the forecast has no more information than the season's average. The curves are all the same shape and differ only in where they start, which is the whole story of the last forty years of forecasting: better observations and better assimilation have moved the curves to the right by a roughly constant amount, and the improvement per year has been steady at about one day of skill per decade. The practical horizon, taken as the point where the anomaly correlation of the $500\ \mathrm{hPa}$ pattern falls below $0.6$, is now $8.5$ days in the Northern Hemisphere and $7.5$ in the Southern, and the theoretical wall at two weeks has not moved at all.
 :::
 

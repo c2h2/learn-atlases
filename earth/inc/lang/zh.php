@@ -306,4 +306,5 @@ return [
     'Energy balance and feedbacks' => '能量平衡与反馈',
     'Waves, cycles and diffusion' => '波动、周期与扩散',
     'Data, trends and uncertainty' => '数据、趋势与不确定性',
+    'Figure' => '图',
 ] + (is_file(__DIR__ . '/zh-figures.php') ? require __DIR__ . '/zh-figures.php' : []);

@@ -243,7 +243,7 @@ f: 4*(x^-12 - x^-6); (4*(x^-12 - x^-6) - 4*(c^-12 - c^-6))*heaviside(c - x); 24*
 x: 0.9, 3
 y: -2.5, 3
 sliders: c=2.5:1.2:3:0.05
-labels: u(r); truncated and shifted at r_c; force −u′(r)
+labels: u(r); truncated and shifted at $r_c$; force −u′(r)
 caption: The Lennard-Jones potential in reduced units, the version cut off and shifted at $r_c$, and the force. The force changes sign at $r = 2^{1/6} \approx 1.12$, the bottom of the well. Drag $r_c$ down towards $1.2$ and watch the shifted well become shallower: a short cut-off changes the model, not only the cost. At $r_c = 2.5$ the shifted and unshifted curves are almost indistinguishable at this scale.
 :::
 

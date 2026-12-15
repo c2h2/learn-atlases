@@ -123,7 +123,7 @@ f: 0.1/sqrt(1 - x); 1 + 0*x
 x: 0.9, 0.9995
 y: 0, 5
 vlines: 0.95; 0.999
-labels: first update after quiet period, $(1-\beta_1)/\sqrt{1-\beta_2}$; steady-state scale
+labels: 平静期后的首次更新，$(1-\beta_1)/\sqrt{1-\beta_2}$; 稳态尺度
 caption: $\beta_1 = 0.9$时[[#prop-adam-burst]]给出的长时间平静期后第一个大梯度的 Adam 更新大小（以学习率计），随$\beta_2$变化。竖线标出语言模型预训练常用的$0.95$与库默认值$0.999$。$\beta_2$很高时，不常激活的参数——比如罕见词元的嵌入——会做出过大的跳跃。
 :::
 

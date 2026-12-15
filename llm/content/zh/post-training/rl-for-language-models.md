@@ -148,7 +148,7 @@ f: 0.75*(2.1875 + (12.75 - x)^2) - 0.546875
 x: 0, 20
 y: 0, 130
 points: 0,123.016; 12.75,1.094
-labels: total variance of $(R - b)\,\nabla\log\pi$
+labels: $(R - b)\,\nabla\log\pi$ 的总方差
 caption: 下方程序那个四臂老虎机在均匀策略下，单样本策略梯度估计的总方差随常数基线 $b$ 的变化。不加基线（$b = 0$）时方差是 $123.0$；取 $b = \E[R] = 12.75$ 时是 $1.09$，缩小一百倍，而估计量的均值对一切 $b$ 都相同。这里每个动作都有 $\lVert\mathbf{g}\rVert^2 = 0.75$，因此[[#prop-best-baseline]]的最佳基线恰好就是 $\E[R]$。
 :::
 
@@ -306,7 +306,7 @@ f: min(x*A, clamp(x, 1 - c, 1 + c)*A); x*A
 x: 0, 2
 y: -2.5, 2.5
 sliders: A=1:-2:2:0.1; c=0.2:0.05:0.5:0.05
-labels: clipped objective $L^{\mathrm{CLIP}}$; unclipped $\rho\hat A$
+labels: 裁剪后的目标 $L^{\mathrm{CLIP}}$; 未裁剪的 $\rho\hat A$
 vlines: 1
 caption: 单个样本的 PPO 目标作为概率比值 $\rho = \pi_\theta/\pi_{\text{old}}$ 的函数，优势为 $\hat A$，截断参数为 $\varepsilon$（滑块 $c$）。$\hat A > 0$ 时，目标随 $\rho$ 上升到 $1+\varepsilon$，此后变平；$\hat A < 0$ 时（把 $A$ 拖到零以下）在 $1-\varepsilon$ 以下是平的。在策略朝优势反方向移动的那一侧，截断与未截断的曲线重合，因此梯度会拉回来。
 :::

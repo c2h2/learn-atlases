@@ -187,7 +187,7 @@ f: x*log(10)/l
 x: 0, 16
 y: 0, 45
 sliders: l=0.906:0.2:2:0.01
-labels: forecast time to grow from 10^(−digits) to 1
+labels: forecast time to grow from $10^{-\mathrm{digits}}$ to 1
 caption: The predictability time $t = \ln(1/d_0)/\lambda$ against the number of correct initial digits, $-\log_{10} d_0$, for the Lorenz exponent $\lambda = 0.906$. Each extra digit buys only $\ln 10/\lambda \approx 2.5$ time units, about three circuits of a lobe of the attractor. Drag $\lambda$ to see how a faster exponent shortens every forecast in proportion.
 :::
 

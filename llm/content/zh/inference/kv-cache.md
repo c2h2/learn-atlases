@@ -50,7 +50,7 @@ f: 60e9/(16384*g*1000*x); 60e9/(16384*32*1000*x)
 x: 1, 32
 y: 0, 200
 sliders: g=8:1:32:1
-labels: grouped-query ($g$ key–value heads); full multi-head ($32$ heads)
+labels: 分组查询（$g$ 个键值头）; 完整多头（$32$ 个头）
 caption: $60$ GB 缓存显存中能容纳的并发序列条数随序列长度（以千词元计）的变化，模型同 [[#ex-kv-weights]]（$32$层、头维$128$、bfloat16）。条数按$1/T$下降；把键值头个数除以$g$，条数就乘以$g$。长上下文很快就让每块设备只剩几席之位。
 :::
 

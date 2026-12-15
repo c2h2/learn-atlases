@@ -313,7 +313,7 @@ f: L/x + x; L
 x: 1, 64
 y: 0, 70
 sliders: L=48:4:64:4
-labels: stored activations with checkpoints every $k$ layers; without checkpointing
+labels: 每 $k$ 层设一个检查点时存储的激活; 不设检查点
 caption: 长度为$L$的链的存储激活数峰值$L/k + k$对检查点间距$k$的图像，与全部保存时的$L$相对照。最小值$2\sqrt L$在$k = \sqrt L$处：$L = 64$时只需$16$个激活而不是$64$个，代价是重算一次前向传播。
 :::
 

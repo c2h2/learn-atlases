@@ -33,7 +33,7 @@
 f: 6.1+log10(x/1.2)
 x: 10, 40
 y: 6.9, 7.6
-labels: \text{[HCO}_3^-\text{]mmol/L，pCO}_2 = 40\text{)},\ \text{pH}
+labels: \text{pH，横轴 [HCO}_3^-\text{]（mmol/L），pCO}_2 = 40
 caption: pCO₂恒为40的Henderson–Hasselbalch曲线：pH随碳酸氢盐对数上升——一毫摩尔碱在高碳酸氢盐处移动的pH远小于酸中毒区间，开放系统的缓冲画成了几何。让pCO₂移动再读同一曲线，就是血气仪里的每张图码，而临床酸中毒区间（x≈10–18，pH 7.10–7.30）正是对数斜率与患者通气最陡的地方。
 :::
 

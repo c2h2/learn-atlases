@@ -218,7 +218,7 @@ f: x*(a - b*x); x*(c - k*log(x))
 x: 0.01, 10
 y: -2, 6
 sliders: a=1.5:0.2:3:0.1; b=0.15:0.02:0.5:0.01; c=1.2:0.2:3:0.1; k=0.5:0.1:1.5:0.05
-labels: best-of-$n$ gold reward $d(\alpha - \beta d)$; RL gold reward $d(\alpha - \beta\log d)$
+labels: best-of-$n$ 的真实奖励 $d(\alpha - \beta d)$; 强化学习的真实奖励 $d(\alpha - \beta\log d)$
 caption: Gao 等（2023）的拟合形式[[#eq-gao]]，取有代表性的系数，横轴为 $d = \sqrt{\mathrm{KL}}$（单位纳特$^{1/2}$）。$a = 1.5$、$b = 0.15$ 时，best-of-$n$ 曲线在 $d = 5$ 处达峰（$\mathrm{KL} = 25$ 纳特，远超任何实际的 $n$，best-of-$1000$ 不过 $5.9$ 纳特）；$c = 1.2$、$k = 0.5$ 时 RL 曲线在 $d = e^{1.4} = 4.1$ 处达峰。把 $b$ 与 $k$ 调小——在他们的实验里对应更大的代理奖励模型——峰值右移。
 :::
 

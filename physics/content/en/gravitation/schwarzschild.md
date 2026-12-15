@@ -173,7 +173,7 @@ f: -1/x + L^2/(2*x^2) - L^2/x^3; -1/x + L^2/(2*x^2)
 x: 2, 40
 y: -0.08, 0.06
 sliders: L=4:3:5:0.01
-labels: Schwarzschild V_eff / c²; Newtonian V_eff / c²
+labels: Schwarzschild $V_{\mathrm{eff}}/c^2$; Newtonian $V_{\mathrm{eff}}/c^2$
 caption: The effective potential per unit $c^2$, against $r$ in units of $GM/c^2$, for angular momentum $\ell = L\,GM/c$. At $L = 4$ the Schwarzschild curve has a minimum at $r = 12$, a stable circular orbit, and a maximum at $r = 4$, an unstable one; the Newtonian curve rises forever at small $r$. Slide $L$ down: the maximum and minimum approach each other and merge at $r = 6$ when $L = \sqrt{12} = 3.46$. Below that there is no stable circular orbit at all and every particle that comes in falls into the centre.
 :::
 

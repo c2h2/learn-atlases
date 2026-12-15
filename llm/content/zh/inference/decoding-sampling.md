@@ -104,7 +104,7 @@ f: exp(2-a*x)/(exp(2-a*x)+12.049)
 x: 0, 10
 y: 0, 0.5
 sliders: a=0.5:0:2:0.05
-labels: probability of "the" after $c$ occurrences
+labels: 出现 $c$ 次之后“the”的概率
 caption: [[#ex-penalties]]中首位词元的概率随其出现次数$c$的变化，频率惩罚$\alpha_f$可调（滑块；其余七个 logits 固定，其指数和为$12.05$）。$\alpha_f = 0$时保持$0.38$；$\alpha_f = 0.5$时三次出现后跌破$0.1$。若换成存在惩罚，则表现为$c = 1$处的一次性下坠。
 :::
 
@@ -194,7 +194,7 @@ f: x^(1/t)/(x^(1/t)+(1-x)^(1/t)); x
 x: 0, 1
 y: 0, 1
 sliders: t=0.5:0.1:3:0.05
-labels: frequency of answer A at temperature $\tau$; calibrated probability
+labels: 温度为 $\tau$ 时答案 A 的频率; 校准后的概率
 caption: 校准的模型以概率$\pi$相信答案 A（横轴）。在温度$\tau$（滑块）下采样，按曲线上的频率产出 A，见[[#eq-temp-calib]]。$\tau < 1$时，曲线在$\pi > \tfrac12$一侧呈位于对角线上方的 S 形：样本夸大了模型的自信。$\tau = 1$时就是对角线。
 :::
 

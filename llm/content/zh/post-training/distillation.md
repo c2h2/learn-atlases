@@ -29,7 +29,7 @@ $T = 1$ 时：$e^5 : e^2 : e^1 = 148.4 : 7.39 : 2.72$，得 $(0.936, 0.047, 0.01
 f: exp(5/x)/(exp(5/x) + exp(2/x) + exp(1/x)); exp(2/x)/(exp(5/x) + exp(2/x) + exp(1/x)); exp(1/x)/(exp(5/x) + exp(2/x) + exp(1/x))
 x: 0.3, 20
 y: 0, 1
-labels: class with logit $5$; class with logit $2$; class with logit $1$
+labels: logit 为 $5$ 的类; logit 为 $2$ 的类; logit 为 $1$ 的类
 vlines: 1; 4
 caption: 温度 $T$ 逐渐增大时，logits $(5, 2, 1)$ 对应的教师软目标 $\operatorname{softmax}(\mathbf{v}/T)$。$T = 1$（左竖线）时几乎全部质量都在最高类上；$T = 4$（右竖线）时另外两类的排序清晰可见；$T\to\infty$ 时每个类别都趋于 $1/3$，目标携带的信息越来越少。Hinton 等依任务不同使用了大约 $2$ 到 $20$ 的温度。
 :::
@@ -161,7 +161,7 @@ f: (1 - 1/m)^x
 x: 0, 200
 y: 0, 1
 sliders: m=50:2:500:1
-labels: expected diversity remaining $(1 - 1/M)^n$
+labels: 剩余多样性的期望 $(1 - 1/M)^n$
 caption: 经过 $n$ 代对上一代模型 $M$ 个样本的重拟合后，原始方差（高斯）或 Gini 多样性（类别分布）的期望保留比例（[[#prop-gaussian-collapse]]、[[#prop-cat-collapse]]），滑块 $m$ 即 $M$。多样性约在 $0.69M$ 代后减半：只要每一代只见到上一代模型的输出，更大的样本只会延缓崩溃，而不能阻止它。
 :::
 

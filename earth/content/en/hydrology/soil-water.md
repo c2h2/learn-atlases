@@ -85,7 +85,7 @@ The **climate-change** consequence follows directly. A 10 per cent rise in the m
 f: 0.04 + 0.39*(1+(0.0335*x)^1.56)^(-0.359)
 x: 0.1, 1000
 y: 0.04, 0.45
-labels: theta\ (\text{m}^3\text{/m}^3)
+labels: \theta\ (\text{m}^3\text{/m}^3)
 caption: The **soil water retention curve** of a loam from the van Genuchten parameters $\theta_{\mathrm{r}} = 0.04$, $\theta_{\mathrm{s}} = 0.43$, $\alpha = 0.0335\ \mathrm{cm^{-1}}$, $n = 1.56$. The **air entry value** near $\psi = 10$ cm is the suction at which the **largest** pores drain, and the curve is **nearly flat** above it — the soil is **saturated** and holds $0.43\ \mathrm{m^{3}\,m^{-3}}$. Between 10 and 300 cm the curve is **steep**: this is the range in which **gravity drains** the soil, and the water content falls from 0.41 to 0.15 in a day or two. Above 300 cm the curve **flattens** again as only the **smallest** pores retain water, and between 330 cm (**field capacity**) and 15 000 cm (**wilting point**) lies the **available water**. The curve's shape is why a **clay** holds more water at every suction than a **sand** but supplies **less** of it to a plant, and why the **hysteresis** between the **wetting** and **drying** curves — the two branches differ by 10–20 per cent in water content at the same suction — is one of the largest unmodelled sources of error in every land-surface scheme.
 :::
 

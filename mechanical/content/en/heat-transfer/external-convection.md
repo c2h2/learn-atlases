@@ -52,7 +52,7 @@ title: Thermal boundary-layer thickness relative to the velocity layer, against 
 f: pow(10,-x/3); 1
 x: -2.2, 3
 y: 0, 6
-labels: delta_t / delta = Pr^(-1/3); Pr = 1
+labels: $\delta_t/\delta = \mathrm{Pr}^{-1/3}$; Pr = 1
 caption: The ratio of the thermal to the velocity boundary-layer thickness against $\log _ { 1 0 } ( \mathrm { P r } )$ . **Reading left to right: liquid mercury at $\mathrm { P r } = 0 . 0 2 5$ sits at $3 . 4$ on the curve, but that is an extrapolation below the $\mathrm { P r } \gtrsim 0 . 6$ range of the law, and the true ratio is nearer $\mathrm { P r } ^ { - 1 / 2 } \approx 6$ ; air at $0 . 7 1$ sits at $1 . 1 2$ ; water at $6$ sits at $0 . 5 5$ ; ethylene glycol at $1 5 0$ sits at $0 . 1 9$ ; engine oil at $1 5 0 0$ sits at $0 . 0 9$ — a thermal layer eleven times thinner than the layer the fan has to push through.** **The vertical position of the air point is the reason this lesson works at all: for every gas you will meet, the two layers are the same thickness to within an eighth, so the velocity field and the temperature field can be solved with one length scale and the $\mathrm { P r }$ dependence enters only as a gentle correction.** **For oils the whole calculation is the correction, and for liquid metals the thermal boundary layer does not exist in any meaningful sense — heat conducts upstream into the approaching flow, and the correlations for $\mathrm { P r } < 0 . 1$ are a separate literature with separate forms.**
 :::
 
@@ -92,7 +92,7 @@ title: Stanton number against Reynolds number, laminar and turbulent
 f: 0.8347*pow(10,-0.5*x); 0.04651*pow(10,-0.2*x)
 x: 3, 7
 y: 0, 0.03
-labels: laminar, St = 0.835 Re^-0.5; turbulent, St = 0.0465 Re^-0.2
+labels: laminar, St = 0.835 $\mathrm{Re}^{-0.5}$; turbulent, St = 0.0465 $\mathrm{Re}^{-0.2}$
 caption: The Stanton number $\mathrm { S t } = h / ( \rho U c _ { p } )$ for a flat plate in air at $\mathrm { P r } = 0 . 7 1$ , plotted against $\log _ { 1 0 } \mathrm { R e } _ { L }$ . **Multiplying either curve by $\mathrm { P r } ^ { 2 / 3 }$ gives $C _ { f } / 2$ exactly, which is the Chilton-Colburn analogy read off a graph.** **The two straight lines are the two power laws, and they cross at $\mathrm { R e } \approx 1 . 5 \times 1 0 ^ { 4 }$ — below which a turbulent boundary layer would be the worse heat exchanger, and above which it is the better one.** **Since real transition sits near $5 \times 1 0 ^ { 5 }$ , the turbulent line only ever applies where it already wins: at $\mathrm { R e } = 1 0 ^ { 6 }$ the turbulent plate transfers $3 . 5$ times as much heat as a laminar plate of the same length, and drags $3 . 5$ times as much.** **The two ratios being equal is not a coincidence but the content of the analogy, and it is the whole bargain in one number — turbulence buys heat transfer at a price in pumping power at an exchange rate of one for one, which is why trips, roughness and vortex generators are fitted only where the heat transfer is worth more than the fan.**
 :::
 
@@ -156,7 +156,7 @@ title: Local heat-transfer coefficient against distance from the leading edge
 f: 87.25*pow(x,-0.5); 33.29*pow(x,-0.2)
 x: 10, 1000
 y: 0, 30
-labels: laminar, h = 2.76 x^-1/2; turbulent, h = 8.36 x^-1/5
+labels: laminar, h = 2.76 $x^{-1/2}$; turbulent, h = 8.36 $x^{-1/5}$
 caption: Local $h$ for a flat plate in air at $2 \ \mathrm { m / s }$ and $2 5 \ \mathrm { ^ \circ C }$ , against distance from the leading edge in millimetres. **The laminar curve is the steep one, and it is honest only up to $\mathrm { R e } _ { x } = 5 \times 1 0 ^ { 5 }$ , which at this speed is $x = 3 . 9 \ \mathrm { m }$ — so the whole curve is laminar and the turbulent curve is a counterfactual.** **Two readings matter. First, the leading $5 0 \ \mathrm { m m }$ of the plate cools per unit area about eight times as hard as the last $5 0 0 \ \mathrm { m m }$ , which is why heat-sink fins are short and many rather than long and few, and why the front row of any array does most of the work. Second, the two curves cross at $x \approx 2 5 \ \mathrm { m m }$ : tripping a boundary layer only pays once it is thick enough that the turbulent coefficient has overtaken the laminar one, which is why vortex generators on a wing sit well back from the leading edge while trips on a heat-transfer model sit within a few millimetres of it.**
 :::
 
@@ -184,7 +184,7 @@ title: Average coefficient against wind speed, laminar and turbulent
 f: 3.902*sqrt(x); 6.004*pow(x,0.8)
 x: 0, 30
 y: 0, 95
-labels: laminar, 3.90 U^1/2; turbulent, 6.00 U^4/5
+labels: laminar, 3.90 $U^{1/2}$; turbulent, 6.00 $U^{4/5}$
 caption: Average $h$ over a $1 \ \mathrm { m }$ flat plate of air at $2 5 \ \mathrm { ^ \circ C }$ , against free-stream speed. **The laminar curve is valid only below $7 . 9 \ \mathrm { m / s }$ , where $\mathrm { R e } _ { L }$ reaches $5 \times 1 0 ^ { 5 }$ ; the turbulent curve is valid only above it; both are drawn beyond their range so that you can see the size of the mistake.** **At $2 \ \mathrm { m / s }$ the two differ by a factor of $1 . 9$ ; at $3 0 \ \mathrm { m / s }$ the laminar extrapolation would have you believe $2 1 \ \mathrm { W / m ^ { 2 } K }$ where the truth is nearer $7 1$ with the leading-edge correction, or $9 1$ without it.** **Read the slopes rather than the numbers: $h \propto U ^ { 1 / 2 }$ laminar and $U ^ { 4 / 5 }$ turbulent means that doubling the fan buys $4 1 \ \ \%$ on a laminar board and $7 4 \ \ \%$ on a turbulent one — and that the cheapest way to double a laminar board's cooling is not more flow but a trip wire.**
 :::
 
@@ -383,7 +383,7 @@ title: Heat-transfer coefficient on a free rotating disc against radius
 f: 74; 679*pow(x,0.6)
 x: 0.05, 0.35
 y: 0, 400
-labels: laminar, h = 74 W/m2K (uniform); turbulent, h = 679 r^0.6
+labels: laminar, h = 74 W/m2K (uniform); turbulent, h = 679 $r^{0.6}$
 caption: A turbine disc at $1 2 { , } 0 0 0 \ \mathrm { rpm }$ in air at $4 0 0 \ \ {} ^ { \circ } \mathrm { C }$ ($\nu = 6 . 3 7 \times 1 0 ^ { - 5 } \ \mathrm { m ^ { 2 } / s }$, $k = 0 . 0 5 0 8 \ \mathrm { W / m \, K }$, $\mathrm { P r } = 0 . 6 8 $). **The horizontal line is the laminar disc: because $\mathrm { N u } \propto r$ and $h = \mathrm { N u } \, k / r$ , the radius cancels and the coefficient is the same at every radius — a rare result, and a useful check on any rotating calculation you ever do.** **The rising curve is the turbulent law, which applies outside the transition radius $r _ { c } = 1 1 3 \ \mathrm { m m }$ : there it gives about $1 8 0$ , rising to $3 0 0 \ \mathrm { W / m ^ { 2 } K }$ at $r = 2 5 0 \ \mathrm { m m }$ . The jump from $7 4$ at $r _ { c }$ is not real — the actual transition is spread over a band of radii — but the factor of two to four between the laminar core and the turbulent rim is.** **Halving the speed moves $r _ { c }$ out by $\sqrt { 2 }$ and drops the turbulent $h$ at a given radius by $2 ^ { 0 . 8 } = 1 . 7 4$ , since $h \propto \omega ^ { 0 . 8 } r ^ { 0 . 6 }$ : on a disc the speed is worth more than the size.**
 :::
 

@@ -126,7 +126,7 @@ f: 100*exp(-0.05*x)
 f: 100*exp(-0.002*x)
 x: 0, 200
 y: 0, 105
-labels: \text{remaining impact (\% of the initial value)}
+labels: oil on a shore, % remaining; acid load of a mine, % remaining
 caption: Schematic comparison; horizontal axis: years after the event. Lower curve: oil on a shore after a spill, falling by 5 % a year (in reality most of it disappears faster, and small remnants stay much longer). Upper curve: the acid load of a mine, falling by 0.2 % a year, so that two-thirds is left after 200 years. Fines and emergency plans suit the first curve; the second needs money set aside for a very long time
 :::
 

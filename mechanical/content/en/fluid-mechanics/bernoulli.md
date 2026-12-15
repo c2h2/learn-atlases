@@ -77,7 +77,7 @@ $$
 f: 0.5961 + 0.0261*pow(x,2) - 0.216*pow(x,8); 1/sqrt(1-pow(x,4))
 x: 0.1, 0.75
 y: 0.5, 1.6
-labels: Cd (corner taps, high Re); approach-velocity factor 1/sqrt(1-beta^4)
+labels: Cd (corner taps, high Re); approach-velocity factor $1/\sqrt{1-\beta^4}$
 caption: Two properties of a concentric orifice plate against the diameter ratio $\beta = d / D$. The lower curve is the discharge coefficient for corner pressure taps at high Reynolds number, $C_d = 0.5961 + 0.0261 \beta^2 - 0.216 \beta^8$, the leading terms of the **Reader-Harris/Gallagher** equation used in **ISO 5167-2**; it stays close to $0.60$ up to $\beta \approx 0.6$ and falls only to $0.59$ at $\beta = 0.75$. The upper curve is the **approach-velocity factor** $E = 1 / \sqrt{1 - \beta^4}$, which multiplies the simple orifice formula and blows up as $\beta \to 1$ — at $\beta = 0.75$ it is $1.21$, and a $1\ \%$ error in $\beta$ there becomes a $0.9\ \%$ error in $E$ on top of the $2\ \%$ error in the bore area. **This is why moderate diameter ratios are preferred**, even though the standard allows $0.1 \le \beta \le 0.75$.
 :::
 

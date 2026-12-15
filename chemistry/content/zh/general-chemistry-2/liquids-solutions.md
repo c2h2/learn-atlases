@@ -71,7 +71,7 @@ f: ln(101.325) + a*1000/8.314*(1/373.15 - x/1000)
 x: 2, 4
 y: -3, 9
 sliders: a=40.7:25:60:0.1
-labels: \text{water, ln(p/kPa) vs 1000/T}
+labels: \text{水，ln(p/kPa) 随 1000/T 的变化}
 caption: 水的线性化克劳修斯–克拉珀龙方程：$\ln(p/\mathrm{kPa})$ 对 $1000/T$ 作图，汽化焓 $\Delta_\mathrm{vap}H$（单位 $\mathrm{kJ\,mol^{-1}}$）由滑块设定。直线被钉在正常沸点处（$1000/T = 2.68$，$\ln p = 4.62$），并随滑块改变斜率 $-\Delta_\mathrm{vap}H/R$ 而绕该点转动。直线越陡（$\Delta_\mathrm{vap}H$ 越大），蒸气压对温度越敏感——这正是为什么水（$40.7\ \mathrm{kJ\,mol^{-1}}$）这类氢键液体有如此陡峭的蒸气压曲线，而乙醚（$26\ \mathrm{kJ\,mol^{-1}}$）这类易挥发液体的曲线却如此平缓。
 :::
 
@@ -110,7 +110,7 @@ f: 101.325*exp(-a*1000/8.314*(1/x - 1/373.15))
 x: 250, 470
 y: 0, 1600
 sliders: a=40.7:25:60:0.1
-labels: \text{p(T)/kPa for water}
+labels: \text{水的 p(T)/kPa}
 caption: 同一信息的指数形式：水的蒸气压（$\mathrm{kPa}$）对热力学温度作图，$\Delta_\mathrm{vap}H$（滑块，$\mathrm{kJ\,mol^{-1}}$）。曲线按构造经过 $373.15\ \mathrm{K}$ 处的 $101.325\ \mathrm{kPa}$，并上升得如此陡峭，以致在 $470\ \mathrm{K}$ 已超过 $1.5\ \mathrm{MPa}$——正是家用高压锅在工作温度下的内部压力。这种指数形状正是为什么室温附近每升高 $10\ \mathrm{K}$，空气能容纳的湿度就变化约 $50\ \%$。
 :::
 
@@ -236,7 +236,7 @@ f: a*1.86*x
 x: 0, 5
 y: 0, 10
 sliders: a=1:1:4:0.01
-labels: \text{freezing-point depression}
+labels: \text{凝固点降低}
 caption: 水溶液的凝固点降低 $\Delta T_\mathrm{f} = i K_\mathrm{f} m$，范特霍夫因子 $i$ 由滑块设定。$i = 1$（葡萄糖、尿素——非电解质）时，$1.0\ \mathrm{mol\,kg^{-1}}$ 溶液在 $-1.86\ ^\circ\mathrm{C}$ 凝固；$i = 1.87$（$0.1\ \mathrm{mol\,kg^{-1}}\ \mathrm{NaCl}$ 实测值）时同样质量摩尔浓度降低 $3.5\ ^\circ\mathrm{C}$。撒盐除冰的队伍和做冰淇淋的师傅就靠这条线的右端过活；汽车水箱则需要整条线，因为 $2\ \mathrm{mol\,kg^{-1}}$ 的*盐*腐蚀性无法接受，而 $10.8\ \mathrm{mol\,kg^{-1}}$ 的乙二醇——$i = 1$、不腐蚀——可保护到 $-20\ ^\circ\mathrm{C}$。
 :::
 

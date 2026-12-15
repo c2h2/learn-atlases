@@ -81,7 +81,7 @@ title: Entry length in diameters against Reynolds number (log scale)
 f: 0.05*10^x; 10
 x: 2, 4.1
 y: 0, 300
-labels: laminar, x_fd/D = 0.05 Re; turbulent, about 10 (and imprecise)
+labels: laminar, $x_{\mathrm{fd}}/D = 0.05\,\mathrm{Re}$; turbulent, about 10 (and imprecise)
 caption: The number of diameters a tube needs before its flow (and, for $\mathrm { P r } \approx 1$, its temperature) is fully developed, against $\log _ { 1 0 } \mathrm { R e }$ . **Read the crossing point: at $\mathrm { R e } \approx 2 0 0$ the laminar and turbulent entry lengths are equal, and above it the laminar tube is the longer one — at $\mathrm { R e } = 5 0 0 0$ a laminar tube needs $2 5 0$ diameters to develop while a turbulent one needs ten.** **The practical reading is the bottom-right of the graph, where almost every real heat exchanger lives: $L / D$ of $2 0$ to $1 0 0$ means turbulent tubes are essentially always fully developed, while laminar tubes are essentially always developing — so the laminar question is never "what is the fully developed $\mathrm { N u }$" but "how much tube have I got".** **For high-Prandtl liquids multiply the laminar line by $\mathrm { P r }$ : the line for oil at $\mathrm { P r } = 5 0 0$ is off the top of this chart everywhere, which is why laminar oil coolers are always designed with entry-region correlations.**
 :::
 

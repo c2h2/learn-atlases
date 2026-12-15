@@ -122,7 +122,7 @@ f: sum(binom(2*floor(x/2)+1, k)*p^k*(1-p)^(2*floor(x/2)+1-k), k, floor(x/2)+1, 2
 x: 0, 101
 y: 0, 1
 sliders: p=0.7:0.3:0.9:0.01
-labels: independent votes, accuracy $p$; mixture: $60\%$ at $0.9$, $40\%$ at $0.4$
+labels: 独立投票，准确率 $p$; 混合：$60\%$ 为 $0.9$，$40\%$ 为 $0.4$
 caption: $n$ 票中多数正确的概率（横轴为 $n$，向下取整为奇数）。第一条曲线是准确率为 $p$ 的独立票（[[#thm-condorcet]]）：$p > 1/2$ 时升到 $1$，$p < 1/2$ 时降到 $0$。第二条是[[#ex-hurt]]的基准：单样本准确率 $0.7$、但票相关（[[#thm-mixture]]）——先在几个样本处达峰，然后降到 $0.6$ 附近。把 $p$ 设为 $0.7$ 可比较两个单样本准确率相同的基准。
 :::
 
@@ -180,7 +180,7 @@ f: 1 - (1 - p)^x; 1 - (1 - p/10)^x
 x: 1, 200
 y: 0, 1
 sliders: p=0.15:0.01:0.6:0.01
-labels: pass@$k$ for one problem, $1-(1-p)^k$; a problem ten times harder
+labels: 单个问题的 pass@$k$，$1-(1-p)^k$; 难十倍的问题
 caption: 单样本成功概率为 $p$ 的题，pass@$k$ 随样本数 $k$ 的曲线；另一条属于一道难十倍的题。在 $k$ 的对数尺度下两条曲线都是 S 形；难题要达到同样的覆盖率，需要的样本约多十倍。一个基准混着难易悬殊的题，它的 pass@$k$ 就是这些曲线的平均——这正是[[reasoning/test-time-scaling]]所研究的、覆盖率缓慢的近似对数线性增长的由来。
 :::
 

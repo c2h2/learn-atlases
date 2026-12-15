@@ -126,7 +126,7 @@ $$
 f: ln(x); (1-pow(x,-0.4))/0.4
 x: 1, 8
 y: 0, 2.4
-labels: isothermal W/mRT1; adiabatic W/mRT1
+labels: 等温 W/mRT1; 绝热 W/mRT1
 caption: 理想气体膨胀的可逆边界功，以 $m R T_1$ 归一化，对体积比 $V_2 / V_1$ 作图。等温曲线是 $\ln \left( V_2 / V_1 \right)$，绝热曲线是 $\left[ 1 - r^{1 - \gamma} \right] / \left( \gamma - 1 \right)$，取 $\gamma = 1.4$。在体积比 $8$ 处，等温膨胀比绝热膨胀多给出 **$47\ \%$** 的功，因为输入的热量维持了压力。同一种气体，体积上相同的始末状态，功却差 $1.47$ 倍——这就是为什么"膨胀功"这个词在路径被说明之前毫无意义。
 :::
 

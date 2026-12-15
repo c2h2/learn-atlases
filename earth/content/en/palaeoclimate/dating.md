@@ -56,7 +56,7 @@ Difference $= 0.3$ kyr with uncertainty $\sqrt{0.4^{2}+0.6^{2}} = 0.72$ kyr — 
 f: 100*exp(-(x-1963)/15)
 x: 1963, 2020
 y: 0, 120
-labels: bomb\ ^{14}\mathrm{C}\ (\%\ \mathrm{above\ natural})
+labels: \text{bomb }^{14}\mathrm{C}\ (\%\ \mathrm{above\ natural})
 caption: The bomb pulse — atmospheric ¹⁴C roughly doubled by 1963, then declined as the ocean and biosphere absorbed the spike (the part sketched here), and the northern-hemisphere curve's shape (rise, peak, fall) is a year-by-year date code: an organism's tissue layer with "105 per cent modern" carbon grew around 1957 or around 2009, and only the curve's slope at those years — plus which hemisphere you are in — decides which.
 :::
 

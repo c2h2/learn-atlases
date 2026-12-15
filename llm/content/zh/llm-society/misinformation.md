@@ -166,7 +166,7 @@ f: 0.5 + t - t^2/2; 0.5
 x: 0, 1
 y: 0.45, 1.02
 sliders: t=0.3:0:1:0.01
-labels: AUROC ceiling at TV = t (curve over x = TV); chance
+labels: TV = t 时的 AUROC 上限（曲线，x = TV）; 随机水平
 points: 0.3,0.755
 caption: 任何检测器所能达到的最佳 AUROC（$\tfrac12 + x - x^2/2$）随机器文本与人类文本之间的全变差距离 $x$ 的变化。标记的点是 $\operatorname{TV} = 0.3$，此时没有检测器能超过 $0.755$。对类人文本的模仿越好，模型就越靠左。
 :::

@@ -34,7 +34,7 @@ x: 0, 50
 y: -6, 6
 sliders: g=1.2:0.5:2:0.01; a=1:0:2:0.05
 hlines: 0
-labels: plain network: $\log_{10}$ of signal size with gain $g$ per layer; pre-norm residual network: $\log_{10}(1 + aL)$
+labels: 普通网络：每层增益为 $g$ 时信号大小的 $\log_{10}$; 前置归一化残差网络：$\log_{10}(1 + aL)$
 caption: 均方信号随深度 $L$ 的变化。普通网络里每层把它乘以[[#eq-propagation]]的增益 $g = d\sigma^2c_\phi$；任何 $g\ne1$ 在这条对数刻度上都是一条直线——$g = 1.32$ 时五十层后就是 $10^6$ 倍。分支看到归一化输入的残差网络里，每个模块*加上*大致恒定的量 $a$，信号只线性增长。反向流动的梯度也是如此。
 :::
 

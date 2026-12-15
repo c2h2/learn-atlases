@@ -65,7 +65,7 @@ x: -1, 5
 y: 0, 1
 sliders: d=2:0:4:0.1
 vlines: 2.054
-labels: fraction of honest outputs audited, $a = 1 - \Phi(\tau)$; fraction of attacks caught, $c = 1 - \Phi(\tau - d')$
+labels: 诚实输出被审计的比例，$a = 1 - \Phi(\tau)$; 攻击被抓住的比例，$c = 1 - \Phi(\tau - d')$
 caption: 可信监控器的审计阈值 $\tau$ 所决定的取舍：监控器的嫌疑分数在诚实输出上为 $\Normal(0, 1)$、在攻击上为 $\Normal(d', 1)$（滑块 $d = d'$）。竖线是审计 $2\%$ 诚实输出的阈值 $\tau = 2.054$；在 $d' = 2$ 下它捕获 $47.9\%$ 的攻击（[[#ex-monitor]]）。更好的监控器（更大的 $d'$）在同样预算下捕获更多攻击；更大的预算把线向左移动。
 :::
 
@@ -83,7 +83,7 @@ f: x/(x + (1 - x)*s); x/(x + (1 - x)*s*(1 - k))
 x: 0, 1
 y: 0, 1
 sliders: s=0.5:0.05:1:0.01; k=0.55:0:0.95:0.01
-labels: safety with auditing only, $c/(c + (1 - c)s)$; with deferral removing a further fraction $k$ of uncaught attacks
+labels: 仅靠审计的安全性，$c/(c + (1 - c)s)$; 再靠移交去掉未抓住的攻击中的比例 $k$
 caption: 当未被捕获的攻击以概率 $s$ 得手时，对反复攻击的策略的安全性（[[#prop-race]]）随每次攻击捕获率 $c$ 的变化。转交给可信模型能使审计漏掉的攻击中的一个比例 $k$ 失去作用：在 $c = 0.479$、$k = 0.55$ 时（[[#ex-monitor]]中把嫌疑前 $10\%$ 转交，移除了未被捕获攻击的 $0.285/0.521$），安全性从 $0.65$ 升到 $0.80$。在捕获率很小时，安全性对 $c$ 极为敏感，这就是监控器质量与审计预算如此重要的原因。
 :::
 

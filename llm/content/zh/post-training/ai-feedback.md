@@ -86,7 +86,7 @@ f: 1/(1 + exp(-(x + b))); 1/(1 + exp(-(x - b))); 0.5*(1/(1 + exp(-(x + b))) + 1/
 x: -5, 5
 y: 0, 1
 sliders: b=0.8:0:3:0.1
-labels: $\mathbf{y}_1$ shown first; $\mathbf{y}_1$ shown second; average of the two probabilities; unbiased $\sigma(\Delta)$
+labels: 先展示 $\mathbf{y}_1$; 后展示 $\mathbf{y}_1$; 两个概率的平均; 无偏的 $\sigma(\Delta)$
 hlines: 0.5
 caption: [[#prop-swap]]模型下带位置偏差的评审：选中 $\mathbf{y}_1$ 的概率作为质量差 $\Delta$ 的函数，分别在它排前（左移 $b$）与排后（右移）两种情形。$\Delta = 0$ 时裁决只取决于次序。两个概率的平均恰好在正确的位置穿过 $\frac12$，但曲线比无偏的那条更平；改为平均对数几率则精确恢复无偏曲线。
 :::
@@ -181,7 +181,7 @@ f: n + (1 - 2*n)/(1 + exp(-x)); 1/(1 + exp(-x))
 x: -6, 6
 y: 0, 1
 sliders: n=0.2:0:0.45:0.01
-labels: observed preference with flip rate $\varepsilon$; noise-free $\sigma(\Delta)$
+labels: 翻转率为 $\varepsilon$ 时观测到的偏好; 无噪声的 $\sigma(\Delta)$
 caption: 每个标签以概率 $\varepsilon$（滑块 $n$）翻转时，观察到的偏好概率对真实奖励差距 $\Delta$ 的曲线（[[#prop-noise]]）。形状与中心不变，只是被挤进 $(\varepsilon, 1 - \varepsilon)$：在这种标签上训练的奖励模型给回复排序的次序不变，差距却更小、且有上限。
 :::
 

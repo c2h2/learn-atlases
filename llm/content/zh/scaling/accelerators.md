@@ -42,7 +42,7 @@ x: -1, 4
 y: -1, 3.3
 sliders: p=500:100:2500:10; b=2:0.5:8:0.1
 vlines: 2.47; 2.18
-labels: H100 SXM (bf16 dense); A100 SXM; your device: $p$ TFLOP/s, $b$ TB/s
+labels: H100 SXM（bf16 稠密）; A100 SXM; 你的设备：$p$ TFLOP/s，$b$ TB/s
 caption: 双对数坐标下的屋顶线：可达 TFLOP/s 的$\log_{10}$随算术强度（每字节 FLOPs）的$\log_{10}$变化，使用厂商公布的稠密 bf16 峰值吞吐与 HBM 带宽（A100 SXM 80 GB，2020；H100 SXM，2022）。竖线标出它们的脊点：每字节$153$与$295$个 FLOPs。只提高$p$而不提高$b$会把脊点右移：更多的工作负载变成访存受限。
 :::
 
@@ -85,7 +85,7 @@ f: min(1, 3.35*x*d/(d + 2*x)/989)
 x: 1, 1024
 y: 0, 1.05
 sliders: d=8192:1024:16384:1024
-labels: fraction of peak for a $b\times d$ by $d\times d$ product
+labels: $b\times d$ 与 $d\times d$ 矩阵相乘时达到峰值的比例
 caption: 由屋顶线[[#eq-roofline]]与[[#prop-intensity-matmul]]的强度$bd/(d + 2b)$得出：$b\times d$乘$d\times d$的线性层施加到$b$个词元上时所能达到的 H100 峰值（稠密 bf16）比例至多多大。脊点以下，利用率与$b$成正比：训练每次矩阵乘法有数千个词元，落在平坦段上；单序列解码则蹲在最左端。
 :::
 

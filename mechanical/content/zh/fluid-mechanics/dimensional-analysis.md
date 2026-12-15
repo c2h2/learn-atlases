@@ -89,7 +89,7 @@ $$
 f: 1/sqrt(x); x
 x: 1, 60
 y: 0, 60
-labels: Froude-similar model speed ratio 1/sqrt(lambda); Reynolds-similar model speed ratio lambda
+labels: 弗劳德相似的模型速度比 1/sqrt(lambda); 雷诺相似的模型速度比 lambda
 caption: 模型试验所需速度随几何比尺$\lambda = L_p / L_m$的变化（同一种流体）。**弗劳德相似**（使$V / \sqrt{g L}$相等）要求模型以$V_m = V_p / \sqrt{\lambda}$运行——模型越小越**慢**；**雷诺相似**（使$\rho V L / \mu$相等）要求$V_m = V_p \lambda$——更**快**，$\lambda = 60$时快$60$倍。**两个要求相互矛盾，在同一种流体中除全尺寸外任何比尺都无法同时满足**，这就是实际模型试验至少在一个无量纲数上是**变态**的原因。船模试验者保持弗劳德数，用摩擦线修正雷诺数；空气动力学家匹配马赫数，并通过对风洞气体增压或降温尽量提高雷诺数；水利工程师保持弗劳德数，并确保模型流动仍是湍流。**使这一选择并不简单的数字：**$\lambda = 30$时，一艘$150\ \mathrm{m}$、$15\ \mathrm{m / s}$船舶的弗劳德相似模型长$5\ \mathrm{m}$，以$2.74\ \mathrm{m / s}$运行，雷诺数为$1.2 \times 10^7$——是湍流，但比原型低$164$倍，所以摩擦修正在外推中占很大部分。
 :::
 

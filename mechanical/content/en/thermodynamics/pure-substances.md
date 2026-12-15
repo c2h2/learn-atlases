@@ -171,7 +171,7 @@ $$
 f: 1-0.494*exp(-3.46*(x-1))-0.367/(1+exp((x-1.036)/0.0198)); 1
 x: 1, 2.4
 y: 0, 1.2
-labels: Z of CO2 at P_r = 1.2; ideal gas
+labels: Z of CO2 at $P_r = 1.2$; ideal gas
 caption: The compressibility factor of carbon dioxide against reduced temperature at a reduced pressure of $1.2$ (about $8.9\ \mathrm{MPa}$), fitted to the reference equation of state. At $T_r = 2$ the gas is ideal to $2\ \%$; at $T_r = 1.03$ ($313\ \mathrm{K}$) $Z$ falls to $0.34$ and the ideal-gas law over-predicts the specific volume by a factor of three. At a lower reduced pressure the dip is much shallower: at $P_r = 0.7$ and the same $T_r$, $Z = 0.74$. The dip is real, not a modelling artefact: near the critical point the attractive forces pull the fluid to a liquid-like density.
 :::
 

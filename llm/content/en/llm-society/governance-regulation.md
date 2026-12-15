@@ -63,7 +63,7 @@ f: 25 - x*log(2)/(t*log(10)); 24
 x: 0, 60
 y: 22, 25.5
 sliders: t=8:4:16:0.5
-labels: log10 of compute needed for the threshold capability; 10^24 FLOPs
+labels: $\log_{10}$ of compute needed for the threshold capability; $10^{24}$ FLOPs
 caption: Compute (as $\log_{10}$ FLOPs) needed to match the capability of a $10^{25}$-FLOP model, against months after the threshold was set, if algorithmic progress halves required compute every $t$ months (slider). At $t = 8$ the line crosses $10^{24}$ after about $27$ months ([[#prop-drift]]). Ho et al. (2024) estimated $t$ at roughly $5$–$14$ months for 2012–2023.
 :::
 

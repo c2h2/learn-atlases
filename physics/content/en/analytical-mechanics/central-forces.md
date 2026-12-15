@@ -127,7 +127,7 @@ f: -1/x + l^2/(2*x^2); -1/x; l^2/(2*x^2)
 x: 0.2, 6
 y: -1.5, 1.5
 sliders: l=1:0.3:1.5:0.01
-labels: U_eff; U = -k/r; centrifugal barrier
+labels: $U_{\mathrm{eff}}$; U = -k/r; centrifugal barrier
 caption: The effective potential for gravity, in units with $k = \mu = 1$, so $U_{\mathrm{eff}} = -1/r + l^2/(2r^2)$. The minimum sits at $r = l^2$, the radius of the circular orbit, where $U_{\mathrm{eff}} = -1/(2l^2)$. Choose an energy between that minimum and zero, a horizontal line, and read off the two turning points: that is a bound ellipse. An energy above zero meets the curve only once, an unbounded hyperbola. Increase $l$ and watch the barrier push the well outward and make it shallower.
 :::
 

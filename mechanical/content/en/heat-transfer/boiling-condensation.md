@@ -79,7 +79,7 @@ title: The boiling curve for water at 1 atm — three straight lines and one cli
 f: 2.85+1.25*x-1000*max(0,x-0.65); 1.69+3*x-1000*max(0,0.65-x)-1000*max(0,x-1.45); 5.12+0.75*(x-2.845)-1000*max(0,2.08-x)
 x: 0,3
 y: 0,7
-labels: log10(dT_e) — superheat in kelvin (0 = 1 K, 1 = 10 K, 2 = 100 K); log10(q'') — W/m2 (6 = 1 MW/m2); natural convection (slope 1.25); nucleate boiling (slope 3); film boiling (slope 3/4)
+labels: natural convection (slope 1.25); nucleate boiling (slope 3); film boiling (slope 3/4)
 caption: Three regimes of pool boiling of water at one atmosphere, drawn as straight lines on log-log axes: natural convection $q \propto \Delta T ^ { 1 . 2 5 }$ , nucleate boiling $q \propto \Delta T ^ { 3 }$ (here $q ^ { \prime \prime } \approx 5 0 \, \Delta T _ { e } ^ { 3 }$ in $\mathrm { W / m ^ { 2 } }$ ), and film boiling $q \propto \Delta T ^ { 3 / 4 }$ (anchored approximately on the quenching example below, between its convection-only and total fluxes). The nucleate line ends at the critical heat flux, $1 . 1 \ \mathrm { M W / m ^ { 2 } }$ at $\Delta T _ { e } \approx 2 8 \ \mathrm { K }$ ; the film-boiling line starts near the Leidenfrost point, about $1 2 0 \ \mathrm { K }$ , at a few tens of $\mathrm { k W / m ^ { 2 } }$ — some thirty times below the CHF — and the gap between them is transition boiling, a region no stable design operates in. **Reading across at a fixed heat flux of $1 0 0 \ \mathrm { k W / m ^ { 2 } }$ : about $1 3 \ \mathrm { K }$ of superheat on the nucleate branch, about $4 8 0 \ \mathrm { K }$ on the film branch.**
 :::
 
@@ -269,7 +269,7 @@ title: Boiling gets better as you drive it; condensation gets worse
 f: 14700*pow(x/10,2); 5310*pow(20/x,0.25)
 x: 2,20
 y: 0,60000
-labels: wall superheat or temperature difference (K) — driving ΔT; heat-transfer coefficient (W/m2 K); nucleate boiling h ~ dT^2; film condensation h ~ dT^-1/4
+labels: nucleate boiling $h \propto \Delta T^{2}$; film condensation $h \propto \Delta T^{-1/4}$
 caption: The two phase-change coefficients against driving temperature difference, for water at one atmosphere. Nucleate boiling (Rohsenow, polished copper, $h = q''/\Delta T \propto \Delta T ^ { 2 }$ , drawn up to roughly the CHF near $2 0 \ \mathrm { K }$ for this surface) strengthens with superheat because more nucleation sites activate; film condensation is Nusselt's $1 \ \mathrm { m }$ vertical wall; film condensation ($h \propto \Delta T ^ { - 1 / 4 }$ ) weakens because a bigger temperature difference grows a thicker insulating liquid film. The condensation curve's rise at the left is the theory failing, not working: as $\Delta T \rightarrow 0$ the Nusselt film becomes vanishingly thin and the wave, shear and gas-diffusion effects it ignores take over.
 :::
 

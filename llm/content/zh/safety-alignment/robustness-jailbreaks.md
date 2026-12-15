@@ -106,7 +106,7 @@ f: 1 - (1 - p)^x; 1 - b/(b + x)
 x: 1, 200
 y: 0, 1
 sliders: p=0.02:0.001:0.2:0.001; b=49:1:100:1
-labels: same success probability $p$ on every behaviour; heterogeneous behaviours, Beta$(1, b)$
+labels: 每种行为的成功概率 $p$ 相同; 各行为不同质，Beta$(1, b)$
 caption: $k$ 次尝试的攻击成功率随尝试次数的变化。上曲线：每个行为的单次成功概率同为 $p$（[[#prop-compound]]）；$p = 0.02$ 时，$50$ 次尝试的成功率为 $64\%$，$100$ 次为 $87\%$。下曲线：各行为的单次概率服从 Beta$(1, b)$ 分布，在默认 $b = 49$ 下均值 $1/(1 + b)$ 恰为 $0.02$（[[#prop-heterogeneous]]）；$50$ 次尝试只达到 $51\%$——有些行为几乎无懈可击，曲线因此爬升得慢得多。真实的攻击标度曲线介于两者之间。
 :::
 

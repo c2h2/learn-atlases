@@ -55,7 +55,7 @@ title: Natural-convection coefficient against temperature rise, laminar and turb
 f: 6.03*pow(x/50,0.25); 6.03*pow(x/50,1/3)
 x: 2, 120
 y: 0, 25
-labels: laminar, h proportional to delta-T^1/4; turbulent, h proportional to delta-T^1/3
+labels: laminar, h proportional to $\Delta T^{1/4}$; turbulent, h proportional to $\Delta T^{1/3}$
 caption: The coefficient of a $1 5 0 \ \mathrm { m m }$ vertical plate in air at $5 0 \ \ {} ^ { \circ } \mathrm { C }$ film temperature, against surface-to-ambient difference. **Both curves pass through $6 . 0 \ \mathrm { W / m ^ { 2 } K }$ at $5 0 \ \mathrm { K }$ and then part: the laminar law is nearly flat, the turbulent law climbs steeply, because in the turbulent regime the whole layer is mixing and $h$ no longer cares about the quiet conduction sublayer.** **The practical reading is the laminar curve's flatness: going from a $2 0 \ \mathrm { K }$ to an $8 0 \ \mathrm { K }$ rise buys only $4 1 \ \ \%$ more coefficient, but $4 \times$ the temperature difference times $1 . 4 1$ times the coefficient is $5 . 7$ times the heat flux — the $\Delta T ^ { 5 / 4 }$ law, and the reason a passive enclosure's heat rating is so sensitive to the temperature you allow it to run at.** **The turbulent curve is drawn for comparison only: this plate would need a temperature difference of thousands of kelvin to reach $\mathrm { R a } = 1 0 ^ { 9 }$ , whereas a $1 \ \mathrm { m }$ wall gets there at about $1 1 \ \mathrm { K }$ — which is why big hot things follow the $\Delta T ^ { 1 / 3 }$ law and small ones do not.**
 :::
 
@@ -276,7 +276,7 @@ title: Channel coefficient and sink conductance against fin spacing (natural con
 f: 28.37/x*pow(576/pow(0.018*pow(x,4),2)+2.873/sqrt(0.018*pow(x,4)),-0.5); 100*28.37/x*pow(576/pow(0.018*pow(x,4),2)+2.873/sqrt(0.018*pow(x,4)),-0.5)/(x+1.5); 5.49
 x: 2, 20
 y: 0, 60
-labels: channel coefficient h(S), W/m2K (Bar-Cohen and Rohsenow); conductance per unit base area with 50 mm fins, W/m2K; isolated plate h_infinity
+labels: channel coefficient h(S), W/m2K (Bar-Cohen and Rohsenow); conductance per unit base area with 50 mm fins, W/m2K; isolated plate $h_\infty$
 caption: Vertical fins $1 0 0 \ \mathrm { m m }$ tall, $1 . 5 \ \mathrm { m m }$ thick and $5 0 \ \mathrm { m m }$ deep, $3 0 \ \mathrm { K }$ above $4 0 \ \ {} ^ { \circ } \mathrm { C }$ air, against fin spacing in millimetres (fin efficiency taken as one). **The lower curve is the channel coefficient: it collapses below about $5 \ \mathrm { m m }$ , where the air in the slot saturates at the fin temperature, and approaches the isolated-plate value $h _ { \infty } \approx 5 . 5 \ \mathrm { W / m ^ { 2 } K }$ above $1 5 \ \mathrm { m m }$ .** **The upper curve is what matters — $h$ times the fin area that fits on a square metre of base — and it peaks at $S \approx 7 . 5$ – $8 \ \mathrm { m m }$ , the Bar-Cohen–Rohsenow optimum $S _ { \text{opt} } = 7 . 4 \ \mathrm { m m }$ .** **Read the flatness: between about $6 . 5$ and $1 0 . 5 \ \mathrm { m m }$ the conductance stays within about $1 0 \ \ \%$ of its peak, less than the uncertainty of the correlation itself.**
 :::
 

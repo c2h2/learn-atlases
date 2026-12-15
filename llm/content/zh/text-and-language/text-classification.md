@@ -233,7 +233,7 @@ f: 2*P*x/(P+x); (P+x)/2
 x: 0, 1
 y: 0, 1
 sliders: P=0.9:0.05:1:0.01
-labels: $F_1$ at precision $P$, against recall; arithmetic mean
+labels: 精确率为 $P$ 时的 $F_1$ 随召回率的变化; 算术平均
 caption: 固定精确率 $P$（滑块）时，$F_1$ 作为召回率（横轴）的函数，与精确率和召回率的算术平均相对照。$P = 0.9$、召回率 $0.1$ 时，算术平均是 $0.5$，而 $F_1$ 只有 $0.18$：调和平均不肯奖励一个几乎什么也没找到的分类器。
 :::
 
@@ -244,7 +244,7 @@ f: 1.96*sqrt(p*(1-p)/x)
 x: 50, 5000
 y: 0, 0.15
 sliders: p=0.9:0.5:0.99:0.01
-labels: half-width of the 95% interval for accuracy $p$ on $n$ test documents
+labels: $n$ 篇测试文档上准确率 $p$ 的 95% 区间半宽
 caption: 测试准确率的正态近似置信区间半宽 $1.96\sqrt{p(1-p)/n}$ 随测试集大小 $n$ 的变化。$300$ 篇文档、准确率 $0.9$ 时它是 $\pm0.034$；要把它减半需要四倍的文档。小测试集上分类器之间一两个百分点的差距常常只是噪声。
 :::
 

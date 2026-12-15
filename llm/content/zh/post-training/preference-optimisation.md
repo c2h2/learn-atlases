@@ -42,7 +42,7 @@ f: exp(-x^2/2)/sqrt(2*pi); exp(-(x - 1/b)^2/2)/sqrt(2*pi)
 x: -4, 8
 y: 0, 0.45
 sliders: b=1:0.2:4:0.05
-labels: reference $\pi_{\mathrm{ref}} = \mathcal{N}(0, 1)$; optimum $\pi^\star$ for $r(y) = y$
+labels: 参考策略 $\pi_{\mathrm{ref}} = \mathcal{N}(0, 1)$; $r(y) = y$ 时的最优策略 $\pi^\star$
 caption: [[#thm-optimal-policy]]在一个连续玩具问题上的倾斜：参考为标准正态，奖励为线性的 $r(y) = y$。此时 $\pi^\star(y)\propto e^{-y^2/2}e^{y/\beta}\propto e^{-(y - 1/\beta)^2/2}$，是一个平移了 $1/\beta$ 的正态分布（滑块 $b = \beta$）：期望奖励为 $1/\beta$，散度为 $1/(2\beta^2)$。$\beta$ 减半，奖励增益翻倍而散度变四倍。
 :::
 

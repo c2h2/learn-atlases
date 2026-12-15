@@ -110,7 +110,7 @@ f: 9.65-10.3*exp(-0.6*x) ; w
 x: 0.2, 6
 y: 0, 12
 sliders: w=8:0:12
-labels: \text{fall speed (m/s)}
+labels: fall speed (m/s); updraught w (m/s)
 caption: The terminal velocity of a raindrop against its diameter, with the horizontal line at an updraught set by the slider. A drop of $0.5\ \mathrm{mm}$ falls at $2\ \mathrm{m\,s^{-1}}$ and survives in any cumulus; a $5\ \mathrm{mm}$ drop falls at $9\ \mathrm{m\,s^{-1}}$ and needs a strong storm to be held up at all. The same curve decides whether hail is possible: a hailstone of $2\ \mathrm{cm}$ falls at about $18\ \mathrm{m\,s^{-1}}$ and one of $5\ \mathrm{cm}$ at $28\ \mathrm{m\,s^{-1}}$, so a stone of the latter size can only be grown in an updraught at least that strong, which on Earth means a supercell. It also sets the size at which drops break up — near $6\ \mathrm{mm}$, where the aerodynamic pressure overcomes the surface tension — which is why the largest raindrops in a tropical downpour are about $5\ \mathrm{mm}$ across and why the drop-size spectrum of every rain on every planet is truncated at the point where fall speed stops increasing.
 :::
 

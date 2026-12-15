@@ -283,7 +283,7 @@ $$ {#eq-compounding}
 f: e*x; x - (1-e)*(1-(1-e)^x)/e
 x: 0, 100
 sliders: e=0.02:0.001:0.2:0.001
-labels: \text{教师强制误差数 } \varepsilon T; free-running, off track after the first error
+labels: \text{教师强制误差数 } \varepsilon T; 自由运行，首次出错后即偏离
 caption: [[#prop-compounding]]最坏情形模型下，长度 $T$ 的输出中错误词元的期望个数。教师强制下的逐词元准确率让误差数线性增长；一旦一个错误使模型脱轨，误差数起初按二次增长，然后逼近 $T$。真实模型能从许多错误中恢复，所以实情介于两条曲线之间，具体在哪里是个经验问题。
 :::
 

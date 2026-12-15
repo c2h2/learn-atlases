@@ -401,7 +401,7 @@ $$
 f: sqrt(1 + x^2); x; x/sqrt(1 + x^2)
 x: 0, 3
 y: 0, 3.2
-labels: 波导模的 ω/ω_c; 光锥线 ω = ck; v_g/c
+labels: 波导模的 $\omega/\omega_c$; 光锥线 ω = ck; v_g/c
 caption: 波导模的色散关系 $\omega = \sqrt{\omega_c^2 + c^2k^2}$，与把 $\omega_p$ 换成 $\omega_c$ 的等离子体相同，单位取 $\omega_c = 1$、$c = 1$（横轴 $ck/\omega_c$）。$k = 0$ 时模停在截止频率上，群速度（斜率，即第三条曲线）为零。$k$ 增大时曲线从上方逼近光锥线，所以相速度 $\omega/k$ 始终在 $c$ 之上，而群速度缓慢爬向 $c$。从图上读出 $10\,\mathrm{GHz}$ 的 WR-90 波导：$\omega/\omega_c = 1.525$ 对应 $ck/\omega_c = 1.15$，那里 $v_g = 0.755c$。
 :::
 

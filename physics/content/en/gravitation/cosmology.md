@@ -298,7 +298,7 @@ f: 14.507*sum((x/200)/sqrt(9.2e-5/((k - 0.5)*x/200)^2 + Om/((k - 0.5)*x/200) + (
 x: 0, 1.5
 y: 0, 25
 sliders: Om=0.315:0.05:1:0.005
-labels: flat universe with matter and Λ, Ω_Λ = 1 − Ω_m; Einstein–de Sitter, matter only
+labels: flat universe with matter and Λ, $\Omega_\Lambda = 1 - \Omega_m$; Einstein–de Sitter, matter only
 caption: Cosmic time in billions of years at which the scale factor reaches $a$, computed from [[#eq-age]] by a 200-point midpoint sum, for $H_0 = 67.4$. At $a = 1$ the Planck curve gives $13.8\,\mathrm{Gyr}$, against $9.7$ for matter alone. Slide $\Omega_m$ up to $1$ and the two curves coincide. Slide it down to $0.2$: the age rises to $15.6\,\mathrm{Gyr}$. Beyond $a = 1$ the $\Lambda$ curve bends over because the expansion accelerates: the universe grows by another half, to $a = 1.5$, in only $6.3\,\mathrm{Gyr}$.
 :::
 

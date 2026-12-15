@@ -93,7 +93,7 @@ f: (1-a^(x+1))/(1-a); 1/(1-a)
 x: 0, 16
 y: 0, 11
 sliders: a=0.8:0.3:0.95:0.01
-labels: expected tokens per target pass; limit $1/(1-\alpha)$
+labels: 目标模型每次前向的期望词元数; 极限 $1/(1-\alpha)$
 caption: 目标模型每趟期望词元数随草稿长度 $\gamma$ 的变化曲线，接受率 $\alpha$ 由滑块控制，来自[[#eq-expected]]。$\gamma = 0$（没有草稿）时每趟产出一个词元。曲线饱和于 $1/(1 - \alpha)$：$\alpha = 0.8$ 时为 $5$ 个词元，$\alpha = 0.9$ 时为 $10$ 个。好的草稿模型比一长串草稿更重要。
 :::
 
@@ -125,7 +125,7 @@ f: (1-a^(x+1))/((1-a)*(x*c+1))
 x: 0, 16
 y: 0, 5
 sliders: a=0.8:0.3:0.95:0.01; c=0.05:0.01:0.5:0.01
-labels: speed-up $S(\alpha, \gamma, c)$
+labels: 加速比 $S(\alpha, \gamma, c)$
 hlines: 1
 caption: 加速比随草稿长度 $\gamma$ 的变化曲线（[[#eq-speedup]]），接受率 $\alpha$ 与相对草稿成本 $c$ 由滑块控制。每条曲线先升后降——当起草时间盖过收益时便开始下落；在 $S = 1$ 线以下，投机解码比朴素解码更慢。最优 $\gamma$ 随 $\alpha$ 增大而增大，随 $c$ 而缩小。
 :::

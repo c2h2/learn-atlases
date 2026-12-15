@@ -183,7 +183,7 @@ $$
 f: 420-12000/x; 300
 x: 100, 900
 y: 250, 450
-labels: fill temperature K; supply temperature K
+labels: 充气终温K; 供气温度K
 caption: 绝热刚性罐由 $300\ \mathrm{K}$ 管路绝热充灌后罐内空气的终温，对终了绝对压力作图，取自 $T_2 = T_i \left[ P_1 + \gamma \left( P_2 - P_1 \right) \right] / P_2$，$P_1 = 100\ \mathrm{kPa}$。罐从大气压开始，所以最先入罐的气体被加热得最厉害，最后入罐的最轻；当初压可忽略时温度渐近于 $\gamma T_i = 420\ \mathrm{K}$。**这条曲线上的每一个点都是一只早上会读数偏低的罐**，而比值 $T_2 / T_i$ 就是一块未加修正的充气压力表把交付质量夸大的份额。
 :::
 

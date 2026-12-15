@@ -251,7 +251,7 @@ f: -(x*(1 - p) + (1 - x)*p)*log2(x*(1 - p) + (1 - x)*p) - (1 - x*(1 - p) - (1 - 
 x: 0.0005, 0.9995
 y: 0, 1
 sliders: p=0.1:0.001:0.5:0.001; e=0.5:0.001:0.999:0.001
-labels: \text{BSC}, I(X;Y); \text{Z-channel}, I(X;Y)
+labels: I\ \text{(BSC)}; I\ \text{(Z-channel)}
 caption: Mutual information $I(X; Y)$ in bits against the input probability $q = P(X = 1)$ (horizontal axis) for a BSC with crossover $p$ (blue) and a Z-channel in which a $1$ becomes $0$ with probability $\varepsilon$ (orange). The BSC curve always peaks at $q = \tfrac12$, by symmetry. The Z-channel peak lies below $\tfrac12$ — it pays to send the unreliable symbol less often. Set $\varepsilon = 0.5$ and find the peak near $q = 0.4$, $I = 0.32$ bits ([[#ex-z-design]]). The height of each peak is the channel's capacity.
 :::
 

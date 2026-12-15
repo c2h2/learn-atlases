@@ -79,7 +79,7 @@ from [[gravitation/schwarzschild]]. As $r \to r_s$ this diverges. Near the horiz
 f: 1/sqrt(1 - 1/x) - 1; 1/(2*x)
 x: 1.01, 6
 y: 0, 3
-labels: exact redshift z of a static emitter; weak-field estimate r_s/(2r)
+labels: exact redshift z of a static emitter; weak-field estimate $r_s/(2r)$
 caption: Redshift $z$ of light from a static emitter at radius $r = x\,r_s$, received far away. At $x = 1.5$, the photon sphere, $z = 0.73$. Move towards the left edge: the exact curve rises without bound as the emitter approaches the horizon, while the weak-field estimate stays finite and is already wrong by a factor of two at $x = 2$. Beyond $x \approx 5$ the two curves are hard to tell apart; for neutron stars, at $x \approx 3$, the difference matters.
 :::
 

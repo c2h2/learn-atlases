@@ -148,7 +148,7 @@ At $B = 0$, $m = 0$ is always a solution. The function $\tanh(T_cm/T)$ is concav
 f: x; tanh(x/t)
 x: -1.5, 1.5
 y: -1.2, 1.2
-labels: m; tanh(m T_c/T)
+labels: m; $\tanh(m T_c/T)$
 sliders: t=1.3:0.2:2:0.01
 caption: The graphical solution of the mean-field equation [[#eq-mean-field]] at zero field, with $t = T/T_c$. Solutions are the crossings of the line $m$ with $\tanh(m/t)$. For $t > 1$ the only crossing is $m = 0$: a paramagnet. Lower $t$ through $1$ and two new crossings appear at $\pm m_0$, growing as $\sqrt{3(1 - t)}$ just below the transition and approaching $\pm1$ as $t\to0$. The two signs are the two directions the magnet may choose: a broken symmetry.
 :::

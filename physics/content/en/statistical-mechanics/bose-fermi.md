@@ -204,7 +204,7 @@ The $T^3$ law is the phonon analogue of the Stefan–Boltzmann $T^4$: at low tem
 f: 3*x^3*sum(((k-0.5)/(200*x))^4*exp((k-0.5)/(200*x))/(exp((k-0.5)/(200*x))-1)^2, k, 1, 200)/(200*x); (0.8/x)^2*exp(0.8/x)/(exp(0.8/x)-1)^2; 1
 x: 0.02, 1.5
 y: 0, 1.1
-labels: Debye; Einstein, Θ_E = 0.8 Θ_D; Dulong–Petit
+labels: Debye; Einstein, $\Theta_E = 0.8\,\Theta_D$; Dulong–Petit
 caption: Heat capacity per $3Nk_B$ against $T/\Theta_D$ for the Debye model (computed by a 200-point midpoint sum) and an Einstein model with $\Theta_E = 0.8\,\Theta_D$, which matches it at high temperature. Above $T \approx \Theta_D$ the two are close to the classical value. Below $T/\Theta_D \approx 0.1$ the Einstein curve collapses exponentially, while the Debye curve falls only like $T^3$: at $T/\Theta_D = 0.05$ it is still $0.0097$, more than three hundred times the Einstein value.
 :::
 

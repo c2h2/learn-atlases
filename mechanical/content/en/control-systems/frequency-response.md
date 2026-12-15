@@ -64,7 +64,7 @@ The modulus margin is the shortest distance from the critical point $\left( - 1 
 f: asin((1-x)/(1+x))*180/pi
 x: 0.02, 1
 y: 0, 90
-labels: phi_max / deg
+labels: $\phi_{\max}\ (^\circ)$
 caption: The maximum phase a lead network can supply, against its pole-to-zero ratio alpha. The curve is flat near alpha of one, which is why a lead is a poor way to buy a large phase boost, and rises only slowly below alpha of 0.2, where the network's gain at its peak-phase frequency, 1 over root alpha, is already above 2.2 and its high-frequency gain 1 over alpha above 5, amplifying sensor noise. The 47 degrees of the worked design corresponds to alpha of 0.155.
 :::
 

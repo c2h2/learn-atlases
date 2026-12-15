@@ -235,7 +235,7 @@ Three features matter in practice. The loss depends on the particle's velocity, 
 f: 0.1704 (1 + (10^x)^2)/(10^x)^2 (log(2*0.511e6 (10^x)^2/75) - (10^x)^2/(1 + (10^x)^2))
 x: -0.5, 4
 y: 0, 15
-labels: −dE/dx in water, MeV cm^2/g (no density correction)
+labels: $-\mathrm{d}E/\mathrm{d}x$ in water, MeV cm²/g (no density correction)
 caption: The Bethe formula [[#eq-bethe]] for a singly charged particle in water ($Z/A = 0.555$, $I = 75\,\mathrm{eV}$) against $\log_{10}(\beta\gamma)$. Find the minimum near $\beta\gamma \approx 3$ ($\log_{10}\beta\gamma \approx 0.5$), at about $2\,\mathrm{MeV\,cm^2/g}$. To the left the loss climbs steeply as the particle slows: the origin of the Bragg peak. To the right it rises slowly, the "relativistic rise"; in real matter the density correction $\delta$ flattens it into a plateau not much above the minimum. Since $\beta\gamma = p/mc$, a pion and a proton of the same momentum sit at different points on this curve.
 :::
 

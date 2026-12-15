@@ -26,10 +26,10 @@ Two rules fire simultaneously. **Fever in a functionally asplenic child is a med
 :::
 
 ::: widget plot
-f: 100*x^2.7/(26^2.7+x^2.7); 100*x^1.8/(33^1.8+x^2.7)*x^0.9/x^0.9
+f: 100*x^2.7/(26^2.7+x^2.7); 100*x^1.8/(33^1.8+x^1.8)
 x: 0, 100
 y: 0, 100
-labels: \text{PO}_2\ \text{(mmHg)},\ \text{\% saturation}
+labels: adult haemoglobin, % saturation; sickle-cell blood, % saturation
 caption: The oxygen-dissociation curves — the adult Hill curve (P50 ≈ 26, n ≈ 2.7) and the right-shifted, less cooperative sickle curve (P50 ≈ 33; and HbF's left shift from weak BPG binding) — the physiologic context of polymerisation: only **deoxygenated** HbS polymerises, so tissue transit, acidosis, fever and hypoventilation all increase the intracellular deoxy fraction and the crisis probability, which is why hypoxaemia, hypothermia and hyperventilating cold contrast become the sickle patient's avoidable harms.
 :::
 ::: example The endurance athlete's haematocrit {#ex-affinity}

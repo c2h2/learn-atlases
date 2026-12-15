@@ -46,7 +46,7 @@ x: 4, 24
 y: 0, 160
 sliders: a=26:10:100:1
 hlines: 40; 80; 128
-labels: bits of a random password of length x
+labels: 长度为 x 的随机口令的比特数
 caption: 从含 $a$ 个符号的字母表中*均匀随机*选取 $x$ 个字符构成的口令的熵 $x \log_2 a$；水平线标出 $40$、$80$ 和 $128$ 比特。把 $a$ 从 $26$（小写字母）移到 $94$（全部可打印 ASCII）：每多一个字符增加 $\log_2 a$ 比特，介于 $4.7$ 到 $6.6$ 之间，所以长度比扩大字母表更有效地换来强度。记住这只是*随机*串的强度；人手工选的等长口令要弱得多。
 :::
 
@@ -81,7 +81,7 @@ f: (ln(x) + 0.5772)/(k*ln(10) + 0.5772); x/10^k
 x: 1, 10000
 y: 0, 1
 sliders: k=6:3:9:1
-labels: Zipf passwords \lambda_q \approx H_q / H_N; uniform passwords q/N
+labels: \text{齐普夫分布的口令 }\lambda_q \approx H_q / H_N; \text{均匀分布的口令 }q/N
 caption: 对 $N = 10^k$ 个可能口令，$q$ 次尝试之内猜中口令的概率 $\lambda_q$：[[#ex-guessing]] 的 Zipf 模型（用 $H_n \approx \ln n + 0.5772$ 近似）与均匀分布。增大 $k$：均匀分布的曲线塌向零，因为当用户均匀选择时更大的空间确实有用；但 Zipf 曲线几乎不动——当选择有偏时，大部分风险都集中在最初几千次猜测里，这就是为什么常见口令黑名单比对空间的大小更重要。
 :::
 

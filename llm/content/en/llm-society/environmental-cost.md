@@ -97,7 +97,7 @@ Utilisation moves the answer by a factor of about $1.7$ across a plausible range
 f: 3406*x
 x: 0, 0.8
 y: 0, 3000
-labels: emissions (tCO_2e) at 40% utilisation
+labels: emissions (tCO₂e) at 40% utilisation
 points: 0.4,1362; 0.03,102
 caption: Emissions of the training run of [[#ex-training]] ($3{,}406$ MWh) against grid carbon intensity in kg CO$_2$e per kWh. The marked points are a fossil-heavy grid ($0.4$) and a low-carbon grid ($0.03$). The same run on different grids differs by more than an order of magnitude; a different utilisation $u$ would scale the whole line by $0.4/u$, a much smaller effect (see the listing's table).
 :::

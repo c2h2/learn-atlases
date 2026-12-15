@@ -65,7 +65,7 @@ f: 1 - (1 - q)^x
 x: 0, 6
 y: 0, 1.05
 sliders: q=0.9:0.05:0.99:0.01
-labels: probability of a valid output within $r$ attempts
+labels: $r$ 次尝试内得到合法输出的概率
 points: 1,0.9; 3,0.999
 caption: $r$ 次独立尝试中至少一次合法的概率 $1 - (1 - q)^r$ 对 $r$ 的曲线。$q = 0.9$ 时三次尝试达到 $0.999$，见 [[#ex-retries]]。即便单次合法率很低，曲线也升得很快——前提是尝试真的独立，而难输入上相关的失败恰恰违背这一点。
 :::

@@ -45,7 +45,7 @@ Astro2020天文学十年调查（2021年发表）中排名第一的大型任务�
 f: 0.000084*x*x
 x: 1, 15
 y: 0, 0.02
-labels: Planet radius (Earth radii), Transit depth (fraction of starlight)
+labels: 凌星深度（占星光的比例）
 caption: 凌星深度按面积比(R_p/R_star)的平方变化：地球凌日为百万分之84，木星为百分之一。2017年发现的半径谷在1.7倍地球半径处（对应0.00024的深度），只有一台连续四年盯着15万颗恒星的空间望远镜才能发现它，原因就在这里。
 :::
 

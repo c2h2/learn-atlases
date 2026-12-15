@@ -55,7 +55,7 @@ $$
 f: 3*x; 1; 0.5625; 0.5
 x: 0, 1
 y: 0, 2
-labels: compressed rows (16-bit values, 32-bit indices); dense; 2:4 (16-bit values, 2-bit indices); ideal (values only, 50%)
+labels: 压缩行（16 位值，32 位索引）; 稠密; 2:4（16 位值，2 位索引）; 理想情形（只存值，50%）
 points: 0.333, 1; 0.5, 1.5
 caption: 相对稠密 16 位矩阵的存储，横轴为密度$\rho$（保留权重的比例），见[[#prop-storage]]。通用稀疏格式只在$\rho = 1/3$以下才胜过稠密（图中已标出）；$\rho = 0.5$时反而大$1.5$倍。2:4 格式恰好存下一半的值、每个值另加$2$比特位置信息，为稠密的$0.5625$，且有硬件支持。
 :::
@@ -263,7 +263,7 @@ $$
 f: 1-exp(-x); 1-exp(-x)*(1+x+x^2/2)
 x: 0, 5
 y: 0, 1
-labels: fraction of weights pruned; fraction of squared norm removed
+labels: 被剪掉的权重比例; 被去掉的平方范数比例
 vlines: 0.693
 caption: 对尺度为$1$的拉普拉斯分布的权重作幅值剪枝，横轴为阈值$u$：$\lvert w\rvert < u$的权重被移除。$u = \ln 2$（虚线）处一半权重消失了，但只占$\sum w^2$的$3.3\%$——即各向同性输入下的误差（[[#prop-criteria]]）。在这一度量下稀疏之所以便宜，是因为多数权重都很小；大语言模型的难处在于输入远非各向同性。
 :::

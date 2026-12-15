@@ -79,7 +79,7 @@ title: 1 atm 下水的沸腾曲线——三条直线和一个悬崖
 f: 2.85+1.25*x-1000*max(0,x-0.65); 1.69+3*x-1000*max(0,0.65-x)-1000*max(0,x-1.45); 5.12+0.75*(x-2.845)-1000*max(0,2.08-x)
 x: 0,3
 y: 0,7
-labels: log10(dT_e) — superheat in kelvin (0 = 1 K, 1 = 10 K, 2 = 100 K); log10(q'') — W/m2 (6 = 1 MW/m2); natural convection (slope 1.25); nucleate boiling (slope 3); film boiling (slope 3/4)
+labels: 自然对流（斜率1.25）; 核态沸腾（斜率3）; 膜态沸腾（斜率3/4）
 caption: 一个大气压下水的大容器沸腾的三个区域，在双对数坐标上画成直线：自然对流$q \propto \Delta T ^ { 1 . 2 5 }$，核态沸腾$q \propto \Delta T ^ { 3 }$（这里$q ^ { \prime \prime } \approx 5 0 \, \Delta T _ { e } ^ { 3 }$，单位$\mathrm { W / m ^ { 2 } }$），以及膜态沸腾$q \propto \Delta T ^ { 3 / 4 }$（大致以下文的淬火算例为基准点，介于其仅对流热流密度与总热流密度之间）。核态沸腾线止于临界热流密度，即$\Delta T _ { e } \approx 2 8 \ \mathrm { K }$处的$1 . 1 \ \mathrm { M W / m ^ { 2 } }$；膜态沸腾线始于莱顿弗罗斯特点附近，约$1 2 0 \ \mathrm { K }$，热流密度为几十$\mathrm { k W / m ^ { 2 } }$——比临界热流密度低约三十倍——两者之间的空档就是过渡沸腾，任何稳定的设计都不在这一区域工作。**在固定热流密度$1 0 0 \ \mathrm { k W / m ^ { 2 } }$处横向读图：核态沸腾支上的过热度约为$1 3 \ \mathrm { K }$，膜态沸腾支上约为$4 8 0 \ \mathrm { K }$。**
 :::
 
@@ -269,7 +269,7 @@ title: 沸腾越驱动越好；凝结越驱动越差
 f: 14700*pow(x/10,2); 5310*pow(20/x,0.25)
 x: 2,20
 y: 0,60000
-labels: wall superheat or temperature difference (K) — driving ΔT; heat-transfer coefficient (W/m2 K); nucleate boiling h ~ dT^2; film condensation h ~ dT^-1/4
+labels: 核态沸腾 $h \propto \Delta T^{2}$; 膜状凝结 $h \propto \Delta T^{-1/4}$
 caption: 一个大气压下水的两种相变表面传热系数随驱动温差的变化。核态沸腾（罗塞诺关联式，抛光铜，$h = q''/\Delta T \propto \Delta T ^ { 2 }$，画到这一表面的临界热流密度附近，约$2 0 \ \mathrm { K }$）随过热度增强，因为有更多汽化核心被激活；膜状凝结取努塞尔的$1 \ \mathrm { m }$竖壁；膜状凝结（$h \propto \Delta T ^ { - 1 / 4 }$）则减弱，因为更大的温差使隔热的液膜长得更厚。凝结曲线在左端的上升是理论失效而非理论有效的表现：当$\Delta T \rightarrow 0$时，努塞尔液膜变得无限薄，它所忽略的波动、剪切和气体扩散效应便占了上风。
 :::
 

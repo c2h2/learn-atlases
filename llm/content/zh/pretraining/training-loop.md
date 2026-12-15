@@ -94,7 +94,7 @@ f: 8.4e22/(n*1e15*x)/86400
 x: 0.1, 0.7
 y: 0, 30
 sliders: n=1024:128:8192:128
-labels: training days for $6ND = 8.4\times10^{22}$ FLOPs
+labels: 完成 $6ND = 8.4\times10^{22}$ FLOPs 所需的训练天数
 caption: 对$n$台每台峰值$10^{15}$ FLOP/s 的设备，[[#ex-compute]]那次运行按[[#eq-time]]得到的训练天数，横轴为 MFU。利用率翻倍，时间与成本都减半，这就是大量工程量花在通信重叠与融合内核上的原因。增加设备只有在 MFU 不下降时才有用，而实际上随着通信增长 MFU 会缓慢下降。
 :::
 
@@ -117,7 +117,7 @@ f: max(0, min(x/5, 0.1 + 0.45*(1 + cos(pi*(x - 5)/95)))); max(0, min(x/5, 1, 0.1
 x: 0, 100
 y: 0, 1.1
 sliders: d=20:5:60:1
-labels: warm-up then cosine to $10\%$; WSD with decay over the last $d\%$
+labels: 预热后余弦衰减到 $10\%$; WSD，最后 $d\%$ 衰减
 caption: 一次运行中学习率占$\eta_{\max}$的比例随步数（步数的百分比）的变化，预热占$5\%$。余弦从预热结束时开始衰减；WSD 保持峰值、在最后$d\%$线性衰减。WSD 运行的损失在平稳阶段高于余弦运行，在衰减段急剧下降，最终落点大致相同——所以 WSD 的中间检查点会低估成品模型的质量，训练过程中做评测时要记住这一点（[[pretraining/in-training-evaluation]]）。
 :::
 

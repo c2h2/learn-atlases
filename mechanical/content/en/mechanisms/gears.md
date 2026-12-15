@@ -57,7 +57,7 @@ title: Radius of the involute against its pressure angle
 f: 1/cos(x*pi/180); 1/cos(14.5*pi/180)
 x: 0, 30
 y: 1, 1.15
-labels: r/r_base, r/r_base at 14.5 degrees
+labels: $r/r_b$; $r/r_b$ at 14.5 degrees
 caption: Every involute is the same curve scaled by its base radius. The rising curve is $r / r_b = 1 / \cos \phi$, the radius at which the local pressure angle of the involute equals $\phi$; the horizontal line marks the 14.5° historical standard, whose pitch circle lies only 3.3% outside its base circle ($r / r_b = 1.033$), against 6.4% for 20°. The closer the pitch circle sits to the base circle, the less involute there is below the pitch line, and the sooner a mating tip runs off its end — the root of the interference limits below.
 :::
 
@@ -381,7 +381,7 @@ title: Safety factor against face width, bending and pitting
 f: 1.0433*sqrt(x/70); 2.591*x/70
 x: 20, 120
 y: 0, 4.5
-labels: pitting S_H, bending S_F
+labels: pitting $S_H$; bending $S_F$
 caption: The two safety factors for the 55 kW pinion against face width, normalised so that 1.0 is the allowable. **The pitting curve is the shallow one — $S_H \propto \sqrt{b}$ — which is why buying surface life with face width is so expensive: doubling the width buys only 41% more contact margin.** The bending curve is $S_F \propto b$, steep and cheap. The curves would cross only at $b \approx 11\ \mathrm{mm}$; over the whole practical range pitting is the lower curve, and it reaches 1.0 at $64\ \mathrm{mm}$ while bending reaches it at $27\ \mathrm{mm}$.
 :::
 
@@ -518,7 +518,7 @@ title: Total contact ratio against helix angle
 f: (sqrt(pow(9+cos(x*pi/180),2)-pow(9*cos(atan(0.36397/cos(x*pi/180))),2))+sqrt(pow(47+cos(x*pi/180),2)-pow(47*cos(atan(0.36397/cos(x*pi/180))),2))-56*sin(atan(0.36397/cos(x*pi/180))))/(pi*cos(atan(0.36397/cos(x*pi/180))))+70*sin(x*pi/180)/(6*pi); (sqrt(pow(9+cos(x*pi/180),2)-pow(9*cos(atan(0.36397/cos(x*pi/180))),2))+sqrt(pow(47+cos(x*pi/180),2)-pow(47*cos(atan(0.36397/cos(x*pi/180))),2))-56*sin(atan(0.36397/cos(x*pi/180))))/(pi*cos(atan(0.36397/cos(x*pi/180))))
 x: 0, 30
 y: 1, 3.6
-labels: total m_p + m_F, transverse m_p
+labels: total $m_p + m_F$; transverse $m_p$
 caption: The $18 / 94$ pair's contact ratio as its helix angle grows, with the tooth counts, face width ($70\ \mathrm{mm}$), normal module (6) and normal pressure angle ($20^{\circ}$) held fixed. **The total rises almost linearly because the face contact ratio $m_F \propto \sin \psi$ dominates**, while the transverse ratio $m_p$ (lower curve) falls slowly, from 1.69 to 1.38 at $30^{\circ}$, as the transverse pressure angle grows. The designer's ceiling is not the curve but the axial thrust, $4\,850\ \mathrm{N}$ at $20^{\circ}$ and growing as $\tan \psi$: single-helical gears commonly use about $15^{\circ}$–$25^{\circ}$, and double-helical gears, whose thrust cancels, go to $30^{\circ}$ and beyond.
 :::
 

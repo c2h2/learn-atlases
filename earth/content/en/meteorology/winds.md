@@ -60,7 +60,7 @@ f: 10*sin(0.525*sin(lat)*x) ; -10*cos(0.525*sin(lat)*x)
 x: 0, 120
 y: -12, 12
 sliders: lat=0.785:0.15:1.5
-labels: \text{wind component (m/s)}
+labels: eastward component (m/s); northward component (m/s)
 caption: The two horizontal components of a wind of $10\ \mathrm{m\,s^{-1}}$ set going with no pressure-gradient force and no friction, at a latitude set by the slider in radians. The wind rotates at the inertial frequency, tracing a circle in velocity space and an inertial circle of radius $V/f$ in the air: $12$ hours for a full turn at the pole, $17$ at $45^\circ$, $46$ at $15^\circ$, and longer still towards the equator. Real air does what this figure shows for a night or two after a front has passed and the friction has gone, and then the pressure field reasserts the balance; but the oscillation is a genuine free mode of the atmosphere, and its frequency is the lowest frequency of the atmosphere's inertia–gravity waves: motions slower than this settle into near-balance, which is why the large-scale atmosphere behaves like a rotating fluid and why weather systems are long-lived.
 :::
 

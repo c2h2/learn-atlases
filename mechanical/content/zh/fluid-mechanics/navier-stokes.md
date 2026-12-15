@@ -113,7 +113,7 @@ $$
 f: exp(-x)*cos(6.2832*0.25 - x); exp(-x)
 x: 0, 4
 y: -0.6, 1.05
-labels: u/U = exp(-y/delta) cos(omega t - y/delta) at omega t = pi/2; envelope exp(-y/delta)
+labels: omega t = pi/2时的 u/U = exp(-y/delta) cos(omega t - y/delta); 包络线 exp(-y/delta)
 caption: 斯托克斯第二问题——一块平板在自身平面内以频率 $\omega$ 在其上流体中做正弦振荡，流体其余部分静止。扰动穿透到深度 $\delta = \sqrt{2 \nu / \omega}$，按 $e^{- y / \delta}$ 衰减，同时**相位滞后 $y / \delta$ 弧度**，所以 $y = \pi \delta$ 处的流体比平板落后半个周期、正朝**反方向**运动——这就是快照中 $\pi \delta$ 与 $2 \pi \delta$ 之间的那个负瓣。**不存在定常状态**：一两个周期之后每一深度处的流动都是周期的，时均整流流对振幅是二阶小量。曲线是精确解 $u / U = e^{- \eta} \cos \left( \omega t - \eta \right)$，$\eta = y / \delta$，取 $\omega t = \pi / 2$。**让这成为设计问题而非习题的数字：** 心跳 $1.2\ \mathrm{Hz}$、血液 $\nu = 3.3 \times 10^{- 6}\ \mathrm{m^2 / s}$ 时，$\delta = 0.94\ \mathrm{mm}$，而主动脉半径为 $10\ \mathrm{mm}$，于是**沃姆斯利数** $\alpha = R \sqrt{\omega / \nu} = 15.1$，速度剖面是**边界层型的平坦剖面**而非抛物线——这就是大动脉中的脉动血流不能按泊肃叶定律计算的原因。
 :::
 

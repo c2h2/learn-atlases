@@ -71,7 +71,7 @@ $$
 f: 1.328/sqrt(x); 0.074/pow(x,0.2); 0.059/pow(x,0.2)
 x: 10000, 100000000
 y: 0.0008, 0.05
-labels: laminar average C_f = 1.328/sqrt(Re_L); turbulent average C_f = 0.074/Re_L^0.2; turbulent local c_f = 0.059/Re_x^0.2
+labels: laminar average $C_f = 1.328/\sqrt{\mathrm{Re}_L}$; turbulent average $C_f = 0.074/\mathrm{Re}_L^{0.2}$; turbulent local $c_f = 0.059/\mathrm{Re}_x^{0.2}$
 caption: Skin-friction coefficients against Reynolds number on log-log axes. **The laminar line has a slope of $-0.5$ and the turbulent line a slope of $-0.2$** — the turbulent layer's friction is far less sensitive to speed and size, which is why a ship's model-ship correlation line is a logarithm and not a power law. **The two average-coefficient lines cross at $\mathrm{Re} \approx 1.5 \times 10^4$** (below the range where the turbulent formula is valid), and above that a turbulent layer has more friction than a laminar one at the same Reynolds number — at $\mathrm{Re} = 10^7$ by a factor of $7$. **That factor is the prize of laminar-flow control**, and what makes it hard to win is that the laminar layer must be held for metres against atmospheric disturbances, surface roughness and waviness, insect contamination, and crossflow instability on swept wings.
 :::
 

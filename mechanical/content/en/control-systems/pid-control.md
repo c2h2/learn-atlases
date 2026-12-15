@@ -88,7 +88,7 @@ The closed-loop Ziegler-Nichols rule needs only the ultimate gain $K_u$ and peri
 f: 0.5*sqrt(1/x)
 x: 0.01, 1
 y: 0, 3
-labels: zeta_z / 1
+labels: $\zeta_z$
 caption: The damping ratio of a PID's own pair of zeros against the ratio Td over Ti. The curve crosses one at the ratio of 0.25, which is the boundary between real zeros and a complex pair, and it is the reason the constraint Td at or below Ti over four is quoted as a tuning rule in its own right. A controller left with Td over Ti of 0.5 has complex zeros with a damping ratio of 0.71, and complex controller zeros can add setpoint overshoot of their own while the stability margins look fine — a combination that sends commissioning engineers looking in the wrong places.
 :::
 

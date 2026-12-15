@@ -44,7 +44,7 @@ f: min(max(s*round(x/s), -s*2^(b-1)), s*(2^(b-1)-1)); x
 x: -1.5, 1.5
 y: -1.5, 1.5
 sliders: s=0.15:0.02:0.5:0.01; b=3:2:8:1
-labels: quantised value $\hat x$; $x$
+labels: 量化值 $\hat x$; $x$
 caption: 步长$\Delta = s$的对称$b$比特量化器（滑条）。在范围内，$\hat x$是与$x$相差不超过$\Delta/2$的阶梯；在范围外，值被截断到最大电平。固定$b$而缩小$\Delta$会让台阶变细，但范围$[-2^{b-1}\Delta, (2^{b-1}-1)\Delta]$变窄：这就是截断与舍入之间的权衡。
 :::
 

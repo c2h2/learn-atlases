@@ -63,7 +63,7 @@ f: 25 - x*log(2)/(t*log(10)); 24
 x: 0, 60
 y: 22, 25.5
 sliders: t=8:4:16:0.5
-labels: log10 of compute needed for the threshold capability; 10^24 FLOPs
+labels: 达到阈值能力所需计算量的 $\log_{10}$; $10^{24}$ FLOPs
 caption: 与一个 $10^{25}$-FLOP 模型的能力相当所需的算力（以 $\log_{10}$ FLOPs 计）随阈值设定后月数的变化，假设算法进步使所需算力每 $t$ 个月减半（滑块）。$t = 8$ 时，该线约 $27$ 个月后与 $10^{24}$ 相交（[[#prop-drift]]）。Ho 等（2024）对 2012–2023 年估计 $t$ 约为 $5$–$14$ 个月。
 :::
 

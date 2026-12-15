@@ -339,7 +339,7 @@ $$
 f: log10(10^(2*x)/6 + 1.1e-16*10^(-x)); log10(10^x/2 + 2.2e-16*10^(-x))
 x: -14, 0
 y: -12, 1
-labels: central difference; forward difference
+labels: 中心差分; 前向差分
 caption: 双精度下$\lvert f\rvert = \lvert f''\rvert = \lvert f'''\rvert = 1$的函数，误差界之$\log_{10}$对$\log_{10}\varepsilon$的图像。$\varepsilon$大时截断误差占上风（中心差分斜率$2$，前向差分斜率$1$）；$\varepsilon$小时舍入误差$\delta/\varepsilon$接管。中心差分在$\varepsilon = 10^{-5}$附近达到几倍$10^{-11}$；前向差分只在$10^{-8}$附近达到约$10^{-8}$。
 :::
 

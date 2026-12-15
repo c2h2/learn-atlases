@@ -119,7 +119,7 @@ f: 1 - exp(-x/2^k)
 x: 0, 100000
 y: 0, 1
 sliders: k=16:8:32:1
-labels: P(bug found after x random inputs)
+labels: x 次随机输入后找到缺陷的概率
 caption: 随机 fuzzer 在 $x$ 个输入后通过某个 $k$ 比特检查的概率 $1 - (1 - 2^{-k})^x \approx 1 - e^{-x/2^k}$（[[#prop-magic]]）。$k = 16$（一个两字节魔数）时，十万个输入几乎必定成功；把 $k$ 调到 $24$ 或 $32$，曲线便塌平到横轴上。引导式模糊测试把一个 $k$ 比特的检查拆成小步，把指数 $2^k$ 变成了一串小项之和。
 :::
 

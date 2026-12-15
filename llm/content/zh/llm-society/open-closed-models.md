@@ -173,7 +173,7 @@ f: -(1 - b) + x*(10*D - 9*(1 - b)); 0
 x: 0, 0.2
 y: -0.6, 3
 sliders: D=3:0:10:0.1; b=0.6:0:1:0.05
-labels: value of staging minus value of opening (T = 10, B = 1); zero
+labels: 分阶段发布的价值减去直接开放的价值（T = 10，B = 1）; 零
 caption: 分阶段发布相对立即开放发布的优势 $V_{\text{staged}} - V_{\text{open}}$，随模型危险概率 $p$ 的变化，对每期危害 $D$ 与 API 收益份额 $b = \beta$（滑块）作图。线位于零处之上时分阶段更优，即 $p > p^*$。若 $D = 0$（无危害可言），分阶段总是损失 $(1 - \beta)$；若 $\beta = 1$（API 能交付全部收益），它分文不费。
 :::
 

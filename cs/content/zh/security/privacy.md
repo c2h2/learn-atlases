@@ -140,7 +140,7 @@ f: exp(-abs(x)/b)/(2*b); exp(-abs(x-1)/b)/(2*b)
 x: -8, 9
 y: 0, 0.6
 sliders: b=2:0.5:6:0.1
-labels: output density with your record; output density without it
+labels: 包含你的记录时的输出密度; 不包含时的输出密度
 caption: 拉普拉斯机制的两个输出密度，对应某计数因某个人的记录是否被纳入而相差 $0$ 或 $1$（敏感度 $1$），噪声尺度 $b = 1/\varepsilon$。在每一点上，两条曲线之比至多 $e^{1/b} = e^{\varepsilon}$（[[#thm-laplace]]）。把 $b$ 调小（$\varepsilon$ 调大）：两个峰分开，观察者便能分辨两个世界。把 $b$ 调大：两条曲线几乎重合——隐私更强，但答案更噪。
 :::
 

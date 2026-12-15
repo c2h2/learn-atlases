@@ -60,7 +60,7 @@ title: Grain size against cooling rate — why a thin casting is a strong castin
 f: 5/pow(x,1/3)
 x: 0.01,100
 y: 0,25
-labels: secondary dendrite arm spacing or grain size, mm (d ∝ Ṫ^-1/3)
+labels: secondary dendrite arm spacing or grain size, mm ($d \propto \dot T^{-1/3}$)
 caption: Grain and secondary-dendrite-arm size against cooling rate, on the empirical one-third power law, normalised to $5 \ \mathrm { m m }$ at $1 \ \mathrm { K / s }$ . The cooling rate in a sand mould is a fraction of a kelvin per second; in a metal mould it is ten to a hundred; at a chill face it is a thousand. The grain size therefore changes by an order of magnitude between the skin of a casting and its middle, and with it the yield strength (a factor of $\sqrt { d }$ in the Hall–Petch sense, so refining the grain of a mild steel from 5 to $0 . 5 \ \mathrm { m m }$ is worth about $2 0 \ \mathrm { M P a }$ , and much less in aluminium, whose Hall–Petch coefficient is far smaller), the fatigue strength, and the pressure tightness. **This curve is why a casting's mechanical properties are quoted for a test bar cast with the casting and not from the handbook, and why a thick section is designed with a lower allowable stress than a thin one from the same alloy.**
 :::
 
@@ -124,7 +124,7 @@ title: The hot spot: freezing time against section thickness
 f: x^2
 x: 0.5,4
 y: 0,16
-labels: t_section / t_wall = (section thickness / wall thickness)²
+labels: $t_{\mathrm{section}}/t_{\mathrm{wall}}$ = (section thickness / wall thickness)²
 caption: Freezing time against the thickness of a plate-like section, normalised to the wall it hangs on (same shape, so the modulus scales with the thickness). The curve is Chvorinov's square and it is the most-reasoned-about and least-obeyed fact in casting design: **a pad three times the wall thickness freezes nine times later**, and the shrinkage cavity it needs will sit inside the boss, under the machined face, exactly where the bolt preload goes. The design fixes are all free and all in the drawing — make the boss no thicker than $1 . 5 \times$ the wall, taper it into the wall over at least six times the step so there is no sudden change of modulus, and if it must be thick, chill it or feed it — coring it out helps only if the ring of metal left round the core is thin, because a small core soon heats through and stops extracting heat; often the better answer is to move the material out of the boss and into a rib.
 :::
 
@@ -174,7 +174,7 @@ title: The sprue taper that keeps the sprue full
 f: 1/sqrt(x)
 x: 0.05,1
 y: 1,4.5
-labels: A(z)/A_bottom = sqrt(H/z)
+labels: $A(z)/A_{\mathrm{bottom}} = \sqrt{H/z}$
 caption: The area a falling sprue must have at a depth fraction $z / H$ if the metal stream is to stay in contact with the walls. It diverges at the top — which is impossible to build and unnecessary, because the metal arrives from a pouring basin with some velocity already — so a real sprue starts lower on this curve: with the basin depth one-ninth of the total fall the top of the sprue sits at $z / H = 1 / 9$ , where the required area is three times the bottom area, and the sprue is made as a tapered cone into a well. **A straight-sided sprue is an air pump.** This single curve explains more foundry defects than any other figure in the subject: gas porosity, slag lines, and a "mystery" inclusion in the last part of the casting to freeze.
 :::
 

@@ -38,7 +38,7 @@ f: sqrt(2 - 2*cos(x))
 x: 0, pi
 y: 0, 2.1
 piticks: true
-labels: $\lVert\mathbf{q} - \mathbf{x}\rVert$ for unit vectors at angle $\theta$
+labels: 夹角为 $\theta$ 的单位向量的 $\lVert\mathbf{q} - \mathbf{x}\rVert$
 points: 0.6435,0.6325
 caption: 两个单位向量之间的欧氏距离对它们之间夹角的曲线，即 [[#eq-l2-dot]] 中的 $\sqrt{2 - 2\cos\theta}$。它随夹角严格递增，所以对归一化嵌入来说，距离最近、内积最大与余弦最大是同一回事。标注的点是余弦 $0.8$（$\theta = 0.644$），距离为 $0.632$。
 :::

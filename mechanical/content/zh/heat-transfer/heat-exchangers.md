@@ -116,7 +116,7 @@ f: (sqrt(0.25+1)/(0.5-1))*ln((1-x)/(1-0.5*x))/ln((2/x-1-0.5+sqrt(0.25+1))/(2/x-1
 x: 0.02,0.36
 y: 0.4,1.05
 hlines: 0.8
-labels: P — cold-stream temperature change / max possible; F — correction factor; R = 0.5 (hot stream swings half as much as the cold); R = 2 (hot stream swings twice as much as the cold); design floor F = 0.8
+labels: R = 0.5（热流体温度变化为冷流体的一半）; R = 2（热流体温度变化为冷流体的两倍）; 设计下限 F = 0.8
 caption: 1–2 型管壳式换热器的修正系数$F$ 随冷流体温度比$P = ( t _ { 2 } - t _ { 1 } ) / ( T _ { 1 } - t _ { 1 } )$ 的变化，给出两个热容量比。当$R$ 较大时——热流体的温度变化大于冷流体，即$C _ { h } < C _ { c }$ ——$F$ 在小得多的$P$ 处就崩落，因为这种布置正趋近其热力学极限；对于一种正在耗尽温差的流动布置，所需面积趋于无穷大。$0 . 8$ 这条线是设计下限：低于它时，换热器不是尺寸不足，而是形式不对。
 :::
 
@@ -175,7 +175,7 @@ title: 你的 NTU 能换来多少效能，以及最后百分之十的代价
 f: 1-exp(-x); (1-exp(-0.5*x))/(1-0.5*exp(-0.5*x)); x/(1+x); (1-exp(-2*x))/2
 x: 0,5
 y: 0,1
-labels: NTU = UA/Cmin; effectiveness ε; Cr = 0 (condensing side); counterflow, Cr = 0.5; balanced counterflow, Cr = 1; parallel flow, Cr = 1
+labels: Cr = 0（一侧冷凝）; 逆流，Cr = 0.5; 平衡逆流，Cr = 1; 顺流，Cr = 1
 caption: 四种情形下效能随传热单元数的变化。要读形状而不是数值：第一个单位的 NTU 换来很多，第五个几乎什么也换不来，所以$\mathrm { N T U } = 4$ 的换热器已处于曲线的平坦段，要获得更多热量，最便宜的办法通常是减少流量而不是增加面积。平衡逆流曲线与平衡顺流曲线之间的差距就是支持逆流的全部理由——在$\mathrm { N T U } = 5$ 时为$0 . 8 3$ 对$0 . 5 0$ ——而$C _ { r } = 0$ 的曲线（冷凝器）是所有工况中最容易的，因为驱动温差永不衰减。
 :::
 

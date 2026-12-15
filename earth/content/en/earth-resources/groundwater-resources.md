@@ -121,7 +121,7 @@ f: 2*log(x)
 f: 4*log(x)
 x: 1, 1000
 y: 0, 30
-labels: \text{height above the level in the well (m)}
+labels: height above the well level (m); the same at twice the pumping rate
 caption: The shape of a steady cone of depression. Horizontal axis: distance from a well of radius 1 m (m); vertical axis: height of the water level above the level in the pumped well (m). The height increases with the logarithm of distance, so each tenfold step outward adds the same amount, and most of the drawdown lies close to the well. Upper curve: twice the pumping rate of the lower one. Doubling the rate doubles the drawdown at every distance
 :::
 

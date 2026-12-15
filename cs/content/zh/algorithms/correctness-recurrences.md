@@ -364,7 +364,7 @@ $$
 f: 2*x - 1; x*log(x)/log(2) + x; 2*x^2 - x
 x: 1, 64
 y: 0, 1000
-labels: T = 2T(n/2) + 1 \;\Rightarrow\; 2n - 1; T = 2T(n/2) + n \;\Rightarrow\; n\log n + n; T = 2T(n/2) + n^2 \;\Rightarrow\; 2n^2 - n
+labels: T = 2T(n/2) + 1 \ \Rightarrow\  2n - 1; T = 2T(n/2) + n \ \Rightarrow\  n\log n + n; T = 2T(n/2) + n^2 \ \Rightarrow\  2n^2 - n
 points: 8,15; 16,31; 8,32; 16,80; 8,120; 16,496
 caption: $n$ 为 $2$ 的幂、$T(1) = 1$ 时三个递归式的精确解，它们有相同的划分（$a = b = 2$，分水岭 $n^{\log_2 2} = n$）。$f = 1$ 时叶主导（情形 1，$\Theta(n)$）；$f = n$ 时各层相等（情形 2，$\Theta(n\log n)$）；$f = n^2$ 时根主导（情形 3，$\Theta(n^2)$）。圆点是由递归式在 $n = 8$ 与 $16$ 处算出的值。悬停以在更大的 $n$ 处比较各条曲线。
 :::

@@ -51,7 +51,7 @@ title: Where the radiation is — Wien's displacement law
 f: 2.898e6/x
 x: 200,6000
 y: 0,15000
-labels: T (K); peak wavelength (nm); ; ;
+labels: peak wavelength (nm)
 hlines: 400; 760
 caption: The wavelength of peak emission against temperature, $\lambda _ { \max } T = 2 8 9 8 \ \mu \mathrm { m \, K }$ . The horizontal band is the visible window, $4 0 0$ to $7 6 0 \ \mathrm { n m }$ : only bodies between about $3 8 0 0$ and $7 2 0 0 \ \mathrm { K }$ peak inside it, which is why the colour of a glowing object is a rough thermometer, and why the Sun, at about $5 8 0 0 \ \mathrm { K }$ , peaks in the visible. Read off the room-temperature end: a $3 0 0 \ \mathrm { K }$ surface peaks at $9 . 7 \ \mu \mathrm { m }$ and a human face at $9 . 4 \ \mu \mathrm { m }$ , which is the band every thermal camera is built for and the band ordinary glass is opaque to.
 :::
@@ -115,7 +115,7 @@ title: One curve to rule them all — the shape of blackbody emission
 f: 142.5/(pow(x,5)*(exp(4.965/x)-1))
 x: 0.35,4
 y: 0,1.15
-labels: wavelength / peak wavelength; E over E at the peak; ; ;
+labels: E over E at the peak
 shade: 0.797,1.514
 between: true
 caption: Every blackbody spectrum, at every temperature, has this one shape when wavelength is measured in units of the peak. The shaded band is the visible range for a Sun-like source $( 0 . 4$ to $0 . 7 6 \ \mu \mathrm { m }$ divided by $\lambda _ { \max } = 0 . 5 0 2 \ \mu \mathrm { m } )$ . **Note the asymmetry: the curve rises very steeply on the short-wavelength side and falls slowly on the long-wavelength side, so a hot body's spectrum has a long infrared tail — and note how little of the curve lies to the left of the visible band, which is why only very hot things glow.** **The same curve is why an infrared thermometer aimed at a hot steel billet reads low if it is set for the wrong band, and why two-colour (ratio) pyrometers, which divide the signals in two bands and so cancel the emissivity when it is the same in both, are preferred when the emissivity is unknown.**
@@ -267,7 +267,7 @@ title: What each extra shield buys — and what each extra shield costs you
 f: 1/(1+x*(2/0.05-1)/(2/0.5-1)); 1/(1+x*(2/0.5-1)/(2/0.5-1))
 x: 0,6
 y: 0,1.05
-labels: number of shields between the plates; q / q without shields; shields with emissivity 0.05; shields with emissivity 0.5;
+labels: shields with emissivity 0.05; shields with emissivity 0.5
 caption: Heat flux through a stack of radiation shields between two plates of $\varepsilon = 0 . 5$ , normalised to the bare value, for $\varepsilon = 0 . 0 5$ shields (the curve that drops at once) and $\varepsilon = 0 . 5$ shields. **The lesson is in the first step: one good shield cuts the flux by a factor of fourteen, and further shields add steeply diminishing returns in *absolute* terms — for plates at $8 0 0$ and $3 0 0 \ \mathrm { K }$ , from $7 5 9 0$ to $5 4 2 \ \mathrm { W / m ^ { 2 } }$ with one shield, to $1 9 0$ with three, and to $1 1 5$ with five.** **The second curve is the warning: shields of ordinary oxidised sheet metal at $\varepsilon = 0 . 5$ do far less — one only halves the flux. Shield performance is $\varepsilon$-limited, which is why every shield in engineering is polished metal, vaporised silver, or aluminised film — and why a shield that has been touched with a finger, oxidised, or covered in soot has stopped being a shield.**
 :::
 
@@ -349,7 +349,7 @@ title: Radiation is not a coefficient — but when you must, here it is
 f: 4*0.8*5.67e-8*x^3; 4*0.05*5.67e-8*x^3
 x: 250,1600
 y: 0,700
-labels: mean temperature (K); radiation heat-transfer coefficient (W/m2K); emissivity 0.8 (paint or oxide or brick); emissivity 0.05 (polished metal); ;
+labels: emissivity 0.8 (paint or oxide or brick); emissivity 0.05 (polished metal)
 caption: The linearised radiation coefficient $h _ { r } = 4 \varepsilon \sigma T _ { m } ^ { 3 }$ against temperature. **Read the shape: $h _ { r }$ grows as the cube of absolute temperature, so for $\varepsilon = 0 . 8$ it is already comparable with natural convection $( 2$ to $8 \ \mathrm { W / m ^ { 2 } K } )$ at room temperature, matches typical forced convection in gases $( 2 5$ to $2 5 0 )$ from about $5 0 0$ to $1 0 0 0 \ \mathrm { K }$ , and at $1 5 0 0 \ \mathrm { K }$ is worth $6 0 0 \ \mathrm { W / m ^ { 2 } K }$ .** **The two curves differ at every temperature by a factor of sixteen, which is the whole economic case for polished shields, shiny insulation jackets and low-emissivity coatings: at high temperature you cannot out-fan radiation, but you can out-reflect it.** **Use $h _ { r }$ only for small temperature differences and never for a flux calculation — the coefficient is a convenience, the fourth power is the law.**
 :::
 

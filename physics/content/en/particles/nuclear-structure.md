@@ -111,7 +111,7 @@ f: log10((3(sin(R x) - R x cos(R x))/(R x)^3)^2 + 1e-7)
 x: 0.05, 3
 y: -7, 0.2
 sliders: R=4.5:2:8:0.1
-labels: log10 |F(q)|^2 for a uniform sphere
+labels: $\log_{10}|F(q)|^2$ for a uniform sphere
 caption: The horizontal axis is the momentum transfer $q$ in $\mathrm{fm}^{-1}$; the curve is $\log_{10}\lvert F\rvert^2$ for a uniform sphere of radius $R$ in fm. The figure opens at $R = 4.5\,\mathrm{fm}$, about the equivalent radius of ${}^{40}\mathrm{Ca}$. The deep dips are the diffraction zeros at $qR = 4.49, 7.73, \dots$ (the floor at $-7$ is an added constant so that the logarithm stays finite). Increase $R$ towards $7\,\mathrm{fm}$, the size of lead, and watch every minimum move to smaller $q$ in proportion to $1/R$. Real nuclei have a soft edge, which fills in the zeros and makes the envelope fall faster than this sharp sphere does.
 :::
 

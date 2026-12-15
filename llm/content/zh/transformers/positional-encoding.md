@@ -157,7 +157,7 @@ f: sum(cos(x*b^(-k/16)), k, 0, 15)/16
 x: 0, 400
 y: -0.4, 1.05
 sliders: b=10000:100:1000000:100
-labels: score of $\mathbf{q} = \mathbf{k} = \mathbf{1}$, normalised
+labels: $\mathbf{q} = \mathbf{k} = \mathbf{1}$ 的得分，已归一化
 caption: 查询与键都是 $d_k = 32$ 维全 1 向量时的 RoPE 分数（作归一化使距离 $0$ 处为 $1$）随两者距离变化的图像，底数为 $b$。分数随距离增长呈波纹状下降，因为快对先失同步。增大底数会减慢所有旋转，这是长上下文模型调整 RoPE 的一种办法。
 :::
 

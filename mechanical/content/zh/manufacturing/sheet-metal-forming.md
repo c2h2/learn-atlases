@@ -92,7 +92,7 @@ title: 折弯力与凹模开口
 f: 2272/x; 5680/x; 327
 x: 6,30
 y: 0,400
-labels: 2 mm mild steel, 400 MPa; 2 mm high-strength steel, 1000 MPa; capacity of a 100-tonne, 3 m brake
+labels: 2 mm低碳钢，400 MPa; 2 mm高强度钢，1000 MPa; 100吨、3 m折弯机的能力
 caption: 由$F/w = 1.42\,\sigma_{\text{UTS}}\, t^2/V$得到的$2\ \mathrm{mm}$板每米折弯长度所需的力（kN/m）与凹模开口$V$（mm）的关系。按常用规则$V \ge 8t = 16\ \mathrm{mm}$，软钢最多需要$142\ \mathrm{kN/m}$，远在折弯机的$327\ \mathrm{kN/m}$之内。1,000 MPa 钢在$16\ \mathrm{mm}$凹模上需要$355\ \mathrm{kN/m}$——超出折弯机能力——只有$V$大于约$17.4\ \mathrm{mm}$时才降到极限以下；在$20\ \mathrm{mm}$凹模上需要$284\ \mathrm{kN/m}$，裕度约 15 %。强度处于公差上限的卷料会吃掉这部分裕度，这就是材质证明书对冲压车间很重要的原因。
 :::
 
@@ -115,7 +115,7 @@ title: 两种钢的回弹与板厚
 f: 0.4725*(3+x/2)/x; 1.35*(3+x/2)/x; 2
 x: 0.7,4
 y: 0,6
-labels: mild steel, 350 MPa yield; high-strength steel, 1000 MPa yield; a ±2° angle tolerance
+labels: 低碳钢，屈服强度350 MPa; 高强度钢，屈服强度1000 MPa; ±2°的角度公差
 caption: $E = 200\ \mathrm{GPa}$的钢以$3\ \mathrm{mm}$内侧半径弯$90^\circ$时，预测回弹$\Delta\theta = 3\sigma_y L_b/(E t)$（度）随板厚$t$（mm）的变化，$L_b = (\pi/2)(r + t/2)$。两条曲线都随厚度下降并与$\sigma_y$成正比。软钢在厚度大于约$0.8\ \mathrm{mm}$时都在$2^\circ$以内；1,000 MPa 钢需要大于约$3.1\ \mathrm{mm}$，所以薄的高强零件必须过弯、校形、拉弯或热冲压。这一简单模型忽略了加工硬化和部分弹性截面较小的弯矩，只能看作趋势，不能作为模具设定值。
 :::
 
@@ -221,7 +221,7 @@ title: 成形极限图
 f: max(30.5-x,30.5+0.6*x); max(20.5-x,20.5+0.6*x); max(22.7-x,22.7+0.6*x)
 x: -40,40
 y: 0,80
-labels: drawing steel, n = 0.20, t = 1 mm; the same with a 10-point safety margin; dual-phase steel, n = 0.12, t = 1.5 mm
+labels: 拉深用钢，n = 0.20，t = 1 mm; 同上，留10个百分点的安全裕度; 双相钢，n = 0.12，t = 1.5 mm
 caption: 极限主应变$\varepsilon_1$（真应变，百分数）与次应变$\varepsilon_2$（百分数）的关系，由基勒–布雷泽$\mathrm{FLD}_0$构造，左支为等厚度线（$\varepsilon_1 + \varepsilon_2 = \varepsilon_0$），右支斜率 0.6。（基勒的作法使用工程应变；两支都按真应变画是一种简化，在次应变约 20 % 以下影响不大。）拉深钢$\mathrm{FLD}_0 = 35.6\ \%$（工程），$\varepsilon_0 = 30.5\ \%$（真）；双相钢$\mathrm{FLD}_0 = 25.4\ \%$，$\varepsilon_0 = 22.7\ \%$，实际中其曲线应实测而非估算。所有曲线都在平面应变处最低，这就是为什么要根据每个关键点在图上的位置、而不是仅凭其主应变来评判零件。
 :::
 
@@ -230,7 +230,7 @@ title: 加工硬化指数带来什么
 f: 100*(exp(x)-1); 30
 x: 0.05,0.6
 y: 0,90
-labels: uniform elongation e^n − 1 (per cent); a 30 % stretch
+labels: 均匀伸长率 $e^n - 1$（%）; 拉伸30 %
 caption: 拉伸试验均匀伸长率（百分数）与加工硬化指数$n$的关系，由孔西代雷判据（在习题中推导）得出：$\sigma = K\varepsilon^n$的材料在$d\sigma/d\varepsilon = \sigma$即真应变$\varepsilon_u = n$时开始颈缩，对应工程伸长$e^n - 1$。要达到 30 % 均匀伸长需要$n \approx \ln 1.3 = 0.26$。典型值：低碳拉深钢$n \approx 0.20$–$0.24$，无间隙原子钢$0.22$–$0.28$，304 奥氏体不锈钢约$0.4$–$0.5$，1,000 MPa 双相钢约$0.1$，淬火态马氏体热成形钢则极小——这就是为什么最强的汽车钢种要在变成马氏体之前热成形。
 :::
 

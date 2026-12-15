@@ -148,7 +148,7 @@ f: 10 + 0.030*x
 f: 10 + 0.070*x
 x: 0, 6000
 y: 0, 450
-labels: \text{temperature (°C) against depth (m): 30 °C/km and 70 °C/km}
+labels: temperature (°C) at 30 °C/km; temperature (°C) at 70 °C/km
 caption: Two gradients, one surface temperature. At 3 km the normal crust (lower line) reaches about 100 °C, enough for heating and binary plants, while the volcanic gradient (upper line) reaches 220 °C, enough for flash plants. The straight lines are a simplification: where hot water circulates, the temperature rises quickly near the surface and then much more slowly. Most geothermal wells end above 3–4 km. It is the same equation as for the burial of source rocks in the petroleum lesson, with a different target.
 :::
 

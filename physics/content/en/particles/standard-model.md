@@ -130,7 +130,7 @@ f: a/(1 + (23/(12 pi)) a log(x^2/91.19^2)); (1/128)
 x: 2, 300
 y: 0, 0.4
 sliders: a=0.118:0.10:0.13:0.001
-labels: alpha_s(Q), one loop, n_f = 5; alpha(M_Z) = 1/128
+labels: $\alpha_s(Q)$, one loop, $n_f = 5$; $\alpha(M_Z) = 1/128$
 caption: The strong coupling [[#eq-running]] against the momentum scale $Q$ in GeV, starting from $\alpha_s(M_Z) = a$ (slider) with five flavours. It falls from about $0.3$ at $2\,\mathrm{GeV}$ to about $0.1$ above $200\,\mathrm{GeV}$, and the fall is logarithmically slow. Follow the curve to the left and see it climb: the one-loop formula blows up near $Q \approx 0.1\,\mathrm{GeV}$, a sign that perturbation theory fails at the scale of hadrons. The flat line is the electromagnetic coupling at $M_Z$, which by comparison barely changes over this range and grows slowly in the other direction.
 :::
 

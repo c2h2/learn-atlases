@@ -45,7 +45,7 @@ The top-ranked large mission of the Astro2020 decadal survey of astronomy (publi
 f: 0.000084*x*x
 x: 1, 15
 y: 0, 0.02
-labels: Planet radius (Earth radii), Transit depth (fraction of starlight)
+labels: transit depth (fraction of starlight)
 caption: Transit depth scales as the area ratio (R_p/R_star) squared — 84 parts per million for an Earth crossing the Sun, one per cent for a Jupiter, and the reason the 2017 radius valley at 1.7 Earth radii (the 0.00024-depth inflection) was discoverable only by a space telescope staring at 150,000 stars for four years.
 :::
 

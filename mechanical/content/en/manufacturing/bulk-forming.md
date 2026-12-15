@@ -153,7 +153,7 @@ title: Roll force and torque against reduction — why power runs out before for
 f: sqrt(x); pow(x,1.5)
 x: 0,1
 y: 0,1.3
-labels: normalised roll force, F ∝ √(RΔh); normalised roll torque, T ∝ (Δh)^1.5
+labels: normalised roll force, F ∝ √(RΔh); normalised roll torque, $T \propto (\Delta h)^{1.5}$
 caption: Roll force and roll torque against thickness reduction, both normalised to their value at the mill's maximum reduction. The contact length is $L = \sqrt { R \Delta h }$ , so **the force grows as the square root of the reduction while the torque — force times a lever arm that also grows — grows as its three-halves power**, and it is the torque, and therefore the power, that a rolling schedule runs out of. Two design consequences follow directly from the two curves. The same formulas give the effect of roll size: **cut the roll radius to a tenth and the force falls to about a third ($\sqrt { 0 . 1 }$ ) and the torque to a tenth: this is why cluster (Sendzimir) mills use small work rolls backed by rows of backing rolls for hard, thin strip** — the backing stops the little rolls from bending, and the little rolls keep the load low. **And at the other end of the scale, a temper (skin-pass) of a hundredth of the full reduction needs only a tenth of the force and a thousandth of the torque, which is why the pass that flattens the strip, removes the yield-point elongation that causes stretcher strains, and sets the surface is also one of the cheapest.**
 :::
 

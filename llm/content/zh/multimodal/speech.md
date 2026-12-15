@@ -29,7 +29,7 @@ f: 20*log(abs(((1-a)*sin(pi*x)/(pi*x) + (a/2)*(sin(pi*(x-1))/(pi*(x-1)) + sin(pi
 x: -10.03, 10
 y: -100, 5
 sliders: a=0.5:0:0.5:0.01
-labels: window response (dB) against frequency offset in bins
+labels: 窗函数响应（dB）随频率偏移的变化（单位：频点）
 caption: 升余弦窗 $w = (1 - a) - a\cos(\cdot)$ 的频谱（分贝），随到纯音频率的距离变化，距离以 DFT 频点计（长窗近似）。$a = 0$（矩形窗）时主瓣最窄，但第一旁瓣只低 $13$ dB 且旁瓣衰减很慢；$a = 0.5$（Hann 窗）时主瓣宽一倍，但旁瓣低 $31$ dB 且迅速下降；$a \approx 0.46$（Hamming 窗）附近第一旁瓣最低，约低 $43$ dB。语音前端使用 Hann 窗或 Hamming 窗。
 :::
 
@@ -63,7 +63,7 @@ $$ {#eq-mel}
 f: 2595*log(1 + x/700)/log(10); x
 x: 0, 8000
 y: 0, 8000
-labels: mel $m(f)$; identity
+labels: 梅尔 $m(f)$; 恒等
 caption: mel 尺度 [[#eq-mel]] 随频率（赫兹）的变化。$1$ kHz 以下它几乎贴着恒等线（这是设计好的，$m(1000)\approx1000$）；之上，mel 的等距跨过越来越宽的赫兹范围，因此按 mel 等距布置频带的滤波器组在低频带窄、高频带宽。从 $0$ 到 $8$ kHz，整个尺度跨 $2840$ mel。
 :::
 

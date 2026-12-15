@@ -201,7 +201,7 @@ f: (1 - e/2)*ln(1 + exp(-x)) + (e/2)*ln(1 + exp(x)); ln(1 + exp(-x))
 x: -2, 10
 y: 0, 2
 sliders: e=0.1:0:0.5:0.01
-labels: smoothed cross-entropy; ordinary cross-entropy
+labels: 平滑后的交叉熵; 普通交叉熵
 caption: 两类损失作为 logit 间隔 $z = z_y - z_{\text{other}}$ 的函数。普通交叉熵随间隔增大一直下降，所以训练把 logits 无止境地推远。平滑为 $\varepsilon$ 时损失在 $z = \log\big((2 - \varepsilon)/\varepsilon\big)$ 处取极小——$\varepsilon = 0.1$ 时约 $2.94$——越过之后又上升。
 :::
 

@@ -55,7 +55,7 @@ title: 自然对流表面传热系数随温升的变化：层流与湍流
 f: 6.03*pow(x/50,0.25); 6.03*pow(x/50,1/3)
 x: 2, 120
 y: 0, 25
-labels: laminar, h proportional to delta-T^1/4; turbulent, h proportional to delta-T^1/3
+labels: 层流，h正比于$\Delta T^{1/4}$; 湍流，h正比于$\Delta T^{1/3}$
 caption: 膜温度为$5 0 \ \ {} ^ { \circ } \mathrm { C }$时空气中一块$1 5 0 \ \mathrm { m m }$竖直平板的表面传热系数随表面与环境温差的变化。**两条曲线都在$5 0 \ \mathrm { K }$处通过$6 . 0 \ \mathrm { W / m ^ { 2 } K }$，然后分开：层流规律几乎是平的，湍流规律陡峭上升，因为在湍流区整个层都在混合，$h$不再受制于安静的导热底层。** **实际应读出的是层流曲线的平坦：从$2 0 \ \mathrm { K }$温升提高到$8 0 \ \mathrm { K }$只换来$4 1 \ \ \%$的表面传热系数增量，但$4 \times$的温差乘以$1 . 4 1$倍的表面传热系数，就是$5 . 7$倍的热流密度——这就是$\Delta T ^ { 5 / 4 }$规律，也是无源机箱的散热额定值对允许运行温度如此敏感的原因。** **湍流曲线仅供比较：这块平板需要数千开尔文的温差才能达到$\mathrm { R a } = 1 0 ^ { 9 }$，而一面$1 \ \mathrm { m }$的墙在约$1 1 \ \mathrm { K }$时就达到了——这就是为什么大的热物体遵循$\Delta T ^ { 1 / 3 }$规律而小的不遵循。**
 :::
 
@@ -224,7 +224,7 @@ title: 空气间隙的努塞尔数随间隙瑞利数的变化
 f: 1+1.44*max(0,1-1708/pow(10,x))+max(0,pow(pow(10,x)/5830,1/3)-1); max(1,0.1703*pow(10,x/4))
 x: 2, 7
 y: 0, 14
-labels: horizontal layer heated from below (Hollands); vertical slot, H/S = 20 (MacGregor–Emery, Nu >= 1)
+labels: 下方加热的水平层（Hollands）; 竖直夹层，H/S = 20（MacGregor–Emery，Nu >= 1）
 caption: 两个有限空间关联式随$\log _ { 1 0 } \mathrm { R a } _ { S }$的变化。**自下加热的水平层保持静止——$\mathrm { N u } = 1$，纯导热——直到$\mathrm { R a } _ { S } = 1 7 0 8$，然后随着胞格的形成而陡峭上升。** **竖直狭缝没有阈值，但它的环流只有在大约$\mathrm { R a } _ { S } \approx 1 0 ^ { 3 }$–$1 0 ^ { 4 }$以上才开始起作用，狭缝越高，起作用得越晚。** **读出对一个$1 2 \ \mathrm { m m }$、温差$1 0 \ \mathrm { K }$的竖直空气间隙的设计含义：$\mathrm { R a } _ { S } \approx 2 0 0 0$，因此气体层是纯导热热阻，热导$k / S \approx 2 . 1 \ \mathrm { W / m ^ { 2 } K }$——而跨越它的热辐射，对无镀膜玻璃约为$3 . 7 \ \mathrm { W / m ^ { 2 } K }$，是间隙热导中较大的部分。**
 :::
 
@@ -276,7 +276,7 @@ title: 通道表面传热系数与散热器热导随肋片间距的变化（自�
 f: 28.37/x*pow(576/pow(0.018*pow(x,4),2)+2.873/sqrt(0.018*pow(x,4)),-0.5); 100*28.37/x*pow(576/pow(0.018*pow(x,4),2)+2.873/sqrt(0.018*pow(x,4)),-0.5)/(x+1.5); 5.49
 x: 2, 20
 y: 0, 60
-labels: channel coefficient h(S), W/m2K (Bar-Cohen and Rohsenow); conductance per unit base area with 50 mm fins, W/m2K; isolated plate h_infinity
+labels: 通道传热系数h(S)，W/m2K（Bar-Cohen与Rohsenow）; 50 mm肋片时单位基底面积的热导，W/m2K; 孤立平板的$h_\infty$
 caption: 竖直肋片高$1 0 0 \ \mathrm { m m }$、厚$1 . 5 \ \mathrm { m m }$、深$5 0 \ \mathrm { m m }$，比$4 0 \ \ {} ^ { \circ } \mathrm { C }$的空气高$3 0 \ \mathrm { K }$，横坐标为以毫米计的肋片间距（肋效率取为一）。**下方的曲线是通道表面传热系数：它在约$5 \ \mathrm { m m }$以下崩塌，那里缝中的空气达到肋片温度而饱和；在$1 5 \ \mathrm { m m }$以上则趋近孤立平板值$h _ { \infty } \approx 5 . 5 \ \mathrm { W / m ^ { 2 } K }$。** **上方的曲线才是要紧的——$h$乘以一平方米底板上所能容纳的肋片面积——它在$S \approx 7 . 5$–$8 \ \mathrm { m m }$处达到峰值，即巴尔-科恩-罗塞诺最优值$S _ { \text{opt} } = 7 . 4 \ \mathrm { m m }$。** **读出它的平坦：在约$6 . 5$到$1 0 . 5 \ \mathrm { m m }$之间，热导保持在其峰值的约$1 0 \ \ \%$以内，小于关联式本身的不确定度。**
 :::
 

@@ -79,7 +79,7 @@ f: sign(x)*max(abs(x) - l, 0); x/(1 + l); x
 x: -3, 3
 y: -3, 3
 sliders: l=0.5:0:2:0.05
-labels: lasso (soft threshold); ridge; least squares
+labels: lasso（软阈值）; 岭回归; 最小二乘
 equal: true
 caption: 正交特征下，单个系数的惩罚估计随其最小二乘值$z$变化的图像（[[#prop-lasso]]）。lasso 把所有$\lvert z\rvert\le\lambda$的值置为恰好零，其余的向零平移$\lambda$；ridge 把每个值缩放$1/(1 + \lambda)$，永远到不了零。大系数受 ridge 的偏差比受 lasso 的更大。
 :::
@@ -139,7 +139,7 @@ f: x/(x + l); 1 - (1 - h*x)^t
 x: 0, 1
 y: 0, 1.05
 sliders: l=0.05:0.005:0.5:0.005; h=0.1:0.01:0.9:0.01; t=200:1:2000:1
-labels: ridge $s^2/(s^2 + \lambda)$; early stopping $1 - (1 - \eta s^2)^t$
+labels: 岭回归 $s^2/(s^2 + \lambda)$; 早停 $1 - (1 - \eta s^2)^t$
 caption: [[#prop-early-stopping]]的两种谱滤波作为奇异值平方$s^2$的函数。取$\lambda = 1/(\eta t)$（例如$\eta = 0.1$、$t = 200$、$\lambda = 0.05$），两条曲线在小$s^2$处几乎重合；早停截断得更陡。增大$t$会让早停滤波器向左移，放进更多确定得不好的方向，正像减小$\lambda$一样。
 :::
 

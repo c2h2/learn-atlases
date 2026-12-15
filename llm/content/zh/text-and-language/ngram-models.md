@@ -200,7 +200,7 @@ $c(\textit{the}) = 7$，分母为 $7 + 8 = 15$。$P_{+1}(\textit{cat}\mid\textit
 f: (3+x)/(7+8*x); x/(7+8*x)
 x: 0, 2
 y: 0, 0.5
-labels: $P_{+k}(\text{cat}\mid\text{the})$, seen 3 times; $P_{+k}(\text{sat}\mid\text{the})$, unseen
+labels: $P_{+k}(\text{cat}\mid\text{the})$，见过 3 次; $P_{+k}(\text{sat}\mid\text{the})$，未见过
 caption: 玩具语料上的加 $k$ 平滑估计随 $k$（横轴）的变化。$k = 0$ 时即极大似然（$3/7$ 与 $0$）；$k$ 增大时，每个接续都趋向均匀的 $1/8$。对语言而言，小的 $k$（例如 $0.01$–$0.1$）在留出数据上调优后远比 $k = 1$ 好用，但没有一个统一的 $k$ 能同时适合高频与低频的历史。
 :::
 

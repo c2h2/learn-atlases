@@ -80,7 +80,7 @@ f: x - l*(1 - x); 0
 x: 0, 1
 y: -3, 1.05
 sliders: l=3:0:9:0.1
-labels: expected score of answering; abstaining
+labels: 作答的期望得分; 放弃作答
 points: 0.75,0
 caption: 当答错付出 $\lambda$（滑块）、拒答得 $0$ 时，作答的期望得分随模型答对概率 $p$ 变化的曲线。两条线在 $p = \lambda/(1 + \lambda)$ 处相交：$\lambda = 3$ 时在 $0.75$，已在图中标出。当 $\lambda = 0$——即常见的对错二元基准——作答线对所有 $p > 0$ 都在零以上，因此在这样的基准上优化的模型会学会永不拒答。
 :::

@@ -128,7 +128,7 @@ $$
 f: 101.325*exp(-x/8.43); 101.325*(1-0.022558*x)^5.2559
 x: 0, 11
 y: 0, 110
-labels: isothermal at 15 degC; ISA troposphere (6.5 K/km lapse)
+labels: 15 degC等温; ISA对流层（递减率6.5 K/km）
 caption: 大气绝对压力（千帕）随高度（千米）的变化：$15\ {}^{\circ}\mathrm{C}$ 下的等温模型 $P = P_0 \exp \left( - g z / R T \right)$（标高 $R T / g = 8.43\ \mathrm{km}$），以及温度递减率为 $6.5\ \mathrm{K / km}$ 的国际标准大气。在 $5.5\ \mathrm{km}$ 处（约为珠峰大本营的高度），压力为 $51$ 至 $53\ \mathrm{kPa}$，约为海平面的**一半**：空压机的质量流量和自然吸气发动机的功率大约按这个倍数下降，水在约 $82\ {}^{\circ}\mathrm{C}$ 沸腾。压力**表**在丹佛和在海平面读出的都是 $220\ \mathrm{kPa}$；里面的**绝对**压力、从而空气质量，却并不相同。
 :::
 

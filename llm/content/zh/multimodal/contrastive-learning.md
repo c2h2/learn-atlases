@@ -125,7 +125,7 @@ f: -log(exp(x*a)/(exp(x*a) + exp(x*h) + (n-2)*exp(x*c)))
 x: 0, 100
 y: 0, 4
 sliders: a=0.3:-0.2:0.6:0.01; h=0.25:-0.2:0.6:0.01; c=0.05:-0.2:0.3:0.01; n=256:2:32768:2
-labels: row loss against the logit scale $s$
+labels: 行损失随 logit 缩放 $s$ 的变化
 caption: 批量为 $n$ 时，一行 CLIP 损失随 logit 尺度 $s$ 的变化，其中正例余弦为 $a$、一个困难负例余弦为 $h$、$n - 2$ 个简单负例余弦为 $c$。当 $a > h$ 时，损失随 $s$ 增大而趋向零（[[#prop-scale-grad]]）。把 $h$ 调到超过 $a$——对应一个标错的对子，或一条更贴合另一张图像的说明文字——损失就在有限尺度处出现极小，越过它后线性增长。注意这些余弦有多小：训练好的 CLIP 模型给正例对的余弦约为 $0.3$。
 :::
 
@@ -217,7 +217,7 @@ x: -15, 5
 y: 0, 40
 sliders: n=1024:2:32768:1
 vlines: -10
-labels: per-row SigLIP loss at zero logits
+labels: logit 为零时每行的 SigLIP 损失
 caption: 批量为 $n$ 时，初始化（所有 logit 为零）的一行 SigLIP 损失随偏置 $b$ 的变化。极小在 $b = -\log(n - 1)$（[[#prop-siglip-bias]]）；竖线标出论文的 $b = -10$。零的右侧，损失按 $(n - 1)\,b$ 增长。
 :::
 

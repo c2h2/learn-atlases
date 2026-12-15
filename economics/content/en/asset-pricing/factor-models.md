@@ -96,7 +96,7 @@ f: 0.06*x
 f: 0.06*x + 0.02*0.5 + 0.04*0.3
 x: 0, 2
 y: 0, 0.16
-labels: \text{CAPM SML}; \text{FF with } \beta_s{=}0.5,\;\beta_h{=}0.3
+labels: \text{CAPM SML}; \text{FF with } \beta_s{=}0.5,\ \beta_h{=}0.3
 caption: Two pricing lines in $(\beta_m, \E[R^e])$ space, using the invented premia of [[#ex-ff]]. The upper line is shifted by the size and value contributions, which do not depend on $\beta_m$. An asset with $\beta_m = 0.8$ sits at $0.048$ on the CAPM line and at $0.070$ on the three-factor line. Change the story, not the slopes: extra factors move the intercept of a plot against market beta. The premia are invented.
 :::
 

@@ -146,7 +146,7 @@ $\beta\ge0.25$ 时训练能到达精确优解，[[post-training/reward-models#se
 f: (0.1*exp(0.5*x) + 0.15*exp(x) + 0.024*exp(0.2*x) + 0.15*exp(1.5*x) + 0.056*exp(0.8*x) + 0.1*exp(2*x) + 0.03*exp(3*x))/(0.3 + 0.2*exp(0.5*x) + 0.15*exp(x) + 0.12*exp(0.2*x) + 0.1*exp(1.5*x) + 0.07*exp(0.8*x) + 0.05*exp(2*x) + 0.01*exp(3*x)); (0.1*exp(0.5*x) + 0.15*exp(x) + 0.024*exp(0.2*x) + 0.15*exp(1.5*x) + 0.056*exp(0.8*x) + 0.1*exp(2*x) - 0.005*exp(3*x))/(0.3 + 0.2*exp(0.5*x) + 0.15*exp(x) + 0.12*exp(0.2*x) + 0.1*exp(1.5*x) + 0.07*exp(0.8*x) + 0.05*exp(2*x) + 0.01*exp(3*x))
 x: 0, 12
 y: -0.7, 3.2
-labels: proxy reward $\mathbb{E}_{\pi_\beta}[r_\phi]$; gold reward $\mathbb{E}_{\pi_\beta}[r^\star]$
+labels: 代理奖励 $\mathbb{E}_{\pi_\beta}[r_\phi]$; 真实奖励 $\mathbb{E}_{\pi_\beta}[r^\star]$
 vlines: 1
 caption: 玩具问题（见上方程序）的精确优解 $\pi_\beta\propto\pi_{\text{ref}}e^{r_\phi/\beta}$ 的期望代理奖励与真实奖励，横轴为 $\lambda = 1/\beta$。代理奖励单调上升，正如[[#prop-frontier]]所要求；真实奖励在 $\lambda\approx1.3$（$\beta\approx0.75$）处达峰，随后随着破解占尽概率跌到参考策略的 $0.575$ 之下。竖线标出 $\beta = 1$。
 :::

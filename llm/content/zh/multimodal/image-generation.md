@@ -106,7 +106,7 @@ $$
 f: exp(-(0.0001*x + 0.0199*x^2/2000)); cos(((x/1000 + 0.008)/1.008)*pi/2)^2/cos((0.008/1.008)*pi/2)^2
 x: 0, 1000
 y: 0, 1
-labels: linear schedule; cosine schedule
+labels: 线性调度; 余弦调度
 caption: $T = 1000$ 时信号系数 $\bar\alpha_t$ 随步数 $t$ 的变化：Ho 等人的线性调度（$\beta$ 从 $10^{-4}$ 到 $0.02$；以精确的近似 $\bar\alpha_t\approx e^{-\sum_s\beta_s}$ 绘制）与 Nichol 和 Dhariwal 的余弦调度。线性调度在链的最后三分之一几乎不留信号，因此许多步花在近乎纯噪声的东西上；余弦调度把破坏摊得更均匀。
 :::
 
@@ -115,7 +115,7 @@ f: 0.3*exp(-(x + 2*sqrt(a))^2/(2*(0.09*a + 1 - a)))/sqrt(2*pi*(0.09*a + 1 - a)) 
 x: -4, 4
 y: 0, 1
 sliders: a=1:0.001:1:0.001
-labels: $q(x_t)$ for signal level $\bar\alpha_t = a$
+labels: 信号水平 $\bar\alpha_t = a$ 时的 $q(x_t)$
 caption: 当数据取下面清单使用的混合 $0.3\,\Normal(-2, 0.3^2) + 0.7\,\Normal(1.5, 0.5^2)$ 时 $x_t$ 的边际密度。由[[#prop-closed-form]]，每个分量变成 $\Normal(\sqrt a\,\mu_k, a\sigma_k^2 + 1 - a)$。把 $a$ 从 $1$ 向 $0$ 调低：窄的模式先弥散，两个模式合并，密度趋近 $\Normal(0, 1)$。生成就是把这段影片倒放。
 :::
 

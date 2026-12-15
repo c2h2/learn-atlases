@@ -47,7 +47,7 @@ Two of this chapter's entities share a mechanism here — **warfarin-induced ski
 f: 100*(1-exp(-2*x)); 100*(1-exp(-0.5*x))
 x: 0, 5
 y: 0, 105
-labels: \text{days of therapy},\ \text{anti-Xa effect reached (\% of plateau, heparin vs warfarin kinetics idea)}
+labels: heparin, % of full effect; warfarin, % of full effect
 caption: Two onset kinetics: heparin's minutes-to-hours antithrombin-mediated block versus warfarin's days-long depletion of functional factors (plateau at factor II's ~60-hour half-life — the protein shown here as the slow curve's rationale). The gap between the curves is precisely why acute thrombosis is **bridged**: the anticoagulant that works today and the anticoagulant that works by next week must overlap for at least five days and until the INR is therapeutic twice.
 :::
 

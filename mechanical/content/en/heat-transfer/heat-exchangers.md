@@ -116,7 +116,7 @@ f: (sqrt(0.25+1)/(0.5-1))*ln((1-x)/(1-0.5*x))/ln((2/x-1-0.5+sqrt(0.25+1))/(2/x-1
 x: 0.02,0.36
 y: 0.4,1.05
 hlines: 0.8
-labels: P — cold-stream temperature change / max possible; F — correction factor; R = 0.5 (hot stream swings half as much as the cold); R = 2 (hot stream swings twice as much as the cold); design floor F = 0.8
+labels: R = 0.5 (hot stream swings half as much as the cold); R = 2 (hot stream swings twice as much as the cold); design floor F = 0.8
 caption: The correction factor $F$ for a 1–2 shell-and-tube exchanger against the cold-stream temperature ratio $P = ( t _ { 2 } - t _ { 1 } ) / ( T _ { 1 } - t _ { 1 } )$ , for two capacity ratios. When $R$ is large — the hot stream swings more than the cold one, which means $C _ { h } < C _ { c }$ — $F$ collapses at much smaller $P$ , as the arrangement approaches its thermodynamic limit, and the required surface tends to infinity for a flow arrangement that is running out of temperature difference. The $0 . 8$ line is the design floor: below it the exchanger is not undersized, it is the wrong shape.
 :::
 
@@ -175,7 +175,7 @@ title: How much effectiveness your NTU buys, and what it costs to get the last t
 f: 1-exp(-x); (1-exp(-0.5*x))/(1-0.5*exp(-0.5*x)); x/(1+x); (1-exp(-2*x))/2
 x: 0,5
 y: 0,1
-labels: NTU = UA/Cmin; effectiveness ε; Cr = 0 (condensing side); counterflow, Cr = 0.5; balanced counterflow, Cr = 1; parallel flow, Cr = 1
+labels: Cr = 0 (condensing side); counterflow, Cr = 0.5; balanced counterflow, Cr = 1; parallel flow, Cr = 1
 caption: Effectiveness against number of transfer units for four cases. Read the shape, not the values: the first unit of NTU buys a great deal and the fifth buys almost nothing, so an exchanger at $\mathrm { N T U } = 4$ is already in the flat part of the curve and the cheapest way to more heat is usually less flow, not more area. The gap between the balanced counterflow curve and the balanced parallel-flow curve is the whole case for counterflow — at $\mathrm { N T U } = 5$ , $0 . 8 3$ against $0 . 5 0$ — and the $C _ { r } = 0$ curve (a condenser) is the easiest duty of all, because the driving difference never decays.
 :::
 

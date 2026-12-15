@@ -239,7 +239,7 @@ f: p^x; c + (1-c)*p^x
 x: 1, 8
 y: 0, 0.3
 sliders: p=0.3:0.05:0.9:0.05; c=0.02:0:0.2:0.01
-labels: independent layers p^k; with common-mode failure c + (1-c)p^k
+labels: \text{各层独立 }p^k; \text{存在共模失效 }c + (1-c)p^k
 caption: 一次攻击突破 $k$ 层防御的概率（[[#prop-layers]]），横轴是层数 $k$。各层独立时（第一条曲线），每多一层就把概率乘以 $p$。把共因概率 $c$ 调大，第二条曲线便逐渐压平到直线 $y = c$ 上：一旦各层共享弱点，再加更多同类的层几乎毫无价值。令 $c = 0$ 可见两条曲线重合。
 :::
 

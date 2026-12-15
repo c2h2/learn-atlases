@@ -204,7 +204,7 @@ f: d/x + x/(2*m) + r/m; sqrt(2*d/m) + r/m
 x: 2, 180
 y: 0, 0.5
 sliders: d=2:0.5:15:0.5; m=180:30:1440:30; r=10:0:60:1
-labels: lost fraction $f(\tau)$; minimum $\sqrt{2\delta/M} + R/M$
+labels: 损失的比例 $f(\tau)$; 最小值 $\sqrt{2\delta/M} + R/M$
 caption: [[#eq-young]]的一阶损失比例对检查点间隔 $\tau$（分钟）作图：阻塞保存 $d$ 分钟、集群平均无故障时间 $m$ 分钟、重启 $r$ 分钟。间隔太短，时间亏在保存上；间隔太长，工作亏在故障上；最小值在 $\tau^\ast = \sqrt{2dm}$ 处。减小 $d$（异步保存）使最小值降低并变尖；减小 $r$（快速重启）使整条曲线下移。
 :::
 
@@ -224,7 +224,7 @@ f: max(0, 1 - sqrt(2*(d/60)*x/k) - (r/60)*x/k)
 x: 1000, 65536
 y: 0, 1
 sliders: d=1:0.25:10:0.25; r=10:1:60:1; k=50000:10000:200000:5000
-labels: effective training fraction at the optimal interval
+labels: 采用最优间隔时的有效训练比例
 caption: 一阶有效训练时间 $1 - \sqrt{2\delta/M} - R/M$，其中 $M = k/n$，对设备数 $n$ 作图：保存 $d$ 分钟、重启 $r$ 分钟、每设备平均无故障时间 $k$ 小时（按 Llama 3 的数字约为 $5\times10^4$ 小时）。集群每翻一倍，代价都比上一次更大；更快的保存与重启、或更可靠的硬件，能把曲线推高。在图的底部区域，一阶公式已不准确，真实损失更大。
 :::
 

@@ -216,7 +216,7 @@ f: g^x; 2*g^x/(1-g)
 x: 0, 100
 y: 0, 2
 sliders: g=0.5:0.01:0.99
-labels: \gamma^k \text{（} k \text{ 次更新后的收缩因子）}; \text{对 } \lVert U_k - U^*\rVert \text{ 的界 } 2\gamma^k/(1-\gamma),\; R_{\max} = 1
+labels: \gamma^k \text{（} k \text{ 次更新后的收缩因子）}; \text{对 } \lVert U_k - U^*\rVert \text{ 的界 } 2\gamma^k/(1-\gamma),\ R_{\max} = 1
 caption: 值迭代收敛多快。第一条曲线是 $k$ 次贝尔曼更新后误差缩小到的因子 $\gamma^k$；第二条是奖励落在 $[-1, 1]$ 时从 $U_0 = 0$ 出发的最坏情形误差（在这一归一化下初始误差最大可达 $2/(1 - \gamma)$）。把 $\gamma$ 从 $0.9$ 拖向 $0.99$：达到给定精度所需的迭代次数按约 $1/(1 - \gamma)$ 增长。真实问题常常比界收敛得更快，网格世界就是如此。
 :::
 

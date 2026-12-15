@@ -401,7 +401,7 @@ Besides the TE modes there are **transverse magnetic** (TM) modes with $B_z = 0$
 f: sqrt(1 + x^2); x; x/sqrt(1 + x^2)
 x: 0, 3
 y: 0, 3.2
-labels: ω/ω_c of the guide mode; light line ω = ck; v_g/c
+labels: $\omega/\omega_c$ of the guide mode; light line ω = ck; v_g/c
 caption: The dispersion relation $\omega = \sqrt{\omega_c^2 + c^2k^2}$ of a waveguide mode, the same as that of a plasma with $\omega_p$ in place of $\omega_c$, in units where $\omega_c = 1$ and $c = 1$ (horizontal axis $ck/\omega_c$). At $k = 0$ the mode sits at the cutoff frequency, with zero group velocity (the slope, the third curve). As $k$ grows the curve approaches the light line from above, so the phase velocity $\omega/k$ is always above $c$ while the group velocity creeps up towards $c$. Read off the WR-90 guide at $10\,\mathrm{GHz}$: $\omega/\omega_c = 1.525$ corresponds to $ck/\omega_c = 1.15$, and there $v_g = 0.755c$.
 :::
 

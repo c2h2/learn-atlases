@@ -230,7 +230,7 @@ title: What the strain-hardening exponent buys
 f: 100*(exp(x)-1); 30
 x: 0.05,0.6
 y: 0,90
-labels: uniform elongation e^n − 1 (per cent); a 30 % stretch
+labels: uniform elongation $e^n - 1$ (per cent); a 30 % stretch
 caption: Uniform elongation in a tensile test, in per cent, against the strain-hardening exponent $n$, from Considère's criterion (derived in the exercises): a specimen of a material with $\sigma = K\varepsilon^n$ starts to neck when $d\sigma/d\varepsilon = \sigma$, i.e. at true strain $\varepsilon_u = n$, which is an engineering elongation of $e^n - 1$. To reach a 30 % uniform stretch needs $n \approx \ln 1.3 = 0.26$. Typical values: low-carbon drawing steel $n \approx 0.20$–$0.24$, interstitial-free steel $0.22$–$0.28$, austenitic stainless steel 304 about $0.4$–$0.5$, a 1,000 MPa dual-phase steel about $0.1$, and as-quenched martensitic press-hardened steel very little — which is why the strongest automotive grades are formed hot, before they become martensite.
 :::
 

@@ -193,7 +193,7 @@ $$ {#eq-mha-flops}
 f: 8*d^2/1e6; 4*d*x/1e6
 x: 0, 8192
 sliders: d=768:256:4096:128
-labels: projections $8d^2$; scores and values $4Td$
+labels: 投影 $8d^2$; 打分与取值 $4Td$
 caption: 单个多头注意力层每个词元的前向 FLOPs（百万计），随上下文长度 $T$ 增长，模型宽度为 $d$。投影对每个词元花费相同；注意力计算随被注意的词元数线性增长。两条曲线在 $T = 2d$ 处相交——$d = 768$ 时在 $T = 1536$。
 :::
 

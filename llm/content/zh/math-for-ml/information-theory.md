@@ -22,7 +22,7 @@ $$
 f: -(x*log(x) + (1-x)*log(1-x))/log(2)
 x: 0.001, 0.999
 y: 0, 1.1
-labels: $H(p)$ in bits
+labels: $H(p)$，单位为比特
 points: 0.5,1; 0.9,0.469
 caption: 正面概率为$p$的硬币的熵。均匀硬币处熵最大，为$1$比特；随着结果趋于确定，熵降为$0$。标记点$p = 0.9$处的熵为$0.469$比特：这样的硬币，平均每次抛掷用不到半比特就能描述。
 :::
@@ -238,7 +238,7 @@ f: p*log(p/x) + (1-p)*log((1-p)/(1-x))
 x: 0.01, 0.99
 y: 0, 2
 sliders: p=0.3:0.05:0.95:0.05
-labels: $\operatorname{KL}(\mathrm{Bern}(p)\,\Vert\,\mathrm{Bern}(q))$ in nats, against $q$
+labels: $\operatorname{KL}(\mathrm{Bern}(p)\,\Vert\,\mathrm{Bern}(q))$ 随 $q$ 的变化，单位为奈特
 caption: 正面概率为$q$（横轴）的模型硬币关于正面概率为$p$（滑块）的真实硬币的散度。如吉布斯不等式所要求，它只在$q = p$处为零；在最小值附近上升缓慢，而当$q$趋近$0$或$1$——真实硬币在那里仍有质量的地方——急剧上升：过度自信受到的惩罚没有上限。
 :::
 

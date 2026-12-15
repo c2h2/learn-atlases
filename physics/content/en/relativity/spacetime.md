@@ -101,7 +101,7 @@ f: sqrt(x^2+1)
 f: abs(x)
 x: -3, 3
 y: 0, 4
-labels: hyperbola c^2t^2 - x^2 = 1; light line ct = |x|
+labels: hyperbola $c^2t^2 - x^2 = 1$; light line $ct = |x|$
 caption: The upper branch is the set of events at proper time $\tau = 1$ from the origin, in units where the invariant is $c^2t^2 - x^2 = 1$; the diagonal lines are the light cone. A Lorentz boost moves a point *along* the hyperbola to a new pair of coordinates whose difference of squares is unchanged, and it maps the light line to itself. The hyperbola is the "circle," the light line is the boundary of causal influence.
 :::
 

@@ -239,7 +239,7 @@ f: p^x; c + (1-c)*p^x
 x: 1, 8
 y: 0, 0.3
 sliders: p=0.3:0.05:0.9:0.05; c=0.02:0:0.2:0.01
-labels: independent layers p^k; with common-mode failure c + (1-c)p^k
+labels: independent layers $p^k$; with common-mode failure $c + (1-c)p^k$
 caption: The probability that an attack defeats $k$ layers of defence ([[#prop-layers]]), against the number of layers $k$ on the horizontal axis. With independent layers (first curve) each extra layer multiplies the probability by $p$. Raise the common-mode probability $c$ and watch the second curve flatten onto the line $y = c$: once the layers share a weakness, adding more of the same kind is almost worthless. Set $c = 0$ to see the curves coincide.
 :::
 

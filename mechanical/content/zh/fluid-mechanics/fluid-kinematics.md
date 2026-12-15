@@ -164,7 +164,7 @@ $$
 f: 1-4*pow(sin(x*pi/180),2); -1.2
 x: 0, 180
 y: -3.2, 1.2
-labels: Cp on a cylinder, potential flow; Cp on a real cylinder at Re = 1e5
+labels: 圆柱表面的Cp，势流; 实际圆柱的Cp，Re = 1e5
 caption: 均匀流中圆柱表面压强系数$C_p = \left( p - p_{\infty} \right) / \left( \tfrac{1}{2} \rho U_{\infty}^{2} \right) = 1 - \left( v_{\theta} / U_{\infty} \right)^{2}$随角位置的变化。势流曲线来自$v_{\theta} = - 2 U_{\infty} \sin \theta$，**前后对称**，积分结果阻力为零——一行字就是达朗贝尔佯谬。$C_p = - 1.2$的水平线大致是雷诺数$10^{5}$下真实圆柱**后部**的实测底部压强，此时层流边界层在$\theta \approx 80^{\circ}$分离。**两条曲线在后半部的差距就是压差阻力。**使边界层转为湍流——靠粗糙度，或到达$\mathrm{Re} \approx 3 \times 10^{5}$附近的阻力危机——会把分离推迟到$100^{\circ}$以后、抬高底部压强，并把阻力系数从约$1.2$降到约$0.3$，这就是高尔夫球有凹坑的原因。
 :::
 

@@ -122,7 +122,7 @@ f: x; tanh(x/t)
 x: -2, 2
 y: -1.2, 1.2
 sliders: t=1.5:0.2:2:0.01
-labels: m; tanh(m T_c/T)
+labels: m; $\tanh(m T_c/T)$
 caption: The graphical solution of the mean-field equation in zero field, with $t = T/T_c$. The solutions are the crossings of the line and the curve. Start at $t = 1.5$: the only crossing is $m = 0$. Lower $t$ through $1$: two new crossings emerge from the origin and move out continuously, which is a continuous transition. At $t = 0.5$ they are at $m = \pm0.958$, close to saturation.
 :::
 

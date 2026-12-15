@@ -46,7 +46,7 @@ $$ {#eq-response-i}
 f: exp(-x^2/2)/sqrt(2*pi)/(0.5*(1 - erf(x/sqrt(2)))); 0.5*(1 - erf(x/sqrt(2)))
 x: -2, 3
 y: 0, 3.5
-labels: i\ \text{(intensity)}; p\ \text{(proportion selected)}
+labels: i\ \text{（选择强度）}; p\ \text{（入选比例）}
 vlines: 0.842
 caption: 对一个正态分布性状的截断选择。横轴是以标准差计的截断点 $x$；下降的曲线是选留比例 $p = 1 - \Phi(x)$，上升的曲线是[[#eq-intensity]]的选择强度 $i = \varphi(x)/p$。标在 $x = 0.842$ 的竖线对应选留前20 %，此时 $i = 1.40$。注意 $x$ 大时强度几乎线性增长，$i \approx x + 1/x$，而 $p$ 急剧坍缩：选留比例从2 %减半到1 %，只把 $i$ 从2.42提高到2.67。
 :::

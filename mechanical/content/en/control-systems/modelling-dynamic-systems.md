@@ -85,7 +85,7 @@ The table is the **mobility** or force–current analogy: velocity pairs with vo
 f: (1/(0.00002*x+0.05/x))/500
 x: 1, 150
 y: 0, 1.05
-labels: alpha_L / alpha_max
+labels: $\alpha_L/\alpha_{\max}$
 caption: Load acceleration against gear ratio for a motor of 2e-5 kg m squared inertia and one newton-metre of torque driving a 0.05 kg m squared load. The curve peaks at the ratio 50, which is the square root of the inertia ratio; it rises roughly in proportion to N below the optimum and falls roughly as 1/N above it — about a factor of two loss of acceleration for a factor of four error in the gear ratio, in either direction.
 :::
 

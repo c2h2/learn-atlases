@@ -93,7 +93,7 @@ In every case the design question is the same two questions: what is the absorbe
 f: sqrt(1+2/x)
 x: 0.01, 0.40
 y: 2.5, 15
-labels: peak amplification sqrt(1 + 2/mu)
+labels: peak amplification $\sqrt{1 + 2/\mu}$
 caption: The peak amplification of an optimally tuned and damped vibration absorber as a function of its mass ratio. The curve is hyperbolic at small mass ratio, so each doubling of the mass ratio cuts the peak by about $\sqrt{2}$ but buys less and less in absolute terms: going from one to two per cent lowers the peak from $14$ to $10$, and going from twenty to forty per cent only from $3.3$ to $2.4$.
 :::
 
