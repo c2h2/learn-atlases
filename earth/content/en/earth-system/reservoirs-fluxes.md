@@ -225,13 +225,13 @@ The amplification $1/(1 - f)$ is negative for $f > 1$, which is the algebraic si
 :::
 
 ::: example A negative feedback that has saved the planet repeatedly {#ex-weathering}
-The flux of carbon dioxide removed by silicate weathering roughly doubles for each $10\ \mathrm{K}$ of warming in the range relevant to the geological thermostat. If the removal flux is $0.3\ \mathrm{Gt\,C\,yr^{-1}}$ at $15\ ^\circ\mathrm{C}$ global mean surface temperature, write the flux as $F(T) = F_0 Q^{(T - 15)/10}$ with $Q = 2$, and find the change in removal flux for a $5\ \mathrm{K}$ warming. What sign of feedback is this, and what does it imply over millions of years?
+The flux of carbon dioxide removed by silicate weathering roughly doubles for each $10\ \mathrm{K}$ of warming in the range relevant to the geological thermostat. If the removal flux is $0.1\ \mathrm{Gt\,C\,yr^{-1}}$ at $15\ ^\circ\mathrm{C}$ global mean surface temperature, write the flux as $F(T) = F_0 Q^{(T - 15)/10}$ with $Q = 2$, and find the change in removal flux for a $5\ \mathrm{K}$ warming. What sign of feedback is this, and what does it imply over millions of years?
 ::: solution
 $$
 \frac{\Delta F}{F_0} = Q^{5/10} - 1 = 2^{0.5} - 1 = 0.41,
 $$
 
-so the removal flux rises by $41\%$, from $0.3$ to $0.42\ \mathrm{Gt\,C\,yr^{-1}}$ — an extra $0.12\ \mathrm{Gt\,C\,yr^{-1}}$, which is about $1\%$ of the present anthropogenic emission. The feedback is strongly negative in *sign* (warming increases the removal of the greenhouse gas that caused it) but far too slow to matter on century timescales. Over millions of years it dominates: it is the main explanation of why the Earth's climate, warm or glacial, has never run away to boiling oceans and has always recovered from the deepest freezes, and it is why the excess carbon dioxide of the industrial era will eventually be removed, in the same way, in a few hundred thousand years.
+so the removal flux rises by $41\%$, from $0.1$ to $0.14\ \mathrm{Gt\,C\,yr^{-1}}$ — an extra $0.04\ \mathrm{Gt\,C\,yr^{-1}}$, which is about $0.4\%$ of the present anthropogenic emission. The feedback is strongly negative in *sign* (warming increases the removal of the greenhouse gas that caused it) but far too slow to matter on century timescales. Over millions of years it dominates: it is the main explanation of why the Earth's climate, warm or glacial, has never run away to boiling oceans and has always recovered from the deepest freezes, and it is why the excess carbon dioxide of the industrial era will eventually be removed, in the same way, in a few hundred thousand years.
 :::
 :::
 
