@@ -29,8 +29,8 @@ How many degrees of freedom does (a) dry forsterite at 1 bar, (b) forsterite in 
 ::: solution
 (a) One component ($\mathrm{Mg_2SiO_4}$), one phase, pressure fixed: $F = 1 - 1 + 1 = 1$. Temperature can be anything up to the melting point.
 (b) One component, two phases, pressure fixed: $F = 1 - 2 + 1 = 0$. The melting point is a single temperature — $1890^\circ\mathrm{C}$ at 1 bar — and this is what "the" melting point means.
-(c) Take a simplified four-component system ($\mathrm{Mg_2SiO_4}$, $\mathrm{Fe_2SiO_4}$, $\mathrm{MgSiO_3}$, $\mathrm{CaMgSi_2O_6}$) with five phases: $F = 4 - 5 + 1 = 0$. Five phases in a four-component system at fixed pressure can exist at only one temperature and one set of phase compositions — which is why a five-phase assemblage is a good thermometer and barometer, and why five-phase rocks are rare.
-(d) With a vapour present the pressure is no longer free if the vapour is a pure $\mathrm{H_2O}$ phase: adding the vapour adds a phase, so $F$ drops by one. This is why the appearance of a fluid phase in a metamorphic rock so often marks an isograd, and why "vapour-absent" and "vapour-present" experiments give different reaction curves.
+(c) Take the simplified four-component system $\mathrm{CaO}$–$\mathrm{MgO}$–$\mathrm{Al_2O_3}$–$\mathrm{SiO_2}$ (aluminium is needed for the spinel) with five phases: $F = 4 - 5 + 1 = 0$. Five phases in a four-component system at fixed pressure can exist at only one temperature and one set of phase compositions — which is why a five-phase assemblage is a good thermometer and barometer, and why five-phase rocks are rare.
+(d) A pure $\mathrm{H_2O}$ vapour adds a component as well as a phase, and pressure must now be counted as a variable, because a vapour phase is present: $F = C - P + 2 = 5 - 5 + 2 = 2$. Four solids and a vapour are stable over a field of pressure and temperature, and only a further phase, such as a melt, reduces the assemblage to a line. This is why "vapour-absent" and "vapour-present" experiments give different reaction curves.
 :::
 :::
 
@@ -53,29 +53,29 @@ Mass balance for the component being plotted: one unit of system contains $w_\al
 :::
 
 ::: example Crystallising a diopside–anorthite melt {#ex-di-an}
-In the system $\mathrm{CaMgSi_2O_6}\!-\!\mathrm{CaAl_2Si_2O_8}$ at 1 bar, anorthite melts at $1553^\circ\mathrm{C}$, diopside at $1391^\circ\mathrm{C}$, and the eutectic lies at $58\ \mathrm{wt}\%$ diopside and $1274^\circ\mathrm{C}$. Take a melt of composition $\mathrm{Di}_{40}\mathrm{An}_{60}$ and describe what happens on cooling. Then find the proportions of liquid and plagioclase at $1350^\circ\mathrm{C}$, where the liquid has reached $\mathrm{Di}_{55}\mathrm{An}_{45}$ and the crystallising plagioclase is $\mathrm{An}_{95}$.
+In the system $\mathrm{CaMgSi_2O_6}\!-\!\mathrm{CaAl_2Si_2O_8}$ at 1 bar, anorthite melts at $1553^\circ\mathrm{C}$, diopside at $1391^\circ\mathrm{C}$, and the eutectic lies at $58\ \mathrm{wt}\%$ diopside and $1274^\circ\mathrm{C}$. Take a melt of composition $\mathrm{Di}_{40}\mathrm{An}_{60}$ and describe what happens on cooling. Then find the proportions of liquid and anorthite at $1350^\circ\mathrm{C}$, where the liquid has reached $\mathrm{Di}_{55}\mathrm{An}_{45}$ and the crystallising anorthite is taken to be pure.
 ::: solution
-The bulk composition lies on the anorthite side of the eutectic, so the first phase to appear is **plagioclase**, at about $1440^\circ\mathrm{C}$ on the liquidus. As plagioclase (calcium-rich, near $\mathrm{An}_{95}$) separates, the liquid is depleted in $\mathrm{CaAl_2Si_2O_8}$ and moves *down the liquidus towards the eutectic*, becoming progressively richer in the diopside component. At $1274^\circ\mathrm{C}$ the liquid reaches the eutectic composition, $\mathrm{Di}_{58}\mathrm{An}_{42}$, and thereafter **both** plagioclase and diopside crystallise together at constant temperature until the liquid is gone. The rock is a hypidiomorphic aggregate of plagioclase phenocrysts in a fine intergrowth of plagioclase and diopside — a gabbro, and specifically the texture Bowen called *eutectic*.
+The bulk composition lies on the anorthite side of the eutectic, so the first phase to appear is **anorthite**, the calcic plagioclase, at about $1440^\circ\mathrm{C}$ on the liquidus. As anorthite separates, the liquid is depleted in $\mathrm{CaAl_2Si_2O_8}$ and moves *down the liquidus towards the eutectic*, becoming progressively richer in the diopside component. At $1274^\circ\mathrm{C}$ the liquid reaches the eutectic composition, $\mathrm{Di}_{58}\mathrm{An}_{42}$, and thereafter **both** anorthite and diopside crystallise together at constant temperature until the liquid is gone. The rock has plagioclase phenocrysts in a fine intergrowth of plagioclase and diopside — the texture of a gabbro or basalt, and the intergrowth is the one Bowen called *eutectic*.
 
-At $1350^\circ\mathrm{C}$ the tie line runs, in diopside content, from the crystallising plagioclase at $X_\text{xtal} = 5$ (the plagioclase is $\mathrm{An}_{95}$, so it carries only $5\%$ of the diopside component) to the liquid at $X_\text{liq} = 55$, with the bulk at $X_0 = 40$:
+At $1350^\circ\mathrm{C}$ the tie line runs, in diopside content, from the crystallising anorthite at $X_\text{xtal} = 0$ to the liquid at $X_\text{liq} = 55$, with the bulk at $X_0 = 40$:
 $$
-w_\text{plag} = \frac{X_\text{liq} - X_0}{X_\text{liq} - X_\text{xtal}} = \frac{55 - 40}{55 - 5} = 0.30, \qquad
-w_\text{liq} = \frac{X_0 - X_\text{xtal}}{X_\text{liq} - X_\text{xtal}} = \frac{40 - 5}{50} = 0.70 .
+w_\text{an} = \frac{X_\text{liq} - X_0}{X_\text{liq} - X_\text{xtal}} = \frac{55 - 40}{55 - 0} = 0.27, \qquad
+w_\text{liq} = \frac{X_0 - X_\text{xtal}}{X_\text{liq} - X_\text{xtal}} = \frac{40 - 0}{55} = 0.73 .
 $$
-Thirty per cent plagioclase, seventy per cent liquid. Two checks worth making every time. The component balance closes: $0.30\times5 + 0.70\times55 = 1.5 + 38.5 = 40$, the bulk composition. And the geometry says the same thing: the bulk at 40 lies nearer the liquid at 55 than the crystal at 5 does, and the phase whose composition is *nearer* the bulk is the *more* abundant one. Draw the tie line to scale once and the algebra stops being a source of error.
+Twenty-seven per cent anorthite, seventy-three per cent liquid. Two checks worth making every time. The component balance closes: $0.27\times0 + 0.73\times55 = 40$, the bulk composition. And the geometry says the same thing: the bulk at 40 lies nearer the liquid at 55 than the crystal at 0, and the phase whose composition is *nearer* the bulk is the *more* abundant one. Draw the tie line to scale once and the algebra stops being a source of error.
 
-Notice also what the numbers say about the rock: at $1350^\circ\mathrm{C}$ it is still seventy per cent liquid, and the plagioclase that has formed so far is only thirty per cent of it. Most of the crystallisation happens in the last few tens of degrees, which is why igneous rocks are dominated by the phases that crystallised last and lowest.
+Notice also what the numbers say about the rock: at $1350^\circ\mathrm{C}$ it is still nearly three-quarters liquid, and when the liquid reaches the eutectic, $40/58 = 69\%$ of the system is still liquid. More than two-thirds of this rock therefore crystallises at the single temperature of $1274^\circ\mathrm{C}$, as the eutectic intergrowth.
 :::
 :::
 
 ::: widget plot
-f: (55-x)/(55-5); (x-5)/(55-5)
-x: 5, 55
+f: (55-x)/55; x/55
+x: 0, 55
 y: -0.05, 1.05
 hlines: 0.5
 vlines: 40
-labels: \text{fraction plagioclase}; \text{fraction liquid}
-caption: The two arms of the lever rule for the diopside–anorthite example, plotted against the bulk diopside content of the system at a fixed temperature. The vertical line marks the bulk composition $\mathrm{Di}_{40}$ of [[#ex-di-an]], where the curves give $0.30$ plagioclase and $0.70$ liquid. Note the crossing at $X_0 = 30$, where the two phases are equally abundant, and that outside the interval $5$–$55$ the fractions are negative — which is not an error but a statement that the chosen bulk composition cannot lie in this two-phase field at all. That is the most common mistake made with a lever rule, and the plot shows it immediately.
+labels: \text{fraction anorthite}; \text{fraction liquid}
+caption: The two arms of the lever rule for the diopside–anorthite example at $1350^\circ\mathrm{C}$, plotted against the bulk diopside content of the system. The vertical line marks the bulk composition $\mathrm{Di}_{40}$ of [[#ex-di-an]], where the curves give $0.27$ anorthite and $0.73$ liquid. Note the crossing at $X_0 = 27.5$, where the two phases are equally abundant, and that outside the interval $0$–$55$ one of the fractions would be negative — which is not an error but a statement that the chosen bulk composition cannot lie in this two-phase field at all. That is the most common mistake made with a lever rule, and the plot shows it immediately.
 :::
 
 ## Solid solution, coring and reaction
@@ -85,8 +85,9 @@ Few real systems are simple eutectics. When the two endmembers form a **continuo
 ::: definition Partition coefficient and the crystallisation path {#def-partition}
 For a component $i$ distributed between a crystalline solution and a liquid, the **Nernst distribution coefficient** is
 $$
-K_D^{i} = \frac{X_i^\text{solid}/X_j^\text{solid}}{X_i^\text{liquid}/X_j^\text{liquid}} .
+K_D^{i} = \frac{X_i^\text{solid}}{X_i^\text{liquid}} .
 $$
+(Where two components exchange, as iron and magnesium do, the ratio $(X_i/X_j)^\text{solid}/(X_i/X_j)^\text{liquid}$ is used instead, and called the exchange coefficient.)
 If $K_D < 1$ the component is **incompatible** and concentrates in the liquid; if $K_D > 1$ it is **compatible** and enters the crystal. For a binary solid-solution system the liquidus and solidus are related by $K_D$ at every temperature, and the first crystal to form is always more richly endowed in the compatible component than the bulk.
 :::
 
@@ -99,9 +100,9 @@ The crystal grew as it was cooled: the core, which formed first, is in equilibri
 
 If the rock had instead been held hot, volume diffusion in the feldspar would have flattened the profile. At $900^\circ\mathrm{C}$ the diffusion coefficient of calcium in plagioclase is of order $10^{-21}\ \mathrm{m^2\,s^{-1}}$, and the diffusion length over $10^6$ years ($3\times10^{13}\ \mathrm{s}$) is
 $$
-L = \sqrt{Dt} = \sqrt{10^{-21}\times3\times10^{13}} = 5.5\times10^{-4}\ \mathrm{m} = 0.55\ \mathrm{mm}.
+L = \sqrt{Dt} = \sqrt{10^{-21}\times3\times10^{13}} = 1.8\times10^{-4}\ \mathrm{m} = 0.18\ \mathrm{mm}.
 $$
-A crystal $1\ \mathrm{mm}$ across would be substantially homogenised and the zoning largely erased; a crystal $5\ \mathrm{mm}$ across would keep its core composition and lose only its rim. Zoning is therefore a **thermochronometer**, and the width of the profile, fitted to the diffusion equation, gives the time since the last heating event — the method of [[mineralogy-petrology/pt-paths]].
+A crystal $0.3\ \mathrm{mm}$ across would be substantially homogenised and the zoning largely erased; a crystal $5\ \mathrm{mm}$ across would keep its core composition and lose only the sharpness of its zones. Zoning is therefore a **thermochronometer**, and the width of the profile, fitted to the diffusion equation, gives the time spent at high temperature — the method of [[mineralogy-petrology/pt-paths]].
 :::
 :::
 
@@ -117,7 +118,7 @@ The eutectic is at $\mathrm{Di}_{58}$, so a composition of $\mathrm{Di}_{70}$ li
 :::
 
 ::: warning A eutectic is not a minimum, and a minimum is not a melting point
-Three points get confused constantly. A **eutectic** is a composition at which two (or more) phases crystallise together from the liquid at the lowest melting temperature in the system; the liquid disappears at that temperature. A **solid-solution minimum** is a composition at which the liquidus passes through a minimum but only one phase crystallises, so the liquid never has to have that composition and the rock need not be a fine intergrowth. And a **peritectic** is a *reaction* point: a solid plus liquid combine to make a different solid, so the first phase to appear is consumed rather than accumulating. In the system $\mathrm{Mg_2SiO_4}\!-\!\mathrm{SiO_2}$ there is no eutectic between forsterite and silica at all — enstatite forms peritectically at $1557^\circ\mathrm{C}$, which is why a silica-saturated mantle melt never leaves olivine and quartz coexisting, and why the reaction $\mathrm{Forsterite} + \mathrm{Silica} \to \mathrm{Enstatite}$ is one of the most important reactions in the Earth.
+Three points get confused constantly. A **eutectic** is a composition at which two (or more) phases crystallise together from the liquid at the lowest melting temperature in the system; the liquid disappears at that temperature. A **solid-solution minimum** is a composition at which the liquidus passes through a minimum but only one phase crystallises, so the liquid never has to have that composition and the rock need not be a fine intergrowth. And a **peritectic** is a *reaction* point: a solid plus liquid combine to make a different solid, so the first phase to appear is consumed rather than accumulating. In the system $\mathrm{Mg_2SiO_4}\!-\!\mathrm{SiO_2}$ there is no eutectic between forsterite and silica at all — enstatite forms peritectically at $1557^\circ\mathrm{C}$, which is why olivine and quartz do not coexist in equilibrium, and why the reaction forsterite + silica → enstatite is one of the most important reactions in the Earth.
 :::
 
 ## Melting a rock: solidus, liquidus and the three ways to do it
@@ -127,17 +128,17 @@ A rock is a multi-component mixture, so it does not melt at a temperature but ov
 ::: example Which melts first? {#ex-first-melt}
 A wet granodiorite with quartz, plagioclase, K-feldspar, biotite and hornblende is heated slowly at 5 kbar with an abundant fluid present. Which assemblage melts first, and roughly when?
 ::: solution
-Melting begins at the lowest-temperature reaction involving the phases present, and in a hydrous granitic system that is normally a **flux-melting reaction of a hydrous mineral**: biotite and hornblende break down before the feldspars and quartz react. The first drops are granitic in composition — the "minimum melt" of the $\mathrm{Na_2O}\!-\!\mathrm{K_2O}\!-\!\mathrm{CaO}\!-\!\mathrm{Al_2O_3}\!-\!\mathrm{SiO_2}\!-\!\mathrm{H_2O}$ system — and at 5 kbar with water-saturated conditions the solidus lies near $700\ ^\circ\mathrm{C}$, falling to about $660\ ^\circ\mathrm{C}$ at 10 kbar and rising again at higher pressure as water-rich fluids become less stable.
+Melting begins at the lowest-temperature reaction involving the phases present. With a free water-rich fluid, that is the **water-saturated melting** of the quartz–feldspar assemblage itself, quartz + plagioclase + K-feldspar + $\mathrm{H_2O}$ = melt; biotite and hornblende break down only at higher temperature, in fluid-absent (dehydration) melting above about $800\ ^\circ\mathrm{C}$. The first drops are granitic in composition — the "minimum melt" of the $\mathrm{Na_2O}\!-\!\mathrm{K_2O}\!-\!\mathrm{CaO}\!-\!\mathrm{Al_2O_3}\!-\!\mathrm{SiO_2}\!-\!\mathrm{H_2O}$ system — and at 5 kbar the water-saturated solidus lies near $660\ ^\circ\mathrm{C}$, falling slowly to about $630\ ^\circ\mathrm{C}$ at 10 kbar.
 
-Two consequences that matter in the field. First, the melt is close to the **granite minimum**, which is why so many granites have near-minimum compositions and why "granite minimum" thermobarometry works at all. Second, the melt fraction is small unless the temperature rises well above the solidus: at $750\ ^\circ\mathrm{C}$ a granodiorite may hold only a few per cent liquid, which is enough to make it partially molten and mechanically weak but not enough to segregate a magma. Extractable magma needs roughly 20–25 % melt, the fraction at which crystals stop touching and the mush becomes mobile.
+Two consequences that matter in the field. First, the melt is close to the **granite minimum**, which is why so many granites have near-minimum compositions and why "granite minimum" thermobarometry works at all. Second, the melt fraction is small unless the temperature rises well above the solidus: if water is scarce, a granodiorite at $750\ ^\circ\mathrm{C}$ may hold only a few per cent liquid, which is enough to make it partially molten and mechanically weak but not enough to segregate a magma. Extractable magma needs roughly 20–25 % melt, the fraction at which crystals stop touching and the mush becomes mobile.
 :::
 :::
 
 There are only three ways to melt rock, and each leaves a distinguishable signature.
 
-**Decompression melting.** The solidus of peridotite rises with pressure at about $10$–$13\ ^\circ\mathrm{C\,GPa^{-1}}$ for olivine and $5\ ^\circ\mathrm{C\,GPa^{-1}}$ for garnet-bearing assemblages, while a rising parcel of mantle cools adiabatically at only about $0.3\ ^\circ\mathrm{C\,km^{-1}}$ ($10\ ^\circ\mathrm{C\,GPa^{-1}}$). A mantle upwelling therefore crosses its own solidus, and melts without gaining heat. This is what happens at mid-ocean ridges and mantle plumes, and it produces basalt.
+**Decompression melting.** The solidus of peridotite rises with pressure at about $100$–$130\ ^\circ\mathrm{C\,GPa^{-1}}$ in the spinel-peridotite field, and more gently at the higher pressures of the garnet field, while a rising parcel of mantle cools adiabatically at only about $0.3\ ^\circ\mathrm{C\,km^{-1}}$ ($10\ ^\circ\mathrm{C\,GPa^{-1}}$). A mantle upwelling therefore crosses its own solidus, and melts without gaining heat. This is what happens at mid-ocean ridges and mantle plumes, and it produces basalt.
 
-**Flux melting.** Water and carbon dioxide depress the solidus by hundreds of degrees: a peridotite containing a few per cent of dissolved water melts at $1100$–$1200\ ^\circ\mathrm{C}$ at 2 GPa instead of $1700\ ^\circ\mathrm{C}$ dry. The water comes from a subducting slab. This is what makes island arcs andesitic.
+**Flux melting.** Water and carbon dioxide depress the solidus by hundreds of degrees: a peridotite containing a few per cent of dissolved water melts at $1100$–$1200\ ^\circ\mathrm{C}$ at 2 GPa instead of about $1450\ ^\circ\mathrm{C}$ dry. The water comes from a subducting slab. This is what makes island arcs andesitic.
 
 **Heat-transfer melting.** A large intrusion of hot mafic magma into cold crust melts it. This is how most volumetrically large silicic provinces and many batholiths are thought to have been generated, and it is why mafic underplating and granitic magmatism are so often partners in time.
 
@@ -148,11 +149,11 @@ The adiabat from a potential temperature $\theta_p = 1350^\circ\mathrm{C}$ is $T
 $$
 1350 + 10P = 1200 + 130P \quad\Longrightarrow\quad 150 = 120P \quad\Longrightarrow\quad P = 1.25\ \mathrm{GPa}.
 $$
-Melting therefore starts at about $1.25\ \mathrm{GPa}$, some $38\ \mathrm{km}$ deep, and continues to the surface. The melt fraction is set by how much enthalpy is available between the adiabat and the solidus. The excess temperature grows linearly from $0$ at $1.25\ \mathrm{GPa}$ to $150\ \mathrm{K}$ at the surface, so its mean over the melting column is $75\ \mathrm{K}$; with a latent heat of fusion of about $L = 400\ \mathrm{kJ\,kg^{-1}}$ and a heat capacity $c_p = 1300\ \mathrm{J\,kg^{-1}\,K^{-1}}$,
+Melting therefore starts at about $1.25\ \mathrm{GPa}$, some $40\ \mathrm{km}$ deep, and continues to the surface. The melt fraction is set by how much enthalpy is available between the adiabat and the solidus. The excess temperature grows linearly from $0$ at $1.25\ \mathrm{GPa}$ to $150\ \mathrm{K}$ at the surface, so its mean over the melting column is $75\ \mathrm{K}$; with a latent heat of fusion of about $L = 400\ \mathrm{kJ\,kg^{-1}}$ and a heat capacity $c_p = 1300\ \mathrm{J\,kg^{-1}\,K^{-1}}$,
 $$
 F \approx \frac{c_p\,\overline{\Delta T}}{L} = \frac{1300\times75}{4\times10^{5}} = 0.24 .
 $$
-About a quarter of the mantle melts — consistent with the 20–30 % extracted beneath ridges, and with the fact that a 60-km-thick oceanic crust requires roughly that fraction from a 200-km-thick melting region.
+This simple estimate is an upper bound. Beneath real ridges the mean melt fraction is nearer a tenth, because melting stops beneath the cold lid at the top of the column and the solidus rises as the residue is depleted; a melting column about $40\ \mathrm{km}$ tall that yields on average a tenth of its mass gives a crust of the order of the observed $6$–$7\ \mathrm{km}$.
 :::
 :::
 
@@ -184,7 +185,7 @@ Separating and integrating from $C_S = C_0$ at $F = 0$,
 $$
 \ln\frac{C_S}{C_0} = \frac{D_0-1}{D_0}\int_0^F\frac{\mathrm{d}F}{1-F} = \frac{1-D_0}{D_0}\ln(1-F),
 $$
-which is the solid curve; dividing by $D_0$ gives the liquid. Note the asymmetry with fractional *crystallisation*, where the corresponding result is $C_L/C_0 = D^{\,F^{(1/D)-1}}$ with $F$ the fraction of liquid remaining: the two are often confused because both are Rayleigh processes, but the mass being removed is the opposite phase.
+which is the solid curve; dividing by $D_0$ gives the liquid. Note the asymmetry with fractional *crystallisation*, where the corresponding result is $C_L/C_0 = F^{\,D-1}$ with $F$ the fraction of liquid remaining: the two are often confused because both are Rayleigh processes, but the mass being removed is the opposite phase.
 :::
 
 ::: example Enrichment by partial melting {#ex-batch}
@@ -192,9 +193,9 @@ An incompatible element has $D_0 = 0.01$ in a spinel-peridotite source. Find $C_
 ::: solution
 Batch: $C_L/C_0 = 1/[0.01 + F(0.99)]$.
 $$
-F = 0.001:\ \frac{1}{0.01 + 0.00099} = 90.9; \qquad
-F = 0.01:\ \frac{1}{0.01 + 0.0099} = 50.2; \qquad
-F = 0.20:\ \frac{1}{0.01 + 0.198} = 4.78 .
+F = 0.001:\ \frac{1}{0.01 + 0.00099} = 91.0; \qquad
+F = 0.01:\ \frac{1}{0.01 + 0.0099} = 50.3; \qquad
+F = 0.20:\ \frac{1}{0.01 + 0.198} = 4.81 .
 $$
 Fractional at $F = 0.01$:
 $$
@@ -210,11 +211,11 @@ x: 0.0005, 0.05
 y: 0, 120
 sliders: d=0.01:0.001:0.5:0.001
 labels: \text{batch}; \text{fractional}
-caption: Enrichment $C_L/C_0$ of an incompatible element with $D_0 = 0.01$ against melt fraction, for batch and fractional melting. Both curves are steep at the smallest $F$ and both fall roughly as $1/F$; the fractional curve lies below because the earliest liquids are lost. Move the slider to $D_0 = 0.5$ — a mildly incompatible element — and watch both curves flatten: an element with $D_0 = 0.5$ is only enriched by a factor of about two even at $F = 0.001$, which is why the most fractionated trace-element signatures come from the most incompatible elements.
+caption: Enrichment $C_L/C_0$ of an incompatible element with $D_0 = 0.01$ against melt fraction, for batch and fractional melting. Both curves are steep at the smallest $F$; the batch curve falls roughly as $1/F$ and the fractional curve faster still, because the earliest liquids are lost. Move the slider to $D_0 = 0.5$ — a mildly incompatible element — and watch both curves flatten: an element with $D_0 = 0.5$ is only enriched by a factor of about two even at $F = 0.001$, which is why the most fractionated trace-element signatures come from the most incompatible elements.
 :::
 
 ::: history
-Josiah Willard Gibbs (Gibbs) set out the phase rule in 1876 in the *Transactions of the Connecticut Academy*, in a paper on the equilibrium of heterogeneous substances that went unread for two decades; Hendrik Roozeboom (Roozeboom) supplied the graphical method and applied it to salt systems in the 1880s; and it was through physical metallurgy — the iron–carbon diagram worked out by J. A. Roberts-Austen and the alloy tables of the early twentieth century — that the method reached geology. Norman L. Bowen (Bowen) brought it to petrology in a series of Carnegie Institution studies beginning in 1913: the binary systems diopside–anorthite and forsterite–silica, the reaction series, and in 1928 *The Evolution of the Igneous Rocks*, which argued that the whole igneous suite could be derived from a basaltic parent by partial melting and crystallisation differentiation. The experimental method — the piston-cylinder apparatus to a few gigapascals from the 1960s, the multi-anvil press to 25 GPa, and internally-heated pressure vessels for hydrous systems — turned the diagrams into quantitative thermometers and made the petrology of the mantle possible. The second half of this chapter, the trace-element arithmetic, came in the 1970s with the modelling of equilibrium and fractional melting by Graham and Frey, Hart and Zindler, and Allègre and Ben Othman.
+Josiah Willard Gibbs set out the phase rule in 1876 in the *Transactions of the Connecticut Academy*, in a paper on the equilibrium of heterogeneous substances that went unread for two decades; Hendrik Roozeboom supplied the graphical method and applied it to salt systems in the 1880s; and it was through physical metallurgy — the iron–carbon diagram worked out by J. A. Roberts-Austen and the alloy tables of the early twentieth century — that the method reached geology. Norman L. Bowen brought it to petrology in a series of Carnegie Institution studies beginning in 1913: the binary systems diopside–anorthite and forsterite–silica, the reaction series, and in 1928 *The Evolution of the Igneous Rocks*, which argued that the whole igneous suite could be derived from a basaltic parent by partial melting and crystallisation differentiation. The experimental method — the piston-cylinder apparatus to a few gigapascals from the 1960s, the multi-anvil press to 25 GPa, and internally-heated pressure vessels for hydrous systems — turned the diagrams into quantitative thermometers and made the petrology of the mantle possible. The second half of this chapter, the trace-element arithmetic, came with Paul Gast (1968) and Denis Shaw (1970), whose equations are the ones used above, and was developed in the 1970s by Claude Allègre, Fred Frey and others.
 :::
 
 ## Where this leads
@@ -239,14 +240,14 @@ $F = C - P + 1 = 2 - 3 + 1 = 0$. The assemblage is invariant: it exists at one t
 :::
 :::
 
-::: exercise The lever rule {level=1 check="0.4"}
+::: exercise The lever rule {level=1 check="0.67"}
 In a binary eutectic, a system of bulk composition 40 % B lies in a two-phase field where the liquid contains 20 % B and the crystal 80 % B. What fraction of the system is liquid?
 ::: solution
-$w_\text{liq} = (X_\text{xtal} - X_0)/(X_\text{xtal} - X_\text{liq}) = (80 - 40)/(80 - 20) = 40/60 = 0.40$.
+$w_\text{liq} = (X_\text{xtal} - X_0)/(X_\text{xtal} - X_\text{liq}) = (80 - 40)/(80 - 20) = 40/60 = 0.67$. The liquid is the more abundant phase because the bulk composition lies nearer to it.
 :::
 :::
 
-::: exercise Melting point of a pure substance {level=1 check="1"}
+::: exercise Melting point of a pure substance {level=1}
 Why does a pure mineral at fixed pressure have a sharp melting point while a rock does not?
 ::: solution
 For one component and two phases at fixed pressure, $F = 1 - 2 + 1 = 0$: no variable can be changed, so melting occurs at a single temperature. A rock has many components, so $F \ge 1$ with liquid and solid present and the equilibrium temperature depends on composition — which changes continuously as melting proceeds. Hence a solidus and a liquidus rather than a melting point.
@@ -256,18 +257,18 @@ For one component and two phases at fixed pressure, $F = 1 - 2 + 1 = 0$: no vari
 ::: exercise Reading a eutectic {level=2}
 In the diopside–anorthite system, a rock of composition $\mathrm{Di}_{58}\mathrm{An}_{42}$ and one of $\mathrm{Di}_{80}\mathrm{An}_{20}$ are both cooled slowly. Compare their textures.
 ::: solution
-The first is exactly the eutectic composition: it crystallises entirely at $1274^\circ\mathrm{C}$, plagioclase and diopside appearing together, and gives a fine, equigranular, intimate intergrowth with no phenocrysts. The second lies on the diopside side of the eutectic, so diopside crystallises first over some $120\ \mathrm{K}$ of cooling, forming conspicuous grains, and the residual liquid then solidifies as a eutectic intergrowth at $1274^\circ\mathrm{C}$. The textures differ in exactly the way the phase diagram predicts: poikilitic or ophitic in the second, granular eutectic in the first — and this is how the diagram was originally located, by looking at rocks.
+The first is exactly the eutectic composition: it crystallises entirely at $1274^\circ\mathrm{C}$, plagioclase and diopside appearing together, and gives a fine, equigranular, intimate intergrowth with no phenocrysts. The second lies on the diopside side of the eutectic, so diopside crystallises first over some $60\ \mathrm{K}$ of cooling, forming conspicuous grains, and the residual liquid then solidifies as a eutectic intergrowth at $1274^\circ\mathrm{C}$. The textures differ in exactly the way the phase diagram predicts: porphyritic in the second, an even-grained eutectic intergrowth in the first — and the same textures, in quenched experimental charges, are how the diagram was originally located.
 :::
 :::
 
-::: exercise Partition coefficient {level=2 check="115"}
-Nickel partitions between olivine and basaltic liquid with $K_D^{\mathrm{Ni}} = (\mathrm{Ni}/\mathrm{Mg})_\text{ol}/(\mathrm{Ni}/\mathrm{Mg})_\text{liq} = 1.6$ at $1300^\circ\mathrm{C}$, the ratios being by mass. A liquid contains $8.0\ \mathrm{wt}\%$ MgO and $12\ \mathrm{ppm}$ Ni. What is the Ni content, in ppm, of olivine in equilibrium with it, taking the olivine to contain $48\ \mathrm{wt}\%$ MgO? (Enter the Ni content in ppm.)
+::: exercise Partition coefficient {level=2 check="216"}
+Nickel partitions between olivine and basaltic liquid with $K_D^{\mathrm{Ni}} = (\mathrm{Ni}/\mathrm{Mg})_\text{ol}/(\mathrm{Ni}/\mathrm{Mg})_\text{liq} = 3.0$ at $1300^\circ\mathrm{C}$, the ratios being by mass. A liquid contains $8.0\ \mathrm{wt}\%$ MgO and $12\ \mathrm{ppm}$ Ni. What is the Ni content, in ppm, of olivine in equilibrium with it, taking the olivine to contain $48\ \mathrm{wt}\%$ MgO? (Enter the Ni content in ppm.)
 ::: solution
 The liquid ratio is $(\mathrm{Ni}/\mathrm{Mg})_\text{liq} = 12/8.0 = 1.5\ \mathrm{ppm}$ of Ni per $\mathrm{wt}\%$ of MgO. The olivine in equilibrium with it must have
 $$
-(\mathrm{Ni}/\mathrm{Mg})_\text{ol} = 1.6\times1.5 = 2.4\ \mathrm{ppm\ per\ wt\%},
+(\mathrm{Ni}/\mathrm{Mg})_\text{ol} = 3.0\times1.5 = 4.5\ \mathrm{ppm\ per\ wt\%},
 \qquad
-\mathrm{Ni}_\text{ol} = 2.4\times48 = 115\ \mathrm{ppm}.
+\mathrm{Ni}_\text{ol} = 4.5\times48 = 216\ \mathrm{ppm}.
 $$
 Natural magnesian olivines with 48–50 wt% MgO do carry 1500–4000 ppm Ni, so a liquid with 12 ppm Ni is somewhat evolved rather than primitive: a primary mantle melt with 15 wt% MgO would carry about 150 ppm Ni and would be in equilibrium with olivine holding some 1400 ppm. This is exactly the calculation used to test whether a basalt is a primary melt, and it is why olivine Ni and Mg# are plotted together in every petrology paper.
 :::
@@ -276,7 +277,7 @@ Natural magnesian olivines with 48–50 wt% MgO do carry 1500–4000 ppm Ni, so 
 ::: exercise Enrichment at a mid-ocean ridge {level=2 check="10.3"}
 An incompatible element has $D_0 = 0.05$ in MORB-source peridotite. Using batch melting, find $C_L/C_0$ at $F = 0.05$ and at $F = 0.30$. (Give the ratio at $F = 0.05$.)
 ::: solution
-$C_L/C_0 = 1/[0.05 + 0.05\times0.95] = 1/0.0975 = 10.3$ at $F = 0.05$, and $1/[0.05 + 0.30\times0.95] = 1/0.335 = 3.0$ at $F = 0.30$. Ridge basalts are depleted precisely because they are the product of large-degree melting, whereas ocean-island basalts, from smaller degrees of melting deeper in the garnet field, are enriched.
+$C_L/C_0 = 1/[0.05 + 0.05\times0.95] = 1/0.0975 = 10.3$ at $F = 0.05$, and $1/[0.05 + 0.30\times0.95] = 1/0.335 = 3.0$ at $F = 0.30$. Ridge basalts are less enriched than ocean-island basalts partly for this reason, because they are the product of larger degrees of melting, and partly because their source was already depleted; ocean-island basalts come from smaller degrees of melting deeper in the garnet field, of a more enriched source.
 :::
 :::
 
@@ -287,10 +288,10 @@ Look at the **ratio of two incompatible elements with different $D_0$**, and at 
 :::
 :::
 
-::: exercise Wet versus dry {level=2 check="500"}
-The dry peridotite solidus at 2 GPa is about $1700^\circ\mathrm{C}$; a peridotite saturated with an $\mathrm{H_2O}$-rich fluid melts at about $1200^\circ\mathrm{C}$ at the same pressure. By how many degrees does water depress the solidus, and why does that matter for arcs?
+::: exercise Wet versus dry {level=2 check="450"}
+The dry peridotite solidus at 2 GPa is about $1450^\circ\mathrm{C}$; a peridotite saturated with an $\mathrm{H_2O}$-rich fluid begins to melt at about $1000^\circ\mathrm{C}$ at the same pressure. By how many degrees does water depress the solidus, and why does that matter for arcs?
 ::: solution
-About $500\ ^\circ\mathrm{C}$. Water enters the melt as $\mathrm{OH}^{-}$, breaks $\mathrm{Si–O–Si}$ bridges, and drastically lowers the activity of the silicate liquid relative to the solid, so melting becomes favourable at much lower temperature. In a subduction zone the slab dehydrates between 80 and 120 km depth, the water rises into the cooler mantle wedge above it, and flux melting begins there — which is why arc volcanoes sit about 100 km behind the trench, and why arc magmas are wet, oxidised and andesitic.
+About $450\ ^\circ\mathrm{C}$. Water enters the melt as $\mathrm{OH}^{-}$, breaks $\mathrm{Si–O–Si}$ bridges, and drastically lowers the chemical potential of the silicate components in the liquid relative to the solid, so melting becomes favourable at much lower temperature. In a subduction zone the slab dehydrates between 80 and 120 km depth, the water rises into the cooler mantle wedge above it, and flux melting begins there — which is why arc volcanoes stand above the place where the slab is about 100 km deep, and why arc magmas are wet, oxidised and andesitic.
 :::
 :::
 
@@ -298,10 +299,10 @@ About $500\ ^\circ\mathrm{C}$. Water enters the melt as $\mathrm{OH}^{-}$, break
 Write the forsterite–silica peritectic reaction in terms of the mineral names, and explain why it makes the Earth's upper mantle silica-undersaturated and the crust silica-saturated.
 ::: solution
 $$
-\mathrm{Forsterite} + \mathrm{Silica\ (in\ liquid)} \longrightarrow \mathrm{Enstatite}, \qquad
+\text{Forsterite} + \text{Silica (in liquid)} \longrightarrow \text{Enstatite}, \qquad
 \mathrm{Mg_2SiO_4} + \mathrm{SiO_2} \longrightarrow \mathrm{Mg_2Si_2O_6},
 $$
-at $1557^\circ\mathrm{C}$ and 1 bar. The atoms balance: two magnesium, two silicon and six oxygens on each side. The reaction consumes free silica, so any melt made by melting a spinel-lherzolite (60 % olivine, 20 % orthopyroxene, 15 % garnet or spinel) is immediately buffered away from silica-saturation by reaction with the olivine it passes through. The mantle is therefore strongly silica-undersaturated, and its melts are basaltic and olivine-normative. The crust, by contrast, is the product of many such reactions taken to completion, of fractional crystallisation that removes magnesium and iron, and of dehydration — and it ends up silica-saturated to oversaturated, with quartz as a modal mineral in more than half of it.
+at $1557^\circ\mathrm{C}$ and 1 bar. The atoms balance: two magnesium, two silicon and six oxygens on each side. The reaction consumes free silica, so any melt made by melting a spinel-lherzolite (about 60 % olivine, 25 % orthopyroxene, 12 % clinopyroxene and a few per cent spinel) is immediately buffered away from silica-saturation by reaction with the olivine it passes through. The mantle is therefore strongly silica-undersaturated, and its melts are basaltic and olivine-normative. The crust, by contrast, is the product of many such reactions taken to completion, of fractional crystallisation that removes magnesium and iron, and of dehydration — and it ends up silica-saturated to oversaturated, with quartz as a modal mineral in more than half of it.
 :::
 :::
 
