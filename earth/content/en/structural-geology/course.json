@@ -8,9 +8,9 @@
   "tagline": "Stress, strain, rock rheology, fractures and faults, folds and foliations, shear zones, geological maps and the structure of rifts and mountain belts",
   "summary": "Structural geology reconstructs how rocks have been deformed, from single grains to whole mountain belts. This course covers stress and strain, how rocks deform by fracture and by flow, joints and faults, folds, foliations and shear zones, reading and drawing geological maps and cross-sections, and the large-scale structure of rifts, mountain belts and strike-slip zones.",
   "overview": [
-    "A sedimentary basin, a fault scarp, a folded road cutting, the line of a ridge: each is a record of forces that acted on rock, and structural geology is the craft of reading that record. It begins with the observation that rocks which now lie flat were deposited horizontally, that beds which now dip were moved, and that the geometry of the movement can be recovered from the geometry of the deformed rock. From that beginning it runs to the reconstruction of whole mountain belts — where the collision was, how much crust was shortened, which way the rocks moved, and at what depth and temperature it happened.",
+    "A sedimentary basin, a fault scarp, a folded road cutting, the line of a ridge: each is a record of forces that acted on rock, and structural geology is the craft of reading that record. It begins with the observation that layers of sediment are laid down very nearly flat, so that beds which now dip have been moved, and that the geometry of the movement can be recovered from the geometry of the deformed rock. From that beginning it runs to the reconstruction of whole mountain belts — where the collision was, how much crust was shortened, which way the rocks moved, and at what depth and temperature it happened.",
     "The subject has a reputation for being descriptive, and it is; but the description is geometry in the service of mechanics. This course therefore moves in a deliberate order. First the quantities: **stress**, the force per unit area acting on planes of every orientation inside a rock, and **strain**, the change of shape and size. Both are tensors, and both can be summarised by a circle or an ellipse you can draw by hand. Then the materials: how rocks respond — elastically at low stress, by frictional failure when the Coulomb criterion is met, by slow crystal creep when they are hot enough — and why the same limestone is brittle at 3 km depth and ductile at 12 km. Then the structures themselves: joints, faults, folds, cleavages and mylonites, each read as the trace of a particular combination of stress, strain and material. Finally the large scale: extensional rift systems, contractional fold-and-thrust belts, strike-slip zones, and the maps and balanced cross-sections on which exploration, groundwater and hazard work all depend.",
-    "What makes the course hard is the need to hold three things at once: a three-dimensional geometry in your head, a mechanical criterion on paper, and a field or borehole dataset that is always incomplete. The remedy is the same as it has been for a century of structural geologists — draw constantly, measure quantitatively, and ask of every structure what it implies about the others around it. A fault needs a fold somewhere; a fold needs a shortening; a shortening needs a sink.",
+    "What makes the course hard is the need to hold three things at once: a three-dimensional geometry in your head, a mechanical criterion on paper, and a field or borehole dataset that is always incomplete. The remedy is the same as it has been for a century of structural geologists — draw constantly, measure quantitatively, and ask of every structure what it implies about the others around it. A thrust fault that dies out upward must pass its slip into a fold; a fold means that the layer has been shortened; and the rock displaced by that shortening must have gone somewhere, usually into a thicker crust.",
     "Expect to use trigonometry, a little linear algebra and the elementary continuum mechanics of [[physics/continuum]] if you have met it, and to practise the graphical constructions — the Mohr circle, the stereonet, the strain ellipse — until they are quick. Nothing in this course is more useful, in geology jobs of every kind, than the ability to build a defensible cross-section from a map and a few boreholes."
   ],
   "prerequisites": [
@@ -116,63 +116,63 @@
     },
     {
       "year": 1788,
-      "title": "Siccar Point and the discordance",
-      "detail": "James Hutton, with John Hall and James Hall of Glenbuchie, examines the unconformity where Silurian strata lie on steeply dipping greywacke, and publishes the argument that strata were once deposited, then tilted and eroded, then deposited again — deformation as an event with a date.",
+      "title": "Siccar Point and the unconformity",
+      "detail": "James Hutton, with John Playfair and Sir James Hall, examines the coast at Siccar Point, where gently dipping Old Red Sandstone of Devonian age lies on nearly vertical Silurian greywacke, and takes it as proof that strata were deposited, then tilted and eroded, then buried under new deposits — deformation as an event with a date.",
       "people": [
         "James Hutton",
-        "John Hall"
+        "John Playfair",
+        "James Hall"
       ]
     },
     {
       "year": 1875,
-      "title": "Folding distinguished from overthrusting",
-      "detail": "Eduard Suess separates folds from low-angle breaks of the surface in the Eastern Alps and names the Überschiebung, the overthrust, forcing the Alps to be a pile of transported sheets rather than a squeezed succession.",
+      "title": "The Alps explained by horizontal movement",
+      "detail": "In Die Entstehung der Alpen (The Origin of the Alps) Eduard Suess argues that the Alps were built by one-sided horizontal movement of the crust against its foreland, and not by uplift along a central axis of igneous rock, which prepared the way for the recognition of the great Alpine thrust sheets.",
       "people": [
         "Eduard Suess"
       ]
     },
     {
-      "year": 1912,
-      "title": "The Moine Thrust is mapped",
-      "detail": "After two decades of fieldwork and drilling, Peach, Horne, Clough and colleagues publish the structure of the North-West Highlands of Scotland: a low-angle fault along which ancient Lewisian and Moine rocks have been carried west over young Cambrian and Cambrian-Ordovician strata, the first great thrust documented in the field.",
+      "year": 1907,
+      "title": "The Moine Thrust is described",
+      "detail": "After two decades of fieldwork Ben Peach, John Horne, Charles Clough and colleagues of the Geological Survey publish their memoir on the North-West Highlands of Scotland: along a belt of low-angle faults, ancient Moine and Lewisian rocks have been carried west over younger Cambrian and Ordovician strata. It is one of the first great thrust belts to be mapped in detail.",
       "people": [
         "Ben Peach",
         "John Horne",
-        "Clifford Clough"
+        "Charles Clough"
       ]
     },
     {
-      "year": 1951,
-      "title": "The strength of the Earth",
-      "detail": "M. King Hubbert shows that the frictional strength of a dry crust is far too high for the observed low-angle faults unless pore pressure is high, and revives E. M. Anderson's analysis of faulting — the beginning of quantitative stress in the upper crust.",
+      "year": 1959,
+      "title": "Fluid pressure and overthrust faulting",
+      "detail": "M. King Hubbert and William Rubey show that thin thrust sheets tens of kilometres long could not be pushed over a dry base without breaking, but can move if the pore-fluid pressure at the base is close to the weight of the overlying rock. Their analysis builds on E. M. Anderson's theory of faulting and makes effective stress central to the mechanics of the upper crust.",
       "people": [
         "M. King Hubbert",
-        "E. M. Anderson"
+        "William Rubey"
       ]
     },
     {
-      "year": 1968,
-      "title": "Strain recorded by passive markers",
-      "detail": "Dan McKenzie formalises what a deformed ooid, oolith or porphyroblast records, treating the marker population as a set of lines carried by the deformation and showing how the strain ellipse is recovered from their orientations and lengths.",
+      "year": 1967,
+      "title": "Strain measured in rocks",
+      "detail": "John Ramsay's Folding and Fracturing of Rocks brings together the mathematics of finite strain and the methods of measuring it in the field, showing how the strain ellipse is recovered from deformed ooids, pebbles and fossils, and turns the description of folds into quantitative geometry.",
       "people": [
-        "Dan McKenzie"
+        "John Ramsay"
+      ]
+    },
+    {
+      "year": 1969,
+      "title": "Balanced cross-sections",
+      "detail": "C. D. A. Dahlstrom sets out the rules for balancing cross-sections, using the foothills of the Canadian Rocky Mountains: bed lengths and areas must agree before and after deformation, so that a section which cannot be restored cannot be right. The method becomes a standard test in hydrocarbon exploration.",
+      "people": [
+        "C. D. A. Dahlstrom"
       ]
     },
     {
       "year": 1978,
       "title": "Byerlee's law",
-      "detail": "From the triaxial friction experiments of the previous decade, Charles Byerlee publishes the empirical relation that the differential strength of crustal rock rises at about 0.85 times the normal effective stress up to some 2 kbar, above which it is nearly constant — the failure envelope used in every fault-mechanics calculation since.",
+      "detail": "From friction experiments on many kinds of rock, James Byerlee shows that the shear stress needed for sliding depends hardly at all on rock type: it is about 0.85 times the effective normal stress up to 200 MPa, and 50 MPa plus 0.6 times the effective normal stress above that. The relation is still the usual starting point for estimates of the strength of faults.",
       "people": [
-        "Charles Byerlee"
-      ]
-    },
-    {
-      "year": 1980,
-      "title": "Balanced cross-sections in the Overthrust Belt",
-      "detail": "John Elliott and John Johnson demonstrate that the thrust sheets of Wyoming, Utah and Idaho can be restored to a section of constant area and constant length, turning structural maps into testable three-dimensional models with real implications for hydrocarbon exploration.",
-      "people": [
-        "John Elliott",
-        "John Johnson"
+        "James Byerlee"
       ]
     }
   ],
@@ -184,40 +184,40 @@
       "note": "The modern classroom text: clear mechanics, excellent photographs and map and section problems. The first book to read alongside this course."
     },
     {
-      "title": "Structural Analysis: A Concise Introduction",
-      "authors": "Richard Twiss and Eldridge Moores",
+      "title": "Structural Geology",
+      "authors": "Robert Twiss and Eldridge Moores",
       "year": 2007,
       "note": "The continuum mechanics and the tensor and Mohr-circle geometry, done properly and compactly. Use it when you want the derivation."
     },
     {
       "title": "Structural Geology of Rocks and Regions",
-      "authors": "George Davis, Stephen J. Reynolds and Chuck Kluth",
+      "authors": "George Davis, Stephen J. Reynolds and Charles Kluth",
       "year": 2012,
       "note": "The regional examples and the map-scale geometry of rifts, thrust belts and salt tectonics."
     },
     {
       "title": "The Techniques of Modern Structural Geology, volumes 1–3",
-      "authors": "John Ramsay and Martin Huber",
-      "year": 1987,
-      "note": "The classic reference on strain, folds and fractures, and on the field methods of measurement. Demanding but irreplaceable."
+      "authors": "John Ramsay and Martin Huber; volume 3 with Richard Lisle",
+      "year": 1983,
+      "note": "The classic reference on strain (volume 1, 1983), folds and fractures (volume 2, 1987) and continuum mechanics in geology (volume 3, 2000), and on the field methods of measurement. Demanding but irreplaceable."
     },
     {
       "title": "Microtectonics",
-      "authors": "Rob Passchier and Reiners Trouw",
+      "authors": "Cees Passchier and Rudolph Trouw",
       "year": 2005,
       "note": "Thin-section-scale kinematic indicators and the microstructures of shear zones, with the mechanisms behind them."
     },
     {
-      "title": "Deformation of Rocks",
-      "authors": "Peter Price and Michael Cosgrove",
-      "year": 1991,
+      "title": "Analysis of Geological Structures",
+      "authors": "Neville Price and John Cosgrove",
+      "year": 1990,
       "note": "The mechanics-first treatment: stress, failure criteria, and the mechanics of folding and faulting at every scale."
     },
     {
-      "title": "Understanding Deformation: The Purves Text in Structural Geology",
-      "authors": "Peter Hudleston",
-      "year": 2016,
-      "note": "A gentler route into strain and rheology, with worked examples close to those in the exercises here."
+      "title": "Structural Analysis and Synthesis: A Laboratory Course in Structural Geology",
+      "authors": "Stephen Rowland, Ernest Duebendorfer and Ilsa Schiefelbein",
+      "year": 2007,
+      "note": "A laboratory manual: step-by-step exercises on three-point problems, structure contours, the stereonet and balanced cross-sections, close to those in this course."
     }
   ],
   "next": [
