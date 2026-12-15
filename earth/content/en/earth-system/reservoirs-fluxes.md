@@ -1,13 +1,13 @@
-The atmosphere now holds about $899$ gigatonnes of carbon as carbon dioxide (Global Carbon Project; the 2023 annual mean at Mauna Loa was $421\ \mathrm{ppm}$). Every year, photosynthesis and respiration move about $120\ \mathrm{Gt\,C}$ between the air and the land, and the ocean exchanges about $90\ \mathrm{Gt\,C}$ with it. Divide one by the other and you find that a carbon atom spends, on average, about six years in the atmosphere before being taken up. So why does everybody say that the carbon dioxide we emit stays there for centuries?
+The atmosphere now holds about $900$ gigatonnes of carbon as carbon dioxide (the 2024 global mean concentration was $422.8\ \mathrm{ppm}$). Every year, photosynthesis and respiration move about $120\ \mathrm{Gt\,C}$ between the air and the land, and the ocean exchanges about $90\ \mathrm{Gt\,C}$ with it. Divide the stock by the sum of these flows and you find that a carbon atom spends, on average, a little over four years in the atmosphere before being taken up. So why does everybody say that the carbon dioxide we emit stays there for centuries?
 
-The answer is the first lesson in Earth system bookkeeping: **turnover time is not adjustment time**. The six-year figure counts how fast molecules pass through a reservoir that is nearly in balance; the centuries-long figure describes how fast the *amount in the reservoir* returns to normal after you have added to it. Getting these two straight, and learning to tell them apart in a world where both numbers are quoted in the same paragraph, is what this chapter is for.
+The answer is the first lesson in Earth system bookkeeping: **turnover time is not adjustment time**. The four-year figure counts how fast molecules pass through a reservoir that is nearly in balance; the centuries-long figure describes how fast the *amount in the reservoir* returns to normal after you have added to it. Getting these two straight, and learning to tell them apart in a world where both numbers are quoted in the same paragraph, is what this chapter is for.
 
 Earth system science deals in quantities too big to weigh and processes too slow to watch. Its method is the **box model**: draw the planet as a few boxes joined by arrows, write down how much each box holds and how fast each arrow runs, and ask what happens. From three numbers — reservoir, flux, residence time — and one idea — feedback — you can reason about the lifetime of a greenhouse gas, the size of a coral reef's response to nutrient runoff, the recovery of a fishery and the stability of the climate.
 
 ## Reservoirs, fluxes and residence times
 
 ::: definition Reservoir, flux and budget {#def-reservoir}
-A **reservoir** (or **pool**, or **box**) is a quantity of some material or of energy held in a defined place at a defined time, with units such as $\mathrm{Gt\,C}$, $\mathrm{km^3}$, $\mathrm{TW}$ or $\mathrm{mol\,N}$. A **flux** is the amount crossing a boundary per unit time ($\mathrm{Gt\,C\,yr^{-1}}$, $\mathrm{Sv} = 10^{6}\ \mathrm{m^3\,s^{-1}}$, $\mathrm{W}$). The **budget** (or **mass balance**) of a reservoir is
+A **reservoir** (or **pool**, or **box**) is a quantity of some material or of energy held in a defined place at a defined time, with units such as $\mathrm{Gt\,C}$, $\mathrm{km^3}$, $\mathrm{J}$ or $\mathrm{mol\,N}$. A **flux** is the amount crossing a boundary per unit time ($\mathrm{Gt\,C\,yr^{-1}}$, $\mathrm{Sv} = 10^{6}\ \mathrm{m^3\,s^{-1}}$, $\mathrm{W}$). The **budget** (or **mass balance**) of a reservoir is
 
 $$
 \frac{\mathrm{d}R}{\mathrm{d}t} = \sum \text{inputs} - \sum \text{outputs},
@@ -46,38 +46,38 @@ $$
 This is the radioactive-decay equation with decay constant $1/\tau$; separating variables and integrating from $m_0$ gives $m = m_0 e^{-t/\tau}$. The mean lifetime is $\int_0^\infty t\,(-\mathrm{d}m/\mathrm{d}t)\,\mathrm{d}t / m_0 = (F/R)\int_0^\infty t\,e^{-t/\tau}\mathrm{d}t = \tau$, using $\int_0^\infty t e^{-t/\tau}\mathrm{d}t = \tau^2$.
 :::
 
-The exponential is the reason residence times are so easy to misread. A reservoir with $\tau = 10$ years is not empty in 10 years: it still holds $37\%$ of the perturbation, and after a century it holds $0.005\%$.
+The exponential is the reason residence times are so easy to misread. A reservoir with $\tau = 10$ years is not empty in 10 years: it still holds $37\%$ of the perturbation, and only after a century is the rest, $0.005\%$, negligible.
 
 ::: example Residence times of water {#ex-water-tau}
-The atmosphere holds $12{,}700\ \mathrm{Gt}$ of water (as vapour) and global precipitation averages $492{,}000\ \mathrm{Gt\,yr^{-1}}$ (Shiklomanov's global water balance). Find the residence time of water in the atmosphere. Compare it with the global ocean, which holds $1.338\times10^{9}\ \mathrm{km^3}$ and loses $413{,}000\ \mathrm{Gt\,yr^{-1}}$ to evaporation.
+The atmosphere holds $12{,}700\ \mathrm{Gt}$ of water (as vapour) and global precipitation averages $486{,}000\ \mathrm{Gt\,yr^{-1}}$ (Trenberth et al., 2007). Find the residence time of water in the atmosphere. Compare it with the global ocean, which holds $1.338\times10^{9}\ \mathrm{km^3}$ and loses $413{,}000\ \mathrm{Gt\,yr^{-1}}$ to evaporation.
 ::: solution
 $$
-\tau_\text{atm} = \frac{12{,}700\ \mathrm{Gt}}{492{,}000\ \mathrm{Gt\,yr^{-1}}} = 0.0258\ \mathrm{yr} = 9.4\ \mathrm{days}.
+\tau_\text{atm} = \frac{12{,}700\ \mathrm{Gt}}{486{,}000\ \mathrm{Gt\,yr^{-1}}} = 0.0261\ \mathrm{yr} = 9.5\ \mathrm{days}.
 $$
 
-For the ocean, $1.338\times10^{9}\ \mathrm{km^3}$ of seawater at $1028\ \mathrm{kg\,m^{-3}}$ is $1.376\times10^{21}\ \mathrm{Gt}$, so
+For the ocean, $1.338\times10^{9}\ \mathrm{km^3}$ of seawater at $1028\ \mathrm{kg\,m^{-3}}$ is $1.376\times10^{9}\ \mathrm{Gt}$, so
 
 $$
-\tau_\text{ocean} = \frac{1.376\times10^{21}}{413{,}000} = 3.3\times10^{6}\ \mathrm{yr}.
+\tau_\text{ocean} = \frac{1.376\times10^{9}}{413{,}000} = 3.3\times10^{3}\ \mathrm{yr}.
 $$
 
-A water molecule therefore cycles through the air in about a week but sits in the middle of the ocean for millions of years. Table: the main water reservoirs and their residence times.
+A water molecule therefore passes through the air in little more than a week but stays in the ocean for more than three thousand years. The table gives the main water reservoirs and their residence times.
 
 | Reservoir | Size ($10^3\ \mathrm{km^3}$) | Residence time |
 |---|---|---|
-| Ocean | 1,338,000 | $\sim3.3$ Myr (mean over all waters) |
-| Ice sheets and glaciers | 24,064 | $10^2$–$10^4$ yr (mean age of the Greenland ice $\sim2$ kyr, the Antarctic $\sim16$ kyr) |
+| Ocean | 1,338,000 | $\sim3300$ yr (mean over all waters) |
+| Ice sheets and glaciers | 24,064 | $10^2$–$10^4$ yr (volume divided by annual snowfall: Greenland $\sim4$ kyr, Antarctica $\sim12$ kyr) |
 | Groundwater (fresh) | 10,530 | $10^2$–$10^4$ yr |
-| Soil moisture | 165 | 1–6 months |
+| Soil moisture | 16.5 | 1–3 months |
 | Atmosphere | 12.7 | 9 days |
-| Rivers | 2.1 | 16 days |
+| Rivers | 2.1 | 19 days |
 
-Sizes from the US Geological Survey and Shiklomanov's global water balance. The order of the reservoirs by size is not the order by residence time, and neither is the order by flux.
+Sizes from Shiklomanov's compilation of the world's water, as used by the US Geological Survey. Ranking the reservoirs by size gives one order, ranking them by residence time another, and ranking them by flux a third.
 :::
 :::
 
 ::: example Carbon in the atmosphere {#ex-co2-tau}
-Take the atmospheric carbon reservoir at $899\ \mathrm{Gt\,C}$ (the 2024 global annual mean of $422.8\ \mathrm{ppm}$; NOAA Global Monitoring Laboratory), the land–atmosphere exchange at $120\ \mathrm{Gt\,C\,yr^{-1}}$ and the ocean–atmosphere exchange at $90\ \mathrm{Gt\,C\,yr^{-1}}$. Find the residence time of carbon in the atmosphere. Then find the rate of rise in $\mathrm{ppm\,yr^{-1}}$ if $11.2\ \mathrm{Gt\,C\,yr^{-1}}$ were emitted and no carbon were removed at all.
+Take the atmospheric carbon reservoir at $899\ \mathrm{Gt\,C}$ (the 2024 global annual mean of $422.8\ \mathrm{ppm}$; NOAA Global Monitoring Laboratory), the land–atmosphere exchange at $120\ \mathrm{Gt\,C\,yr^{-1}}$ and the ocean–atmosphere exchange at $90\ \mathrm{Gt\,C\,yr^{-1}}$. Find the residence time of carbon in the atmosphere. Then find the rate of rise in $\mathrm{ppm\,yr^{-1}}$ if $10.8\ \mathrm{Gt\,C\,yr^{-1}}$, the mean emission of 2014–2023, were emitted and no carbon were removed at all.
 ::: solution
 Total throughput $F = 120 + 90 = 210\ \mathrm{Gt\,C\,yr^{-1}}$, so
 
@@ -88,15 +88,15 @@ $$
 That number is real — it is the mean time a carbon atom spends in the atmosphere — and it is also the most misused number in climate science (see the warning below). For the second part, the atmosphere contains $2.13\ \mathrm{Gt\,C}$ per ppm (from the atmospheric mass $5.135\times10^{18}\ \mathrm{kg}$ and the molar masses of carbon and air), so with no removal at all
 
 $$
-\frac{\mathrm{d}C}{\mathrm{d}t} = \frac{11.2\ \mathrm{Gt\,C\,yr^{-1}}}{2.13\ \mathrm{Gt\,C\,ppm^{-1}}} = 5.3\ \mathrm{ppm\,yr^{-1}} .
+\frac{\mathrm{d}C}{\mathrm{d}t} = \frac{10.8\ \mathrm{Gt\,C\,yr^{-1}}}{2.13\ \mathrm{Gt\,C\,ppm^{-1}}} = 5.1\ \mathrm{ppm\,yr^{-1}} .
 $$
 
-The observed rise averaged $2.5\ \mathrm{ppm\,yr^{-1}}$ over 2013–2022 (Global Carbon Budget 2023; NOAA Global Monitoring Laboratory), so the land and ocean together are removing a little over half of what we emit.
+The observed rise averaged about $2.5\ \mathrm{ppm\,yr^{-1}}$ over 2014–2023 (Global Carbon Budget 2024), so the land and ocean together are removing about half of what we emit.
 :::
 :::
 
 ::: warning Turnover time is not adjustment time
-"The atmospheric residence time of carbon dioxide is five years, so emissions are harmless." Every part of that sentence is wrong, and the error is instructive. The five-year figure is a **turnover time**: it counts molecules leaving a reservoir that is also being refilled, and it is dominated by the huge fast exchange with the land biosphere, which takes up carbon as fast as it releases it. A **perturbation** — the excess we add — cannot leave by that route, because for every extra molecule photosynthesis removes, resorption and decay return one. The excess can only be removed by processes that respond to the excess itself: carbonate chemistry at the sea surface (which is buffered, so it takes up only about one molecule in ten of the increase), and silicate weathering on land, which is far slower still. That is why the perturbation has a multi-century tail even though the turnover time is a few years. The same trap catches other reservoirs: a lake may exchange all its water in a season yet keep a phosphorus enrichment for decades.
+"The atmospheric residence time of carbon dioxide is about five years, so emissions are harmless." The conclusion is wrong, and the error is instructive. The figure of four or five years is a **turnover time**: it counts molecules leaving a reservoir that is also being refilled, and it is dominated by the huge fast exchanges with the land biosphere and the surface ocean, which give back almost as much carbon as they take. Most of that traffic does nothing to remove a **perturbation** — the excess we add — because for nearly every extra molecule that photosynthesis removes, respiration and decay soon return another. The excess is removed only as fast as the land and ocean *stocks* can grow. On land that means extra wood and soil carbon. In the ocean, carbonate chemistry resists the change: when the $\mathrm{CO_2}$ in the air rises by $10\%$, the carbon dissolved in the surface water rises by only about $1\%$, so most of the uptake has to wait until deep water comes to the surface. Silicate weathering, which removes the last of the excess, is far slower still. That is why the perturbation has a multi-century tail even though the turnover time is a few years. The same trap catches other reservoirs: a lake may exchange all its water in a season yet keep a phosphorus enrichment for decades, because the phosphorus is stored in its mud.
 :::
 
 ::: definition Steady state {#def-steady-state}
@@ -129,7 +129,7 @@ y0: 592
 t: 0, 400
 exact: 1100 - 508*exp(-t/100)
 h: 5
-caption: A toy atmosphere: carbon enters at $11\ \mathrm{Gt\,C\,yr^{-1}}$ and leaves in proportion to the amount present, with a perturbation-adjustment time of $100$ years. Start at the pre-industrial $592\ \mathrm{Gt\,C}$ and watch it approach the new steady state at $1100\ \mathrm{Gt\,C}$ ($517\ \mathrm{ppm}$). Notice that after one $\tau$ the system is only $63\%$ of the way there, and that the exact curve and the coarse-step numerical curves disagree most where the curvature is greatest.
+caption: A toy atmosphere: carbon enters at $11\ \mathrm{Gt\,C\,yr^{-1}}$ and leaves in proportion to the amount present, with a perturbation-adjustment time of $100$ years. Start at the pre-industrial $592\ \mathrm{Gt\,C}$ and watch it approach the new steady state at $1100\ \mathrm{Gt\,C}$ ($516\ \mathrm{ppm}$). Notice that after one $\tau$ the system is only $63\%$ of the way there, and that this is also where the exact curve and the coarse-step numerical curves disagree most.
 :::
 
 ::: quiz
@@ -148,36 +148,27 @@ $\tau = R/F$ is defined for a reservoir in steady state, where input equals outp
 Real reservoirs are connected, and the interesting behaviour appears when you connect two boxes.
 
 ::: example Two boxes: ocean surface and atmosphere {#ex-twobox}
-Let the atmosphere hold $C_a$ and the surface ocean $C_s = 930\ \mathrm{Gt\,C}$, with exchange in both directions proportional to the amount in the box that loses the carbon, and an exchange flux of $90\ \mathrm{Gt\,C\,yr^{-1}}$ at the pre-industrial state ($C_a^0 = 592\ \mathrm{Gt\,C}$). Add $11.2\ \mathrm{Gt\,C\,yr^{-1}}$ of emissions to the atmosphere. What fraction of the emitted carbon ends up in the atmosphere in the end, and how long does equilibration take?
+Let the atmosphere hold $C_a$ and the surface ocean $C_s = 930\ \mathrm{Gt\,C}$, with exchange in both directions proportional to the amount in the box that loses the carbon, and an exchange flux of $90\ \mathrm{Gt\,C\,yr^{-1}}$ at the pre-industrial state ($C_a^0 = 592\ \mathrm{Gt\,C}$). Now add a pulse of carbon to the atmosphere. What fraction of it stays in the atmosphere once the two boxes have come back into balance, and how long does that take?
 ::: solution
-The exchange rate constants are $k_a = 90/592 = 0.152\ \mathrm{yr^{-1}}$ (atmosphere to surface ocean) and $k_s = 90/930 = 0.097\ \mathrm{yr^{-1}}$. In the final steady state the *extra* flux each way must again balance, so the excess in each box is proportional to its size:
+The exchange rate constants are $k_a = 90/592 = 0.152\ \mathrm{yr^{-1}}$ (atmosphere to surface ocean) and $k_s = 90/930 = 0.097\ \mathrm{yr^{-1}}$ (surface ocean to atmosphere). In the final steady state the *extra* flux each way must again balance, $k_a\,\Delta C_a = k_s\,\Delta C_s$, so the excess in each box is proportional to its size:
 
 $$
-\frac{\Delta C_a}{\Delta C_s} = \frac{k_s}{k_a} = \frac{930}{592} = 1.57 .
+\frac{\Delta C_a}{\Delta C_s} = \frac{k_s}{k_a} = \frac{592}{930} = 0.64 .
 $$
 
-The atmosphere therefore keeps $1.57/(1.57 + 1) = 61\%$ of the excess and the surface ocean takes $39\%$. (The real ocean takes much more, because the excess is carried into the interior by circulation and buffered by carbonate ions, so the whole ocean can absorb several times what the surface layer alone takes; that is why the true airborne fraction is nearer $45\%$ and falls over time.) The relaxation rate is the sum of the two rate constants, $k_a + k_s = 0.249\ \mathrm{yr^{-1}}$, so the exchange equilibrates with a time constant of $1/0.249 = 4.0\ \mathrm{yr}$ and is $99\%$ complete in $4.6 \times 4.0 = 18\ \mathrm{yr}$. That is why the surface ocean exchanges with the air on a decadal scale — and why the deep ocean, which takes centuries, sets the real timescale for the excess to disappear.
+The atmosphere therefore keeps $0.64/(0.64 + 1) = 39\%$ of the excess and the surface ocean takes $61\%$. (The real surface ocean takes much less. Because of carbonate chemistry its carbon content rises by only about $1\%$ when the $\mathrm{CO_2}$ in the air rises by $10\%$, so it behaves like a box one tenth as large, and the atmosphere keeps about $86\%$. The rest of the observed uptake is due to the land and to the slow transfer of carbon into the deep ocean; together they bring the share of emissions that stays in the air down to about $45$–$50\%$.) The relaxation rate is the sum of the two rate constants, $k_a + k_s = 0.249\ \mathrm{yr^{-1}}$, so the exchange equilibrates with a time constant of $1/0.249 = 4.0\ \mathrm{yr}$ and is $99\%$ complete in $4.6 \times 4.0 = 18\ \mathrm{yr}$. The surface ocean thus keeps up with the air within years to a decade or two, and it is the deep ocean, which takes centuries, that sets the real timescale on which the excess declines.
 :::
 :::
 
 ::: example A chain of boxes: the slow carbon cycle {#ex-chain}
-Carbon leaves the atmosphere as carbonate in the sea, is buried in sediment, is subducted, and is returned by volcanism. Take the flux through this loop at $0.15\ \mathrm{Gt\,C\,yr^{-1}}$ (carbonate burial, balanced by volcanic and mid-ocean-ridge emissions) and the reservoir it passes through, the ocean's dissolved inorganic carbon, at $38{,}000\ \mathrm{Gt\,C}$. Estimate the residence time of carbon with respect to this loop, and say how long it would take to remove the $1000\ \mathrm{Gt\,C}$ emitted to date by the industrial era.
+Carbon from the atmosphere and from weathered rocks is carried to the sea, is buried there as carbonate sediment, is subducted, and is returned by volcanism. Take the flux through this loop at $0.15\ \mathrm{Gt\,C\,yr^{-1}}$ (carbonate burial, balanced by volcanic and mid-ocean-ridge emissions) and the reservoir it passes through, the ocean's dissolved inorganic carbon, at $38{,}000\ \mathrm{Gt\,C}$. Estimate the residence time of carbon with respect to this loop, and say how long it would take to remove the $700\ \mathrm{Gt\,C}$ that people have emitted since 1850.
 ::: solution
 $$
 \tau = \frac{38{,}000\ \mathrm{Gt\,C}}{0.15\ \mathrm{Gt\,C\,yr^{-1}}} \approx 2.5\times10^{5}\ \mathrm{yr}.
 $$
 
-Removing $1000\ \mathrm{Gt\,C}$ at $0.15\ \mathrm{Gt\,C\,yr^{-1}}$ would take $1000/0.15 = 6700$ years if the flux were unchanged. It is not: the weathering flux responds only weakly to higher $\mathrm{CO_2}$, so the removal is faster at first (the ocean and land sinks take up about half of the excess within a few decades) and then very slow, leaving perhaps a fifth of the excess in the air after a thousand years and a few per cent after a hundred thousand. This is the difference between the fast cycle, which redistributes carbon, and the slow cycle, which is the only one that can get rid of it — and the reason that "the Earth will take the carbon back" is true on a timescale no civilisation operates on.
+Removing $700\ \mathrm{Gt\,C}$ at $0.15\ \mathrm{Gt\,C\,yr^{-1}}$ would take $700/0.15 = 4700$ years even if the whole flux were available for the task. It is not: almost all of it is already balanced by volcanic supply, and only the small *increase* in weathering and burial caused by a warmer, $\mathrm{CO_2}$-richer world removes the excess. In practice the excess falls in stages. The land and ocean take up more than half of it within a few centuries; reaction with carbonate sediments on the sea floor takes up more over several thousand years; and silicate weathering removes the rest over hundreds of thousands. About a fifth to a third of the excess is still in the air after a thousand years, and several per cent after a hundred thousand. This is the difference between the fast cycle, which redistributes carbon, and the slow cycle, which is the only one that can get rid of it — and the reason that "the Earth will take the carbon back" is true only on a timescale no civilisation operates on.
 :::
-:::
-
-::: widget plot
-f: 1/(1-x)
-x: -1, 0.85
-y: 0, 8
-hlines: 1
-vlines: 0
-caption: The feedback amplification factor $1/(1 - f)$ against the net feedback $f$. At $f = 0$ there is no feedback and the factor is 1; at $f = 0.5$ the response is doubled; at $f = 0.9$ it is ten times the unperturbed response. As $f$ approaches 1 the curve runs away — that is what "runaway" means mathematically. Negative feedbacks ($f < 0$) push the factor below 1.
 :::
 
 ## Feedbacks
@@ -189,27 +180,36 @@ $$
 \Delta X = \Delta X_0 + f\,\Delta X \quad\Longrightarrow\quad \Delta X = \frac{\Delta X_0}{1 - f},
 $$
 
-so that $A = 1/(1 - f)$ is the **amplification factor** and $g = f/(1-f)$ the **gain**. For a climate feedback, $f$ is usually written as a sum of feedback parameters $\lambda_i$ relative to the Planck response: $A = -\lambda_0/(\lambda_0 + \sum_i\lambda_i)$.
+so that $A = 1/(1 - f)$ is the **amplification factor**. (Some authors call $f$ itself the **gain** of the feedback.) In climate science $f$ is usually built up from feedback parameters $\lambda_i$, measured in $\mathrm{W\,m^{-2}\,K^{-1}}$, relative to the Planck response $\lambda_0$: $f = -\sum_i\lambda_i/\lambda_0$, so that $A = \lambda_0/(\lambda_0 + \sum_i\lambda_i)$.
+:::
+
+::: widget plot
+f: 1/(1-x)
+x: -1, 0.85
+y: 0, 8
+hlines: 1
+vlines: 0
+caption: The feedback amplification factor $1/(1 - f)$ against the net feedback $f$. At $f = 0$ there is no feedback and the factor is 1; at $f = 0.5$ the response is doubled; at $f = 0.9$, beyond the right-hand edge, it would be ten times the unperturbed response. As $f$ approaches 1 the curve runs away — that is what "runaway" means mathematically. Negative feedbacks ($f < 0$) push the factor below 1.
 :::
 
 ::: proposition Stability of a linear feedback {#prop-stability}
-The system $\Delta X = \Delta X_0 + f\Delta X$ is stable (the iteration converges) if and only if $f < 1$. For $0 < f < 1$ the response is finite but larger than the initial perturbation; for $f < 0$ it is smaller; for $f \ge 1$ the response grows without bound.
+Suppose a system with net feedback $f$ relaxes towards the value set by the perturbation and the feedback together. It settles at the finite response $\Delta X_0/(1 - f)$ if and only if $f < 1$. For $0 < f < 1$ the response is larger than the initial perturbation; for $f < 0$ it is smaller; for $f \ge 1$ it grows without bound.
 :::
 
 ::: proof
-Iterate: after $n$ passes the perturbation is $\Delta X_0(1 + f + f^2 + \dots + f^{n-1}) = \Delta X_0(1 - f^n)/(1 - f)$. This has a finite limit as $n\to\infty$ exactly when $f^n$ does, which requires $-1 < f < 1$ for the geometric series to converge (a feedback with $-1 < f < 0$ oscillates while shrinking). At $f \ge 1$ the partial sums grow without bound, and at $f = 1$ the response is infinite: the system has no restoring mechanism at all. Physically, $f$ is a ratio of the feedback flux to the flux that removes the perturbation, so $f \to 1$ means the removal flux is exactly cancelled.
+Let $\tau$ be the time the system takes to respond without feedback, so that $\tau\,\mathrm{d}\Delta X/\mathrm{d}t = \Delta X_0 + f\,\Delta X - \Delta X = \Delta X_0 - (1 - f)\Delta X$. Starting from zero, the solution for $f \ne 1$ is $\Delta X = \dfrac{\Delta X_0}{1 - f}\left(1 - e^{-(1 - f)t/\tau}\right)$. The exponential dies away exactly when $1 - f > 0$, and the stated limit follows; for $f > 1$ it grows, and for $f = 1$ the equation reads $\tau\,\mathrm{d}\Delta X/\mathrm{d}t = \Delta X_0$, which grows steadily for ever. For $-1 < f < 1$ the same limit can be reached by adding up successive passes round the loop, $\Delta X_0(1 + f + f^2 + \dots) = \Delta X_0/(1 - f)$. Physically, $f$ is the ratio of the feedback flux to the flux that removes the perturbation, so $f \to 1$ means the removal flux is exactly cancelled.
 :::
 
 ::: example Water vapour: the strongest positive feedback {#ex-wv}
-In a warming world a warmer atmosphere holds more water vapour, which is itself a greenhouse gas. Suppose a doubling of $\mathrm{CO_2}$ would, on its own, warm the surface by $1.2\ ^\circ\mathrm{C}$, and that water vapour adds $0.7\ ^\circ\mathrm{C}$ per degree of surface warming while clouds, lapse rate and surface albedo together remove $0.5\ ^\circ\mathrm{C}$ per degree. Find the net feedback, the amplification and the equilibrium warming.
+In a warming world a warmer atmosphere holds more water vapour, which is itself a greenhouse gas. Suppose a doubling of $\mathrm{CO_2}$ would, on its own, warm the surface by $1.2\ ^\circ\mathrm{C}$. Let water vapour add a further $0.6\ ^\circ\mathrm{C}$ for each degree of surface warming, and let the lapse-rate feedback (the upper troposphere warms more than the surface, and radiates more to space) remove $0.2\ ^\circ\mathrm{C}$ per degree. Leaving clouds and ice aside, find the net feedback, the amplification and the equilibrium warming.
 ::: solution
-The net feedback parameter is $f = 0.7 - 0.5 = 0.2\ \mathrm{K\,K^{-1}}$, so
+The net feedback is $f = 0.6 - 0.2 = 0.4\ \mathrm{K\,K^{-1}}$, so
 
 $$
-A = \frac{1}{1 - 0.2} = 1.25, \qquad \Delta T = 1.25 \times 1.2 = 1.5\ ^\circ\mathrm{C}.
+A = \frac{1}{1 - 0.4} = 1.67, \qquad \Delta T = 1.67 \times 1.2 = 2.0\ ^\circ\mathrm{C}.
 $$
 
-Check by iterating: $1.2 \to 1.2 + 0.2\times1.2 = 1.44 \to 1.464 \to \dots \to 1.5$. The numbers here are chosen to be simple; the assessed values (IPCC AR6 Working Group I, 2021, Chapter 7), written with the convention that a *negative* parameter is stabilising, are $\lambda_0 = -3.22\ \mathrm{W\,m^{-2}\,K^{-1}}$ for the Planck response, $-1.30$ *likely* $-1.80$ to $-0.90$ for water vapour plus lapse rate, $+1.0$ *likely* $+0.3$ to $+2.0$ for clouds and $+0.1$ for surface albedo. The lesson is not the arithmetic but the structure: individual feedbacks are large and partly cancel, which is why the net is uncertain.
+Check by iterating: $1.2 \to 1.2 + 0.4\times1.2 = 1.68 \to 1.2 + 0.4\times1.68 = 1.87 \to \dots \to 2.0$. The numbers are rounded but realistic. The assessed values (IPCC AR6 Working Group I, 2021, Chapter 7), written with the convention that a *negative* parameter is stabilising, are $-3.22\ \mathrm{W\,m^{-2}\,K^{-1}}$ for the Planck response $\lambda_0$, $+1.30$ (*very likely* $1.1$ to $1.5$) for water vapour plus lapse rate, $+0.42$ ($-0.10$ to $0.94$) for clouds and $+0.35$ ($0.10$ to $0.60$) for surface albedo. Together these give $f \approx 0.64$ and an amplification of about $2.8$. The lesson is in the structure: because $f$ is well on the way to 1, a modest uncertainty in one feedback, above all that of clouds, becomes a large uncertainty in the warming.
 :::
 :::
 
@@ -220,7 +220,7 @@ A reservoir has a net feedback of $f = 1.2$. What does the linear feedback model
 - [x] No steady state: the response grows without bound.
 - [ ] A response $0.83$ times the unperturbed response.
 ::: solution
-The amplification $1/(1 - f)$ is negative for $f > 1$, which is the algebraic signal that the geometric series $1 + f + f^2 + \dots$ does not converge. Physically, the feedback flux exceeds the flux that removes the perturbation, so there is no state the system can settle into: the model is telling you that some other process, left out of the bookkeeping, must become important. Real systems are full of such limits — they are called *tipping points* when the omitted process moves the system to a different regime.
+The amplification $1/(1 - f)$ is negative for $f > 1$, which is the algebraic signal that the formula no longer applies: each pass round the loop adds more than the one before. Physically, the feedback flux exceeds the flux that removes the perturbation, so there is no state the system can settle into: the model is telling you that some other process, left out of the bookkeeping, must become important. Real systems are full of such limits — they are called *tipping points* when the omitted process moves the system to a different regime.
 :::
 :::
 
@@ -231,12 +231,12 @@ $$
 \frac{\Delta F}{F_0} = Q^{5/10} - 1 = 2^{0.5} - 1 = 0.41,
 $$
 
-so the removal flux rises by $41\%$, from $0.3$ to $0.42\ \mathrm{Gt\,C\,yr^{-1}}$ — an extra $0.12\ \mathrm{Gt\,C\,yr^{-1}}$, which is about $1\%$ of the present anthropogenic emission. The feedback is strongly negative in *sign* (warming increases the removal of the greenhouse gas that caused it) but far too slow to matter on century timescales. Over millions of years it dominates: it is the reason the Phanerozoic stayed ice-free or glaciated but never boiled, and it is why the excess carbon dioxide of the industrial era will eventually be removed, in the same way, in a few hundred thousand years.
+so the removal flux rises by $41\%$, from $0.3$ to $0.42\ \mathrm{Gt\,C\,yr^{-1}}$ — an extra $0.12\ \mathrm{Gt\,C\,yr^{-1}}$, which is about $1\%$ of the present anthropogenic emission. The feedback is strongly negative in *sign* (warming increases the removal of the greenhouse gas that caused it) but far too slow to matter on century timescales. Over millions of years it dominates: it is the main explanation of why the Earth's climate, warm or glacial, has never run away to boiling oceans and has always recovered from the deepest freezes, and it is why the excess carbon dioxide of the industrial era will eventually be removed, in the same way, in a few hundred thousand years.
 :::
 :::
 
 ::: intuition What a box model can and cannot do
-A box model conserves mass by construction, so it is a good instrument for asking "where did it go?" and "how long until it is gone?". It cannot tell you the size of a flux or the strength of a feedback: those are measurements, or the output of a process model, and box models are routinely accused of hiding ignorance in a well-mixed assumption. Two cautions. First, real reservoirs are not well mixed — the atmosphere is, in a year; the ocean takes a thousand years to ventilate; a peat profile turns over from the top down. Second, fluxes are rarely proportional to the reservoir size: a fishery, a soil carbon pool or the weathering flux can switch regime, saturate, or run away. When a box model's answer depends on a linear flux law, say so.
+A box model conserves mass by construction, so it is a good instrument for asking "where did it go?" and "how long until it is gone?". It cannot tell you the size of a flux or the strength of a feedback: those are measurements, or the output of a process model, and box models are routinely accused of hiding ignorance in a well-mixed assumption. Two cautions. First, real reservoirs are not well mixed — the atmosphere is, in a year; the ocean takes a thousand years to ventilate; a peat bog decays mainly at its surface. Second, fluxes are rarely proportional to the reservoir size: a fishery, a soil carbon pool or the weathering flux can switch regime, saturate, or run away. When a box model's answer depends on a linear flux law, say so.
 :::
 
 ::: warning "The system is in balance" is not a claim that nothing is changing
@@ -244,7 +244,7 @@ Steady state means $\mathrm{d}R/\mathrm{d}t = 0$, nothing more. The pre-industri
 :::
 
 ::: history
-The box model is older than the data. In 1896 Svante Arrhenius computed the temperature effect of carbon dioxide using a model in which the ocean and atmosphere exchanged the gas and the ocean's content was set by solubility — a two-box model with a chemical constraint, and the first quantitative climate model. In 1957 Roger Revelle and Hans Suess used the carbonate chemistry of seawater to argue that the surface ocean's capacity to absorb extra carbon dioxide was small — the "Revelle factor" — and Charles Keeling's measurements from 1958 showed that it was also being used up. The language of feedbacks came from control theory, and entered climate science with the numerical models of the 1960s: Syukuro Manabe and Richard Wetherald's 1967 model included water vapour feedback and produced $2.9\ ^\circ\mathrm{C}$ for a doubling of carbon dioxide, a number that has proved remarkably durable. The 1979 report of an advisory committee to the US National Academy of Sciences, chaired by Jule Charney, put the range at $1.5$–$4.5\ ^\circ\mathrm{C}$; forty-five years and many models later, IPCC AR6 (2021) still gives $3\ ^\circ\mathrm{C}$ *likely* $2.5$–$4.5\ ^\circ\mathrm{C}$ as the best estimate. The bookkeeping has improved enormously; the feedbacks remain the hard part.
+The box model is older than the data. In 1896 Svante Arrhenius computed the temperature effect of carbon dioxide from an energy budget for the surface and the atmosphere, and printed beside it a carbon ledger drawn up by his colleague Arvid Högbom, who had compared the flows of carbon from volcanoes and from burning coal with the stocks in the air, the ocean and limestone. In 1957 Roger Revelle and Hans Suess used the carbonate chemistry of seawater to argue that the surface ocean's capacity to absorb extra carbon dioxide was small — the "Revelle factor" — and Charles Keeling's measurements from 1958 showed that carbon dioxide was indeed accumulating in the air. The language of feedbacks came from control theory, and entered climate science with the numerical models of the 1960s: Syukuro Manabe and Richard Wetherald's 1967 model included water vapour feedback and produced $2.3\ ^\circ\mathrm{C}$ for a doubling of carbon dioxide. The 1979 report of an advisory committee to the US National Academy of Sciences, chaired by Jule Charney, put the range at $1.5$–$4.5\ ^\circ\mathrm{C}$; more than forty years and many models later, IPCC AR6 (2021) gives a best estimate of $3\ ^\circ\mathrm{C}$ with a *likely* range of $2.5$–$4.0\ ^\circ\mathrm{C}$. The bookkeeping has improved enormously; the feedbacks remain the hard part.
 :::
 
 ## Where this leads
@@ -258,7 +258,7 @@ The box-model language runs through the whole atlas. Residence times organise th
 - A step change in input is followed by exponential approach to the new steady state, $90\%$ in $2.3\tau$ and $99\%$ in $4.6\tau$.
 - Connecting boxes splits a perturbation in proportion to their sizes and sets the equilibration rate by the sum of the exchange rate constants.
 - A feedback with net strength $f$ amplifies the response by $1/(1 - f)$; the system is stable only for $f < 1$.
-- Climate feedbacks are individually large and partly cancelling, which is why the net — and hence climate sensitivity — is uncertain.
+- Climate feedbacks are individually large and partly cancelling, and their sum is well on the way to $f = 1$, so a modest uncertainty in one of them makes climate sensitivity uncertain.
 :::
 
 ## Exercises
@@ -275,7 +275,7 @@ about a year and a half. A lake with a residence time of this kind is easily flu
 :::
 
 ::: exercise Convert the units {level=1 check="36.6"}
-A power station emits $10\ \mathrm{Gt\,C}$ over a century. Express the total in $\mathrm{Gt\,CO_2}$, and the mean rate in $\mathrm{Gt\,CO_2\,yr^{-1}}$.
+A group of power stations emits $10\ \mathrm{Gt\,C}$ over a century. Express the total in $\mathrm{Gt\,CO_2}$, and the mean rate in $\mathrm{Gt\,CO_2\,yr^{-1}}$.
 ::: solution
 $1\ \mathrm{Gt\,C} = 44.01/12.011 = 3.664\ \mathrm{Gt\,CO_2}$, so $10\ \mathrm{Gt\,C} = 36.6\ \mathrm{Gt\,CO_2}$, and the mean rate is $0.37\ \mathrm{Gt\,CO_2\,yr^{-1}}$.
 :::
@@ -289,7 +289,7 @@ $e^{-t/20} = 0.05$ gives $t = 20\ln 20 = 20\times3.00 = 60\ \mathrm{yr}$, i.e. t
 :::
 
 ::: exercise Groundwater {level=2 check="1200"}
-Fresh groundwater holds $10.53\times10^{6}\ \mathrm{km^3}$ and is recharged at $8800\ \mathrm{km^3\,yr^{-1}}$ (US Geological Survey estimates). Find the mean residence time in years.
+Fresh groundwater holds $10.53\times10^{6}\ \mathrm{km^3}$ and is recharged at $8800\ \mathrm{km^3\,yr^{-1}}$ (estimates of the recharge range from about $8{,}000$ to $17{,}000$). Find the mean residence time in years.
 ::: solution
 $\tau = 10.53\times10^{6}/8800 = 1197\ \mathrm{yr}$, about $1200$ years. Note that this is a mean over a distribution that spans decades in shallow aquifers and millions of years in deep basins: bomb-tritium and $^{14}\mathrm{C}$ measurements show exactly that spread ([[hydrology/groundwater-flow]]).
 :::
@@ -317,28 +317,28 @@ $A = 1/(1 - 0.75) = 4$. The response is four times the no-feedback response. If 
 :::
 
 ::: exercise The airborne fraction {level=3}
-Over 2010–2019, global emissions averaged $9.6\ \mathrm{Gt\,C\,yr^{-1}}$ from fossil fuels and industry and $1.6\ \mathrm{Gt\,C\,yr^{-1}}$ from land-use change; the ocean took up $2.6 \pm 0.4$ and the land $3.1 \pm 0.6\ \mathrm{Gt\,C\,yr^{-1}}$ (Global Carbon Budget 2022). Find the flux accumulating in the atmosphere in $\mathrm{Gt\,C\,yr^{-1}}$, the airborne fraction, and the corresponding rate of rise in $\mathrm{ppm\,yr^{-1}}$.
+Over 2014–2023, global emissions averaged $9.7\ \mathrm{Gt\,C\,yr^{-1}}$ from fossil fuels and industry and $1.1\ \mathrm{Gt\,C\,yr^{-1}}$ from land-use change; the ocean took up $2.9 \pm 0.4$ and the land $3.2 \pm 0.9\ \mathrm{Gt\,C\,yr^{-1}}$ (Global Carbon Budget 2024). Find the flux that should accumulate in the atmosphere in $\mathrm{Gt\,C\,yr^{-1}}$, the airborne fraction, and the corresponding rate of rise in $\mathrm{ppm\,yr^{-1}}$. Compare with the measured accumulation of $5.2 \pm 0.02\ \mathrm{Gt\,C\,yr^{-1}}$.
 ::: solution
 $$
-\frac{\mathrm{d}R}{\mathrm{d}t} = (9.6 + 1.6) - (2.6 + 3.1) = 11.2 - 5.7 = 5.5\ \mathrm{Gt\,C\,yr^{-1}},
+\frac{\mathrm{d}R}{\mathrm{d}t} = (9.7 + 1.1) - (2.9 + 3.2) = 10.8 - 6.1 = 4.7\ \mathrm{Gt\,C\,yr^{-1}},
 $$
 
-with an uncertainty of about $\pm 0.8$ from the two sinks. The airborne fraction is $5.5/11.2 = 49\%$. At $2.13\ \mathrm{Gt\,C\,ppm^{-1}}$ this is $5.5/2.13 = 2.6\ \mathrm{ppm\,yr^{-1}}$, close to the $2.5\ \mathrm{ppm\,yr^{-1}}$ observed (NOAA Global Monitoring Laboratory, Mauna Loa). The small discrepancy is the usual one: the sink terms are inferred as residuals from an emissions inventory and an atmospheric growth rate, not measured directly, so the budget closes by construction to within the stated uncertainties.
+with an uncertainty of about $\pm 1.0$ from the two sinks and somewhat more when the emissions are included. The airborne fraction is $4.7/10.8 = 44\%$, and at $2.13\ \mathrm{Gt\,C\,ppm^{-1}}$ the rise is $4.7/2.13 = 2.2\ \mathrm{ppm\,yr^{-1}}$. The measured accumulation of $5.2\ \mathrm{Gt\,C\,yr^{-1}}$ gives $48\%$ and $2.4\ \mathrm{ppm\,yr^{-1}}$. The difference of about $0.4$–$0.5\ \mathrm{Gt\,C\,yr^{-1}}$ is the **budget imbalance**. It exists because the two sinks are estimated independently, from models and ocean observations, and not simply as whatever is left over; the atmospheric term is by far the best measured. The imbalance lies within the stated uncertainties, and its size is a fair measure of what we do not know.
 :::
 :::
 
 ::: exercise How long after emissions stop? {level=3}
 Use [[#prop-relax]] for an atmosphere in which the excess carbon dioxide is removed with an effective time constant of $\tau = 150\ \mathrm{yr}$ (a crude stand-in for ocean uptake and carbonate neutralisation). If emissions cease abruptly with $1000\ \mathrm{Gt\,C}$ of excess in the air, how long until the excess is below $100\ \mathrm{Gt\,C}$? Compare with $\tau$.
 ::: solution
-$1000\,e^{-t/150} = 100$ gives $t = 150\ln 10 = 345\ \mathrm{yr}$. That is $2.3\tau$, as the proposition predicts. The comparison to make is with the turnover time of atmospheric carbon, about $4$–$5$ years: the two differ by a factor of about $70$. A real Earth-system model gives a shorter initial drop (the land and surface ocean take up carbon quickly while the concentration gradient is steep) and a much longer tail than a single exponential, because the deep ocean and carbonate chemistry respond on $10^3$–$10^5$ year timescales.
+$1000\,e^{-t/150} = 100$ gives $t = 150\ln 10 = 345\ \mathrm{yr}$. That is $2.3\tau$, as the proposition predicts. Compare the assumed $\tau$ of $150$ years with the turnover time of atmospheric carbon, about $4$ years: they differ by a factor of about $35$. A real Earth-system model gives a faster initial drop (the land and surface ocean take up carbon quickly at first) and a much longer tail than a single exponential, because the deep ocean and carbonate chemistry respond on $10^3$–$10^5$ year timescales.
 :::
 :::
 
-::: exercise A model with a threshold {level=3}
+::: exercise Two ways to lose soil carbon {level=3}
 Soil organic carbon $S$ loses carbon by decomposition at a rate proportional to $S$ with $\tau = 25\ \mathrm{yr}$, and gains it from plant litter at a flux $L$. (a) If $L = 60\ \mathrm{Gt\,C\,yr^{-1}}$, what is the steady-state stock? (b) If warming reduces $L$ to $50\ \mathrm{Gt\,C\,yr^{-1}}$, what is the new stock and how long to reach $90\%$ of the change? (c) If instead decomposition accelerates so that $\tau$ falls to $20\ \mathrm{yr}$ with $L = 60$ unchanged, what is the new stock?
 ::: solution
 (a) $S_\infty = L\tau = 60\times25 = 1500\ \mathrm{Gt\,C}$, comparable with the assessed global soil stock to $1\ \mathrm{m}$ depth ($1500$–$2400\ \mathrm{Gt\,C}$, depending on how much permafrost is counted).
 (b) $S_\infty = 50\times25 = 1250\ \mathrm{Gt\,C}$, a loss of $250\ \mathrm{Gt\,C}$; $90\%$ of the change takes $2.3\tau = 58\ \mathrm{yr}$.
-(c) $S_\infty = 60\times20 = 1200\ \mathrm{Gt\,C}$: a further $300\ \mathrm{Gt\,C}$ could be released by a change in turnover alone, with no change in the input at all. This is why "soil carbon is a sink" and "soil carbon is stable" are not the same claim, and why permafrost thaw — which changes $\tau$, not $L$ — is a feedback rather than a forcing.
+(c) $S_\infty = 60\times20 = 1200\ \mathrm{Gt\,C}$: a loss of $300\ \mathrm{Gt\,C}$ through a change in turnover alone, with no change in the input at all. This is why "soil carbon is a sink" and "soil carbon is stable" are not the same claim, and why permafrost thaw — which changes $\tau$, not $L$ — is a feedback rather than a forcing.
 :::
 :::
