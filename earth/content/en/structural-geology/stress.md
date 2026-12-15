@@ -9,9 +9,9 @@ The **traction** $\mathbf{T}^{(\mathbf{n})}$ on an internal surface with unit no
 $$
 \boldsymbol{\sigma} = \begin{pmatrix} \sigma_{xx} & \sigma_{xy} & \sigma_{xz} \\ \sigma_{yx} & \sigma_{yy} & \sigma_{yz} \\ \sigma_{zx} & \sigma_{zy} & \sigma_{zz} \end{pmatrix},
 \qquad
-T_i^{(\mathbf{n})} = \sigma_{ij} n_j .
+T_i^{(\mathbf{n})} = n_j\,\sigma_{ji} .
 $$
-The diagonal terms are **normal stresses** and the off-diagonal terms **shear stresses**; the first index names the plane and the second the direction, so $\sigma_{xz}$ is the $x$-directed traction on the plane whose normal is $z$.
+The diagonal terms are **normal stresses** and the off-diagonal terms **shear stresses**; the first index names the plane and the second the direction, so $\sigma_{xz}$ is the $z$-directed traction on the plane whose normal is $x$.
 :::
 
 ::: proposition The stress tensor is symmetric {#prop-symmetric}
@@ -19,13 +19,13 @@ In the absence of body couples, $\sigma_{ij} = \sigma_{ji}$. A stress state at a
 :::
 
 ::: proof
-Balance the torques on a rectangular element of sides $\mathrm{d}x$, $\mathrm{d}y$, $\mathrm{d}z$ about a vertical axis. The couple from the shears on the two faces normal to $x$ has moment arm $\mathrm{d}y$ and force $\sigma_{xy}\,\mathrm{d}y\,\mathrm{d}z$, giving a torque $\sigma_{xy}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$; the couple from the shears on the faces normal to $y$ is $\sigma_{yx}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$ in the opposite sense. Equilibrium requires the two to be equal, so $\sigma_{xy} = \sigma_{yx}$, and cyclically for the other pairs. The volume factor cancels, which is why the result holds at a point and is independent of the size of the element.
+Balance the torques on a rectangular element of sides $\mathrm{d}x$, $\mathrm{d}y$, $\mathrm{d}z$ about a vertical axis. The couple from the shears on the two faces normal to $x$ has moment arm $\mathrm{d}x$ and force $\sigma_{xy}\,\mathrm{d}y\,\mathrm{d}z$, giving a torque $\sigma_{xy}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$; the couple from the shears on the faces normal to $y$ is $\sigma_{yx}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$ in the opposite sense. Equilibrium requires the two to be equal, so $\sigma_{xy} = \sigma_{yx}$, and cyclically for the other pairs. The volume factor cancels, which is why the result holds at a point and is independent of the size of the element.
 
 For the second statement, a real symmetric matrix has real eigenvalues and mutually orthogonal eigenvectors: the quadratic form $\mathbf{n}\cdot\boldsymbol{\sigma}\mathbf{n}$ on the unit sphere attains a maximum, and at that maximum the traction must be parallel to $\mathbf{n}$, for otherwise a rotation of $\mathbf{n}$ towards the tangential part of the traction would increase the normal component. The eigenvector so obtained is a **principal direction**; restricting $\boldsymbol{\sigma}$ to the plane normal to it gives a symmetric $2\times2$ map with two further orthogonal eigenvectors. The three eigenvalues are the **principal stresses** $\sigma_1 \geq \sigma_2 \geq \sigma_3$, and in that basis the tensor is diagonal and every shear stress vanishes.
 :::
 
 ::: definition Principal stresses, mean stress and deviatoric stress {#def-principal}
-The **mean stress** (or lithostatic pressure with the sign convention of geology) is
+The **mean stress** (or pressure, with the compression-positive sign convention of geology) is
 $$
 \sigma_m = \tfrac13(\sigma_1 + \sigma_2 + \sigma_3),
 $$
@@ -43,11 +43,11 @@ The vertical stress is the weight of the overburden,
 $$
 \sigma_v = \rho g z = 2700\times9.81\times5000 = 1.32\times10^{8}\ \mathrm{Pa} = 132\ \mathrm{MPa},
 $$
-and $793\ \mathrm{MPa}$ at 30 km. A useful number to memorise is $\rho g = 26.5\ \mathrm{MPa\,km^{-1}}$ for crustal rock and $32\ \mathrm{MPa\,km^{-1}}$ for peridotite; and $100\ \mathrm{MPa} = 1\ \mathrm{kbar}$, so the crustal column weighs about $0.27\ \mathrm{kbar}$ per kilometre.
+and $795\ \mathrm{MPa}$ at 30 km. A useful number to memorise is $\rho g = 26.5\ \mathrm{MPa\,km^{-1}}$ for crustal rock and $32\ \mathrm{MPa\,km^{-1}}$ for peridotite; and $100\ \mathrm{MPa} = 1\ \mathrm{kbar}$, so the crustal column weighs about $0.27\ \mathrm{kbar}$ per kilometre.
 
 With no topography and no tectonic load the horizontal stresses need not equal the vertical one. Elastic coupling to the surrounding crust gives
 $$
-\sigma_H = \frac{\nu}{1-\nu}\,\sigma_v = 0.38\,\sigma_v
+\sigma_H = \frac{\nu}{1-\nu}\,\sigma_v = 0.39\,\sigma_v
 $$
 for Poisson's ratio $\nu = 0.28$, so $\sigma_H \approx 50\ \mathrm{MPa}$ at 5 km. In the real upper crust the horizontal stress is almost always larger than this, and commonly larger than the vertical, because of tectonic compression; the three possible orderings of $\sigma_1$, $\sigma_2$, $\sigma_3$ are the subject of Anderson's theory below.
 :::
@@ -138,7 +138,7 @@ The friction angle is $\varphi = \arctan 0.75 = 36.9^\circ$, so $\sin\varphi = 0
 $$
 \left(\frac{\sigma_1'}{\sigma_3'}\right)_\text{crit} = \frac{1.600}{0.400} = 4.00 .
 $$
-Hydrostatic pressure at 5 km is $\rho_w g z = 1000\times9.81\times5000 = 49\ \mathrm{MPa}$, giving $\sigma_1' = 191$ and $\sigma_3' = 83\ \mathrm{MPa}$ and a ratio of $2.31$. That is well below 4.00, so the fault is **locked**.
+Hydrostatic pressure at 5 km is $\rho_w g z = 1000\times9.81\times5000 = 49\ \mathrm{MPa}$, giving $\sigma_1' = 191$ and $\sigma_3' = 83\ \mathrm{MPa}$ and a ratio of $2.30$. That is well below 4.00, so the fault is **locked**.
 
 Reactivation needs $\sigma_1' = 4.00\,\sigma_3'$ with both principal stresses reduced by the same $P_p$:
 $$
@@ -155,7 +155,7 @@ That is $96/132 = 0.73$ of the lithostatic load — nearly twice hydrostatic, an
 :::
 
 ::: warning The strength of the lithosphere is much less than friction predicts
-Byerlee's law, integrated over a crust in which the vertical stress is the overburden, predicts that the differential stress supporting a mountain belt or a flexural bulge should reach several hundred megapascals in cold crust and thousands in the lithospheric mantle. The observations refuse. The elastic thickness of the oceanic lithosphere, measured from the bending of plates at trenches, will not support more than about $10^{13}\ \mathrm{N\,m^{-1}}$ of force per unit width, which corresponds to a depth-averaged differential stress of some $10$–$30\ \mathrm{MPa}$; the topography of the Mid-Atlantic Ridge requires a similarly small stress; and the focal mechanisms of earthquakes give differential stresses of tens of megapascals. The discrepancy is the "strength paradox of the lithosphere". The resolutions that survive are that the crust is weaker than Byerlee's law measured on clean laboratory samples — because of overpressure, because of phyllosilicates and talc on mature faults, and because friction rate-strengthens and the lithosphere creeps — and that the mantle degrades by power-law creep at stresses far below its dry frictional strength. The practical consequence for a structural geologist is that a stress estimate of a few tens of megapascals from a microstructure is not a failure of the method; it is the right answer.
+Byerlee's law, integrated over a crust in which the vertical stress is the overburden, predicts that the differential stress supporting a mountain belt or a flexural bulge should reach several hundred megapascals in cold crust and thousands in the lithospheric mantle. The observations refuse. The elastic thickness of the oceanic lithosphere, measured from the bending of plates at trenches, is less than such a strength profile predicts; the forces that drive the plates, ridge push and slab pull, are only a few times $10^{12}\ \mathrm{N\,m^{-1}}$ per unit length of plate boundary, a depth-averaged differential stress of some $10$–$50\ \mathrm{MPa}$ over a 100-km plate; and the absence of a frictional heat-flow anomaly over the San Andreas Fault limits the mean shear stress on it to less than about $20\ \mathrm{MPa}$. The discrepancy is the "strength paradox of the lithosphere". The resolutions that survive are that the crust is weaker than Byerlee's law measured on clean laboratory samples — because of overpressure, and because of phyllosilicates and talc on mature faults — and that the mantle deforms by power-law creep at stresses far below its dry frictional strength. The practical consequence for a structural geologist is that a stress estimate of a few tens of megapascals from a microstructure is not a failure of the method; it is the right answer.
 :::
 
 ::: quiz
@@ -181,7 +181,7 @@ measuring where $\sigma_2$ lies between the other two.
 | Regime | Ordering | $\sigma_1$ direction | Fault type | $R$ |
 |---|---|---|---|---|
 | Normal | $\sigma_v > \sigma_H > \sigma_h$ | vertical | normal, dipping $\sim$60° | 0–1 |
-| Strike-slip | $\sigma_H > \sigma_v > \sigma_h$ | horizontal, $\sigma_2$ vertical | strike-slip | 0 or 1 |
+| Strike-slip | $\sigma_H > \sigma_v > \sigma_h$ | horizontal, $\sigma_2$ vertical | strike-slip | 0–1 |
 | Thrust | $\sigma_H > \sigma_h > \sigma_v$ | horizontal | thrust, dipping $\sim$30° | 0–1 |
 :::
 
@@ -190,13 +190,13 @@ A fault dips $62^\circ$ and slickensides rake $8^\circ$ down-dip. The regional s
 ::: solution
 The ordering is $\sigma_H > \sigma_v > \sigma_h$, so $\sigma_1$ is horizontal and $\sigma_2$ is vertical: a **strike-slip** regime, and the shallow down-dip rake of $8^\circ$ on a $62^\circ$-dipping plane is consistent with predominantly horizontal slip.
 
-The failure plane contains $\sigma_2$, which is vertical, so the fault is vertical and its strike is the horizontal line within it. That line makes the faulting angle of $28^\circ$ with $\sigma_1$, so the **strike lies $28^\circ$ from the $\sigma_H$ direction**. The conjugate set strikes $28^\circ$ the other way, the two strikes enclose $56^\circ$, and the acute bisector of the pair is the $\sigma_H$ direction. This is the standard way of recovering a palaeostress direction from a fault population, and it is why slickenside data are reduced to a right–inverse-pair diagram before being interpreted.
+A new fault in this stress field contains $\sigma_2$, which is vertical, so it would be vertical (the $62^\circ$ dip of this fault suggests that it reactivated an older surface, or that $\sigma_2$ is not exactly vertical), and its strike is the horizontal line within it. That line makes the faulting angle of $28^\circ$ with $\sigma_1$, so the **strike lies $28^\circ$ from the $\sigma_H$ direction**. The conjugate set strikes $28^\circ$ the other way, the two strikes enclose $56^\circ$, and the acute bisector of the pair is the $\sigma_H$ direction. This is the standard way of recovering a palaeostress direction from a fault population, and it is why slickenside data are reduced to a right-dihedra diagram before being interpreted.
 
 The stress ratio, with $\sigma_1 = 130$, $\sigma_2 = 90$ and $\sigma_3 = 45\ \mathrm{MPa}$, is
 $$
 R = \frac{\sigma_2-\sigma_3}{\sigma_1-\sigma_3} = \frac{90-45}{130-45} = 0.53 .
 $$
-An intermediate value of $R$ says that $\sigma_2$ is well separated from both $\sigma_1$ and $\sigma_3$, which is what makes the slip nearly pure strike-slip and the fault orientations well clustered — and it is why stress inversions are stable at $R$ near 0 or 1 and unstable near $\tfrac12$, where the two conjugate solutions become hard to distinguish.
+An intermediate value of $R$ says that $\sigma_2$ is well separated from both $\sigma_1$ and $\sigma_3$, which is what makes the slip nearly pure strike-slip and the fault orientations well clustered — and it is why stress inversions are best constrained at intermediate $R$ and unstable near 0 or 1, where two principal stresses are nearly equal and their directions cannot be told apart.
 :::
 :::
 
@@ -211,7 +211,7 @@ caption: The ratio $\sigma_1/\sigma_3$ required for frictional failure as a func
 :::
 
 ::: history
-The mechanics begins with Charles-Augustin de Coulomb (Coulomb), whose 1773 memo on the thrusts exerted by soil on retaining walls contains the failure criterion in all but the modern notation, and with Christian Otto Mohr (Mohr), whose graphical construction of 1900 turned the same algebra into the circle that every structural geologist draws by hand. William J. Sollas and, decisively, Ernest Martin Anderson (Anderson) brought it into geology: Anderson's 1905 *Philosophical Magazine* paper on the theory of faulting deduced from the assumption that a principal stress is vertical that normal, reverse and strike-slip faults record three different stress fields, and then predicted the geometry of each — a piece of reasoning that preceded the First World War and has not needed amendment. The British school of Walter Bucher, Hans Cloos and, above all, Hans Heinrich Jeffreys (Jeffreys), whose *Earthquakes and Waves* and *Aspects of Mechanics* set the standard for treating the Earth as a mechanical problem, made stress analysis respectable; and August Adolph Heim (Heim), in *Geomechanik* of 1932, attempted nothing less than a mechanics of the whole Alpine orogen. The experimental foundation came in the 1950s and 1960s from the triaxial machines of Paterson at Canberra, Griggs at Santa Barbara, and Handin and Heard at Los Alamos, which produced the Byerlee friction law of 1967 and the flow laws for olivine and quartzite that made rheology quantitative. King Hubbert's (Hubbert) insight of 1951 that pore pressure, not total stress, controls failure — arrived at while explaining why oil-field faults slip at stresses far below the strength of the rock — is the single idea in this chapter with the most practical consequences, and it underlies the mechanics of every petroleum trap, injected brine and induced earthquake.
+The mechanics begins with Charles-Augustin de Coulomb (Coulomb), whose 1773 memo on the thrusts exerted by soil on retaining walls contains the failure criterion in all but the modern notation, and with Christian Otto Mohr (Mohr), whose graphical construction of 1882 turned the same algebra into the circle that every structural geologist draws by hand. Ernest Martin Anderson (Anderson) brought it into geology: Anderson's 1905 paper on the dynamics of faulting, in the *Transactions of the Edinburgh Geological Society*, deduced from the assumption that a principal stress is vertical that normal, reverse and strike-slip faults record three different stress fields, and then predicted the geometry of each — a piece of reasoning that preceded the First World War and has not needed amendment. Walter Bucher in America, Hans Cloos in Germany and, above all, Harold Jeffreys (Jeffreys) in Britain, whose *The Earth* set the standard for treating the Earth as a mechanical problem, made stress analysis respectable; and Albert Heim (Heim), in his *Mechanismus der Gebirgsbildung* of 1878, had already attempted a mechanics of the Alpine folds. The experimental foundation came in the 1950s and 1960s from the triaxial machines of Paterson at Canberra, Griggs at Los Angeles, and Handin and Heard at Shell in Houston, which, with Byerlee's friction experiments of 1967–1978, produced the friction law and the flow laws for olivine and quartzite that made rheology quantitative. King Hubbert's (Hubbert) insight, published with William Rubey in 1959, that pore pressure, not total stress, controls failure — arrived at while explaining how great thrust sheets can move at stresses far below the strength of the rock — is the single idea in this chapter with the most practical consequences, and it underlies the mechanics of every petroleum trap, injected brine and induced earthquake.
 :::
 
 ## Where this leads
@@ -261,7 +261,7 @@ $\theta = 45^\circ - \varphi/2 = 45^\circ - 15^\circ = 30^\circ$. Conjugate faul
 ::: exercise Stress ratio {level=2 check="2.8"}
 What is $\sigma_1/\sigma_3$ at failure for a friction angle of $28^\circ$?
 ::: solution
-$(1+\sin28^\circ)/(1-\sin28^\circ) = (1+0.469)/(1-0.469) = 1.469/0.531 = 2.77$, about $2.8$. A friction angle of $28^\circ$ corresponds to $\mu = 0.53$, at the low end of Byerlee's range, and the required stress ratio is appreciably below the 3.6 needed at $\varphi = 34^\circ$.
+$(1+\sin28^\circ)/(1-\sin28^\circ) = (1+0.469)/(1-0.469) = 1.469/0.531 = 2.77$, about $2.8$. A friction angle of $28^\circ$ corresponds to $\mu = 0.53$, at the low end of Byerlee's range, and the required stress ratio is appreciably below the 3.5 needed at $\varphi = 34^\circ$.
 :::
 :::
 
@@ -272,18 +272,18 @@ The ordering is $\sigma_H > \sigma_v > \sigma_h$, so $\sigma_1$ is horizontal an
 :::
 :::
 
-::: exercise Pore pressure {level=2 check="18"}
+::: exercise Pore pressure {level=2 check="19"}
 A normal fault at 10 km depth has $\sigma_v = 270\ \mathrm{MPa}$ and $\sigma_H = 90\ \mathrm{MPa}$. What pore pressure brings the effective stress ratio to the failure value for $\varphi = 34^\circ$? Give your answer in MPa.
 ::: solution
-Failure requires $\sigma_v' / \sigma_H' = 3.57$:
+Failure requires $\sigma_v' / \sigma_H' = 3.54$:
 $$
-270 - P_p = 3.57(90 - P_p)
+270 - P_p = 3.54(90 - P_p)
 \quad\Longrightarrow\quad
-270 - P_p = 321 - 3.57P_p
+270 - P_p = 319 - 3.54P_p
 \quad\Longrightarrow\quad
-2.57P_p = 51
+2.54P_p = 49
 \quad\Longrightarrow\quad
-P_p = 20\ \mathrm{MPa}.
+P_p = 19\ \mathrm{MPa}.
 $$
 Hydrostatic pressure at 10 km is about $98\ \mathrm{MPa}$, so the fault is already far past failure under any realistic fluid pressure, and the assumed stress field is not compatible with a frictionally-equilibrated crust. The exercise is a good illustration of the constraint that friction places on stress: in the upper crust the differential stress cannot exceed roughly three times the minimum principal stress, and a proposed stress field that violates this has to be wrong. Inverted, the argument gives the maximum horizontal stress in a normal-faulting region — which is how the stress around a borehole is constrained from the breakouts drilled into it.
 :::
@@ -292,7 +292,7 @@ Hydrostatic pressure at 10 km is about $98\ \mathrm{MPa}$, so the fault is alrea
 ::: exercise Deviatoric stress {level=2 check="57"}
 For $\sigma_1 = 200$, $\sigma_2 = 140$, $\sigma_3 = 60\ \mathrm{MPa}$, compute the octahedral shear stress $\tau_\text{oct} = \tfrac13\sqrt{(\sigma_1-\sigma_2)^2+(\sigma_2-\sigma_3)^2+(\sigma_3-\sigma_1)^2}$.
 ::: solution
-Differences: $60$, $80$, $140$; squares $3600 + 6400 + 19600 = 29600$; square root $172$; so $\tau_\text{oct} = 172/3 = 57\ \mathrm{MPa}$. The mean stress is $(200+140+60)/3 = 133\ \mathrm{MPa}$ and the maximum shear stress is $(200-60)/2 = 70\ \mathrm{MPa}$, a different and larger quantity: the octahedral shear stress is resolved over eight equally oriented planes and is always the smaller. Flow laws for minerals are written in terms of $\sqrt{J_2} = \tfrac{1}{\sqrt2}\sqrt{s_{ij}s_{ij}}$, which for this stress state is $59\ \mathrm{MPa}$.
+Differences: $60$, $80$, $140$; squares $3600 + 6400 + 19600 = 29600$; square root $172$; so $\tau_\text{oct} = 172/3 = 57\ \mathrm{MPa}$. The mean stress is $(200+140+60)/3 = 133\ \mathrm{MPa}$ and the maximum shear stress is $(200-60)/2 = 70\ \mathrm{MPa}$, a different and larger quantity: the octahedral shear stress is resolved over eight equally oriented planes and is always the smaller. Flow laws for minerals are written in terms of $\sqrt{J_2} = \tfrac{1}{\sqrt2}\sqrt{s_{ij}s_{ij}}$, which for this stress state is $70\ \mathrm{MPa}$.
 :::
 :::
 
@@ -304,26 +304,26 @@ The load is $\rho g h = 2700\times9.81\times3000 = 7.9\times10^{7}\ \mathrm{Pa} 
 :::
 
 ::: exercise Conjugate faults {level=3}
-A limestone contains two conjugate sets of normal faults striking $020^\circ$ and $070^\circ$, both dipping steeply, with slickensides showing normal oblique slip. Determine the trend of $\sigma_H$ and explain why the answer is ambiguous, and what would resolve it.
+A limestone contains two sets of vertical strike-slip faults striking $020^\circ$ and $070^\circ$, with subhorizontal slickenlines. Assuming they are a conjugate pair, determine the trend of $\sigma_H$, explain why the geometry alone leaves the answer ambiguous, and say what would resolve it.
 ::: solution
-For conjugate faults the $\sigma_1$ direction bisects the angle between the two fault planes, and $\sigma_3$ bisects the other angle. The two strikes enclose $50^\circ$, so the bisectors trend $045^\circ$ and $135^\circ$. Because the faults are normal and steeply dipping, $\sigma_1$ is vertical and $\sigma_3$ is horizontal, so $\sigma_h$ trends $045^\circ$ or $135^\circ$ and $\sigma_H$, perpendicular to it, trends the other.
+For conjugate faults $\sigma_1$ bisects one of the angles between the two fault planes, and $\sigma_3$ bisects the other. The two strikes enclose $50^\circ$, so the bisectors trend $045^\circ$ and $135^\circ$. Because the faults are vertical with horizontal slip, $\sigma_2$ is vertical and $\sigma_1 = \sigma_H$ and $\sigma_3 = \sigma_h$ are horizontal, so $\sigma_H$ trends $045^\circ$ or $135^\circ$ and $\sigma_h$, perpendicular to it, trends the other. The Coulomb criterion puts $\sigma_1$ on the acute bisector, which favours $045^\circ$.
 
-The ambiguity is the classic one: geometry alone cannot tell which of the two bisectors is $\sigma_3$ and which is $\sigma_1$, because both choices give the same pair of fault planes. It is resolved by the **slip sense on each set relative to the other** — the acute-bisector rule requires that the two faults slip so as to shorten the rock across the obtuse bisector — and, in practice, by an independent constraint on the direction of extension: the trend of a syn-rift depocentre, the stretching lineation in a core complex, the strike of a dyke swarm, or the orientation of a Quaternary fault whose sense is known from trenching.
+The ambiguity is the classic one: the planes alone cannot tell which of the two bisectors is $\sigma_1$ and which is $\sigma_3$, because both choices give the same pair of planes, and the acute-bisector rule fails for reactivated fractures or for rocks of very low friction. It is resolved by the **slip sense on each set** — with $\sigma_1$ at $045^\circ$ the $020^\circ$ set must be dextral and the $070^\circ$ set sinistral, and with $\sigma_1$ at $135^\circ$ the senses are reversed — and, in practice, by an independent constraint on the direction of extension: the trend of a syn-rift depocentre, the stretching lineation in a core complex, the strike of a dyke swarm, or the orientation of a Quaternary fault whose sense is known from trenching.
 :::
 :::
 
 ::: exercise The weight of a fault {level=3}
-A vertical normal fault with a rupture area of $70\ \mathrm{km^2}$ slips by $1\ \mathrm{m}$. The effective normal stress on the fault is $100\ \mathrm{MPa}$ and $\mu = 0.6$. Find the work done against friction, and compare it with the seismic energy radiated by the magnitude 6.8 earthquake this rupture represents.
+A normal fault with a rupture area of $700\ \mathrm{km^2}$ slips by $1\ \mathrm{m}$. The effective normal stress on the fault is $100\ \mathrm{MPa}$ and $\mu = 0.6$. Find the work done against friction, and compare it with the seismic energy radiated by the magnitude 6.8 earthquake this rupture represents.
 ::: solution
 The shear stress carried by the fault is $\tau = 0.6\times100 = 60\ \mathrm{MPa}$, so the frictional work is
 $$
-W = \tau\, A\, d = 6\times10^{7}\times7\times10^{10}\times1 = 4\times10^{18}\ \mathrm{J}.
+W = \tau\, A\, d = 6\times10^{7}\times7\times10^{8}\times1 = 4\times10^{16}\ \mathrm{J}.
 $$
-A magnitude 6.8 earthquake radiates about $10^{15}\ \mathrm{J}$, four thousand times less. The difference is not an error and it is not a puzzle: the absolute shear stress on a fault is large and almost entirely spent on heat and on the quasi-static straining of the surrounding rock, and only the **stress drop** — the change in shear stress across the fault, typically 1–10 MPa — is available to be radiated. Taking $\Delta\tau = 3\ \mathrm{MPa}$, the released strain energy is
+A magnitude 6.8 earthquake radiates about $10^{15}\ \mathrm{J}$, forty times less. The difference is not an error and it is not a puzzle: the absolute shear stress on a fault is large and almost entirely spent on heat and on the quasi-static straining of the surrounding rock, and only the **stress drop** — the change in shear stress across the fault, typically 1–10 MPa — is available to be radiated. Taking $\Delta\tau = 3\ \mathrm{MPa}$, the released strain energy is
 $$
-E \approx \frac{\Delta\tau\, A\, d}{2} = \frac{3\times10^{6}\times7\times10^{10}\times1}{2} = 1\times10^{17}\ \mathrm{J},
+E \approx \frac{\Delta\tau\, A\, d}{2} = \frac{3\times10^{6}\times7\times10^{8}\times1}{2} = 1\times10^{15}\ \mathrm{J},
 $$
-of which the observed $10^{15}\ \mathrm{J}$ is a **radiation efficiency** of about one per cent. The rest goes into frictional heating of the fault zone, which is why some fault rocks record temperature rises of hundreds of degrees in seconds, and into the fracture energy of the slipping surface.
+which is about the observed $10^{15}\ \mathrm{J}$: the energy set free by the stress drop is largely radiated, but the **seismic efficiency**, the radiated energy as a fraction of the total work, is only $10^{15}/4\times10^{16}$, a few per cent. The rest of the work goes into frictional heating of the fault zone, which is why some fault rocks record temperature rises of hundreds of degrees in seconds, and into the fracture energy of the slipping surface.
 
 The structural lesson is the one that governs every stress estimate in this subject: the quantity that a fault records is the absolute shear stress it carried, of order tens of megapascals, while the quantity an earthquake records is the change in it, of order one megapascal. The two differ by an order of magnitude and are not interchangeable.
 :::

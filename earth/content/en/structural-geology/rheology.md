@@ -9,7 +9,7 @@ For small strains a rock is linear elastic, and for an isotropic rock the stress
 $$
 \sigma_{ij} = \lambda\, e_{kk}\,\delta_{ij} + 2\mu\, e_{ij},
 $$
-where $\mu$ is the **shear modulus** and $\lambda$ the second Lamé parameter. The other names in use are the **bulk modulus** $K = \lambda + \tfrac23\mu$, **Young's modulus** $E$, and **Poisson's ratio** $\nu$, defined as the negative ratio of lateral to axial strain in uniaxial extension. Any two determine all four:
+where $\mu$ is the **shear modulus** and $\lambda$ the first Lamé parameter. The other names in use are the **bulk modulus** $K = \lambda + \tfrac23\mu$, **Young's modulus** $E$, and **Poisson's ratio** $\nu$, defined as the negative ratio of lateral to axial strain in uniaxial extension. Any two determine all four:
 $$
 E = 2\mu(1+\nu) = 3K(1-2\nu), \qquad
 \nu = \frac{3K - 2\mu}{2(3K+\mu)} .
@@ -18,9 +18,9 @@ Typical upper-crustal rocks have $E = 50$–$90\ \mathrm{GPa}$, $\mu = 20$–$35
 :::
 
 ::: proof
-Take a uniaxial stress $\sigma_{xx} = \sigma$ with all other components zero. The constitutive law gives $\sigma = \lambda(e_{xx}+e_{yy}+e_{zz}) + 2\mu e_{xx}$ and $0 = \lambda(e_{kk}) + 2\mu e_{yy}$, so $e_{yy} = e_{zz} = -\lambda e_{kk}/2\mu$. Substituting into the trace gives $e_{kk} = e_{xx}\,2\mu/(2\mu+3\lambda)$, and hence
+Take a uniaxial stress $\sigma_{xx} = \sigma$ with all other components zero. The constitutive law gives $\sigma = \lambda(e_{xx}+e_{yy}+e_{zz}) + 2\mu e_{xx}$ and $0 = \lambda(e_{kk}) + 2\mu e_{yy}$, so $e_{yy} = e_{zz} = -\lambda e_{kk}/2\mu$. Substituting into the trace gives $e_{kk} = e_{xx}\,\mu/(\lambda+\mu)$, and hence
 $$
-e_{yy}/e_{xx} = -\lambda/(2\mu+3\lambda) \equiv -\nu,
+e_{yy}/e_{xx} = -\lambda/[2(\lambda+\mu)] \equiv -\nu,
 \qquad
 \sigma/e_{xx} = 2\mu(1+\nu) \equiv E .
 $$
@@ -37,7 +37,7 @@ K = \frac{E}{3(1-2\nu)} = \frac{70}{1.5} = 47\ \mathrm{GPa}.
 $$
 The stored elastic energy density is $\tfrac12\sigma e = \tfrac12\times10^{8}\times1.4\times10^{-3} = 7\times10^{4}\ \mathrm{J\,m^{-3}}$.
 
-Two readings. An elastic strain of $1.4\times10^{-3}$ is at the top of what rocks sustain before they fracture, and it is a thousand times smaller than the strains of one or two per cent that structural geologists measure in the field. **Almost all geological strain is therefore inelastic** — the elastic part is recovered the moment the load is removed, which is why the crust rebounds after an ice sheet melts but no folded layer remembers its elastic strain. And the energy density is the number that matters for earthquakes: a fault zone storing $10^{5}\ \mathrm{J\,m^{-3}}$ over a rupture volume of $100\ \mathrm{km^3}$ holds $10^{16}\ \mathrm{J}$, enough to radiate a large earthquake.
+Two readings. An elastic strain of $1.4\times10^{-3}$ is at the top of what rocks sustain before they fracture, and it is a hundred to a thousand times smaller than the strains of tens or hundreds of per cent that structural geologists measure in the field. **Almost all geological strain is therefore inelastic** — the elastic part is recovered the moment the load is removed, which is why the crust rebounds after an ice sheet melts but no folded layer remembers its elastic strain. And the energy density is the number that matters for earthquakes: a fault zone storing $10^{5}\ \mathrm{J\,m^{-3}}$ over a rupture volume of $100\ \mathrm{km^3}$ holds $10^{16}\ \mathrm{J}$, enough to radiate a large earthquake.
 :::
 :::
 
@@ -46,9 +46,9 @@ Two readings. An elastic strain of $1.4\times10^{-3}$ is at the top of what rock
 ::: definition Newtonian viscosity and the Maxwell time {#def-viscosity}
 A **Newtonian fluid** deforms at a rate proportional to the applied stress, with no elastic strain and no yield strength:
 $$
-\dot{e}_{ij} = \frac{1}{2\eta}s_{ij}, \qquad \dot{e}_{kk} = \frac{\sigma_m}{K} ,
+\dot{e}_{ij} = \frac{1}{2\eta}s_{ij}, \qquad \dot{e}_{kk} = 0 ,
 $$
-where $\eta$ is the viscosity and $\mathbf{s}$ the deviatoric stress. A material that is elastic with modulus $G$ and viscous with viscosity $\eta$ in series — a **Maxwell body** — relaxes a constant-strain stress over the **Maxwell relaxation time**
+where $\eta$ is the viscosity and $\mathbf{s}$ the deviatoric stress, and the flow is taken as incompressible. A material that is elastic with modulus $G$ and viscous with viscosity $\eta$ in series — a **Maxwell body** — relaxes a constant-strain stress over the **Maxwell relaxation time**
 $$
 \tau_M = \frac{\eta}{G},
 $$
@@ -67,7 +67,7 @@ The Deborah numbers follow:
 $$
 \text{(i) seismic:}\quad \mathrm{De} = \frac{1.4\times10^{10}}{1} = 10^{10}; \qquad
 \text{(ii) rebound:}\quad \mathrm{De} = \frac{1.4\times10^{10}}{3\times10^{11}} = 0.05; \qquad
-\text{(iii) convection:}\quad \mathrm{De} = 4.4\times10^{-6}.
+\text{(iii) convection:}\quad \mathrm{De} = 4.5\times10^{-6}.
 $$
 The mantle is therefore an elastic solid to a seismic wave, a viscous fluid to an ice-age cycle, and a very viscous fluid to a convection cell. Nothing about the mantle has changed; only the observation time has. This is the single most important quantitative idea in geological mechanics, and it is why the same peridotite that carries shear waves through 100 km of the upper mantle also flows to close a fold over a million years.
 :::
@@ -82,7 +82,7 @@ caption: The stress in a Maxwell body held at constant strain, decaying as $e^{-
 :::
 
 ::: quiz
-Why does the upper mantle, whose viscosity is a thousand trillion times that of water, behave as a fluid over millions of years and as glass over one second?
+Why does the upper mantle, whose viscosity is some $10^{24}$ times that of water, behave as a fluid over millions of years and as glass over one second?
 - [ ] Because its viscosity falls with time as it deforms.
 - [x] Because whether a material flows depends on the ratio of its Maxwell relaxation time to the observation time, not on its viscosity alone.
 - [ ] Because seismic waves melt a thin film along grain boundaries, so the mantle is only solid in static conditions.
@@ -111,7 +111,7 @@ $$
 $$
 Newtonian, sensitive to grain size as $d^{-2}$ (or $d^{-3}$ for grain-boundary diffusion), and produces no crystallographic fabric.
 
-**Peierls creep.** Low-temperature, strongly stress-dependent glide in a nearly perfect lattice; important only near room temperature for olivine and for the shallowest part of the mantle.
+**Peierls creep.** Low-temperature, strongly stress-dependent glide in a nearly perfect lattice; important only at high stress and relatively low temperature, as in the coldest, shallowest part of the mantle lithosphere.
 :::
 
 ::: example Which mechanism wins? {#ex-mechanism}
@@ -126,14 +126,14 @@ Equating, $4\times10^{-15}\sigma = 1\times10^{-18}\sigma^{3}$, so $\sigma^{2} = 
 $$
 \sigma_\text{transition} = 63\ \mathrm{MPa}.
 $$
-At $10\ \mathrm{MPa}$: diffusion gives $4\times10^{-14}\ \mathrm{s^{-1}}$ and dislocation creep $1\times10^{-15}\ \mathrm{s^{-1}}$, so diffusion is forty times faster and dominates. At $100\ \mathrm{MPa}$: diffusion gives $4\times10^{-13}$ and dislocation creep $1\times10^{-12}$, so dislocation creep is two and a half times faster and dominates. The transition is abrupt in the sense that the ratio changes by a factor of a hundred over a factor of ten in stress — which is the whole reason the lithosphere has a brittle–ductile transition at a particular depth rather than a gradual one.
+At $10\ \mathrm{MPa}$: diffusion gives $4\times10^{-14}\ \mathrm{s^{-1}}$ and dislocation creep $1\times10^{-15}\ \mathrm{s^{-1}}$, so diffusion is forty times faster and dominates. At $100\ \mathrm{MPa}$: diffusion gives $4\times10^{-13}$ and dislocation creep $1\times10^{-12}$, so dislocation creep is two and a half times faster and dominates. The transition is abrupt in the sense that the ratio changes by a factor of a hundred over a factor of ten in stress — which is why a deformation-mechanism map is divided into sharply bounded fields rather than grading from one mechanism to the other.
 
 Diffusion creep goes as $d^{-2}$, so reducing the grain size from $1\ \mathrm{mm}$ to $0.1\ \mathrm{mm}$ multiplies the diffusion rate by a hundred and moves the transition to $\sigma^2 = 4\times10^{-13}/10^{-18} = 4\times10^{5}$, or $630\ \mathrm{MPa}$ — a stress no rock sustains. A fine-grained rock therefore deforms by diffusion creep at essentially any geological stress, and this is the mechanism behind **shear-zone self-weakening**: as a rock deforms by dislocation creep it recrystallises to a finer grain size, the finer grain size makes diffusion creep easier, the aggregate weakens, strain concentrates into it, and the grain size falls further. The positive feedback terminates when grain-boundary pinning by a second phase, or the onset of grain growth, arrests the refinement — which is why mylonite zones are a few hundred metres wide and not a few centimetres.
 :::
 :::
 
 ::: history
-Elasticity begins with Robert Hooke (Hooke), whose 1678 anagram — *ceiiinosssttuv*, resolved as *ut tensio sic vis*, "as the extension, so the force" — is the first quantitative statement in the mechanics of materials, and it reaches its modern tensor form in Navier, Cauchy and Saint-Venant. Viscosity comes from Newton, who assumed it constant, and its correction from the rheologists of the nineteenth century, whose name for the subject — from the Greek *rheo*, to flow — records the ambition of describing matter without assuming it elastic. Alan Griffith (Griffith) supplied the decisive idea of 1920: that brittle rock fails at a stress a hundred times below its theoretical strength because it contains cracks, and that failure occurs when the elastic energy released by extending a crack exceeds the surface energy created — the origin of fracture mechanics, and the reason a fault can slip at stresses that no intact rock could survive. Geoffrey Jeffreys and, in experiment, Ronald Griggs (Griggs), who built the first gas-medium triaxial machines at UCLA in the 1930s and 1940s, began the programme of deforming rock at controlled temperature and pressure; Mervyn Paterson's (Paterson) monograph of 1978, the product of fifteen years of experiments at Canberra, set the standard for the frictional and brittle regime. The power-law revolution came from materials science in the 1950s and 1960s and from the recognition — by John Christie, by Stephen Goetze, and above all by Ben Avé Lallemant and Toru Shimamoto — that the creep of olivine and quartzite is a diffusion-controlled process with a stress exponent of three, so that the mantle is a non-Newtonian fluid whose viscosity depends on the stress it carries. David Kirby's synthesis of 1983, relating laboratory flow laws to natural folds, mylonites and seismicity, made the extrapolation from furnace to orogen a standard tool, and the argument about its validity has not closed since.
+Elasticity begins with Robert Hooke (Hooke), whose anagram of 1676 — *ceiiinosssttuv*, resolved in 1678 as *ut tensio sic vis*, "as the extension, so the force" — is the first quantitative statement in the mechanics of materials, and it reaches its modern tensor form in Navier, Cauchy and Saint-Venant. Viscosity comes from Newton, who assumed it constant, and its generalisation from the rheologists of the twentieth century, whose name for the subject — coined by Eugene Bingham in the 1920s from the Greek *rheo*, to flow — records the ambition of describing matter without assuming it elastic. Alan Griffith (Griffith) supplied the decisive idea of 1920: that brittle rock fails at a stress a hundred times below its theoretical strength because it contains cracks, and that failure occurs when the elastic energy released by extending a crack exceeds the surface energy created — the origin of fracture mechanics, and the reason a fault can slip at stresses that no intact rock could survive. In experiment, David Griggs (Griggs), who deformed rocks under confining pressure at Harvard in the 1930s and at UCLA from the late 1940s, began the programme of deforming rock at controlled temperature and pressure; Mervyn Paterson's (Paterson) monograph of 1978, the product of fifteen years of experiments at Canberra, set the standard for the frictional and brittle regime. The power-law revolution came from materials science in the 1950s and 1960s and from the recognition — by Neville Carter and Hans Avé Lallemant, by John Christie, and by Christopher Goetze — that the creep of olivine and quartzite is a diffusion-controlled process with a stress exponent of three, so that the mantle is a non-Newtonian fluid whose viscosity depends on the stress it carries. Stephen Kirby's synthesis of 1983, relating laboratory flow laws to natural folds, mylonites and seismicity, made the extrapolation from furnace to orogen a standard tool, and the argument about its validity has not closed since.
 :::
 
 ## The strength of the lithosphere
@@ -154,7 +154,7 @@ The two curves cross at $z = 8.7\ \mathrm{km}$, at $242^\circ\mathrm{C}$. Above 
 
 The integrated strength is the area under the strength–depth curve:
 $$
-\int_0^{8.7}\!\!10z\,\mathrm{d}z = \tfrac12\times87\times8.7 = 379\ \mathrm{MPa\,km}, \qquad
+\int_0^{8.7}\!\!10z\,\mathrm{d}z = \tfrac12\times87\times8.7 = 378\ \mathrm{MPa\,km}, \qquad
 \int_{8.7}^{30}\!\!\sigma_d\,\mathrm{d}z \approx 214\ \mathrm{MPa\,km},
 $$
 for a total of $5.9\times10^{2}\ \mathrm{MPa\,km} = 5.9\times10^{11}\ \mathrm{N\,m^{-1}}$.
@@ -228,7 +228,7 @@ Grain-size-sensitive diffusion creep and grain-boundary sliding produce **no** c
 ::: exercise Brittle–ductile transition {level=2 check="8.7"}
 Using the flow law of [[#ex-bdt]], at what depth does the frictional strength of $10\ \mathrm{MPa\,km^{-1}}$ cross the ductile strength of wet quartzite at a strain rate of $10^{-14}\ \mathrm{s^{-1}}$ and a $25\ ^\circ\mathrm{C\,km^{-1}}$ geotherm? Give your answer in km.
 ::: solution
-$8.7\ \mathrm{km}$, at $217^\circ\mathrm{C}$. Above it the crust fails by frictional sliding and stores elastic strain; below it it creeps and cannot. The depth of the transition is therefore the depth of the deepest earthquakes. The calculation above gives 8.7 km because it assumes a very wet quartz-rich crust and a high geotherm; with a drier crust and a $15\ ^\circ\mathrm{C\,km^{-1}}$ profile the transition moves to 20 km and $300^\circ\mathrm{C}$, which is where continental seismicity actually stops. The agreement of the transition depth, the $300^\circ\mathrm{C}$ isotherm and the crossing of the two laboratory-derived strength curves is the primary evidence that this picture is roughly right.
+$8.7\ \mathrm{km}$, at $242^\circ\mathrm{C}$. Above it the crust fails by frictional sliding and stores elastic strain; below it it creeps and cannot. The depth of the transition is therefore the depth of the deepest earthquakes. The calculation above gives 8.7 km because it assumes a very wet quartz-rich crust and a high geotherm; with a drier crust and a $15\ ^\circ\mathrm{C\,km^{-1}}$ profile the transition moves to about 17 km and $280^\circ\mathrm{C}$, which is where continental seismicity actually stops. The agreement of the transition depth, the $300^\circ\mathrm{C}$ isotherm and the crossing of the two laboratory-derived strength curves is the primary evidence that this picture is roughly right.
 :::
 :::
 
@@ -239,9 +239,9 @@ Now $Q/3R = 250\,000/24.94 = 10\,024\ \mathrm{K}$ and $T = 298 + 15z$. The ducti
 $$
 \sigma_d(z) = 100\,\exp\left[10\,024\left(\frac{1}{298+15z} - \frac{1}{573}\right)\right]\ \mathrm{MPa}.
 $$
-At $z = 15\ \mathrm{km}$, $T = 523\ \mathrm{K}$ and the exponent is $10\,024\times1.668\times10^{-4} = 1.67$, so $\sigma_d = 532\ \mathrm{MPa}$ against a frictional strength of $150\ \mathrm{MPa}$ — still brittle. At $z = 25\ \mathrm{km}$, $T = 673\ \mathrm{K}$, the exponent is $-0.51$ and $\sigma_d = 60\ \mathrm{MPa}$ against $250\ \mathrm{MPa}$ — ductile. The crossing is near $21\ \mathrm{km}$, at about $310^\circ\mathrm{C}$.
+At $z = 15\ \mathrm{km}$, $T = 523\ \mathrm{K}$ and the exponent is $10\,024\times1.668\times10^{-4} = 1.67$, so $\sigma_d = 532\ \mathrm{MPa}$ against a frictional strength of $150\ \mathrm{MPa}$ — still brittle. At $z = 25\ \mathrm{km}$, $T = 673\ \mathrm{K}$, the exponent is $-2.60$ and $\sigma_d = 7\ \mathrm{MPa}$ against $250\ \mathrm{MPa}$ — ductile. The crossing is near $17\ \mathrm{km}$, at about $280^\circ\mathrm{C}$.
 
-The integrated strength of the brittle part alone is $\tfrac12\times210\times21 = 2205\ \mathrm{MPa\,km}$, nearly six times the wet-crust value, and the total column strength is of order $3\ \mathrm{TN\,m^{-1}}$. A cold, dry crust is therefore several times stronger than a hot, wet one of the same thickness, and the difference is larger than any plausible uncertainty in the flow law. This is the quantitative content of the observation that old, cold continental interiors support long-wavelength loads for hundreds of millions of years while young, hot orogens cannot support a single seamount.
+The integrated strength of the brittle part alone is $\tfrac12\times172\times17.2 = 1480\ \mathrm{MPa\,km}$, nearly four times the wet-crust value, and the total column strength is about $2\ \mathrm{TN\,m^{-1}}$. A cold, dry crust is therefore several times stronger than a hot, wet one of the same thickness, and the difference is larger than any plausible uncertainty in the flow law. This is the quantitative content of the observation that old, cold continental interiors support long-wavelength loads for hundreds of millions of years while young, hot orogens cannot support a single seamount.
 :::
 :::
 
