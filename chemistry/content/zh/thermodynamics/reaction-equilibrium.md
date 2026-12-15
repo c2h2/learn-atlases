@@ -213,7 +213,7 @@ x: 250, 600
 y: -10, 10
 sliders: dH=57:0:120:1; dS=176:0:400:1
 labels: \ln K
-vlines: 298, 350
+vlines: 298; 350
 caption: 范特霍夫直线$\ln K = -\Delta_\mathrm{r}H^\circ/(RT) + \Delta_\mathrm{r}S^\circ/R$随温度的变化，滑块为$\Delta_\mathrm{r}H^\circ$（单位$\mathrm{kJ\,mol^{-1}}$）与$\Delta_\mathrm{r}S^\circ$（单位$\mathrm{J\,K^{-1}\,mol^{-1}}$）；默认值是$\mathrm{N_2O_4}$离解的数据，两条竖线标记$298$与$350\,\mathrm{K}$，直线在那里经过$\ln K = -1.9$与$+1.6$——即例题中的$K = 0.148$与$4.53$。直线对$1/T$是直的，并在$T^* = \Delta_\mathrm{r}H^\circ/\Delta_\mathrm{r}S^\circ$处过零。把$\Delta_\mathrm{r}H^\circ$滑到负值，斜率反转：放热反应把$K$输给了热，这正是氨合成难题的一瞥。
 :::
 

@@ -50,7 +50,7 @@ $$ {#eq-bfac}
 f: sqrt(x/(8*pi^2))
 x: 0, 100
 y: 0, 1.2
-hlines: 0.5, 1.0
+hlines: 0.5; 1.0
 points: 20,0.5; 40,0.71; 80,1.01
 labels: u_\mathrm{rms}/\text{Å}
 caption: 均方根原子位移 $u_\mathrm{rms} = \sqrt{B/8\pi^2}$ 对 B 因子，来自[[#eq-bfac]]；标出的三个点是[[#ex-bfactor]]里的三类原子。$0.5\ \text{Å}$ 处的参考线约为 C–C 键的三分之一，$1.0\ \text{Å}$ 处则是坐标不再携带设计信息的界线。平方根在小 $B$ 处很陡、在大 $B$ 处很平，所以 $B = 10$ 与 $30\ \text{Å}^2$ 的差别远比 $70$ 与 $90\ \text{Å}^2$ 的差别重要。

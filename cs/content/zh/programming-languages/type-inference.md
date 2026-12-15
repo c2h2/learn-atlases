@@ -17,11 +17,11 @@ let compose f g x = f (g x)
 恒等函数 $\lambda x.\,x$ 可以被赋予类型 $\mathsf{Int} \to \mathsf{Int}$、$\mathsf{Bool} \to \mathsf{Bool}$ 与 $(\mathsf{Int} \to \mathsf{Bool}) \to (\mathsf{Int} \to \mathsf{Bool})$，而它们全都是 $\alpha \to \alpha$ 的实例。那个类型是「最好」的类型：它说出了对每种使用都成立的一切。
 
 ::: widget relation
-set: a→a; Int→Int; Bool→Bool; (b→b)→(b→b); a→b
-pairs: a→a,a→a; Int→Int,Int→Int; Bool→Bool,Bool→Bool; (b→b)→(b→b),(b→b)→(b→b); a→b,a→b; a→a,Int→Int; a→a,Bool→Bool; a→a,(b→b)→(b→b); a→b,a→a; a→b,Int→Int; a→b,Bool→Bool; a→b,(b→b)→(b→b)
+set: a→a; Int→Int; Bool→Bool; List b→List b; a→b
+pairs: a→a,a→a; Int→Int,Int→Int; Bool→Bool,Bool→Bool; List b→List b,List b→List b; a→b,a→b; a→a,Int→Int; a→a,Bool→Bool; a→a,List b→List b; a→b,a→a; a→b,Int→Int; a→b,Bool→Bool; a→b,List b→List b
 view: properties
 name: ≥
-caption: 五个类型上的关系「$S \ge T$：$T$ 是 $S$ 的实例」（$a$、$b$ 是类型变量）。它自反、传递——是一个准序——并且在这些代表元上还是反对称的（两个类型互为实例，当且仅当它们只差变量的改名）。$a \to b$ 是函数的最一般类型；$a \to a$ 是恒等函数的主类型，位于它的一切单态类型之上。注意 $\mathsf{Int}\to\mathsf{Int}$ 与 $(b\to b)\to(b\to b)$ 不可比较：彼此都不是对方的实例。
+caption: 五个类型上的关系「$S \ge T$：$T$ 是 $S$ 的实例」（$a$、$b$ 是类型变量）。它自反、传递——是一个准序——并且在这些代表元上还是反对称的（两个类型互为实例，当且仅当它们只差变量的改名）。$a \to b$ 是函数的最一般类型；$a \to a$ 是恒等函数的主类型，位于它的一切单态类型之上。注意 $\mathsf{Int}\to\mathsf{Int}$ 与 $\mathsf{List}\ b\to\mathsf{List}\ b$ 不可比较：彼此都不是对方的实例。
 :::
 
 ## 推断即求解约束

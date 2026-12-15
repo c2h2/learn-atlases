@@ -194,8 +194,8 @@ $$
 
 ::: widget plot
 f: log(exp(26.7 - 1.85*x/0.08617) + c*exp(8 - 0.7*x/0.08617))/log(10)
-x: 0.8, 3.2
-y: -8, 4
+x: 0.7, 2.0
+y: -7, 6
 sliders: c=1:0.01:100:0.01
 labels: \log_{10}(\sigma T)\ (\text{任意单位})
 caption: 掺杂类NaCl晶体离子电导率的模型阿伦尼乌斯图，横轴为$x = 1000\ \mathrm{K}/T$（指前因子为示例数值）。每个指数都具有$-E_\mathrm{a}/k_\mathrm{B}T = -E_\mathrm{a}x/0.08617$的形式，$E_\mathrm{a}$以eV计。本征项的$E_\mathrm{a} = 1.85\ \mathrm{eV}$（$\Delta H_\mathrm{m} + \tfrac12\Delta H_\mathrm{S}$，其中$\Delta H_\mathrm{m} = 0.7$、$\Delta H_\mathrm{S} = 2.3\ \mathrm{eV}$），在高温（$x$小）下占主导；非本征项的$E_\mathrm{a} = \Delta H_\mathrm{m} = 0.7\ \mathrm{eV}$，由掺杂水平$c$（滑条）定标度。增大$c$会抬低温分支并把拐点移向更高温度。真实晶体的低温端常常进一步向下弯曲，因为空位与掺杂离子缔合成电中性的对。

@@ -252,9 +252,9 @@ $96 = 2^5 \cdot 3$，取 $g = 5$ 可行：模 $97$ 下 $5^{96} \equiv 1$，$5^{9
 
 ::: widget venn
 sets: 2
-expr: A & B
+expr: NP & coNP
 labels: NP; coNP
-caption: 人们相信的图景。交集 $\mathsf{NP} \cap \mathsf{coNP}$（阴影部分）包含 $\mathsf{P}$，也包含像分解（判定版本）这样无人知道属于 $\mathsf{P}$ 的问题。$\mathit{SAT}$ 位于 $\mathsf{NP}$ 中交集之外的部分，$\mathit{TAUT}$ 位于 $\mathsf{coNP}$ 中交集之外的部分——除非 $\mathsf{NP} = \mathsf{coNP}$，那时两个圆重合。试取表达式 `A | B` 表示 $\mathsf{NP} \cup \mathsf{coNP}$，取 `A - B` 表示那些能见证 $\mathsf{NP} \ne \mathsf{coNP}$ 的问题。
+caption: 人们相信的图景。交集 $\mathsf{NP} \cap \mathsf{coNP}$（阴影部分）包含 $\mathsf{P}$，也包含像分解（判定版本）这样无人知道属于 $\mathsf{P}$ 的问题。$\mathit{SAT}$ 位于 $\mathsf{NP}$ 中交集之外的部分，$\mathit{TAUT}$ 位于 $\mathsf{coNP}$ 中交集之外的部分——除非 $\mathsf{NP} = \mathsf{coNP}$，那时两个圆重合。试取表达式 `NP | coNP` 表示 $\mathsf{NP} \cup \mathsf{coNP}$，取 `NP - coNP` 表示那些能见证 $\mathsf{NP} \ne \mathsf{coNP}$ 的问题。
 :::
 
 ::: quiz

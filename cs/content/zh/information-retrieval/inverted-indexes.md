@@ -154,9 +154,9 @@ print(intersect(index["rabbit"], index["queen"]))
 
 ::: widget venn
 sets: 3
-expr: (A | B) & C'
+expr: (rabbit | cat) & queen'
 labels: rabbit; cat; queen
-caption: 查询 `(rabbit OR cat) AND NOT queen` 作为三条倒排列表之文氏图上的一个区域。换输入一个别的表达式，如 `A & B & C` 或 `(A & C) | B`，想一想查询处理器会按什么次序归并列表来算它。在《爱丽丝》的各章上，此查询返回 $\set{d_1, d_2, d_3, d_4, d_{10}}$（[[#ex-boolean]]）。
+caption: 查询 `(rabbit OR cat) AND NOT queen` 作为三条倒排列表之文氏图上的一个区域。换输入一个别的表达式，如 `rabbit & cat & queen` 或 `(rabbit & queen) | cat`，想一想查询处理器会按什么次序归并列表来算它。在《爱丽丝》的各章上，此查询返回 $\set{d_1, d_2, d_3, d_4, d_{10}}$（[[#ex-boolean]]）。
 :::
 
 ::: example 求值一个布尔查询 {#ex-boolean}

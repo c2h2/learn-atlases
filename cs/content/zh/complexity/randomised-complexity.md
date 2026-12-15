@@ -286,7 +286,7 @@ $ python3 shifts.py
 
 ::: widget venn
 sets: 3
-expr: A & B & C
+expr: BPP & NP & coNP
 labels: BPP; NP; coNP
 caption: 截至 2026 年关于 $\mathsf{BPP}$、$\mathsf{NP}$ 与 $\mathsf{coNP}$ 所知的情形：三个集合都包含 $\mathsf{P}$（位于阴影公共区域内部），$\mathsf{RP} \subseteq \mathsf{BPP} \cap \mathsf{NP}$ 且 $\mathsf{coRP} \subseteq \mathsf{BPP} \cap \mathsf{coNP}$，而三者都落在 $\Sigma_2^{\mathsf{p}} \cap \Pi_2^{\mathsf{p}}$ 之中——$\mathsf{NP} \subseteq \Sigma_2^{\mathsf{p}} \cap \Pi_2^{\mathsf{p}}$ 是平凡的，$\mathsf{BPP}$ 则靠西普瑟–高什–劳特曼定理。就已被证明的内容而言，图中每个区域都可能为空也可能非空。若猜想 $\mathsf{P} = \mathsf{BPP}$ 为真，则 $\mathsf{BPP}$ 圆中除 $\mathsf{P}$ 之外空无一物，而 $\mathsf{P}$ 位于阴影中心之内。
 :::
