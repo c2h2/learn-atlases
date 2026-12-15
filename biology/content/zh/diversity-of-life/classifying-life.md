@@ -138,9 +138,9 @@ Robert Whittaker 的**五界系统**（*Science*，1969）成为一代教科书�
 2015 年之后的变化，并不是两域之树变得可以想象——它 1984 年就被提出过——而是真核生物的古菌近亲终于被取样了，而确定一支分支接在哪里所需要的正是这个。一个推论是：真核细胞是一个阿斯加德样古菌宿主与一个变成线粒体的α-变形菌内共生体的嵌合体（[[diversity-of-life/protists]]）。
 
 ::: widget graph
-nodes: LUCA@0,2; Bacteria@3,4; Archaea@1.5,1.2; TACK and others@3,2.6; Asgard archaea@2.3,0.6; Heimdallarchaeia@3,1.4; Eukarya@4,0.2
-edges: LUCA>Bacteria; LUCA>Archaea; Archaea>TACK and others; Archaea>Asgard archaea; Asgard archaea>Heimdallarchaeia; Asgard archaea>Eukarya
-caption: 以有向图画出的两域生命之树，箭头从祖先指向后裔。真核生物接在古菌内部，作为阿斯加德古菌的一个分支；确切接点（是 Heimdallarchaeia 的姊妹群，还是出自其中）仍有争论，这里画的是最简单的版本。拖动节点，与三域之树比较：那棵树中 Eukarya 分支会在古菌分化**之前**就接入古菌谱系。注意：一个不含 Eukarya 的"古菌"类群会漏掉标为 Archaea 的那个节点的一个后裔——它将是并系的。分支长度与位置不携带任何含义。
+nodes: LUCA@0,2; 细菌@3,4; 古菌@1.5,1.2; TACK等@3,2.6; 阿斯加德古菌@2.3,0.6; 海姆达尔古菌@3,1.4; 真核生物@4,0.2
+edges: LUCA>细菌; LUCA>古菌; 古菌>TACK等; 古菌>阿斯加德古菌; 阿斯加德古菌>海姆达尔古菌; 阿斯加德古菌>真核生物
+caption: 以有向图画出的两域生命之树，箭头从祖先指向后裔。真核生物接在古菌内部，作为阿斯加德古菌的一个分支；确切接点（是海姆达尔古菌（Heimdallarchaeia）的姊妹群，还是出自其中）仍有争论，这里画的是最简单的版本。拖动节点，与三域之树比较：那棵树中真核生物分支会在古菌分化**之前**就接入古菌谱系。注意：一个不含真核生物的"古菌"类群会漏掉标为“古菌”的那个节点的一个后裔——它将是并系的。分支长度与位置不携带任何含义。
 :::
 
 ::: quiz

@@ -42,8 +42,8 @@
 :::
 
 ::: widget graph
-nodes: NADH@0,2; CI@1.5,2; Succinate@0,0; CII@1.5,0; Q@3,1; CIII@4.5,1; cytc@6,1; CIV@7.5,1; O2@9,1
-edges: NADH>CI; CI>Q:4; Succinate>CII; CII>Q; Q>CIII; CIII>cytc:4; cytc>CIV; CIV>O2:2
+nodes: NADH@0,2; CI@1.5,2; 琥珀酸@0,0; CII@1.5,0; Q@3,1; CIII@4.5,1; cytc@6,1; CIV@7.5,1; O2@9,1
+edges: NADH>CI; CI>Q:4; 琥珀酸>CII; CII>Q; Q>CIII; CIII>cytc:4; cytc>CIV; CIV>O2:2
 algorithm: none
 caption: 线粒体呼吸链中的电子流。来自 NADH 的电子在复合体Ⅰ（CI）进入，来自琥珀酸的电子在复合体Ⅱ（CII）进入；两股电子汇入泛醌（Q）的膜库，经复合体Ⅲ（CIII）传到细胞色素 *c*（cytc），再经复合体Ⅳ（CIV）传给氧。边上的标号是每对电子从基质（N 侧）转运到 P 侧的质子数：复合体Ⅰ 为 4，复合体Ⅲ 为 4（Q 循环），复合体Ⅳ 为 2，复合体Ⅱ 为 0。合计：每分子 NADH 为 10，每分子琥珀酸为 6。
 :::

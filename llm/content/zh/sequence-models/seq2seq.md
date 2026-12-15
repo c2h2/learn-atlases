@@ -291,7 +291,7 @@ caption: [[#prop-compounding]]最坏情形模型下，长度 $T$ 的输出中错
 
 ::: widget markov
 matrix: 0.95,0.05; 0,1
-states: on track; off track
+states: 在轨道上; 已偏离
 start: 0
 steps: 30
 caption: [[#prop-compounding]]的模型视作 $\varepsilon = 0.05$ 的两状态马尔可夫链：每步从“在轨道上”以概率 $0.05$ 离开，且一去不返。$n$ 步后仍在轨道上的概率是 $0.95^n$——$20$ 步后为 $0.36$。试着修改转移矩阵让模型可以恢复（在左下角放一个正元素），看长期在轨道上的步数比例如何变为正。

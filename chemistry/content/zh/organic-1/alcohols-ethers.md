@@ -146,8 +146,8 @@ $K_\mathrm{b} = 10^{-14}/10^{-16} = 10^{2}$——对碱而言极大，因为乙�
 :::
 
 ::: widget graph
-nodes: alkane; alkene; alcohol; halide; ether; epoxide; carbonyl; alkoxide
-edges: alkane>halide; alkene>alcohol; halide>alcohol; alcohol>halide; alcohol>alkene; alcohol>ether; halide>ether; alcohol>carbonyl; alcohol>alkoxide; alkoxide>ether; alkene>epoxide; epoxide>alcohol
+nodes: 烷烃; 烯烃; 醇; 卤代烃; 醚; 环氧化物; 羰基化合物; 醇盐
+edges: 烷烃>卤代烃; 烯烃>醇; 卤代烃>醇; 醇>卤代烃; 醇>烯烃; 醇>醚; 卤代烃>醚; 醇>羰基化合物; 醇>醇盐; 醇盐>醚; 烯烃>环氧化物; 环氧化物>醇
 caption: 第一课程的官能团互变网络：节点为类别，有向边为反应——烷烃$\rightarrow$卤代烃（[[organic-1/radical-reactions]]）；烯烃$\rightarrow$醇（水合）；卤代烃$\rightarrow$醇（对氢氧根的 $\mathrm{S_N2}$）；醇$\rightarrow$卤代烃（HX、$\mathrm{PBr_3}$）；醇$\rightarrow$烯烃（[[organic-1/elimination]]）；醇$\rightarrow$醚与卤代烃$\rightarrow$醚（威廉姆森）；醇$\rightarrow$羰基（氧化）；醇$\rightarrow$醇盐（NaH）；烯烃$\rightarrow$环氧化物（过氧酸）；环氧化物$\rightarrow$醇（开环）。
 :::
 

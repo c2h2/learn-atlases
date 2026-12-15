@@ -85,8 +85,8 @@ caption: **物料倍率** $1/p^n$——每摩尔目标产物所需的起始物�
 这条路线几乎展示了本课程的所有主题：周环构建、一次保持构型的重排、一次立体专一环化、自由基还原、化学选择性氢化物还原，以及两种按烯烃几何挑选的互补烯化。它的主要弱点——C15 酮以中等选择性还原成 (*S*)-醇——后来促使科里发展了对映选择性 CBS 还原（[[organic-synthesis/stereoselective-synthesis]]）。
 
 ::: widget graph
-nodes: diene@0,4; chloroacrylonitrile@2,4; DA adduct@1,3; bicyclic ketone@1,2; lactone@1,1; iodolactone@1,0; Corey aldehyde@1,-1; phosphonate@3,-1; enone@1,-2; lactol@1,-3; ylide@3,-3; PGF2α@1,-4
-edges: diene>DA adduct; chloroacrylonitrile>DA adduct; DA adduct>bicyclic ketone; bicyclic ketone>lactone; lactone>iodolactone; iodolactone>Corey aldehyde; Corey aldehyde>enone; phosphonate>enone; enone>lactol; lactol>PGF2α; ylide>PGF2α
+nodes: 二烯@0,4; 氯丙烯腈@2,4; DA加合物@1,3; 双环酮@1,2; 内酯@1,1; 碘内酯@1,0; 科里醛@1,-1; 膦酸酯@3,-1; 烯酮@1,-2; 内半缩醛@1,-3; 叶立德@3,-3; PGF2α@1,-4
+edges: 二烯>DA加合物; 氯丙烯腈>DA加合物; DA加合物>双环酮; 双环酮>内酯; 内酯>碘内酯; 碘内酯>科里醛; 科里醛>烯酮; 膦酸酯>烯酮; 烯酮>内半缩醛; 内半缩醛>PGF2α; 叶立德>PGF2α
 algorithm: topo
 caption: 科里 1969 年前列腺素 F₂α 合成的骨架，画成有向无环图（主要中间体之间的保护基与氧化水平步骤合并成单箭头）。输入物料是取代环戊二烯、2-氯丙烯腈、下侧链的 HWE 膦酸酯与上侧链的鏻叶立德。跑一遍拓扑排序：它列出步骤可行的一个次序，并表明两种侧链试剂只要在任何需要它们之前随时备好即可——一条线性核心外围的轻度汇聚式路线。科里醛就是分支点：换掉侧链试剂即可制造其他前列腺素。
 :::

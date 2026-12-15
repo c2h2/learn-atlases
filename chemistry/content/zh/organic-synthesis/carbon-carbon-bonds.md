@@ -167,8 +167,8 @@ caption: 在 $-78\ ^\circ\mathrm{C}$ 与 $25\ ^\circ\mathrm{C}$ 下，优势产�
 :::
 
 ::: widget graph
-nodes: RLi / RMgX@0,4; R2CuLi@0,3; enolate@0,2; P ylide@0,1; ArB(OH)2@0,0; aldehyde/ketone@4,4; enone β-C@4,3; alkyl halide@4,2; aryl halide@4,0
-edges: RLi / RMgX-aldehyde/ketone; R2CuLi-enone β-C; R2CuLi-alkyl halide; enolate-aldehyde/ketone; enolate-enone β-C; enolate-alkyl halide; P ylide-aldehyde/ketone; ArB(OH)2-aryl halide
+nodes: RLi / RMgX@0,4; R2CuLi@0,3; 烯醇负离子@0,2; 磷叶立德@0,1; ArB(OH)2@0,0; 醛/酮@4,4; 烯酮β-C@4,3; 卤代烷@4,2; 芳基卤@4,0
+edges: RLi / RMgX-醛/酮; R2CuLi-烯酮β-C; R2CuLi-卤代烷; 烯醇负离子-醛/酮; 烯醇负离子-烯酮β-C; 烯醇负离子-卤代烷; 磷叶立德-醛/酮; ArB(OH)2-芳基卤
 algorithm: none
 caption: 一张用于 C–C 成键的可靠亲核-亲电试剂配对地图。左侧：碳亲核试剂（有机锂与格氏试剂、铜酸盐、烯醇负离子及其等价物、磷叶立德与膦酸酯负离子、有机硼试剂）；右侧：碳亲电试剂。每条边都是一个可靠的反应：羰基加成、共轭加成、烷基化、羟醛反应、迈克尔反应、维蒂希/HWE 烯化、Suzuki 偶联（用钯催化剂）。缺失的边与存在的边同样富有教益：格氏试剂加烯酮以 1,2-为主，而且不擅长取代卤代烷；芳基卤不与烯醇负离子或格氏试剂反应，除非有过渡金属催化剂（或强活化的环）。拖动节点，按所形成的键为反应分组。
 :::

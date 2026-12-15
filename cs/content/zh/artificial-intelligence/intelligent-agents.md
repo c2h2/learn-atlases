@@ -243,7 +243,7 @@ move cost 1: model-based  scores [1997, 1999, 1998, 1999, 1997, 1998, 1999, 1999
 
 ::: widget markov
 matrix: 0.5,0.5,0; 0,0,1; 0,0,1
-states: on A (clean), B dirty; on B, B dirty; both clean
+states: 在A（净），B脏; 在B，B脏; 两处都干净
 start: 0
 steps: 10
 caption: [[#thm-blind-reflex]] 中的随机化盲智能体，从 $A$ 出发、只有 $B$ 脏，表示成马尔可夫链。从状态 0 出发，它以 $1/2$ 的概率留在 $A$ 或以 $1/2$ 的概率移到 $B$；到了 $B$ 便吸尘，世界变干净。多跑几次这个随机游走，观察 $n$ 步后的分布：仍处于状态 0 的概率每步减半，所以期望步数是 $2 + 1 = 3$，与例子中的计算一致。

@@ -111,8 +111,8 @@ caption: 同一断裂条件下两种硅醚的剩余分数对 $k_\mathrm{A}t$ 的
 - **磺酰胺**：对甲苯磺酰基（Ts）非常牢固（用溶金属还原或强酸除去）；2- 或 4-硝基苯磺酰基（Ns，福永（Fukuyama），1995）在温和条件下被硫负离子除去，经由在缺电子芳环上的芳香亲核取代。
 
 ::: widget graph
-nodes: Boc@0,4; tBu ester@0,3; Fmoc@0,2; Cbz@0,1; Bn ether@0,0; TBS@0,-1; Alloc@0,-2; PMB@0,-3; acid@4,3.5; base@4,2; H2/Pd@4,0.5; fluoride@4,-1; Pd(0)@4,-2; DDQ@4,-3
-edges: Boc-acid; tBu ester-acid; Fmoc-base; Cbz-H2/Pd; Cbz-acid; Bn ether-H2/Pd; TBS-fluoride; TBS-acid; Alloc-Pd(0); PMB-DDQ; PMB-H2/Pd; PMB-acid
+nodes: Boc@0,4; tBu酯@0,3; Fmoc@0,2; Cbz@0,1; Bn醚@0,0; TBS@0,-1; Alloc@0,-2; PMB@0,-3; 酸@4,3.5; 碱@4,2; H2/Pd@4,0.5; 氟离子@4,-1; Pd(0)@4,-2; DDQ@4,-3
+edges: Boc-酸; tBu酯-酸; Fmoc-碱; Cbz-H2/Pd; Cbz-酸; Bn醚-H2/Pd; TBS-氟离子; TBS-酸; Alloc-Pd(0); PMB-DDQ; PMB-H2/Pd; PMB-酸
 algorithm: none
 caption: 一张正交性地图。保护基（左）连到标准条件下除去它们的"钥匙"（右）：酸（TFA 或 HCl）、碱（哌啶）、氢解（$\mathrm{H_2}$，Pd/C）、氟离子（TBAF）、Pd(0) 加烯丙基清除剂，以及氧化剂 DDQ。两个基团不共用任何钥匙时即**正交**（[[#def-orthogonal]]）。Fmoc 与 Boc 互不共用——此即 Fmoc/*t*Bu 肽合成策略的基础。Cbz 除氢解外也会被强酸（HBr/AcOH）断裂，因此对 Boc 只是部分正交；伯醇的 TBS 醚除氟离子外也会被强含水酸断裂。拖动节点，把彼此正交的集合归在一起。这张地图简化了现实：决定选择性的是速率，而不仅仅是钥匙。
 :::
