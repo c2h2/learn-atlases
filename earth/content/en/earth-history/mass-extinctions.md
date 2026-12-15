@@ -93,7 +93,7 @@ caption: The kill web of the end-Permian extinction. A single cause — the erup
   <text class="sub" x="290" y="130">conodont d18O; 35–40 °C SST</text>
   <rect class="box2" x="280" y="156" width="170" height="42"/>
   <text class="lab" x="290" y="174">CO2: ocean acidification</text>
-  <text class="sub" x="290" y="190">d7Li, boron, CCD deepening</text>
+  <text class="sub" x="290" y="190">d7Li, boron, CCD shoaling</text>
   <rect class="box2" x="280" y="216" width="170" height="42"/>
   <text class="lab" x="290" y="234">warming: anoxia, H2S</text>
   <text class="sub" x="290" y="250">Mo, U, Re; biomarkers?</text>
@@ -187,7 +187,7 @@ The causes are developed in the chapters on the events themselves — [[earth-hi
 ::: summary Key takeaways
 - Extinction is measured as a per-taxon hazard; the background is about 10% of genera per million years, and a mass extinction is a multiplication of that hazard over a geologically short interval.
 - Van Valen's law: the hazard is constant through a taxon's life, so survivorship is exponential and age confers no immunity.
-- The Big Five differ in magnitude, in selectivity and in cause; four are associated with large igneous provinces and one with an impact.
+- The Big Five differ in magnitude, in selectivity and in cause; the end-Permian and end-Triassic are tied to large igneous provinces, the end-Cretaceous to an impact and the end-Ordovician to a glaciation.
 - The end-Permian is the worst because several killing mechanisms — warming, acidification, anoxia, sulphidic water, ozone damage — arrived together and persisted.
 - Selectivity is the strongest evidence for the mechanism, and it points to carbon dioxide: the taxa with thin shells, aragonite skeletons and high surface area to volume died first.
 - The tempo of an extinction can be measured only by geochronology on the section, not by the apparent sharpness of a boundary.

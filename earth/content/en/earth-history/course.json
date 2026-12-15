@@ -9,7 +9,7 @@
  "summary": "Rocks and fossils record 4.5 billion years of Earth history. This course shows how geologists order and date rocks and how fossils form and are read, then tells the story of the planet: its formation and first oceans, the origin of life and the rise of oxygen, the Cambrian explosion, the great mass extinctions, the age of dinosaurs, and the Cenozoic world in which humans evolved.",
  "overview": [
   "The Earth is 4.54 billion years old and the oldest rocks on its surface are only about 4.0 billion, so the discipline that studies the planet's history has to work the way a historian does: from fragmentary documents, copied and recopied, with whole chapters missing, read for what they imply about events nobody witnessed. **Earth history** is the study of that record — the stratigraphy that gives order without numbers, the radiometric clocks that give numbers without order, the fossils that do both at once, and the geochemistry that has turned the rocks into a record of the ocean's chemistry, the atmosphere's oxygen and the poles' ice.",
-  "Two revolutions structure the subject. The first was the discovery of **deep time**: that the Earth is old beyond intuition, because the processes visible in a river bed or a wave-cut platform, running at the rates at which they run today, add up to hundreds of millions of years before they account for what is on the map. The second, much more recent, is that the history of the Earth and the history of life are the same history. Oxygen in the atmosphere is a product of photosynthesis; the limestone of a mountain is the skeleton of an ocean; the coal in a seam is the carbon that a land plant took out of the air and buried; the ice ages of the last 2.6 million years follow from the position of the continents and the uplift of Tibet. Neither the planet nor the biosphere can be understood separately, and the causal arrows run both ways.",
+  "Two revolutions structure the subject. The first was the discovery of **deep time**: that the Earth is old beyond intuition, because the processes visible in a river bed or a wave-cut platform, running at the rates at which they run today, add up to hundreds of millions of years before they account for what is on the map. The second, much more recent, is that the history of the Earth and the history of life are the same history. Oxygen in the atmosphere is a product of photosynthesis; the limestone of a mountain is the skeleton of an ocean; the coal in a seam is the carbon that a land plant took out of the air and buried; the ice ages of the last 2.6 million years depend on the position of the continents and the fall of carbon dioxide. Neither the planet nor the biosphere can be understood separately, and the causal arrows run both ways.",
   "This course runs in the order in which the evidence is best read. The first three chapters are methods: how to tell which rock is older, how to put a number on it, and what an organism has to do to be preserved. The remaining six are the story, from the Hadean's molten beginning and the origin of life, through the Great Oxidation Event and the Snowball Earth glaciations, the explosion of animal body plans in the Cambrian and the colonisation of the land, the five mass extinctions and their causes, the greenhouse world of the dinosaurs and the asteroid that ended it, and the long cooling of the Cenozoic that produced the ice ages, the grasslands, the horses and us.",
   "You will do arithmetic throughout: a potassium–argon age from a measured isotope ratio, a radiocarbon age and its calibration, the fraction of a fossil record that is missing, the isotopic anomaly that marks the end-Permian, the carbon isotope excursion that marks the PETM. The numbers are the difference between a story and a measurement, and in a subject where the experiments are impossible, they are what makes the conclusions stick."
  ],
@@ -101,7 +101,7 @@
   {
    "year": 1669,
    "title": "Steno's layers",
-   "detail": "Nicolas Steno published his preliminary address on a solid included in a solid, setting out superposition, original horizontality and original lateral continuity — the three axioms of stratigraphy — in a book about the shape of a shark's tooth.",
+   "detail": "Nicolas Steno published his preliminary address on a solid included in a solid, setting out superposition, original horizontality and original lateral continuity — the three axioms of stratigraphy — in a short book that grew out of his dissection of a shark's head and the fossil teeth that resembled its own.",
    "people": [
     "Nicolas Steno"
    ]
@@ -109,10 +109,10 @@
   {
    "year": 1788,
    "title": "Hutton's unconformity at Siccar Point",
-   "detail": "James Hutton, shown a surface by John Hall where 400-million-year-old Old Red Sandstone lies flat on vertically dipped Silurian greywacke, produced the clearest demonstration that vast time is missing from the record between two conformable-looking beds.",
+   "detail": "James Hutton, showing a surface to James Hall and John Playfair where Late Devonian Old Red Sandstone lies gently dipping on vertically dipped Silurian greywacke, produced the clearest demonstration that vast time is missing from the record between two sets of beds.",
    "people": [
     "James Hutton",
-    "John Hall"
+    "James Hall"
    ]
   },
   {
@@ -152,7 +152,7 @@
   {
    "year": 1913,
    "title": "The age of the Earth, roughly right",
-   "detail": "Arthur Holmes's The Age of the Earth used helium and lead methods to argue for several thousand million years, a number ridiculed by physicists until radiometric dating was settled; his 1947 estimate of 4.5 billion years has not moved much.",
+   "detail": "Arthur Holmes's The Age of the Earth used the uranium–lead method to date the oldest rocks then known at 1.6 billion years, a number many physicists rejected; by 1947 his lead-isotope estimate for the Earth itself had reached 3.35 billion years, and Clair Patterson's meteorite measurement of 4.55 billion years in 1956 settled the matter.",
    "people": [
     "Arthur Holmes"
    ]
@@ -194,27 +194,27 @@
    "note": "The best short account of how Earth and life became interdependent, by the palaeobiologist who wrote Life on a Young Planet. Reads as an argument, not a list."
   },
   {
-   "title": "The Making of the Fossil Record",
-   "authors": "George E. Sevastropo and David J. Bottjer (eds.) / and separately, Susan Kidwell and Kathleen A. Kohli",
-   "year": 2019,
+   "title": "Introduction to Paleobiology and the Fossil Record",
+   "authors": "Michael J. Benton and David A. T. Harper",
+   "year": 2020,
    "note": "On taphonomy and the actual completeness of the record — the part of the subject most introductions skip and most arguments depend on."
   },
   {
    "title": "Earth System History",
-   "authors": "Steven M. Stanley and Paul E. Aharon",
-   "year": 2016,
+   "authors": "Steven M. Stanley and John A. Luczaj",
+   "year": 2015,
    "note": "The standard undergraduate text: strong on the integration of stratigraphy, palaeontology and isotope geochemistry, with the best treatment of the Phanerozoic carbon cycle."
   },
   {
    "title": "Life on a Young Planet: The First Three Billion Years of Evolution on Earth",
    "authors": "Andrew H. Knoll",
-   "year": 2015,
+   "year": 2003,
    "note": "The Archaean and Proterozoic in unmatched detail, and the model for how to argue from ambiguous microstructures to biology."
   },
   {
-   "title": "The Geological Time of Life",
-   "authors": "M. Paul Smith and David Sutton (eds.)",
-   "year": 2016,
+   "title": "Geologic Time Scale 2020",
+   "authors": "Felix M. Gradstein, James G. Ogg, Mark D. Schmitz and Gabi M. Ogg (eds.)",
+   "year": 2020,
    "note": "On how the timescale is actually built, calibrated and argued about — geochronology, cyclostratigraphy and the GSSP system."
   },
   {

@@ -1,17 +1,17 @@
-The Mesozoic is the Earth of the imagination and the Earth we are heading towards: a greenhouse world with no ice at either pole, carbon dioxide at four to ten times the pre-industrial level, crocodilians and palm trees above the Arctic Circle, sea level $100$–$170\ \mathrm{m}$ higher than today, and a tropical ocean that some proxies put at $35$–$40\ ^\circ\mathrm{C}$ — hotter than any sea on the modern planet. It lasted $186$ million years, from the end-Triassic extinction to the asteroid, and it is the last time the Earth was in this state. Everything we say about the climate of the coming centuries is anchored, one way or another, to how well we understand this one.
+The Mesozoic is the Earth of the imagination and the Earth we are heading towards: a greenhouse world with no ice at either pole, carbon dioxide at four to ten times the pre-industrial level, crocodilians and palm trees above the Arctic Circle, sea level $100$–$170\ \mathrm{m}$ higher than today, and a tropical ocean that some proxies put at $35$–$40\ ^\circ\mathrm{C}$ — hotter than any sea on the modern planet. It lasted $186$ million years, from the end-Permian extinction to the asteroid, and it is the last time the Earth was in this state. Everything we say about the climate of the coming centuries is anchored, one way or another, to how well we understand this one.
 
 It is also the age in which the world we live in was assembled. Pangaea broke apart, and the positions of the continents, the widths of the oceans, the mountain belts, the oil, the salt and the monsoons are all Mesozoic inheritances. The flowering plants, the bees, the mammals, the modern faunas of the sea and the coral reefs are Mesozoic inventions. This chapter is about the break-up, the greenhouse, and the two great biological innovations — the angiosperms and the escalation of predation — that made the living world.
 
 ## Pangaea comes apart
 
 ::: example The salt of the South Atlantic {#ex-salt}
-When South America and Africa separated, the young South Atlantic was a narrow, restricted basin into which the Atlantic could not fully circulate, and between about $129$ and $121\ \mathrm{Ma}$ it deposited a layer of halite up to $2\ \mathrm{km}$ thick over an area of $1.3\times10^{6}\ \mathrm{km^2}$. Take the mean salt thickness as $800\ \mathrm{m}$, the halite density as $2160\ \mathrm{kg\,m^{-3}}$ and the salt content of seawater as $3.5\%$. Find the volume of seawater that must have evaporated, and the mean inflow through the gateway needed to supply it over $8\ \mathrm{Myr}$.
+When South America and Africa separated, the young South Atlantic was a narrow, restricted basin into which the Atlantic could not fully circulate, and between about $121$ and $113\ \mathrm{Ma}$ it deposited a layer of halite up to $2\ \mathrm{km}$ thick over an area of $1.3\times10^{6}\ \mathrm{km^2}$. Take the mean salt thickness as $800\ \mathrm{m}$, the halite density as $2160\ \mathrm{kg\,m^{-3}}$ and the salt content of seawater as $3.5\%$. Find the volume of seawater that must have evaporated, and the mean inflow through the gateway needed to supply it over $8\ \mathrm{Myr}$.
 ::: solution
 The salt volume is $1.3\times10^{12}\ \mathrm{m^2}\times800\ \mathrm{m} = 1.04\times10^{15}\ \mathrm{m^3}$, with a mass of
 $$
 1.04\times10^{15}\times2160 = 2.2\times10^{18}\ \mathrm{kg}.
 $$
-At $3.5\%$ salt this required $6.4\times10^{19}\ \mathrm{kg}$ of seawater, a volume of $6.2\times10^{16}\ \mathrm{m^3}$, which is $0.005\%$ of the world ocean. The mean inflow needed over $8\ \mathrm{Myr}$ is
+At $3.5\%$ salt this required $6.4\times10^{19}\ \mathrm{kg}$ of seawater, a volume of $6.2\times10^{16}\ \mathrm{m^3}$, which is about $5\%$ of the world ocean. The mean inflow needed over $8\ \mathrm{Myr}$ is
 $$
 \frac{6.2\times10^{16}}{2.5\times10^{14}\ \mathrm{s}} = 250\ \mathrm{m^3\,s^{-1}},
 $$
@@ -22,7 +22,7 @@ The exercise makes the real point: the salt is not limited by the supply of seaw
 :::
 
 ::: svg
-caption: The break-up of western Pangaea in four panels. At $200\ \mathrm{Ma}$ the supercontinent is intact and the Tethys seaway runs east–west across the tropics. At $150\ \mathrm{Ma}$ the Central Atlantic has opened and the first lavas of the Central Atlantic magmatic province are cooling; at $100\ \mathrm{Ma}$ the South Atlantic is open in the south, Africa and South America are still joined in the north, and the equatorial seaway has been broken — which is one reason the mid-Cretaceous ocean was so warm and so stratified. By $66\ \mathrm{Ma}$ the gateways that matter today — the Drake Passage, the Indonesian seaway, the North Atlantic — are opening or open, and the ocean's circulation is being rewired towards the modern.
+caption: The break-up of western Pangaea in four panels. At $200\ \mathrm{Ma}$ the supercontinent is intact and the Tethys seaway runs east–west across the tropics. At $150\ \mathrm{Ma}$ the Central Atlantic has opened, some fifty million years after the lavas of the Central Atlantic magmatic province erupted; at $100\ \mathrm{Ma}$ the South Atlantic is open in the south, and the equatorial gateway between Africa and South America is only just opening — a narrow, restricted connection that is one reason the mid-Cretaceous ocean was so stratified. By $66\ \mathrm{Ma}$ the North Atlantic is opening, but the gateways around Antarctica, the Tasmanian gateway and the Drake Passage, are still closed; they open in the Cenozoic and rewire the ocean's circulation towards the modern.
 <svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four palaeogeographic maps showing the break-up of Pangaea">
   <style>
     .oc { fill: var(--info-wash); }
@@ -52,7 +52,7 @@ caption: The break-up of western Pangaea in four panels. At $200\ \mathrm{Ma}$ t
     <path class="lc" d="M200,210 q100,-12 150,14 q14,44 -24,62 q-90,14 -130,-8 q-14,-38 4,-68 z"/>
     <line class="eq" x1="10" y1="265" x2="370" y2="265"/>
     <text class="lab" x="14" y="194">100 Ma</text>
-    <text class="sub" x="18" y="346">South Atlantic open in the south; equatorial seaway closed</text>
+    <text class="sub" x="18" y="346">South Atlantic open in the south; equatorial gateway just opening</text>
   </g>
   <g transform="translate(390,0)">
     <rect class="oc" x="10" y="200" width="360" height="130"/>
@@ -66,7 +66,7 @@ caption: The break-up of western Pangaea in four panels. At $200\ \mathrm{Ma}$ t
 </svg>
 :::
 
-The break-up is dated by the magnetic anomalies on the ocean floor, which give the age of the crust and, once the poles and the plate motions are known, the geometry at any time. The sequence runs: the Central Atlantic at $200$–$170\ \mathrm{Ma}$, with the Central Atlantic magmatic province lavas at $201.6\ \mathrm{Ma}$; the separation of Africa from South America beginning at about $133\ \mathrm{Ma}$ in the south and completing at $100\ \mathrm{Ma}$; the opening of the equatorial Atlantic and the separation of Africa from Antarctica at $160$–$130\ \mathrm{Ma}$; India's flight north at $120\ \mathrm{mm\,yr^{-1}}$ from $120\ \mathrm{Ma}$, the fastest large plate ever measured, ending with the Deccan at $66\ \mathrm{Ma}$; Australia's separation from Antarctica at $95$–$45\ \mathrm{Ma}$; and the opening of Drake Passage, whose timing is one of the most argued numbers in palaeoceanography.
+The break-up is dated by the magnetic anomalies on the ocean floor, which give the age of the crust and, once the poles and the plate motions are known, the geometry at any time. The sequence runs: the Central Atlantic at $200$–$170\ \mathrm{Ma}$, with the Central Atlantic magmatic province lavas at $201.6\ \mathrm{Ma}$; the separation of Africa from South America beginning at about $133\ \mathrm{Ma}$ in the south and completing at $100\ \mathrm{Ma}$; the separation of Africa from Antarctica from about $180\ \mathrm{Ma}$; India's flight north after it left Antarctica and Madagascar, reaching $150$–$180\ \mathrm{mm\,yr^{-1}}$ around the time of the Deccan eruptions at $66\ \mathrm{Ma}$, among the fastest plate motions known, until the collision with Asia at about $50\ \mathrm{Ma}$; Australia's separation from Antarctica at $95$–$45\ \mathrm{Ma}$; and the opening of Drake Passage, whose timing is one of the most argued numbers in palaeoceanography.
 
 ::: example Four times the carbon dioxide {#ex-cretaceous-co2}
 Cretaceous atmospheric $\mathrm{CO_2}$ is estimated from boron isotopes, alkenones, soil carbonates and stomatal indices at $1000$–$2000\ \mathrm{ppm}$, against a pre-industrial $280\ \mathrm{ppm}$. Find the radiative forcing and the equilibrium warming with a modern feedback parameter, and compare it with the Cretaceous deep-time temperature reconstructions, which put the global mean $8$–$12\ \mathrm{K}$ above pre-industrial and the tropical sea surface $5$–$10\ \mathrm{K}$ above modern.
@@ -87,7 +87,7 @@ The solutions proposed are not exotic: polar amplification is stronger when ther
 ## The anoxic oceans
 
 ::: definition Oceanic anoxic events {#def-oae}
-**Oceanic anoxic events (OAEs)** are intervals of the mid-Cretaceous, of which OAE 1a ($120\ \mathrm{Ma}$), OAE 1b, OAE 2 ($94\ \mathrm{Ma}$) and OAE 3 are the best known, in which the deep and middle waters of the world ocean became oxygen-depleted and black, organic-rich mud accumulated on every margin and in every epicontinental sea. Each is marked by a positive carbon isotope excursion of $1$–$2.5\%$, by the enrichment of molybdenum, uranium and rhenium, by the biomarkers of green sulphur bacteria in the photic zone (though the last claim has been re-examined and partly withdrawn), and by a rise in the temperature. They are the source rocks of a large fraction of the world's oil.
+**Oceanic anoxic events (OAEs)** are intervals of the mid-Cretaceous, of which OAE 1a ($120\ \mathrm{Ma}$), OAE 1b, OAE 2 ($94\ \mathrm{Ma}$) and OAE 3 are the best known, in which the deep and middle waters of the world ocean became oxygen-depleted and black, organic-rich mud accumulated on every margin and in every epicontinental sea. Each is marked by a positive carbon isotope excursion of $1$–$2.5$‰, by the enrichment of molybdenum, uranium and rhenium, in several of them by the biomarkers of green sulphur bacteria, which put hydrogen sulphide in the photic zone, and by a rise in the temperature. They are the source rocks of a large fraction of the world's oil.
 :::
 
 ::: proposition Anoxic events need a warm ocean, a nutrient supply and a trap {#prop-oae}
@@ -95,9 +95,9 @@ The supply of oxygen to the deep sea is by ventilation from the surface, and the
 :::
 
 ::: example The size of the Cretaceous carbon perturbation {#ex-oae2-carbon}
-OAE 2 is marked by a positive $\delta^{13}\mathrm{C}$ excursion of $1.5\%$ in bulk marine carbonate, lasting about $800\ \mathrm{kyr}$. A positive excursion means that more organic carbon than usual was buried, leaving the ocean's dissolved inorganic carbon isotopically heavy. Take the ocean's inorganic carbon as $3.8\times10^{18}\ \mathrm{mol}$ and the fractionation as $25\%$, and find the extra organic carbon buried.
+OAE 2 is marked by a positive $\delta^{13}\mathrm{C}$ excursion of $1.5$‰ in bulk marine carbonate, lasting about $800\ \mathrm{kyr}$. A positive excursion means that more organic carbon than usual was buried, leaving the ocean's dissolved inorganic carbon isotopically heavy. Take the ocean's inorganic carbon as $3.8\times10^{18}\ \mathrm{mol}$ and the fractionation as $25$‰, and find the extra organic carbon buried.
 ::: solution
-From the mass balance of [[earth-history/oxygen-proterozoic]], an excursion of $\Delta\delta$ corresponds to a change $\Delta f = \Delta\delta/\Delta$ in the fraction of carbon buried as organic matter. Writing the extra burial as a fraction of the total burial flux acting for a time $\tau$, and taking the modern burial flux as $1\times10^{13}\ \mathrm{mol\ C\ yr^{-1}}$:
+From the mass balance of [[earth-history/oxygen-proterozoic]], an excursion of $\Delta\delta$ corresponds to a change $\Delta f = \Delta\delta/\Delta$ in the fraction of carbon buried as organic matter. Writing the extra burial as a fraction of the total burial flux acting for a time $\tau$:
 $$
 \Delta f = \frac{1.5}{25} = 0.06,
 $$
@@ -105,33 +105,33 @@ so the organic burial rate rose by $6$ percentage points of the total carbon flu
 $$
 0.06\times5\times10^{13}\times8\times10^{5} = 2.4\times10^{18}\ \mathrm{mol} = 29{,}000\ \mathrm{Gt\ C}.
 $$
-That is a tenth of the ocean's dissolved inorganic carbon, buried in less than a million years, and it is the reason the Cretaceous is both the warmest and the most prolific hydrocarbon-generating interval of the Phanerozoic: the same event that drew down the carbon dioxide left the oil.
+That is about two thirds as much carbon as the ocean's whole dissolved inorganic pool, buried in less than a million years, and it is the reason the Cretaceous is both the warmest and the most prolific hydrocarbon-generating interval of the Phanerozoic: the same event that drew down the carbon dioxide left the oil.
 :::
 :::
 
 ::: widget plot
-f: 13 + s*ln(x/280)/ln(2)
+f: 14 + s*ln(x/280)/ln(2)
 x: 200, 2000
-y: 8, 32
+y: 8, 40
 sliders: s=6:2:12
-labels: global mean temperature (C)
-caption: Global mean temperature as a function of carbon dioxide, for a climate sensitivity $s$ per doubling set by the slider — the value $3\ \mathrm{K}$ is the modern consensus, and the Cretaceous is usually modelled with $3$–$6\ \mathrm{K}$ because the feedbacks of an ice-free, moist world are stronger. The pre-industrial baseline is $14\ ^\circ\mathrm{C}$. Read the Cretaceous: at $1400\ \mathrm{ppm}$ and $s = 6$, the global mean is $22\ ^\circ\mathrm{C}$, which is $8\ \mathrm{K}$ above pre-industrial and in the range of the reconstructions. The point of the slider is that the Mesozoic is where the sensitivity is tested: the same equilibrium sensitivity that is uncertain within a factor of two for the next century has to be inferred from an interval where the forcing is four times larger and the feedbacks may have been different.
+labels: \text{global mean temperature (°C)}
+caption: Global mean temperature as a function of carbon dioxide, for a climate sensitivity $s$ per doubling set by the slider — the value $3\ \mathrm{K}$ is the modern consensus, and the Cretaceous is usually modelled with $3$–$6\ \mathrm{K}$ because the feedbacks of an ice-free, moist world are stronger. The pre-industrial baseline is $14\ ^\circ\mathrm{C}$. Read the Cretaceous at $1400\ \mathrm{ppm}$: with $s = 3$ the global mean is $21\ ^\circ\mathrm{C}$, $7\ \mathrm{K}$ above pre-industrial and just below the reconstructions; with $s = 6$ it is $28\ ^\circ\mathrm{C}$, $14\ \mathrm{K}$ above and just beyond them. The point of the slider is that the Mesozoic is where the sensitivity is tested: the same equilibrium sensitivity that is uncertain within a factor of two for the next century has to be inferred from an interval where the forcing is four times larger and the feedbacks may have been different.
 :::
 
 ## The living Mesozoic
 
 ::: definition The Mesozoic Marine Revolution {#def-mmr}
-Vermeij's **Mesozoic Marine Revolution** is the escalation of predation and defence that begins in the Jurassic and Cretaceous: drilling and crushing predators (nudibranchs, crabs, teleost fishes, mosasaurs) select for thicker shells, tighter apertures, spines, burrowing and the loss of the flat, epifaunal, low-mobility mollusc guilds that dominated the Palaeozoic. The evidence is in the shells themselves — the increase in the thickness-to-height ratio, the appearance of drill holes in a rising fraction of mollusc shells, the replacement of the strophomenid and productid brachiopods by infaunal bivalves — and it is the clearest case in the fossil record of an arms race shaping whole faunas.
+Vermeij's **Mesozoic Marine Revolution** is the escalation of predation and defence that begins in the Jurassic and Cretaceous: drilling and crushing predators (naticid and muricid snails, crabs, teleost fishes, mosasaurs) select for thicker shells, tighter apertures, spines, burrowing and the loss of the flat, epifaunal, low-mobility mollusc guilds that dominated the Palaeozoic. The evidence is in the shells themselves — the increase in the thickness-to-height ratio, the appearance of drill holes in a rising fraction of mollusc shells, the retreat of stalked crinoids and epifaunal brachiopods from shallow water and the rise of deep-burrowing bivalves — and it is the clearest case in the fossil record of an arms race shaping whole faunas.
 :::
 
-The **angiosperms** are the other great Mesozoic innovation, and Darwin called their "intense and abrupt appearance" an "abominable mystery" for the same reason the Cambrian was one: they appear in the Early Cretaceous (about $130\ \mathrm{Ma}$ in the pollen and leaf record, with the oldest crown-group fossils a little earlier) and are ecologically dominant within $40\ \mathrm{Myr}$. The explanation is not that they evolved fast but that they were built for a disturbed, high-carbon-dioxide, fire-prone landscape: they are, relative to conifers, fast-growing, cheap-tissued, efficient-water-users with a high leaf vein density, and they co-evolved with their pollinators and dispersers — the bees appear with the Cretaceous mid-point, the beetles before them, the birds and the marsupials after. By the Maastrichtian the forests of the high latitudes were deciduous angiosperms, and the first grasses were present but unimportant; the grasslands and the grazing mammals are a Cenozoic invention.
+The **angiosperms** are the other great Mesozoic innovation, and Darwin called their "rapid development" in recent geological times an "abominable mystery" for the same reason the Cambrian was one: they appear in the Early Cretaceous (about $130\ \mathrm{Ma}$ in the pollen and leaf record, with molecular clocks placing their origin somewhat earlier) and are ecologically dominant within $40\ \mathrm{Myr}$. The explanation is not that they evolved fast but that they were built for a disturbed, high-carbon-dioxide, fire-prone landscape: they are, relative to conifers, fast-growing, cheap-tissued, efficient-water-users with a high leaf vein density, and they co-evolved with their pollinators and dispersers — the beetles and flies long before them, the bees by about $100\ \mathrm{Ma}$, and the fruit-eating birds and mammals later. By the Maastrichtian the forests of the high latitudes were deciduous angiosperms, and the first grasses were present but unimportant; the grasslands and the grazing mammals are a Cenozoic invention.
 
 ::: example The skeleton of a very large animal {#ex-dinosaur-bone}
 The strength of a weight-bearing bone scales with its cross-sectional area, so static similarity requires the diameter $d \propto M^{1/2}$. Empirical data on mammals and birds give $d \propto M^{0.38}$, because large animals stand more upright and shorten their moment arms. A $5\ \mathrm{t}$ theropod has a femur mid-shaft diameter of $10\ \mathrm{cm}$. Find the diameter required for a $30\ \mathrm{t}$ animal under each scaling, and say what the empirical exponent implies about posture.
 ::: solution
-Static similarity: $d = 10\times(30/5)^{0.5} = 24.5\ \mathrm{cm}$. Empirical: $d = 10\times6^{0.38} = 19.9\ \mathrm{cm}$.
+Static similarity: $d = 10\times(30/5)^{0.5} = 24.5\ \mathrm{cm}$. Empirical: $d = 10\times6^{0.38} = 19.8\ \mathrm{cm}$.
 
-The $20\ \mathrm{cm}$ animal is $20\%$ narrower than the geometric one, and the difference is paid for by posture: a large animal moves its limbs towards the vertical, which reduces the bending moment on the bone for the same mass, and it also broadens the feet and reduces the relative speed. The largest theropods and the largest sauropods are at the limit that this mechanics allows — a $30\ \mathrm{t}$ theropod is close to the maximum at which the femur can be built within the space available, and the $70\ \mathrm{t}$-class sauropods reach their size only by being quadrupedal, by air-sacred vertebrae that cut the mass of the skeleton, and by a columnar limb that is closer to a pillar than to a lever. The square-cube law does not prevent giantism, but it writes the design brief.
+The $20\ \mathrm{cm}$ animal is $20\%$ narrower than the geometric one, and the difference is paid for by posture: a large animal moves its limbs towards the vertical, which reduces the bending moment on the bone for the same mass, and it also broadens the feet and reduces the relative speed. The largest theropods and the largest sauropods are at the limit that this mechanics allows — no theropod much exceeded $10\ \mathrm{t}$ on two legs, and the $50$–$70\ \mathrm{t}$-class sauropods reach their size only by being quadrupedal, by air-filled (pneumatic) vertebrae that cut the mass of the skeleton, and by a columnar limb that is closer to a pillar than to a lever. The square-cube law does not prevent giantism, but it writes the design brief.
 :::
 :::
 
@@ -168,7 +168,7 @@ caption: An oceanic anoxic event. Volcanism supplies carbon dioxide and nutrient
 :::
 
 ::: warning "The Mesozoic was a greenhouse, so it is the analogue for the future"
-It is an analogue for some things and a bad one for others. The Mesozoic had no ice sheets, a different coastline, a different ocean circulation, no Antarctic Circumpolar Current for most of it, different vegetation, and carbon dioxide levels four to ten times the pre-industrial, so its *equilibrium* climate is not a forecast for a world at $550\ \mathrm{ppm}$. What transfers is the sensitivity: the Mesozoic says that at four times carbon dioxide the world is $8$–$12\ \mathrm{K}$ warmer, that the poles warm two to three times as much as the tropics, that sea level is tens of metres higher, and that the anoxic events of the mid-Cretaceous show what happens when a warm ocean is also loaded with nutrients. What does not transfer is the timescale: the Cretaceous changes took hundreds of thousands of years, and the present change is taking decades.
+It is an analogue for some things and a bad one for others. The Mesozoic had no ice sheets, a different coastline, a different ocean circulation, no Antarctic Circumpolar Current, different vegetation, and carbon dioxide levels four to ten times the pre-industrial, so its *equilibrium* climate is not a forecast for a world at $550\ \mathrm{ppm}$. What transfers is the sensitivity: the Mesozoic says that at four times carbon dioxide the world is $8$–$12\ \mathrm{K}$ warmer, that the poles warm two to three times as much as the tropics, that sea level is tens of metres higher, and that the anoxic events of the mid-Cretaceous show what happens when a warm ocean is also loaded with nutrients. What does not transfer is the timescale: the Cretaceous changes took hundreds of thousands of years, and the present change is taking decades.
 :::
 
 ::: quiz
@@ -178,12 +178,12 @@ The mid-Cretaceous "equable climate problem" is that
 - [ ] the proxies disagree about the carbon dioxide
 - [ ] the ocean was anoxic, which confounds the temperature proxies
 ::: solution
-The record shows frost-free forests at $80^\circ$ latitude and no ice, implying polar warming of $15$–$25\ \mathrm{K}$ against tropical warming of $5$–$10\ \mathrm{K}$ — a much flatter meridional gradient than any model gives for a plausible carbon dioxide level. The solutions are stronger polar amplification (more water vapour and high cloud at the poles, no sea ice, greater ocean heat transport into the polar basins), and the residual disagreement is one of the reasons the mesothermal proxies, especially TEX86, are being re-examined.
+The record shows frost-free forests at $80^\circ$ latitude and no ice, implying polar warming of $15$–$25\ \mathrm{K}$ against tropical warming of $5$–$10\ \mathrm{K}$ — a much flatter meridional gradient than any model gives for a plausible carbon dioxide level. The solutions are stronger polar amplification (more water vapour and high cloud at the poles, no sea ice, greater ocean heat transport into the polar basins), and the residual disagreement is one of the reasons the temperature proxies, especially TEX86, are being re-examined.
 :::
 :::
 
 ::: history
-Alfred Wegener's Pangaea of 1912 was a hypothesis about the fit of the continents and was rejected for fifty years; the seafloor spreading maps of the 1960s turned it into a chronology, and the plate reconstructions of the last thirty years, driven by satellite altimetry for the fracture zones and by ocean-drilling ages, have made the break-up a dated, testable history. Charles Darwin wrote to Joseph Dalton Hooker in 1879 about the "abominable mystery" of the angiosperms' sudden appearance; the mystery was resolved in the 1980s and 1990s by the recognition that the Cretaceous fossil record of pollen and leaves was richer than anyone had thought and that the radiation, while fast, was not instantaneous. Georg Wagner's and Peter Franks' stomatal proxies of the 1990s, and the boron isotope work of Andy Ridgwell, Ellen Schrag and others, turned the plants and the foraminifera into carbon-dioxide meters. The mid-Cretaceous black shales were described from the Atlantic drilling in the 1970s and synthesised as "oceanic anoxic events" by Kenneth Hsu and then by Dean, Arthur and others in the 1980s; the biomarker claim for green sulphur bacteria in the photic zone, made in 1992, was largely withdrawn in 2004 when the same molecules were shown to be made by cyanobacteria. Gregory Vermeij's Mesozoic Marine Revolution of 1977 is the classic statement of escalation from the shells themselves, and the feathered dinosaurs of Liaoning, beginning with *Sinosauropteryx* in 1996, turned the origin of birds from a comparative-anatomy argument into a direct record.
+Alfred Wegener's Pangaea of 1912 was a hypothesis about the fit of the continents and was rejected for fifty years; the seafloor spreading maps of the 1960s turned it into a chronology, and the plate reconstructions of the last thirty years, driven by satellite altimetry for the fracture zones and by ocean-drilling ages, have made the break-up a dated, testable history. Charles Darwin wrote to Joseph Dalton Hooker in 1879 about the "abominable mystery" of the angiosperms' sudden appearance; the mystery was resolved in the 1980s and 1990s by the recognition that the Cretaceous fossil record of pollen and leaves was richer than anyone had thought and that the radiation, while fast, was not instantaneous. Ian Woodward's 1987 discovery that leaves grow fewer stomata when carbon dioxide is high, developed into a palaeobarometer by Jennifer McElwain and others in the 1990s, and the boron isotope work of Paul Pearson, Martin Palmer, Gavin Foster and others, turned the plants and the foraminifera into carbon-dioxide meters. The mid-Cretaceous black shales were described from the Atlantic drilling in the 1970s and named "oceanic anoxic events" by Seymour Schlanger and Hugh Jenkyns in 1976, then synthesised by Michael Arthur, Walter Dean and others in the 1980s; the biomarkers of green sulphur bacteria in OAE 2 shales, reported by Jaap Sinninghe Damsté, Marcel Kuypers and colleagues around 2000, put hydrogen sulphide in the photic zone. Gregory Vermeij's Mesozoic Marine Revolution of 1977 is the classic statement of escalation from the shells themselves, and the feathered dinosaurs of Liaoning, beginning with *Sinosauropteryx* in 1996, turned the origin of birds from a comparative-anatomy argument into a direct record.
 :::
 
 ## Where this leads
@@ -193,7 +193,7 @@ The break-up and its magmatism are in [[physical-geology/plate-tectonics]] and [
 ::: summary Key takeaways
 - Pangaea broke apart in a dated sequence from 200 Ma, and the ocean gateways that opened and closed during it control the climate, the circulation and the biogeography of the rest of the story.
 - The Aptian salt of the South Atlantic dates the restriction of the young ocean and buries the pre-salt petroleum system.
-- Cretaceous carbon dioxide of 1000–2000 ppm gives 7–9 K of forcing, which explains the global mean but not the warmth of the poles: the equable-climate problem is about polar amplification.
+- Cretaceous carbon dioxide of 1000–2000 ppm gives 7–10 W m⁻² of forcing, which explains the global mean but not the warmth of the poles: the equable-climate problem is about polar amplification.
 - The mid-Cretaceous oceanic anoxic events are the product of a warm, nutrient-loaded, stratified ocean, and they are the source rocks of much of the world's oil.
 - The Mesozoic Marine Revolution and the angiosperm radiation are the two biological events that made the modern fauna and the modern flora, both driven by escalation and by disturbance rather than by progress.
 - Giantism is a mechanics problem: bone diameter scales as roughly M^0.4, and the largest dinosaurs reached the limit that posture and pneumaticity could work around.
@@ -203,7 +203,7 @@ The break-up and its magmatism are in [[physical-geology/plate-tectonics]] and [
 ## Exercises
 
 ::: exercise Spreading rates {level=1 check="23"}
-The equatorial South Atlantic is $3000\ \mathrm{km}$ wide and started opening $130\ \mathrm{Ma}$ ago. Find the mean full spreading rate in $\mathrm{km\,Myr^{-1}}$, and explain why a rate of $140\ \mathrm{mm\,yr^{-1}}$ cannot be right.
+The South Atlantic is $3000\ \mathrm{km}$ wide and started opening $130\ \mathrm{Ma}$ ago. Find the mean full spreading rate in $\mathrm{km\,Myr^{-1}}$, and explain why a rate of $140\ \mathrm{mm\,yr^{-1}}$ cannot be right.
 ::: solution
 The mean full rate needed to open $3000\ \mathrm{km}$ in $130\ \mathrm{Myr}$ is
 $$
@@ -237,7 +237,7 @@ Salt volume $1.56\times10^{15}\ \mathrm{m^3}$, mass $3.4\times10^{18}\ \mathrm{k
 ::: exercise Bone scaling {level=2 check="2.83"}
 Two sauropods differ in mass by a factor of $8$. By what factor does the required femur diameter differ under static similarity ($d \propto M^{0.5}$), and by what factor under the empirical exponent $0.38$? (Enter the static-similarity factor.)
 ::: solution
-Static: $8^{0.5} = 2.83$. Empirical: $8^{0.38} = 2.21$. The heavier animal must be nearly three times as thick in the femur for eight times the mass under pure geometric loading, and the $20\%$ saving from the more upright posture is a real, measurable difference in the bones of large mammals and dinosaurs.
+Static: $8^{0.5} = 2.83$. Empirical: $8^{0.38} = 2.20$. The heavier animal must be nearly three times as thick in the femur for eight times the mass under pure geometric loading, and the $20\%$ saving from the more upright posture is a real, measurable difference in the bones of large mammals and dinosaurs.
 :::
 :::
 
@@ -251,7 +251,7 @@ $r = \ln(400/10)/40 = \ln 40/40 = 3.69/40 = 0.092\ \mathrm{Myr^{-1}}$, about $9\
 ::: exercise Deriving the equability {level=3}
 The meridional temperature gradient in an aqua-planet model scales as the ratio of the equator–pole energy transport to the radiative damping. If the equator–pole insolation difference is unchanged from today but the poles are $20\ \mathrm{K}$ warmer and the tropics $7\ \mathrm{K}$ warmer, by what factor has the gradient changed, and what does that require of the ocean and atmosphere heat transport?
 ::: solution
-Today's surface gradient is about $30\ \mathrm{K}$ from the equator to the pole; the Cretaceous gradient was $30 - 20 + 7 = 17\ \mathrm{K}$, a factor of $0.57$. The diffusive energy budget gives the transport as proportional to the gradient divided by the damping, so either the transport rose by a factor of about $1.8$ at the same damping, or the damping fell (a moister, more optically thick polar atmosphere damps less), or both.
+Today's surface gradient is about $30\ \mathrm{K}$ from the equator to the pole; the Cretaceous gradient was $30 - 20 + 7 = 17\ \mathrm{K}$, a factor of $0.57$. In a diffusive energy budget the gradient is set by the ratio of the radiative damping to the efficiency of the poleward transport, so either the transport efficiency (the effective diffusivity) rose by a factor of about $1.8$ at the same damping, or the damping fell (a moister, more optically thick polar atmosphere damps less), or both.
 
 The required transport is the interesting part: the modern ocean carries about $1.3\ \mathrm{PW}$ across $30^\circ\mathrm{N}$ and the atmosphere about $3\ \mathrm{PW}$. A Cretaceous ocean with an open North Atlantic, a Tethys seaway across the tropics and no Antarctic barrier can plausibly carry more poleward heat, and high-latitude deep water formation, which is today confined to the North Atlantic, may have occurred in the North Pacific as well. The models that reproduce the gradient do so by increasing the moisture and the cloud feedback at the poles rather than by inventing a new ocean, which is the current consensus.
 :::
@@ -269,8 +269,8 @@ Dating: the rift volcanics by argon–argon or uranium–lead; the base of the s
 ::: exercise The Mesozoic as an analogue {level=3}
 A policy brief states: "Cretaceous carbon dioxide was $1400\ \mathrm{ppm}$ and sea level was $100\ \mathrm{m}$ higher, so at $550\ \mathrm{ppm}$ we should expect tens of metres of sea-level rise." Assess the argument, using the concepts of equilibrium sensitivity, of the timescale of ice-sheet adjustment, and of the difference between an ice-free and an iced world.
 ::: solution
-The argument conflates three things. The Cretaceous sea level of $100$–$170\ \mathrm{m}$ above present is mostly **thermal expansion and ocean-basin geometry** in a world with no ice sheets at all; the part attributable to ice is zero, because there was none to melt. Today's $550\ \mathrm{ppm}$ commits the world to melting the Greenland and West Antarctic ice sheets over many millennia, which is $15$–$20\ \mathrm{m}$, and to a smaller contribution from East Antarctica over a longer time.
+The argument conflates three things. The Cretaceous sea level of $100$–$170\ \mathrm{m}$ above present is mostly **thermal expansion and ocean-basin geometry** in a world with no ice sheets at all; the part attributable to ice is zero, because there was none to melt. Today's $550\ \mathrm{ppm}$ commits the world to melting the Greenland and West Antarctic ice sheets over many millennia, which is about $10$–$12\ \mathrm{m}$, and to a smaller contribution from East Antarctica over a longer time.
 
-The equilibrium sensitivity transfers: the Cretaceous and Eocene both indicate that a doubling of carbon dioxide warms the planet by $3$–$6\ \mathrm{K}$, and that is the number the policy brief should use. The **rate** does not: the Cretaceous changes were forced by volcanism over hundreds of thousands of years, and the biogeochemical and ice-sheet systems had time to equilibrate. The correct statement is that at $550\ \mathrm{ppm}$ the equilibrium warming is $4$–$5\ \mathrm{K}$, the committed sea-level rise is metres over millennia, and the near-century rise is set by the ice dynamics and by the thermal inertia, not by the Cretaceous.
+The equilibrium sensitivity transfers: the Cretaceous and Eocene both indicate that a doubling of carbon dioxide warms the planet by $3$–$6\ \mathrm{K}$, and that is the number the policy brief should use. The **rate** does not: the Cretaceous changes were forced by volcanism over hundreds of thousands of years, and the biogeochemical and ice-sheet systems had time to equilibrate. The correct statement is that at $550\ \mathrm{ppm}$, almost a doubling, the equilibrium warming is $3$–$6\ \mathrm{K}$, the committed sea-level rise is metres over millennia, and the near-century rise is set by the ice dynamics and by the thermal inertia, not by the Cretaceous.
 :::
 :::
