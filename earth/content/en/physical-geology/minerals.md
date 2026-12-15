@@ -8,14 +8,14 @@ Learning those twenty minerals is the first practical skill of geology, in the s
 A **mineral** is a naturally occurring substance with a reasonably well-defined chemical composition, formed by a natural process, whose atoms are arranged in an ordered, repeating pattern: it is **crystalline**. A **crystal** is a mineral (or other crystalline solid) that has grown freely enough to display external plane faces. A **mineraloid** is a natural substance that fails the crystallinity requirement — volcanic glass, opal (which has water and only short-range order), and native sulfur precipitated from a fumarole in its first days.
 :::
 
-The definition looks bureaucratic because it is the published product of the International Mineralogical Association, revised in 2012 and again since, and it exists to settle real arguments. Three consequences are worth stating plainly, because each is a common misconception:
+The definition looks bureaucratic because it is the published product of the International Mineralogical Association, formulated in 1995 and refined since, and it exists to settle real arguments. Three consequences are worth stating plainly, because each is a common misconception:
 
-- **Ice is a mineral**, in all its fourteen known crystalline forms, including the ones stable only in the deep mantle. So is the water ice you make in a freezer, once you accept that "natural" in the definition means "not made deliberately by a laboratory reaction" rather than "never touched by humans".
-- **Mercury is a mineral**, so the idea that minerals are necessarily solids is wrong; the criterion is atomic order, not state of aggregation at room temperature.
+- **Ice is a mineral**: ordinary ice Ih and, since 2018, ice-VII found as inclusions in diamonds from the mantle. The ice you make in a freezer is not, because "natural" in the definition means "formed by a geological process", not made by people.
+- **Mercury is a mineral** although it is liquid at room temperature: it is a traditional exception kept by the IMA (it crystallises only below $-39\ ^\circ\mathrm{C}$), not a sign that atomic order does not matter.
 - **Coal is not a mineral**, because it is a mixture of organic compounds rather than a substance with a definite composition and a lattice. Nor is granite, or any other rock: a rock is an aggregate of minerals.
 
 ::: warning "It's got six flat faces, so it's a crystal"
-Two different things get called a crystal. A mineral grain with **cleavage** has flat surfaces that formed when it broke along planes of weak bonding, and those planes are controlled by the structure — calcite's rhomb, mica's sheet, halite's cube. A **crystal** in the strict sense has faces that grew, and its shape records the growth environment as well as the structure: a quartz grain in a geode is a six-sided prism with terminations, while the same quartz as a grain in sandstone has no faces at all but exactly the same cleavage and the same lattice. Faces tell you about growth; cleavage tells you about structure. Learn to tell which you are looking at before you use either for identification.
+Two different things get called a crystal. A mineral grain with **cleavage** has flat surfaces that formed when it broke along planes of weak bonding, and those planes are controlled by the structure — calcite's rhomb, mica's sheet, halite's cube. A **crystal** in the strict sense has faces that grew, and its shape records the growth environment as well as the structure: a quartz grain in a geode is a six-sided prism with terminations, while the same quartz as a grain in sandstone has no faces at all but exactly the same lattice (and, like all quartz, no cleavage). Faces tell you about growth; cleavage tells you about structure. Learn to tell which you are looking at before you use either for identification.
 :::
 
 ## Why structure follows from chemistry
@@ -23,7 +23,7 @@ Two different things get called a crystal. A mineral grain with **cleavage** has
 Nearly all rock-forming minerals are held together by a mixture of ionic and covalent bonding, with the ionic component dominant in the oxides and silicates that make up most of the crust. The single most useful quantitative idea is that of **coordination number**: how many oxygen anions surround a given cation.
 
 ::: definition Ionic radius and coordination number {#def-coordination}
-Ions are treated as hard spheres whose radii depend on coordination number and on the charge state. The values used throughout this atlas are Shannon's effective ionic radii, in which six-coordinated oxygen has $r_\text{O} = 1.38\ \text{Å}$, four-coordinated silicon $r_\text{Si} = 0.26\ \text{Å}$, six-coordinated magnesium $r_\text{Mg} = 0.72\ \text{Å}$, and so on. The **coordination number** (CN) is the number of nearest-neighbour anions around a cation; the common values in silicates are CN 4 (a tetrahedron) and CN 6 (an octahedron).
+Ions are treated as hard spheres whose radii depend on coordination number and on the charge state. The values used throughout this atlas are Shannon's effective ionic radii, in which four-coordinated oxygen has $r_\text{O} = 1.38\ \text{Å}$, four-coordinated silicon $r_\text{Si} = 0.26\ \text{Å}$, six-coordinated magnesium $r_\text{Mg} = 0.72\ \text{Å}$, and so on. The **coordination number** (CN) is the number of nearest-neighbour anions around a cation; the common values in silicates are CN 4 (a tetrahedron) and CN 6 (an octahedron).
 :::
 
 ::: proposition The radius-ratio rule {#prop-radiusratio}
@@ -47,7 +47,7 @@ $$
 $$
 A smaller cation rattles in the hole, the anions are pushed apart by nothing, and the structure becomes unstable to a lower coordination.
 
-*Tetrahedral (CN 4).* In a regular tetrahedron the cation–anion distance is $\sqrt{3/8}$ times the anion–anion edge, so with the anions touching, $2r_\text{a} + 2r_\text{c} = 2\sqrt{3/8}\times 2r_\text{a}\times\sqrt{2}/\sqrt{2}$, which reduces to
+*Tetrahedral (CN 4).* In a regular tetrahedron the cation–anion distance is $\sqrt{3/8}$ times the anion–anion edge, so with the anions touching, $r_\text{a} + r_\text{c} = \sqrt{3/8}\times 2r_\text{a}$, which reduces to
 $$
 \frac{r_\text{c}}{r_\text{a}} = \sqrt{\tfrac{3}{2}} - 1 = 0.225 .
 $$
@@ -88,10 +88,10 @@ Pure end-member minerals are the exception. Cations substitute for one another w
 Two cases matter everywhere in this course:
 
 - **Simple (isovalent) substitution.** $\mathrm{Mg^{2+}}$ and $\mathrm{Fe^{2+}}$ differ by $8\%$ in radius and share a charge, so olivine ranges continuously from $\mathrm{Mg_2SiO_4}$ (forsterite) to $\mathrm{Fe_2SiO_4}$ (fayalite). So do $\mathrm{Fe^{2+}}$–$\mathrm{Mn^{2+}}$, and $\mathrm{Na^{+}}$–$\mathrm{K^{+}}$ only partly, because their radii differ by 35 %.
-- **Coupled (charge-balanced) substitution.** In plagioclase feldspar, $\mathrm{Ca^{2+}}$ and $\mathrm{Na^{+}}$ occupy the same large site, but a charge difference of one must be paid for. It is: each $\mathrm{Na^{+}}$ entering forces an $\mathrm{Al^{3+}}$ onto a $\mathrm{Si^{4+}}$ site, so the substitution is the *coupled pair* $\mathrm{Ca^{3+}Si^{4+}} \rightleftharpoons \mathrm{Na^{+}Al^{3+}}$. This is why the feldspars, which are 50–60 % of the crust, are aluminosilicates.
+- **Coupled (charge-balanced) substitution.** In plagioclase feldspar, $\mathrm{Ca^{2+}}$ and $\mathrm{Na^{+}}$ occupy the same large site, but a charge difference of one must be paid for. It is: each $\mathrm{Ca^{2+}}$ entering forces an $\mathrm{Al^{3+}}$ onto a $\mathrm{Si^{4+}}$ site, so the substitution is the *coupled pair* $\mathrm{Ca^{2+}Al^{3+}} \rightleftharpoons \mathrm{Na^{+}Si^{4+}}$. This is why the feldspars, which are 50–60 % of the crust, are aluminosilicates.
 
 ::: example From a chemical analysis to a mineral formula {#ex-formula}
-An olivine crystal is analysed and gives (wt %, totals to 98.9 % after omitting minor components): $\mathrm{SiO_2}\ 39.90$, $\mathrm{MgO}\ 51.30$, $\mathrm{FeO}\ 7.30$. Calculate its formula and its forsterite content $F_{\#} = \mathrm{Mg}/(\mathrm{Mg}+\mathrm{Fe})$.
+An olivine crystal is analysed and gives (wt %, totals to 98.5 % after omitting minor components): $\mathrm{SiO_2}\ 39.90$, $\mathrm{MgO}\ 51.30$, $\mathrm{FeO}\ 7.30$. Calculate its formula and its forsterite content $F_{\#} = \mathrm{Mg}/(\mathrm{Mg}+\mathrm{Fe})$.
 ::: solution
 Divide each oxide by its molar mass to get moles per $100\ \mathrm{g}$:
 $$
@@ -99,11 +99,11 @@ $$
 \mathrm{MgO}: \frac{51.30}{40.30} = 1.273, \qquad
 \mathrm{FeO}: \frac{7.30}{71.84} = 0.102 .
 $$
-Olivine has four oxygens per formula unit, and each $\mathrm{SiO_2}$ contributes two of them, so multiply through by $2$ to put silicon at $1.33$ per two oxygens, or normalise on silicon $= 1$:
+Olivine has one silicon per formula unit of four oxygens, so normalise on silicon $= 1$:
 $$
 \big(\mathrm{Mg}_{1.92}\ \mathrm{Fe}_{0.15}\big)\ \mathrm{SiO}_{4}, \qquad F_{\#} = \frac{1.273}{1.273 + 0.102} = 0.93 .
 $$
-So this is forsteritic olivine, $\mathrm{Fo}_{93}$, the composition typical of the Earth's upper mantle itself. Note that $F_{\#}$ is computed from *moles of cations*, never from weight percentages: $\mathrm{MgO}$ is only $51\%$ by weight, but magnesium is $93\%$ of the cations in that site, because magnesium is light. Getting this step wrong is the commonest arithmetic error in whole-course petrology.
+So this is forsteritic olivine, $\mathrm{Fo}_{93}$, close to the composition of the Earth's upper mantle itself (about $\mathrm{Fo}_{90}$). Note that $F_{\#}$ is computed from *moles of cations*, never from weight percentages: $\mathrm{MgO}$ is $87.5\%$ of the $\mathrm{MgO}+\mathrm{FeO}$ by weight, but magnesium is $93\%$ of the cations in that site, because magnesium is light. Getting this step wrong is the commonest arithmetic error in whole-course petrology.
 :::
 :::
 
@@ -113,20 +113,20 @@ x: 0, 1
 y: 3.1, 4.5
 points: 0.07, 3.31
 labels: density of olivine
-caption: Density of olivine along the forsterite–fayalite series, computed from the molar volumes of the end members with volumes assumed to add linearly with composition. The horizontal axis is the iron fraction $1 - F_{\#}$, so the left end is pure forsterite ($3.23\ \mathrm{g\,cm^{-3}}$) and the right end pure fayalite ($4.40\ \mathrm{g\,cm^{-3}}$); the marked point is the $\mathrm{Fo}_{93}$ crystal of [[#ex-formula]]. Read off the density of $\mathrm{Fo}_{90}$ and of $\mathrm{Fo}_{10}$: the whole range of a mineral that spans most of the mantle and the oceanic crust changes density by only a third. That is why olivine-rich rocks can be handled with a hand lens and a density measurement without knowing where on the series they lie.
+caption: Density of olivine along the forsterite–fayalite series, computed from the molar volumes of the end members with volumes assumed to add linearly with composition. The horizontal axis is the iron fraction $1 - F_{\#}$, so the left end is pure forsterite ($3.23\ \mathrm{g\,cm^{-3}}$) and the right end pure fayalite ($4.40\ \mathrm{g\,cm^{-3}}$); the marked point is the $\mathrm{Fo}_{93}$ crystal of [[#ex-formula]]. Read off the density of $\mathrm{Fo}_{90}$ and of $\mathrm{Fo}_{10}$: across the whole series the density rises by more than a third, but mantle olivines all lie between about $\mathrm{Fo}_{88}$ and $\mathrm{Fo}_{93}$, where it changes by less than $2\%$. That is why a single density, about $3.3\ \mathrm{g\,cm^{-3}}$, serves for mantle olivine wherever it is sampled.
 :::
 
 ## The properties you can actually measure
 
 Everything below follows from bonding and structure, and in each case the *reason* is more reliable than the rule of thumb.
 
-**Hardness** is resistance to scratching, ranked by Mohs's ten-mineral scale (1 talc … 10 diamond). The scale is ordinal and wildly nonlinear: the Vickers hardness of corundum (9) is about four times that of topaz (8), and diamond (10) is about four times corundum. Hardness falls as bond length increases and rises with charge, which is why the small, highly charged $\mathrm{Si^{4+}}$–O bonds of quartz and the covalent network of diamond are hard, while the layered or molecular solids — graphite, micas, talc, halite — are soft.
+**Hardness** is resistance to scratching, ranked by Mohs's ten-mineral scale (1 talc … 10 diamond). The scale is ordinal and wildly nonlinear: the absolute hardness of corundum (9) is about twice that of topaz (8), and diamond (10) is about four times corundum. Hardness falls as bond length increases and rises with charge, which is why the small, highly charged $\mathrm{Si^{4+}}$–O bonds of quartz and the covalent network of diamond are hard, while the layered or molecular solids — graphite, micas, talc, halite — are soft.
 
-**Cleavage** is the tendency to break along crystallographic planes of relatively weak bonding. Describe it by its *number of directions* and their *angles*: mica, one direction, perfect; amphibole, two at $56^\circ$/$124^\circ$; pyroxene, two near $90^\circ$; halite, three at $90^\circ$; calcite, three at $78^\circ$ (the rhomb); fluorite, four (the octahedron); quartz, *none*, so it breaks with a curved (conchoidal) fracture.
+**Cleavage** is the tendency to break along crystallographic planes of relatively weak bonding. Describe it by its *number of directions* and their *angles*: mica, one direction, perfect; amphibole, two at $56^\circ$/$124^\circ$; pyroxene, two near $90^\circ$; halite, three at $90^\circ$; calcite, three at $75^\circ$ (the rhomb); fluorite, four (the octahedron); quartz, *none*, so it breaks with a curved (conchoidal) fracture.
 
 **Streak** — the colour of the powdered mineral, rubbed on unglazed porcelain — beats the colour of the hand specimen, because powder destroys the effect of grain size and of trace impurities. Hematite is grey, red or black in hand but always cherry-red in streak, and that single test separates it from magnetite, which is black in both.
 
-**Density** (specific gravity, numerically equal to density in $\mathrm{g\,cm^{-3}}$) is controlled by atomic weight and packing. Most rock-forming silicates fall between 2.6 and 3.4; the carbonates are 2.7 (calcite) to 4.0 (smithsonite); the oxides and sulfides are 4 to 5.5 and feel heavy in the hand. Learning to weigh a hand specimen in one's palm against this remembered scale is a real skill.
+**Density** (specific gravity, numerically equal to density in $\mathrm{g\,cm^{-3}}$) is controlled by atomic weight and packing. Most rock-forming silicates fall between 2.6 and 3.4; the carbonates are 2.7 (calcite) to 4.4 (smithsonite); the oxides and sulfides are 4 to 5.5 and feel heavy in the hand. Learning to weigh a hand specimen in one's palm against this remembered scale is a real skill.
 
 ::: definition Specific gravity by Archimedes {#def-sg}
 Weigh the specimen in air ($m_\text{air}$) and suspended in water ($m_\text{water}$). The loss of weight equals the weight of the displaced water, so
@@ -141,17 +141,17 @@ A transparent red grain has $m_\text{air} = 6.40\ \mathrm{mg}$ and $m_\text{wate
 $$
 \mathrm{SG} = \frac{6.40}{6.40 - 4.80} = \frac{6.40}{1.60} = 4.00 .
 $$
-A red, glassy mineral with no cleavage and $\mathrm{SG} \approx 4$ is garnet — almandine, most likely, the iron–aluminium nesosilicate of metamorphic schists and of heavy mineral sands. The look-alikes are excluded by the numbers: spinel is also 3.6–4.1 but cubic with a conchoidal fracture and rarely red in this way; almandine's hardness of 7–7.5 rules out the much softer red minerals cinnabar (2–2.5) and realgar (1.5–2), and both of those are far heavier still.
+A red, glassy mineral with no cleavage and $\mathrm{SG} \approx 4$ is garnet — almandine, most likely, the iron–aluminium nesosilicate of metamorphic schists and of heavy mineral sands. The look-alikes are excluded by the numbers: spinel is also 3.6–4.1 but harder (8) and grows as octahedra; almandine's hardness of 7–7.5 rules out the much softer red minerals cinnabar (2–2.5) and realgar (1.5–2), and cinnabar, at 8.1, is also twice as heavy.
 :::
 :::
 
 ::: algorithm Identifying an unknown hand specimen {#algo-id}
 1. Look at a fresh surface. Note colour, luster (metallic, vitreous, pearly, earthy), and whether the surface is crystalline, granular, glassy or fibrous.
 2. Is it metallic? If yes, work through the small metallic group: hematite (red streak), magnetite (magnetic, black streak), pyrite (hard, brittle, greenish-black streak), chalcopyrite (soft, brass-yellow, greenish tarnish), galena (perfect cubic cleavage, very heavy).
-3. If it is not metallic, scratch-test it. Harder than the steel knife-blade you carry ($\approx 5.5$): quartz, feldspars, garnet, beryl, apatite (just). Softer: calcite, fluorite, gypsum, the micas, talc.
+3. If it is not metallic, scratch-test it. Harder than the steel knife-blade you carry ($\approx 5.5$): quartz, feldspars, garnet, beryl; apatite (5) is borderline. Softer: calcite, fluorite, gypsum, the micas, talc.
 4. Look for cleavage and count the directions and angles. This is the single most informative observation for the silicates.
 5. Do the cheap diagnostic tests: cold dilute hydrochloric acid on a fresh surface (effervescence = calcite; powder only = dolomite), a magnet, a streak plate, and heft for density.
-6. Check the answer against the properties in the table above *as a set*. A single property never identifies a mineral; the intersection of four or five does.
+6. Check the answer against the properties in the table below *as a set*. A single property never identifies a mineral; the intersection of four or five does.
 :::
 
 **The common rock-forming minerals.**
@@ -162,12 +162,12 @@ A red, glassy mineral with no cleavage and $\mathrm{SG} \approx 4$ is garnet —
 | plagioclase | $\mathrm{NaAlSi_3O_8}$–$\mathrm{CaAl_2Si_2O_8}$ | 6–6.5 | 2 near $90^\circ$ | 2.62–2.76 | basalt, gabbro, granite, gneiss |
 | muscovite | $\mathrm{KAl_2(AlSi_3O_{10})(OH)_2}$ | 2–2.5 | 1 perfect | 2.8 | granite, schist, slate |
 | biotite | $\mathrm{K(Mg,Fe)_3(AlSi_3O_{10})(OH)_2}$ | 2.5–3 | 1 perfect | 3.0 | granite, gneiss, schist |
-| hornblende | $\mathrm{Ca_2(Mg,Fe)_4(Al,Si)_8O_{22}(OH)_2}$ | 5–6 | 2 at $56^\circ$ | 3.2 | andesite, granite, amphibolite |
+| hornblende | $\mathrm{Ca_2(Mg,Fe,Al)_5(Al,Si)_8O_{22}(OH)_2}$ | 5–6 | 2 at $56^\circ$ | 3.2 | andesite, granite, amphibolite |
 | augite | $\mathrm{(Ca,Na)(Mg,Fe,Al)(Si,Al)_2O_6}$ | 5–6 | 2 at $87^\circ$ | 3.3 | basalt, gabbro |
 | olivine | $\mathrm{(Mg,Fe)_2SiO_4}$ | 6.5–7 | poor, conchoidal | 3.2–4.4 | peridotite, basalt, contact aureole |
 | garnet | $\mathrm{(Fe,Mg,Ca)_3Al_2(SiO_4)_3}$ | 7–7.5 | none | 3.6–4.3 | schist, gneiss, eclogite, heavy sands |
-| calcite | $\mathrm{CaCO_3}$ | 3 | 3 at $78^\circ$ | 2.71 | limestone, marble, veins |
-| dolomite | $\mathrm{CaMg(CO_3)_2}$ | 3.5–4 | 3 at $78^\circ$ | 2.85 | dolostone, marble |
+| calcite | $\mathrm{CaCO_3}$ | 3 | 3 at $75^\circ$ | 2.71 | limestone, marble, veins |
+| dolomite | $\mathrm{CaMg(CO_3)_2}$ | 3.5–4 | 3 at $74^\circ$ | 2.85 | dolostone, marble |
 | pyrite | $\mathrm{FeS_2}$ | 6–6.5 | indistinct | 5.0 | shales, massive sulfides |
 | magnetite | $\mathrm{Fe_3O_4}$ | 5.5–6 | none | 5.2 | basalt, skarn, heavy sands |
 | hematite | $\mathrm{Fe_2O_3}$ | 5.5–6.5 | none | 5.3 | banded iron formation, red beds |
@@ -175,7 +175,7 @@ A red, glassy mineral with no cleavage and $\mathrm{SG} \approx 4$ is garnet —
 | halite | $\mathrm{NaCl}$ | 2.5 | 3 at $90^\circ$ | 2.16 | evaporites, salt domes |
 
 ::: quiz
-A pale green mineral scratches glass, has two cleavages meeting at about $90^\circ$, and is noticeably heavier than quartz. It is most likely
+A dark green mineral scratches glass, has two cleavages meeting at about $90^\circ$, and is noticeably heavier than quartz. It is most likely
 - [ ] hornblende
 - [x] augite (a clinopyroxene)
 - [ ] muscovite
@@ -188,11 +188,11 @@ Hardness above glass rules out calcite (3) and muscovite (2–2.5). Two cleavage
 ## Why these elements, and these families
 
 ::: proposition The crust is a silicate–oxide world for three reasons {#prop-why-silicates}
-(1) *Abundance.* Oxygen and silicon are the first and eighth most abundant elements in the bulk Earth, because they are produced in huge quantities by stellar nucleosynthesis and condense readily from the solar nebula. (2) *Differentiation.* Iron and nickel, the other abundant refractory elements, were removed from the silicate Earth into the core early, leaving the mantle and crust dominated by $\mathrm{O}$, $\mathrm{Si}$, $\mathrm{Al}$, $\mathrm{Fe^{3+/2+}}$, $\mathrm{Mg}$, $\mathrm{Ca}$, $\mathrm{Na}$, $\mathrm{K}$. (3) *Polymerisation.* $\mathrm{Si^{4+}}$ in four-fold coordination links $\mathrm{SiO_4}$ tetrahedra into chains, sheets and frameworks, so a handful of structures can accommodate almost every other cation.
+(1) *Abundance.* Oxygen and silicon are the third and eighth most abundant elements in the Solar System, because they are produced in huge quantities by stellar nucleosynthesis and condense readily from the solar nebula. (2) *Differentiation.* Iron and nickel, the other abundant refractory elements, were removed from the silicate Earth into the core early, leaving the mantle and crust dominated by $\mathrm{O}$, $\mathrm{Si}$, $\mathrm{Al}$, $\mathrm{Fe^{3+/2+}}$, $\mathrm{Mg}$, $\mathrm{Ca}$, $\mathrm{Na}$, $\mathrm{K}$. (3) *Polymerisation.* $\mathrm{Si^{4+}}$ in four-fold coordination links $\mathrm{SiO_4}$ tetrahedra into chains, sheets and frameworks, so a handful of structures can accommodate almost every other cation.
 :::
 
 ::: proof
-The first two statements are measurements, not arguments: the photospheric and CI-chondrite abundances give O and Si among the top four elements after H and He, and the missing iron of the silicate Earth is found in the core (see [[earth-system/planet-earth]] for the mass-balance argument). The third is structural. Because $\mathrm{Si^{4+}}$ is small and highly charged, the $\mathrm{Si–O}$ bond is about 50 % covalent, and each oxygen is left with one unsatisfied bond. That oxygen can bond to a second silicon, forming a bridging oxygen, and the process repeats: isolated tetrahedra (olivine), pairs (epidote), rings (beryl), single chains (pyroxene), double chains (amphibole), sheets (micas, clays) and the fully polymerised three-dimensional frameworks (quartz, feldspars). Each step up the polymerisation ladder uses oxygen more economically, so the ratio of oxygen to silicon falls from 4 in olivine to 2 in quartz, and the remaining charge is balanced by whatever cations the melt or fluid had available.
+The first two statements are measurements, not arguments: the photospheric and CI-chondrite abundances put O first and Si sixth after H and He, and the missing iron of the silicate Earth is found in the core (see [[earth-system/planet-earth]] for the mass-balance argument). The third is structural. Because $\mathrm{Si^{4+}}$ is small and highly charged, the $\mathrm{Si–O}$ bond is about 50 % covalent, and each oxygen is left with one unsatisfied bond. That oxygen can bond to a second silicon, forming a bridging oxygen, and the process repeats: isolated tetrahedra (olivine), pairs (epidote), rings (beryl), single chains (pyroxene), double chains (amphibole), sheets (micas, clays) and the fully polymerised three-dimensional frameworks (quartz, feldspars). Each step up the polymerisation ladder uses oxygen more economically, so the ratio of oxygen to silicon falls from 4 in olivine to 2 in quartz, and the remaining charge is balanced by whatever cations the melt or fluid had available.
 :::
 
 The chemical classification of the minerals follows the anion or anionic group, and the sequence is also a sequence of environments:
@@ -200,18 +200,18 @@ The chemical classification of the minerals follows the anion or anionic group, 
 - **Native elements** — gold, copper, diamond, graphite, sulfur: reduced or insoluble species.
 - **Sulfides** — pyrite $\mathrm{FeS_2}$, chalcopyrite $\mathrm{CuFeS_2}$, galena $\mathrm{PbS}$, sphalerite $\mathrm{ZnS}$: formed in low-oxygen melts and hydrothermal fluids; the ores of most metals.
 - **Oxides and hydroxides** — hematite, magnetite, corundum $\mathrm{Al_2O_3}$, goethite $\mathrm{FeOOH}$: stable at the oxidising, wet surface; the banded iron formations and the laterites.
-- **Halides** — halite, sylvite $\mathrm{KCl}$, fluorite $\mathrm{CaF_2}$: highly soluble, so confined to evaporites.
+- **Halides** — halite, sylvite $\mathrm{KCl}$, fluorite $\mathrm{CaF_2}$: the chlorides are highly soluble, so confined to evaporites; fluorite is a vein mineral.
 - **Carbonates** — calcite, dolomite, siderite $\mathrm{FeCO_3}$: the marine and lacustrine precipitates, and the reservoir rocks of the oil industry.
 - **Sulfates** — gypsum, anhydrite $\mathrm{CaSO_4}$, barite $\mathrm{BaSO_4}$: evaporites and the oxidation products of sulfide mines.
 - **Phosphates** — apatite $\mathrm{Ca_5(PO_4)_3(F,OH)}$: bones, teeth, and the only economic source of phosphorus.
 - **Silicates** — everything else, about 90 % of the crust by volume.
 
 ::: example Reading a rock from its minerals {#ex-modal}
-A dark, medium-grained rock contains, by volume, 50 % plagioclase, 40 % augite and 10 % olivine, with no quartz and no feldspathoid. A second rock is 90 % olivine and 10 % augite. Name the minerals' implications: which rock is the mafic cumulate and which is the basalt, and what does the absence of quartz tell you?
+A dark, medium-grained rock contains, by volume, 50 % plagioclase, 40 % augite and 10 % olivine, with no quartz and no feldspathoid. A second rock is 90 % olivine and 10 % augite. Name the minerals' implications: what is each rock, and what does the absence of quartz tell you?
 ::: solution
 The first rock is a gabbro (or, with olivine present, an olivine gabbro): plagioclase plus augite is the diagnostic pair of a slowly cooled basic magma. The second, at 90 % olivine, is a peridotite — and since peridotites do not crystallise from a liquid at the surface, this is either a cumulate or, far more often, a fragment of the mantle brought up by a kimberlite or emplaced by tectonism.
 
-The absence of quartz is the informative part. In a silica-*undersaturated* magma, all the available silica is consumed by the mafic minerals and by feldspar, so no free $\mathrm{SiO_2}$ can crystallise; if feldspathoids (nepheline, leucite) were present they would confirm it. A magma with excess silica instead crystallises quartz, and in a volcanic rock it will be visible as glass or as phenocrysts. So a single absent mineral records the bulk chemistry of a melt emplaced kilometres away and, in the second case, sampled from a depth of tens of kilometres.
+The absence of quartz is the informative part. In a silica-*undersaturated* magma, all the available silica is consumed by the mafic minerals and by feldspar, so no free $\mathrm{SiO_2}$ can crystallise; if feldspathoids (nepheline, leucite) were present they would confirm it. A magma with excess silica instead crystallises quartz, and in a volcanic rock it will be visible as glass or as phenocrysts. So a single absent mineral records the bulk chemistry of a melt emplaced kilometres down and, in the second case, sampled from a depth of tens of kilometres.
 :::
 :::
 
@@ -296,20 +296,20 @@ P = P^\circ + \frac{\Delta G^\circ(T)}{V_\text{graphite} - V_\text{diamond}} .
 $$
 At $298\ \mathrm{K}$: $P = 10^{5} + 2900/(1.899\times 10^{-6}) = 1.53\ \mathrm{GPa}$ — about $58\ \mathrm{km}$ of lithostatic load in rock of $2700\ \mathrm{kg\,m^{-3}}$. Diamond is *metastable* at the surface: it wants to become graphite, and does so only imperceptibly slowly.
 
-At $1473\ \mathrm{K}$, take $\Delta H^\circ \approx \Delta G^\circ + T\Delta S^\circ = 2900 + 298\times(-3.36) = 1898\ \mathrm{J\,mol^{-1}}$, so $\Delta G^\circ(1473) = 1898 + 1473\times 3.36 = 6852\ \mathrm{J\,mol^{-1}}$ and
+At $1473\ \mathrm{K}$, take $\Delta H^\circ \approx \Delta G^\circ + T\Delta S^\circ = 2900 + 298\times(-3.36) = 1898\ \mathrm{J\,mol^{-1}}$, so $\Delta G^\circ(1473) = 1898 + 1473\times 3.36 = 6847\ \mathrm{J\,mol^{-1}}$ and
 $$
-P = \frac{6852}{1.899\times 10^{-6}} = 3.6\ \mathrm{GPa}.
+P = \frac{6847}{1.899\times 10^{-6}} = 3.6\ \mathrm{GPa}.
 $$
-The boundary has a positive, shallow slope, $\mathrm{d}P/\mathrm{d}T = -\Delta S/\Delta V \approx +1.8\ \mathrm{MPa\,K^{-1}}$: heating makes diamond *less* stable, because graphite has the higher entropy. Natural gem diamonds come from $4.5$–$6\ \mathrm{GPa}$, that is $150$–$200\ \mathrm{km}$ depth in the cratonic root, and reach the surface in kimberlite magmas erupted in hours — a quench that is the reason you can hold a piece of the deep mantle in your hand ([[physical-geology/volcanoes]], [[geochemistry/elements-earth]]).
+The boundary has a positive, shallow slope, $\mathrm{d}P/\mathrm{d}T = \Delta S/\Delta V \approx +1.8\ \mathrm{MPa\,K^{-1}}$: heating makes diamond *less* stable, because graphite has the higher entropy. Natural gem diamonds come from $4.5$–$6\ \mathrm{GPa}$, that is $150$–$200\ \mathrm{km}$ depth in the cratonic root, and reach the surface in kimberlite magmas erupted in hours — a quench that is the reason you can hold a piece of the deep mantle in your hand ([[physical-geology/volcanoes]], [[geochemistry/elements-earth]]).
 :::
 :::
 
-::: warning "Rocks and minerals that are stable at the surface are the stable ones"
+::: warning "The minerals we find at the surface must be stable there"
 The opposite is closer to the truth. Almost every mineral in an igneous rock is metastable at the surface: olivine weathers to clay in centuries, pyroxene and calcium plagioclase in millennia, while quartz — the least reactive common mineral — survives to be recycled through a dozen sandstones. The order of instability at the surface is very nearly the order of crystallisation from a melt (Bowen's rule, [[physical-geology/igneous-rocks]]), and that is why a beach sand is overwhelmingly quartz while the rock it came from was a third feldspar.
 :::
 
 ::: history
-Mineralogy is older than geology. Georgius Agricola's *De re metallica* (1556) classified minerals by outward properties and by the behaviour of ores in the furnace. The decisive step was Abbe René Just Haüy's observation of 1784 that a broken grain of calcite is always a rhomb with the same angles, from which he inferred that the mineral is built from identical "integrant molecules" stacked in a lattice — the atomic theory of crystals, five years before Dalton's atoms and a century before X-rays proved the idea directly (Max von Laue's diffraction in 1912, the Braggs' analysis of NaCl in 1913, which gave the structure of the first mineral). Between Haüy and the Braggs the subject was almost entirely measurement: Werner's nomenclature (1789), Haüy's crystal systems, Mohs's hardness scale (1812), and the crystallography that by 1890 had enumerated the 230 possible space groups — a purely mathematical result that turned out to enumerate every mineral that has ever existed. Linus Pauling's three structure rules of 1929, of which [[#prop-radiusratio]] is the first, made mineral chemistry predictive for the first time, and the International Mineralogical Association, founded in 1958, has since been the body that decides what counts as a new mineral: some 5 800 species are now approved, of which fewer than forty make up the rocks under your feet.
+Mineralogy is older than geology. Georgius Agricola's *De re metallica* (1556) classified minerals by outward properties and by the behaviour of ores in the furnace. The decisive step was Abbe René Just Haüy's observation of 1781 (published in 1784) that a broken grain of calcite is always a rhomb with the same angles, from which he inferred that the mineral is built from identical "integrant molecules" stacked in a lattice — the atomic theory of crystals, two decades before Dalton's atoms and a century before X-rays proved the idea directly (Max von Laue's diffraction in 1912, the Braggs' analysis of NaCl in 1913, which gave the structure of the first mineral). Between Haüy and the Braggs the subject was almost entirely measurement: Werner's nomenclature (1789), Haüy's crystal systems, Mohs's hardness scale (1812), and the crystallography that by 1891 had enumerated the 230 possible space groups — a purely mathematical result that turned out to cover the symmetry of every mineral ever found. Linus Pauling's three structure rules of 1929, of which [[#prop-radiusratio]] is the first, made mineral chemistry predictive for the first time, and the International Mineralogical Association, founded in 1958, has since been the body that decides what counts as a new mineral: more than 6 000 species are now approved, of which fewer than forty make up the rocks under your feet.
 :::
 
 ## Where this leads
@@ -336,7 +336,7 @@ $0.605/1.38 = 0.438$, just above the octahedral threshold of $0.414$, so CN 6. T
 :::
 :::
 
-::: exercise Forsterite from the cell {level=1 check="2.16"}
+::: exercise Halite from the cell {level=1 check="2.16"}
 Halite is cubic with $a = 5.6402\ \text{Å}$ and four $\mathrm{NaCl}$ formula units per cell. Calculate its density ($M = 58.44\ \mathrm{g\,mol^{-1}}$).
 ::: solution
 $$
@@ -346,17 +346,17 @@ The measured value is $2.17$. As a check on the ionic model, the nearest $\mathr
 :::
 :::
 
-::: exercise Olivine composition {level=1 check="0.79"}
+::: exercise Olivine composition {level=1 check="0.80"}
 An olivine contains $\mathrm{SiO_2}\ 38.60$, $\mathrm{MgO}\ 42.10$, $\mathrm{FeO}\ 18.60$ wt %. Find $F_{\#}$.
 ::: solution
-Moles per $100\ \mathrm{g}$: $\mathrm{SiO_2}\ 0.642$, $\mathrm{MgO}\ 1.045$, $\mathrm{FeO}\ 0.259$. Then $F_{\#} = 1.045/(1.045 + 0.259) = 0.80$, i.e. $\mathrm{Fo}_{80}$. Note that iron is only 19 % by weight but 20 % of the site — the two numbers differ because $\mathrm{FeO}$ weighs 71.8 and $\mathrm{MgO}$ only 40.3.
+Moles per $100\ \mathrm{g}$: $\mathrm{SiO_2}\ 0.642$, $\mathrm{MgO}\ 1.045$, $\mathrm{FeO}\ 0.259$. Then $F_{\#} = 1.045/(1.045 + 0.259) = 0.80$, i.e. $\mathrm{Fo}_{80}$. Note that $\mathrm{FeO}$ is 31 % of the $\mathrm{MgO}+\mathrm{FeO}$ by weight but iron is only 20 % of the site — the two numbers differ because $\mathrm{FeO}$ weighs 71.8 and $\mathrm{MgO}$ only 40.3.
 :::
 :::
 
 ::: exercise Density of a heavy mineral {level=2 check="4.27"}
-A mineral separates from a heavy liquid of density $4.15\ \mathrm{g\,cm^{-3}}$ by floating, and from one of $4.35\ \mathrm{g\,cm^{-3}}$ by sinking. A separate Archimedes determination gives $m_\text{air} = 8.20\ \mathrm{mg}$, $m_\text{water} = 6.28\ \mathrm{mg}$. Find the density and decide whether the heavy-liquid result is consistent.
+A mineral sinks in a heavy liquid of density $4.15\ \mathrm{g\,cm^{-3}}$ and floats on one of $4.35\ \mathrm{g\,cm^{-3}}$. A separate Archimedes determination gives $m_\text{air} = 8.20\ \mathrm{mg}$, $m_\text{water} = 6.28\ \mathrm{mg}$. Find the density and decide whether the heavy-liquid result is consistent.
 ::: solution
-$\mathrm{SG} = 8.20/(8.20 - 6.28) = 8.20/1.92 = 4.27$. This lies between 4.15 and 4.35, so the two methods agree. The mineral is in the garnet–staurolite–epidote range that dominates heavy mineral concentrates, and the whole point of the density-separation technique is that it sorts grains by exactly this property before anything else is measured.
+$\mathrm{SG} = 8.20/(8.20 - 6.28) = 8.20/1.92 = 4.27$. This lies between 4.15 and 4.35, so the two methods agree. The mineral is in the density range of almandine garnet and rutile, common in heavy mineral concentrates, and the whole point of the density-separation technique is that it sorts grains by exactly this property before anything else is measured.
 :::
 :::
 
@@ -405,15 +405,15 @@ For a mechanical mixture the densities add by volume fraction, $\rho = \phi \rho
 $$
 \phi = \frac{3.35 - 2.70}{3.40 - 2.70} = \frac{0.65}{0.70} = 0.93 .
 $$
-(Enter the fraction to two decimals: $0.93$; if you instead read the question as asking for the *mass* fraction, the answer is $0.96$.) The assumption is that neither mineral contains the other as inclusions and that the rock has no porosity — both usually false. With $2\%$ porosity the olivine fraction falls to $0.93\times0.98 = 0.91$, which is why density-based modes are quoted to two significant figures at best and why petrologists count minerals under the microscope instead.
+(Enter the fraction to two decimals: $0.93$; if you instead read the question as asking for the *mass* fraction, the answer is $0.94$.) The assumption is that neither mineral contains the other as inclusions and that the rock has no porosity — both usually false. With only $1\%$ porosity the grains must average $3.35/0.99 = 3.38\ \mathrm{g\,cm^{-3}}$, which gives $\phi = 0.98$: the estimate is very sensitive to porosity, which is why density-based modes are quoted to two significant figures at best and why petrologists count minerals under the microscope instead.
 :::
 :::
 
 ::: exercise A quantitative phase-rule problem {level=3}
 In the two-component system $\mathrm{MgO}–\mathrm{SiO_2}$, forsterite $\mathrm{Mg_2SiO_4}$ and enstatite $\mathrm{MgSiO_3}$ coexist with liquid. How many degrees of freedom are left? What does that imply for the temperature at which a rock of forsterite plus enstatite begins to melt at a fixed pressure, and how does the answer change if $\mathrm{SiO_2}$ is added as a third component?
 ::: solution
-$C = 2$, $P = 3$ (two solids plus liquid), so $F = 2 - 3 + 2 = 1$. At fixed pressure there are no degrees of freedom left: the assemblage melts at one temperature only, the eutectic, and the liquid has one fixed composition. This is why a rock of fixed mineralogy has a sharp, reproducible solidus, and why the eutectic liquid is the composition most often erupted.
+$C = 2$, $P = 3$ (two solids plus liquid), so $F = 2 - 3 + 2 = 1$. At fixed pressure there are no degrees of freedom left: the assemblage melts at one temperature only, an invariant point (at atmospheric pressure a peritectic near $1557\ ^\circ\mathrm{C}$, where enstatite melts incongruently; a eutectic at higher pressure), and the liquid has one fixed composition. This is why a rock of fixed mineralogy has a sharp, reproducible solidus, and why liquids near such invariant-point compositions are the ones most often erupted.
 
-Adding a third component gives $F = 2$ at fixed pressure, so melting occurs over a *range* of temperature with the liquid composition changing continuously along it. Real crustal rocks have ten or more components, which is why they melt over hundreds of degrees and why "the melting temperature of granite" is not a well-posed question without specifying which granite, how much water, and how far along the melting path you mean ([[physical-geology/igneous-rocks]], [[mineralogy-petrology/phase-diagrams]]).
+Adding a third component gives $F = 2$, or $F = 1$ at fixed pressure, so melting occurs over a *range* of temperature with the liquid composition changing continuously along it. Real crustal rocks have ten or more components, which is why they melt over hundreds of degrees and why "the melting temperature of granite" is not a well-posed question without specifying which granite, how much water, and how far along the melting path you mean ([[physical-geology/igneous-rocks]], [[mineralogy-petrology/phase-diagrams]]).
 :::
 :::
