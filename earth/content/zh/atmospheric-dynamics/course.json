@@ -1,130 +1,130 @@
 {
   "title": "大气动力学",
   "full_title": "大气物理学与动力学",
-  "tagline": "大气热力学、辐射传输、云物理、旋转行星上的运动方程、平衡流、涡量、边界层与一般环流",
-  "summary": "本课程把天气背后的物理写成方程。内容涵盖干空气与湿空气的热力学、辐射传输、云物理、旋转行星上的运动方程、地转与热成风平衡、涡量与Rossby波、湍流边界层，以及斜压不稳定与大气一般环流。",
+  "tagline": "大气热力学、辐射传输、云物理、旋转行星上的运动方程、平衡流、涡度、边界层与大气环流",
+  "summary": "本课程把天气背后的物理过程写成方程，内容包括干空气和湿空气的热力学、辐射传输、云物理、旋转行星上的运动方程、地转平衡与热成风平衡、涡度与罗斯贝波、湍流边界层，以及斜压不稳定与大气环流。",
   "overview": [
-    "一张天气图就是运动方程的一个解。这句话就是本课程存在的理由：它说洋面上盘旋的云型、250 hPa的急流和山头上发展的雷暴不是彼此分离的现象，而是同几条守恒律施加在一层薄、旋转、潮湿、浅薄的气体层上、在不同尺度上的推论。气象学在那几条定律被写下、其后果被算出的那一天成为科学，而动力气象学正是天气的定性词汇——高压、锋、槽、急流——获得机制的地方。",
-    "本课程有半部热力学半部动力学。前半是热力学与辐射：空气的状态方程、干与湿绝热、虚温、skew-T图、熵与可用位能；然后是辐射传输、吸收与发射、两流法与灰色结果，以及云滴活化的微物理、Bergeron过程和降水的形成。后半是动力学。我们在旋转参考系中导出运动方程，并从它们导出让大气可解的平衡层级：静力、地转、梯度风、旋回风和把风与水平温度场联系起来的热成风关系。然后发展涡量——守恒、拉伸、位涡——并随之发展Rossby波、beta效应、正压与斜压不稳定，以及中纬度天气系统为何增长、破碎和消亡的解释。边界层与一般环流收尾：表面阻力、Ekman螺旋、行星边界层的能量和动量收支，以及读作大气对 [[earth-system/energy-balance]] 所算加热之响应的Hadley、Ferrel和极地环流圈。",
-    "本课程对数学的要求高于图谱中任何其他一年级课程：偏导数、旋转参考系中的矢量、波解需要的一点复代数，变分法只是偶然一遇。同样重要的是尺度分析的习惯——写下方程、用观测值估计每一项的大小、扔掉小的那几项。动力气象学几乎每个结果都是一次认真做完再作物理解读的尺度分析。",
-    "回报相当可观。[[meteorology/fronts-cyclones]]、[[meteorology/storms]] 和 [[meteorology/forecasting]] 里的一切都是本课内容的应用，[[climate-modelling/earth-system-models]] 里每台一般环流模型的动力核也是如此。数值天气预报是物理微分方程最成功的一次应用，而本课程是它的先修课。"
+    "一张天气图就是运动方程的一个解。这句话正是本课程存在的理由：洋面上空盘旋的云系、250 hPa的急流、山头上发展起来的雷暴，并不是彼此无关的现象，而是同样几条守恒律作用于一层又薄又湿、随地球旋转的气体时，在不同尺度上得出的结果。这些定律被写下来、其推论被算出来的那一天，气象学才成为一门科学；高压、锋、槽、急流这些描述天气的定性词汇，也是在动力气象学中才有了各自的机制。",
+    "课程分为两部分。第一部分是热力学与辐射：空气的状态方程、干绝热与湿绝热、虚温、斜T图、熵与有效位能；接着是辐射传输、吸收与发射、二流近似与灰大气的结果，以及云滴活化的微物理过程、贝吉龙过程和降水的形成。第二部分是动力学。我们在旋转坐标系中推导运动方程，再由它们得出一系列平衡关系，使大气问题变得可解：静力平衡、地转平衡、梯度风、旋衡风，以及把风与水平温度场联系起来的热成风关系。随后讨论涡度，包括其守恒、拉伸和位涡，并由此讲到罗斯贝波、β效应、正压与斜压不稳定，解释中纬度天气系统为何会发展、破碎和消亡。课程以边界层和大气环流收尾：地面拖曳、埃克曼螺线、行星边界层的能量和动量收支，以及哈得来、费雷尔和极地三个环流圈，它们可以看作大气对[[earth-system/energy-balance]]中所算加热的响应。",
+    "本课程对数学的要求高于本图谱中的大多数课程：偏导数、旋转坐标系中的矢量、求波动解所需的一点复数运算，变分法则只是顺带提及。更重要的是养成尺度分析的习惯：写出方程，用观测值估计每一项的大小，再略去较小的项。动力气象学中几乎每一个结果，都是一次认真完成、再加以物理解释的尺度分析。",
+    "这样的投入回报丰厚。[[meteorology/fronts-cyclones]]、[[meteorology/storms]]和[[meteorology/forecasting]]中的全部内容，都是本课程的应用，[[climate-modelling/earth-system-models]]中每一个大气环流模式的动力框架也是如此。数值天气预报是物理学微分方程最成功的应用，而本课程正是它的先修课。"
   ],
   "outcomes": [
-    "把状态方程、热力学第一定律以及位温和虚温概念应用于干空气或湿空气气柱。",
-    "阅读skew-T log-p图并判定稳定度、抬升凝结高度、自由对流高度、逆温强度和CAPE。",
-    "陈述辐射传输的两流法与灰色大气结果，并由吸收与发射估计加热率。",
-    "解释云滴活化、凝结增长与碰撞-并合、Bergeron过程，以及为什么造雨每一步都少不了它们。",
-    "推导旋转参考系中的运动方程，辨认科里奥利加速度，并估计给定运动的Rossby数。",
-    "推导并应用地转、梯度风、旋回风和Ekman平衡以及热成风关系，并说明各自的失效处。",
-    "用位涡守恒解释背风槽、高空气旋加强和平流层入侵体的行为。",
-    "推导Rossby波频散关系，解释长波的西传、斜压不稳定对瞬变涡的生成以及由此产生的涡热输送。",
-    "描述行星边界层的结构、对数风廓线，以及在气旋中强迫上升的Ekman抽运。",
-    "解释Hadley、Ferrel和极地环流圈、要求它们存在的角动量收支，以及急流和风暴路径在闭合该收支中的作用。"
+    "把状态方程、热力学第一定律以及位温和虚温的概念应用于干空气或湿空气气柱。",
+    "读懂斜T-对数压力图，确定稳定度、抬升凝结高度、自由对流高度、逆温强度和对流有效位能。",
+    "陈述辐射传输的二流近似和灰大气结果，并由吸收和发射估算加热率。",
+    "解释云滴活化、凝结增长、碰并增长和贝吉龙过程，以及形成降雨为什么需要其中每一个过程。",
+    "推导旋转坐标系中的运动方程，指出科里奥利加速度，并估算给定运动的罗斯贝数。",
+    "推导并应用地转平衡、梯度风平衡、旋衡平衡、埃克曼平衡以及热成风关系，并说明各自在什么情况下失效。",
+    "用位涡守恒解释背风槽、气旋在高空的加强以及平流层空气侵入的行为。",
+    "推导罗斯贝波的频散关系，解释长波的西传、斜压不稳定产生瞬变涡旋的过程，以及由此产生的涡旋热量输送。",
+    "描述行星边界层的结构、对数风廓线，以及在气旋中迫使空气上升的埃克曼抽吸。",
+    "解释哈得来、费雷尔和极地环流圈，说明为什么角动量收支要求它们存在，以及急流和风暴路径在使这一收支平衡中的作用。"
   ],
   "chapters": [
     {
       "title": "大气热力学",
-      "summary": "气体定律、气团的热力学第一定律、位温与静力平衡。"
+      "summary": "气体定律、气块的热力学第一定律、位温与静力平衡。"
     },
     {
       "title": "湿空气热力学",
-      "summary": "Clausius–Clapeyron关系、相当位温、热力学图与对流有效位能。"
+      "summary": "克劳修斯-克拉珀龙关系、相当位温、热力学图解与对流有效位能。"
     },
     {
       "title": "辐射传输",
-      "summary": "气体、气溶胶和云的吸收、发射与散射，以及大气的辐射加热与冷却。"
+      "summary": "气体、气溶胶和云对辐射的吸收、发射与散射，以及大气的辐射加热与冷却。"
     },
     {
       "title": "云物理",
-      "summary": "成核、液滴的凝结与碰撞增长、冰过程与降水的形成。"
+      "summary": "成核、云滴的凝结增长与碰并增长、冰相过程以及降水的形成。"
     },
     {
       "title": "旋转地球上的运动方程",
-      "summary": "气团受力、科里奥利力、尺度分析与原始方程。"
+      "summary": "作用于气块的力、科里奥利力、尺度分析与原始方程。"
     },
     {
       "title": "平衡流",
-      "summary": "地转风、梯度风与热成风，以及摩擦的效应。"
+      "summary": "地转风、梯度风、热成风以及摩擦的作用。"
     },
     {
-      "title": "涡量与Rossby波",
-      "summary": "环流、涡量、位涡与行星Rossby波。"
+      "title": "涡度与罗斯贝波",
+      "summary": "环流、涡度、位涡与行星尺度的罗斯贝波。"
     },
     {
       "title": "大气边界层",
-      "summary": "湍流、热、汽、动量的表面通量与边界层的日循环。"
+      "summary": "湍流，地面的热量、水汽和动量通量，以及边界层的日变化。"
     },
     {
-      "title": "斜压不稳定与一般环流",
-      "summary": "Hadley环流圈、急流与中纬度涡，以及大气如何输送热和动量。"
+      "title": "斜压不稳定与大气环流",
+      "summary": "哈得来环流圈、急流与中纬度涡旋，以及大气如何输送热量和动量。"
     }
   ],
   "history": [
     {
-      "title": "Ferrel提出风的机械理论",
-      "detail": "在一系列短文和1856年的书中，Ferrel论证地球旋转使北半球运动空气右偏，补上了Hadley单圈图景缺失的一项，让三圈环流成为可能。",
+      "title": "费雷尔提出风的力学理论",
+      "detail": "费雷尔（William Ferrel）在1856年关于海洋风和洋流的论文以及后来的文章中指出，地球自转使北半球运动的空气向右偏转。这补上了哈得来单圈图景中缺少的一项，使三圈环流成为可能。",
       "people": [
         "William Ferrel"
       ]
     },
     {
-      "title": "Buys Ballot定律",
-      "detail": "根据荷兰气象站的观测，Buys Ballot陈述了经验规则：北半球背风而立、低压在左——民间形式的地转定律。",
+      "title": "白贝罗定律",
+      "detail": "白贝罗（C. H. D. Buys Ballot）根据荷兰气象站的观测，提出一条经验规则：在北半球背风而立，低压在左手边。这是第一条得到广泛使用、描述今天所谓地转平衡的规则。",
       "people": [
-        "Christines Buys Ballot"
+        "C. H. D. Buys Ballot"
       ]
     },
     {
-      "title": "Vilhelm Bjerknes提出问题",
-      "detail": "在《动力气象学与水文学》中，Bjerknes写下了气压、密度、温度和两个风分量的六条控制方程，以及把预报改写为积分问题的纲领。",
+      "title": "威廉·皮叶克尼斯提出问题",
+      "detail": "皮叶克尼斯（Vilhelm Bjerknes）在一篇把天气预报看作力学和物理学问题的论文中，列出七个未知量：气压、密度、温度、湿度和三个风速分量，以及支配它们的七个方程：三个运动方程、连续方程、状态方程和热力学两大定律，再加上水的守恒律。这个方程组是闭合的，所以天气预报在原则上就成了从观测到的初始状态出发向前积分方程组的问题。",
       "people": [
         "Vilhelm Bjerknes"
       ]
     },
     {
       "title": "挪威气旋模型",
-      "detail": "Jacob Bjerknes依据挪威预报业务的每日天气图，描述了带暖锋冷锋、锢囚和生命史的波动气旋，并与父亲一起奠定了现代天气学。",
+      "detail": "雅各布·皮叶克尼斯（Jacob Bjerknes）根据挪威预报部门每天的天气图，描述了带有暖锋和冷锋的气旋；他与H. Solberg一起补充了波动气旋的生命史和极锋理论（1922年），贝吉龙（Tor Bergeron）又补充了锢囚过程。中纬度天气预报至今仍沿用这一框架。",
       "people": [
         "Jacob Bjerknes",
-        "Halvor Bjerknes",
+        "Halvor Solberg",
         "Tor Bergeron"
       ]
     },
     {
-      "title": "Lewis Fry Richardson积分天气",
-      "detail": "Richardson用单个探空廓线手工完成一次六小时数值预报，得到错得离谱的气压变化，却在过程中发明了数值天气预报。",
+      "title": "理查森用数值积分预报天气",
+      "detail": "理查森（Lewis Fry Richardson）根据1910年5月20日的观测资料，用手工计算了中欧两个格点的六小时预报，得到的气压变化达145 hPa，错得离谱。他在《用数值方法预报天气》一书中阐述了数值天气预报的方法，提出了现代预报模式的思想。",
       "people": [
         "Lewis Fry Richardson"
       ]
     },
     {
-      "title": "Rossby的行星波",
-      "detail": "Carl-Gustaf Rossby利用飞机和风筝新获得的高空观测，辨认出西风的长波，由其科里奥利参数随纬度的变化导出相速度——本课核心思想的发现。",
+      "title": "罗斯贝的行星波",
+      "detail": "罗斯贝（Carl-Gustaf Rossby）利用刚刚可以获得的飞机和无线电探空高空观测资料，识别出西风带中的长波，从科里奥利参数随纬度的变化导出了它们的相速度，并解释了长波对地面天气系统的引导作用。这一发现使人们能够按月和按季节来思考天气。",
       "people": [
         "Carl-Gustaf Rossby"
       ]
     },
     {
-      "title": "Charney的标度分析与准地转",
-      "detail": "Jule Charney对大尺度运动的尺度分析指出运动方程中哪些项小，得出理论与业务共同依赖的准地转方程。",
+      "title": "查尼的尺度分析与准地转理论",
+      "detail": "查尼（Jule Charney）对大尺度运动作尺度分析，指出运动方程中哪些项是小量，由此得到准地转方程，它是理论研究和业务模式的共同基础。随之而来的是平衡流的概念：其中的快波是被滤去的，而不是被阻尼掉的。",
       "people": [
         "Jule Charney"
       ]
     },
     {
-      "title": "斜压不稳定获解",
-      "detail": "Eady和Charney在两篇论文中发展了均匀层结、垂直切变流的不稳定理论：增长率、约4000公里的最不稳定波长，以及天气尺度生命史的解释。",
+      "title": "斜压不稳定得到解释",
+      "detail": "查尼（1947年）和伊迪（E. T. Eady，1949年）在两篇论文中，研究了层结均匀、存在垂直切变的气流的不稳定：增长率、约4000 km的最不稳定波长，以及有效位能向涡旋动能的转化，正是这种转化为天气提供了能量。",
       "people": [
         "E. T. Eady",
         "Jule Charney"
       ]
     },
     {
-      "title": "第一次计算机预报",
-      "detail": "Charney、Fjørtoft和von Neumann在ENIAC上积分正压涡度方程，约五周工作产出有技巧的24小时高空预报；十年内数值预报成为全球业务。",
+      "title": "第一次计算机天气预报",
+      "detail": "查尼、Fjørtoft和冯·诺伊曼（John von Neumann）在ENIAC计算机上积分正压涡度方程，在大约五周的工作中做出了几次有用的500 hPa流场24小时预报，每次预报约需一天的计算。不到十年，业务预报就从手工分析转向了计算机。",
       "people": [
         "Jule Charney",
-        "Fjørtoft",
+        "Ragnar Fjørtoft",
         "John von Neumann"
       ]
     }
@@ -134,43 +134,43 @@
       "title": "An Introduction to Dynamic Meteorology",
       "authors": "James R. Holton and Gregory J. Hakim",
       "year": 2012,
-      "note": "The standard text for this course: scale analysis, balanced flow, vorticity, waves and instability, with the physical argument always in front."
+      "note": "本课程的标准教材，涵盖尺度分析、平衡流、涡度、波动和不稳定，始终把物理论证放在首位。"
     },
     {
       "title": "An Introduction to Atmospheric Dynamics",
       "authors": "David G. Andrews",
       "year": 2010,
-      "note": "Shorter and more elegant than the big texts, and the best route into vorticity, potential vorticity and wave–mean flow interaction."
+      "note": "比大部头教材简短、优雅，是学习涡度、位涡以及波与平均流相互作用的最佳入门书。"
     },
     {
       "title": "Atmospheric Convection",
       "authors": "Kerry A. Emanuel",
       "year": 1994,
-      "note": "Moist thermodynamics and convective instability done with thermodynamic care; the source for CAPE, neutral entropy distribution and the thermodynamics of storms."
+      "note": "以严谨的热力学处理湿热力学和对流不稳定，是关于对流有效位能、中性熵分布和风暴热力学的权威来源。"
     },
     {
       "title": "An Introduction to Atmospheric Radiation",
-      "authors": "Knutson J. Liou",
+      "authors": "Kuo-Nan Liou",
       "year": 2002,
-      "note": "Absorption, emission, two-stream methods, heating rates and the remote sensing of the atmosphere: the radiative-transfer chapter in book form."
+      "note": "讲述吸收、发射、二流方法、加热率和大气遥感，相当于一本书篇幅的辐射传输课。"
     },
     {
       "title": "Microphysics of Clouds and Precipitation",
       "authors": "Hans R. Pruppacher and James D. Klett",
-      "year": 2005,
-      "note": "The reference work on cloud physics, from activation and growth by condensation to the electrification and glaciation of clouds."
+      "year": 1997,
+      "note": "云物理的权威参考书，从活化和凝结增长一直讲到云的起电和冰化。"
     },
     {
       "title": "Atmospheric Modeling, Data Assimilation and Predictability",
       "authors": "Eugenia Kalnay",
-      "year": 2002,
-      "note": "How the equations of this course become an operational forecast: the model hierarchy, the filter and the limits of predictability."
+      "year": 2003,
+      "note": "讲述本课程的方程如何变成业务预报：模式体系、资料同化中的滤波，以及可预报性的极限。"
     },
     {
       "title": "Atmosphere, Ocean and Climate Dynamics",
       "authors": "John Marshall and R. Alan Plumb",
       "year": 2008,
-      "note": "The general-circulation chapters: the angular-momentum budget, the jets, the storm tracks, the energy cycle and the overturning, with the exercises that make you work."
+      "note": "其中的大气环流章节讲述角动量收支、急流、风暴路径、能量循环和翻转环流，习题需要动手才能完成。"
     }
   ]
 }
