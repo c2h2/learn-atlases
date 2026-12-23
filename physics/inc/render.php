@@ -94,10 +94,9 @@ function page_foot(): void
     echo '<p><b>' . h(site_name()) . '</b> — ' . h(t('a free, detailed and interactive tour of the undergraduate physics curriculum, written to be read alongside lectures and textbooks.')) . '</p>';
     echo '<p>' . h(t('Formulas are typeset with KaTeX. Interactive figures run in your browser; no data leave your device. Your reading progress is stored only in this browser.')) . '</p>';
     echo '</div><div><p><a href="' . h(url('about.php')) . '">' . h(t('About and how to use')) . '</a></p><p><a href="' . h(home_url()) . '">' . h(t('All atlases')) . '</a></p></div></div></footer>';
-    if (MathCtx::$misses > 0) {
-        // formulas not yet in the build cache: typeset them in the browser
-        echo '<script src="' . h(asset('assets/vendor/katex/katex.min.js')) . '"></script><script>MA.typesetFallback && MA.typesetFallback();</script>';
-    }
+    // Formulas not yet in the build cache are typeset in the browser. Look for them in the page itself: a lesson served
+    // from data/cache/lesson renders no formula on this request, so MathCtx::$misses would not count them.
+    echo '<script>if(document.querySelector(".math-tex")){const s=document.createElement("script");s.src=' . json_embed(asset('assets/vendor/katex/katex.min.js')) . ';s.onload=()=>MA.typesetFallback();document.body.append(s)}</script>';
     echo '</body></html>';
 }
 

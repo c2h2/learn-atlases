@@ -8,7 +8,7 @@
   "tagline": "From the equivalence principle to an expanding universe",
   "summary": "The equivalence principle, the Schwarzschild geometry, black holes, gravitational waves, the structure of stars, and a first cosmology.",
   "overview": [
-    "General relativity is the theory of gravitation in which energy and momentum curve spacetime and free fall is motion along a geodesic. This course does not develop the full tensor machinery. It develops the physical content a physics graduate should be able to use: the equivalence principle, the Schwarzschild geometry and its predictions, black holes, gravitational waves at the level of their effect on a detector, and the two great applications, stars and cosmology.",
+    "General relativity is the theory of gravitation in which energy and momentum curve spacetime and free fall is motion along a geodesic. This course does not develop the full tensor machinery, which is the subject of [[general-relativity]]. It develops the physical content a physics graduate should be able to use: the equivalence principle, the Schwarzschild geometry and its predictions, black holes, gravitational waves at the level of their effect on a detector, and the two great applications, stars and cosmology.",
     "The equivalence principle alone gives the gravitational redshift, the GPS clock correction and half the bending of light, and leads to the idea that gravity is a metric. The Schwarzschild metric is then taken as the spherically symmetric vacuum solution and read for orbits, the innermost stable circular orbit, the precession of Mercury, the deflection of light, the Shapiro delay and, when all the mass is inside $r_s$, the event horizon. Gravitational waves are treated through linearised gravity and the quadrupole formula, tested by the binary pulsar and by GW150914. Stellar structure uses Newtonian hydrostatic equilibrium and the virial theorem, with general relativity entering for neutron stars, and cosmology uses the Friedmann equations with matter, radiation and a cosmological constant.",
     "Several famous formulae in this course, including the Schwarzschild metric, the quadrupole formula and the Hawking temperature, are quoted from the field equations or from quantum field theory rather than derived, and the text says so each time. What is derived is everything that follows from them. The skill to acquire is knowing which predictions are geometry, which are astrophysics, and which numbers come from observation, and being able to compute each to the precision the data deserve."
   ],
@@ -212,5 +212,7 @@
       "note": "Second edition. A short, careful cosmology at the level of the last chapter."
     }
   ],
-  "next": []
+  "next": [
+    "general-relativity"
+  ]
 }

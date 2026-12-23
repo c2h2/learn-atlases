@@ -61,7 +61,7 @@ foreach ($cols as $d => $list) {
 
 $PATHS = [
     'degree' => ['Physics degree', ['mechanics', 'oscillations', 'thermodynamics', 'electrostatics', 'magnetism', 'optics', 'math-methods', 'relativity', 'analytical-mechanics', 'electrodynamics', 'quantum-1', 'quantum-2', 'statistical-mechanics']],
-    'theory' => ['Theoretical physics', ['mechanics', 'math-methods', 'relativity', 'analytical-mechanics', 'electrodynamics', 'quantum-1', 'quantum-2', 'statistical-mechanics', 'gravitation']],
+    'theory' => ['Theoretical physics', ['mechanics', 'math-methods', 'relativity', 'analytical-mechanics', 'electrodynamics', 'quantum-1', 'quantum-2', 'statistical-mechanics', 'gravitation', 'general-relativity']],
     'astro' => ['Astrophysics', ['mechanics', 'oscillations', 'thermodynamics', 'relativity', 'quantum-1', 'particles', 'gravitation']],
     'matter' => ['Condensed matter', ['mechanics', 'electrostatics', 'magnetism', 'quantum-1', 'statistical-mechanics', 'condensed-matter', 'computation']],
 ];

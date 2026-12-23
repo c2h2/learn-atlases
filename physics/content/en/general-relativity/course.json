@@ -1,0 +1,201 @@
+{
+  "slug": "general-relativity",
+  "title": "General relativity",
+  "full_title": "General Relativity: Curved Spacetime and Einstein's Equation",
+  "area": "astro",
+  "level": 4,
+  "order": 170,
+  "tagline": "Tensors, curvature and Einstein's equation, from first principles",
+  "summary": "The full theory: manifolds and tensors, covariant derivatives and geodesics, curvature, Einstein's equation, relativistic stars, horizons and causal structure, rotating black holes, gravitational radiation and cosmological spacetimes.",
+  "overview": [
+    "General relativity says that spacetime is a curved four-dimensional manifold, that freely falling bodies follow its geodesics, and that its curvature is fixed by the energy and momentum it contains. The course [[gravitation]] used some of the solutions of the theory and quoted the equations behind them. This course builds the theory itself: the geometry, the field equation, and derivations of the results that were quoted there.",
+    "The first three chapters develop the mathematics a physicist needs: vectors, one-forms and tensors on a manifold, the covariant derivative and geodesics, and the Riemann curvature tensor. The fourth puts matter in and arrives at Einstein's equation by two routes, the Newtonian limit and the action principle. The other five use it. We solve it for spherical stars and prove Birkhoff's theorem, study horizons and the causal structure of black holes, take up rotating black holes and their thermodynamics, derive the quadrupole formula for gravitational waves, and obtain the Friedmann equations and the geometry of de Sitter space and inflation.",
+    "What makes the subject hard is rarely a single difficult idea. It is index notation, long component calculations, and the habit of mistaking coordinates for physics. The remedy for the first two is practice: do the calculations on the two-sphere by hand before you do them for a star, and check long ones with a computer algebra system. The remedy for the third is to ask, for every quantity, what some observer would measure. We use the signature $(-,+,+,+)$ throughout, keep $c$ and $G$ in the formulae, and take the sign conventions for curvature of Misner, Thorne and Wheeler."
+  ],
+  "prerequisites": [
+    "relativity",
+    "analytical-mechanics",
+    "electrodynamics",
+    "gravitation"
+  ],
+  "outcomes": [
+    "Work with vectors, one-forms and tensors on a manifold, and transform their components between coordinate systems.",
+    "Compute Christoffel symbols, geodesics and conserved quantities from a metric and its Killing vectors.",
+    "Compute the Riemann, Ricci and Einstein tensors of a given metric, and relate curvature to geodesic deviation and tidal forces.",
+    "Derive Einstein's equation from the Newtonian limit and from the Einstein–Hilbert action, and explain why the stress–energy tensor is covariantly conserved.",
+    "Derive the Schwarzschild solution, prove Birkhoff's theorem, and use the Tolman–Oppenheimer–Volkoff equation to bound the compactness of a star.",
+    "Read and draw Kruskal and Penrose diagrams, and define event horizons, Killing horizons and trapped surfaces.",
+    "Describe the horizons, ergosphere and frame dragging of a Kerr black hole, and state and apply the laws of black-hole thermodynamics.",
+    "Derive the wave equation for weak gravitational fields and the quadrupole formula for the radiation of a slowly moving source.",
+    "Derive the Friedmann equations from Einstein's equation, and analyse the horizons of matter-, radiation- and Λ-dominated universes."
+  ],
+  "chapters": [
+    {
+      "slug": "tensors",
+      "title": "Manifolds, vectors and tensors",
+      "summary": "Coordinates without meaning, tangent vectors, one-forms, tensors and the metric.",
+      "requires": ["relativity/four-vectors", "gravitation/equivalence", "electrodynamics/relativistic-fields"]
+    },
+    {
+      "slug": "geodesics",
+      "title": "Covariant derivatives and geodesics",
+      "summary": "The connection, parallel transport, the geodesic equation, and Killing vectors with their conserved quantities.",
+      "requires": ["general-relativity/tensors", "analytical-mechanics/lagrangian"]
+    },
+    {
+      "slug": "curvature",
+      "title": "Curvature",
+      "summary": "The Riemann tensor, its symmetries and contractions, the Bianchi identity, and geodesic deviation.",
+      "requires": ["general-relativity/geodesics"]
+    },
+    {
+      "slug": "einstein-equation",
+      "title": "Einstein's equation",
+      "summary": "The stress–energy tensor, the field equation and its Newtonian limit, the cosmological constant, and the action principle.",
+      "requires": ["general-relativity/curvature", "continuum/ideal-flow"]
+    },
+    {
+      "slug": "spherical-spacetimes",
+      "title": "Spherical stars and black holes",
+      "summary": "The Schwarzschild solution derived, Birkhoff's theorem, relativistic stellar structure, and charged black holes.",
+      "requires": ["general-relativity/einstein-equation", "gravitation/schwarzschild", "gravitation/stars"]
+    },
+    {
+      "slug": "horizons",
+      "title": "Horizons and causal structure",
+      "summary": "Kruskal coordinates, Penrose diagrams, event and Killing horizons, trapped surfaces and the singularity theorems.",
+      "requires": ["general-relativity/spherical-spacetimes", "gravitation/black-holes"]
+    },
+    {
+      "slug": "rotating-black-holes",
+      "title": "Rotating black holes and thermodynamics",
+      "summary": "The Kerr solution, frame dragging, the ergosphere, energy extraction, and the four laws of black-hole mechanics.",
+      "requires": ["general-relativity/horizons", "thermodynamics/entropy"]
+    },
+    {
+      "slug": "gravitational-radiation",
+      "title": "Gravitational radiation",
+      "summary": "Linearised gravity, gauge freedom, the quadrupole formula derived, and the energy carried by waves.",
+      "requires": ["general-relativity/einstein-equation", "gravitation/gravitational-waves", "electrodynamics/radiation"]
+    },
+    {
+      "slug": "cosmological-spacetimes",
+      "title": "Cosmological spacetimes",
+      "summary": "Maximally symmetric space, the Friedmann equations derived, de Sitter space, horizons and inflation.",
+      "requires": ["general-relativity/einstein-equation", "gravitation/cosmology"]
+    }
+  ],
+  "history": [
+    {
+      "year": 1854,
+      "title": "Geometry of curved spaces",
+      "detail": "In his habilitation lecture at Göttingen, Riemann described spaces of any number of dimensions whose geometry is fixed by a metric that varies from point to point, and suggested that the geometry of physical space is a question for experiment.",
+      "people": ["Bernhard Riemann"]
+    },
+    {
+      "year": 1900,
+      "title": "The absolute differential calculus",
+      "detail": "Ricci-Curbastro and Levi-Civita published their systematic account of tensor calculus, the language in which Einstein, guided by Marcel Grossmann, would write his theory.",
+      "people": ["Gregorio Ricci-Curbastro", "Tullio Levi-Civita"]
+    },
+    {
+      "year": 1913,
+      "title": "The Entwurf theory",
+      "detail": "Einstein and Grossmann published an outline of a metric theory of gravitation. Its field equations were not generally covariant, and Einstein abandoned them in the autumn of 1915.",
+      "people": ["Albert Einstein", "Marcel Grossmann"]
+    },
+    {
+      "year": 1915,
+      "title": "The field equations",
+      "detail": "Einstein presented the final field equations to the Prussian Academy on 25 November 1915. Hilbert had presented a derivation from an action principle in Göttingen on 20 November; the published version appeared in 1916.",
+      "people": ["Albert Einstein", "David Hilbert"]
+    },
+    {
+      "year": 1916,
+      "title": "The first exact solutions",
+      "detail": "Schwarzschild's solutions for the field outside a point mass and for a star of uniform density were published in 1916, the year of his death. Reissner published the field of a charged body in the same year, and Nordström did so in 1918.",
+      "people": ["Karl Schwarzschild", "Hans Reissner", "Gunnar Nordström"]
+    },
+    {
+      "year": 1918,
+      "title": "The quadrupole formula",
+      "detail": "Einstein corrected his 1916 paper on gravitational waves and gave the formula for the power radiated by a source with a changing quadrupole moment. A remaining factor of two was put right by Eddington in 1922.",
+      "people": ["Albert Einstein", "Arthur Eddington"]
+    },
+    {
+      "year": 1939,
+      "title": "Neutron stars and collapse",
+      "detail": "Oppenheimer and Volkoff integrated the relativistic equation of stellar equilibrium for a neutron gas, using results of Tolman. In the same year Oppenheimer and Snyder followed the collapse of a pressureless star through its horizon.",
+      "people": ["J. Robert Oppenheimer", "George Volkoff", "Richard Tolman", "Hartland Snyder"]
+    },
+    {
+      "year": 1960,
+      "title": "Through the horizon",
+      "detail": "Kruskal's coordinates, published in 1960, and those of Szekeres in the same year, covered the whole of the Schwarzschild spacetime and showed that nothing is singular at its horizon.",
+      "people": ["Martin Kruskal", "George Szekeres"]
+    },
+    {
+      "year": 1963,
+      "title": "The rotating solution",
+      "detail": "Kerr found the exact vacuum solution that describes a rotating black hole, nearly half a century after Schwarzschild's.",
+      "people": ["Roy Kerr"]
+    },
+    {
+      "year": 1965,
+      "title": "The first singularity theorem",
+      "detail": "Penrose proved that once a trapped surface has formed, a spacetime obeying mild energy and causality conditions cannot be geodesically complete. He received half of the 2020 Nobel Prize in Physics for this work.",
+      "people": ["Roger Penrose"]
+    },
+    {
+      "year": 1973,
+      "title": "The laws of black-hole mechanics",
+      "detail": "Bardeen, Carter and Hawking stated four laws that mirror those of thermodynamics; Bekenstein argued in the same year that the area of a horizon is a real entropy. Hawking's 1974 calculation of black-hole radiation supplied the temperature.",
+      "people": ["James Bardeen", "Brandon Carter", "Stephen Hawking", "Jacob Bekenstein"]
+    }
+  ],
+  "references": [
+    {
+      "title": "Spacetime and Geometry",
+      "authors": "Sean Carroll",
+      "year": 2004,
+      "note": "The closest match to this course in level, order and signature. The treatment of manifolds and curvature is especially clear."
+    },
+    {
+      "title": "A First Course in General Relativity",
+      "authors": "Bernard Schutz",
+      "year": 2022,
+      "note": "Third edition. The gentlest route into tensors and one-forms, with many exercises."
+    },
+    {
+      "title": "Gravitation",
+      "authors": "Charles W. Misner, Kip S. Thorne and John Archibald Wheeler",
+      "year": 1973,
+      "note": "The source of the sign conventions used here. Encyclopaedic, with an unmatched geometric picture of tensors and curvature."
+    },
+    {
+      "title": "General Relativity",
+      "authors": "Robert M. Wald",
+      "year": 1984,
+      "note": "The standard graduate text for causal structure, the singularity theorems and black-hole mechanics, stated and proved with care."
+    },
+    {
+      "title": "A Relativist's Toolkit",
+      "authors": "Eric Poisson",
+      "year": 2004,
+      "note": "Congruences, hypersurfaces and black holes, worked out in full. The place to learn how the calculations are really done."
+    },
+    {
+      "title": "Gravitational Waves, Volume 1: Theory and Experiments",
+      "authors": "Michele Maggiore",
+      "year": 2007,
+      "note": "A detailed derivation of the quadrupole formula and of the energy of gravitational waves, by both geometric and field-theoretic routes."
+    },
+    {
+      "title": "Problem Book in Relativity and Gravitation",
+      "authors": "Alan P. Lightman, William H. Press, Richard H. Price and Saul A. Teukolsky",
+      "year": 1975,
+      "note": "Nearly five hundred problems with solutions. The best source of further practice."
+    }
+  ],
+  "next": []
+}

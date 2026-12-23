@@ -93,7 +93,8 @@
           return;
         }
         // a check written as a rounded decimal (9.686, 2.5e-3) also accepts any answer that rounds to it
-        let tol = 1e-6 * Math.max(1, Math.abs(want));
+        const size = Math.abs(want);
+        let tol = 1e-6 * (size > 0 && size < 1e-3 ? size : Math.max(1, size)); // a tiny answer (2.5e-15) is judged by its own size, not against 1
         const m = /^\s*[-+]?\d*(?:\.(\d+))?(?:e([-+]?\d+))?\s*$/i.exec(expected);
         if (m && (m[1] || m[2])) tol = Math.max(tol, 0.5000001 * Math.pow(10, (m[2] ? +m[2] : 0) - (m[1] || '').length));
         const ok = Math.abs(v - want) <= tol;

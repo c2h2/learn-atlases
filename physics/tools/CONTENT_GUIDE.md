@@ -15,7 +15,7 @@ content/en/<course>/course.json    course record (structure fixed — see §2)
 content/en/<course>/<chapter>.md   one lesson per chapter, in the order listed in course.json
 ```
 
-The curriculum (18 courses, 115 chapters) is fixed in the `course.json` files. **Do not rename,
+The curriculum (19 courses, 124 chapters) is fixed in the `course.json` files. **Do not rename,
 add, remove or reorder courses or chapters**, because other lessons link to them.
 
 ## 2. course.json — what to fill in
@@ -208,7 +208,7 @@ caption: Increase $n$ and watch the error shrink — roughly like $1/n^2$ for mi
 ```
 
 The available figure types, their keys and examples are in `data/widgets.json`; each one can be
-tried live at `/a/physics/lab.php?w=<type>`. Unknown types or keys are build errors. The mechanics figures are `vector`, `motion`, `projectile`, `incline`, `springenergy`, `collision`, `rolling`, `orbit` and `hydro` (see `data/widgets.json`). `plot`, `parametric`, `oscillator` and `slopefield` are also available.
+tried live at `/a/physics/lab.php?w=<type>`. Unknown types or keys are build errors. The mechanics figures are `vector`, `motion`, `projectile`, `incline`, `springenergy`, `collision`, `rolling`, `orbit` and `hydro` (see `data/widgets.json`). `plot`, `parametric`, `oscillator` and `slopefield` are also available. The relativity figures are `grorbit`, `transport`, `deviation`, `lightcones`, `kerr`, `gwring` and `expansion`.
 
 ### 6.1 Values
 

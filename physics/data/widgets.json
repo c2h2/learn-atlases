@@ -154,6 +154,69 @@
       "example": "T: 300",
       "params": { "T": {"type": "num", "default": "300"} }
     },
+    "grorbit": {
+      "file": "relativity",
+      "title": "Orbits around a black hole",
+      "zh": "黑洞周围的轨道",
+      "desc": "The effective potential of the Schwarzschild geometry next to the orbit it produces, for a massive particle or a light ray. Lengths are in units of GM/c².",
+      "zh_desc": "史瓦西几何的有效势，以及由它决定的轨道，可选有质量粒子或光线。长度以 GM/c² 为单位。",
+      "example": "mode: particle\nL: 4.2\nr: 30",
+      "params": { "mode": {"type": "enum", "values": ["particle", "light"], "default": "particle"}, "L": {"type": "num", "default": "4.2", "desc": "angular momentum per unit mass in units of GM/c (particle)"}, "r": {"type": "num", "default": "14", "desc": "starting radius (a turning point) in units of GM/c² (particle)"}, "b": {"type": "num", "default": "5.6", "desc": "impact parameter in units of GM/c² (light)"} }
+    },
+    "transport": {
+      "file": "relativity",
+      "title": "Parallel transport on a sphere",
+      "zh": "球面上的平行移动",
+      "desc": "A tangent vector is carried round a closed loop on a sphere. It comes back turned by the area enclosed.",
+      "zh_desc": "切矢量沿球面上的闭合回路平行移动一周，回到起点时转过的角度等于回路所围的面积。",
+      "example": "loop: latitude\ntheta: 50",
+      "params": { "loop": {"type": "enum", "values": ["latitude", "triangle"], "default": "latitude"}, "theta": {"type": "num", "default": "50", "desc": "colatitude of the circle in degrees (latitude)"}, "phi": {"type": "num", "default": "90", "desc": "opening angle at the pole in degrees (triangle)"} }
+    },
+    "deviation": {
+      "file": "relativity",
+      "title": "Geodesic deviation",
+      "zh": "测地偏离",
+      "desc": "Neighbouring geodesics that start parallel on a surface of constant curvature K: they converge, stay parallel or spread.",
+      "zh_desc": "常曲率 K 曲面上初始平行的相邻测地线：会聚、保持平行或发散。",
+      "example": "K: 0.5",
+      "params": { "K": {"type": "num", "default": "0.5"} }
+    },
+    "lightcones": {
+      "file": "relativity",
+      "title": "Light cones of a black hole",
+      "zh": "黑洞的光锥",
+      "desc": "Radial light rays, light cones and a falling observer near a Schwarzschild black hole, in four coordinate systems.",
+      "zh_desc": "史瓦西黑洞附近的径向光线、光锥与下落的观测者，用四种坐标系表示。",
+      "example": "coords: eddington",
+      "params": { "coords": {"type": "enum", "values": ["schwarzschild", "eddington", "kruskal", "penrose"], "default": "eddington"}, "r": {"type": "num", "default": "3", "desc": "radius in units of GM/c² of the movable light cone"} }
+    },
+    "kerr": {
+      "file": "relativity",
+      "title": "A rotating black hole",
+      "zh": "旋转的黑洞",
+      "desc": "The horizons and the ergosphere of a Kerr black hole in cross-section, with its special orbits, as the spin changes.",
+      "zh_desc": "克尔黑洞的视界与能层的截面图，以及随自旋变化的特殊轨道。",
+      "example": "a: 0.9",
+      "params": { "a": {"type": "num", "default": "0.9", "desc": "spin a/(GM/c²), 0 to 1"}, "view": {"type": "enum", "values": ["axis", "equator"], "default": "axis", "desc": "section with the axis, or the equatorial plane"} }
+    },
+    "gwring": {
+      "file": "relativity",
+      "title": "A gravitational wave and a ring of masses",
+      "zh": "引力波与一圈检验质量",
+      "desc": "A ring of free test masses as a gravitational wave passes through the page, for plus, cross and circular polarisation.",
+      "zh_desc": "引力波垂直穿过纸面时，一圈自由检验质量的运动，可选加号、叉号和圆偏振。",
+      "example": "pol: plus\nh: 0.4",
+      "params": { "pol": {"type": "enum", "values": ["plus", "cross", "circular"], "default": "plus"}, "h": {"type": "num", "default": "0.4", "desc": "strain amplitude, hugely exaggerated"} }
+    },
+    "expansion": {
+      "file": "relativity",
+      "title": "The scale factor",
+      "zh": "尺度因子",
+      "desc": "The history a(t) of a Friedmann universe with matter, radiation and a cosmological constant, with its age and its fate.",
+      "zh_desc": "含物质、辐射和宇宙学常数的弗里德曼宇宙的膨胀史 a(t)，以及它的年龄和结局。",
+      "example": "Om: 0.31\nOL: 0.69\nOr: 0",
+      "params": { "Om": {"type": "num", "default": "0.31"}, "OL": {"type": "num", "default": "0.69"}, "Or": {"type": "num", "default": "0"}, "H0": {"type": "num", "default": "67.7", "desc": "Hubble constant in km/s/Mpc, for the times in Gyr"} }
+    },
     "boost": {
       "file": "physics",
       "title": "Velocity addition",

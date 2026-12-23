@@ -9,6 +9,7 @@ if ($one !== '' && !isset($cat[$one])) {
 }
 $GROUPS = [
     'physics' => 'Simulations',
+    'relativity' => 'Relativity',
     'calculus' => 'Graphs',
     'ode' => 'Oscillators and differential equations',
 ];
@@ -56,9 +57,9 @@ page_head($title, 'lab', ['scripts' => $scripts, 'description' => t('Every inter
     <h1 class="page-title"><?= h($title) ?></h1>
     <p class="lede"><?= h(is_zh() ? ($w['zh_desc'] ?? $w['desc']) : $w['desc']) ?></p>
   </header>
-  <div class="grid-2" style="grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start">
-    <div id="lab-out"><?= lab_figure($one, lab_cfg($cfgText), 'lab-fig') ?></div>
-    <div>
+  <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+    <div id="lab-out" style="flex:1.5 1 480px;min-width:min(100%,300px)"><?= lab_figure($one, lab_cfg($cfgText), 'lab-fig') ?></div>
+    <div style="flex:1 1 320px;min-width:0">
       <form method="get" action="lab.php">
         <input type="hidden" name="w" value="<?= h($one) ?>"><?php if (is_zh()): ?><input type="hidden" name="lang" value="zh"><?php endif; ?>
         <label class="eyebrow" for="cfg"><?= h(t('Settings')) ?></label>
