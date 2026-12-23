@@ -1,0 +1,65 @@
+{
+ "duration": 523.17,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.7,
+   "title": "What symmetry leaves"
+  },
+  {
+   "t": 60.5,
+   "title": "Curved or flat space"
+  },
+  {
+   "t": 88.87,
+   "title": "Expansion without a centre"
+  },
+  {
+   "t": 118.1,
+   "title": "Einstein’s equation"
+  },
+  {
+   "t": 151.63,
+   "title": "Was there a beginning?"
+  },
+  {
+   "t": 188.97,
+   "title": "Better labels for light"
+  },
+  {
+   "t": 220.87,
+   "title": "Redshift and momentum"
+  },
+  {
+   "t": 252.73,
+   "title": "Two horizons"
+  },
+  {
+   "t": 287.93,
+   "title": "Who can still be reached?"
+  },
+  {
+   "t": 321.83,
+   "title": "De Sitter space"
+  },
+  {
+   "t": 365.13,
+   "title": "Two puzzles"
+  },
+  {
+   "t": 412.93,
+   "title": "Inflation, a proposed answer"
+  },
+  {
+   "t": 467.87,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 494.03,
+   "title": "Summary"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "duration": 477.93,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 18.57,
+   "title": "The energy density"
+  },
+  {
+   "t": 55.3,
+   "title": "The energy–momentum tensor"
+  },
+  {
+   "t": 90.3,
+   "title": "Pressure is a flow"
+  },
+  {
+   "t": 130.4,
+   "title": "Both sides must balance"
+  },
+  {
+   "t": 183.23,
+   "title": "The Newtonian limit"
+  },
+  {
+   "t": 230.8,
+   "title": "How stiff is spacetime?"
+  },
+  {
+   "t": 250.7,
+   "title": "What the equation says"
+  },
+  {
+   "t": 297.17,
+   "title": "Pressure pulls"
+  },
+  {
+   "t": 351.5,
+   "title": "The cosmological constant"
+  },
+  {
+   "t": 405.03,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 442.43,
+   "title": "Summary"
+  }
+ ]
+}

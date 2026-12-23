@@ -1,0 +1,65 @@
+{
+ "duration": 514.83,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 20.87,
+   "title": "Once round a loop"
+  },
+  {
+   "t": 53.2,
+   "title": "Turn and area"
+  },
+  {
+   "t": 90.23,
+   "title": "The Riemann tensor"
+  },
+  {
+   "t": 126.43,
+   "title": "The sphere by hand"
+  },
+  {
+   "t": 161.4,
+   "title": "When is a space flat?"
+  },
+  {
+   "t": 192.03,
+   "title": "Two ships"
+  },
+  {
+   "t": 231.03,
+   "title": "Neighbours in free fall"
+  },
+  {
+   "t": 271.47,
+   "title": "The tide of the Earth"
+  },
+  {
+   "t": 307.87,
+   "title": "Two balls in the station"
+  },
+  {
+   "t": 342.63,
+   "title": "Twenty numbers"
+  },
+  {
+   "t": 365.53,
+   "title": "Volume and shape"
+  },
+  {
+   "t": 405.63,
+   "title": "The Bianchi identity"
+  },
+  {
+   "t": 444.43,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 476.9,
+   "title": "Summary"
+  }
+ ]
+}

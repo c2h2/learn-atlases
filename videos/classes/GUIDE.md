@@ -44,6 +44,8 @@ python3 build.py maths/linear-algebra/svd           # publishes: the class is on
   These are right as they are: abelian, Cayley, Eisenstein, echelon, Cramer, Lorentz, Michelson, Doppler, monic, bijective.
 - The letter *a* is read as the article. Write **`ay`** for the element a ("ay inverse b", "the element ay"); captions show "a". The matrix A needs nothing: build.py speaks a capital A as the letter inside a sentence, and at the start of a sentence when a word like "times", "is" or "transpose" follows. Do not begin a sentence with "A four": write "The group A four".
   Better still, use g, h, x or r where the lesson allows it.
+- Names of people and Greek letters: write them normally (Weyl, Lie, Schwarzschild, Christoffel, mu, nu). `SAID` in build.py holds the respelling of those that the voice
+  gets wrong, and the captions keep the right name. Indices are hard to follow by ear: say "the metric", "the Ricci tensor", and read out index by index only when the indices are the point.
 - For letters that are read one by one, put spaces ("S L two") and give the caption after the array:
   `SCENES.spelt = { 'S L two': 'SL₂', 'G L two': 'GL₂' };`
 
@@ -74,6 +76,8 @@ if (typeof module !== 'undefined') module.exports = SCENES;
   display formula (KaTeX; `R` is String.raw), `card(tag, body, 'thm' | 'ok' | 'warn' | 'bad')`, classes `cols col grow stack
   two four steps3 readout facts row recipe chips note small soft center sum` in `maths/assets/css/class-player.css`.
 - Colours are in `C` and keep their meaning within a class. Main objects `acc`, `g`, `o`, `b`; warnings `y`; errors `r`.
+- `globe(cx, cy, r, az, el)` is a sphere: `G.ball()`, `G.path(points, col)` (faint behind), `G.great(a, b)`, `G.vec(point, tangent, col)`; `spin(v, axis, angle)`
+  moves a point along a great circle and carries a tangent vector with it (parallel transport along that circle). For other surfaces use `space`.
 - Drawing: `plane`, `space` (3D), `grid`, `line`, `arrow`, `path`, `area`, `dot`, `curve`, `corner`, `text`, `mth`, `tip`, `cells`
   and `parens` (matrices, tables), `node` and `link` (graphs, lattices, maps between sets), `ring` (points of a polygon).
   Do not redeclare a name of the kit. Helpers for one class stay in its file.
@@ -85,6 +89,18 @@ if (typeof module !== 'undefined') module.exports = SCENES;
 - Nearly every scene has a figure. A screen of text alone is the exception; at most two in a class.
 - The title scene has a slow, faint, moving figure of the subject across the whole stage.
 - At the end of a step the picture can be read at leisure: all labels in place, none on a line or on another label.
+
+## What the checkers found most often
+
+A second agent checks every class. In the last 21 classes it found faults in each one, nearly always of these kinds; look for them yourself first.
+
+- A condition is missing or a sentence is too strong ("every", "everything", "as if there were none", "always").
+- A term is used before it is explained (trace, onto, representative, proper time of what?), or a symbol is on the screen that nobody named.
+- The figure runs ahead of the voice or behind it by more than a second, or a formula is on the screen before the voice reaches it.
+- A number, sign or direction on the screen does not match the words ("anticlockwise", "twice as fast").
+- A word that sounds like another one: "sends one to one" (one-to-one), a sentence that begins with "A three".
+- Rings, arrows and labels that vanish suddenly between two steps instead of fading; labels that lie on a line, a dot or the frame.
+- An argument with a gap that one more sentence closes. Close it, or say that the lesson page has the proof.
 
 ## Before it is finished
 

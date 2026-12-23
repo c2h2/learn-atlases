@@ -1,0 +1,57 @@
+{
+ "duration": 517.43,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.63,
+   "title": "What symmetry leaves"
+  },
+  {
+   "t": 65.83,
+   "title": "Empty space"
+  },
+  {
+   "t": 119.77,
+   "title": "Area, not distance"
+  },
+  {
+   "t": 151.63,
+   "title": "Birkhoff’s theorem"
+  },
+  {
+   "t": 188.33,
+   "title": "Mass and binding energy"
+  },
+  {
+   "t": 237.13,
+   "title": "Pressure against gravity"
+  },
+  {
+   "t": 290.37,
+   "title": "Squeezing a star"
+  },
+  {
+   "t": 319.07,
+   "title": "Buchdahl’s bound"
+  },
+  {
+   "t": 374.13,
+   "title": "A common mistake"
+  },
+  {
+   "t": 389.17,
+   "title": "The maximum mass"
+  },
+  {
+   "t": 441.53,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 472.87,
+   "title": "Summary"
+  }
+ ]
+}

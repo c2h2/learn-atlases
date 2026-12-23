@@ -1,0 +1,57 @@
+{
+ "duration": 517.87,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 17.9,
+   "title": "How fast is the light?"
+  },
+  {
+   "t": 56.17,
+   "title": "Charts and manifolds"
+  },
+  {
+   "t": 91.47,
+   "title": "What is a vector?"
+  },
+  {
+   "t": 125.3,
+   "title": "One vector, two charts"
+  },
+  {
+   "t": 169.17,
+   "title": "One-forms"
+  },
+  {
+   "t": 223.43,
+   "title": "Tensors"
+  },
+  {
+   "t": 259.77,
+   "title": "The metric"
+  },
+  {
+   "t": 312.8,
+   "title": "Minus, plus, plus, plus"
+  },
+  {
+   "t": 365.7,
+   "title": "What an observer measures"
+  },
+  {
+   "t": 408.83,
+   "title": "What coordinates cannot hide"
+  },
+  {
+   "t": 445.87,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 477.1,
+   "title": "Summary"
+  }
+ ]
+}

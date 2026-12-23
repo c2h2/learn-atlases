@@ -1,0 +1,53 @@
+{
+ "duration": 492.07,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 17.1,
+   "title": "Is it flying straight?"
+  },
+  {
+   "t": 59.2,
+   "title": "The covariant derivative"
+  },
+  {
+   "t": 109.93,
+   "title": "Christoffel symbols"
+  },
+  {
+   "t": 158.93,
+   "title": "Parallel transport"
+  },
+  {
+   "t": 193.93,
+   "title": "Once round a parallel"
+  },
+  {
+   "t": 230.23,
+   "title": "Geodesics"
+  },
+  {
+   "t": 284.8,
+   "title": "Free fall"
+  },
+  {
+   "t": 340.03,
+   "title": "Symmetry and a flight"
+  },
+  {
+   "t": 390.87,
+   "title": "Orbits around a star"
+  },
+  {
+   "t": 422.3,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 452.93,
+   "title": "Summary"
+  }
+ ]
+}

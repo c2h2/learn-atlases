@@ -1,0 +1,57 @@
+{
+ "duration": 523.5,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 13.93,
+   "title": "The Kerr metric"
+  },
+  {
+   "t": 63.57,
+   "title": "The ergosphere"
+  },
+  {
+   "t": 102.17,
+   "title": "Frame dragging"
+  },
+  {
+   "t": 149.0,
+   "title": "Orbits with and against the spin"
+  },
+  {
+   "t": 184.83,
+   "title": "The Penrose process"
+  },
+  {
+   "t": 252.37,
+   "title": "The irreducible mass"
+  },
+  {
+   "t": 299.07,
+   "title": "The area never decreases"
+  },
+  {
+   "t": 330.93,
+   "title": "Four laws"
+  },
+  {
+   "t": 363.57,
+   "title": "Black holes are hot"
+  },
+  {
+   "t": 430.73,
+   "title": "Evaporation"
+  },
+  {
+   "t": 458.63,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 489.47,
+   "title": "Summary"
+  }
+ ]
+}

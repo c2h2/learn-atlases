@@ -65,15 +65,25 @@ def fetch(text):
 # A capital A is a symbol inside a sentence, and at its start when one of these words follows; the voice reads it as the article "a"
 SYMBOL_A = re.compile(r"(?:(?<![.?!] )(?<!^)\bA\b|\bA\b(?= (?:times|plus|minus|equals|squared|cubed|transpose|inverse|has|is|carries|takes|moves|sends|maps|[b-z])\b|[,.;:?]))")
 
+# Names and Greek letters that the voice gets wrong (measured by comparing sounds), and what it is given instead. The captions get
+# the names back one by one in their order, because "new" and "Lee" are also words of their own.
+SAID = {'mu': 'mew', 'nu': 'new', 'eta': 'eeta', '(?:xi|ksai)': 'zai', 'Weyl': 'Vile', 'Lie': 'Lee', 'Ricci': 'Reechy', 'Levi[- ]Civita': 'Levvy Chivvita', 'Chandrasekhar': 'Chandra Shaykar', 'Szekeres': 'Seckeresh', 'Buchdahl': 'Bookdahl', 'Volkoff': 'Volcoff'}
+
 def speak(text):
     """Letters: the matrix A is spoken as "ay", like the element a, and the captions get the letter back in the right case.
     After a single letter ("the columns of P. Keep ...") the voice sometimes takes the full stop for an abbreviation and
     runs on; the captions show it. A line break makes it stop."""
     said = SYMBOL_A.sub(lambda m: 'Ay' if m.start() == 0 or text[:m.start()].rstrip()[-1] in '.?!' else 'ay', text)
     letters = iter(['A' if m[0] == 'A' else 'a' for m in re.finditer(r"\b[Aa]y\b|" + SYMBOL_A.pattern, text)])
+    names = {t: iter(re.findall(rf'\b(?:{w}|{t})\b', text)) for w, t in SAID.items()}
+    for w, t in SAID.items(): said = re.sub(rf'\b{w}\b', t, said)
     pcm, cues = fetch(said)
     if any(re.search(r'\b(?:[A-Za-z]|[Aa]y)\. [A-Z]', c[2]) for c in cues): pcm, cues = fetch(re.sub(r'\b([A-Za-z]|[Aa]y)\. (?=[A-Z])', r'\1.\n', said))
-    return pcm, [[a, b, re.sub(r'\b[Aa]y\b', lambda m: next(letters), t)] for a, b, t in cues]
+    def right(c):
+        c = re.sub(r'\b[Aa]y\b', lambda m: next(letters), c)
+        for t, its in names.items(): c = re.sub(rf'\b{t}\b', lambda m: next(its), c)
+        return c
+    return pcm, [[a, b, right(t)] for a, b, t in cues]
 
 flat = [(i, j, say) for i, sc in enumerate(scenes) for j, say in enumerate(sc['steps'])]
 slot = open(AUD / f'.slot{os.getpid() % 3}', 'w'); fcntl.flock(slot, fcntl.LOCK_EX)   # at most three builds at a time talk to the speech service

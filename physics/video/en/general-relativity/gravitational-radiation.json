@@ -1,0 +1,65 @@
+{
+ "duration": 513.87,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.4,
+   "title": "A small disturbance"
+  },
+  {
+   "t": 32.5,
+   "title": "Wave or only coordinates?"
+  },
+  {
+   "t": 73.23,
+   "title": "Two polarisations"
+  },
+  {
+   "t": 92.67,
+   "title": "A ring of free masses"
+  },
+  {
+   "t": 141.33,
+   "title": "A detector"
+  },
+  {
+   "t": 179.77,
+   "title": "Which sources radiate?"
+  },
+  {
+   "t": 228.33,
+   "title": "The quadrupole formula"
+  },
+  {
+   "t": 264.63,
+   "title": "Do the waves carry energy?"
+  },
+  {
+   "t": 306.13,
+   "title": "The power of a source"
+  },
+  {
+   "t": 338.67,
+   "title": "The orbit shrinks"
+  },
+  {
+   "t": 371.57,
+   "title": "The binary pulsar"
+  },
+  {
+   "t": 408.1,
+   "title": "The first signal"
+  },
+  {
+   "t": 447.9,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 477.5,
+   "title": "Summary"
+  }
+ ]
+}

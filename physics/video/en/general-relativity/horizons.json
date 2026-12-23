@@ -1,0 +1,53 @@
+{
+ "duration": 512.37,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.23,
+   "title": "Light cones that tip"
+  },
+  {
+   "t": 68.3,
+   "title": "A surface made of light"
+  },
+  {
+   "t": 97.9,
+   "title": "A falling traveller"
+  },
+  {
+   "t": 154.7,
+   "title": "The whole map"
+  },
+  {
+   "t": 212.13,
+   "title": "Penrose diagrams"
+  },
+  {
+   "t": 267.2,
+   "title": "A star collapses"
+  },
+  {
+   "t": 305.03,
+   "title": "Eighty-five seconds"
+  },
+  {
+   "t": 362.0,
+   "title": "Trapped surfaces"
+  },
+  {
+   "t": 392.03,
+   "title": "Penrose’s theorem"
+  },
+  {
+   "t": 444.3,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 474.3,
+   "title": "Summary"
+  }
+ ]
+}
