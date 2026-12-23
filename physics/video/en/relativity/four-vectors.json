@@ -1,0 +1,61 @@
+{
+ "duration": 503.13,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.47,
+   "title": "What stays the same?"
+  },
+  {
+   "t": 58.23,
+   "title": "Why it stays the same"
+  },
+  {
+   "t": 102.57,
+   "title": "Three kinds of separation"
+  },
+  {
+   "t": 133.3,
+   "title": "Which event came first?"
+  },
+  {
+   "t": 176.53,
+   "title": "Proper time along a path"
+  },
+  {
+   "t": 206.13,
+   "title": "The four-velocity"
+  },
+  {
+   "t": 245.37,
+   "title": "Speeds that add"
+  },
+  {
+   "t": 273.03,
+   "title": "Energy, momentum and mass"
+  },
+  {
+   "t": 318.63,
+   "title": "A particle decays"
+  },
+  {
+   "t": 362.73,
+   "title": "The same decay from the lab"
+  },
+  {
+   "t": 393.3,
+   "title": "Collisions and new particles"
+  },
+  {
+   "t": 441.97,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 467.63,
+   "title": "Summary"
+  }
+ ]
+}

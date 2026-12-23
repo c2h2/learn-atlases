@@ -1,6 +1,6 @@
-/* Made by /videos/maths-linear-algebra/build.py from kit.js and scenes/spectral-theorem.js: change those, not this file. */
+/* Made by /videos/classes/build.py from kit.js and scenes/maths/linear-algebra/spectral-theorem.js: change those, not this file. */
 (() => {
-/* Drawing kit shared by the class videos of maths/linear-algebra (scenes/<chapter>.js).
+/* Drawing kit shared by the class videos on the lesson pages (scenes/<atlas>/<course>/<chapter>.js). GUIDE.md says how to use it.
  *
  * Figures are SVG strings, drawn again for every frame that moves. `plane` maps data coordinates to pixels of a
  * flat figure, `space` does it for a figure in three dimensions (z up, seen from azimuth az and elevation el).
@@ -77,9 +77,10 @@ function text(x, y, s, col = C.ink, size = 20, anchor = 'middle', extra = '') {
 }
 /** Maths in a figure, in KaTeX's own fonts: *v* is a bold vector, /x/ an italic letter, _{1} and ^{2} go below and above. */
 function mth(x, y, s, col = C.ink, size = 26, anchor = 'middle', extra = '') {
-  const t = s.replace(/\*(\S+?)\*/g, '<tspan font-weight="700">$1</tspan>').replace(/\/([^/<>]+?)\//g, '<tspan font-family="KaTeX_Math" font-style="italic">$1</tspan>')
+  const t = String(s).replace(/\^\{\u2032\}/g, '\u2032').replace(/\*(\S+?)\*/g, '<tspan font-weight="700">$1</tspan>').replace(/\/([^/<>]+?)\//g, '<tspan font-family="KaTeX_Math" font-style="italic">$1</tspan>')
     .replace(/_\{(.*?)\}/g, `<tspan dy="${size * 0.22}" font-size="${size * 0.7}">$1</tspan><tspan dy="${-size * 0.22}">&#8203;</tspan>`)
-    .replace(/\^\{(.*?)\}/g, `<tspan dy="${-size * 0.36}" font-size="${size * 0.7}">$1</tspan><tspan dy="${size * 0.36}">&#8203;</tspan>`);
+    .replace(/\^\{(.*?)\}/g, `<tspan dy="${-size * 0.36}" font-size="${size * 0.7}">$1</tspan><tspan dy="${size * 0.36}">&#8203;</tspan>`)
+    .replace(/\u2032/g, `<tspan dy="${-size * 0.36}" font-size="${size * 0.7}" font-family="KaTeX_Main" font-style="normal">\u2032</tspan><tspan dy="${size * 0.36}">&#8203;</tspan>`);
   return `<text x="${n2(x)}" y="${n2(y)}" fill="${col}" font-size="${size}" text-anchor="${anchor}" font-family="KaTeX_Main, serif" paint-order="stroke" stroke="${C.bg}" stroke-width="6" stroke-linejoin="round" ${extra}>${t}</text>`;
 }
 /** A one-letter vector with a hat. */
@@ -97,6 +98,39 @@ const say = (root, sel, t) => { const e = root.querySelector(sel); if (e) e.text
 const minus = s => String(s).replace(/-/g, '−');
 const fx = (x, d = 2) => minus((Math.abs(x) < 0.5 * Math.pow(10, -d) ? 0 : x).toFixed(d));
 
+/** Cells of a matrix, a table or a tile puzzle, from the corner (x, y). `rows` holds the entries (mth markup, or null for
+ *  an empty place); fill, ink, op, dx and dy are functions of (i, j): colour behind, colour of the entry, opacity, shift. */
+function cells(x, y, rows, { w = 64, h = w, gap = 4, size = 26, rx = 7, fill = () => null, ink = () => C.ink, op = () => 1, dx = () => 0, dy = () => 0 } = {}) {
+  return rows.map((r, i) => r.map((s, j) => {
+    const a = op(i, j); if (s === null || a <= 0) return '';
+    const X = x + j * (w + gap) + dx(i, j), Y = y + i * (h + gap) + dy(i, j), f = fill(i, j);
+    return `<g opacity="${a.toFixed(3)}">${f ? `<rect x="${n2(X)}" y="${n2(Y)}" width="${w}" height="${h}" rx="${rx}" fill="${f}"/>` : ''}${mth(X + w / 2, Y + h / 2 + size * 0.34, minus(s), ink(i, j), size, 'middle', 'stroke="none"').replace('stroke="#131722" stroke-width="6" ', '')}</g>`;
+  }).join('')).join('');
+}
+/** The round brackets of a matrix whose cells fill w x h from (x, y). */
+function parens(x, y, w, h, col = C.ink, wd = 3) {
+  const d = Math.min(16, h * 0.13), side = (X, k) => `<path d="M${n2(X)} ${n2(y)} q${n2(k * d)} ${n2(h / 2)} 0 ${n2(h)}" fill="none" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"/>`;
+  return side(x - 5, -1.6) + side(x + w + 5, 1.6);
+}
+/** A labelled disc of a graph, a lattice or a set, at pixels [x, y]. */
+function node(q, s, { r = 26, fill = '#1d2336', ring = C.ink3, ink = C.ink, size = 24, op = 1, wd = 2 } = {}) {
+  return op <= 0 ? '' : `<g opacity="${op}"><circle cx="${n2(q[0])}" cy="${n2(q[1])}" r="${r}" fill="${fill}" stroke="${ring}" stroke-width="${wd}"/>${mth(q[0], q[1] + size * 0.34, s, ink, size).replace('stroke="#131722" stroke-width="6" ', '')}</g>`;
+}
+/** The edge between two discs, from rim to rim; bend it by `bend` pixels, end it with an arrowhead if `head`. */
+function link(a, b, col = C.ink3, wd = 3, { r = 26, bend = 0, head = false, op = 1, extra = '' } = {}) {
+  if (op <= 0) return '';
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, ux = (b[0] - a[0]) / L, uy = (b[1] - a[1]) / L, c = [(a[0] + b[0]) / 2 + uy * bend * 2, (a[1] + b[1]) / 2 - ux * bend * 2];
+  const da = unit(add(c, a, -1)), db = unit(add(c, b, -1)), hl = head ? wd * 3.6 : 0, s = add(a, da, r), tipAt = add(b, db, r + 2), e = add(tipAt, db, hl * 0.8), w = [-db[1] * hl * 0.45, db[0] * hl * 0.45], f = add(tipAt, db, hl);
+  return `<g opacity="${op}"><path d="M${n2(s[0])} ${n2(s[1])} Q${n2(c[0])} ${n2(c[1])} ${n2(e[0])} ${n2(e[1])}" fill="none" stroke="${col}" stroke-width="${wd}" stroke-linecap="round" ${extra}/>${head ? `<polygon points="${n2(tipAt[0])},${n2(tipAt[1])} ${n2(f[0] + w[0])},${n2(f[1] + w[1])} ${n2(f[0] - w[0])},${n2(f[1] - w[1])}" fill="${col}"/>` : ''}</g>`;
+}
+/** n points on a circle around c, the first one at angle a0 (up), the others anticlockwise in a y-up picture. */
+const ring = (n, r = 1, c = [0, 0], a0 = Math.PI / 2) => Array.from({ length: n }, (_, k) => [c[0] + r * Math.cos(a0 + TAU * k / n), c[1] + r * Math.sin(a0 + TAU * k / n)]);
+
+// ---- things that happen inside a step ----
+const figs = (root, ...s) => root.querySelectorAll('.fig').forEach((f, i) => { if (s[i] !== undefined) f.innerHTML = s[i]; });
+const late = (root, step, u) => root.querySelectorAll('[data-at]').forEach(n => { const [k, a] = n.dataset.at.split(':').map(Number); n.style.opacity = step > k ? 1 : step < k ? 0 : n2(go(u, a, a + 0.04)); });
+const during = (u, a, b) => go(u, a, a + 0.03) * (1 - go(u, b - 0.03, b));   // 1 between a and b, 0 outside
+
 // ---- the page around a figure ----
 const head = (n, title) => `<div class="eyebrow"><b>${n}</b>${title}</div>`;
 const esc = s => s.replace(/&(?!lt;)/g, '&amp;').replace(/</g, '&lt;');
@@ -104,16 +138,16 @@ const m = s => `<span class="m">${esc(s)}</span>`;                              
 const M = (s, size = 0) => `<div class="M"${size ? ` style="font-size:${size}px"` : ''}>${esc(s)}</div>`;   // display formula
 const col = (c, s) => R`\textcolor{${c}}{${s}}`;
 const card = (tag, body, cls = '', at = '') => `<div class="card ${cls}" ${at}>${tag ? `<div class="tag">${tag}</div>` : ''}${body}</div>`;
-const title = (n, h, sub) => `<div class="fig bg"></div><div class="shade"></div><div class="ttl"><div class="kicker">Maths Atlas · Linear Algebra · Chapter ${n}</div><h1>${h}</h1><p>${sub}</p></div>`;
+const title = (n, h, sub, course = 'Linear Algebra', atlas = 'Maths Atlas') => `<div class="fig bg"></div><div class="shade"></div><div class="ttl"><div class="kicker">${atlas} · ${course} · Chapter ${n}</div><h1>${h}</h1><p>${sub}</p></div>`;
 const T = R`^{\mathsf T}`, bf = s => R`\mathbf{${s}}`;
 const pm = (...rows) => R`\begin{pmatrix}` + rows.join(R`\\`) + R`\end{pmatrix}`;
 
-if (typeof module !== 'undefined') module.exports = { R, C, clamp, ease, lerp, seg, go, TAU, RAD, mul, mix, matmul, rot, I2, dotp, add, scl, len, unit, plane, PX, space, svg, line, DASH, grid, arrow, path, area, dot, curve, corner, text, mth, hat, tip, put, say, minus, fx, head, m, M, col, card, title, T, bf, pm };
+if (typeof module !== 'undefined') module.exports = { R, C, clamp, ease, lerp, seg, go, TAU, RAD, mul, mix, matmul, rot, I2, dotp, add, scl, len, unit, plane, PX, space, svg, line, DASH, grid, arrow, path, area, dot, curve, corner, text, mth, hat, tip, cells, parens, node, link, ring, figs, late, during, put, say, minus, fx, head, m, M, col, card, title, T, bf, pm };
 
 /* Class video for maths/linear-algebra/spectral-theorem: the scenes, their narration and their drawings.
  * The conventions (data-s, data-u, data-hl, draw, anim) are described in inner-products.js.
  */
-if (typeof require !== 'undefined') Object.assign(globalThis, require('../kit.js'));
+if (typeof require !== 'undefined') Object.assign(globalThis, require('../../../kit.js'));
 
 const q2 = (A, x) => dotp(x, mul(A, x));
 const sq = (T, n, w, c, p) => { let o = ''; for (let k = -n; k <= n; k++) { const a = mul(T, [k, -n]), b = mul(T, [k, n]), d = mul(T, [-n, k]), e = mul(T, [n, k]); o += line(p, ...a, ...b, c, w) + line(p, ...d, ...e, c, w); } return o; };

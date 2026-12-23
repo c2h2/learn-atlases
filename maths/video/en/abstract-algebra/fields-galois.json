@@ -1,0 +1,65 @@
+{
+ "duration": 490.47,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.03,
+   "title": "Growing a field"
+  },
+  {
+   "t": 49.2,
+   "title": "The cube root of two"
+  },
+  {
+   "t": 80.1,
+   "title": "The tower law"
+  },
+  {
+   "t": 105.9,
+   "title": "Ruler and compass"
+  },
+  {
+   "t": 139.8,
+   "title": "The splitting field"
+  },
+  {
+   "t": 174.07,
+   "title": "Symmetries of a field"
+  },
+  {
+   "t": 217.0,
+   "title": "The Galois group"
+  },
+  {
+   "t": 244.43,
+   "title": "The fundamental theorem"
+  },
+  {
+   "t": 295.33,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 328.73,
+   "title": "Solvable by radicals"
+  },
+  {
+   "t": 364.6,
+   "title": "Where the chain stops"
+  },
+  {
+   "t": 390.37,
+   "title": "A quintic without a formula"
+  },
+  {
+   "t": 443.33,
+   "title": "Summary"
+  },
+  {
+   "t": 469.93,
+   "title": "The end of the course"
+  }
+ ]
+}

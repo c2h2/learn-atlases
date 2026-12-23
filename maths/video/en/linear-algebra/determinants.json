@@ -1,0 +1,65 @@
+{
+ "duration": 496.2,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.93,
+   "title": "Signed area"
+  },
+  {
+   "t": 70.43,
+   "title": "Three properties"
+  },
+  {
+   "t": 111.97,
+   "title": "Every size"
+  },
+  {
+   "t": 151.53,
+   "title": "Row operations"
+  },
+  {
+   "t": 179.9,
+   "title": "A worked example"
+  },
+  {
+   "t": 220.53,
+   "title": "Can you undo it?"
+  },
+  {
+   "t": 249.53,
+   "title": "The product rule"
+  },
+  {
+   "t": 282.27,
+   "title": "Two common mistakes"
+  },
+  {
+   "t": 313.63,
+   "title": "Expanding along a row"
+  },
+  {
+   "t": 341.03,
+   "title": "Cramer’s rule"
+  },
+  {
+   "t": 383.67,
+   "title": "Volume"
+  },
+  {
+   "t": 409.33,
+   "title": "Polar coordinates"
+  },
+  {
+   "t": 428.87,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 457.83,
+   "title": "Summary"
+  }
+ ]
+}

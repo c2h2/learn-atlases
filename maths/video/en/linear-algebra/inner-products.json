@@ -1,5 +1,5 @@
 {
- "duration": 467.97,
+ "duration": 470.77,
  "chapters": [
   {
    "t": 0.0,
@@ -14,55 +14,55 @@
    "title": "Inner products"
   },
   {
-   "t": 69.1,
+   "t": 70.0,
    "title": "The angle between two functions"
   },
   {
-   "t": 98.0,
+   "t": 98.9,
    "title": "The Cauchy–Schwarz inequality"
   },
   {
-   "t": 134.17,
+   "t": 136.03,
    "title": "Orthogonal bases"
   },
   {
-   "t": 179.37,
+   "t": 181.23,
    "title": "Orthogonal matrices"
   },
   {
-   "t": 201.8,
+   "t": 203.67,
    "title": "Orthogonal complements"
   },
   {
-   "t": 220.93,
+   "t": 222.87,
    "title": "Projection and the closest point"
   },
   {
-   "t": 267.9,
+   "t": 269.83,
    "title": "The Gram–Schmidt process"
   },
   {
-   "t": 294.13,
+   "t": 296.07,
    "title": "The QR factorisation"
   },
   {
-   "t": 328.73,
+   "t": 330.67,
    "title": "The projection matrix"
   },
   {
-   "t": 357.8,
+   "t": 360.6,
    "title": "Try one yourself"
   },
   {
-   "t": 385.2,
+   "t": 388.0,
    "title": "Best approximation of a function"
   },
   {
-   "t": 416.47,
+   "t": 419.27,
    "title": "Fourier series"
   },
   {
-   "t": 435.37,
+   "t": 438.17,
    "title": "Summary"
   }
  ]

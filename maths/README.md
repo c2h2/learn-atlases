@@ -81,8 +81,8 @@ A lesson shows a class video when `video/<lang>/<course>/<chapter>.*` exists. Th
 
 - drawn live: `.js` (the scenes, the times of the steps, the captions), `.mp3` (the voice) and `.json` (the chapter
   list). The browser draws the scenes as SVG and HTML while the voice plays, so they are sharp at every size. Change the
-  scenes in `/videos/maths-linear-algebra/scenes/`, then publish them again:
-  `python3 build.py svd`, checked with `node check.js svd`.
+  scenes in `/videos/classes/scenes/maths/<course>/` (how to write them: `GUIDE.md` there), then publish them again:
+  `python3 build.py maths/linear-algebra/svd`, checked with `node check.js maths/linear-algebra/svd`.
 - a film: `.mp4` with `.vtt`, `.jpg` and `.json` (`/videos/maths-eigenvalues/`). Films are not kept in git.
 
 ## Writing

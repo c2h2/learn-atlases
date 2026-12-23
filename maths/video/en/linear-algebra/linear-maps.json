@@ -1,0 +1,61 @@
+{
+ "duration": 490.23,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.4,
+   "title": "Two rules"
+  },
+  {
+   "t": 54.57,
+   "title": "Linear or not?"
+  },
+  {
+   "t": 91.87,
+   "title": "A basis decides everything"
+  },
+  {
+   "t": 128.33,
+   "title": "Reading the matrix"
+  },
+  {
+   "t": 155.23,
+   "title": "One after the other"
+  },
+  {
+   "t": 184.07,
+   "title": "Kernel and image"
+  },
+  {
+   "t": 225.3,
+   "title": "Rank and nullity"
+  },
+  {
+   "t": 263.3,
+   "title": "A worked example"
+  },
+  {
+   "t": 306.47,
+   "title": "The matrix of a map"
+  },
+  {
+   "t": 350.47,
+   "title": "Choosing a good basis"
+  },
+  {
+   "t": 391.47,
+   "title": "Changing the basis"
+  },
+  {
+   "t": 434.03,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 458.07,
+   "title": "Summary"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "duration": 476.43,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.57,
+   "title": "Events and worldlines"
+  },
+  {
+   "t": 49.8,
+   "title": "The light cone"
+  },
+  {
+   "t": 81.1,
+   "title": "The axes of a second frame"
+  },
+  {
+   "t": 144.47,
+   "title": "The scales on the axes"
+  },
+  {
+   "t": 193.93,
+   "title": "Lines of simultaneity"
+  },
+  {
+   "t": 220.7,
+   "title": "Slow clocks"
+  },
+  {
+   "t": 254.53,
+   "title": "Short rods"
+  },
+  {
+   "t": 284.03,
+   "title": "The twins"
+  },
+  {
+   "t": 324.27,
+   "title": "Before, after, or neither"
+  },
+  {
+   "t": 361.6,
+   "title": "Why no signal outruns light"
+  },
+  {
+   "t": 402.27,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 436.13,
+   "title": "Summary"
+  }
+ ]
+}

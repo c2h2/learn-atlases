@@ -1,0 +1,61 @@
+{
+ "duration": 511.83,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 13.33,
+   "title": "What is a ring?"
+  },
+  {
+   "t": 56.8,
+   "title": "The Gaussian integers"
+  },
+  {
+   "t": 83.73,
+   "title": "Units and zero divisors"
+  },
+  {
+   "t": 126.73,
+   "title": "Integral domains and fields"
+  },
+  {
+   "t": 152.6,
+   "title": "When is Z mod n a field?"
+  },
+  {
+   "t": 205.53,
+   "title": "Ring homomorphisms"
+  },
+  {
+   "t": 230.73,
+   "title": "Ideals"
+  },
+  {
+   "t": 276.27,
+   "title": "Quotient rings"
+  },
+  {
+   "t": 319.43,
+   "title": "The first isomorphism theorem"
+  },
+  {
+   "t": 348.47,
+   "title": "A field with five elements"
+  },
+  {
+   "t": 392.37,
+   "title": "Prime and maximal ideals"
+  },
+  {
+   "t": 448.67,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 476.33,
+   "title": "Summary"
+  }
+ ]
+}

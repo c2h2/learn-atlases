@@ -1,0 +1,65 @@
+{
+ "duration": 505.9,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.7,
+   "title": "Three points, three equations"
+  },
+  {
+   "t": 48.33,
+   "title": "Lines that meet"
+  },
+  {
+   "t": 79.97,
+   "title": "Planes in space"
+  },
+  {
+   "t": 107.07,
+   "title": "Reading by columns"
+  },
+  {
+   "t": 138.6,
+   "title": "Row operations"
+  },
+  {
+   "t": 181.13,
+   "title": "A common mistake"
+  },
+  {
+   "t": 197.63,
+   "title": "Gaussian elimination"
+  },
+  {
+   "t": 274.23,
+   "title": "Two standard forms"
+  },
+  {
+   "t": 292.73,
+   "title": "Free variables"
+  },
+  {
+   "t": 341.4,
+   "title": "None, one or infinitely many"
+  },
+  {
+   "t": 372.5,
+   "title": "The shape of the solutions"
+  },
+  {
+   "t": 407.63,
+   "title": "Balancing a reaction"
+  },
+  {
+   "t": 442.13,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 468.13,
+   "title": "Summary"
+  }
+ ]
+}

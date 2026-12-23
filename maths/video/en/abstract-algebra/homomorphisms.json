@@ -1,0 +1,65 @@
+{
+ "duration": 501.97,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 13.73,
+   "title": "Maps that respect products"
+  },
+  {
+   "t": 45.83,
+   "title": "Examples you know"
+  },
+  {
+   "t": 75.4,
+   "title": "The kernel"
+  },
+  {
+   "t": 113.47,
+   "title": "All maps from ℤ₁₂ to ℤ₃₀"
+  },
+  {
+   "t": 159.1,
+   "title": "Normal subgroups"
+  },
+  {
+   "t": 192.1,
+   "title": "Left and right cosets"
+  },
+  {
+   "t": 238.5,
+   "title": "The quotient group"
+  },
+  {
+   "t": 281.9,
+   "title": "Why N must be normal"
+  },
+  {
+   "t": 320.73,
+   "title": "The first isomorphism theorem"
+  },
+  {
+   "t": 362.93,
+   "title": "Two quotients to remember"
+  },
+  {
+   "t": 397.27,
+   "title": "A quotient is not a subgroup"
+  },
+  {
+   "t": 415.63,
+   "title": "Subgroups of a quotient"
+  },
+  {
+   "t": 443.6,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 472.23,
+   "title": "Summary"
+  }
+ ]
+}

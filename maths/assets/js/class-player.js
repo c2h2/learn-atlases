@@ -1,7 +1,7 @@
 /* The class player: a narrated class drawn live on the lesson page. No film: the scenes are SVG and HTML, drawn again
    for every frame while the narration plays, so they are sharp at every size.
    A class is video/<lang>/<course>/<chapter>.js (scenes, times of the steps, captions) and .mp3 (the voice), both made
-   by /videos/maths-linear-algebra/build.py. The <audio> element of the page is the clock; lesson.js drives it from the
+   by /videos/classes/build.py. The <audio> element of the page is the clock; lesson.js drives it from the
    chapter buttons. Everything visible lives in a shadow root, so the styles of the page and of the class do not meet. */
 (() => {
   'use strict';

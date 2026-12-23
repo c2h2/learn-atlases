@@ -1,5 +1,5 @@
 /* The class player (class-player.js): scenes of 1280 x 720 pixels, scaled to the width of the page. Loaded inside the
-   player's shadow root on a lesson page, and by /videos/maths-linear-algebra/preview.html. Always dark, like a film. */
+   player's shadow root on a lesson page, and by /videos/classes/preview.html. Always dark, like a film. */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 .stage { position: absolute; left: 0; top: 0; width: 1280px; height: 720px; overflow: hidden; transform-origin: 0 0; background: #0f121a; font-family: Archivo, sans-serif; color: #edeff5; font-size: 25px; line-height: 1.4; text-align: left; -webkit-font-smoothing: antialiased; }
 .scene { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 34px 56px 30px; background: radial-gradient(1200px 700px at 20% -10%, #1a1f33 0%, #0f121a 60%); }
@@ -20,6 +20,7 @@
 .stack.tight { gap: 20px; padding-top: 0; }
 .card { background: #161b29; border: 1.5px solid #2a3040; border-radius: 14px; padding: 16px 24px; }
 .card .tag { font-size: 16px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #8a7ff0; margin-bottom: 6px; }
+.card .tag .katex { text-transform: none; }
 .card.thm { border-color: #4d4594; background: #18172e; }
 .card.warn { border-color: #6b5320; background: #211c12; } .card.warn .tag { color: #e3b341; }
 .card.ok { border-color: #1f6b52; } .card.ok .tag { color: #2ac48d; }

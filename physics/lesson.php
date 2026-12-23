@@ -22,8 +22,13 @@ $next = $chapters[$i + 1] ?? null;
 $idx = ma_index();
 $stats = $idx['chapters']["$cslug/$lslug"] ?? [];
 
+$video = $lesson ? ma_video($cslug, $lslug) : null;
+
 // figure scripts for the types used on this page
 $scripts = ['assets/js/lesson.js'];
+if ($video && $video['live']) {
+    $scripts[] = 'assets/js/class-player.js';
+}
 if ($lesson && $lesson['widgets']) {
     $cat = read_json(MA_DATA . '/widgets.json')['types'] ?? [];
     $files = [];
@@ -69,6 +74,30 @@ page_head($titlePlain . ' · ' . md_plain($course['title']), '', ['scripts' => $
     <p class="callout"><?= h(t('This chapter is being written. The outline below shows where it fits in the course.')) ?></p>
   <?php else: ?>
     <?php if (is_zh() && $lesson['src_lang'] === 'en'): ?><p class="callout" lang="zh-CN">本章的中文版尚未完成，下面显示英文原文。界面、目录和课程信息均已翻译。</p><?php endif; ?>
+    <?php if ($video): ?>
+  <figure class="lesson-video" lang="<?= h(LANGS[$video['lang']]['html']) ?>">
+    <?php if ($video['live']): ?>
+    <div class="class-player" data-key="<?= h($video['key']) ?>" data-src="<?= h($video['src']) ?>" data-duration="<?= h((string)$video['duration']) ?>" data-css="<?= h(asset('assets/css/class-player.css')) ?>" data-katex="<?= h(asset('assets/vendor/katex/katex.min.js')) ?>" data-katex-css="<?= h(asset('assets/vendor/katex/katex-swap.min.css')) ?>" tabindex="-1">
+      <audio controls preload="metadata" src="<?= h($video['voice']) ?>"></audio>
+    </div>
+    <?php else: ?>
+    <video controls playsinline preload="metadata" width="<?= $video['width'] ?>" height="<?= $video['height'] ?>"<?= $video['poster'] ? ' poster="' . h($video['poster']) . '"' : '' ?>>
+      <source src="<?= h($video['src']) ?>" type="video/mp4">
+      <?php if ($video['captions']): ?><track kind="captions" srclang="<?= h(LANGS[$video['lang']]['html']) ?>" label="<?= h(LANGS[$video['lang']]['name'] ?? $video['lang']) ?>" src="<?= h($video['captions']) ?>"><?php endif; ?>
+    </video>
+    <?php endif; ?>
+    <figcaption lang="<?= h(LANGS[lang()]['html']) ?>">
+      <div class="video-head"><b><?= h(t('Class video')) ?></b><span><?= h(t('%d min', max(1, (int)round($video['duration'] / 60)))) ?><?= $video['live'] ? '' : ' · ' . (int)$video['height'] . 'p' ?><?= $video['lang'] !== lang() ? ' · ' . h(t('in English, with captions')) : '' ?></span></div>
+      <?php if ($video['chapters']): ?>
+      <ol class="video-chapters" lang="<?= h(LANGS[$video['lang']]['html']) ?>">
+        <?php foreach ($video['chapters'] as $vc): $vt = (int)floor((float)$vc['t']); ?>
+        <li><button type="button" data-seek="<?= h((string)$vc['t']) ?>"><span><?= sprintf('%d:%02d', intdiv($vt, 60), $vt % 60) ?></span><?= h($vc['title']) ?></button></li>
+        <?php endforeach; ?>
+      </ol>
+      <?php endif; ?>
+    </figcaption>
+  </figure>
+    <?php endif; ?>
   <div class="lesson-layout">
     <aside class="lesson-toc" aria-label="<?= h(t('On this page')) ?>">
       <div class="toc-toggle"><button type="button" aria-expanded="false"><?= h(t('Contents')) ?></button></div>

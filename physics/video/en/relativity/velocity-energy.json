@@ -1,0 +1,57 @@
+{
+ "duration": 476.97,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.13,
+   "title": "Adding velocities"
+  },
+  {
+   "t": 61.73,
+   "title": "All velocities"
+  },
+  {
+   "t": 96.23,
+   "title": "The Doppler shift"
+  },
+  {
+   "t": 149.0,
+   "title": "Testing momentum"
+  },
+  {
+   "t": 206.07,
+   "title": "Equal kicks"
+  },
+  {
+   "t": 238.8,
+   "title": "Kinetic energy"
+  },
+  {
+   "t": 275.6,
+   "title": "Rest energy"
+  },
+  {
+   "t": 307.0,
+   "title": "Energy, momentum, mass"
+  },
+  {
+   "t": 342.1,
+   "title": "A worked example"
+  },
+  {
+   "t": 375.67,
+   "title": "Electron meets positron"
+  },
+  {
+   "t": 406.93,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 440.6,
+   "title": "Summary"
+  }
+ ]
+}

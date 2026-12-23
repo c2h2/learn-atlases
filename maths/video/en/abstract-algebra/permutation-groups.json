@@ -1,0 +1,65 @@
+{
+ "duration": 518.03,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.87,
+   "title": "Rearranging a set"
+  },
+  {
+   "t": 50.87,
+   "title": "Products, from right to left"
+  },
+  {
+   "t": 85.87,
+   "title": "Follow the arrows"
+  },
+  {
+   "t": 134.53,
+   "title": "The order"
+  },
+  {
+   "t": 167.3,
+   "title": "Even or odd?"
+  },
+  {
+   "t": 203.13,
+   "title": "Signs multiply"
+  },
+  {
+   "t": 234.17,
+   "title": "The sign of a cycle"
+  },
+  {
+   "t": 270.07,
+   "title": "The alternating group"
+  },
+  {
+   "t": 304.0,
+   "title": "The fifteen puzzle"
+  },
+  {
+   "t": 339.33,
+   "title": "Symmetries of a square"
+  },
+  {
+   "t": 386.97,
+   "title": "Rotations and reflections"
+  },
+  {
+   "t": 420.5,
+   "title": "Cayley’s theorem"
+  },
+  {
+   "t": 457.47,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 482.37,
+   "title": "Summary"
+  }
+ ]
+}

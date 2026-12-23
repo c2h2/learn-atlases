@@ -1,0 +1,61 @@
+{
+ "duration": 457.9,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 12.77,
+   "title": "A group inside a group"
+  },
+  {
+   "t": 41.97,
+   "title": "Subgroup tests"
+  },
+  {
+   "t": 83.9,
+   "title": "Three examples"
+  },
+  {
+   "t": 127.57,
+   "title": "Two subgroups together"
+  },
+  {
+   "t": 142.23,
+   "title": "The order of an element"
+  },
+  {
+   "t": 182.53,
+   "title": "Orders in U(15)"
+  },
+  {
+   "t": 211.3,
+   "title": "Cyclic groups"
+  },
+  {
+   "t": 244.47,
+   "title": "Which elements generate?"
+  },
+  {
+   "t": 288.8,
+   "title": "Every subgroup is cyclic"
+  },
+  {
+   "t": 317.83,
+   "title": "All subgroups of Z₁₂"
+  },
+  {
+   "t": 360.1,
+   "title": "Two clocks at once"
+  },
+  {
+   "t": 397.97,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 422.37,
+   "title": "Summary"
+  }
+ ]
+}

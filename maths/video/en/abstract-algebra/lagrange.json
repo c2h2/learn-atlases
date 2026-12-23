@@ -1,0 +1,57 @@
+{
+ "duration": 483.9,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.97,
+   "title": "Cosets on a clock"
+  },
+  {
+   "t": 63.5,
+   "title": "Lines and circles"
+  },
+  {
+   "t": 82.87,
+   "title": "Equal or disjoint"
+  },
+  {
+   "t": 136.93,
+   "title": "Left and right"
+  },
+  {
+   "t": 173.17,
+   "title": "Lagrange’s theorem"
+  },
+  {
+   "t": 219.17,
+   "title": "The order of an element"
+  },
+  {
+   "t": 253.3,
+   "title": "Small groups"
+  },
+  {
+   "t": 284.77,
+   "title": "Euler and Fermat"
+  },
+  {
+   "t": 319.77,
+   "title": "Huge powers"
+  },
+  {
+   "t": 358.27,
+   "title": "The converse is false"
+  },
+  {
+   "t": 423.63,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 450.47,
+   "title": "Summary"
+  }
+ ]
+}

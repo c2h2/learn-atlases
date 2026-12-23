@@ -1,5 +1,5 @@
 {
- "duration": 503.33,
+ "duration": 506.4,
  "chapters": [
   {
    "t": 0.0,
@@ -18,55 +18,55 @@
    "title": "The Cayley–Hamilton theorem"
   },
   {
-   "t": 99.9,
+   "t": 99.87,
    "title": "Using the theorem"
   },
   {
-   "t": 129.97,
+   "t": 130.2,
    "title": "The minimal polynomial"
   },
   {
-   "t": 173.57,
+   "t": 173.8,
    "title": "Generalised eigenvectors"
   },
   {
-   "t": 217.93,
+   "t": 219.2,
    "title": "Jordan chains"
   },
   {
-   "t": 254.57,
+   "t": 255.83,
    "title": "The Jordan canonical form"
   },
   {
-   "t": 287.1,
+   "t": 288.37,
    "title": "Computing a Jordan form"
   },
   {
-   "t": 322.83,
+   "t": 325.03,
    "title": "Block sizes from ranks"
   },
   {
-   "t": 355.37,
+   "t": 357.57,
    "title": "Try one yourself"
   },
   {
-   "t": 382.6,
+   "t": 384.87,
    "title": "Powers of a block"
   },
   {
-   "t": 413.43,
+   "t": 416.5,
    "title": "Differential equations"
   },
   {
-   "t": 434.23,
+   "t": 437.3,
    "title": "Why software avoids it"
   },
   {
-   "t": 459.07,
+   "t": 462.13,
    "title": "Summary"
   },
   {
-   "t": 481.63,
+   "t": 484.7,
    "title": "The end of the course"
   }
  ]

@@ -1,0 +1,61 @@
+{
+ "duration": 485.13,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.33,
+   "title": "What an action is"
+  },
+  {
+   "t": 41.4,
+   "title": "Actions are everywhere"
+  },
+  {
+   "t": 59.47,
+   "title": "Orbits and stabilisers"
+  },
+  {
+   "t": 95.57,
+   "title": "The orbit–stabiliser theorem"
+  },
+  {
+   "t": 136.8,
+   "title": "The rotations of a cube"
+  },
+  {
+   "t": 163.13,
+   "title": "Burnside’s lemma"
+  },
+  {
+   "t": 221.5,
+   "title": "Necklaces"
+  },
+  {
+   "t": 272.23,
+   "title": "Conjugacy classes"
+  },
+  {
+   "t": 324.07,
+   "title": "Groups of prime power order"
+  },
+  {
+   "t": 342.8,
+   "title": "Cauchy’s theorem"
+  },
+  {
+   "t": 395.57,
+   "title": "The Sylow theorems"
+  },
+  {
+   "t": 431.73,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 461.23,
+   "title": "Summary"
+  }
+ ]
+}

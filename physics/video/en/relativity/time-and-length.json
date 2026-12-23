@@ -1,0 +1,65 @@
+{
+ "duration": 498.07,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.0,
+   "title": "One clock, two events"
+  },
+  {
+   "t": 48.13,
+   "title": "A light clock"
+  },
+  {
+   "t": 78.13,
+   "title": "Time dilation"
+  },
+  {
+   "t": 109.93,
+   "title": "How large is gamma?"
+  },
+  {
+   "t": 140.7,
+   "title": "A muon falls"
+  },
+  {
+   "t": 173.07,
+   "title": "At the same time?"
+  },
+  {
+   "t": 227.4,
+   "title": "The size of the effect"
+  },
+  {
+   "t": 277.9,
+   "title": "A moving rod"
+  },
+  {
+   "t": 318.4,
+   "title": "The muon again"
+  },
+  {
+   "t": 338.13,
+   "title": "The pole and the barn"
+  },
+  {
+   "t": 370.5,
+   "title": "The twins"
+  },
+  {
+   "t": 405.57,
+   "title": "Measuring and seeing"
+  },
+  {
+   "t": 425.33,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 458.63,
+   "title": "Summary"
+  }
+ ]
+}

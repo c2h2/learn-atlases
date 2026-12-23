@@ -1,0 +1,69 @@
+{
+ "duration": 498.07,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.3,
+   "title": "What a matrix does"
+  },
+  {
+   "t": 50.47,
+   "title": "First B, then A"
+  },
+  {
+   "t": 83.9,
+   "title": "Row times column"
+  },
+  {
+   "t": 127.77,
+   "title": "Two surprises"
+  },
+  {
+   "t": 164.6,
+   "title": "A common mistake"
+  },
+  {
+   "t": 198.07,
+   "title": "The transpose"
+  },
+  {
+   "t": 230.8,
+   "title": "Undoing a matrix"
+  },
+  {
+   "t": 264.3,
+   "title": "Two by two"
+  },
+  {
+   "t": 299.07,
+   "title": "Row operations as matrices"
+  },
+  {
+   "t": 331.57,
+   "title": "Computing an inverse"
+  },
+  {
+   "t": 361.1,
+   "title": "One theorem, many tests"
+  },
+  {
+   "t": 381.9,
+   "title": "The LU factorisation"
+  },
+  {
+   "t": 421.5,
+   "title": "Counting walks"
+  },
+  {
+   "t": 442.67,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 464.63,
+   "title": "Summary"
+  }
+ ]
+}

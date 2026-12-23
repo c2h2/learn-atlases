@@ -1,0 +1,65 @@
+{
+ "duration": 494.33,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 12.87,
+   "title": "Six symmetries"
+  },
+  {
+   "t": 50.47,
+   "title": "Order matters"
+  },
+  {
+   "t": 85.17,
+   "title": "The Cayley table"
+  },
+  {
+   "t": 116.23,
+   "title": "The axioms"
+  },
+  {
+   "t": 159.3,
+   "title": "Sets that fail"
+  },
+  {
+   "t": 205.2,
+   "title": "Clock arithmetic"
+  },
+  {
+   "t": 234.5,
+   "title": "Multiplying on a clock"
+  },
+  {
+   "t": 280.37,
+   "title": "Matrices"
+  },
+  {
+   "t": 300.13,
+   "title": "Cancelling"
+  },
+  {
+   "t": 341.87,
+   "title": "Undoing a product"
+  },
+  {
+   "t": 356.5,
+   "title": "Each element once"
+  },
+  {
+   "t": 390.47,
+   "title": "Isomorphic groups"
+  },
+  {
+   "t": 437.8,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 464.77,
+   "title": "Summary"
+  }
+ ]
+}

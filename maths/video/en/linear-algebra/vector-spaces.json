@@ -1,0 +1,65 @@
+{
+ "duration": 497.5,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.63,
+   "title": "Arrows and functions"
+  },
+  {
+   "t": 38.83,
+   "title": "The eight rules"
+  },
+  {
+   "t": 82.23,
+   "title": "A strange example"
+  },
+  {
+   "t": 110.83,
+   "title": "The subspace test"
+  },
+  {
+   "t": 140.47,
+   "title": "Three sets that fail"
+  },
+  {
+   "t": 182.47,
+   "title": "The null space"
+  },
+  {
+   "t": 209.2,
+   "title": "Polynomials with a zero at one"
+  },
+  {
+   "t": 232.87,
+   "title": "Span"
+  },
+  {
+   "t": 268.0,
+   "title": "Is it in the span?"
+  },
+  {
+   "t": 322.4,
+   "title": "Linear independence"
+  },
+  {
+   "t": 361.1,
+   "title": "One way or many ways"
+  },
+  {
+   "t": 392.33,
+   "title": "Independent functions"
+  },
+  {
+   "t": 428.07,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 459.4,
+   "title": "Summary"
+  }
+ ]
+}

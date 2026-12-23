@@ -1,0 +1,61 @@
+{
+ "duration": 474.7,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 16.97,
+   "title": "Two postulates"
+  },
+  {
+   "t": 52.53,
+   "title": "One flash, two centres"
+  },
+  {
+   "t": 80.07,
+   "title": "Straight lines stay straight"
+  },
+  {
+   "t": 116.7,
+   "title": "Follow the light"
+  },
+  {
+   "t": 167.67,
+   "title": "There and back"
+  },
+  {
+   "t": 216.1,
+   "title": "The Lorentz transformation"
+  },
+  {
+   "t": 254.2,
+   "title": "The grid leans over"
+  },
+  {
+   "t": 286.53,
+   "title": "A worked example"
+  },
+  {
+   "t": 336.5,
+   "title": "At the same time?"
+  },
+  {
+   "t": 366.1,
+   "title": "A common mistake"
+  },
+  {
+   "t": 384.0,
+   "title": "At low speeds"
+  },
+  {
+   "t": 410.5,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 441.93,
+   "title": "Summary"
+  }
+ ]
+}

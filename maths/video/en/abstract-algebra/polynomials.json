@@ -1,0 +1,65 @@
+{
+ "duration": 506.4,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.4,
+   "title": "Polynomials"
+  },
+  {
+   "t": 59.73,
+   "title": "Division with remainder"
+  },
+  {
+   "t": 100.2,
+   "title": "Roots and linear factors"
+  },
+  {
+   "t": 139.53,
+   "title": "Greatest common divisors"
+  },
+  {
+   "t": 173.03,
+   "title": "Irreducible polynomials"
+  },
+  {
+   "t": 210.3,
+   "title": "One polynomial, five fields"
+  },
+  {
+   "t": 242.17,
+   "title": "Rational roots"
+  },
+  {
+   "t": 273.4,
+   "title": "Eisenstein’s criterion"
+  },
+  {
+   "t": 320.43,
+   "title": "Reduction modulo a prime"
+  },
+  {
+   "t": 352.9,
+   "title": "Fields from polynomials"
+  },
+  {
+   "t": 386.57,
+   "title": "A field with four elements"
+  },
+  {
+   "t": 426.43,
+   "title": "A field with eight elements"
+  },
+  {
+   "t": 444.33,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 473.2,
+   "title": "Summary"
+  }
+ ]
+}

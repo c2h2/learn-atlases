@@ -1,0 +1,65 @@
+{
+ "duration": 465.23,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.9,
+   "title": "What is a basis?"
+  },
+  {
+   "t": 41.73,
+   "title": "How to find a basis"
+  },
+  {
+   "t": 58.13,
+   "title": "Coordinates"
+  },
+  {
+   "t": 101.57,
+   "title": "Coordinates of a polynomial"
+  },
+  {
+   "t": 134.17,
+   "title": "The exchange lemma"
+  },
+  {
+   "t": 184.27,
+   "title": "Counting dimensions"
+  },
+  {
+   "t": 218.0,
+   "title": "One test is enough"
+  },
+  {
+   "t": 235.0,
+   "title": "The subspaces of space"
+  },
+  {
+   "t": 251.2,
+   "title": "How subspaces meet"
+  },
+  {
+   "t": 270.83,
+   "title": "Rank and nullity"
+  },
+  {
+   "t": 326.93,
+   "title": "The law in a picture"
+  },
+  {
+   "t": 360.5,
+   "title": "Four subspaces"
+  },
+  {
+   "t": 405.37,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 430.47,
+   "title": "Summary"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "duration": 523.43,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.1,
+   "title": "A cabin without windows"
+  },
+  {
+   "t": 43.3,
+   "title": "Seen from ship and shore"
+  },
+  {
+   "t": 81.0,
+   "title": "What is an inertial frame?"
+  },
+  {
+   "t": 116.37,
+   "title": "Two frames, one event"
+  },
+  {
+   "t": 163.27,
+   "title": "A map of space and time"
+  },
+  {
+   "t": 190.97,
+   "title": "Velocities subtract"
+  },
+  {
+   "t": 246.73,
+   "title": "Rain on the window"
+  },
+  {
+   "t": 272.8,
+   "title": "What does not change"
+  },
+  {
+   "t": 305.33,
+   "title": "Sound has a rest frame"
+  },
+  {
+   "t": 335.0,
+   "title": "What about light?"
+  },
+  {
+   "t": 379.57,
+   "title": "Looking for the wind"
+  },
+  {
+   "t": 419.83,
+   "title": "Three ways out"
+  },
+  {
+   "t": 456.17,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 488.6,
+   "title": "Summary"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "duration": 431.0,
+ "duration": 433.17,
  "chapters": [
   {
    "t": 0.0,
@@ -18,47 +18,47 @@
    "title": "The normal equations"
   },
   {
-   "t": 113.43,
+   "t": 114.83,
    "title": "The best line, worked out"
   },
   {
-   "t": 147.77,
+   "t": 149.47,
    "title": "The same answer from calculus"
   },
   {
-   "t": 162.37,
+   "t": 164.07,
    "title": "Projection matrices"
   },
   {
-   "t": 190.97,
+   "t": 192.67,
    "title": "An example in space"
   },
   {
-   "t": 224.23,
+   "t": 225.93,
    "title": "Straight lines and outliers"
   },
   {
-   "t": 249.83,
+   "t": 251.53,
    "title": "Fitting a parabola"
   },
   {
-   "t": 284.27,
+   "t": 285.97,
    "title": "Fitting exponential growth"
   },
   {
-   "t": 309.43,
+   "t": 311.13,
    "title": "When the computer loses the answer"
   },
   {
-   "t": 355.13,
+   "t": 357.1,
    "title": "Try one yourself"
   },
   {
-   "t": 379.17,
+   "t": 381.13,
    "title": "Where it is used"
   },
   {
-   "t": 397.0,
+   "t": 398.97,
    "title": "Summary"
   }
  ]
