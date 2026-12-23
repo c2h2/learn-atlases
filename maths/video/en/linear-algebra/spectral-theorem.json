@@ -1,0 +1,65 @@
+{
+ "duration": 460.23,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 13.63,
+   "title": "An observation"
+  },
+  {
+   "t": 49.93,
+   "title": "Why symmetry matters"
+  },
+  {
+   "t": 94.53,
+   "title": "The spectral theorem"
+  },
+  {
+   "t": 135.87,
+   "title": "Rotate, stretch, rotate back"
+  },
+  {
+   "t": 164.17,
+   "title": "The spectral decomposition"
+  },
+  {
+   "t": 189.17,
+   "title": "A repeated eigenvalue"
+  },
+  {
+   "t": 220.0,
+   "title": "Quadratic forms"
+  },
+  {
+   "t": 254.33,
+   "title": "The axes of an ellipse"
+  },
+  {
+   "t": 285.9,
+   "title": "Bowls, troughs and saddles"
+  },
+  {
+   "t": 316.53,
+   "title": "Tests for positive definiteness"
+  },
+  {
+   "t": 349.67,
+   "title": "Largest and smallest values"
+  },
+  {
+   "t": 368.73,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 394.57,
+   "title": "Principal components"
+  },
+  {
+   "t": 427.5,
+   "title": "Summary"
+  }
+ ]
+}

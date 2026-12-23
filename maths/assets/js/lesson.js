@@ -120,6 +120,20 @@
       sync();
     }
 
+    // ---------- class video: chapter buttons (the audio element is the clock of a class drawn live) ----------
+    const video = document.querySelector('.lesson-video video, .lesson-video audio');
+    if (video) {
+      const marks = [...document.querySelectorAll('.video-chapters button')];
+      marks.forEach(b => b.addEventListener('click', () => { video.currentTime = +b.dataset.seek + 0.05; video.play(); }));
+      const now = () => {
+        let cur = null;
+        marks.forEach(b => { if (+b.dataset.seek <= video.currentTime + 0.01) cur = b; });
+        marks.forEach(b => { if (b === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+      };
+      video.addEventListener('timeupdate', now);
+      video.addEventListener('seeked', now);
+    }
+
     // ---------- open solutions/hints when a link targets them ----------
     const openTarget = () => {
       const id = decodeURIComponent(location.hash.slice(1));

@@ -1,0 +1,65 @@
+{
+ "duration": 496.9,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 14.1,
+   "title": "From a circle to an ellipse"
+  },
+  {
+   "t": 56.07,
+   "title": "Singular values"
+  },
+  {
+   "t": 88.43,
+   "title": "The decomposition"
+  },
+  {
+   "t": 121.57,
+   "title": "Rotate, stretch, rotate"
+  },
+  {
+   "t": 142.23,
+   "title": "A worked example"
+  },
+  {
+   "t": 185.47,
+   "title": "Four subspaces at once"
+  },
+  {
+   "t": 215.33,
+   "title": "How large is a matrix?"
+  },
+  {
+   "t": 255.97,
+   "title": "A sum of rank-one matrices"
+  },
+  {
+   "t": 290.93,
+   "title": "Compressing a picture"
+  },
+  {
+   "t": 323.1,
+   "title": "The best line through data"
+  },
+  {
+   "t": 362.6,
+   "title": "The pseudoinverse"
+  },
+  {
+   "t": 397.1,
+   "title": "The condition number"
+  },
+  {
+   "t": 436.9,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 462.53,
+   "title": "Summary"
+  }
+ ]
+}

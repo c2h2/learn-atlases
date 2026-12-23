@@ -39,7 +39,9 @@ inc/                                 renderer (markdown.php), content index, i18
 inc/lang/zh.php, zh-figures.php      Chinese interface strings (pages, figures)
 assets/js/                           core.js (MA namespace), expr.js (expression language), plot.js (SVG plots, controls)
 assets/js/widgets/*.js               the figure types, one file per group
+assets/js/class-player.js            plays the class videos that are drawn live (styles: assets/css/class-player.css)
 assets/vendor/                       KaTeX, D3 (self-hosted, no CDN)
+video/<lang>/<course>/               class videos, one per lesson; made by /videos/<name>/build.py
 tools/                               build, checks and authoring guides
 ```
 
@@ -72,6 +74,16 @@ binary (`CHROME`, default: Playwright's headless shell). `MATHS_BASE` sets the s
 node tools/labcheck.js [type …] [--lessons] [--zh] [--dark]   # load figures and report errors
 node tools/shot.js "lesson.php?c=pde&l=heat-equation" out.png [--dark] [--width=390]
 ```
+
+## Class videos
+
+A lesson shows a class video when `video/<lang>/<course>/<chapter>.*` exists. There are two kinds:
+
+- drawn live: `.js` (the scenes, the times of the steps, the captions), `.mp3` (the voice) and `.json` (the chapter
+  list). The browser draws the scenes as SVG and HTML while the voice plays, so they are sharp at every size. Change the
+  scenes in `/videos/maths-linear-algebra/scenes/`, then publish them again:
+  `python3 build.py svd`, checked with `node check.js svd`.
+- a film: `.mp4` with `.vtt`, `.jpg` and `.json` (`/videos/maths-eigenvalues/`). Films are not kept in git.
 
 ## Writing
 

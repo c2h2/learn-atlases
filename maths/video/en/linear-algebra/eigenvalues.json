@@ -1,0 +1,71 @@
+{
+ "duration": 736.4,
+ "width": 2560,
+ "height": 1440,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 18.03,
+   "title": "Two towns"
+  },
+  {
+   "t": 92.17,
+   "title": "The definition"
+  },
+  {
+   "t": 149.13,
+   "title": "Examples from geometry"
+  },
+  {
+   "t": 179.73,
+   "title": "The characteristic equation"
+  },
+  {
+   "t": 236.43,
+   "title": "A worked example"
+  },
+  {
+   "t": 310.0,
+   "title": "Real, repeated or complex"
+  },
+  {
+   "t": 336.77,
+   "title": "Multiplicities"
+  },
+  {
+   "t": 375.67,
+   "title": "Diagonalisation"
+  },
+  {
+   "t": 443.87,
+   "title": "Diagonalisable or defective"
+  },
+  {
+   "t": 483.1,
+   "title": "Powers of a matrix"
+  },
+  {
+   "t": 517.97,
+   "title": "Fibonacci numbers"
+  },
+  {
+   "t": 574.67,
+   "title": "Markov chains and PageRank"
+  },
+  {
+   "t": 621.17,
+   "title": "Complex eigenvalues"
+  },
+  {
+   "t": 670.53,
+   "title": "Where this leads"
+  },
+  {
+   "t": 691.7,
+   "title": "Summary"
+  }
+ ]
+}

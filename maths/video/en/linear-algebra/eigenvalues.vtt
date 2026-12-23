@@ -1,0 +1,431 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.362
+Welcome to this class on eigenvalues and eigenvectors.
+
+00:00:04.362 --> 00:00:09.258
+A matrix can turn, stretch and shear space in complicated ways.
+
+00:00:09.258 --> 00:00:14.154
+But most matrices have a few special directions that they do not turn at all.
+
+00:00:14.154 --> 00:00:17.904
+Finding those directions makes hard problems easy.
+
+00:00:18.433 --> 00:00:20.754
+Let us start with a story.
+
+00:00:20.754 --> 00:00:24.114
+Two towns exchange residents every year.
+
+00:00:24.114 --> 00:00:31.000
+Twenty percent of the people in town A move to town B, and thirty percent of the people in town B move to town A.
+
+00:00:31.400 --> 00:00:34.294
+Write the two populations as a vector.
+
+00:00:34.294 --> 00:00:42.667
+Then one year is one multiplication by a matrix, and after k years the populations are A to the power k, times the starting vector.
+
+00:00:43.067 --> 00:00:47.250
+Watch what happens if a thousand people all start in town A.
+
+00:00:47.250 --> 00:00:54.100
+The numbers move quickly at first, and then they settle: six hundred in town A, and four hundred in town B.
+
+00:00:54.500 --> 00:00:55.923
+Why?
+
+00:00:55.923 --> 00:00:59.803
+Two vectors behave very simply under this matrix.
+
+00:00:59.803 --> 00:01:03.306
+The vector three, two is left unchanged.
+
+00:01:03.306 --> 00:01:06.833
+And the vector one, minus one is just halved.
+
+00:01:07.233 --> 00:01:10.843
+Any starting vector is a combination of these two.
+
+00:01:10.843 --> 00:01:15.440
+Each year the first part stays, and the second part is halved.
+
+00:01:15.440 --> 00:01:21.967
+So the second part dies away, and whatever the start, the populations settle in the ratio three to two.
+
+00:01:22.367 --> 00:01:28.386
+The vectors three, two, and one, minus one, are called eigenvectors of the matrix.
+
+00:01:28.386 --> 00:01:32.058
+The numbers one and one half are their eigenvalues.
+
+00:01:32.567 --> 00:01:34.745
+Here is the definition.
+
+00:01:34.745 --> 00:01:41.959
+A number lambda is an eigenvalue of the matrix A if there is a non-zero vector v with A v equal to lambda v.
+
+00:01:41.959 --> 00:01:45.067
+Such a v is an eigenvector for lambda.
+
+00:01:45.467 --> 00:01:51.005
+The zero vector is excluded, because it would satisfy the equation for every lambda.
+
+00:01:51.005 --> 00:01:57.267
+All the eigenvectors for one lambda, together with zero, form a subspace called the eigenspace.
+
+00:01:57.667 --> 00:02:02.775
+Geometrically, an eigenvector is a direction that the matrix does not turn.
+
+00:02:02.775 --> 00:02:08.192
+Here the white vector x sweeps round a circle, and the purple vector is A x.
+
+00:02:08.192 --> 00:02:11.933
+In most directions, the two point different ways.
+
+00:02:12.333 --> 00:02:15.371
+Only along two lines are they parallel.
+
+00:02:15.371 --> 00:02:20.331
+Along the direction one, one, the vector is stretched by five.
+
+00:02:20.331 --> 00:02:24.420
+Along one, minus two, it is stretched by two.
+
+00:02:24.420 --> 00:02:29.042
+Those are the eigenvectors, and five and two are the eigenvalues.
+
+00:02:29.533 --> 00:02:32.323
+Geometry gives more examples.
+
+00:02:32.323 --> 00:02:38.065
+A projection onto a line keeps the vectors on the line, so it has the eigenvalue one.
+
+00:02:38.065 --> 00:02:43.821
+It sends perpendicular vectors to zero, so it also has the eigenvalue zero.
+
+00:02:43.821 --> 00:02:47.467
+A reflection has the eigenvalues one and minus one.
+
+00:02:47.867 --> 00:02:53.418
+A shear has only one eigenvalue, one, and only one line of eigenvectors.
+
+00:02:53.418 --> 00:02:59.655
+And a rotation by ninety degrees turns every vector, so it has no real eigenvalues at all.
+
+00:03:00.133 --> 00:03:02.949
+How do we find eigenvalues?
+
+00:03:02.949 --> 00:03:09.603
+Rewrite A v equals lambda v as: A minus lambda I, times v, equals zero.
+
+00:03:09.603 --> 00:03:16.100
+We need a non-zero solution v, and that happens exactly when the matrix A minus lambda I is singular.
+
+00:03:16.500 --> 00:03:19.381
+Determinants detect exactly that.
+
+00:03:19.381 --> 00:03:25.110
+So lambda is an eigenvalue if and only if the determinant of A minus lambda I is zero.
+
+00:03:25.110 --> 00:03:27.667
+This is the characteristic equation.
+
+00:03:28.067 --> 00:03:34.282
+The determinant is a polynomial in lambda, of degree n, called the characteristic polynomial.
+
+00:03:34.282 --> 00:03:40.633
+For a two by two matrix it is lambda squared, minus the trace times lambda, plus the determinant.
+
+00:03:41.033 --> 00:03:43.862
+So the recipe has two stages.
+
+00:03:43.862 --> 00:03:48.901
+First, find the eigenvalues as the roots of the characteristic polynomial.
+
+00:03:48.901 --> 00:03:56.349
+Then, for each eigenvalue, find its eigenvectors by solving A minus lambda I, times v, equals zero.
+
+00:03:56.833 --> 00:04:01.902
+Let us try it on the matrix with rows four, one, and two, three.
+
+00:04:01.902 --> 00:04:10.261
+The trace is seven and the determinant is ten, so the characteristic polynomial is lambda squared, minus seven lambda, plus ten.
+
+00:04:10.261 --> 00:04:14.100
+It factors, and the eigenvalues are two and five.
+
+00:04:14.500 --> 00:04:18.853
+For lambda equals five, subtract five from the diagonal.
+
+00:04:18.853 --> 00:04:23.176
+Both rows say the same thing: v one equals v two.
+
+00:04:23.176 --> 00:04:26.733
+So the eigenvectors are the multiples of one, one.
+
+00:04:27.133 --> 00:04:31.381
+For lambda equals two, subtract two from the diagonal.
+
+00:04:31.381 --> 00:04:37.833
+Now two v one plus v two is zero, so the eigenvectors are the multiples of one, minus two.
+
+00:04:38.233 --> 00:04:40.047
+Always check.
+
+00:04:40.047 --> 00:04:43.758
+A times one, one is five, five.
+
+00:04:43.758 --> 00:04:47.885
+And A times one, minus two is two, minus four.
+
+00:04:47.885 --> 00:04:54.474
+Notice also that the eigenvalues add up to the trace, seven, and multiply to the determinant, ten.
+
+00:04:54.474 --> 00:04:56.933
+That is true for every matrix.
+
+00:04:57.333 --> 00:04:58.990
+One warning.
+
+00:04:58.990 --> 00:05:02.545
+Row reduction does not preserve eigenvalues.
+
+00:05:02.545 --> 00:05:09.928
+Find the eigenvalues from the determinant first, and use elimination only afterwards, on A minus lambda I.
+
+00:05:10.400 --> 00:05:16.836
+Here is the characteristic polynomial of a two by two matrix with trace seven and determinant ten.
+
+00:05:16.836 --> 00:05:21.100
+It crosses the axis at the eigenvalues, two and five.
+
+00:05:21.500 --> 00:05:24.928
+Now keep the trace, and raise the determinant.
+
+00:05:24.928 --> 00:05:30.358
+The roots move together, and at twelve and a quarter they meet: a repeated eigenvalue.
+
+00:05:30.358 --> 00:05:36.634
+Beyond that, the parabola lifts off the axis, and the eigenvalues become a complex conjugate pair.
+
+00:05:37.167 --> 00:05:40.595
+An eigenvalue can be repeated in two senses.
+
+00:05:40.595 --> 00:05:46.624
+Its algebraic multiplicity is how many times it is a root of the characteristic polynomial.
+
+00:05:46.624 --> 00:05:53.000
+Its geometric multiplicity is the dimension of its eigenspace: the number of independent eigenvectors.
+
+00:05:53.400 --> 00:05:55.070
+Take the shear.
+
+00:05:55.070 --> 00:06:03.052
+Its characteristic polynomial is one minus t, squared, so the eigenvalue one has algebraic multiplicity two.
+
+00:06:03.052 --> 00:06:08.500
+But its eigenspace is only the x axis, so the geometric multiplicity is one.
+
+00:06:08.900 --> 00:06:15.607
+In general, the geometric multiplicity is at least one, and never more than the algebraic multiplicity.
+
+00:06:16.067 --> 00:06:22.412
+The ideal situation is the one we saw with the two towns: enough eigenvectors to form a basis.
+
+00:06:22.412 --> 00:06:29.600
+Put n independent eigenvectors into the columns of a matrix P, and their eigenvalues on the diagonal of a matrix D.
+
+00:06:30.000 --> 00:06:38.194
+Then A times P equals P times D, column by column, because that is just A v equals lambda v, n times over.
+
+00:06:38.194 --> 00:06:42.595
+Since P is invertible, A equals P D P inverse.
+
+00:06:42.595 --> 00:06:45.333
+We say that A is diagonalisable.
+
+00:06:45.733 --> 00:06:49.747
+The diagonalisation theorem says this is the only way.
+
+00:06:49.747 --> 00:06:54.733
+A matrix is diagonalisable exactly when it has n independent eigenvectors.
+
+00:06:55.133 --> 00:06:58.444
+Where do independent eigenvectors come from?
+
+00:06:58.444 --> 00:07:03.131
+Eigenvectors with different eigenvalues are automatically independent.
+
+00:07:03.131 --> 00:07:08.533
+So an n by n matrix with n distinct eigenvalues is always diagonalisable.
+
+00:07:08.933 --> 00:07:12.387
+With repeated eigenvalues, we must count.
+
+00:07:12.387 --> 00:07:23.741
+The matrix is diagonalisable exactly when the characteristic polynomial splits into linear factors, and for each eigenvalue the geometric multiplicity equals the algebraic multiplicity.
+
+00:07:24.267 --> 00:07:26.992
+Two examples show the difference.
+
+00:07:26.992 --> 00:07:35.039
+These matrices A and B have the same characteristic polynomial: two minus t, squared, times one minus t.
+
+00:07:35.039 --> 00:07:40.267
+So both have the eigenvalue two, twice, and the eigenvalue one, once.
+
+00:07:40.667 --> 00:07:45.827
+For A, the eigenspace of two is a plane: it has dimension two.
+
+00:07:45.827 --> 00:07:51.167
+The multiplicities agree, so A is diagonalisable, with this P and this D.
+
+00:07:51.567 --> 00:07:55.594
+For B, the eigenspace of two is only a line.
+
+00:07:55.594 --> 00:08:00.034
+One eigenvector is missing, so B cannot be diagonalised.
+
+00:08:00.034 --> 00:08:02.990
+Such a matrix is called defective.
+
+00:08:03.500 --> 00:08:05.366
+Why do we care?
+
+00:08:05.366 --> 00:08:07.722
+Because powers become easy.
+
+00:08:07.722 --> 00:08:16.069
+In a product of k copies of P D P inverse, the inner factors cancel in pairs, leaving P, D to the k, P inverse.
+
+00:08:16.069 --> 00:08:21.167
+And a power of a diagonal matrix just raises each diagonal entry to that power.
+
+00:08:21.567 --> 00:08:31.011
+So in the eigenvector basis, A to the k multiplies each coordinate by lambda to the k. Parts where the absolute value of lambda is less than one die out.
+
+00:08:31.011 --> 00:08:34.175
+Parts where it is greater than one grow.
+
+00:08:34.175 --> 00:08:37.873
+And the largest eigenvalue eventually dominates.
+
+00:08:38.367 --> 00:08:44.113
+A famous example is the Fibonacci numbers, where each number is the sum of the two before it.
+
+00:08:44.113 --> 00:08:47.759
+Put two consecutive Fibonacci numbers in a vector.
+
+00:08:47.759 --> 00:08:53.833
+Then one step is a multiplication by the matrix with rows one, one, and one, zero.
+
+00:08:54.233 --> 00:08:59.797
+Its characteristic polynomial is lambda squared, minus lambda, minus one.
+
+00:08:59.797 --> 00:09:08.100
+The roots are the golden ratio phi, about one point six one eight, and a second number psi, about minus zero point six one eight.
+
+00:09:08.500 --> 00:09:13.764
+Writing the starting vector in terms of the two eigenvectors gives Binet's formula.
+
+00:09:13.764 --> 00:09:21.000
+The k-th Fibonacci number is phi to the k, minus psi to the k, all divided by the square root of five.
+
+00:09:21.400 --> 00:09:25.766
+Because psi is smaller than one in size, its powers vanish.
+
+00:09:25.766 --> 00:09:34.568
+So each Fibonacci number is the nearest whole number to phi to the k over root five, and the ratio of neighbouring numbers tends to the golden ratio.
+
+00:09:35.067 --> 00:09:37.271
+Back to the two towns.
+
+00:09:37.271 --> 00:09:42.688
+That matrix is a Markov matrix: its columns are non-negative and add up to one.
+
+00:09:42.688 --> 00:09:51.151
+Such a matrix always has the eigenvalue one, and an eigenvector for it, scaled so that its entries add up to one, is a steady state.
+
+00:09:51.151 --> 00:09:55.200
+For the towns it is zero point six, zero point four.
+
+00:09:55.600 --> 00:09:59.575
+The other eigenvalue, one half, sets the speed.
+
+00:09:59.575 --> 00:10:02.967
+The distance from the steady state halves every year.
+
+00:10:03.367 --> 00:10:06.300
+The same idea ranks web pages.
+
+00:10:06.300 --> 00:10:16.951
+A random surfer follows links for ever, and the long-run share of time spent on each page is the steady state of a gigantic Markov chain: an eigenvector for the eigenvalue one.
+
+00:10:16.951 --> 00:10:21.092
+This was the original idea behind Google's PageRank.
+
+00:10:21.567 --> 00:10:26.857
+A real matrix can have complex eigenvalues, and they come in conjugate pairs.
+
+00:10:26.857 --> 00:10:31.610
+Take the matrix with rows one, minus two, and one, three.
+
+00:10:31.610 --> 00:10:39.800
+Its characteristic polynomial is lambda squared, minus four lambda, plus five, with roots two plus i, and two minus i.
+
+00:10:40.200 --> 00:10:44.943
+There is no real eigenvector, so no direction is left unturned.
+
+00:10:44.943 --> 00:10:50.920
+Instead, in suitable coordinates, the matrix is a rotation combined with a scaling.
+
+00:10:50.920 --> 00:10:58.533
+The scaling factor is the absolute value of lambda, here root five, and the angle is about twenty-six point six degrees.
+
+00:10:58.933 --> 00:11:04.796
+So the points x, A x, A squared x, and so on, spiral outwards.
+
+00:11:04.796 --> 00:11:10.447
+If the absolute value of lambda were less than one, they would spiral in towards zero.
+
+00:11:10.933 --> 00:11:14.114
+Eigenvalues appear far beyond powers.
+
+00:11:14.114 --> 00:11:25.429
+In a system of linear differential equations, each eigenvector gives a solution that grows or decays like e to the lambda t, and the signs of the eigenvalues decide whether the system is stable.
+
+00:11:25.429 --> 00:11:31.640
+The same numbers describe vibration modes, quantum energy levels, and the structure of data.
+
+00:11:32.100 --> 00:11:33.861
+Let us sum up.
+
+00:11:33.861 --> 00:11:40.606
+An eigenvector is a non-zero vector that the matrix only scales, and the scale factor is its eigenvalue.
+
+00:11:40.606 --> 00:11:44.825
+The eigenvalues are the roots of the characteristic polynomial.
+
+00:11:44.825 --> 00:11:48.433
+Their sum is the trace, and their product is the determinant.
+
+00:11:48.833 --> 00:11:54.032
+A matrix is diagonalisable exactly when it has n independent eigenvectors.
+
+00:11:54.032 --> 00:11:57.131
+Distinct eigenvalues guarantee that.
+
+00:11:57.131 --> 00:12:02.033
+In general, each geometric multiplicity must equal the algebraic one.
+
+00:12:02.433 --> 00:12:09.585
+And diagonalising turns powers, recurrences and Markov chains into simple arithmetic with the eigenvalues.
+
+00:12:09.585 --> 00:12:12.775
+Now try the exercises below the video.
+
+00:12:12.775 --> 00:12:14.754
+Thank you for watching.
+

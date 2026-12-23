@@ -272,6 +272,46 @@ function ma_site_inline(string $s): string
     return md_inline($s);
 }
 
+/**
+ * The class video of a lesson, or null, made by /videos/<name>/build.py into video/<lang>/<course>/. Either a class
+ * drawn live in the browser ('live': the script <chapter>.js and the voice <chapter>.mp3), or a film (<chapter>.mp4
+ * with its captions .vtt and poster .jpg); <chapter>.json has its chapter list. A lesson with no video in the
+ * page's language shows the English one.
+ */
+function ma_video(string $course, string $chapter): ?array
+{
+    foreach (array_unique([lang(), 'en']) as $l) {
+        $base = "video/$l/$course/$chapter";
+        if (is_file(MA_ROOT . "/$base.mp3") && is_file(MA_ROOT . "/$base.js")) {
+            $meta = read_json(MA_ROOT . "/$base.json") ?? [];
+            return [
+                'live' => true,
+                'lang' => $l,
+                'key' => "$l/$course/$chapter",
+                'src' => asset("$base.js"),
+                'voice' => asset("$base.mp3"),
+                'duration' => (float)($meta['duration'] ?? 0),
+                'chapters' => $meta['chapters'] ?? [],
+            ];
+        }
+        if (is_file(MA_ROOT . "/$base.mp4")) {
+            $meta = read_json(MA_ROOT . "/$base.json") ?? [];
+            return [
+                'live' => false,
+                'lang' => $l,
+                'src' => asset("$base.mp4"),
+                'poster' => is_file(MA_ROOT . "/$base.jpg") ? asset("$base.jpg") : null,
+                'captions' => is_file(MA_ROOT . "/$base.vtt") ? asset("$base.vtt") : null,
+                'duration' => (float)($meta['duration'] ?? 0),
+                'width' => (int)($meta['width'] ?? 2560),
+                'height' => (int)($meta['height'] ?? 1440),
+                'chapters' => $meta['chapters'] ?? [],
+            ];
+        }
+    }
+    return null;
+}
+
 /** Estimated reading time in minutes for a word count (prose plus formulas, worked examples). */
 function reading_minutes(int $words): int
 {

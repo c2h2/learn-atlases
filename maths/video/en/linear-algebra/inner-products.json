@@ -1,0 +1,69 @@
+{
+ "duration": 467.97,
+ "chapters": [
+  {
+   "t": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "t": 15.2,
+   "title": "The dot product"
+  },
+  {
+   "t": 38.43,
+   "title": "Inner products"
+  },
+  {
+   "t": 69.1,
+   "title": "The angle between two functions"
+  },
+  {
+   "t": 98.0,
+   "title": "The Cauchy–Schwarz inequality"
+  },
+  {
+   "t": 134.17,
+   "title": "Orthogonal bases"
+  },
+  {
+   "t": 179.37,
+   "title": "Orthogonal matrices"
+  },
+  {
+   "t": 201.8,
+   "title": "Orthogonal complements"
+  },
+  {
+   "t": 220.93,
+   "title": "Projection and the closest point"
+  },
+  {
+   "t": 267.9,
+   "title": "The Gram–Schmidt process"
+  },
+  {
+   "t": 294.13,
+   "title": "The QR factorisation"
+  },
+  {
+   "t": 328.73,
+   "title": "The projection matrix"
+  },
+  {
+   "t": 357.8,
+   "title": "Try one yourself"
+  },
+  {
+   "t": 385.2,
+   "title": "Best approximation of a function"
+  },
+  {
+   "t": 416.47,
+   "title": "Fourier series"
+  },
+  {
+   "t": 435.37,
+   "title": "Summary"
+  }
+ ]
+}
