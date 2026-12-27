@@ -1,0 +1,61 @@
+{
+  "title": "房间与动线",
+  "full_title": "房间、动线和视线的组织",
+  "tagline": "在确定墙位之前检验设计任务书",
+  "summary": "从三个角度推敲一处小型公共室内空间。核算面积，统计服务台的往来路程，再看访客从入口能看到什么。",
+  "overview": [
+    "房间清单很少说明形状。面积图能在深化设计前暴露面积不足的问题，但两张合计面积相同的图纸，进入建筑后的感受可能截然不同。",
+    "在不同尺度之间切换。先把功能装进建筑外壳，再安排一处人流集中的地点，最后站到一个洞口前。这样就能把任务书上的数字与一名访客的体验联系起来。"
+  ],
+  "outcomes": [
+    "编制面积表并辨认遗漏的用途。",
+    "比较总路程与最长单程两种目标。",
+    "将门洞两侧边线投影到有限长的墙面上。",
+    "举出一个通过数量检验却不便使用的布局。"
+  ],
+  "chapters": [
+    {
+      "title": "任务书中的房间放得下吗？",
+      "summary": "先分出共用带和设备间，再核对房间面积表。"
+    },
+    {
+      "title": "走廊的两端",
+      "summary": "按往来次数比较不同服务台位置。"
+    },
+    {
+      "title": "门洞框出的景象",
+      "summary": "穿过门洞画出两条视线，将投影截取在展墙范围内。"
+    }
+  ],
+  "history": [
+    {
+      "title": "索尔克研究所实验楼",
+      "detail": "路易斯·康设计的实验楼在拉霍亚启用。设计任务关注空间如何适应科研工作的变化。"
+    },
+    {
+      "title": "柏林的玻璃大厅",
+      "detail": "柏林新国家美术馆开放，上层大厅探索大面积连续展览空间的可能。"
+    },
+    {
+      "title": "书架形成的螺旋",
+      "detail": "西雅图新中央图书馆开放，“书籍螺旋”沿着贯穿多层的路线布置部分馆藏。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[建筑线上导览](https://www.salk.edu/about/visiting-salk/virtual-architecture-tour/)",
+      "authors": "Salk Institute",
+      "note": "观察实验空间与不断变化的需求之间的关系。"
+    },
+    {
+      "title": "[柏林新国家美术馆](https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/about-us/profile/)",
+      "authors": "Staatliche Museen zu Berlin",
+      "note": "借助玻璃大厅思考展陈与视线。"
+    },
+    {
+      "title": "[中央图书馆沿革](https://www.spl.org/hours-and-locations/central-library/central-library-highlights/central-library-history)",
+      "authors": "Seattle Public Library",
+      "note": "观察人流组织和书架排列的关系。"
+    }
+  ]
+}

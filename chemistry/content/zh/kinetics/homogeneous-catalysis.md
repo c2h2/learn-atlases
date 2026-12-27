@@ -184,7 +184,7 @@ $$
 :::
 
 ::: proposition 逻辑斯谛方程 {#prop-logistic}
-对 $\mathrm{A + C \rightarrow 2\,C}$，$v = k[\mathrm{C}][\mathrm{A}]$，$[\mathrm{A}]_0 = a$、$[\mathrm{C}]_0 = c_0 > 0$，化学计量守恒 $[\mathrm{A}] + [\mathrm{C}] = a$ 把动力学化为单变量，
+对 $\mathrm{A + C \rightarrow 2\,C}$，$v = k[\mathrm{C}][\mathrm{A}]$，$[\mathrm{A}]_0 = a-c_0$、$[\mathrm{C}]_0 = c_0 > 0$，化学计量守恒 $[\mathrm{A}] + [\mathrm{C}] = a$ 把动力学化为单变量，
 $$
 \frac{\mathrm{d}[\mathrm{C}]}{\mathrm{d}t} = k\,[\mathrm{C}]\,(a - [\mathrm{C}]),
 $$
@@ -192,7 +192,7 @@ $$
 $$
 [\mathrm{C}](t) = \frac{a}{1 + \left(\dfrac{a - c_0}{c_0}\right) e^{-kat}}.
 $$
-曲线呈 S 形：$\mathrm{C}$ 稀缺时的**诱导期**，随后近指数增长，最后在 $a$ 处饱和。速率在 $[\mathrm{C}] = a/2$——一半反应物已转化——处最大，对应时刻 $t_\text{inf} = \ln\!\big((a-c_0)/c_0\big)/(ka)$；到达任意转化率 $f$（$\mathrm{A}$ 的转化分数，$[\mathrm{C}] = fa$）的时间由积分形式
+当种子浓度较小（$0<c_0<a/2$）时，曲线呈 S 形：$\mathrm{C}$ 稀缺时的**诱导期**，随后近指数增长，最后在 $a$ 处饱和。速率在 $[\mathrm{C}] = a/2$——反应物与产物浓度相等——处最大，对应时刻 $t_\text{inf} = \ln\!\big((a-c_0)/c_0\big)/(ka)$；到达产物分数 $f$（$[\mathrm{C}] = fa$）的时间由积分形式
 $$
 \frac{a - [\mathrm{C}]}{[\mathrm{C}]} = \frac{a - c_0}{c_0}\,e^{-kat}
 $$
@@ -219,17 +219,17 @@ caption: 逻辑斯谛自催化曲线 $y' = k\,y\,(a-y)$，$k = 0.50$、$a = 1.0$
 :::
 
 ::: example 自催化反应的计时 {#ex-logistic-timing}
-某自催化反应 $a = 0.100\ \mathrm{mol\,dm^{-3}}$、$c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$、$k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$，求最大速率时刻与转化 $90\,\%$ 所需时间。
+某自催化反应 $a = 0.100\ \mathrm{mol\,dm^{-3}}$、$c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$、$k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$，求最大速率时刻与产物占总量 $90\,\%$ 所需时间。
 ::: solution
 此处 $ka = 0.050\ \mathrm{s^{-1}}$，$(a-c_0)/c_0 = 0.098/0.0020 = 49$。最大速率出现在 $[\mathrm{C}] = a/2$：
 $$
 t_\text{inf} = \frac{\ln 49}{0.050} = \frac{3.892}{0.050} = 78\ \mathrm{s}.
 $$
-转化 $90\,\%$ 时 $[\mathrm{C}] = 0.0900\ \mathrm{mol\,dm^{-3}}$，故 $(a-[\mathrm{C}])/[\mathrm{C}] = 0.010/0.090 = 1/9$，由积分方程 $e^{-kat} = (1/9)/49 = 1/441$：
+产物占总量 $90\,\%$ 时 $[\mathrm{C}] = 0.0900\ \mathrm{mol\,dm^{-3}}$，故 $(a-[\mathrm{C}])/[\mathrm{C}] = 0.010/0.090 = 1/9$，由积分方程 $e^{-kat} = (1/9)/49 = 1/441$：
 $$
 t_{90} = \frac{\ln 441}{0.050} = \frac{6.089}{0.050} = 122\ \mathrm{s}.
 $$
-最后 $10\,\%$ 的反应物在 $122 - 78 = 44\ \mathrm{s}$ 内耗尽，而前 $90\,\%$ 用了 $122\ \mathrm{s}$：催化剂一旦充足，反应转瞬即终。数值积分 $\mathrm{d}[\mathrm{C}]/\mathrm{d}t = 0.50[\mathrm{C}](0.100-[\mathrm{C}])$ 复现 $[\mathrm{C}](122\ \mathrm{s}) = 0.0900\ \mathrm{mol\,dm^{-3}}$。
+产物从总量的 $50\,\%$ 上升到 $90\,\%$ 需要 $122-78=44\ \mathrm{s}$。随后，反应物逐渐耗尽，反应速度降低。
 :::
 :::
 
@@ -249,7 +249,7 @@ $$
 **化学振荡器**是在充分搅拌、等温、均相的容器中组成随时间周期性变化的反应体系。三个要素缺一不可：**(i) 远离平衡的条件**——自由能持续流过体系（在间歇反应器中直到试剂耗尽；在连续流搅拌罐式反应器中则可无限期）；**(ii) 非线性**——动力学必须含反馈，而自催化是经典来源，因为它使速率依赖浓度的高于一次的幂；**(iii) 一个被储备着的中间体**——某个物种（催化剂或抑制剂）浓度缓慢积累，然后把快反应接通或切断，提供把反馈变成节律而非失控所需的延迟。**耗散结构**指任何只在自由能耗散其中时存在的、随时间或空间变化的有序状态（振荡、行波、对流图样）。
 :::
 
-最简数学模型是**洛特卡–沃尔泰拉（Lotka–Volterra）**方案：两个竞争中间体 $\mathrm{X}$ 与 $\mathrm{Y}$ 由反应物供给、向产物泄出：$\mathrm{A \xrightarrow{\;k_1\;} X}$（速率 $ax$）、$\mathrm{X + Y \xrightarrow{\;k_2\;} 2X}$（速率 $bxy$，对 $\mathrm{X}$ 自催化）、$\mathrm{Y \xrightarrow{\;k_3\;} P}$（速率 $dy$）。
+**洛特卡–沃尔泰拉（Lotka–Volterra）**模型描述浓度为 $x$ 和 $y$ 的两种中间体。在恒定进料下，$\mathrm{A+X\to 2X}$ 以速率 $ax$ 生成 $\mathrm X$。基元反应 $\mathrm{X+Y\to 2Y}$ 以相同速率消耗 $\mathrm X$ 并生成 $\mathrm Y$。下面的一般模型允许消耗和生成的有效系数 $b,c$ 不同。最后，$\mathrm{Y\to P}$ 以速率 $dy$ 消耗 $\mathrm Y$。
 
 ::: theorem 洛特卡–沃尔泰拉：中心与闭轨 {#thm-lv}
 动力学
@@ -326,7 +326,7 @@ $$
 - 专性酸碱催化只依赖 pH；广义催化涉及一切存在的酸碱，靠恒定 pH 下的缓冲液浓度依赖来检出。布朗斯特定律 $\log k_\mathrm{HA} \propto \alpha \log K_\mathrm{a}$（$\alpha \approx 0.3$–$0.8$）度量过渡态中的质子转移。
 - 米氏方程 $v = v_\text{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])$ 是带催化剂守恒律的两步催化循环的稳态速率方程；饱和使反应对底物零级。
 - 林威弗–伯克图用来看，不用来量：倒数变换破坏误差结构。抑制类型由 $v_\text{max}$ 与 $K_\mathrm{M}$ 的移动诊断。
-- 自催化 $v = k[\mathrm{C}][\mathrm{A}]$ 积分得逻辑斯谛 S 曲线：有诱导期，最大速率在 $[\mathrm{C}] = [\mathrm{A}]_0/2$，最后是冲刺——$\mathrm{Mn^{2+}}$ 催化的高锰酸钾–草酸盐滴定是它的实验室肖像。
+- 自催化 $v = k[\mathrm{C}][\mathrm{A}]$ 积分得逻辑斯谛 S 曲线：有诱导期，最大速率在 $[\mathrm{C}] = ([\mathrm{A}]_0+[\mathrm{C}]_0)/2$，随后逐渐饱和——$\mathrm{Mn^{2+}}$ 催化的高锰酸钾–草酸盐滴定是它的实验室肖像。
 - 振荡需要非线性（自催化）、被储备的中间体、以及远离平衡的自由能持续耗散；它们在平衡处停止，从不违反第二定律。
 - 洛特卡–沃尔泰拉在 $(d/c, a/b)$ 有中心与闭轨（$V$ 守恒），小振荡周期 $2\pi/\sqrt{ad}$；真实的振荡器如 BZ 反应是具有稳定极限环的弛豫振荡器，其骨架为三步俄勒冈器模型：$\mathrm{HBrO_2}$ 作自催化剂，溴离子作制动。
 :::
@@ -348,7 +348,7 @@ $v = v_\text{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}]) = 4.0\times10^{-4} \
 :::
 
 ::: exercise 自催化的极大值 {level=1 check="0.1"}
-对自催化反应 $\mathrm{A + C \rightarrow 2\,C}$，$[\mathrm{A}]_0 = 0.20\ \mathrm{mol\,dm^{-3}}$、$[\mathrm{C}]_0 = 0.004\ \mathrm{mol\,dm^{-3}}$，催化剂浓度为多大时速率最大？（以 $\mathrm{mol\,dm^{-3}}$ 输入。）
+对自催化反应 $\mathrm{A + C \rightarrow 2\,C}$，$[\mathrm{A}]_0 = 0.196\ \mathrm{mol\,dm^{-3}}$、$[\mathrm{C}]_0 = 0.004\ \mathrm{mol\,dm^{-3}}$，催化剂浓度为多大时速率最大？（以 $\mathrm{mol\,dm^{-3}}$ 输入。）
 ::: solution
 速率 $k[\mathrm{C}](a-[\mathrm{C}])$ 在 $[\mathrm{C}] = a/2 = 0.10\ \mathrm{mol\,dm^{-3}}$ 处最大，与 $k$ 和种子量无关——逻辑斯谛曲线的拐点。
 :::
@@ -361,10 +361,10 @@ $\alpha = \dfrac{\log_{10}(8.0\times10^{-3}/2.0\times10^{-4})}{6.0 - 4.0} = \dfr
 :::
 :::
 
-::: exercise 自催化转化 90 % 的时间 {level=2 check="122"}
-对 $v = k[\mathrm{C}][\mathrm{A}]$，$a = 0.100\ \mathrm{mol\,dm^{-3}}$、$c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$、$k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$，$\mathrm{A}$ 转化 $90\,\%$ 需要多久？（以秒输入时间。）
+::: exercise 自催化产物占总量 90 % 的时间 {level=2 check="122"}
+对 $v = k[\mathrm{C}][\mathrm{A}]$，$a = 0.100\ \mathrm{mol\,dm^{-3}}$、$c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$、$k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$，$[\mathrm{C}]$ 达到 $0.90a$ 需要多久？（以秒输入时间。）
 ::: solution
-由 $\dfrac{a - [\mathrm{C}]}{[\mathrm{C}]} = \dfrac{a-c_0}{c_0}e^{-kat}$，取 $[\mathrm{C}] = 0.090$：$e^{-kat} = (1/9)/49 = 1/441$，故 $t = \ln(441)/(0.050) = 6.089/0.050 = 122\ \mathrm{s}$。注意不对称性：拐点在 $78\ \mathrm{s}$，所以大部分反应发生在过半之后。
+由 $\dfrac{a - [\mathrm{C}]}{[\mathrm{C}]} = \dfrac{a-c_0}{c_0}e^{-kat}$，取 $[\mathrm{C}] = 0.090$：$e^{-kat} = (1/9)/49 = 1/441$，故 $t = \ln(441)/(0.050) = 6.089/0.050 = 122\ \mathrm{s}$。
 :::
 :::
 

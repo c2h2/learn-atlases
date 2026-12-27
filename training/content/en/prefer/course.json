@@ -1,0 +1,126 @@
+{
+  "slug": "prefer",
+  "title": "Preference learning",
+  "full_title": "Preference learning",
+  "area": "tuning",
+  "level": 4,
+  "order": 130,
+  "prerequisites": [
+    "adapt"
+  ],
+  "next": [],
+  "tagline": "Read a paired judgment as noisy evidence",
+  "chapters": [
+    {
+      "slug": "pairs",
+      "title": "Build and audit comparison pairs",
+      "summary": "Separate true ties, split votes and order effects using a balanced review design.",
+      "requires": [
+        "adapt/distil"
+      ]
+    },
+    {
+      "slug": "reward",
+      "title": "Fit a reward difference",
+      "summary": "Read a pairwise likelihood curve and check which offsets leave it unchanged.",
+      "requires": [
+        "prefer/pairs"
+      ]
+    },
+    {
+      "slug": "kl",
+      "title": "A reference policy as an anchor",
+      "summary": "Optimise reward minus a KL penalty for a policy with two possible actions.",
+      "requires": [
+        "prefer/reward"
+      ]
+    },
+    {
+      "slug": "dpo",
+      "title": "Direct preference optimisation",
+      "summary": "Subtract reference log odds and inspect a pair loss and its derivative.",
+      "requires": [
+        "prefer/kl"
+      ]
+    },
+    {
+      "slug": "proxy",
+      "title": "When the reward keeps rising",
+      "summary": "Compare proxy and independent ratings and identify a defensible stop.",
+      "requires": [
+        "prefer/dpo"
+      ]
+    }
+  ],
+  "summary": "A preference is recorded under a prompt, a rubric and a presentation order. Each belongs in the experiment log.",
+  "overview": [
+    "Start with two plausible answers. Change which answer appears first, preserve ties and inspect disagreements before fitting a scalar reward. A paired judgment identifies a difference but cannot anchor every absolute score.",
+    "Optimise a two-action policy with a reference distribution, then compute the loss of a direct preference update. Compare a score used for optimisation with ratings from an independent review and decide when further optimisation would be questionable."
+  ],
+  "outcomes": [
+    "Report ties and position effects.",
+    "Fit a pairwise likelihood.",
+    "Derive a reference-regularised optimum.",
+    "Differentiate a direct preference loss.",
+    "Diagnose a proxy that has stopped tracking independent ratings."
+  ],
+  "history": [
+    {
+      "year": 2017,
+      "title": "Comparing two behaviours",
+      "detail": "Christiano and colleagues used human comparisons between short behaviour segments to learn a reward. The comparison interface became part of the learning system."
+    },
+    {
+      "year": 2020,
+      "title": "Comparing alternative summaries",
+      "detail": "Stiennon and collaborators trained a preference model from comparisons of summaries, then used it in a separate optimisation step. The source of each judgment matters for interpreting the score."
+    },
+    {
+      "year": 2022,
+      "title": "Learning from ranked responses",
+      "detail": "The InstructGPT paper described supervised demonstrations, ranked outputs and policy optimisation. Different parts of that process consumed different kinds of human feedback."
+    },
+    {
+      "year": 2022,
+      "title": "Measuring proxy overoptimisation",
+      "detail": "Gao and collaborators studied the divergence between an optimised reward and a separate reference score in controlled experiments. Gains in the proxy could outlast gains on the other measure."
+    },
+    {
+      "year": 2023,
+      "title": "A direct objective on pairs",
+      "detail": "Rafailov and collaborators introduced DPO, expressing a preference objective with policy and reference log probabilities. The contrast between two responses remains central."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)",
+      "authors": "Paul Christiano et al.",
+      "note": "Inspect how comparisons become training labels.",
+      "year": 2017
+    },
+    {
+      "title": "[Learning to summarize from human feedback](https://arxiv.org/abs/2009.01325)",
+      "authors": "Nisan Stiennon et al.",
+      "note": "Keep the reward and policy evaluation protocols separate.",
+      "year": 2020
+    },
+    {
+      "title": "[Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)",
+      "authors": "Long Ouyang et al.",
+      "note": "Trace the hand-off from demonstrations to rankings.",
+      "year": 2022
+    },
+    {
+      "title": "[Scaling Laws for Reward Model Overoptimization](https://arxiv.org/abs/2210.10760)",
+      "authors": "Leo Gao et al.",
+      "note": "Examine what served as an independent score in the study.",
+      "year": 2022
+    },
+    {
+      "title": "[Direct Preference Optimization](https://arxiv.org/abs/2305.18290)",
+      "authors": "Rafael Rafailov et al.",
+      "note": "Follow the reference terms through the derivation.",
+      "year": 2023
+    }
+  ]
+}

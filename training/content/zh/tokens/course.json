@@ -1,0 +1,95 @@
+{
+  "title": "分词器工程",
+  "full_title": "分词器工程",
+  "tagline": "让表示可测量、可还原、成本可估",
+  "chapters": [
+    {
+      "title": "文本、码点与字节",
+      "summary": "逐步读取一份原创双语简报的 UTF-8 编码，在各个边界计数。"
+    },
+    {
+      "title": "学习字节对合并",
+      "summary": "在小型词表中执行互不重叠的合并，每次都重新统计相邻对。"
+    },
+    {
+      "title": "一元词表的最优切分路径",
+      "summary": "用动态规划求短字符串代价最低的切分方案。"
+    },
+    {
+      "title": "分词不同，字节相同",
+      "summary": "比较同一文件两种切分的每字节比特数和上下文覆盖量。"
+    },
+    {
+      "title": "词表多大合适？",
+      "summary": "根据给定压缩曲线，权衡嵌入参数与序列缩短的收益。"
+    }
+  ],
+  "summary": "只有规范化、边界处理和未知输入策略允许还原原文时，分词器才是一道可逆接口。",
+  "overview": [
+    "从字节预算出发。一个可见符号可能含有多个码点，占用更多字节。追踪小词表的合并过程，比较贪心合并与最小代价切分搜索。",
+    "在完全相同的字节流上比较两个模型。词表会影响预测次数、上下文覆盖范围以及输入输出词的参数成本，这些量可以朝相反方向变化。"
+  ],
+  "outcomes": [
+    "计算 UTF-8 字节数和码点数。",
+    "重放词对合并过程。",
+    "沿回溯指针恢复切分。",
+    "按原始字节比较损失。",
+    "核算共享与分离嵌入表。"
+  ],
+  "history": [
+    {
+      "title": "用子词合并处理低频词",
+      "detail": "森里希、哈多和伯奇把字节对编码用于神经翻译的子词切分。合并规则使模型得以用已知片段组成不常见的词。"
+    },
+    {
+      "title": "一种文本，多种切分",
+      "detail": "工藤拓提出使用多种切分的子词正则化方法，其中包括从一元模型采样。最优路径只是句子的一种编码。"
+    },
+    {
+      "title": "跨语言测量词元数",
+      "detail": "彼得罗夫等人比较了不同语言表达相同材料所需的词元数。同样的词元上限可以容纳相差很大的文本量。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[UTF-8 常见问题](https://www.unicode.org/faq/utf_bom.html)",
+      "authors": "Unicode Consortium",
+      "note": "核对字节长度，区分码点与编码单元。"
+    },
+    {
+      "title": "[用子词处理神经翻译中的低频词](https://arxiv.org/abs/1508.07909)",
+      "authors": "Rico Sennrich et al.",
+      "note": "追踪词表构建过程。"
+    },
+    {
+      "title": "[子词正则化](https://arxiv.org/abs/1804.10959)",
+      "authors": "Taku Kudo",
+      "note": "比较最小代价切分和采样切分。"
+    },
+    {
+      "title": "[SentencePiece 分词系统](https://arxiv.org/abs/1808.06226)",
+      "authors": "Taku Kudo & John Richardson",
+      "note": "了解空白和规范化在完整接口中的位置。"
+    },
+    {
+      "title": "[跨语言分词的差异](https://arxiv.org/abs/2305.15425)",
+      "authors": "Aleksandar Petrov et al.",
+      "note": "检查该研究跨语言比较时保持了哪些条件不变。"
+    },
+    {
+      "title": "[Unicode 文本切分](https://unicode.org/reports/tr29/)",
+      "authors": "Unicode Consortium",
+      "note": "考察码点与扩展字素簇的区别。"
+    },
+    {
+      "title": "[Unicode 规范化形式](https://www.unicode.org/reports/tr15/)",
+      "authors": "Unicode Consortium",
+      "note": "区分规范等价与字节相等。"
+    },
+    {
+      "title": "[使用输出嵌入改进语言模型](https://arxiv.org/abs/1608.05859)",
+      "authors": "Ofir Press & Lior Wolf",
+      "note": "比较共享行在读取与预测时的作用。"
+    }
+  ]
+}

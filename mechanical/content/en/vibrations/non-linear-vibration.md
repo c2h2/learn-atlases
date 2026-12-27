@@ -75,7 +75,7 @@ For $\ddot{x} + 0.1 \dot{x} + x + 0.3 x^{3} = 0.3 \cos \Omega t$, find the jump-
 Solving the cubic in $A^{2}$ across the sweep gives three real roots for $1.222 < \Omega < 1.418$:
 
 - **Sweep up.** The high branch rises to $A = 2.11$ at $\Omega = 1.418$ and jumps down to $A = 0.30$.
-- **Sweep down.** The low branch reaches $A = 0.88$ at $\Omega = 1.222$ and jumps up to $A = 1.67$.
+- **Sweep down.** The low branch reaches $A \approx 0.895$ at $\Omega = 1.222$ and jumps up to $A = 1.67$.
 
 The linear-system resonance amplitude would be $F / \left( 2 \zeta \right) = 3.0$, so the hardening term has pushed the peak (now $2.12$) off resonance and cut it by thirty per cent.
 
@@ -92,7 +92,7 @@ Where damping is negative the amplitude grows and where it is positive it decays
 $$
 \ddot{x} - \mu \left( 1 - x^{2} \right) \dot{x} + x = 0 ,
 $$
-whose limit-cycle amplitude averaging gives as $2$ for every $\mu > 0$. Physical self-excitation appears as **flutter**, **brake squeal**, **machine-tool chatter**, the **singing** of a bridge or a pipe, a bowed violin string, and the wind-induced vibration of a chimney or a transmission line.
+whose limit-cycle amplitude is approximately $2$ by first-order averaging for small positive $\mu$. Physical self-excitation appears as **flutter**, **brake squeal**, **machine-tool chatter**, the **singing** of a bridge or a pipe, a bowed violin string, and the wind-induced vibration of a chimney or a transmission line.
 :::
 
 ::: proof Limit-cycle amplitude by averaging {#proof-van-der-pol}
@@ -260,9 +260,9 @@ $\theta_0 = 0.5236\ \mathrm{rad}$, $\theta_0^{2} / 16 = 0.0171$, about $1.7$ per
 :::
 
 ::: exercise Limit cycle {level=1 check="2"}
-What is the limit-cycle amplitude of $\ddot{x} - \mu \left( 1 - x^{2} \right) \dot{x} + x = 0$?
+For small positive $\mu$, what limit-cycle amplitude does averaging predict for $\ddot{x} - \mu \left( 1 - x^{2} \right) \dot{x} + x = 0$?
 ::: solution
-$2$, for every value of $\mu$.
+$2$ to leading order for small positive $\mu$.
 :::
 :::
 

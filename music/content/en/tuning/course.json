@@ -1,0 +1,97 @@
+{
+  "slug": "tuning",
+  "title": "Tuning Systems",
+  "full_title": "Ratios, Equal Temperament and the Circle of Fifths",
+  "area": "temperament",
+  "level": 3,
+  "order": 60,
+  "prerequisites": [
+    "sound",
+    "reading"
+  ],
+  "tagline": "How far apart are two versions of a fifth?",
+  "summary": "Measure intervals with ratios and cents. Find the small tuning compromises that allow one keyboard to play in many keys.",
+  "overview": [
+    "Two waves can return to the same phase after a small number of cycles. A pure fifth has three cycles of the upper tone for every two of the lower. A keyboard divided into twelve equal steps gives a nearby frequency, and we can measure the difference.",
+    "If you keep stacking fifths, the small difference grows. A single chain of twelve fifths exposes why a fixed-pitch instrument cannot keep every fifth pure and also return exactly to its starting pitch class."
+  ],
+  "outcomes": [
+    "Convert a reduced ratio into the two cycle counts for a joint return.",
+    "Convert between a frequency ratio and a distance in cents.",
+    "Compare a pure major third and a pure fifth with their equal-tempered counterparts.",
+    "Compute the Pythagorean comma and explain how it differs from the syntonic comma."
+  ],
+  "chapters": [
+    {
+      "slug": "ratio",
+      "title": "When two waves meet again",
+      "summary": "Read simple frequency ratios as counts of cycles, then combine or invert them.",
+      "requires": [
+        "sound/beats",
+        "reading/interval"
+      ]
+    },
+    {
+      "slug": "cents",
+      "title": "Equal steps and musical cents",
+      "summary": "Build the twelve-tone equal-tempered scale and measure a small departure from a pure interval.",
+      "requires": [
+        "tuning/ratio"
+      ]
+    },
+    {
+      "slug": "fifths",
+      "title": "Why the circle does not close",
+      "summary": "Stack pure fifths, remove octaves and compare two different commas.",
+      "requires": [
+        "tuning/cents"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1584,
+      "title": "Equal ratios in Chinese tuning theory",
+      "detail": "Zhu Zaiyu’s Lüxue xinshuo presents a method of dividing the octave into twelve equal intervals by a constant ratio.",
+      "people": [
+        "Zhu Zaiyu"
+      ]
+    },
+    {
+      "year": 1691,
+      "title": "Unequal temperaments",
+      "detail": "Musicalische Temperatur discusses ways of adjusting intervals for keyboard tuning, including unequal distributions of the corrections.",
+      "people": [
+        "Andreas Werckmeister"
+      ]
+    },
+    {
+      "year": 1885,
+      "title": "Comparing interval sizes",
+      "detail": "Ellis uses cents to compare the sizes of intervals in scales from different musical traditions.",
+      "people": [
+        "Alexander J. Ellis"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Tuning and temperament](https://phys.unsw.edu.au/jw/tuning.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Consider how a performer’s tuning decision depends on musical context."
+    },
+    {
+      "title": "[Tartini tones and temperament](https://www.phys.unsw.edu.au/jw/tartini-temperament.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Compare the numerical consequences of just and equal intervals."
+    },
+    {
+      "title": "[On the Musical Scales of Various Nations](https://books.google.com/books/about/On_the_Musical_Scales_of_Various_Nations.html?id=sNtDAAAAYAAJ)",
+      "authors": "Alexander J. Ellis",
+      "note": "Ellis’s 1885 study uses cents to compare measured intervals."
+    }
+  ],
+  "next": [
+    "instruments"
+  ]
+}

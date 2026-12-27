@@ -1,0 +1,109 @@
+{
+  "slug": "timing",
+  "title": "Animation timing",
+  "full_title": "Animation timing",
+  "area": "motion",
+  "level": 2,
+  "order": 90,
+  "prerequisites": [
+    "boards"
+  ],
+  "next": [
+    "drawn",
+    "rig"
+  ],
+  "tagline": "Shape an action by choosing when and where the poses land",
+  "chapters": [
+    {
+      "slug": "spacing",
+      "title": "Timing versus spacing",
+      "summary": "Keep the endpoints fixed and redistribute the drawings between them.",
+      "requires": [
+        "boards/animatic"
+      ]
+    },
+    {
+      "slug": "holds",
+      "title": "On ones, twos and holds",
+      "summary": "Step through a 24 fps shot and count the distinct drawings and repeated frames.",
+      "requires": [
+        "timing/spacing"
+      ]
+    },
+    {
+      "slug": "arcs",
+      "title": "Chart an arc",
+      "summary": "Plot the flight and landing of a loose brass wheel bearing in a single shot.",
+      "requires": [
+        "timing/holds"
+      ]
+    },
+    {
+      "slug": "anticipation",
+      "title": "Prepare the push",
+      "summary": "Allocate time to a wind-up, a release and a settle without moving the cut.",
+      "requires": [
+        "timing/arcs"
+      ]
+    },
+    {
+      "slug": "overlap",
+      "title": "Follow-through and overlap",
+      "summary": "Delay a hinged lamp shade behind the cart body and see when it settles.",
+      "requires": [
+        "timing/anticipation"
+      ]
+    }
+  ],
+  "summary": "Animate the decision before polishing the drawing. Change the distance between successive poses and the time a pose stays visible.",
+  "overview": [
+    "A lamp leans back. One frame later it could tip forward, linger or recoil a little further. The location of the next pose tells us how quickly a body changes speed and can also change the intention we read into it.",
+    "Count frame intervals separately from drawings. Use a loose bearing to test a free arc, then give the cart a deliberate wind-up and its hinged shade a delayed response. Play at speed before trusting a curve that looks elegant on paper."
+  ],
+  "outcomes": [
+    "Chart spacing for fixed timing.",
+    "Count distinct exposures and holds.",
+    "Calculate a landing and sample the arc at frame times.",
+    "Reserve time for a readable anticipation.",
+    "Damp secondary motion without moving its driver."
+  ],
+  "history": [
+    {
+      "year": 1887,
+      "title": "Photographs as intervals",
+      "detail": "Eadweard Muybridge published Animal Locomotion. A sequence of still photographs lets an animator compare how far an identifiable point travels between successive observations."
+    },
+    {
+      "year": 1914,
+      "title": "A pose built from lines",
+      "detail": "Surviving drawings associated with Winsor McCay’s 1914 animation work preserve the outline of a single pose. To study timing, one must also recover its neighbours and the intended rate of presentation."
+    },
+    {
+      "year": 1987,
+      "title": "Translating drawing principles into motion curves",
+      "detail": "John Lasseter’s SIGGRAPH paper applied traditional animation principles to three-dimensional computer animation. Interpolation still leaves the choice of poses, spacing and emphasis to an animator."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Animal locomotion, a photographic plate](https://www.loc.gov/item/92502807)",
+      "authors": "Eadweard Muybridge",
+      "note": "Choose a landmark and trace it through successive images."
+    },
+    {
+      "title": "[An animation drawing from 1914](https://www.loc.gov/resource/ppmsc.02839/)",
+      "authors": "Library of Congress",
+      "note": "Ask what a single pose can and cannot tell you about its timing."
+    },
+    {
+      "title": "[Principles of traditional animation applied to 3D computer animation](https://ics.uci.edu/~fowlkes/class/ics162/exercises/lasseter.pdf)",
+      "authors": "John Lasseter",
+      "note": "Trace a decision about timing through anticipation and follow-through."
+    },
+    {
+      "title": "[Animation fundamentals, simple bouncing ball](https://studio.blender.org/training/animation-fundamentals/5d70d714521d407842bf90fd/)",
+      "authors": "Blender Studio",
+      "note": "Compare the shapes of the horizontal and vertical motion curves."
+    }
+  ]
+}

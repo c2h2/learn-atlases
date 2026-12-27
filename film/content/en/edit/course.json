@@ -1,0 +1,111 @@
+{
+  "slug": "edit",
+  "title": "Editing picture and sound",
+  "full_title": "Editing picture and sound",
+  "area": "editorial",
+  "level": 2,
+  "order": 80,
+  "prerequisites": [
+    "sound",
+    "camera"
+  ],
+  "next": [
+    "colour",
+    "finish"
+  ],
+  "tagline": "Make the audience connect two moments",
+  "chapters": [
+    {
+      "slug": "trim",
+      "title": "Ripple and roll trims",
+      "summary": "Compare how two kinds of trim affect the following shots and total duration.",
+      "requires": [
+        "sound/foley",
+        "camera/exposure"
+      ]
+    },
+    {
+      "slug": "match",
+      "title": "Cut on an action",
+      "summary": "Match the position and direction of a turning wheel across two takes.",
+      "requires": [
+        "edit/trim"
+      ]
+    },
+    {
+      "slug": "jcut",
+      "title": "J cuts and L cuts",
+      "summary": "Move a sound edit across a picture cut and listen in your mind for a change of viewpoint.",
+      "requires": [
+        "edit/match"
+      ]
+    },
+    {
+      "slug": "pace",
+      "title": "Pace beyond the average",
+      "summary": "Hold total duration constant while changing the rhythm of a shot sequence.",
+      "requires": [
+        "edit/jcut"
+      ]
+    },
+    {
+      "slug": "retime",
+      "title": "Retime a clip",
+      "summary": "Map output frames back to source positions and identify repeats or dropped samples.",
+      "requires": [
+        "edit/pace"
+      ]
+    }
+  ],
+  "summary": "Cut a wheel in mid-turn, let the ferry be heard before it is seen and make two sequences with the same length feel different.",
+  "overview": [
+    "An edit has at least two addresses. One locates an image in its source take and the other places it in the new sequence. A trim can change one, both or an entire set of later addresses. Track them before deciding how to repair a discontinuity.",
+    "Time picture and sound changes independently. Watch the movement across a cut, then chart the distribution of lengths over a whole sequence. Finally trace each output frame back to its source during a speed change."
+  ],
+  "outcomes": [
+    "Distinguish a roll from a ripple edit.",
+    "Compute the expected angle across a cut.",
+    "Label a sound lead or tail.",
+    "Compare duration patterns with equal means.",
+    "Identify skipped and repeated source samples."
+  ],
+  "history": [
+    {
+      "year": 1903,
+      "title": "Connecting separate views",
+      "detail": "The studio and location material in The Great Train Robbery required an audience to connect action across separate views. A cut can preserve an intention even as almost the entire image changes."
+    },
+    {
+      "year": 1925,
+      "title": "The rhythm of juxtaposition",
+      "detail": "Sergei Eisenstein’s Battleship Potemkin is a landmark in discussions of montage. A useful exercise is to chart changes in size, direction and duration separately to see how they interact."
+    },
+    {
+      "year": 1989,
+      "title": "Nonlinear editing on a workstation",
+      "detail": "Avid introduced Media Composer. The ability to revise a decision list repeatedly makes it practical to keep two versions of a scene and compare small changes without altering the camera original."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The Great Train Robbery](https://www.loc.gov/item/00694220/)",
+      "authors": "Library of Congress",
+      "note": "Study how changes in place serve one connected action."
+    },
+    {
+      "title": "[Battleship Potemkin](https://www.bfi.org.uk/film/9c02c20b-1487-52c8-bbfc-0849e204fe59/battleship-potemkin)",
+      "authors": "British Film Institute",
+      "note": "Use the film record to locate a classic example for montage analysis."
+    },
+    {
+      "title": "[The development of Media Composer](https://www.avid.com/resource-center/media-composer-vs-adobe-premiere)",
+      "authors": "Avid",
+      "note": "Find the launch year and distinguish editorial tasks from product preferences."
+    },
+    {
+      "title": "[Timeline structure in OpenTimelineIO](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "Compare source ranges with positions in a parent track."
+    }
+  ]
+}

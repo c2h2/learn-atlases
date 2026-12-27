@@ -1,0 +1,92 @@
+{
+  "slug": "dispersions",
+  "title": "Dressings & foams",
+  "full_title": "Dressings & foams",
+  "area": "interface",
+  "level": 3,
+  "order": 70,
+  "prerequisites": [
+    "proteins"
+  ],
+  "next": [],
+  "tagline": "What whisking does to oil droplets and air bubbles",
+  "chapters": [
+    {
+      "slug": "drops",
+      "title": "Why a dressing needs an emulsifier",
+      "summary": "Break oil into smaller spheres and estimate the new surface an emulsifier must cover.",
+      "requires": [
+        "proteins/jelly"
+      ]
+    },
+    {
+      "slug": "cream",
+      "title": "An oil layer rises",
+      "summary": "Compare the rise of isolated droplets in thin and thick liquids.",
+      "requires": [
+        "dispersions/drops"
+      ]
+    },
+    {
+      "slug": "foam",
+      "title": "How airy is whipped cream?",
+      "summary": "Use the weight of a fixed volume to distinguish overrun from the air fraction.",
+      "requires": [
+        "dispersions/cream"
+      ]
+    }
+  ],
+  "summary": "A whisk distributes one phase through another. Its success depends on what happens at the newly created surfaces.",
+  "overview": [
+    "Start with a fixed spoonful of oil. Smaller drops require more interfacial material to cover them. At the same time, a sufficiently small isolated drop rises more slowly in a viscous liquid. The two size effects have different powers of the radius.",
+    "Replace the oil drops with air bubbles and measure volume before and after whipping. A fixed scoop of foam offers another way to measure the change if the only extra ingredient is air."
+  ],
+  "outcomes": [
+    "Distinguish a dispersed phase from a continuous one.",
+    "Calculate interfacial area.",
+    "Separate creaming from coalescence.",
+    "Test the radius dependence of rise speed.",
+    "Convert overrun to air fraction."
+  ],
+  "history": [
+    {
+      "year": 1827,
+      "title": "Moving particles",
+      "detail": "Robert Brown observed the irregular motion of small particles suspended in water. Random motion continues even after a stirred liquid appears still."
+    },
+    {
+      "year": 1851,
+      "title": "Slow flow around a sphere",
+      "detail": "George Stokes obtained a drag law for a sphere in slow viscous flow. Balancing that drag against buoyancy and weight predicts the rise speed of an idealised drop."
+    },
+    {
+      "year": 1905,
+      "title": "Motion as a measuring tool",
+      "detail": "Albert Einstein related Brownian diffusion to temperature, viscosity and particle size. Watching many tiny displacements can reveal a physical property of a dispersion."
+    }
+  ],
+  "references": [
+    {
+      "title": "Food Emulsions",
+      "authors": "David Julian McClements",
+      "note": "See the third edition on droplet interfaces and emulsion stability.",
+      "year": 2015
+    },
+    {
+      "title": "[Egg science](https://annex.exploratorium.edu/cooking/eggs/eggscience.html)",
+      "authors": "Exploratorium",
+      "note": "Compare foams and emulsions containing egg components."
+    },
+    {
+      "title": "[Sedimentation and Stokes’ law](https://homepages.uc.edu/~huffwd/Sedimentation/Sedimentation.htm)",
+      "authors": "University of Cincinnati",
+      "note": "Reverse the sign of the density contrast to study rise instead of settling."
+    },
+    {
+      "title": "Ice Cream",
+      "authors": "H. Douglas Goff and Richard W. Hartel",
+      "note": "Read the discussion of ice cream as a foam containing fat and ice crystals.",
+      "year": 2013
+    }
+  ]
+}

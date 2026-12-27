@@ -1,0 +1,94 @@
+{
+  "title": "分布式训练",
+  "full_title": "分布式训练",
+  "tagline": "把张量布局与通信代价联系起来",
+  "chapters": [
+    {
+      "title": "环形全归约",
+      "summary": "在归约分散和全收集中统计每个工作进程发送的分块。"
+    },
+    {
+      "title": "哪些状态做分片？",
+      "summary": "逐级切分优化器状态、梯度与权重，求本地常驻占用。"
+    },
+    {
+      "title": "拆分矩阵乘法",
+      "summary": "对比按输出列与输入行划分的方式及通信需求。"
+    },
+    {
+      "title": "测量流水线空泡",
+      "summary": "在等长阶段上调度微批次，检查填充与排空时的闲置槽位。"
+    },
+    {
+      "title": "路由与专家容量",
+      "summary": "把示例批次路由到四个专家，统计溢出与空闲槽位。"
+    }
+  ],
+  "summary": "并行布局改变每个工作进程持有的对象，也改变下一步运算前必须发送的消息。",
+  "overview": [
+    "手工追踪一次归约。即使有完整模型副本，也可以只保留部分优化器状态。把一层的输出或输入分开，会把通信放在图中不同的位置。",
+    "从切分矩阵列转向切分完整阶段。统计流水线的空闲槽位，观察路由偏向一个专家时形成的队列。即使不能预测实际延迟，传输字节数的下界依然有用。"
+  ],
+  "outcomes": [
+    "核算集合通信的发送字节数。",
+    "列出各分片阶段切分的状态。",
+    "按下游运算选择矩阵切分。",
+    "衡量理想流水线占用率。",
+    "计算负载不均和溢出。"
+  ],
+  "history": [
+    {
+      "title": "多批次流水线",
+      "detail": "PipeDream 预印本研究多个小批次在深度网络不同阶段的并发调度。其设计也提出每一步使用哪个权重版本的问题。"
+    },
+    {
+      "title": "切分 Transformer 层",
+      "detail": "Megatron-LM 利用线性和非线性运算的先后次序安排 Transformer 内部张量分区。归约放在哪里会影响通信。"
+    },
+    {
+      "title": "减少重复的模型状态",
+      "detail": "ZeRO 把优化器状态、梯度和参数分成逐级切分的选择。一个进程可以参与训练，而不必让所有副本常驻本地。"
+    },
+    {
+      "title": "每个词元选一个专家",
+      "detail": "Switch Transformer 研究每个词元只选择一个专家的稀疏路由。除了总容量，每个专家的容量也构成设计约束。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[PipeDream 流水线训练](https://arxiv.org/abs/1806.03377)",
+      "authors": "Aaron Harlap et al.",
+      "note": "找出真实调度与课堂均衡流水线的区别。"
+    },
+    {
+      "title": "[Megatron-LM 模型并行](https://arxiv.org/abs/1909.08053)",
+      "authors": "Mohammad Shoeybi et al.",
+      "note": "追踪两次矩阵乘法之后的归约。"
+    },
+    {
+      "title": "[ZeRO 内存优化](https://arxiv.org/abs/1910.02054)",
+      "authors": "Samyam Rajbhandari et al.",
+      "note": "学习区分副本状态与分片状态的记号。"
+    },
+    {
+      "title": "[Switch 稀疏专家模型](https://arxiv.org/abs/2101.03961)",
+      "authors": "William Fedus et al.",
+      "note": "核对专家容量与负载均衡的定义。"
+    },
+    {
+      "title": "[用 Megatron-LM 扩展训练](https://arxiv.org/abs/2104.04473)",
+      "authors": "Deepak Narayanan et al.",
+      "note": "了解多种并行维度相互作用时的取舍。"
+    },
+    {
+      "title": "[集合通信操作](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html)",
+      "authors": "NVIDIA",
+      "note": "比较归约分散、全收集和全归约的结果布局。"
+    },
+    {
+      "title": "[Horovod 分布式训练](https://arxiv.org/abs/1802.05799)",
+      "authors": "Alexander Sergeev & Mike Del Balso (2018)",
+      "note": "找出环形归约在数据并行训练中的作用。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <g id="granule">
+      <circle r="22" fill="#fbe7c5" stroke="#b46e54" stroke-width="2"/>
+      <path d="M-12-6l8-6 7 8-9 7zm12 12 7-4 5 9-9 3Z" fill="#419887" stroke="#296055" stroke-width="1"/>
+      <path d="M-10 9q-6-6 1-5 5 1 4 8m10-25q7-2 7 7" stroke="#c86f43" stroke-width="4"/>
+    </g>
+  </defs>
+  <path d="M19 253V48Q152 2 201 62Q225 91 221 119Q176 130 196 164Q205 177 222 174Q223 266 145 274T19 253Z" fill="#f8ccaf" stroke="#c78872" stroke-width="3.5"/>
+  <ellipse cx="66" cy="150" rx="38" ry="60" fill="#c291a1" stroke="#865b76" stroke-width="3"/>
+  <ellipse cx="65" cy="135" rx="14" ry="22" fill="#986176"/>
+  <use href="#granule" x="121" y="74"/><use href="#granule" x="143" y="162"/>
+  <use href="#granule" x="166" y="222"/><use href="#granule" x="88" y="241"/><use href="#granule" x="176" y="102"/>
+  <path d="M204 142l7-5 7 7-8 8zm42-28 9-5 7 8-8 6zm44-29 7-6 7 8-7 5zm42-21 7-6 7 8-7 5Z" fill="#419887" stroke="#296055" stroke-width="1.5"/>
+  <path d="M222 157q0-10 9-9 5 2 7 11m23 2q-2-13 7-10 8 1 9 11m21 0q2-16 10-11 6 3 5 11" stroke="#c86f43" stroke-width="5"/>
+  <path d="M227 125q57-77 137-78m-122 133q73 30 132-9" stroke="#196860" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <path d="M399 279V41Q411 19 487 29t130 11v230q-88-18-142 0t-76 9Z" fill="#d1e7df"/>
+  <path d="M409 41v232" stroke="#7fb2a0" stroke-width="25"/>
+  <path d="M409 41v232" stroke="#deefe0" stroke-width="10" stroke-dasharray="1 9"/>
+  <g fill="#d0cde9" stroke="#596cac" stroke-width="2">
+    <path d="M390 108q-40-22-43 4 1 15 15 11 22-6 21 18t-21 18q-24-7-11 12 12 16 39-1Z"/>
+    <rect x="377" y="106" width="63" height="10" rx="5" fill="#dae0fa" transform="rotate(6 409 111)"/><rect x="377" y="117" width="63" height="10" rx="5" fill="#afb4de" transform="rotate(-6 409 122)"/><rect x="377" y="128" width="63" height="10" rx="5" fill="#dae0fa" transform="rotate(6 409 133)"/><rect x="377" y="139" width="63" height="10" rx="5" fill="#afb4de" transform="rotate(-6 409 144)"/><rect x="377" y="150" width="63" height="10" rx="5" fill="#dae0fa" transform="rotate(6 409 155)"/><rect x="377" y="161" width="63" height="10" rx="5" fill="#afb4de" transform="rotate(-6 409 166)"/><rect x="377" y="172" width="63" height="10" rx="5" fill="#dae0fa" transform="rotate(6 409 177)"/>
+  </g>
+  <path d="M378 195h61v-10h-58q-37-14-44-20t-4-32q0-21-16-18-9 4-4 29t18 37q22 14 47 14Z" stroke="#8d681f" stroke-width="2" fill="#efc66d"/>
+  <path d="M340 144q-1-16 9-11t14 12q5-14 13 1" stroke="#c86f43" stroke-width="6"/>
+  <path d="M458 144h48" stroke="#196860" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="564" cy="144" r="42" fill="#a1d1c4" stroke="#398173" stroke-width="2"/>
+  <path d="M537 143q25-36 50 3-30 31-50-3Z" fill="url(#hatch)" stroke="#398173" stroke-width="2"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M118 123L140 148" stroke="#12635f" stroke-width="1.6"/><circle cx="118" cy="123" r="15"/><text x="118" y="129" stroke="none" fill="white">1</text>
+    <path d="M271 57L293 86" stroke="#12635f" stroke-width="1.6"/><circle cx="271" cy="57" r="15"/><text x="271" y="63" stroke="none" fill="white">2</text>
+    <path d="M289 223L301 160" stroke="#12635f" stroke-width="1.6"/><circle cx="289" cy="223" r="15"/><text x="289" y="229" stroke="none" fill="white">3</text>
+    <path d="M452 230L418 189" stroke="#12635f" stroke-width="1.6"/><circle cx="452" cy="230" r="15"/><text x="452" y="236" stroke="none" fill="white">4</text>
+  </g>
+</svg>

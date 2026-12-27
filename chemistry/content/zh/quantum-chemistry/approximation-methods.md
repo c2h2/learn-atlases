@@ -70,7 +70,7 @@ $$
 E(\zeta) = \zeta^{2} - 2Z\zeta + \tfrac{5}{8}\zeta \quad (\text{以 } \mathrm{E_h} \text{ 计}), \qquad
 \frac{\mathrm{d}E}{\mathrm{d}\zeta} = 2\zeta - 2Z + \tfrac{5}{8} = 0 \;\Longrightarrow\; \zeta^{*} = Z - \tfrac{5}{16} = 1.6875 .
 $$
-每个电子为另一个电子屏蔽 $5/16$ 个质子——这是*屏蔽*的第一个定量数字，它将在[[quantum-chemistry/many-electron-atoms]]中以斯莱特（Slater）规则的面目重现。能量为 $E(\zeta^{*}) = -\zeta^{*2} = -2.8477\ \mathrm{E_h} = -77.49\ \mathrm{eV}$：好于朴素的 $-74.83\ \mathrm{eV}$，但仍比精确值 $-79.01\ \mathrm{eV}$ 高 $1.5\ \mathrm{eV}$。第一电离能随之而来：$E(\mathrm{He}) - E(\mathrm{He}^{+}) = -2.8477 + 2 = -0.8477\ \mathrm{E_h} = 23.07\ \mathrm{eV}$，实验值为 $24.58\ \mathrm{eV}$——偏低，因为变分的氦能量偏高，而 $\mathrm{He}^{+}$ 的能量是精确的。
+每个电子为另一个电子屏蔽 $5/16$ 个质子——这是*屏蔽*的第一个定量数字，它将在[[quantum-chemistry/many-electron-atoms]]中以斯莱特（Slater）规则的面目重现。能量为 $E(\zeta^{*}) = -\zeta^{*2} = -2.8477\ \mathrm{E_h} = -77.49\ \mathrm{eV}$：好于朴素的 $-74.83\ \mathrm{eV}$，但仍比精确值 $-79.01\ \mathrm{eV}$ 高 $1.5\ \mathrm{eV}$。第一电离能随之而来：$E(\mathrm{He}^{+}) - E(\mathrm{He}) = -2 + 2.8477 = 0.8477\ \mathrm{E_h} = 23.07\ \mathrm{eV}$，实验值为 $24.58\ \mathrm{eV}$——偏低，因为变分的氦能量偏高，而 $\mathrm{He}^{+}$ 的能量是精确的。
 :::
 :::
 
@@ -202,8 +202,8 @@ $$
 ::: summary
 - 只有类氢体系是精确的；其余一切都是近似，而两大主导策略是变分（优化，保证上界）与微扰（对小扰动展开）。
 - 变分原理 $\langle H \rangle \ge E_0$ 由把试探函数按精确本征态展开即得；能量误差是波函数误差的二阶量，所以粗糙的函数给出好的能量。
-- 氦取 $\psi \propto e^{-\zeta(r_1 + r_2)}$ 得 $\zeta^{*} = Z - 5/16 = 1.6875$、$E = -2.8477\ \mathrm{E_h} = -77.49\ \mathrm{eV}$，精确值为 $-79.01\ \mathrm{eV}$：每个电子屏蔽 $5/16$ 个质子，外加 $1.5\ \mathrm{eV}$ 的关联误差。
-- 线性变分法把薛定谔方程化为 $\mathbf{H}\mathbf{c} = E\mathbf{S}\mathbf{c}$；其根与精确能级交错，二能级根 $E_{\pm} = \bar{H} \pm \sqrt{(\Delta/2)^{2} + H_{12}^{2}}$ 解释了能级排斥与简并处的 $50/50$ 混合。
+- 氦取 $\psi \propto e^{-\zeta(r_1 + r_2)}$ 得 $\zeta^{*} = Z - 5/16 = 1.6875$、$E = -2.8477\ \mathrm{E_h} = -77.49\ \mathrm{eV}$，精确值为 $-79.01\ \mathrm{eV}$：每个电子屏蔽 $5/16$ 个质子，外加 $1.5\ \mathrm{eV}$ 的误差来自轨道形状的限制和缺失的电子相关。
+- 线性变分法把薛定谔方程化为 $\mathbf{H}\mathbf{c} = E\mathbf{S}\mathbf{c}$；按能量排序的里兹值是相应离散能级的上界，二能级根 $E_{\pm} = \bar{H} \pm \sqrt{(\Delta/2)^{2} + H_{12}^{2}}$ 解释了能级排斥与简并处的 $50/50$ 混合。
 - 微扰论：$E^{(1)} = \langle \phi^{0} | \hat{H}' | \phi^{0} \rangle$；$E^{(2)}$ 是平方耦合除以负能隙的求和，故对基态恒为负。
 - 氢 $1s$ 的斯塔克效应是二次的，$E^{(2)} = -\tfrac{9}{4} a_0^{3}\mathcal{E}_{\mathrm{au}}^{2}$，定义了极化率 $\alpha = \tfrac{9}{2} a_0^{3}$；$n = 2$ 的斯塔克效应是*线性*的，因为简并必须先对角化。
 - 简并（或近简并）破坏非简并微扰论——能量分母发散——而补救永远是同一招：在简并子空间里做一个小的久期问题。

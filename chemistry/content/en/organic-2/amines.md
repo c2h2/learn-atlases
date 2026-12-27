@@ -20,7 +20,7 @@ By conjugate-acid $\mathrm{p}K_\mathrm{a}$: guanidine 13.6 $>$ cyclohexylamine 1
 ::: example How much is protonated at pH 7.4? {#ex-protonation}
 A drug candidate has an aliphatic amine with conjugate-acid $\mathrm{p}K_\mathrm{a}$ 10.0. What fraction is unprotonated (membrane-crossing) in blood of $\mathrm{pH}\ 7.4$?
 ::: solution
-$[\mathrm{BH^+}]/[\mathrm{B}] = 10^{\mathrm{pH}-\mathrm{p}K_\mathrm{a}} = 10^{-2.6} = 2.5\times10^{-3}$, so the unprotonated fraction is $1/(1+398) = 0.25\ \%$. Nine hundred and ninety-seven of every thousand molecules ride the bloodstream as ammonium ions — water-soluble, membrane-impermeant — and the tiny free-base fraction is what crosses membranes and reaches receptors; the same equilibrium re-sets in each compartment. This is why basic drugs concentrate (ion-trap) in acidic urine and why "add a basic amine" is medicinal chemistry's first move for solubility: the plot below shows how brutally the fraction tracks pH.
+$[\mathrm{BH^+}]/[\mathrm{B}] = 10^{\mathrm{p}K_\mathrm{a}-\mathrm{pH}} = 10^{2.6} \approx 398$, so the unprotonated fraction is $1/(1+398) = 0.25\ \%$. Nine hundred and ninety-seven of every thousand molecules ride the bloodstream as ammonium ions — water-soluble, membrane-impermeant — and the tiny free-base fraction is what crosses membranes and reaches receptors; the same equilibrium re-sets in each compartment. This is why basic drugs concentrate (ion-trap) in acidic urine and why "add a basic amine" is medicinal chemistry's first move for solubility: the plot below shows how brutally the fraction tracks pH.
 :::
 :::
 
@@ -40,7 +40,7 @@ Ammonia plus an alkyl halide gives an amine that is *more* nucleophilic than the
 :::
 
 ::: example Reductive amination, designed {#ex-reductive-amination}
-Give reductive-amination syntheses of (a) $N$-methyl-1-phenylethan-1-amine; (b) the tertiary amine $\mathrm{PhCH_2N(CH_3)CH_2CH_3}$.
+Give reductive-amination syntheses of (a) $N$-methylbenzylamine; (b) the tertiary amine $\mathrm{PhCH_2N(CH_3)CH_2CH_3}$.
 ::: solution
 (a) Benzaldehyde + methylamine $\rightarrow$ the imine $\mathrm{PhCH{=}NCH_3}$ in situ; then $\mathrm{NaBH_3CN}$, $\mathrm{pH}\ 5$ → the amine. (b) The target's three groups on nitrogen are $\mathrm{CH_2Ph}$, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$, so build the tertiary amine by two reductive-amination cycles. Cycle one: benzaldehyde + methylamine → imine, $\mathrm{NaBH_3CN}$ → $N$-methylbenzylamine, a secondary amine. Cycle two: this secondary amine + acetaldehyde → an iminium ion (secondary amines condense to iminium ions, not neutral imines), $\mathrm{PhCH_2N(CH_3){-}CH^+CH_3 \leftrightarrow PhCH_2N^+(CH_3){=}CHCH_3}$, and $\mathrm{NaBH_3CN}$ delivers hydride to the former carbonyl carbon, converting it into a $\mathrm{CH_2}$ and installing the ethyl group: $\mathrm{PhCH_2N(CH_3)CH_2CH_3}$. Each cycle installs exactly one carbon chain — the carbonyl carbon becomes the $\mathrm{CH}$ or $\mathrm{CH_2}$ bonded to nitrogen — so benzaldehyde supplies the $\mathrm{CH_2Ph}$ and acetaldehyde the ethyl, and no quaternary salt ever forms because there is no alkyl halide in the flask.
 :::
@@ -92,7 +92,7 @@ The amine's lone pair is the nucleophile of the Mannich and Strecker reactions o
 ::: summary
 - Amines are pyramidal, inversion-flipping bases; quaternary ammonium salts are configurationally stable and chiral without carbon stereocentres.
 - Basicity reads the lone pair's fate: alkyl amines $\mathrm{p}K_\mathrm{a} \approx 10$–$11$; anilines lose $10^6$-fold to ring resonance (4-nitroaniline 1.0); pyridine is $sp^2$-tight (5.2), pyrrole is not basic at all; guanidine is superbasic because its cation gains resonance.
-- Protonation state is a Henderson–Hasselbalch switch: a $\mathrm{p}K_\mathrm{a}$ 10 amine is $99.6\ \%$ ammonium at blood pH — the basis of drug solubility, permeation, and ion trapping.
+- Protonation state is a Henderson–Hasselbalch switch: a $\mathrm{p}K_\mathrm{a}$ 10 amine is $99.75\ \%$ ammonium at blood pH — the basis of drug solubility, permeation, and ion trapping.
 - Four clean syntheses dodge over-alkylation: excess ammonia, acylation–reduction, reductive amination (the best), and nitrile/nitro reduction (the aromatic route).
 - Arenediazonium ions ($\mathrm{ArN_2^+}$, $0\text{–}5\ \mathrm{^\circ C}$) replace $\mathrm{N_2}$ with $\mathrm{Cl}$, $\mathrm{Br}$, $\mathrm{I}$, $\mathrm{CN}$, $\mathrm{OH}$, $\mathrm{F}$ (Schiemann) or couple to azo dyes; aliphatic diazonium ions scramble — synthetic deamination.
 - Secondary amines + nitrite give nitrosamines: handle them as the carcinogen they are.
@@ -149,7 +149,7 @@ The aliphatic diazonium ion loses $\mathrm{N_2}$ as, or just before, water attac
 :::
 :::
 
-::: exercise Ion trapping, quantified {level=3 check="99.7" hint="Use [BH+]/[B] = 10^(pH - pKa); the answer is a percentage"}
+::: exercise Ion trapping, quantified {level=3 check="99.7" hint="Use [BH+]/[B] = 10^(pKa - pH); the answer is a percentage"}
 A weak base with conjugate-acid $\mathrm{p}K_\mathrm{a}$ 8.0 is in plasma ($\mathrm{pH}\ 7.4$) and in urine ($\mathrm{pH}\ 5.4$). What percentage is protonated in urine, and why does acidifying urine speed the drug's clearance?
 ::: solution
 For a base, $[\mathrm{BH^+}]/[\mathrm{B}] = 10^{\mathrm{p}K_\mathrm{a}-\mathrm{pH}}$. Urine: $10^{8.0-5.4} = 10^{2.6} = 398$, so the protonated fraction is $398/399 = 99.7\ \%$. Plasma: $10^{8.0-7.4} = 10^{0.6} = 4.0$, so $4.0/5.0 = 80\ \%$ protonated. Acidifying urine converts the free-base fraction into the charged ammonium, which cannot cross back through the tubule membrane: the drug is trapped in the bladder and cleared — ion trapping, the same equation as the earlier example, run in reverse to save lives in overdose clinics.

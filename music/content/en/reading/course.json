@@ -1,0 +1,98 @@
+{
+  "slug": "reading",
+  "title": "Pitch and Notation",
+  "full_title": "Pitch on the Staff and Keyboard",
+  "area": "notation",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [],
+  "tagline": "See the same pitch on two staves and one key under two names",
+  "summary": "Read treble and bass clefs, name neighbouring keys and describe an interval by its written size and its sound.",
+  "overview": [
+    "Middle C sits below one staff and above another. The apparent conflict disappears when you use each clef to locate one reference pitch and count the intervening lines and spaces.",
+    "The piano keyboard adds a second ruler. On a modern equal-tempered keyboard each move to the immediately adjacent key is one semitone. Two spellings can point to the same key, yet imply different written intervals and different roles in a scale."
+  ],
+  "outcomes": [
+    "Find middle C and the two clef reference pitches.",
+    "Count lines, spaces and ledger lines in either direction.",
+    "Name a keyboard pitch with a sharp or flat and give its octave number.",
+    "Name, invert and check a written interval using two independent counts."
+  ],
+  "chapters": [
+    {
+      "slug": "staff",
+      "title": "One pitch, two clefs",
+      "summary": "Start with G4 or F3, then count lines and spaces to any note in the diagram.",
+      "requires": []
+    },
+    {
+      "slug": "keyboard",
+      "title": "Why one key can have two names",
+      "summary": "Measure semitones, place accidentals and follow the octave number across B and C.",
+      "requires": [
+        "reading/staff"
+      ]
+    },
+    {
+      "slug": "interval",
+      "title": "How far apart are two notes?",
+      "summary": "Compare letter count with keyboard distance, then turn the interval upside down.",
+      "requires": [
+        "reading/staff",
+        "reading/keyboard"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1026,
+      "title": "Teaching pitch on lines",
+      "detail": "Around this time Guido writes the Micrologus. His teaching uses lines and reference pitches to make unfamiliar chants easier to read.",
+      "people": [
+        "Guido of Arezzo"
+      ]
+    },
+    {
+      "year": 1501,
+      "title": "Music in movable type",
+      "detail": "Petrucci prints the Odhecaton collection in Venice, aligning staves, notes and text through separate impressions.",
+      "people": [
+        "Ottaviano Petrucci"
+      ]
+    },
+    {
+      "year": 2011,
+      "title": "Decisions for the engraver",
+      "detail": "Behind Bars documents contemporary notation practice, including choices about spacing, stems and accidentals.",
+      "people": [
+        "Elaine Gould"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Basic Concepts](https://musictheory.pugetsound.edu/mt21c/BasicConcepts.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Review letter names, staff positions and accidentals."
+    },
+    {
+      "title": "[Intervals](https://musictheory.pugetsound.edu/mt21c/Intervals.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Try the interval identification and construction exercises."
+    },
+    {
+      "title": "[Behind Bars](https://natlib.govt.nz/records/31821906)",
+      "authors": "Elaine Gould",
+      "note": "A reference for the practical decisions behind a readable score."
+    },
+    {
+      "title": "[Working with Early Modern Music Prints](https://www.worldphilology.gwi.uni-muenchen.de/en/working-with-early-modern-music-prints/2/)",
+      "authors": "WorldPhilology, LMU Munich",
+      "note": "See how Petrucci aligned staves, notes and words in successive impressions."
+    }
+  ],
+  "next": [
+    "scales",
+    "tuning"
+  ]
+}

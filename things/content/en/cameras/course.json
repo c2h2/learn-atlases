@@ -1,0 +1,86 @@
+{
+  "slug": "cameras",
+  "title": "Cameras",
+  "full_title": "Cameras",
+  "area": "waves",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [],
+  "next": [],
+  "tagline": "Light rays, a moving focus and a strangely bent fan",
+  "chapters": [
+    {
+      "slug": "lens",
+      "title": "How does a camera focus?",
+      "summary": "Trace two rays through a thin lens. Move the subject and find where the sensor belongs.",
+      "requires": []
+    },
+    {
+      "slug": "aperture",
+      "title": "Why does a smaller f-number let in more light?",
+      "summary": "Change aperture and exposure time to match the light collected in a reference shot.",
+      "requires": [
+        "cameras/lens"
+      ]
+    },
+    {
+      "slug": "shutter",
+      "title": "Why do fan blades bend in a photograph?",
+      "summary": "Compare an instantaneous exposure with a sensor that records successive rows at different times.",
+      "requires": [
+        "cameras/aperture"
+      ]
+    }
+  ],
+  "summary": "A camera forms an image, collects light and decides when to sample each part of the scene.",
+  "overview": [
+    "Draw the paths of two rays from a point. Moving a subject changes where these rays meet. Changing the aperture controls how many nearby rays can join them, and the shutter limits how long each point receives light.",
+    "A rotating fan makes the timing visible. Compare a view recorded at one instant with a rolling scan. A thin row can be sharp while the blade assembled from thousands of rows looks bent."
+  ],
+  "outcomes": [
+    "Locate the real image of a converging lens.",
+    "Interpret signed magnification.",
+    "Convert f-number to opening diameter.",
+    "Balance aperture and exposure time.",
+    "Predict rolling-shutter distortion."
+  ],
+  "history": [
+    {
+      "year": 1839,
+      "title": "Photography made public",
+      "detail": "The daguerreotype process was made public in France. A silvered plate held an image formed by a lens during a finite exposure."
+    },
+    {
+      "year": 1888,
+      "title": "A portable roll-film camera",
+      "detail": "The original Kodak camera came with a roll of film. The owner could make a sequence of exposures before sending the camera away for processing."
+    },
+    {
+      "year": 1969,
+      "title": "Moving charge across a chip",
+      "detail": "Willard Boyle and George Smith invented the charge-coupled device. Electronic imaging made charge transfer and readout timing part of camera design."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Thin lenses](https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses)",
+      "authors": "OpenStax",
+      "note": "Check a ray diagram against the thin-lens equation."
+    },
+    {
+      "title": "[Understanding maximum aperture](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture)",
+      "authors": "Nikon",
+      "note": "Read the numbers printed on photographic lenses."
+    },
+    {
+      "title": "[Electronic shutter types](https://docs.baslerweb.com/electronic-shutter-types)",
+      "authors": "Basler",
+      "note": "Compare exposure timing across sensor rows."
+    },
+    {
+      "title": "[Nobel lecture](https://www.nobelprize.org/uploads/2018/06/smith_lecture.pdf)",
+      "authors": "George E. Smith",
+      "note": "See the early development of the charge-coupled device."
+    }
+  ]
+}

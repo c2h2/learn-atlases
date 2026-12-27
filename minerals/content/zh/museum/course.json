@@ -1,0 +1,90 @@
+{
+  "title": "博物馆案例",
+  "full_title": "从产地记录到博物馆标签",
+  "tagline": "从入藏到修订，核查一张标签",
+  "summary": "把标本与档案重新对应。判读湿度日志、断层成像切片和陨石鉴定咨询，再根据衍射证据修订一张铁硫化物标签。",
+  "overview": [
+    "博物馆目录可为一件藏品保存多个名称，分别来自采集者的原话、馆员的鉴定和后来对某颗晶粒的分析。每项都有各自的日期、来源与适用范围。沿着六份虚构的标本记录，看看将一次测量与其中一件对应起来需要什么。",
+    "表面上的变化可能来自标本本身、测量方法或档案缺漏。所有活动只使用所给记录，无须接触、处理或测试实物。"
+  ],
+  "outcomes": [
+    "解析本地编目编号，识别貌似合理的错误关联。",
+    "给出环境记录中缺测时段影响的上下界。",
+    "区分微小包体与部分容积成像效果。",
+    "量化模拟陨石调查中误送复核的数量。",
+    "保留既有证据与不确定性，修订鉴定结论。"
+  ],
+  "chapters": [
+    {
+      "title": "谁的编目号？",
+      "summary": "把分析单与六份记录匹配。逐项增加字段，看看两位数字颠倒能否逃过核查。"
+    },
+    {
+      "title": "湿度日志里的空白",
+      "summary": "比较平均相对湿度相同的两天。遮住部分记录，限定高于所选参考值的小时数范围。"
+    },
+    {
+      "title": "体素之间的细脉",
+      "summary": "让细脉穿过计算机断层成像网格。将真实宽度与对比度峰值、体素信号之和相比较。"
+    },
+    {
+      "title": "一份陨石鉴定咨询",
+      "summary": "让一万份模拟送检记录接受初筛，追踪真阳性和误报。改变真实陨石的比例。"
+    },
+    {
+      "title": "给铁硫化物换一张新标签",
+      "summary": "将三份标本记录与黄铁矿、白铁矿的部分衍射晶面间距比较。扩大窗口并修订拟定标签。"
+    }
+  ],
+  "history": [
+    {
+      "title": "矿物模式标本",
+      "detail": "阿瑟·罗与约翰·怀特编制美国国家自然历史博物馆矿物模式标本目录。"
+    },
+    {
+      "title": "两种铁硫化物",
+      "detail": "多多尼、波什法伊与布塞克报道黄铁矿与白铁矿的结构关系。"
+    },
+    {
+      "title": "共用词汇",
+      "detail": "生物多样性信息标准组织采纳达尔文核心标准，其中含自然史馆藏记录术语。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[矿物模式标本目录](https://www.si.edu/object/catalog-type-specimens-mineral-collection-national-museum-natural-history-arthur-roe-and-john-s%3Asiris_sil_75336)",
+      "authors": "A. Roe and J. White, Smithsonian Institution",
+      "note": "查看哪些细节把模式标本与矿物原始描述联系起来。"
+    },
+    {
+      "title": "[达尔文核心标准术语](https://dwc.tdwg.org/list/2021-07-15)",
+      "authors": "Biodiversity Information Standards",
+      "note": "比较自然史记录中的本地馆藏代码和编目号。"
+    },
+    {
+      "title": "[自然史藏品保护](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/natural-history.html)",
+      "authors": "Canadian Conservation Institute",
+      "note": "了解馆藏数据、水分与矿物蚀变如何影响标本保护。"
+    },
+    {
+      "title": "[伪影与部分容积效应](https://www.ctlab.geo.utexas.edu/about-ct/artifacts-and-partial-volume-effects/)",
+      "authors": "University of Texas at Austin",
+      "note": "将理想体素平均值与真实CT重建数据进行比较。"
+    },
+    {
+      "title": "[疑似陨石](https://www.usgs.gov/faqs/i-think-i-found-a-meteorite-how-can-i-tell-sure)",
+      "authors": "US Geological Survey",
+      "note": "比较常见地球岩石仿似物，思考目视初筛的局限。"
+    },
+    {
+      "title": "[黄铁矿](https://handbookofmineralogy.org/pdfs/pyrite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "核对结课案例中使用的立方晶系结构与部分粉晶间距。"
+    },
+    {
+      "title": "[白铁矿](https://www.handbookofmineralogy.org/pdfs/marcasite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "比较这种斜方晶系同质多象与黄铁矿。"
+    }
+  ]
+}

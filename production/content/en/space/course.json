@@ -1,0 +1,104 @@
+{
+  "slug": "space",
+  "title": "Depth and space",
+  "full_title": "Delays, reverberation and movement in a mix",
+  "area": "mix",
+  "level": 3,
+  "order": 130,
+  "prerequisites": [
+    "console"
+  ],
+  "next": [
+    "finish"
+  ],
+  "chapters": [
+    {
+      "slug": "echo",
+      "title": "Make a delay answer in time",
+      "summary": "Set a delay in beat fractions and fit the first repeat into a gap in the source.",
+      "requires": [
+        "console/sends",
+        "studio/ruler"
+      ]
+    },
+    {
+      "slug": "feedback",
+      "title": "Predict how many echoes remain",
+      "summary": "Change the feedback fraction, watch successive levels fall and choose a render tail.",
+      "requires": [
+        "space/echo"
+      ]
+    },
+    {
+      "slug": "pingpong",
+      "title": "Pass a delay between channels",
+      "summary": "Follow alternating taps, narrow the stereo image and test the result in mono.",
+      "requires": [
+        "space/feedback",
+        "console/mono"
+      ]
+    },
+    {
+      "slug": "predelay",
+      "title": "Place the start of a room tail",
+      "summary": "Set pre-delay and decay independently. Check the level still present at the next attack.",
+      "requires": [
+        "space/echo"
+      ]
+    },
+    {
+      "slug": "chorus",
+      "title": "Move a delay with a slow oscillator",
+      "summary": "Inspect the changing read position of a chorus effect and predict the resulting pitch motion.",
+      "requires": [
+        "space/echo"
+      ]
+    }
+  ],
+  "overview": [
+    "A single tap is easier to follow than a full arrangement. Measure the spacing of its echoes and decide where each copy should land. Once the timing works, set a level boundary beyond which repeats will no longer matter in the mix.",
+    "A room return and a chorus both rely on time, but they answer different questions. Compare the moment a reverberant tail begins with the way a short moving delay changes the pitch of a sustained sound."
+  ],
+  "outcomes": [
+    "Calculate straight, dotted and triplet delay times.",
+    "Predict the level and channel of a later echo.",
+    "Set pre-delay and decay against the next arrival.",
+    "Estimate the pitch motion from a moving delay."
+  ],
+  "history": [
+    {
+      "year": 1974,
+      "title": "RE-201 Space Echo",
+      "detail": "Roland combines tape echo and reverberation in the RE-201."
+    },
+    {
+      "year": 1978,
+      "title": "Lexicon 224",
+      "detail": "Lexicon introduces the 224 digital reverberator with selectable room algorithms."
+    },
+    {
+      "year": 1983,
+      "title": "Digital delay in a pedal",
+      "detail": "BOSS introduces the DD series of compact digital delay pedals."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ableton",
+      "title": "[Live audio effect reference](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/)",
+      "note": "Compare sync, feedback, modulation and room controls in delay and reverb devices."
+    },
+    {
+      "authors": "BOSS",
+      "title": "[The complete guide to delay pedals](https://articles.boss.info/the-complete-guide-to-delay-pedals/)",
+      "note": "Trace the different behaviour of tape, analogue and digital repeats."
+    },
+    {
+      "authors": "Lexicon",
+      "title": "[Reverb 101](https://lexiconpro.com/en-US/news/reverb-101-how-to-get-cathedral-sized-sounds-in-small-spaces)",
+      "note": "Read how a digital reverb evokes a space larger than the recording room."
+    }
+  ],
+  "tagline": "Place a reflection, keep its tail under control and make a small delay move.",
+  "summary": "Set a delay from tempo, count feedback repeats, route a stereo echo and compare pre-delay, decay and chorus motion."
+}

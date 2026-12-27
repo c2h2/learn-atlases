@@ -40,7 +40,7 @@ $$
 with $\hat{\mathbf{r}}$ pointing from the source to the test charge, which is the field point. Divide by $q_0$. The test charge cancels, for $q_0 \neq 0$, and the quotient is [[#eq-point]]. The sign of $q$ alone decides whether $\mathbf{E}$ is parallel or antiparallel to $\hat{\mathbf{r}}$. The constant $k$ is the same constant as in [[electrostatics/coulomb#eq-k]], and the same remark applies: the stated digits of $k$ and of $\varepsilon_0 = 8.854187817\times 10^{-12}\,\mathrm{C^{2}/(N\cdot m^{2})}$ agree to a few parts in $10^{10}$, and numerical work uses $k$.
 :::
 
-::: example The field half a centimetre from a nanocoulomb {#ex-nanoc}
+::: example The field five centimetres from a negative charge {#ex-nanoc}
 Find the electric field $5.00\,\mathrm{cm}$ from a point charge $-3.00\,\mathrm{nC}$.
 ::: solution
 The magnitude is

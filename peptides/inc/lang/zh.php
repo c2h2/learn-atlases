@@ -7,6 +7,10 @@ return [
     // --- site, navigation, layout ---
     'Peptide Atlas' => '多肽图谱',
     'Atlas' => '图谱',
+    'GLP-1 special' => 'GLP-1专题',
+    'GLP-1 medicines and the human body' => 'GLP-1类药物与人体',
+    '20 illustrated chapters and a searchable medicine index' => '20章图文详解，附可检索的药物索引',
+    'Find this medicine in the GLP-1 special' => '在GLP-1专题中查看此药物',
     'Timeline' => '时间线',
     'World' => '全球',
     'Families' => '家族',

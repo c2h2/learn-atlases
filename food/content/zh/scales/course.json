@@ -1,0 +1,67 @@
+{
+  "title": "配方换算",
+  "full_title": "配方换算",
+  "tagline": "多做几份，调淡酱汁，换个蛋糕模",
+  "chapters": [
+    {
+      "title": "从四碗到七碗",
+      "summary": "换算芝麻酱汁的用量，给碗壁上的残留留出余量。"
+    },
+    {
+      "title": "汤咸了怎样补救？",
+      "summary": "加入无盐高汤，比较盐的质量和质量分数。"
+    },
+    {
+      "title": "换用更宽的蛋糕模",
+      "summary": "比较两个圆模，调节面糊体积使深度保持不变。"
+    }
+  ],
+  "summary": "一份四人食谱也能做出七人份，前提是分清哪些用量随人数变，哪些取决于器具。",
+  "overview": [
+    "从一碗芝麻酱汁开始，分别称量盛出的部分与残留的部分。面包房用同一台搅拌机处理不同批量的面团时，也要区分这两项。",
+    "接下来反过来算。汤太咸了，要加多少无盐高汤才能调到目标浓度？换用另一个尺寸的圆模，多少面糊才能保持原来的深度？拿起计算器之前先画出容器。"
+  ],
+  "outcomes": [
+    "按质量换算混合物的配比。",
+    "计入固定残留量。",
+    "区分盐的质量和浓度。",
+    "求新模具所需的体积。",
+    "解释为何烘烤时间需要另行检验。"
+  ],
+  "history": [
+    {
+      "title": "共同的计量基础",
+      "detail": "《米制公约》建立了协调计量标准的国际机构。统一的质量单位方便在不同厨房之间传递配方。"
+    },
+    {
+      "title": "量取时要刮平",
+      "detail": "范妮·法默的《波士顿烹饪学校食谱》重视准确量取和刮平。用量杯时，装填手法依然会影响结果。"
+    },
+    {
+      "title": "千克有了新定义",
+      "detail": "修订后的国际单位制生效。千克改由普朗克常量的固定值定义，厨房秤上的单位依旧如常。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[烘焙百分比](https://www.kingarthurbaking.com/pro/reference/bakers-percentage)",
+      "authors": "King Arthur Baking",
+      "note": "比较面粉基准与混合物总量基准。"
+    },
+    {
+      "title": "[烤模尺寸为何重要](https://www.kingarthurbaking.com/blog/2025/08/18/baking-pan-size)",
+      "authors": "King Arthur Baking",
+      "note": "了解换模怎样改变面糊深度和成品。"
+    },
+    {
+      "title": "[国际单位制的定义](https://www.nist.gov/nist-museum/defining-international-system-units-si)",
+      "authors": "NIST",
+      "note": "追溯质量和长度标准的历史。"
+    },
+    {
+      "title": "[食品安全四步骤](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)",
+      "authors": "FoodSafety.gov",
+      "note": "使用本图谱的计算示例时，可同时参考这份实际操作指引。"
+    }
+  ]
+}

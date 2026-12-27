@@ -1,0 +1,85 @@
+{
+  "slug": "streets",
+  "title": "Queues & traffic",
+  "full_title": "Queues & traffic",
+  "area": "mobility",
+  "level": 4,
+  "order": 100,
+  "prerequisites": [
+    "cars"
+  ],
+  "next": [],
+  "tagline": "Waiting at a checkout, a bus stop and a traffic light",
+  "chapters": [
+    {
+      "slug": "queue",
+      "title": "Why does the last bit of capacity matter?",
+      "summary": "Model a single checkout with random arrivals and see what happens as demand approaches capacity.",
+      "requires": [
+        "cars/regen"
+      ]
+    },
+    {
+      "slug": "buses",
+      "title": "Why do buses arrive in pairs?",
+      "summary": "Delay one bus, add waiting passengers and compare gaps at successive stops.",
+      "requires": [
+        "streets/queue"
+      ]
+    },
+    {
+      "slug": "signals",
+      "title": "Can one green light lead to another?",
+      "summary": "Put three signals on a time–distance diagram and adjust the offset to find a green wave.",
+      "requires": [
+        "streets/buses"
+      ]
+    }
+  ],
+  "summary": "A short queue can grow, evenly spaced buses can bunch and a small signal offset can save an entire wait.",
+  "overview": [
+    "Begin at one checkout. Even if the average arrival rate is below the checkout’s capacity, random clusters create waits. A single number for average demand misses this effect.",
+    "Now follow the effect of a delay through successive bus stops. Finish with a time–distance diagram in which signals repeat on a clock. Compare a random queue, a feedback process and a scheduled constraint."
+  ],
+  "outcomes": [
+    "Define arrival and service rates.",
+    "Identify a stability condition for a queue.",
+    "Predict the effect of unequal headways on waiting.",
+    "Test a rule for holding a bus.",
+    "Read a green window on a time–distance diagram."
+  ],
+  "history": [
+    {
+      "year": 1909,
+      "title": "Telephone traffic and probability",
+      "detail": "Agner Erlang published work on probability and telephone conversations. The problem of sharing a limited number of connections helped shape queueing theory."
+    },
+    {
+      "year": 1914,
+      "title": "An electric traffic signal",
+      "detail": "Cleveland installed an electric traffic signal. Regular switching between conflicting movements made the timing of arrivals increasingly important."
+    },
+    {
+      "year": 2009,
+      "title": "Controlling the gap between buses",
+      "detail": "Carlos Daganzo published an analysis of headway-based control to counter bus bunching. It compared serving a timetable with regulating the gaps that passengers experience."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The single-server queue](https://live.ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/927056a1af54772a587fd84ad4951e71_MIT2_854F16_Mm1Queue.pdf)",
+      "authors": "MIT OpenCourseWare",
+      "note": "Work through the M/M/1 model and its assumptions."
+    },
+    {
+      "title": "[A headway-based approach to eliminate bus bunching](https://its.berkeley.edu/node/4645)",
+      "authors": "Carlos F. Daganzo",
+      "note": "Compare the two-bus illustration with a transport research model."
+    },
+    {
+      "title": "[Traffic Signal Timing Manual, Chapter 6](https://transops.s3.amazonaws.com/uploaded_files/FHWA-HOP-08-024-Traffic-Signal-Timing-Manual.pdf#page=175)",
+      "authors": "Federal Highway Administration",
+      "note": "Read about coordination, offsets and time–distance diagrams."
+    }
+  ]
+}

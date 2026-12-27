@@ -25,7 +25,7 @@
 ::: example 慢到什么程度？ {#ex-half-lives}
 用上表求 (a) $\mathrm{Cr^{3+}}$、(b) $\mathrm{Ni^{2+}}$、(c) $\mathrm{Ir^{3+}}$ 上一个指定配位水分子的平均寿命。
 ::: solution
-对一级过程，半衰期 $t_{1/2} = \ln 2/k$，平均寿命 $\tau = 1/k$。(a) $t_{1/2} = 0.693/(2.4\times10^{-6}\ \mathrm{s^{-1}}) = 2.9\times10^5\ \mathrm{s} = 80\ \mathrm{h}$，约三天。(b) $0.693/(3.2\times10^4) = 2.2\times10^{-5}\ \mathrm{s}$，即 $22\ \mu\mathrm{s}$。(c) $0.693/(1.1\times10^{-10}) = 6.3\times10^9\ \mathrm{s}$，约 200 年。铬(III)配合物可以用色谱法纯化；铱(III)上的一个水配体会比化学家本人活得更久；镍(II)配合物在水中的重新平衡比手工混合还快，这就是它们的异构体无法分离的原因（[[coordination-chemistry/coordination-compounds#warn-isomers]]）。
+对一级过程，半衰期 $t_{1/2} = \ln 2/k$，平均寿命 $\tau = 1/k$。平均寿命分别为 (a) $116\ \mathrm{h}$、(b) $31.3\ \mu\mathrm{s}$、(c) 约 288 年。相应的半衰期如下。(a) $t_{1/2} = 0.693/(2.4\times10^{-6}\ \mathrm{s^{-1}}) = 2.9\times10^5\ \mathrm{s} = 80\ \mathrm{h}$，约三天。(b) $0.693/(3.2\times10^4) = 2.2\times10^{-5}\ \mathrm{s}$，即 $22\ \mu\mathrm{s}$。(c) $0.693/(1.1\times10^{-10}) = 6.3\times10^9\ \mathrm{s}$，约 200 年。铬(III)配合物可以用色谱法纯化；铱(III)上的一个水配体会比化学家本人活得更久；镍(II)配合物在水中的重新平衡比手工混合还快，这就是它们的异构体无法分离的原因（[[coordination-chemistry/coordination-compounds#warn-isomers]]）。
 :::
 :::
 

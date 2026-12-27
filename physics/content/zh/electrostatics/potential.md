@@ -259,7 +259,7 @@ caption: 两个等量正电荷位于 x = −1 与 x = +1 处。箭头是作用�
 :::
 
 ::: example 从给定的电势读出电场 {#ex-gradient}
-在不存在产生电场的电荷的区域内，电势为
+在某一区域内，电势与 $z$ 无关，且满足
 
 $$
 V(x, y) = \bigl(2.00\,\mathrm{V/m^2}\bigr)\, x^2 + \bigl(3.00\,\mathrm{V/m}\bigr)\, y,

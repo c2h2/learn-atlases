@@ -1,0 +1,116 @@
+{
+  "slug": "evaluate",
+  "title": "Evaluation & decisions",
+  "full_title": "Evaluation & decisions",
+  "area": "evidence",
+  "level": 4,
+  "order": 140,
+  "prerequisites": [
+    "loss"
+  ],
+  "next": [
+    "project"
+  ],
+  "tagline": "Defend an improvement with uncertainty and independent checks",
+  "chapters": [
+    {
+      "slug": "perplexity",
+      "title": "Pool perplexity correctly",
+      "summary": "Compare a token-weighted log loss with averaging already exponentiated numbers.",
+      "requires": [
+        "loss/reduce"
+      ]
+    },
+    {
+      "slug": "slices",
+      "title": "When the mixture changes",
+      "summary": "Reweight two fixed slices and distinguish a composition shift from a model gain.",
+      "requires": [
+        "evaluate/perplexity"
+      ]
+    },
+    {
+      "slug": "calibration",
+      "title": "Calibration and reliability",
+      "summary": "Compare confidence with accuracy for four bins and compute a weighted discrepancy.",
+      "requires": [
+        "evaluate/slices"
+      ]
+    },
+    {
+      "slug": "paired",
+      "title": "Paired uncertainty",
+      "summary": "Resample fixed paired score differences and locate percentile endpoints.",
+      "requires": [
+        "evaluate/calibration"
+      ]
+    },
+    {
+      "slug": "selection",
+      "title": "The cost of choosing the winner",
+      "summary": "Select among noisy estimates of equal models and compare with an independent check.",
+      "requires": [
+        "evaluate/paired"
+      ]
+    }
+  ],
+  "summary": "A result should state what was measured, how examples were weighted and which decisions already used the scores.",
+  "overview": [
+    "Recompute a perplexity from token totals and then change the mixture of evaluation groups. An aggregate can reverse direction even when every group agrees. Translate a confidence claim into frequencies you can check against observations.",
+    "Keep each pair of answers together when resampling, and move to whole clusters when questions share a source. Finish by comparing the best validation score among many candidates to an independent measurement."
+  ],
+  "outcomes": [
+    "Pool log probabilities before exponentiation.",
+    "Explain mix shifts with fixed slices.",
+    "Compute a calibration discrepancy.",
+    "Construct a paired interval.",
+    "Estimate optimism from model selection."
+  ],
+  "history": [
+    {
+      "year": 2004,
+      "title": "Resampling paired outputs",
+      "detail": "Koehn studied bootstrap significance testing in machine translation. Resampling sentence indices together preserves the fact that two systems answered the same inputs."
+    },
+    {
+      "year": 2020,
+      "title": "A benchmark across subjects",
+      "detail": "The MMLU paper described a collection spanning many subjects. A summary statistic over such a collection depends on the weights assigned to subjects and questions."
+    },
+    {
+      "year": 2022,
+      "title": "Multiple dimensions of evaluation",
+      "detail": "The HELM project brought scenarios and multiple metrics into a common evaluation framework. Accuracy and calibration answer distinct questions about the same system."
+    },
+    {
+      "year": 2023,
+      "title": "Reviewers and presentation order",
+      "detail": "The study of language models as judges with MT-Bench and Chatbot Arena examined position bias and other limits of model-based comparisons. The order of alternatives is an experimental variable."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Statistical Significance Tests for Machine Translation Evaluation](https://aclanthology.org/W04-3250/)",
+      "authors": "Philipp Koehn",
+      "note": "Identify the unit of resampling."
+    },
+    {
+      "title": "[Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300)",
+      "authors": "Dan Hendrycks et al.",
+      "note": "Compare subject-level and item-level reporting.",
+      "year": 2020
+    },
+    {
+      "title": "[Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110)",
+      "authors": "Percy Liang et al.",
+      "note": "Identify the metrics a single headline misses.",
+      "year": 2022
+    },
+    {
+      "title": "[Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685)",
+      "authors": "Lianmin Zheng et al.",
+      "note": "Consider what can change if two responses swap places.",
+      "year": 2023
+    }
+  ]
+}

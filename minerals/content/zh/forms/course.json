@@ -1,0 +1,84 @@
+{
+  "title": "晶体形态",
+  "full_title": "晶面、对称与晶格",
+  "tagline": "晶体转动时，什么会变？",
+  "summary": "对照外部晶面和图案的对称性。建立周期性晶格，在立方晶胞中画出平面，辨认双晶矿粒内反复出现的取向变化。",
+  "overview": [
+    "细长和短粗的石英晶体可能具有相同的面角。六边形轮廓里也可能藏着三次轴。分清哪些几何特征能揭示结构，哪些取决于视角或晶体具体的生长经历。",
+    "后半程走进晶体内部。利用分数坐标计算共用的格点，确定平面留下的迹线。最后观察一颗内部取向在窄条带之间反复变化的矿粒。"
+  ],
+  "outcomes": [
+    "区分晶体习性的尺寸与相应晶面的面角。",
+    "由完整图案判定旋转轴的次数。",
+    "计算三种立方晶胞中的格点数。",
+    "根据截距作图并解释零指数。",
+    "在模拟切面中辨认重复的双晶关系。"
+  ],
+  "chapters": [
+    {
+      "title": "长柱与短柱",
+      "summary": "转动棱柱，改变比例，对比真实面角与表观宽度。"
+    },
+    {
+      "title": "图案何时复原？",
+      "summary": "以固定图案为准检验旋转对称性，其中有一幅六边形图案带着交替标记。"
+    },
+    {
+      "title": "格点归哪个晶胞？",
+      "summary": "转动三种立方晶胞，分别核算顶角、面心和内部格点的贡献。"
+    },
+    {
+      "title": "截距与米勒指数",
+      "summary": "改变三个系数，观察平面如何切过单位立方体，包括与坐标轴平行的情形。"
+    },
+    {
+      "title": "同一矿粒，交替取向",
+      "summary": "比较相邻单体中互为镜像的迹线，数出反复双晶的界面。"
+    }
+  ],
+  "history": [
+    {
+      "title": "石英的相应晶面",
+      "detail": "尼古拉斯·斯特诺描述了不同形状石英晶体面角的规律。"
+    },
+    {
+      "title": "由重复单元解释晶面",
+      "detail": "勒内·朱斯特·阿维将晶面的几何特征与基本几何体的重复堆叠联系起来。"
+    },
+    {
+      "title": "晶面的标记方法",
+      "detail": "威廉·哈洛斯·米勒在《晶体学论》中系统使用倒数指数记号。"
+    },
+    {
+      "title": "弗里德尔的晶体学讲义",
+      "detail": "乔治·弗里德尔在《晶体学讲义》中以晶格为基础讨论双晶。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[面角守恒定律](https://dictionary.iucr.org/Law_of_the_constancy_of_interfacial_angles)",
+      "authors": "International Union of Crystallography",
+      "note": "阅读斯特诺观察所得规律及其历史背景。"
+    },
+    {
+      "title": "[对称要素与操作的符号](https://www.iucr.org/who-we-are/commissions/commission-on-crystallographic-nomenclature/published-reports/symsym)",
+      "authors": "International Union of Crystallography",
+      "note": "查阅旋转操作与旋转轴的区别。"
+    },
+    {
+      "title": "[立方晶格与密堆积](https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_%28Lower%29/07%3A_Solids_and_Liquids/7.08%3A_Cubic_Lattices_and_Close_Packing)",
+      "authors": "Chemistry LibreTexts",
+      "note": "对比顶角、体心与面心排列的图示。"
+    },
+    {
+      "title": "[米勒指数](https://dictionary.iucr.org/Miller_indices)",
+      "authors": "International Union of Crystallography",
+      "note": "由截距追溯倒数指数和晶格平面的构造。"
+    },
+    {
+      "title": "[双晶](https://dictionary.iucr.org/Twinning)",
+      "authors": "International Union of Crystallography",
+      "note": "了解双晶单体之间的取向关系如何描述。"
+    }
+  ]
+}

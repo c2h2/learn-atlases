@@ -185,7 +185,7 @@ The double integral is a four-dimensional one and is rarely evaluated directly. 
 
 ::: example Four view factors you should be able to write down {#ex-four-vf level=2 check="0.38"}
 **(a) Two infinite parallel plates:** $F _ { 1 2 } = 1$ . **Everything leaving one hits the other.**
-**(b) Concentric cylinders or spheres, inner 1:** $F _ { 1 2 } = 1$ , and by reciprocity $F _ { 2 1 } = A _ { 1 } / A _ { 2 } = ( D _ { 1 } / D _ { 2 } ) ^ { 2 }$ . **For the $0 . 2 \ \mathrm { m }$ sphere inside a $0 . 5 \ \mathrm { m }$ sphere, $F _ { 2 1 } = 0 . 1 6$ — the outer sphere sees mostly itself.**
+**(b) Long concentric cylinders or concentric spheres, inner 1:** $F _ { 1 2 } = 1$ , and by reciprocity $F _ { 2 1 } = A _ { 1 } / A _ { 2 }$. This is $D_1/D_2$ for long cylinders and $(D_1/D_2)^2$ for spheres. **For the $0 . 2 \ \mathrm { m }$ sphere inside a $0 . 5 \ \mathrm { m }$ sphere, $F _ { 2 1 } = 0 . 1 6$ — the outer sphere sees mostly itself.**
 **(c) Coaxial parallel equal discs, radius $r$ , separation $L$ , with $r = L$ (enter this $F _ { 1 2 }$ ):** $X = 1 + ( 1 + ( r / L ) ^ { 2 } ) / ( r / L ) ^ { 2 } = 3$ , so
 
 $$F _ { 1 2 } = { \frac { 1 } { 2 } } \left[ X - { \sqrt { X ^ { 2 } - 4 } } \right] = { \frac { 1 } { 2 } } ( 3 - 2 . 2 3 6 ) = \mathbf { 0 . 3 8 }$$

@@ -1,0 +1,110 @@
+{
+  "slug": "design",
+  "title": "Sound design",
+  "full_title": "Designing transients, textures and expressive controls",
+  "area": "making",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "synth"
+  ],
+  "next": [
+    "structure",
+    "space"
+  ],
+  "chapters": [
+    {
+      "slug": "transient",
+      "title": "Design a pitched impact",
+      "summary": "Set independent pitch and amplitude decays and judge where a short impact acquires a stable body.",
+      "requires": [
+        "synth/contour"
+      ]
+    },
+    {
+      "slug": "noise",
+      "title": "Blend air and tone",
+      "summary": "Combine a short noise burst with a sustained tone. Delay the tone while the burst starts at zero.",
+      "requires": [
+        "design/transient"
+      ]
+    },
+    {
+      "slug": "fm",
+      "title": "Place the sidebands of a modulated tone",
+      "summary": "Change the modulator ratio and modulation index, then locate sidebands around one carrier.",
+      "requires": [
+        "synth/oscillator",
+        "synth/lfo"
+      ]
+    },
+    {
+      "slug": "stack",
+      "title": "Spread a unison patch",
+      "summary": "Distribute voices across pitch and stereo position, then inspect what survives a mono fold.",
+      "requires": [
+        "synth/detune"
+      ]
+    },
+    {
+      "slug": "macro",
+      "title": "Make one knob perform several moves",
+      "summary": "Map one gesture to a rising filter cutoff, a shorter attack and a compensating level change.",
+      "requires": [
+        "design/noise",
+        "synth/lowpass"
+      ]
+    }
+  ],
+  "overview": [
+    "Name a sound by its behaviour before choosing a device. A strike can begin high and settle low. A burst of air can end before a sustained tone becomes clear. Measure the timing of the two components separately.",
+    "For a sound that changes under the hand, compare modulation, unison and macro mapping. Each has a different failure mode, from energy landing in an unexpected band to an abrupt level jump at the top of a control."
+  ],
+  "outcomes": [
+    "Set independent pitch and level decay times for an impact.",
+    "Design an overlap between a noise burst and a tonal body.",
+    "Locate low-order sidebands and identify coincident components.",
+    "Test a unison or macro patch through its entire range."
+  ],
+  "history": [
+    {
+      "year": 1973,
+      "title": "FM spectra in print",
+      "detail": "John Chowning publishes his analysis of complex spectra generated with frequency modulation."
+    },
+    {
+      "year": 1983,
+      "title": "Yamaha DX7",
+      "detail": "Yamaha introduces a digital keyboard using programmable FM operators."
+    },
+    {
+      "year": 2006,
+      "title": "Rack controls in Live 6",
+      "detail": "Ableton announces racks that map multiple sound parameters to one control."
+    }
+  ],
+  "references": [
+    {
+      "authors": "John M. Chowning",
+      "title": "[The Synthesis of Complex Audio Spectra by Means of Frequency Modulation](https://aes.org/publications/elibrary/elibrary-page/?id=1954)",
+      "note": "Read the abstract and identify the roles of frequency ratio and modulation index."
+    },
+    {
+      "authors": "Yamaha",
+      "title": "[History of the synthesizer, part 2](https://hub.yamaha.com/keyboards/synthesizers/history-of-the-synthesizer-part-2/)",
+      "note": "Follow the transfer of FM from research to a playable keyboard."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live instrument reference](https://www.ableton.com/en/live-manual/12/live-instrument-reference/)",
+      "note": "Compare envelopes, operator routing and voice settings in working synthesizers."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live 6 announcement](https://www.ableton.com/en/pages/press/releases/2006_07_14a/)",
+      "note": "See the rack as a way to reduce a patch to a few playable controls."
+    }
+  ],
+  "tagline": "Design the first few milliseconds, the body of the sound and the controls a player will touch.",
+  "summary": "Make a pitched impact, layer noise, place FM sidebands, spread voices and map a single expressive macro."
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "galaxies",
+  "title": "Galaxies",
+  "full_title": "How to Weigh a Galaxy",
+  "area": "galactic",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "distances",
+    "planets"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "dust",
+      "title": "When a blue star turns red",
+      "summary": "Measure the colour excess caused by a foreground dust screen and test a correction in two bands.",
+      "requires": [
+        "distances/cepheids",
+        "planets/wobble"
+      ]
+    },
+    {
+      "slug": "rotation",
+      "title": "A galaxy’s rotation curve",
+      "summary": "Compare circular speeds due to a central concentration and an extended halo, then estimate the enclosed mass.",
+      "requires": [
+        "galaxies/dust"
+      ]
+    },
+    {
+      "slug": "lensing",
+      "title": "Weighing a gravitational lens",
+      "summary": "Slide a distant source past a point lens, locate the images and read the scale of an Einstein ring.",
+      "requires": [
+        "galaxies/rotation"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1930,
+      "people": [
+        "Robert Trumpler"
+      ],
+      "title": "Dust between the stars",
+      "detail": "Trumpler showed that open clusters appeared progressively fainter than a transparent Galaxy would predict."
+    },
+    {
+      "year": 1970,
+      "people": [
+        "Vera Rubin",
+        "Kent Ford"
+      ],
+      "title": "Measuring Andromeda’s rotation",
+      "detail": "Rubin and Ford published velocities measured across the Andromeda galaxy, tracing the rotation far from its centre."
+    },
+    {
+      "year": 1979,
+      "people": [
+        "Dennis Walsh",
+        "Robert Carswell",
+        "Ray Weymann"
+      ],
+      "title": "Two images of one quasar",
+      "detail": "The double quasar Q0957+561 was identified as two gravitationally lensed images of one background source."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Cosmic Dust](https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "How extinction depends on wavelength."
+    },
+    {
+      "title": "[Properties of Galaxies](https://openstax.org/books/astronomy-2e/pages/26-3-properties-of-galaxies)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "An observational perspective on measuring galaxy masses."
+    },
+    {
+      "title": "[Gravitational Lensing in Astronomy](https://arxiv.org/abs/astro-ph/9812021)",
+      "authors": "Joachim Wambsganss",
+      "note": "Multiple images, Einstein rings and astronomical applications."
+    }
+  ],
+  "overview": [
+    "Before using a galaxy’s brightness to estimate its stellar content, ask how much of the light failed to reach you. Compare two observing bands and check what the colour change alone can establish.",
+    "The next experiments infer mass from dynamics and from the paths of photons. The first calculation assumes spherical symmetry. The second projects mass along the line of sight. Understanding their different geometries is essential before comparing two mass estimates."
+  ],
+  "outcomes": [
+    "Use a colour excess to estimate attenuation in two bands.",
+    "Read the enclosed mass from a spherical rotation model.",
+    "Explain why a flat rotation curve requires an extended gravitating component in this model.",
+    "Infer a lens mass scale from an angular Einstein radius and known distances."
+  ],
+  "tagline": "Trace matter that contributes little visible light.",
+  "summary": "Dust dims and reddens starlight. Gravity changes stellar orbits and bends light from more distant sources. Each effect measures a different property of a galaxy."
+}

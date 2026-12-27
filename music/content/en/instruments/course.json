@@ -1,0 +1,101 @@
+{
+  "slug": "instruments",
+  "title": "Instruments",
+  "full_title": "Vibrating Strings, Air Columns and Resonators",
+  "area": "acoustics",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "timbre"
+  ],
+  "tagline": "Where can a wave fit, and which frequencies stand out?",
+  "summary": "Compare the allowed modes of a string and a pipe, then see how a resonator selects some frequencies more strongly than others.",
+  "overview": [
+    "The ends of a vibrating system impose constraints. An ideal string is fixed to two supports. A column of air may meet an opening, a rigid wall or a more complicated load. Drawing the end conditions first prevents many wrong guesses about pitch.",
+    "Resonances also shape the sound that reaches the audience. To separate a source from a response, the final experiment sweeps a single model resonance with a driving frequency. You will read its width and decide which components of a complex tone it favours."
+  ],
+  "outcomes": [
+    "Calculate a string frequency from tension, length and linear density.",
+    "Count nodes and predict the next resonance of a string or air column.",
+    "Distinguish pressure nodes from air-displacement nodes.",
+    "Read the bandwidth and quality factor of a band-pass resonance."
+  ],
+  "chapters": [
+    {
+      "slug": "string",
+      "title": "Pitch on a stretched string",
+      "summary": "Draw standing waves between fixed ends and test what happens when a finger shortens the string.",
+      "requires": [
+        "timbre/partials"
+      ]
+    },
+    {
+      "slug": "pipe",
+      "title": "An open end and a closed end",
+      "summary": "Use pressure and displacement nodes to explain two different sequences of pipe resonances.",
+      "requires": [
+        "instruments/string"
+      ]
+    },
+    {
+      "slug": "resonance",
+      "title": "How narrow is a resonance?",
+      "summary": "Read a response curve and use its half-power points to predict the effect on a complex tone.",
+      "requires": [
+        "instruments/pipe",
+        "sound/levels"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1747,
+      "title": "A wave equation for strings",
+      "detail": "D’Alembert treats a vibrating string using a one-dimensional wave equation and travelling waves.",
+      "people": [
+        "Jean le Rond d’Alembert"
+      ]
+    },
+    {
+      "year": 1787,
+      "title": "Sand marks a mode",
+      "detail": "Chladni publishes studies of vibrating plates. Sand collects along lines of little motion and reveals a mode’s geometry.",
+      "people": [
+        "Ernst Chladni"
+      ]
+    },
+    {
+      "year": 1877,
+      "title": "The Theory of Sound",
+      "detail": "The first volume of Rayleigh’s treatise appears. It brings the mathematical treatment of mechanical vibrations into a systematic account of sound.",
+      "people": [
+        "Lord Rayleigh"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Strings, standing waves and harmonics](https://www.phys.unsw.edu.au/jw/strings.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Relate string modes to vibrating length and harmonic technique."
+    },
+    {
+      "title": "[Clarinet acoustics](https://www.phys.unsw.edu.au/jw/clarinetacoustics.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "See what the cylindrical pipe model explains and where it breaks down."
+    },
+    {
+      "title": "[Chladni plates](https://physics.kenyon.edu/EarlyApparatus/Acoustics/Chladni/Chladni.html)",
+      "authors": "Kenyon College",
+      "note": "Explore the two-dimensional analogue of the string drawings."
+    },
+    {
+      "title": "[Resonance in an AC circuit](https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit)",
+      "authors": "OpenStax",
+      "note": "A comparison with electrical resonance, bandwidth and quality factor."
+    }
+  ],
+  "next": [
+    "rooms"
+  ]
+}

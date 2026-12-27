@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <g id="chair" stroke="#557981">
+      <path d="M12 104L30 170L12 255M101 170L111 255" stroke-width="6"/>
+      <path d="M9 104L19 143M24 172H106" stroke="#315962" stroke-width="12"/>
+    </g>
+    <g id="head" fill="#e9ae85" stroke="#a0674f" stroke-width="1.5">
+      <path d="M-12 3L-11 23H3L5 12Q17 15 16 5L22 3L15-7Q15-24-5-23Q-28-17-12 3Z"/>
+      <path d="M-12 10Q-35-19-8-26Q14-30 19-12Q-2-16-1 2Z" fill="#294e59" stroke="none"/>
+      <circle cx="10" cy="-4" r="1.5" fill="#294e59" stroke="none"/>
+    </g>
+    <g id="shoe">
+      <path d="M-7-10L3-10L10-5Q34-4 34 4H-11Z" fill="#335f65" stroke="#294c56" stroke-width="2"/>
+    </g>
+  </defs>
+  <path d="M17 258H623" stroke="#90ad9e" stroke-width="2"/>
+  <path d="M198 40V272M421 40V272" stroke="#bad4cb" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <g transform="translate(4 0)"><use href="#chair"/></g>
+  <g transform="translate(216 0)"><use href="#chair"/></g>
+  <g transform="translate(426 0)" opacity=".55"><use href="#chair"/></g>
+  <g stroke-width="22" stroke="#467785">
+    <path d="M61 154L137 161L133 244"/>
+    <path d="M298 136L363 154L341 244"/>
+    <path d="M543 112L551 178L552 245"/>
+  </g>
+  <g fill="#69a795" stroke="#327268" stroke-width="2.2">
+    <path d="M42 77Q63 61 77 86L80 149Q70 161 42 154Z"/>
+    <path d="M315 58Q341 56 348 80L313 146L278 133Z"/>
+    <path d="M525 39Q546 24 560 48L562 114Q542 125 521 107Z"/>
+  </g>
+  <use href="#head" transform="translate(59 53)"/><use href="#head" transform="translate(355 52) rotate(20)"/><use href="#head" transform="translate(545 32) scale(.92)"/>
+  <path d="M56 88L100 112L67 95M323 78L384 108L340 90M544 56L583 92L555 66" stroke="#e9ae85" stroke-width="14"/>
+  <path d="M55 88L80 101M323 78L358 95M543 56L564 74" stroke="#35776d" stroke-width="21"/>
+  <use href="#shoe" transform="translate(133 250)"/><use href="#shoe" transform="translate(341 250)"/><use href="#shoe" transform="translate(552 250)"/>
+  <path d="M254 100Q262 56 300 49M393 216Q417 180 402 142M594 173V114" stroke="#196860" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="362" cy="155" r="6" fill="#e7b252"/>
+  <path d="M296 139H344V244" stroke="#de9c41" stroke-width="2" stroke-dasharray="3 5"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M40 205L83 173" stroke="#12635f" stroke-width="1.6"/><circle cx="40" cy="205" r="15"/><text x="40" y="211" stroke="none" fill="white">1</text>
+    <path d="M243 47L313 91" stroke="#12635f" stroke-width="1.6"/><circle cx="243" cy="47" r="15"/><text x="243" y="53" stroke="none" fill="white">2</text>
+    <path d="M394 231L360 157" stroke="#12635f" stroke-width="1.6"/><circle cx="394" cy="231" r="15"/><text x="394" y="237" stroke="none" fill="white">3</text>
+    <path d="M603 37L558 57" stroke="#12635f" stroke-width="1.6"/><circle cx="603" cy="37" r="15"/><text x="603" y="43" stroke="none" fill="white">4</text>
+  </g>
+</svg>

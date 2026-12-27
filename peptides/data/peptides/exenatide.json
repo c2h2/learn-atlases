@@ -6,7 +6,7 @@
   "drug_class": "GLP-1 receptor agonist",
   "subclass": "Synthetic exendin-4, a 39-residue lizard-venom peptide (short-acting and extended-release microsphere forms)",
   "status": "approved",
-  "status_note": "Approved for type 2 diabetes in the US (2005) and EU (2006); the branded US products were discontinued in 2024 and their approvals withdrawn in 2025, but a generic twice-daily version is sold in the US and Byetta and Bydureon remain authorised in the EU.",
+  "status_note": "The first US and EU approvals for type 2 diabetes came in 2005 and 2006. Generic immediate-release exenatide succeeded the US brands. The EU withdrew Byetta and Bydureon at the manufacturer’s request on 1 January 2026.",
   "evidence": 5,
   "evidence_note": "Approved on the basis of three 30-week placebo-controlled phase 3 trials, followed by the DURATION trials of the weekly form and the 14,752-patient EXSCEL cardiovascular outcomes trial; a phase 3 trial in Parkinson's disease (Exenatide-PD3) was negative.",
   "tagline": "Synthetic Gila monster venom peptide that became the first GLP-1 drug (Byetta)",
@@ -14,7 +14,7 @@
   "overview": [
     "Exenatide is the synthetic form of exendin-4, a peptide isolated in 1992 from the venom of the Gila monster (Heloderma suspectum) by John Eng, an endocrinologist at the Veterans Affairs Medical Center in the Bronx, New York, working with Jean-Pierre Raufman. The search had been prompted by the discovery of a related peptide, exendin-3, in the venom of the Mexican beaded lizard. Exendin-4 shares about half of its first 30 residues with human GLP-1 and activates the same receptor, but it lasts far longer in the body, partly because the enzyme DPP-4 cannot inactivate it.",
     "Eng held the patent personally and licensed it in 1996 to Amylin Pharmaceuticals, which developed the chemically synthesised peptide as AC2993 and in 2002 formed a worldwide alliance with Eli Lilly. Approved by the FDA on 28 April 2005 as Byetta, a twice-daily injection taken before meals, exenatide became the first GLP-1 receptor agonist on the market. To avoid twice-daily injections, Amylin, Lilly and Alkermes encapsulated the peptide in biodegradable poly(lactide-co-glycolide) microspheres, creating the once-weekly Bydureon (EU 2011, US 2012) and later the ready-mixed Bydureon BCise autoinjector (2017).",
-    "Ownership changed several times: Lilly and Amylin ended their partnership in 2011, Bristol-Myers Squibb bought Amylin in 2012 and AstraZeneca took full control of the exenatide franchise in 2014. The 14,752-patient EXSCEL trial (2017) found once-weekly exenatide safe for the heart but not significantly protective. Combined sales reached US$896 million in 2015 and then declined; AstraZeneca discontinued the US brands in October 2024 and their US approvals were withdrawn in 2025, although a generic twice-daily exenatide from Amneal launched in May 2025 and the brands remain authorised in the EU.",
+    "Ownership changed several times: Lilly and Amylin ended their partnership in 2011, Bristol-Myers Squibb bought Amylin in 2012 and AstraZeneca took full control of the exenatide franchise in 2014. In EXSCEL, the weekly formulation met the prespecified cardiovascular safety criterion without establishing superiority over placebo. Sales reached US$896 million in 2015 and then declined. The branded US products were discontinued in 2024 and their approvals withdrawn in 2025. A generic twice-daily version launched in the US in May 2025. The EU withdrew Byetta and Bydureon for commercial reasons on 1 January 2026.",
     "Exenatide has also been studied as a possible disease-modifying treatment for Parkinson's disease. A 62-patient phase 2 trial (2017) suggested a lasting benefit on motor scores, but the 194-patient phase 3 Exenatide-PD3 trial (2025) found no slowing of progression over 96 weeks, and in 2026 The Lancet placed an expression of concern on that paper after a regulatory inspection at one trial site. Smaller trials have explored it in idiopathic intracranial hypertension, alcohol use disorder and hypothalamic obesity."
   ],
   "mechanism": [
@@ -29,7 +29,7 @@
   "developer": "Amylin Pharmaceuticals (in alliance with Eli Lilly, 2002–2011); now AstraZeneca",
   "brands": [
     {"name": "Byetta", "company": "Amylin Pharmaceuticals / Eli Lilly (later AstraZeneca)", "route": "Subcutaneous, twice daily", "use": "Type 2 diabetes", "approved": "2005-04-28", "agency": "FDA"},
-    {"name": "Bydureon", "company": "Amylin Pharmaceuticals / Eli Lilly (later AstraZeneca)", "route": "Subcutaneous, once weekly (extended-release microspheres)", "use": "Type 2 diabetes in adults; children aged 10 and over in the EU", "approved": "2011-06-17", "agency": "EMA"},
+    {"name": "Bydureon", "company": "Amylin Pharmaceuticals / Eli Lilly (later AstraZeneca)", "route": "Subcutaneous, once weekly (extended-release microspheres)", "use": "Type 2 diabetes in adults and children aged 10 and over under the former EU authorisation", "approved": "2011-06-17", "agency": "EMA"},
     {"name": "Bydureon BCise", "company": "AstraZeneca", "route": "Subcutaneous autoinjector, once weekly", "use": "Type 2 diabetes in adults and children aged 10 and over", "approved": "2017-10-20", "agency": "FDA"}
   ],
   "analogs": [
@@ -71,9 +71,9 @@
   "queries": {"pubmed": "(exenatide[tiab] OR \"exendin-4\"[tiab] OR \"exendin 4\"[tiab] OR AC2993[tiab] OR Byetta[tiab] OR Bydureon[tiab])", "ctgov": "exenatide OR exendin-4 OR Byetta OR Bydureon"},
   "uses": {
     "approved": [
-      {"use": "Type 2 diabetes (twice-daily injection)", "detail": "Adjunct to diet and exercise to improve glycaemic control in adults, injected before the two main meals (Byetta; generic exenatide in the US).", "since": 2005, "where": "US, EU"},
-      {"use": "Type 2 diabetes (once-weekly injection)", "detail": "Extended-release microsphere formulation (Bydureon, Bydureon BCise) for adults, alone or with other glucose-lowering medicines.", "since": 2011, "where": "EU; US 2012–2025"},
-      {"use": "Type 2 diabetes in children aged 10 and over", "detail": "Once-weekly formulation as an adjunct to diet and exercise in 10–17-year-olds, based on a 24-week placebo-controlled trial.", "since": 2021, "where": "US (until 2025), EU"}
+      {"use": "Type 2 diabetes (twice-daily injection)", "detail": "Adjunct to diet and exercise to improve glycaemic control in adults, injected before the two main meals (Byetta; generic exenatide in the US).", "since": 2005, "where": "US and historically the EU"},
+      {"use": "Type 2 diabetes (once-weekly injection)", "detail": "Extended-release microsphere formulation (Bydureon, Bydureon BCise) for adults, alone or with other glucose-lowering medicines.", "since": 2011, "where": "EU 2011–2025, US 2012–2025"},
+      {"use": "Type 2 diabetes in children aged 10 and over", "detail": "Once-weekly formulation as an adjunct to diet and exercise in 10–17-year-olds, based on a 24-week placebo-controlled trial.", "since": 2021, "where": "US and EU through 2025"}
     ],
     "investigational": [
       {"use": "Parkinson's disease", "stage": "Phase 3 — failed (2025)", "detail": "A 62-patient phase 2 trial (2017) suggested better off-medication motor scores, but the 194-patient Exenatide-PD3 trial found no slowing of progression over 96 weeks; The Lancet issued an expression of concern about the phase 3 paper in 2026."},
@@ -105,11 +105,12 @@
     {"year": 2024, "date": "2024-11-19", "title": "First US generic approved", "detail": "FDA approved Amneal's generic twice-daily exenatide pen referencing Byetta; it launched on 27 May 2025.", "kind": "approval"},
     {"year": 2025, "date": "2025-02-04", "title": "Parkinson's phase 3 trial fails", "detail": "Exenatide-PD3 randomised 194 people at six UK hospitals; after 96 weeks, off-medication motor scores had worsened similarly with exenatide and placebo.", "kind": "trial"},
     {"year": 2025, "date": "2025-09-03", "title": "FDA withdraws brand approvals", "detail": "At AstraZeneca's request, FDA withdrew the approvals of Byetta, Bydureon and Bydureon BCise because the products were no longer marketed.", "kind": "regulatory"},
+    {"year": 2026, "date": "2026-01-01", "title": "EU withdraws Byetta and Bydureon", "detail": "AstraZeneca requested withdrawal of the authorisations for both formulations for commercial reasons.", "kind": "regulatory"},
     {"year": 2026, "date": "2026-06-22", "title": "Expression of concern on Exenatide-PD3", "detail": "The Lancet published an expression of concern about the phase 3 Parkinson's paper after being informed of findings from a regulatory inspection at one of the trial sites.", "kind": "science"}
   ],
   "regulatory": [
     {"region": "US", "status": "generic", "detail": "Byetta (2005), Bydureon (2012) and Bydureon BCise (2017) were discontinued in October 2024 and their approvals withdrawn effective 3 September 2025; Amneal's generic twice-daily exenatide was approved in November 2024 and launched in May 2025."},
-    {"region": "EU", "status": "approved", "detail": "Byetta (authorised 20 November 2006) and Bydureon (17 June 2011) remain authorised, held by AstraZeneca AB; Bydureon is authorised for adults and children aged 10 and over."},
+    {"region": "EU", "status": "withdrawn", "detail": "The European Commission withdrew both Byetta and Bydureon on 1 January 2026 at AstraZeneca’s request for commercial reasons."},
     {"region": "WADA", "status": "permitted", "detail": "GLP-1 receptor agonists are not on the World Anti-Doping Agency prohibited list."}
   ],
   "pk": {
@@ -122,7 +123,7 @@
     {"product": "Byetta / generic exenatide", "regimen": "5 µg subcutaneously twice daily within 60 minutes before the morning and evening meals (or the two main meals, at least 6 hours apart); may be increased to 10 µg twice daily after one month. Not to be injected after a meal."},
     {"product": "Bydureon BCise", "regimen": "2 mg subcutaneously once every 7 days, at any time of day, with or without meals (adults and children aged 10 and over)."}
   ],
-  "dosing_note": "Labelled regimens summarised for reference only; the branded US products were discontinued in 2024. Follow the current prescribing information and a clinician's advice.",
+  "dosing_note": "These are historical product examples. The former US and EU brands have been withdrawn. Check the current local formulation and prescribing information with a clinician.",
   "safety": {
     "common": ["Nausea", "Vomiting", "Diarrhoea", "Hypoglycaemia (mainly with a sulfonylurea or insulin)", "Feeling jittery", "Dizziness", "Headache", "Dyspepsia", "Constipation", "Injection-site nodules (weekly formulation)"],
     "serious": ["Acute pancreatitis, including haemorrhagic or necrotising forms", "Acute kidney injury and worsening renal function, often after dehydration", "Serious hypersensitivity reactions (anaphylaxis, angioedema)", "Drug-induced immune-mediated thrombocytopenia", "Serious injection-site reactions (abscess, cellulitis, necrosis) with the weekly form", "Gallbladder disease (gallstones, cholecystitis)", "Pulmonary aspiration during general anaesthesia or deep sedation"],
@@ -155,6 +156,8 @@
     {"title": "Exenatide once weekly versus placebo in Parkinson's disease: a randomised, double-blind, placebo-controlled trial", "authors": "Athauda D, Maclagan K, Skene SS, et al.", "journal": "Lancet", "year": 2017, "url": "https://pubmed.ncbi.nlm.nih.gov/28781108/"},
     {"title": "Once-weekly exenatide in youth with type 2 diabetes", "authors": "Tamborlane WV, Bishai R, Geller D, et al.", "journal": "Diabetes Care", "year": 2022, "url": "https://pubmed.ncbi.nlm.nih.gov/35679098/"},
     {"title": "Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK (Exenatide-PD3)", "authors": "Vijiaratnam N, Girges C, Auld G, et al.", "journal": "Lancet", "year": 2025, "url": "https://pubmed.ncbi.nlm.nih.gov/39919773/"},
-    {"title": "Expression of concern: Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK", "authors": "The Editors of The Lancet", "journal": "Lancet", "year": 2026, "url": "https://pubmed.ncbi.nlm.nih.gov/42330995/"}
+    {"title": "Expression of concern: Exenatide once a week versus placebo as a potential disease-modifying treatment for people with Parkinson's disease in the UK", "authors": "The Editors of The Lancet", "journal": "Lancet", "year": 2026, "url": "https://pubmed.ncbi.nlm.nih.gov/42330995/"},
+    {"title": "Byetta marketing authorisation withdrawal", "authors": "European Medicines Agency", "journal": "EMA", "year": 2026, "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byetta"},
+    {"title": "Bydureon marketing authorisation withdrawal", "authors": "European Medicines Agency", "journal": "EMA", "year": 2026, "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bydureon"}
   ]
 }

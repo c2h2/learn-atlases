@@ -1,0 +1,67 @@
+{
+  "title": "味觉与香气",
+  "full_title": "味觉与香气",
+  "tagline": "风味物质如何到达舌头与鼻腔",
+  "chapters": [
+    {
+      "title": "如何调节酸甜平衡",
+      "summary": "混合两种果汁，比较糖酸比与糖、酸各自的浓度。"
+    },
+    {
+      "title": "香气去了哪里？",
+      "summary": "追踪一种假想香气物质在罐内油、水和空气之间的分配。"
+    },
+    {
+      "title": "多大的差别能尝出来？",
+      "summary": "利用模拟品评小组，区分能否辨别和个人偏好。"
+    }
+  ],
+  "summary": "风味始于食物的组成，受分子去向影响，最终由人来判断。",
+  "overview": [
+    "混合两种果汁再加水。糖酸比可能保持不变，饮料的味道却变淡了。只数克数也会忽略液体上方的空气，挥发性分子正是经空气到达鼻腔的。",
+    "最后一个实验换个问法。品评者有多大把握识别较咸的样品？这里特意使用假想的反应曲线，借它思考真实试验还需要确定什么。"
+  ],
+  "outcomes": [
+    "按各组分的质量混合。",
+    "解释比例时保留浓度信息。",
+    "应用平衡分配系数。",
+    "区分物质总量与顶空浓度。",
+    "读懂辨别曲线。"
+  ],
+  "history": [
+    {
+      "title": "鲜味的命名",
+      "detail": "池田菊苗发现谷氨酸盐是昆布汤鲜味的来源之一。把感官描述与具体物质联系起来，就能设计检验。"
+    },
+    {
+      "title": "一族嗅觉受体",
+      "detail": "琳达·巴克和理查德·阿克塞尔报告了一个编码候选嗅觉受体的庞大基因家族。气味的区分与受体活动的组合有关。"
+    },
+    {
+      "title": "嗅觉研究获奖",
+      "detail": "巴克和阿克塞尔因研究嗅觉受体和嗅觉系统的组织方式获得诺贝尔生理学或医学奖。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[鲜味是什么？](https://www.psu.edu/news/research/story/probing-question-what-umami)",
+      "authors": "Penn State",
+      "note": "把味觉描述与具体食材联系起来。"
+    },
+    {
+      "title": "[关于嗅觉的诺贝尔奖演讲](https://www.nobelprize.org/uploads/2018/06/buck-lecture.pdf)",
+      "authors": "Linda Buck",
+      "note": "了解大量受体如何共同表示气味。"
+    },
+    {
+      "title": "[预测乳状液的风味释放](https://pubmed.ncbi.nlm.nih.gov/28873626/)",
+      "authors": "PubMed",
+      "note": "理解为什么单一分配系数难以预测复杂食品中的风味释放。"
+    },
+    {
+      "title": "[感觉与知觉研究方法](https://manifold.open.umn.edu/read/sensation-perception-v3/section/de9afddd-ac1d-4b2e-a89f-72bd905ebe1e)",
+      "authors": "University of Minnesota",
+      "note": "比较不同阈值测量方法的设计与解读。"
+    }
+  ]
+}

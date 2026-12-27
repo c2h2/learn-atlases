@@ -93,9 +93,9 @@ F_T = X \sqrt{k^{2} + \left( c \omega \right)^{2}}
 = 0.025 \sqrt{200\,000^{2} + \left( 447.2 \times 44.7 \right)^{2}}
 = 5025\ \mathrm{N},
 $$
-ten times the applied force, as the magnification factor requires.
+about $10.05$ times the applied force.
 
-*Check.* At resonance the transmitted force must equal the applied force times $1 / \left( 2 \zeta \right) = 10$: $500 \times 10 = 5000\ \mathrm{N}$ $\checkmark$
+*Check.* At $r=1$ the spring force alone is $kX = 5000\ \mathrm N$. The damper contributes $c\omega X = 500\ \mathrm N$ in quadrature, so the transmitted amplitude is $\sqrt{5000^2+500^2}\approx5025\ \mathrm N$.
 
 *Sanity.* Twenty-five millimetres is a visible, violent motion from a force of half a kilonewton — about the weight of a person. That is what resonance means, and it is why the run-up of a machine through its resonance is the moment of highest risk: the machine is designed for the operating speed, which is chosen to be well away from $7.12\ \mathrm{Hz}$, but it must **pass through** $7.12\ \mathrm{Hz}$ on the way, and a $25\ \mathrm{mm}$ deflection may exceed the travel of the mounts, the clearance to pipework or the flatness of a coupled shaft. The standard remedies are a run-up rate fast enough that the amplitude does not build up to its steady value, or a **sufficient** damping that reduces the peak, or a temporary restraint.
 :::
@@ -141,7 +141,7 @@ $$
 **At resonance.** $X = 0.10 / \left( 2 \times 0.1 \right) = 0.50\ \mathrm{mm}$.
 **At $3000\ \mathrm{rpm}$** $\left( r = 6.28 \right)$: $X / \left( m_e e / m \right) = 1.025$, so $X = 0.103\ \mathrm{mm}$.
 
-*Check.* The two high-speed answers, $0.111$ and $0.103\ \mathrm{mm}$, are both within ten per cent of the asymptote $m_e e / m = 0.10\ \mathrm{mm}$ $\checkmark$
+*Check.* The two high-speed answers, $0.111$ and $0.103\ \mathrm{mm}$, are about $11\%$ and $3\%$ above the asymptote $m_e e / m = 0.10\ \mathrm{mm}$ $\checkmark$
 
 *Sanity.* Doubling the speed from $1500$ to $3000\ \mathrm{rpm}$ barely changes the vibration, which is the signature of a machine running well above its critical speed and the reason a vibration spectrum of such a machine is a **balance certificate**: the amplitude itself is the mass-centre eccentricity $m_e e / m$, and multiplied by the mass it gives the residual unbalance directly. It is also why a machine whose running speed is above its first critical must be taken through that critical **quickly** at start-up, and why the amplitude at resonance — half a millimetre here, five times the running value — is the number that decides whether the machine can be started at all. The $477\ \mathrm{rpm}$ critical of a $200\ \mathrm{kg}$ rotor on $500\ \mathrm{kN / m}$ is low; real pump supports are much stiffer, and the design aim is to put the first critical at least twenty-five per cent above the maximum continuous speed.
 :::
@@ -280,10 +280,10 @@ $M = 1 / \left( 2 \zeta \right) = 5$.
 :::
 :::
 
-::: exercise Frequency ratio {level=1 check="0.25"}
+::: exercise Frequency ratio {level=1 check="1/3"}
 For a machine running at twice its natural frequency, what is the magnification factor at negligible damping?
 ::: solution
-$M \to 1 / r^{2} = 0.25$.
+$M \to 1/\lvert 1-r^2\rvert = 1/3$. The approximation $1/r^2$ applies when $r\gg 1$.
 :::
 :::
 

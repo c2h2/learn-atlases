@@ -1,0 +1,121 @@
+{
+  "slug": "learning",
+  "title": "Visual Learning",
+  "full_title": "Learning to Classify Small Images",
+  "area": "learning",
+  "level": 3,
+  "order": 110,
+  "prerequisites": [
+    "pixels"
+  ],
+  "next": [
+    "networks",
+    "evaluation"
+  ],
+  "chapters": [
+    {
+      "slug": "linear-score",
+      "title": "A classifier you can draw",
+      "summary": "Score two simple image features, vary their weights and inspect which pictures switch classes.",
+      "requires": [
+        "pixels/linear"
+      ]
+    },
+    {
+      "slug": "softmax",
+      "title": "Turning scores into probabilities",
+      "summary": "Normalise three class scores, adjust the temperature and read the log loss for the true class.",
+      "requires": [
+        "learning/linear-score"
+      ]
+    },
+    {
+      "slug": "descent",
+      "title": "Learning a weight by descent",
+      "summary": "Calculate a gradient from a tiny training set and inspect convergence, oscillation and divergence.",
+      "requires": [
+        "learning/softmax"
+      ]
+    },
+    {
+      "slug": "regularise",
+      "title": "When features repeat each other",
+      "summary": "Fit correlated visual features and see how a quadratic penalty trades training error for smaller weights.",
+      "requires": [
+        "learning/descent"
+      ]
+    },
+    {
+      "slug": "augment",
+      "title": "What should a transform preserve?",
+      "summary": "Apply flips and crops to labelled geometric objects. Test whether the target remains visible and the annotation still matches.",
+      "requires": [
+        "learning/regularise"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1958,
+      "people": [
+        "Frank Rosenblatt"
+      ],
+      "title": "A learning model for perception",
+      "detail": "Rosenblatt presented the perceptron, a model that adjusts connections as it learns to distinguish input patterns."
+    },
+    {
+      "year": 1970,
+      "people": [
+        "Arthur Hoerl",
+        "Robert Kennard"
+      ],
+      "title": "Ridge regression",
+      "detail": "Hoerl and Kennard analysed biased estimates for regression problems with correlated predictors."
+    },
+    {
+      "year": 1986,
+      "people": [
+        "David Rumelhart",
+        "Geoffrey Hinton",
+        "Ronald Williams"
+      ],
+      "title": "Learning internal representations",
+      "detail": "Rumelhart, Hinton and Williams illustrated how propagating error derivatives backwards could train networks with hidden units."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Introduction to Learning](https://visionbook.mit.edu/intro_to_learning.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Features, prediction and losses."
+    },
+    {
+      "title": "[Gradient-Based Learning Algorithms](https://visionbook.mit.edu/gradient_descent.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Optimisation on a loss surface."
+    },
+    {
+      "title": "[The Problem of Generalization](https://visionbook.mit.edu/problem_of_generalization.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Why fitting a training set leaves open the question of performance elsewhere."
+    },
+    {
+      "title": "[Ridge Regression](https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf)",
+      "authors": "A. Hoerl & R. Kennard",
+      "note": "The role of regularisation when features are strongly correlated."
+    }
+  ],
+  "overview": [
+    "Begin with features that you can draw on a sheet of paper. A linear classifier assigns a score to each point. Comparing scores and normalising them over several classes gives a precise question about how a prediction can be wrong.",
+    "The second half examines the learning process. Follow a parameter down a loss curve, fit two features carrying almost the same information and decide whether a transformed training image still supports its original label."
+  ],
+  "outcomes": [
+    "Draw a linear decision boundary.",
+    "Calculate softmax probabilities and log loss from scores.",
+    "Predict how the learning rate affects gradient descent.",
+    "Explain a quadratic weight penalty using correlated features.",
+    "Transform labels consistently under crops and reflections."
+  ],
+  "tagline": "From a handful of pictures to a decision rule.",
+  "summary": "Turn two measured features into a class score and follow the changes made by a loss, an optimiser and a choice of training examples."
+}

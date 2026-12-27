@@ -1,0 +1,85 @@
+{
+  "title": "宝石家族",
+  "full_title": "钻石、刚玉、绿柱石、玉石与欧泊",
+  "tagline": "五类宝石的身份与外观证据",
+  "summary": "判读钻石中的缺陷标志与刚玉的致色吸收，比较绿柱石不同方向的观察、玉石的交织组构及欧泊中硅质球产生的变彩。",
+  "overview": [
+    "宝石名称可描述矿物种、颜色变种或多晶集合体。相似颜色也可有截然不同的物理成因。欧泊上的色斑与红宝石的体色需要不同解释。",
+    "从特意限定的记录入手。用三个标志理解钻石类型，用两种宽带吸收曲线查看光程的影响。后几个案例从光学各向异性转向岩石组构和小于一微米的结构排列。"
+  ],
+  "outcomes": [
+    "解读简化的氮和硼标志，避免据此推定生长来源。",
+    "用吸收和光程解释刚玉颜色的变化。",
+    "将绿柱石变种与共同的晶体结构和方向性光学性质联系起来。",
+    "把两种主要玉石材料作为矿物集合体比较。",
+    "计算理想有序欧泊畴的颜色位移。"
+  ],
+  "chapters": [
+    {
+      "title": "晶格缺陷与钻石类型",
+      "summary": "读三个红外标志的强度，区分简单、混合与不确定的缺陷记录。"
+    },
+    {
+      "title": "红宝石与蓝宝石的透光窗口",
+      "summary": "组合两种模拟吸收曲线，比较不同路径下红绿蓝三处的透射光。"
+    },
+    {
+      "title": "沿绿柱石光轴与横向观察",
+      "summary": "改变负单轴晶体内与光轴的夹角，比较两种相折射率。"
+    },
+    {
+      "title": "两种玉石组构",
+      "summary": "比较粒状与纤维交织的集合体，探究为何仅凭表观密度仍难确定材料。"
+    },
+    {
+      "title": "有序球体产生的变彩",
+      "summary": "改变硅质球的直径和观察几何关系，预测理想欧泊有序畴中的反射波段。"
+    }
+  ],
+  "history": [
+    {
+      "title": "区分两种玉石材料",
+      "detail": "亚历克西·达穆尔报道硬玉，指出它与软玉所含矿物有别。"
+    },
+    {
+      "title": "钻石的两大类型",
+      "detail": "罗伯逊、福克斯和马丁依据物理性质的差异区分两类钻石。"
+    },
+    {
+      "title": "宝石欧泊中的有序结构",
+      "detail": "桑德斯报道贵欧泊产生颜色的结构，将这种效应与微小球体的阵列联系起来。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[钻石类型分类体系](https://www.gia.edu/doc/type-classification-system-of-diamonds-SU09.pdf)",
+      "authors": "C. M. Breeding and J. E. Shigley, Gems & Gemology",
+      "note": "比较真实记录中的氮和硼吸收特征。"
+    },
+    {
+      "title": "[刚玉致色原因的定量描述](https://www.gia.edu/gems-gemology/spring-2020-corundum-chromophores)",
+      "authors": "Gems & Gemology",
+      "note": "了解两条教学曲线以外的多种致色缺陷。"
+    },
+    {
+      "title": "[古柏林宝石项目中的绿柱石](https://www.gia.edu/gia-gem-project-beryl)",
+      "authors": "Gemological Institute of America",
+      "note": "比较绿柱石各宝石变种的记录。"
+    },
+    {
+      "title": "[海蓝宝石](https://csd.unl.edu/geology/gems/birthstones/aquamarine)",
+      "authors": "University of Nebraska–Lincoln",
+      "note": "阅读蓝色绿柱石的矿物学与光学描述。"
+    },
+    {
+      "title": "[玉石之谜](https://www.gia.edu/doc/The-Jade-Enigma.pdf)",
+      "authors": "Gems & Gemology",
+      "note": "比较玉石与其他绿色材料的结构与光学性质。"
+    },
+    {
+      "title": "[宝石欧泊中指状图案的成因](https://www.gia.edu/gems-gemology/FA13-opal-digit-patterns-rondeau)",
+      "authors": "Gems & Gemology",
+      "note": "留意微小有序畴与较大颜色图案的区别。"
+    }
+  ]
+}

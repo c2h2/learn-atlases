@@ -1,0 +1,118 @@
+{
+  "slug": "field",
+  "title": "Outcrop evidence",
+  "full_title": "Reading an Outcrop and Mapping a Locality",
+  "area": "records",
+  "level": 3,
+  "order": 140,
+  "prerequisites": [
+    "sediments"
+  ],
+  "next": [
+    "museum"
+  ],
+  "tagline": "Read the evidence around a specimen",
+  "summary": "Reconstruct contacts in a rock face and describe an inclined layer in plan and section. Compare sediments from two tributaries, then map the uncertainty of a specimen locality.",
+  "overview": [
+    "A hand specimen taken out of context cannot show which vein cut a fault or how thick a bed was. A map, a measured section and a field notebook preserve that information at different scales. This course works entirely with invented diagrams and records.",
+    "The first three experiments work through the geometry of one outcrop. Two more address where material came from and how precisely its locality can be described. Distinguish the place a specimen was documented from the place where its minerals formed."
+  ],
+  "outcomes": [
+    "Use cross-cutting and truncation to order geological events.",
+    "Express strike and dip with a stated azimuth convention.",
+    "Convert a horizontal traverse into true bed thickness.",
+    "Balance sediment components at a river junction.",
+    "Construct a locality radius from map extent and positional uncertainty."
+  ],
+  "chapters": [
+    {
+      "slug": "contacts",
+      "title": "Which feature cuts which?",
+      "summary": "Replay two outcrop histories and test how a dyke, fault and younger cover record their relative ages.",
+      "requires": [
+        "sediments/cement"
+      ]
+    },
+    {
+      "slug": "strike",
+      "title": "Strike and dip on a map",
+      "summary": "Turn a planar contact under a map grid and predict its elevation at a point on a circle around the reference station.",
+      "requires": [
+        "field/contacts"
+      ]
+    },
+    {
+      "slug": "width",
+      "title": "From traverse length to true thickness",
+      "summary": "Resolve a level traverse first across strike and then normal to bedding. Identify the limiting cases where no crossing occurs.",
+      "requires": [
+        "field/strike"
+      ]
+    },
+    {
+      "slug": "confluence",
+      "title": "Mixing at a river junction",
+      "summary": "Combine two sediment loads, then retain a fraction of the quartz upstream of the final station. Compare apparent and actual source shares.",
+      "requires": [
+        "field/width"
+      ]
+    },
+    {
+      "slug": "locality",
+      "title": "How large is a locality?",
+      "summary": "Convert a rectangular map footprint to ground dimensions and enclose plausible specimen positions in a circle.",
+      "requires": [
+        "field/confluence"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1669,
+      "title": "Superposition in a sequence",
+      "detail": "Nicolas Steno describes the order of formation of successive sedimentary layers."
+    },
+    {
+      "year": 1815,
+      "title": "A regional geological map",
+      "detail": "William Smith's geological map of England and Wales with part of Scotland is published."
+    },
+    {
+      "year": 2004,
+      "title": "The point-radius method",
+      "detail": "Wieczorek and colleagues describe how to give locality records a central position and an explicit uncertainty radius."
+    },
+    {
+      "year": 2020,
+      "title": "Guidance on georeferencing",
+      "detail": "Chapman and Wieczorek publish guidance for interpreting and documenting the location of collection records."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Relative dating methods](https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Compare examples of cross-cutting, superposition and missing time."
+    },
+    {
+      "title": "[Geologic maps](https://sites.tufts.edu/fellsgeology/files/2021/08/Chap1-GeologicMaps.pdf)",
+      "authors": "Tufts University",
+      "note": "Review strike, dip and the right-hand rule used here."
+    },
+    {
+      "title": "[Turners Falls, measured sections](https://www.amherst.edu/system/files/media/0623/Turners%20Falls%20I.pdf)",
+      "authors": "Amherst College",
+      "note": "Find the geometry of true thickness on horizontal ground."
+    },
+    {
+      "title": "[Fluvial sediments, source and transport](https://pubs.usgs.gov/publication/b1181A)",
+      "authors": "US Geological Survey",
+      "note": "Relate sediment supply and grain size to transport."
+    },
+    {
+      "title": "[Georeferencing best practices](https://docs.gbif.org/georeferencing-best-practices/1.0/en/)",
+      "authors": "A. Chapman and J. Wieczorek, GBIF",
+      "note": "Compare ways to preserve a locality description and its uncertainty."
+    }
+  ]
+}

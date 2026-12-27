@@ -1,0 +1,91 @@
+{
+  "slug": "facade",
+  "title": "Light and Heat",
+  "full_title": "Sun, Sky and Heat at the Façade",
+  "area": "climate",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "rooms"
+  ],
+  "next": [
+    "reuse"
+  ],
+  "tagline": "Read the room from a vertical cut",
+  "summary": "Draw the shadow of an overhang, measure a sliver of sky above the opposite roof and follow the temperature drop through a wall.",
+  "overview": [
+    "A single section can answer several questions if we keep their assumptions apart. A ray from one sun direction gives the limit of direct sunlight. A range of directions describes part of the view of the sky. Neither calculation tells us the light level at a desk.",
+    "For steady heat transfer, replace the section’s geometric distances with thermal resistances. A thin layer can account for a large temperature change. Compare this one-dimensional model with the edges and junctions of a real façade."
+  ],
+  "outcomes": [
+    "Find the shadow cast by an overhang for a specified section angle.",
+    "Clip the shadow to an actual window opening.",
+    "Find a visible sky angle between two limiting rays.",
+    "Combine surface and layer resistances to find steady heat flow."
+  ],
+  "chapters": [
+    {
+      "slug": "shade",
+      "title": "How much of the window is shaded?",
+      "summary": "Project the edge of an overhang and handle the gap above the window.",
+      "requires": [
+        "rooms/sight"
+      ]
+    },
+    {
+      "slug": "sky",
+      "title": "Can the desk see the sky?",
+      "summary": "Compare a window head and an opposite roof as seen from one point.",
+      "requires": [
+        "facade/shade"
+      ]
+    },
+    {
+      "slug": "wall",
+      "title": "Where does the temperature fall?",
+      "summary": "Read a temperature profile across a wall with external insulation.",
+      "requires": [
+        "facade/sky"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1822,
+      "title": "Fourier’s theory of heat",
+      "detail": "Joseph Fourier publishes The Analytical Theory of Heat. Temperature gradients become central to the mathematical description of conduction."
+    },
+    {
+      "year": 1952,
+      "title": "Deep openings in Marseille",
+      "detail": "Le Corbusier’s Unité d’Habitation in Marseille uses recessed loggias and sun-control elements at the apartments."
+    },
+    {
+      "year": 1972,
+      "title": "Light reflected at the Kimbell",
+      "detail": "Louis Kahn’s Kimbell Art Museum opens in Fort Worth. Reflectors beneath narrow roof openings spread light across the vaults."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The building architectural design](https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf)",
+      "authors": "Los Alamos National Laboratory",
+      "note": "Compare solar geometry and daylight strategies in the design guide."
+    },
+    {
+      "title": "[Unité d’Habitation, Marseille](https://www.fondationlecorbusier.fr/en/work-architecture/achievements-unite-dhabitation-marseille-france-1945-1952/)",
+      "authors": "Fondation Le Corbusier",
+      "note": "Look at the relation between the living space, loggia and sunshade."
+    },
+    {
+      "title": "[The Louis I. Kahn Building](https://50.kimbellart.org/architecture/the-louis-i-kahn-building/)",
+      "authors": "Kimbell Art Museum",
+      "note": "Follow reflected light beyond a simple direct ray."
+    },
+    {
+      "title": "[Mechanisms of heat transfer](https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer)",
+      "authors": "OpenStax",
+      "note": "Check the units of conductivity, flux and heat transfer rate."
+    }
+  ]
+}

@@ -34,9 +34,9 @@ Six carbons in the parent chain plus one methyl branch give $\mathrm{C_7H_{16}}$
 :::
 
 ::: example Counting atoms in a branched isomer {#ex-isooctane}
-"Isooctane", the $100$-point of the octane rating scale, is 2,2,4-trimethylpentane. Draw its condensed formula from the name and count its atoms. How many of its hydrogens sit on carbons that bear no other carbon?
+"Isooctane", the $100$-point of the octane rating scale, is 2,2,4-trimethylpentane. Draw its condensed formula from the name and count its atoms. How many of its hydrogens sit on carbons bonded to just one other carbon?
 ::: solution
-The parent pentane chain is $\mathrm{C1{-}C2{-}C3{-}C4{-}C5}$; two methyls on C2 and one on C4 give the condensed formula $\mathrm{(CH_3)_3CCH_2CH(CH_3)_2}$. Carbons: $5 + 3 = 8$; hydrogens: $3(3) + 2 + 1 + 2(3) = 18$, so $\mathrm{C_8H_{18}}$, again $\mathrm{C}_n\mathrm{H}_{2n+2}$. Every carbon that bears no other carbon is a methyl: the three on C2 and the two on C4 make five methyls, so $5 \times 3 = 15$ of the eighteen hydrogens are on primary carbons. Counting by *kind* of carbon — primary, secondary, tertiary, quaternary — is the first habit of mechanism-chasing, because reactions care about the substitution pattern, not the formula.
+The parent pentane chain is $\mathrm{C1{-}C2{-}C3{-}C4{-}C5}$; two methyls on C2 and one on C4 give the condensed formula $\mathrm{(CH_3)_3CCH_2CH(CH_3)_2}$. Carbons: $5 + 3 = 8$; hydrogens: $3(3) + 2 + 1 + 2(3) = 18$, so $\mathrm{C_8H_{18}}$, again $\mathrm{C}_n\mathrm{H}_{2n+2}$. Each primary carbon in this alkane is a methyl carbon: the three on C2 and the two on C4 make five methyls, so $5 \times 3 = 15$ of the eighteen hydrogens are on primary carbons. Counting by *kind* of carbon — primary, secondary, tertiary, quaternary — is the first habit of mechanism-chasing, because reactions care about the substitution pattern, not the formula.
 :::
 :::
 
@@ -66,7 +66,7 @@ The bookkeeping has a reason behind it rather than being a rule to memorize. A s
 ::: example Counting degrees of unsaturation {#ex-dou}
 Find the degrees of unsaturation of (a) $\mathrm{C_4H_8O}$, (b) $\mathrm{C_7H_7NO_2}$, (c) $\mathrm{C_6H_6}$, (d) $\mathrm{C_6H_{12}O_6}$.
 ::: solution
-(a) $\mathrm{DoU} = (2\times 4 + 2 - 8)/2 = 1$: one ring or one double bond; the oxygen is invisible to the count. (b) $\mathrm{DoU} = (2\times 7 + 2 + 1 - 7)/2 = 4$: the four degrees of an aromatic ring, as in *meta*-nitrotoluene. (c) $\mathrm{DoU} = (2\times 6 + 2 - 6)/2 = 4$: benzene's ring plus three $\pi$ bonds. (d) $\mathrm{DoU} = (2\times 6 + 2 - 12)/2 = 1$: glucose is acyclic with one $\mathrm{C{=}O}$, or (as it mostly exists in solution) a ring and no carbonyl — the formula alone cannot say which, and spectroscopy decides.
+(a) $\mathrm{DoU} = (2\times 4 + 2 - 8)/2 = 1$: one ring or one double bond; the oxygen is invisible to the count. (b) $\mathrm{DoU} = (2\times 7 + 2 + 1 - 7)/2 = 5$. In *meta*-nitrotoluene the aromatic ring accounts for four and the nitro group contributes one. (c) $\mathrm{DoU} = (2\times 6 + 2 - 6)/2 = 4$: benzene's ring plus three $\pi$ bonds. (d) $\mathrm{DoU} = (2\times 6 + 2 - 12)/2 = 1$: glucose is acyclic with one $\mathrm{C{=}O}$, or (as it mostly exists in solution) a ring and no carbonyl — the formula alone cannot say which, and spectroscopy decides.
 :::
 :::
 
@@ -115,7 +115,7 @@ The longest chain runs through the chloro-bearing carbon and contains five carbo
 ::: example Naming with a suffix group {#ex-naming-ol}
 Name $\mathrm{CH_3CH_2CH(OH)CH_2CH_3}$, and explain when a locant may be omitted.
 ::: solution
-The molecule is symmetric: numbering from either end places the hydroxyl at C3, so pentan-3-ol is unambiguous even without the locant, though it is normally given. Asymmetric alcohols such as pentan-2-ol require the locant, because pentan-2-ol and pentan-3-ol are different compounds.
+Numbering from either end places the hydroxyl at C3. The name is **pentan-3-ol**. Keep the locant because pentan-1-ol and pentan-2-ol are also possible. A locant can be omitted when the position is unambiguous, as in ethanol.
 :::
 :::
 

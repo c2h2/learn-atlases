@@ -170,7 +170,7 @@ $$
 x_1 = \frac{A}{2}\bigl(\cos\omega_1t + \cos\omega_2t\bigr), \qquad x_2 = \frac{A}{2}\bigl(\cos\omega_1t - \cos\omega_2t\bigr).
 $$
 
-With the sum-to-product formulae, $x_1 = A\cos(\bar\omega t)\cos(\Delta t)$ and $x_2 = A\sin(\bar\omega t)\sin(\Delta t)$, where $\bar\omega = (\omega_1 + \omega_2)/2$ and $\Delta = (\omega_2 - \omega_1)/2$. For weak coupling, $k' \ll k$, the two frequencies are close, $\Delta$ is small, and each block oscillates at nearly $\bar\omega$ with a slowly varying envelope. All the motion has moved to block 2 after a time $\pi/(2\Delta) = \pi/(\omega_2 - \omega_1)$, and it returns after the same time again.
+With the sum-to-product formulae, $x_1 = A\cos(\bar\omega t)\cos(\Delta t)$ and $x_2 = A\sin(\bar\omega t)\sin(\Delta t)$, where $\bar\omega = (\omega_1 + \omega_2)/2$ and $\Delta = (\omega_2 - \omega_1)/2$. For weak coupling, $k' \ll k$, the two frequencies are close, $\Delta$ is small, and each block oscillates at nearly $\bar\omega$ with a slowly varying envelope. At $t = \pi/(2\Delta) = \pi/(\omega_2 - \omega_1)$ the first amplitude envelope vanishes and the second reaches its maximum. The roles reverse after the same interval. Energy transfer is nearly complete for weak coupling. Even when $x_1=0$, its derivative $-A\Delta\cos(\bar\omega t)$ at the first envelope zero need not vanish.
 :::
 :::
 
@@ -180,7 +180,7 @@ x: 0, 100
 y: -1.1, 1.1
 sliders: c=0.2:0.02:1:0.01
 labels: x1; x2
-caption: The two blocks of the worked example in units with $k/m = 1$ and $A = 1$, so that $\omega_1 = 1$ and $\omega_2 = \sqrt{1 + 2c}$ with $c = k'/k$. At $c = 0.2$ the energy passes completely from block 1 to block 2 in a time $\pi/(\sqrt{1.4} - 1) \approx 17$ and back again. Lower $c$ towards $0.02$ and the exchange slows right down, to about $160$, while the fast oscillation inside the envelope hardly changes. Raise $c$ and the beats blur into a two-frequency wobble.
+caption: The two blocks of the worked example in units with $k/m = 1$ and $A = 1$, so that $\omega_1 = 1$ and $\omega_2 = \sqrt{1 + 2c}$ with $c = k'/k$. At $c = 0.2$ the dominant oscillation shifts from block 1 to block 2 in a time $\pi/(\sqrt{1.4} - 1) \approx 17$ and back again. Lower $c$ towards $0.02$ and the exchange slows right down, to about $160$, while the fast oscillation inside the envelope hardly changes. Raise $c$ and the beats blur into a two-frequency wobble.
 :::
 
 ::: example The double pendulum {#ex-double-pendulum}
@@ -447,15 +447,15 @@ $\omega_2^2/\omega_1^2 = (2 + \sqrt2)/(2 - \sqrt2)$. Multiply numerator and deno
 :::
 
 ::: exercise Coupled pendulums {level=2 check="pi/(sqrt(10)-sqrt(9.8))"}
-Two identical pendulums with $g/\ell = 9.80\,\mathrm{s^{-2}}$ are joined by a weak spring with $k/m = 0.100\,\mathrm{s^{-2}}$, attached at the bobs. Find the two normal frequencies for small oscillations and the time, in seconds, for the energy to pass completely from one pendulum to the other.
+Two identical pendulums with $g/\ell = 9.80\,\mathrm{s^{-2}}$ are joined by a weak spring with $k/m = 0.100\,\mathrm{s^{-2}}$, attached at the bobs. Find the two normal frequencies for small oscillations and the time, in seconds, for the amplitude envelope to shift from one pendulum to the other.
 ::: solution
-With bob displacements $x_1 = \ell\phi_1$ and $x_2 = \ell\phi_2$, the potential is $\frac12(mg/\ell)(x_1^2 + x_2^2) + \frac12k(x_2 - x_1)^2$ to second order, which is [[#ex-two-masses]] with $k$ replaced by $mg/\ell$ and $k'$ by $k$. So $\omega_1^2 = g/\ell = 9.80$ and $\omega_2^2 = g/\ell + 2k/m = 10.0\,\mathrm{s^{-2}}$, giving $\omega_1 = 3.130$ and $\omega_2 = 3.162\,\mathrm{rad/s}$. The complete transfer time is
+With bob displacements $x_1 = \ell\phi_1$ and $x_2 = \ell\phi_2$, the potential is $\frac12(mg/\ell)(x_1^2 + x_2^2) + \frac12k(x_2 - x_1)^2$ to second order, which is [[#ex-two-masses]] with $k$ replaced by $mg/\ell$ and $k'$ by $k$. So $\omega_1^2 = g/\ell = 9.80$ and $\omega_2^2 = g/\ell + 2k/m = 10.0\,\mathrm{s^{-2}}$, giving $\omega_1 = 3.130$ and $\omega_2 = 3.162\,\mathrm{rad/s}$. The first envelope maximum of the second pendulum occurs at
 
 $$
 t = \frac{\pi}{\omega_2 - \omega_1} = \frac{\pi}{\sqrt{10.0} - \sqrt{9.80}} = 98.8\,\mathrm{s},
 $$
 
-about $49$ swings. A spring only $1\%$ as stiff as the gravitational restoring force still moves all the energy, given time.
+about $49$ swings. A spring only $1\%$ as stiff as the gravitational restoring force can transfer almost all the energy in this time.
 :::
 :::
 

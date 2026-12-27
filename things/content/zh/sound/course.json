@@ -1,0 +1,62 @@
+{
+  "title": "声音与录音",
+  "full_title": "声音与录音",
+  "tagline": "振动的纸盆、采样的声波和一小片安静",
+  "chapters": [
+    {
+      "title": "扬声器怎样推动空气？",
+      "summary": "比较纸盆运动与声音传播，观察空气质点为什么只在原处附近往复。"
+    },
+    {
+      "title": "麦克风怎样记录波形？",
+      "summary": "等间隔采样一个纯音，寻找经过相同采样点的另一个纯音。"
+    },
+    {
+      "title": "降噪耳机里的噪声去哪儿了？",
+      "summary": "在一只耳朵处叠加第二道声波，测量振幅或时序不准时的残余声。"
+    }
+  ],
+  "summary": "扬声器推动空气，录音系统测量压强变化，第二个扬声器还能减小耳边的声压波动。",
+  "overview": [
+    "先盯住一个空气质点，看波从它身边传过。再设想把麦克风放在这里。数字录音保存一连串测量值，相邻两次测量之间发生了什么，仍需推断。",
+    "最后一章把麦克风与扬声器放到一起，在同一点比较两道声波的声压。低频下几乎无关紧要的一点时间误差，到了高频可能把抵消变成增强。"
+  ],
+  "outcomes": [
+    "区分质点运动和波的传播。",
+    "计算波长与周期。",
+    "求采样后混叠出的频率。",
+    "把延迟时间换算为相位差。",
+    "计算一点的残余声振幅。"
+  ],
+  "history": [
+    {
+      "title": "记录振动",
+      "detail": "托马斯·爱迪生演示留声机，利用振膜和针在金属箔上记录和重放声音。"
+    },
+    {
+      "title": "圆盘留声机专利",
+      "detail": "埃米尔·贝利纳取得圆盘留声机的美国专利。圆盘上的沟槽记录了刻录针的运动。"
+    },
+    {
+      "title": "光盘上的数字声音",
+      "detail": "激光唱片进入日本消费市场。播放设备从存储的一系列数字重建电信号波形。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[录音技术时间线](https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/)",
+      "authors": "Library of Congress",
+      "note": "追溯从机械记录到电信号的转变。"
+    },
+    {
+      "title": "[带限采样与混叠](https://www.analog.com/en/resources/technical-articles/basics-of-bandlimited-sampling-and-aliasing.html)",
+      "authors": "Analog Devices",
+      "note": "比较采样率，了解转换前滤波的作用。"
+    },
+    {
+      "title": "[干涉与拍频](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Sound-Waves/Interference-and-Beats/Lecture-Notes/LessonNotes.pdf)",
+      "authors": "The Physics Classroom",
+      "note": "复习两列波如何增强或抵消。"
+    }
+  ]
+}

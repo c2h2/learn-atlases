@@ -1,0 +1,90 @@
+{
+  "slug": "water",
+  "title": "Steam & ice",
+  "full_title": "Steam & ice",
+  "area": "thermal",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "heat"
+  ],
+  "next": [
+    "starch",
+    "proteins",
+    "confectionery",
+    "flavour"
+  ],
+  "tagline": "A sauce reduces, water boils and a drink cools",
+  "chapters": [
+    {
+      "slug": "reduce",
+      "title": "Reducing a tomato sauce",
+      "summary": "Follow the solids as water leaves a simmering sauce and some vapour returns as droplets.",
+      "requires": [
+        "heat/centre"
+      ]
+    },
+    {
+      "slug": "boil",
+      "title": "Boiling on a mountain",
+      "summary": "Match water vapour pressure to the air above a pot and compare two boiling points.",
+      "requires": [
+        "water/reduce"
+      ]
+    },
+    {
+      "slug": "ice",
+      "title": "Why ice outlasts cold water",
+      "summary": "Balance warming and melting in a glass of unsweetened tea.",
+      "requires": [
+        "water/boil"
+      ]
+    }
+  ],
+  "summary": "The same water can carry heat away as vapour, return under a lid or absorb energy as ice melts.",
+  "overview": [
+    "Think of a lid as part of the recipe. Some of the vapour escaping a sauce condenses on the lid and drips back into the pan. The loss measured by a scale can be much smaller than the mass that passed through the vapour phase.",
+    "Next change the surroundings. Pressure sets the boiling point, and the amount of ice in a glass determines whether all of it can melt. Each problem has a boundary at which the calculation must change."
+  ],
+  "outcomes": [
+    "Compute a net loss from evaporation and return.",
+    "Track concentration during reduction.",
+    "Estimate boiling temperature at a given pressure.",
+    "Distinguish melting from warming.",
+    "Decide whether any ice remains."
+  ],
+  "history": [
+    {
+      "year": 1742,
+      "title": "Two reference temperatures",
+      "detail": "Anders Celsius proposed a scale with 100 divisions between boiling and freezing water. His original numbering ran in the opposite direction to today’s scale."
+    },
+    {
+      "year": 1948,
+      "title": "The name degree Celsius",
+      "detail": "The General Conference on Weights and Measures adopted the name degree Celsius for the degree formerly called centigrade."
+    },
+    {
+      "year": 1954,
+      "title": "A reference at the triple point",
+      "detail": "An international decision assigned 273.16 kelvins to the triple point of water. The modern kelvin has since acquired a definition based on the Boltzmann constant."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Phase changes](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes)",
+      "authors": "OpenStax",
+      "note": "Look up latent heats and the pieces of a heating curve."
+    },
+    {
+      "title": "[How hot are Yellowstone’s boiling waters?](https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others)",
+      "authors": "USGS",
+      "note": "See atmospheric pressure and boiling in a real landscape."
+    },
+    {
+      "title": "[Decisions of the CGPM](https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1)",
+      "authors": "NIST",
+      "note": "Check how the temperature scale and its name developed."
+    }
+  ]
+}

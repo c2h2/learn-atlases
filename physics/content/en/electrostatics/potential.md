@@ -259,7 +259,7 @@ caption: Two equal positive charges sit at x = −1 and x = +1. The arrows are t
 :::
 
 ::: example Reading the field off a given potential {#ex-gradient}
-In a region free of the charges that produce it, the potential is
+In a region where the potential is independent of $z$, suppose that
 
 $$
 V(x, y) = \bigl(2.00\,\mathrm{V/m^2}\bigr)\, x^2 + \bigl(3.00\,\mathrm{V/m}\bigr)\, y,

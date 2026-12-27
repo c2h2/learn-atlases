@@ -1,0 +1,90 @@
+{
+  "slug": "phones",
+  "title": "Inside a phone",
+  "full_title": "Inside a phone",
+  "area": "sensing",
+  "level": 3,
+  "order": 70,
+  "prerequisites": [
+    "power"
+  ],
+  "next": [],
+  "tagline": "A fingertip, a glowing pixel and the direction of gravity",
+  "chapters": [
+    {
+      "slug": "touch",
+      "title": "How does a screen find your fingertip?",
+      "summary": "Move a fingertip over a grid of sensing electrodes and estimate its centre from a patch of readings.",
+      "requires": [
+        "power/motor"
+      ]
+    },
+    {
+      "slug": "pixel",
+      "title": "How can three tiny lights make yellow?",
+      "summary": "Magnify red, green and blue subpixels, then compare their combined colour with the individual channels.",
+      "requires": [
+        "phones/touch"
+      ]
+    },
+    {
+      "slug": "tilt",
+      "title": "How does a phone know which way is up?",
+      "summary": "Tilt a phone at rest, then introduce horizontal acceleration and see when the estimate fails.",
+      "requires": [
+        "phones/pixel"
+      ]
+    }
+  ],
+  "summary": "Touch, colour and tilt all depend on translating a pattern of small electrical quantities into a human-scale result.",
+  "overview": [
+    "In the first two chapters a grid lies beneath a smooth surface. A group of sensors helps locate a fingertip between electrodes. Neighbouring lights combine into a colour at a normal viewing distance. The measurements and the display run in opposite directions.",
+    "The last instrument sits behind the screen. Its two readings can give an angle while the phone is still, but movement adds a second cause to the same signal. Test an apparently plausible angle against independent evidence."
+  ],
+  "outcomes": [
+    "Calculate a weighted touch position.",
+    "Predict bias near the edge of a sensor grid.",
+    "Read RGB channel values.",
+    "Convert display codes to relative luminance.",
+    "Explain when tilt becomes ambiguous."
+  ],
+  "history": [
+    {
+      "year": 1861,
+      "title": "A projected colour image",
+      "detail": "James Clerk Maxwell demonstrated additive colour using three photographs of a ribbon taken by Thomas Sutton through different filters. Superimposing coloured projections demonstrated a principle used in displays."
+    },
+    {
+      "year": 1965,
+      "title": "A touch display",
+      "detail": "E. A. Johnson described a touch display for computer input. A user could indicate a position directly on the display surface."
+    },
+    {
+      "year": 1996,
+      "title": "A common language for colour",
+      "detail": "A proposal for sRGB described a default colour space for digital images. The specification connects numerical values to an intended colour response."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Capacitive touch sensor design guide](https://ww1.microchip.com/downloads/en/Appnotes/Capacitive-Touch-Sensor-Design-Guide-DS00002934-B.pdf)",
+      "authors": "Microchip",
+      "note": "Look at electrode patterns and coupling between conductors."
+    },
+    {
+      "title": "[A standard default colour space for the Internet](https://www.w3.org/Graphics/Color/sRGB)",
+      "authors": "W3C",
+      "note": "Read the original rationale for sRGB."
+    },
+    {
+      "title": "[Relative luminance](https://www.w3.org/TR/2023/CR-WCAG22-20230124/relative-luminance.html)",
+      "authors": "W3C",
+      "note": "Compare the conversion for low and high channel values."
+    },
+    {
+      "title": "[Using an accelerometer for inclination sensing](https://www.analog.com/en/resources/app-notes/an-1057.html)",
+      "authors": "Analog Devices",
+      "note": "Compare one-axis and two-axis angle estimates."
+    }
+  ]
+}

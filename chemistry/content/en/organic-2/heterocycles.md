@@ -53,9 +53,9 @@ Five-membered rings with two or more heteroatoms: **imidazole** (1,3-diazole: on
 :::
 
 ::: example Imidazole at physiological pH {#ex-imidazole}
-Histidine's imidazole side chain has conjugate-acid $\mathrm{p}K_\mathrm{a}$ 7.0 (raised slightly in enzyme pockets). What fraction is protonated at $\mathrm{pH}\ 7.4$, and why is exactly this number the reason histidine is conserved in active sites?
+Assume a histidine side chain in an environment where the imidazolium $\mathrm{p}K_\mathrm{a}$ is 7.0. What fraction is protonated at $\mathrm{pH}\ 7.4$? How would this change at $\mathrm{pH}\ 7.0$?
 ::: solution
-$[\mathrm{BH^+}]/[\mathrm{B}] = 10^{7.0-7.4} = 0.40$, so $0.40/1.40 = 29\ \%$ protonated — a 71:29 mixture, the most *uncommitted* protonation state possible. A group that is half-protonated at working pH can act as acid or base with equal ease, and small environmental shifts (a substrate arriving, a pocket charge) swing the ratio either way: histidine is the only amino acid built to be an ambivalent proton donor/acceptor at pH 7, and the widget below iterates the same equation. Cysteine and lysine are locked basic at pH 7, aspartate locked acidic; only imidazole sits on the fence, and enzymes staff their active sites with fence-sitters.
+The ratio is $r=[\mathrm{BH^+}]/[\mathrm{B}] = 10^{7.0-7.4} \approx 0.398$, so the fraction protonated is $r/(1+r) \approx 28.5\ \%$. At $\mathrm{pH}\ 7.0$ the two forms are equally abundant. The neutral form can accept a proton and the conjugate acid can donate one. The local environment affects the relative populations by shifting the $\mathrm{p}K_\mathrm{a}$.
 :::
 :::
 
@@ -142,10 +142,10 @@ Give reagents for: (a) pyridine → 2-aminopyridine; (b) pyridine → 3-bromopyr
 :::
 :::
 
-::: exercise Click and its arithmetic {level=3 check="28.6" hint="Protonated fraction = r/(1+r) with r = 10^(pKa - pH); the answer is a percentage"}
+::: exercise Click and its arithmetic {level=3 check="28.5" hint="Protonated fraction = r/(1+r) with r = 10^(pKa - pH); the answer is a percentage"}
 An imidazole drug fragment has conjugate-acid $\mathrm{p}K_\mathrm{a}$ 7.0. Compute the protonated percentage at $\mathrm{pH}\ 7.4$, and say what happens to that percentage when the fragment binds in an enzyme pocket lined with carboxylates.
 ::: solution
-$r = [\mathrm{BH^+}]/[\mathrm{B}] = 10^{7.0-7.4} = 0.398$; protonated fraction $= 0.398/1.398 = 28.6\ \%$. Carboxylate walls stabilise the cation: the $\mathrm{p}K_\mathrm{a}$ rises (a carboxylate pair can lift imidazole's $\mathrm{p}K_\mathrm{a}$ toward 8–9), so at the same pH the protonated fraction jumps — the binding event *selects* the protonated form, and the proton that the free drug carries only $29\ \%$ of the time becomes a built-in salt bridge on binding. This is the thermodynamic trick behind histidine's enzyme prevalence: the ligand environment pays for protonation, and protonation pays for binding.
+$r = [\mathrm{BH^+}]/[\mathrm{B}] = 10^{7.0-7.4} = 0.398$; protonated fraction $= 0.398/1.398 \approx 28.5\ \%$. Carboxylate walls stabilise the cation: the $\mathrm{p}K_\mathrm{a}$ rises (a carboxylate pair can lift imidazole's $\mathrm{p}K_\mathrm{a}$ toward 8–9), so at the same pH the protonated fraction jumps — the binding event *selects* the protonated form, and the proton that the free drug carries only $29\ \%$ of the time becomes a built-in salt bridge on binding. This is the thermodynamic trick behind histidine's enzyme prevalence: the ligand environment pays for protonation, and protonation pays for binding.
 :::
 :::
 

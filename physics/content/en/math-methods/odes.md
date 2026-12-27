@@ -159,7 +159,14 @@ $$
 (-A \cos t - B \sin t) + 0.5(-A \sin t + B \cos t) + 4(A \cos t + B \sin t) = 2 \cos t.
 $$
 
-Collect $\cos t$ and $\sin t$: $\cos t$: $-A + 0.5 B + 4 A = 3A + 0.5 B$; $\sin t$: $-B - 0.5 A + 4 B = 3B - 0.5 A$. So $3A + 0.5 B = 2$ and $3B - 0.5 A = 0$. From the second, $B = A/6$, and the first, $3A + 0.5(A/6) = 2$, $3A + A/12 = 2$, $37A/12 = 2$, $A = 24/37 \approx 0.649$, $B = 4/37 \approx 0.108$. The amplitude is $\sqrt{A^2 + B^2} = \sqrt{(24/37)^2 + (4/37)^2} = \sqrt{576 + 16}/37 = \sqrt{592}/37 \approx 0.658$, and the phase, the angle of the response relative to the driving, is $\varphi = \arctan(B/A) \cdot (-1) \cdot ... $ directly, the response is $A \cos t + B \sin t = \sqrt{A^2 + B^2} \cos(t - \varphi)$, with $\tan\varphi = B/A = 4/24 = 1/6$, $\varphi \approx 0.165\,\mathrm{rad}$, the response lagging the driving by this angle, the content of the driven-oscillator phase, and the amplitude $0.658$ being the steady-state amplitude, below the undamped value of $2/4 = 0.5$… the undamped response to $F_0 \cos \omega t$ at $\omega^2 = b - 0 = 4$ would be $F_0/\omega^2 = 2/4 = 0.5$ at $\omega = 1$, and the damped value here is $0.658$, larger, because the damping reduces the denominator for $\omega < \omega_0$ in the underdamped regime… the comparison is with the $Q$-factor curve of [[magnetism/ac-circuits#thm-bandwidth]], and the content is the same: the amplitude is the driven response, and the phase is the lag, and the two are the measurable quantities of the steady state.
+Matching coefficients gives $3A+0.5B=2$ and $3B-0.5A=0$. Hence $B=A/6$, so $A=24/37$ and $B=4/37$. Write $y_p=C\cos(t-\varphi)$, with
+
+$$
+C=\sqrt{A^2+B^2}=\frac{4}{\sqrt{37}}\approx0.658,\qquad
+\varphi=\arctan(B/A)=\arctan(1/6)\approx0.165\,\mathrm{rad}.
+$$
+
+The response lags the drive. At this same driving frequency, removing damping would give a particular solution of amplitude $2/(4-1)=2/3$. The value $2/4=0.5$ is the displacement for a constant force of magnitude $2$.
 :::
 :::
 
@@ -176,25 +183,47 @@ caption: A damped driven oscillator, $m = 1$, damping $c = 0.5$, spring $k = 4$,
 
 ## Series solutions: Bessel and Legendre
 
-The equations whose solutions are the Bessel and Legendre functions, and hence the radial and the angular parts of the hydrogen atom, the acoustic and the electromagnetic fields in the spherical geometry, are not constant-coefficient, and the characteristic equation does not apply. The method that handles them is the **power-series method**, and the variant for the equations with a regular singular point is the **Frobenius method**. The content is the same for both: assume a series solution, substitute into the equation, and read off the recurrence relation that fixes the coefficients in terms of the first, and the recurrence is the content of the solution, and the function is the named series, the Bessel or the Legendre.
+Bessel functions describe radial modes in a circular domain, and Legendre polynomials describe angular dependence in problems with axial symmetry. Both equations have variable coefficients. The **power-series method** substitutes a series into the equation and matches like powers to obtain a recurrence. The **Frobenius method** allows an additional leading power at a regular singular point.
 
 ::: proposition Power-series method, and convergence {#prop-series}
-For the equation $y'' + p(x)\, y' + q(x)\, y = 0$, with $p, q$ analytic at $x = 0$ (with Taylor series convergent for $|x| < R$), the power series $y = \sum_{n=0}^\infty a_n x^n$ is a solution if and only if the coefficients satisfy the recurrence obtained by substitution, and the series converges for $|x| < R$, the same radius as the $p, q$ series.
+Suppose the Taylor series of $p,q$ about zero converge for $|x|<R$. Substituting $y=\sum_{n=0}^{\infty}a_n x^n$ into $y''+p(x)y'+q(x)y=0$ and matching coefficients determines all higher coefficients from $a_0,a_1$. The resulting solution converges at least for $|x|<R$.
 :::
 
-The Bessel equation, of order $\nu$, is $x^2 y'' + x y' + (x^2 - \nu^2) y = 0$, and the Frobenius ansatz $y = \sum a_n x^{n + \nu}$ gives the recurrence $a_{n+2} = -a_n / ((n + \nu + 2)(n + \nu + 1))$, and the two solutions, $J_\nu$ and $Y_\nu$, the Bessel functions of the first and the second kind, the content of the radial part of the hydrogen atom, and the field in the cylindrical geometry. The Legendre equation, $(1 - x^2) y'' - 2x y' + \ell(\ell + 1) y = 0$, with $\ell$ an integer, has the polynomial solutions $P_\ell(x)$, the Legendre polynomials, the content of the angular part of the hydrogen atom, and the $P_\ell$ are the first few of the infinite set, $P_0 = 1$, $P_1 = x$, $P_2 = (3x^2 - 1)/2$, $P_3 = (5x^3 - 3x)/2$, the content of the addition theorem and the multipole expansion of [[electrodynamics/electrostatics]].
+For Bessel's equation $x^2y''+xy'+(x^2-\nu^2)y=0$ with $\nu\geq0$, insert $y=x^\nu\sum_{n=0}^\infty a_nx^n$ on $x>0$. Matching powers gives $a_1=0$ and
+
+$$
+a_{n+2}=-\frac{a_n}{(n+\nu+2)^2-\nu^2}=-\frac{a_n}{(n+2)(n+2+2\nu)}.
+$$
+
+With the usual normalization this yields $J_\nu$. A second independent solution is $Y_\nu$. Legendre's equation $(1-x^2)y''-2xy'+\ell(\ell+1)y=0$ has a polynomial solution $P_\ell$ for each nonnegative integer $\ell$. These polynomials appear in the multipole expansion in [[electrodynamics/electrostatics]].
 
 ::: example Legendre polynomials, first four {#ex-legendre}
-Find $P_0, P_1, P_2, P_3$ from the recurrence of the Frobenius method, with $a_0 = 1$ for each.
+Find $P_0,P_1,P_2,P_3$ by a power series about zero, with $P_\ell(1)=1$.
 ::: solution
-The Legendre equation, at $\ell = 0$: $y'' = 0$, $y = a_0 + a_1 x$, and the normalization $P_0(1) = 1$ gives $P_0 = 1$. At $\ell = 1$: the recurrence gives $P_1 = x$, with the $a_0 = 0$ choice (the even series, at odd $\ell$, is zero). At $\ell = 2$: the recurrence $a_{n+2} = \frac{(2n + 1)(2n + 3) - \ell(\ell + 1)}{(n + 2)(n + 1)} a_n$, with $\ell(\ell + 1) = 6$, $a_0 = 1$, $a_1 = 0$, gives $a_2 = ((1)(3) - 6)/(2 \cdot 1) a_0 = -3/2$, and $a_n = 0$ for $n \geq 3$ (the series terminates at even order, at even $\ell$), so $P_2 = (3x^2 - 1)/2 \cdot 2/2 = (3x^2 - 1)/2$. At $\ell = 3$: $a_0 = 0$, $a_1 = 1$, $a_3 = ((3)(5) - 12)/(3 \cdot 2) a_1 \cdot 2/2$… the recurrence at $n = 1$: $a_3 = ((2\cdot1 + 1)(2\cdot1 + 3) - 12)/((1+2)(1+1)) a_1 = (3 \cdot 5 - 12)/6 = 3/6 = 1/2 \cdot 2/2 \cdot ... $ directly, $(15 - 12)/6 = 3/6 = 1/2$, and the $P_3$ normalization, $P_3(1) = 1$, gives $P_3 = (5x^3 - 3x)/2 \cdot 2/(2) \cdot ... $ the clean statement: $P_3 = (5x^3 - 3x)/2$, with the coefficient $5/2$ on $x^3$ and $-3/2$ on $x$, the ratio $a_3/a_1 = 5/3$, from the recurrence $(4 \cdot 6 - 12)/(3 \cdot 2) \cdot ... $ the content is the four polynomials, and the recurrence relation, and the normalization $P_\ell(1) = 1$, the standard convention, and the $P_2$ and the $P_3$ as the two non-trivial cases, the rest being the same recurrence.
+Substitute $y=\sum_{n\ge0}a_n x^n$ and collect the coefficient of $x^n$. This gives
+
+$$
+a_{n+2}=\frac{n(n+1)-\ell(\ell+1)}{(n+2)(n+1)}a_n.
+$$
+
+The even and odd coefficients are independent. Keep the sequence with the same parity as $\ell$, so it stops after $a_\ell$. For $\ell=0,1$ the normalized polynomials are $P_0=1$ and $P_1=x$. For $\ell=2$, $a_2=-3a_0$, so $P_2(1)=1$ gives $a_0=-1/2$. For $\ell=3$, $a_3=-5a_1/3$, so $P_3(1)=1$ gives $a_1=-3/2$. Thus
+
+$$
+P_2(x)=\tfrac12(3x^2-1),\qquad P_3(x)=\tfrac12(5x^3-3x).
+$$
 :::
 :::
 
 ::: example Bessel $J_0$, first terms {#ex-bessel}
 Find the first three non-zero terms of $J_0(x)$, from the recurrence of the Frobenius method, with $a_0 = 1$.
 ::: solution
-The Bessel equation, at $\nu = 0$: $x^2 y'' + x y' + x^2 y = 0$. The Frobenius ansatz $y = \sum a_n x^n$ (with $\nu = 0$, the $x^\nu$ factor is $1$), and the recurrence, from the substitution, $a_{n+2} = -a_n/(n + 2)^2$. With $a_0 = 1$: $a_2 = -1/4$, $a_4 = -a_2/8^2 \cdot 64/64 \cdot ... $ directly, $a_4 = -a_2/(4^2) = -(-1/4)/16 = 1/64$, and $a_6 = -a_4/(6^2) = -(1/64)/36 = -1/2304$. The first three non-zero terms are $J_0(x) = 1 - x^2/4 + x^4/64 - \cdots$, the standard series for $J_0$, and the content is the recurrence, and the $a_n = 0$ for odd $n$, by the $a_{n+2} \propto a_n$ recurrence, the even and the odd series decoupling, as the $P_\ell$ case of [[#ex-legendre]], and the $J_0$ as the even series, with the $J_1$ as the odd, the two combined being the full solution, the content of the Frobenius method.
+For $\nu=0$ the recurrence becomes $a_{n+2}=-a_n/(n+2)^2$. Since $a_1=0$, all odd coefficients vanish. Starting from $a_0=1$ gives $a_2=-1/4$, $a_4=-a_2/16=1/64$ and $a_6=-a_4/36=-1/2304$. The first three nonzero terms give
+
+$$
+J_0(x)=1-\frac{x^2}{4}+\frac{x^4}{64}+O(x^6).
+$$
+
+The independent solution of this same equation is $Y_0$, which is singular at the origin. The function $J_1$ solves the equation of order one.
 :::
 :::
 

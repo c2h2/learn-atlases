@@ -1,0 +1,108 @@
+{
+  "slug": "composite",
+  "title": "Compositing & effects",
+  "full_title": "Compositing & effects",
+  "area": "post",
+  "level": 3,
+  "order": 120,
+  "prerequisites": [
+    "lighting"
+  ],
+  "next": [
+    "studio"
+  ],
+  "tagline": "Combine plates, masks and motion in one credible space",
+  "chapters": [
+    {
+      "slug": "alpha",
+      "title": "Straight and premultiplied alpha",
+      "summary": "Compare a correct source-over pixel with a twice-multiplied edge.",
+      "requires": [
+        "lighting/practical"
+      ]
+    },
+    {
+      "slug": "matte",
+      "title": "Shape a holdout matte",
+      "summary": "Move a mask edge, change its feather and inspect coverage at a point.",
+      "requires": [
+        "composite/alpha"
+      ]
+    },
+    {
+      "slug": "key",
+      "title": "Screen separation and spill",
+      "summary": "Vary the green excess of a pixel and compare matte extraction with despill.",
+      "requires": [
+        "composite/matte"
+      ]
+    },
+    {
+      "slug": "trackfit",
+      "title": "A plate that slips",
+      "summary": "Estimate translation from marked points and measure the residual of a held-out point.",
+      "requires": [
+        "composite/key"
+      ]
+    },
+    {
+      "slug": "render",
+      "title": "Render a useful set of passes",
+      "summary": "Recombine diffuse, specular and emission passes in linear light and spot clipped values.",
+      "requires": [
+        "composite/trackfit"
+      ]
+    }
+  ],
+  "summary": "Fit a luminous insert into a plate. Keep edge coverage, colour contamination, image alignment and light contributions separate.",
+  "overview": [
+    "A dark fringe might be caused by multiplying a colour twice. It could also be a real shadow, an over-tight mask or a tracking error. Set up tests that make these faults look different before touching the final grade.",
+    "Evaluate a single sample numerically, then examine a moving edge against contrasting backgrounds. Keep an unused point for judging the track and sum the lighting passes before clipping the preview."
+  ],
+  "outcomes": [
+    "Check an alpha convention.",
+    "Measure matte coverage.",
+    "Separate keying from spill suppression.",
+    "Report a tracking residual on unseen points.",
+    "Recombine linear passes and identify clipping."
+  ],
+  "history": [
+    {
+      "year": 1984,
+      "title": "An algebra for layers",
+      "detail": "Thomas Porter and Tom Duff described compositing operations for colour and coverage. Specifying how colour relates to alpha is essential when the same layer passes through multiple operations."
+    },
+    {
+      "year": 2003,
+      "title": "An open container for image channels",
+      "detail": "Industrial Light & Magic released OpenEXR as open source. Its ability to keep high dynamic range image data and named channels is useful when lighting components must remain editable."
+    },
+    {
+      "year": 2013,
+      "title": "Multiple depths at one pixel",
+      "detail": "OpenEXR 2.0 added support for deep image data. Multiple samples along one viewing ray can retain information lost in a single flat foreground layer."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Compositing digital images](https://keithp.com/~keithp/porterduff/p253-porter.pdf)",
+      "authors": "Thomas Porter & Tom Duff",
+      "note": "Derive source-over for an opaque background, then remove that assumption."
+    },
+    {
+      "title": "[About OpenEXR](https://openexr.com/en/latest/about.html)",
+      "authors": "OpenEXR Project",
+      "note": "Trace the roles of channels and numeric formats."
+    },
+    {
+      "title": "[Release archive](https://openexr.com/en/latest/news.html)",
+      "authors": "OpenEXR Project",
+      "note": "Read the 2.0 entry on storing deep data."
+    },
+    {
+      "title": "[Compositing and blending, level 1](https://www.w3.org/TR/2015/CR-compositing-1-20150113/)",
+      "authors": "World Wide Web Consortium",
+      "note": "Compare the source-over definition with the single-pixel exercise."
+    }
+  ]
+}

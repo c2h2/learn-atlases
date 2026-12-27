@@ -4,18 +4,24 @@
     python3 tools/mkatlas.py tools/atlas-specs/<slug>.json [...]
 
 Engine files are copied from maths/ and rebranded from the spec (names, areas, pathways, Lab groups,
-figure catalogue, Chinese interface strings). Authored files are never overwritten: course.json files,
-README.md and tools/*.md are only created when missing (course.json as a stub without chapters).
+figure catalogue, Chinese interface strings). Missing English course records start as stubs.
+Existing course records, chapter text, the README and subject-specific guides are preserved.
 
 Re-running it pulls later Maths Atlas engine fixes into the atlas without touching its content, so
 engine changes for these atlases belong here (or in maths/), not in the generated copies, which a
 re-run replaces. MA_SKELETON keeps its current value; a new atlas starts as a skeleton.
-Used for: llm, chemistry, cs, biology, mechanical, economics, earth, english, chinese, quant, europe, school.
+Used for: llm, chemistry, cs, biology, mechanical, economics, earth, english, chinese, quant, europe,
+school, coding, astronomy, music, food, things, civil, vision, training, film, production and minerals.
 
 Optional spec keys: "sources" (the about page's sources paragraph), "levels" (names for levels 1–4
 instead of Year 1–4), "labels" (what theorem and proof blocks are called, with the pages that
 name them), "min_words" (four word-count targets, one per level, instead of 2,500 for every
-lesson) and "default_lang" ("zh": Chinese unless the browser asks for English first); each
+lesson), "diagrams" (enable the shared SVG controls in tools/diagrams.js), "lesson_labs"
+(link chapters and Lab figures with matching, unique slugs), "workshop" (course slug,
+English and Chinese labels for an authored workshop.php page), "exact_checks"
+(compare numerical answers with a small absolute tolerance), "python_examples"
+(archive path for a subject with recorded example runs) and "default_lang"
+("zh": Chinese unless the browser asks for English first); each
 English string comes with a "_zh" twin or an [English, Chinese] pair.
 """
 import json
@@ -29,13 +35,15 @@ SRC = os.path.join(ROOT, 'maths')
 PALETTE = ['foundations', 'analysis', 'algebra', 'geometry', 'discrete', 'probability', 'applied']
 HEX = {'foundations': '#6b7180', 'analysis': '#2a78d6', 'algebra': '#4a3aa7', 'geometry': '#1a9e6f',
        'discrete': '#d6457c', 'probability': '#e0612d', 'applied': '#d99400'}
-SKIP_DIRS = {'content', os.path.join('data', 'cache')}
+# Lessons, recorded classes and caches are specific to the subject.
+SKIP_DIRS = {'content', 'video', os.path.join('data', 'cache'), os.path.join('assets', 'js', 'widgets')}
 SKIP_FILES = {'README.md', 'data/milestones.json', 'tools/CONTENT_GUIDE.md', 'tools/WIDGET_GUIDE.md',
               'tools/TRANSLATION_GUIDE_ZH.md', 'assets/css/maths.css'}
 
 # Strings shared by every skeleton atlas (English => Chinese).
 COMMON_ZH = {
     'skeleton': '框架',
+    '1 interactive figure': '1 个交互图形',
     'Interactive figures let you change a parameter, run a simulation or move a point and watch the result change. All of them are collected in the Lab.':
         '在交互图形中，你可以调整参数、运行模拟或拖动点，观察结果如何随之变化。所有交互图形都收录在实验室中。',
     'The lessons are original texts that follow the standard undergraduate syllabus and notation, and each course page recommends textbooks for further reading.':
@@ -221,6 +229,32 @@ def build(spec_path):
         "t('A detailed, interactive course through university mathematics — from logic and calculus to analysis, algebra, probability, differential equations, topology and geometry. Every chapter has definitions, theorems with proofs, worked examples, interactive figures and exercises with full solutions.')",
         f"t({php_str(spec['lede'])})", where('index.php')))
 
+    if spec.get('workshop'):
+        # A short route to a capstone from the homepage and the relevant chapters.
+        course, label, _ = spec['workshop']
+        if course not in {c['slug'] for c in spec['courses']}:
+            die(f'{slug}: workshop names unknown course {course}')
+        cta = ('<a class="w-btn primary workshop-link" href="<?= h(url(\'workshop.php\')) ?>">'
+               f'<?= h(t({php_str(label)})) ?> →</a>')
+        edit(dst, 'index.php', lambda t: sub(t, '    </div>\n    <dl class="tally">',
+            '      ' + cta + '\n    </div>\n    <dl class="tally">', where('index.php')))
+        for page, var, mark in [('course.php', '$slug', '<p class="tagline">'),
+                                ('lesson.php', '$cslug', "<?php if (!empty($ch['summary'])): ?>")]:
+            line = f'<?php if ({var} === {php_str(course)}): ?>{cta}<?php endif; ?>'
+
+            def after_intro(t):
+                anchor = next((s for s in t.splitlines() if s.strip().startswith(mark)), None)
+                if not anchor:
+                    die(f'{slug}: missing workshop anchor in {page}')
+                return sub(t, anchor, anchor + '\n      ' + line, where(page))
+
+            edit(dst, page, after_intro)
+        edit(dst, 'inc/render.php', lambda t: sub(t, "    echo '</head><body>';",
+            """    if ($active === 'workshop') {
+        echo '<link rel="stylesheet" href="' . h(asset('assets/css/workshop.css')) . '">';
+    }
+    echo '</head><body>';""", where('inc/render.php')))
+
     def about(t):
         t = sub(t, "t('Maths Atlas is a free, detailed tour of the mathematics taught in a university degree — written to be read alongside lectures and textbooks, or on its own.')",
                 f"t({php_str(spec['about_lede'])})", where('about.php'))
@@ -254,6 +288,7 @@ def build(spec_path):
     with open(cat_path, encoding='utf-8') as f:
         cat = json.load(f)
     # Types that are not in Maths live in the atlas (data/widgets-local.json) and survive a refresh.
+    maths_modules = {v['file'] for v in cat['types'].values()}
     local_widgets = os.path.join(dst, 'data/widgets-local.json')
     if os.path.isfile(local_widgets):
         with open(local_widgets, encoding='utf-8') as f:
@@ -265,22 +300,100 @@ def build(spec_path):
     missing = [w for w in spec['widgets'] if w not in cat['types']]
     if missing:
         die(f'{slug}: unknown figure types {missing}')
-    files = {cat['types'][w]['file'] for w in spec['widgets']}
-    if files != set(spec['lab_groups']):
-        die(f"{slug}: lab groups {sorted(spec['lab_groups'])} must match figure files {sorted(files)}")
+    # Multiple related experiments can share the same JS module (controls, audio or drawing helpers).
+    groups = {cat['types'][w].get('group', cat['types'][w]['file']) for w in spec['widgets']}
+    if groups != set(spec['lab_groups']):
+        die(f"{slug}: lab groups {sorted(spec['lab_groups'])} must match figure groups {sorted(groups)}")
     groups_php = '$GROUPS = [\n' + ''.join(
         f"    {php_str(k)} => {php_str(v)},\n" for k, v in spec['lab_groups'].items()) + '];'
     edit(dst, 'lab.php', lambda t: resub(t, r'\$GROUPS = \[\n.*?\n\];', groups_php, where('lab.php')))
+    edit(dst, 'lab.php', lambda t: sub(t, "fn($w) => $w['file'] === $g",
+        "fn($w) => ($w['group'] ?? $w['file']) === $g", where('lab.php')))
+    edit(dst, 'lab.php', lambda t: sub(t, "h($p['desc'] ?? '')",
+        "h(is_zh() ? ($p['zh_desc'] ?? $p['desc'] ?? '') : ($p['desc'] ?? ''))", where('lab.php')))
+    edit(dst, 'lab.php', lambda t: sub(t, "h($p['default'])", "h((string)$p['default'])", where('lab.php')))
+    if spec.get('python_examples'):
+        # A lesson sends only its own reviewed reference run. The subject owns
+        # examples.js, examples.css, the script archive and the test runner.
+        archive = php_str(spec['python_examples'])
+        edit(dst, 'lesson.php', lambda t: sub(t, "$scripts = ['assets/js/lesson.js'];",
+            "$scripts = ['assets/js/lesson.js', 'assets/js/examples.js'];", where('lesson.php')))
+        header = """      <?php $sample = read_json(MA_DATA . '/example-runs.json')["$cslug/$lslug"] ?? null; ?>
+      <script type="application/json" id="ma-python"><?= json_embed([
+          'archive' => asset(%s), 'sample' => $sample
+      ]) ?></script>
+      """ % archive
+        edit(dst, 'lesson.php', lambda t: sub(t, "      <?= $lesson['html'] ?>",
+            header + "<?= $lesson['html'] ?>", where('lesson.php')))
+        edit(dst, 'inc/render.php', lambda t: sub(t, "    echo '</head><body>';",
+            """    if (in_array('assets/js/examples.js', $opt['scripts'] ?? [], true)) {
+        echo '<link rel="stylesheet" href="' . h(asset('assets/css/examples.css')) . '">';
+    }
+    echo '</head><body>';""", where('inc/render.php')))
+    if spec.get('lesson_labs'):
+        # One dedicated experiment per chapter. Resolve its parent course in the
+        # current language, including when a reader opens the Lab directly.
+        backlink = """    <?php foreach (ma_courses() as $course):
+        if (!ma_chapter_meta($course['slug'], $one)) continue; ?>
+      <a class="lab-lesson" href="<?= h(url('lesson.php', ['c' => $course['slug'], 'l' => $one])) ?>">
+        <?= icon('book') ?> <?= h(t('Read the chapter')) ?> · <?= ma_inline($course['title'], $course['slug']) ?>
+      </a>
+    <?php break; endforeach; ?>"""
+        edit(dst, 'lab.php', lambda t: sub(t, '  </header>\n  <div class="grid-2 lab-detail">',
+            backlink + '\n  </header>\n  <div class="grid-2 lab-detail">', where('lab.php')))
+        caption = """    $cap = '<figcaption>' . md_inline($caption, $doc, $node['line'])
+        . ' <a class="open-lab" href="' . h(url('lab.php', ['w' => $node['type']])) . '">'
+        . h(t('Open in Lab')) . ' →</a></figcaption>';"""
+        edit(dst, 'inc/markdown.php', lambda t: resub(t, r"    \$cap = \$caption !== '' \? [^\n]+",
+            caption, where('inc/markdown.php')))
+    if spec.get('diagrams'):
+        # Controls use the same parameter ranges, defaults and labels as the Lab settings.
+        # Include only the catalogue entries actually shown on this page.
+        shutil.copy2(os.path.join(ROOT, 'tools/diagrams.js'), os.path.join(dst, 'assets/js/diagrams.js'))
+        for page, active in [('lab.php', '$one ? [$one => $cat[$one]] : []'),
+                             ('lesson.php', "array_intersect_key($cat ?? [], array_flip(array_column($lesson['widgets'] ?? [], 'type')))")]:
+            payload = ("echo '<script type=\"application/json\" id=\"ma-diagrams\">' . json_embed(" +
+                       active + ") . '</script>';\npage_foot();")
+            edit(dst, page, lambda t: sub(t, "'assets/js/plot.js'", "'assets/js/plot.js', 'assets/js/diagrams.js'", where(page)))
+            edit(dst, page, lambda t: resub(t, r'page_foot\(\);\s*\Z', payload + '\n', where(page)))
     cat['types'] = {k: v for k, v in cat['types'].items() if k in spec['widgets']}
+    # Keep subject-specific renderers intact. Copy only the Maths modules the catalogue uses.
+    widget_dir = os.path.join('assets', 'js', 'widgets')
+    os.makedirs(os.path.join(dst, widget_dir), exist_ok=True)
+    modules = {v['file'] for v in cat['types'].values()}
+    if not modules.intersection(maths_modules):
+        # Local figures supply their own translations. Keep the shared controls'
+        # JS keys, but avoid embedding the whole Maths figure lexicon in every page.
+        edit(dst, 'inc/i18n.php', lambda t: resub(t,
+            r"    // all figure strings go to the browser[^\n]*\n    \$figures = [^\n]+\n    \$out = [^\n]+",
+            "    $out = [];", where('inc/i18n.php')))
+    for module in modules.intersection(maths_modules):
+        src = os.path.join(SRC, widget_dir, module + '.js')
+        if os.path.isfile(src):
+            shutil.copy2(src, os.path.join(dst, widget_dir))
     with open(os.path.join(dst, 'data/widgets.json'), 'w', encoding='utf-8') as f:
         json.dump(cat, f, ensure_ascii=False, indent=2)
         f.write('\n')
 
     edit(dst, 'lesson.php', lambda t: sub(t, '"[maths] $cslug/$lslug: "', f'"[{slug}] $cslug/$lslug: "', where('lesson.php')))
+    edit(dst, 'lesson.php', lambda t: sub(t, "t('%d interactive figures', $stats['widgets'])",
+        "$stats['widgets'] === 1 ? t('1 interactive figure') : t('%d interactive figures', $stats['widgets'])",
+        where('lesson.php')))
     # unwritten chapters: say "to be written" (the skeleton has no outline to show below the header)
     edit(dst, 'lesson.php', lambda t: sub(t, "t('This chapter is being written. The outline below shows where it fits in the course.')",
                                            f"t({php_str(MISSING_EN)})", where('lesson.php')))
     edit(dst, 'course.php', lambda t: sub(t, "t('in preparation')", "t('to be written')", where('course.php')))
+    # Keep the course overview readable on small screens and show short courses in minutes.
+    def course(t):
+        w = where('course.php')
+        t = sub(t, 'class="grid-2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start"',
+                'class="grid-2 course-overview"', w)
+        t = sub(t, "$area = $c['area'];", "$area = $c['area'];\n$minutes = reading_minutes($sum['words']);", w)
+        t = sub(t, "h(t('%d h', max(1, (int)round(reading_minutes($sum['words']) / 60))))",
+                "h($minutes < 60 ? t('%d min', $minutes) : t('%d h', (int)round($minutes / 60)))", w)
+        t = sub(t, '    <div class="hero-side">', "    <?php if ($c['chapters']): ?>\n    <div class=\"hero-side\">", w)
+        return sub(t, '  </header>', '    <?php endif; ?>\n  </header>', w)
+    edit(dst, 'course.php', course)
 
     # ---- optional: level names and block labels
     zh_extra = {}
@@ -312,6 +425,11 @@ def build(spec_path):
     if lb:
         en = {k: v[0] for k, v in lb.items()}
         zh_extra.update(dict(lb.values()))
+        count_label = '%d definitions and ' + en['theorems'].lower()
+        zh_extra[count_label] = '%d 条定义与' + lb['theorems'][1]
+        edit(dst, 'lesson.php', lambda t: sub(sub(t, "'%d definitions and theorems'", php_str(count_label),
+            where('lesson.php')), 'Where (theorem, example or exercise number)',
+            'Where (section, example or exercise number)', where('lesson.php')))
 
         def md(t):
             t = sub(t, "'theorem'     => ['Theorem', 'thm'],", f"'theorem'     => [{php_str(en['theorem'])}, 'thm'],", where('inc/markdown.php'))
@@ -357,6 +475,13 @@ def build(spec_path):
     shared = f'{name} (engine shared with Maths Atlas) — '
     for js in ['assets/js/core.js', 'assets/js/plot.js', 'assets/js/lesson.js', 'assets/js/expr.js']:
         edit(dst, js, lambda t, js=js: sub(t, '/* Maths Atlas — ', '/* ' + shared, where(js)))
+    if spec.get('exact_checks'):
+        # In these collections the keys give the exact result, including finite
+        # decimals and large frame counts. Leave room for arithmetic roundoff.
+        edit(dst, 'assets/js/lesson.js', lambda t: resub(t,
+            r'        // a check written as a rounded decimal .*?(?=        const ok = Math\.abs\(v - want\))',
+            '        const tol = Math.max(1e-6, 8 * Number.EPSILON * Math.abs(want));\n',
+            where('assets/js/lesson.js')))
     edit(dst, 'assets/js/core.js', lambda t: sub(t, "'maths-progress'", f"'{slug}-progress'", where('assets/js/core.js')))
     for tool in ['tools/shot.js', 'tools/labcheck.js']:
         edit(dst, tool, lambda t, tool=tool: sub(t, "'http://f.g77k.com/a/maths/'", f"'http://f.g77k.com/a/{slug}/'", where(tool)))
@@ -375,11 +500,22 @@ def build(spec_path):
         if a['key'] != a['palette']:
             lines.append(f"  --a-{a['key']}: var(--a-{a['palette']}); --on-{a['key']}: var(--on-{a['palette']});")
     css += f'\n/* ---------- areas of {name} → shared palette ---------- */\n:root {{\n' + '\n'.join(lines) + '\n}\n'
+    with open(os.path.join(ROOT, 'tools/atlas.css'), encoding='utf-8') as f:
+        css += '\n' + f.read()
+    if spec.get('diagrams'):
+        with open(os.path.join(ROOT, 'tools/diagrams.css'), encoding='utf-8') as f:
+            css += '\n' + f.read()
+    if spec.get('workshop'):
+        css += '\n.workshop-link { margin-top: 16px; padding: 8px 16px; font-size: .94rem; }\n'
     with open(os.path.join(dst, f'assets/css/{slug}.css'), 'w', encoding='utf-8') as f:
         f.write(css)
 
     # ---- Chinese interface strings
     zh = dict(COMMON_ZH)
+    if spec.get('lesson_labs'):
+        zh.update({'Read the chapter': '阅读课文', 'Open in Lab': '在实验室打开'})
+    if spec.get('workshop'):
+        zh[spec['workshop'][1]] = spec['workshop'][2]
     for k in ['name', 'desc', 'lede', 'foot', 'about_lede', 'timeline_desc', 'timeline_title', 'timeline_lede']:
         zh[spec[k]] = spec[k + '_zh']
     for a in spec['areas']:

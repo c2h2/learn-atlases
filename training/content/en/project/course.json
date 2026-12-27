@@ -1,0 +1,112 @@
+{
+  "slug": "project",
+  "title": "Harbour reports on a CPU",
+  "full_title": "Harbour reports on a CPU",
+  "area": "evidence",
+  "level": 4,
+  "order": 150,
+  "prerequisites": [
+    "evaluate",
+    "precision"
+  ],
+  "next": [],
+  "tagline": "Build and test a small causal Transformer from source",
+  "chapters": [
+    {
+      "slug": "reports",
+      "title": "Generate the reports",
+      "summary": "Enumerate a compact grammar and prove which route pairs are held out.",
+      "requires": [
+        "evaluate/selection",
+        "precision/spike"
+      ]
+    },
+    {
+      "slug": "forward",
+      "title": "Trace a real forward pass",
+      "summary": "Inspect saved attention weights for a selected head of the trained classroom decoder.",
+      "requires": [
+        "project/reports"
+      ]
+    },
+    {
+      "slug": "overfit",
+      "title": "Overfit, then generalise",
+      "summary": "Compare recorded training and validation loss from a small subset and the full split.",
+      "requires": [
+        "project/forward"
+      ]
+    },
+    {
+      "slug": "ablate",
+      "title": "What tells the model the flag?",
+      "summary": "Intervene on the first colour token and compare four predicted probabilities before and after.",
+      "requires": [
+        "project/overfit"
+      ]
+    },
+    {
+      "slug": "report",
+      "title": "Publish a run record",
+      "summary": "Inspect held-out outcomes by route and compare the trained copy predictor with a frequency baseline.",
+      "requires": [
+        "project/ablate"
+      ]
+    }
+  ],
+  "summary": "Train a 3,136-parameter Transformer to predict the next word in a harbour report. One repeated colour makes a precise test of information flow.",
+  "overview": [
+    "A compact grammar generates every route, time and flag combination. Split by route, audit the target shift, then trace attention in a real trained checkpoint. The browser worker and the downloadable NumPy implementation start from the same arrays and follow the same batch schedule.",
+    "Train on twelve reports or on all 384 training reports. The two runs produce different answers to the question of which model is better, depending on the metric. The final report tests a fixed protocol on 96 reserved examples and explains exactly how narrow that result is."
+  ],
+  "outcomes": [
+    "Verify route and token counts.",
+    "Inspect a masked attention row.",
+    "Compare measured training and validation histories.",
+    "Change one input token and inspect all colour probabilities.",
+    "Report a reserved test with a meaningful baseline."
+  ],
+  "history": [
+    {
+      "year": 2017,
+      "title": "A decoder with masked attention",
+      "detail": "The original Transformer description included a mask for decoder self-attention. The harbour project keeps this causal restriction while using a much smaller architecture without an encoder."
+    },
+    {
+      "year": 2023,
+      "title": "A deliberately small language setting",
+      "detail": "The TinyStories study explored the relationship between simpler text and the capabilities of small models. The harbour task narrows the language further to a grammar that can be enumerated completely."
+    },
+    {
+      "year": 2024,
+      "title": "Controlled comparisons of data",
+      "detail": "DataComp-LM defined shared training and evaluation conditions for studying data choices. The harbour exercise similarly fixes the update budget and records exactly which examples can change."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Attention Is All You Need](https://arxiv.org/abs/1706.03762)",
+      "authors": "Ashish Vaswani et al.",
+      "note": "Identify which features survive in a one-block decoder.",
+      "year": 2017
+    },
+    {
+      "title": "[TinyStories](https://arxiv.org/abs/2305.07759)",
+      "authors": "Ronen Eldan & Yuanzhi Li",
+      "note": "Compare a reduced language domain with a deterministic grammar.",
+      "year": 2023
+    },
+    {
+      "title": "[DataComp-LM](https://arxiv.org/abs/2406.11794)",
+      "authors": "Jeffrey Li et al.",
+      "note": "Compare the controls with those of the two harbour runs.",
+      "year": 2024
+    },
+    {
+      "title": "[Pythia](https://arxiv.org/abs/2304.01373)",
+      "authors": "Stella Biderman et al.",
+      "note": "Compare a checkpoint series with a single final score.",
+      "year": 2023
+    }
+  ]
+}

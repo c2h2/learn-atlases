@@ -1,0 +1,92 @@
+{
+  "slug": "loads",
+  "title": "Load Paths",
+  "full_title": "Load Paths from Floors to Trusses",
+  "area": "frame",
+  "level": 1,
+  "order": 40,
+  "prerequisites": [
+    "drawing"
+  ],
+  "next": [
+    "members",
+    "soil"
+  ],
+  "tagline": "Turning a floor load into reactions and member forces",
+  "summary": "Take one roof apart on paper. Start with the weight spread over its surface and finish with the forces transmitted through a triangular frame.",
+  "overview": [
+    "Every model needs a boundary. If you isolate the floor, the beams support it. If you isolate a beam, the floor loads it. A force may disappear from a drawing of the whole structure and return when a joint is isolated.",
+    "Each chapter changes the boundary and checks equilibrium. The examples deliberately leave out factors, connection details and stability checks. They explain a force path without establishing the capacity of an actual structure."
+  ],
+  "outcomes": [
+    "Convert a uniform floor pressure into a line load.",
+    "Draw the external forces on a simply supported beam.",
+    "Use a moment balance to find support reactions.",
+    "Resolve the axial forces in a triangular truss."
+  ],
+  "chapters": [
+    {
+      "slug": "strip",
+      "title": "Which beam carries this floor?",
+      "summary": "Use the midlines of one-way bays to turn a pressure into a line load.",
+      "requires": [
+        "drawing/section"
+      ]
+    },
+    {
+      "slug": "reaction",
+      "title": "A trolley crosses a span",
+      "summary": "Move a force, balance moments and locate the maximum bending moment.",
+      "requires": [
+        "loads/strip"
+      ]
+    },
+    {
+      "slug": "truss",
+      "title": "Why does a shallow roof pull harder?",
+      "summary": "Resolve the forces at a pin joint and compare triangles with the same span.",
+      "requires": [
+        "loads/reaction"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1779,
+      "title": "An iron arch over the Severn",
+      "detail": "The Iron Bridge is erected in Shropshire. Its arch ribs offer a visible route from deck to abutment."
+    },
+    {
+      "year": 1847,
+      "title": "Squire Whipple’s bridge treatise",
+      "detail": "Whipple publishes A Work on Bridge Building, bringing calculations together with details of iron and timber bridges."
+    },
+    {
+      "year": 1890,
+      "title": "The Forth Bridge opens",
+      "detail": "Scotland’s railway crossing uses cantilevers and triangulated steelwork to span the Firth of Forth."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Structural loads and loading systems](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.02%253A_Structural_Loads_and_Loading_System)",
+      "authors": "Felix Udoeyo",
+      "note": "Find the tributary area diagrams for one-way floors."
+    },
+    {
+      "title": "[Engineering Statics](https://engineeringstatics.org/pdf/statics.pdf)",
+      "authors": "Dan Baker & William Haynes",
+      "note": "Work through the equilibrium and truss chapters before tackling larger frames."
+    },
+    {
+      "title": "[Conserving the Iron Bridge](https://www.english-heritage.org.uk/about/search-news/iron-bridge-conservation-announced/)",
+      "authors": "English Heritage",
+      "note": "Look for the relationship between arch ribs and deck."
+    },
+    {
+      "title": "[Forth Bridge facts and figures](https://www.theforthbridges.org/about-the-forth-bridges/forth-bridge/forth-bridge-facts-figures/)",
+      "authors": "The Forth Bridges",
+      "note": "Compare a large railway structure with a three-member idealisation."
+    }
+  ]
+}

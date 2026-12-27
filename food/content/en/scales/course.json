@@ -1,0 +1,89 @@
+{
+  "slug": "scales",
+  "title": "Recipe maths",
+  "full_title": "Recipe maths",
+  "area": "measure",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "heat",
+    "dough"
+  ],
+  "tagline": "A bigger batch, a gentler dressing and a different cake tin",
+  "chapters": [
+    {
+      "slug": "batch",
+      "title": "From four bowls to seven",
+      "summary": "Resize a sesame dressing and allow for the portion that stays in the bowl.",
+      "requires": []
+    },
+    {
+      "slug": "dilute",
+      "title": "Can you rescue a salty soup?",
+      "summary": "Add unsalted stock and compare the mass of salt with its share of the soup.",
+      "requires": [
+        "scales/batch"
+      ]
+    },
+    {
+      "slug": "tin",
+      "title": "A wider cake tin",
+      "summary": "Compare two round tins and adjust batter volume to keep the depth steady.",
+      "requires": [
+        "scales/dilute"
+      ]
+    }
+  ],
+  "summary": "A recipe for four can feed seven, provided we know which quantities belong to a serving and which belong to the equipment.",
+  "overview": [
+    "Start with a bowl of sesame dressing. We will weigh the amount served and the amount left behind separately. This small distinction also matters in a bakery where the same mixer is used for several sizes of batch.",
+    "The next two problems turn the calculation around. How much stock will bring an oversalted soup back to a target concentration? How much batter keeps a familiar depth when a round tin changes size? Sketch the container before reaching for a calculator."
+  ],
+  "outcomes": [
+    "Scale a mixture by mass.",
+    "Allow for a fixed residue.",
+    "Distinguish salt mass from salt concentration.",
+    "Find the volume required for a new tin.",
+    "Explain why baking time needs a separate test."
+  ],
+  "history": [
+    {
+      "year": 1875,
+      "title": "A shared basis for measurement",
+      "detail": "The Metre Convention established an international organisation for common measurement standards. A shared mass unit makes a formula portable between kitchens."
+    },
+    {
+      "year": 1896,
+      "title": "A level measure",
+      "detail": "Fannie Farmer’s Boston Cooking-School Cook Book made careful, level measurements a feature of its recipes. The way a cook fills a cup still matters."
+    },
+    {
+      "year": 2019,
+      "title": "A new definition for a familiar kilogram",
+      "detail": "The revised SI came into force. The kilogram now rests on a fixed value of the Planck constant, while the units printed on a kitchen scale stayed familiar."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Baker’s percentage](https://www.kingarthurbaking.com/pro/reference/bakers-percentage)",
+      "authors": "King Arthur Baking",
+      "note": "Compare the flour basis with a fraction of the whole mixture."
+    },
+    {
+      "title": "[Why the size of your baking pan matters](https://www.kingarthurbaking.com/blog/2025/08/18/baking-pan-size)",
+      "authors": "King Arthur Baking",
+      "note": "See how a change of pan affects depth and the baked result."
+    },
+    {
+      "title": "[Defining the International System of Units](https://www.nist.gov/nist-museum/defining-international-system-units-si)",
+      "authors": "NIST",
+      "note": "Follow the history of mass and length standards."
+    },
+    {
+      "title": "[Four steps to food safety](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)",
+      "authors": "FoodSafety.gov",
+      "note": "A practical companion to the numerical examples throughout this atlas."
+    }
+  ]
+}

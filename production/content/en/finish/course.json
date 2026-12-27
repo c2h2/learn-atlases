@@ -1,0 +1,116 @@
+{
+  "slug": "finish",
+  "title": "Mastering",
+  "full_title": "Loudness, peak control and critical comparison",
+  "area": "release",
+  "level": 4,
+  "order": 140,
+  "prerequisites": [
+    "tone",
+    "control"
+  ],
+  "next": [
+    "print"
+  ],
+  "chapters": [
+    {
+      "slug": "meters",
+      "title": "Read peak and average together",
+      "summary": "Compare peak, RMS and crest factor on a gated test tone without moving its peak.",
+      "requires": [
+        "console/gain",
+        "control/threshold"
+      ]
+    },
+    {
+      "slug": "loudness",
+      "title": "Find which blocks the loudness gate keeps",
+      "summary": "Apply two gates to a set of premeasured loudness blocks and average their energy.",
+      "requires": [
+        "finish/meters"
+      ]
+    },
+    {
+      "slug": "truepeak",
+      "title": "Look between sample peaks",
+      "summary": "Move the sampling phase across a known sine wave and compare sampled and reconstructed maxima.",
+      "requires": [
+        "finish/meters"
+      ]
+    },
+    {
+      "slug": "ceiling",
+      "title": "Set a limiter ceiling and inspect the cost",
+      "summary": "Drive three peaks towards a ceiling and track how much gain reduction the loudest one needs.",
+      "requires": [
+        "finish/truepeak",
+        "control/attack"
+      ]
+    },
+    {
+      "slug": "reference",
+      "title": "Compare two masters fairly",
+      "summary": "Align corresponding excerpts and match their loudness without changing the dynamic contrast.",
+      "requires": [
+        "finish/ceiling",
+        "finish/loudness"
+      ]
+    }
+  ],
+  "overview": [
+    "Start with a full-length mix and an untouched copy. A peak readout answers one question about that file. The integrated loudness, crest factor and level of a short excerpt answer others. Keep the measurement window and meter convention next to every number.",
+    "Make a version with peak control and a version with more room for transients. Match their listening levels away from the processing chain. Listen at the same positions and use the delivery brief to decide which measurements matter."
+  ],
+  "outcomes": [
+    "Explain a difference between peak and RMS meters.",
+    "Apply absolute and relative gates to a set of loudness blocks.",
+    "Locate a peak that falls between two samples.",
+    "Compare limiter recovery and listening gain independently."
+  ],
+  "history": [
+    {
+      "year": 2006,
+      "title": "ITU-R BS.1770",
+      "detail": "The ITU publishes its initial recommendation on programme loudness and true-peak measurement."
+    },
+    {
+      "year": 2011,
+      "title": "Relative gating in EBU R 128",
+      "detail": "The EBU changes the relative loudness gate from −8 LU to −10 LU in version 2.0."
+    },
+    {
+      "year": 2023,
+      "title": "BS.1770-5",
+      "detail": "The November edition documents measurement algorithms for loudness and true-peak level across supported channel layouts."
+    },
+    {
+      "year": 2026,
+      "title": "BS.1770-6",
+      "detail": "The December revision retains two-stage loudness gating and documents true-peak measurement in Annex 2."
+    }
+  ],
+  "references": [
+    {
+      "authors": "ITU-R",
+      "title": "[BS.1770](https://www.itu.int/rec/R-REC-BS.1770)",
+      "note": "Consult the applicable edition for exact weighting, gate rules and true-peak estimation."
+    },
+    {
+      "authors": "EBU",
+      "title": "[Loudness normalisation and permitted maximum level](https://tech.ebu.ch/publications/r128/)",
+      "note": "Read a broadcast delivery recommendation and its revision history."
+    },
+    {
+      "authors": "EBU",
+      "title": "[Loudness](https://tech.ebu.ch/loudness)",
+      "note": "Follow the links to meter specifications and practical implementation guidance."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live audio effect reference](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/)",
+      "note": "Compare the teaching limiter with lookahead and release options in a real processor."
+    }
+  ],
+  "tagline": "Compare the work you made with two different masters of your own mix.",
+  "summary": "Measure peaks, averages and loudness, estimate inter-sample peaks, inspect a limiter and run a level-matched comparison."
+}

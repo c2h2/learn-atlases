@@ -14,7 +14,7 @@ A **finite-state machine** is a tuple $(\mathcal{S}, \mathcal{X}, \mathcal{Z}, \
 
 In hardware, the alphabets are sets of bit patterns: with $k$ input wires, $\mathcal{X} = \{0, 1\}^k$. The state set is encoded in $n \ge \lceil\log_2\abs{\mathcal{S}}\rceil$ flip-flops (see [[digital-logic/number-systems#thm-range]]); how each abstract state is mapped to a bit pattern is the **state assignment**.
 
-The difference between the two kinds of machine is visible in time. A Moore output changes only after a clock edge, and is stable for the whole cycle: it is a function of the flip-flop outputs alone. A Mealy output reacts to an input change *within* the cycle, through combinational logic, so it can respond one cycle earlier — but it also passes any input glitch straight through, and it creates a combinational path from input to output that adds to the timing of whatever circuit receives it.
+The difference between the two kinds of machine is visible in time. A Moore output depends only on the stored state. It stays fixed between state changes once the logic settles. If several state bits change at an edge, a circuit that decodes them can briefly produce the wrong output. A Mealy output reacts to an input change *within* the cycle, through combinational logic, so it can respond one cycle earlier — but it can also pass an input glitch through, and it creates a combinational path from input to output that adds to the timing of whatever circuit receives it.
 
 ### State diagrams and state tables
 
@@ -278,7 +278,7 @@ Counters and shift registers ([[digital-logic/registers-counters]]) are FSMs wit
 
 ::: summary
 - A synchronous FSM is a state register plus next-state logic $S^+ = \delta(S, X)$ and output logic; Moore outputs depend on the state only, Mealy outputs on state and input.
-- Mealy machines may need fewer states and respond a cycle earlier; Moore outputs are glitch-free and change only at clock edges. Each kind can be converted into the other ([[#thm-mooremealy]]).
+- Mealy machines may need fewer states and respond a cycle earlier; Moore outputs depend only on the stored state. Register the output if the decoding logic could produce an unwanted pulse after a clock edge. Each kind can be converted into the other ([[#thm-mooremealy]]).
 - Design: specify, draw a complete state diagram, tabulate, minimise, assign codes, derive and minimise the equations (unused codes as don't-cares), implement and verify.
 - Binary encoding minimises flip-flops; Gray suits sequential paths; one-hot gives simple, fast logic; output encoding gives registered outputs.
 - Unused state codes need a defined, safe behaviour.

@@ -1,0 +1,118 @@
+{
+  "slug": "compute",
+  "title": "Compute & memory budgets",
+  "full_title": "Compute & memory budgets",
+  "area": "systems",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "precision"
+  ],
+  "next": [
+    "parallel"
+  ],
+  "tagline": "Translate a model plan into bytes, time and measurable throughput",
+  "chapters": [
+    {
+      "slug": "parameters",
+      "title": "Count the parameters once",
+      "summary": "Account for a tied embedding, attention projections, normalisation and gated layers.",
+      "requires": [
+        "precision/spike"
+      ]
+    },
+    {
+      "slug": "memory",
+      "title": "A memory ledger by tensor",
+      "summary": "Compare persistent model state, transient buffers and activations with a device budget.",
+      "requires": [
+        "compute/parameters"
+      ]
+    },
+    {
+      "slug": "flops",
+      "title": "Dense training FLOPs",
+      "summary": "Estimate forward and backward arithmetic and quantify the extra term for long attention.",
+      "requires": [
+        "compute/memory"
+      ]
+    },
+    {
+      "slug": "scaling",
+      "title": "A fixed-compute sweep",
+      "summary": "Optimise a stated two-term loss model and see how the optimum moves with budget.",
+      "requires": [
+        "compute/flops"
+      ]
+    },
+    {
+      "slug": "throughput",
+      "title": "From step traces to a finish date",
+      "summary": "Turn uneven step times, spare capacity and validation pauses into a wall clock estimate.",
+      "requires": [
+        "compute/scaling"
+      ]
+    }
+  ],
+  "summary": "A run has to fit three budgets at once. Count the parameters, allocate the memory and convert the work into elapsed time.",
+  "overview": [
+    "Reconstruct a dense decoder from a dimension sheet. Keep separate columns for learned scalars, stored bytes and arithmetic. This prevents a common error in which reducing a parameter count is taken to imply an equal reduction in peak memory.",
+    "Use a deliberately simple scaling model to propose candidate runs at fixed compute. Replace the estimate with a throughput trace, allowing time for validation. The aim is a forecast that another person can audit and revise."
+  ],
+  "outcomes": [
+    "Count distinct trainable tensors.",
+    "Explain a peak memory estimate.",
+    "Separate dense projection cost from attention cost.",
+    "Solve a constrained allocation problem.",
+    "Estimate time with pauses and variance."
+  ],
+  "history": [
+    {
+      "year": 2019,
+      "title": "Comparing time to a target",
+      "detail": "The MLPerf training benchmark specified tasks and quality targets for timing training systems. A device comparison needs a definition of when the work is finished."
+    },
+    {
+      "year": 2020,
+      "title": "Fitting power laws",
+      "detail": "Kaplan and collaborators measured how language model loss varied with model size, dataset size and compute. The fit describes experiments within a particular training regime."
+    },
+    {
+      "year": 2022,
+      "title": "Trading parameters for data",
+      "detail": "Hoffmann and collaborators compared many training allocations and reconsidered how to split a compute budget between model size and token count. The experimental design shaped the recommendation."
+    }
+  ],
+  "references": [
+    {
+      "title": "[MLPerf Training Benchmark](https://arxiv.org/abs/1910.01500)",
+      "authors": "Peter Mattson et al.",
+      "note": "Identify the quality targets behind the timing results.",
+      "year": 2019
+    },
+    {
+      "title": "[Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)",
+      "authors": "Jared Kaplan et al.",
+      "note": "Check which aspects of training were held fixed in each comparison.",
+      "year": 2020
+    },
+    {
+      "title": "[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)",
+      "authors": "Jordan Hoffmann et al.",
+      "note": "Compare the different approaches to fitting compute-optimal allocations.",
+      "year": 2022
+    },
+    {
+      "title": "[LLaMA](https://arxiv.org/abs/2302.13971)",
+      "authors": "Hugo Touvron et al.",
+      "note": "Read the model dimensions alongside the stated training budget.",
+      "year": 2023
+    },
+    {
+      "title": "[ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://arxiv.org/abs/1910.02054)",
+      "authors": "Samyam Rajbhandari et al.",
+      "note": "Trace the byte allocation for optimizer states before partitioning.",
+      "year": 2019
+    }
+  ]
+}

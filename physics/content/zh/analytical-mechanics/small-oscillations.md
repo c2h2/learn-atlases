@@ -170,7 +170,7 @@ $$
 x_1 = \frac{A}{2}\bigl(\cos\omega_1t + \cos\omega_2t\bigr), \qquad x_2 = \frac{A}{2}\bigl(\cos\omega_1t - \cos\omega_2t\bigr).
 $$
 
-用和差化积公式，$x_1 = A\cos(\bar\omega t)\cos(\Delta t)$，$x_2 = A\sin(\bar\omega t)\sin(\Delta t)$，其中 $\bar\omega = (\omega_1 + \omega_2)/2$，$\Delta = (\omega_2 - \omega_1)/2$。弱耦合 $k' \ll k$ 时两个频率靠得很近，$\Delta$ 很小，每个滑块都以近似 $\bar\omega$ 的频率振荡，振幅由缓慢变化的包络调制。经过时间 $\pi/(2\Delta) = \pi/(\omega_2 - \omega_1)$，全部运动都转移到了滑块 2，再经过同样长的时间又返回。
+用和差化积公式，$x_1 = A\cos(\bar\omega t)\cos(\Delta t)$，$x_2 = A\sin(\bar\omega t)\sin(\Delta t)$，其中 $\bar\omega = (\omega_1 + \omega_2)/2$，$\Delta = (\omega_2 - \omega_1)/2$。弱耦合 $k' \ll k$ 时两个频率靠得很近，$\Delta$ 很小，每个滑块都以近似 $\bar\omega$ 的频率振荡，振幅由缓慢变化的包络调制。经过时间 $\pi/(2\Delta) = \pi/(\omega_2 - \omega_1)$，滑块 1 的振幅包络为零，滑块 2 的振幅包络最大。再经过相同的时间，两者的角色互换。弱耦合时，能量几乎全部转移。即使 $x_1=0$，在第一个包络零点处，速度 $-A\Delta\cos(\bar\omega t)$ 也未必为零。
 :::
 :::
 
@@ -180,7 +180,7 @@ x: 0, 100
 y: -1.1, 1.1
 sliders: c=0.2:0.02:1:0.01
 labels: x1; x2
-caption: 采用 $k/m = 1$、$A = 1$ 单位制的那个例子中的两个滑块，此时 $\omega_1 = 1$，$\omega_2 = \sqrt{1 + 2c}$，$c = k'/k$。当 $c = 0.2$ 时，能量在时间 $\pi/(\sqrt{1.4} - 1) \approx 17$ 内从滑块 1 完全转移到滑块 2，然后再返回。把 $c$ 降到 $0.02$ 附近，转移过程慢到约 $160$，而包络内的快振荡几乎不变。把 $c$ 调大，拍就模糊成双频的晃动。
+caption: 采用 $k/m = 1$、$A = 1$ 单位制的那个例子中的两个滑块，此时 $\omega_1 = 1$，$\omega_2 = \sqrt{1 + 2c}$，$c = k'/k$。当 $c = 0.2$ 时，主要振动在时间 $\pi/(\sqrt{1.4} - 1) \approx 17$ 内从滑块 1 转移到滑块 2，然后再返回。把 $c$ 降到 $0.02$ 附近，转移过程慢到约 $160$，而包络内的快振荡几乎不变。把 $c$ 调大，拍就模糊成双频的晃动。
 :::
 
 ::: example 双摆 {#ex-double-pendulum}
@@ -447,15 +447,15 @@ $\omega_2^2/\omega_1^2 = (2 + \sqrt2)/(2 - \sqrt2)$。分子分母同乘 $2 + \s
 :::
 
 ::: exercise 耦合单摆 {level=2 check="pi/(sqrt(10)-sqrt(9.8))"}
-两个相同的单摆，$g/\ell = 9.80\,\mathrm{s^{-2}}$，在摆锤处由一根 $k/m = 0.100\,\mathrm{s^{-2}}$ 的弱弹簧连接。求小振动的两个简正频率，以及能量从一个摆完全转移到另一个摆所需的时间，以秒计。
+两个相同的单摆，$g/\ell = 9.80\,\mathrm{s^{-2}}$，在摆锤处由一根 $k/m = 0.100\,\mathrm{s^{-2}}$ 的弱弹簧连接。求小振动的两个简正频率，以及振幅包络从一个摆转移到另一个摆所需的时间，以秒计。
 ::: solution
-以摆锤位移 $x_1 = \ell\phi_1$、$x_2 = \ell\phi_2$ 表示，势能做到二阶为 $\frac12(mg/\ell)(x_1^2 + x_2^2) + \frac12k(x_2 - x_1)^2$，这正是把 $k$ 换成 $mg/\ell$、$k'$ 换成 $k$ 的 [[#ex-two-masses]]。于是 $\omega_1^2 = g/\ell = 9.80$、$\omega_2^2 = g/\ell + 2k/m = 10.0\,\mathrm{s^{-2}}$，得 $\omega_1 = 3.130$、$\omega_2 = 3.162\,\mathrm{rad/s}$。完全转移的时间为
+以摆锤位移 $x_1 = \ell\phi_1$、$x_2 = \ell\phi_2$ 表示，势能做到二阶为 $\frac12(mg/\ell)(x_1^2 + x_2^2) + \frac12k(x_2 - x_1)^2$，这正是把 $k$ 换成 $mg/\ell$、$k'$ 换成 $k$ 的 [[#ex-two-masses]]。于是 $\omega_1^2 = g/\ell = 9.80$、$\omega_2^2 = g/\ell + 2k/m = 10.0\,\mathrm{s^{-2}}$，得 $\omega_1 = 3.130$、$\omega_2 = 3.162\,\mathrm{rad/s}$。第二个摆的振幅包络第一次达到最大值的时刻为
 
 $$
 t = \frac{\pi}{\omega_2 - \omega_1} = \frac{\pi}{\sqrt{10.0} - \sqrt{9.80}} = 98.8\,\mathrm{s},
 $$
 
-约 $49$ 个摆动周期。弹簧的刚度只有重力恢复力的 $1\%$，只要时间够长，它照样能把全部能量搬走。
+约 $49$ 个摆动周期。弹簧的刚度只有重力恢复力的 $1\%$，经过这段时间，仍能转移几乎全部能量。
 :::
 :::
 

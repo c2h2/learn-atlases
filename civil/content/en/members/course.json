@@ -1,0 +1,91 @@
+{
+  "slug": "members",
+  "title": "Structural Members",
+  "full_title": "Stretching, Bending and Deflection",
+  "area": "frame",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "loads"
+  ],
+  "next": [
+    "reuse"
+  ],
+  "tagline": "Comparing the effects of material, depth and span",
+  "summary": "After equilibrium gives the forces, deformation depends on the shape of the section and the behaviour of the material. Study a tie, a rectangular beam and a changing span.",
+  "overview": [
+    "Two members can carry the same axial force while extending by very different amounts. A rectangular strip turned on edge can become much stiffer without any increase in material. Those observations motivate the distinction between stress, strain and stiffness.",
+    "The calculations assume small elastic deformations in ideal members. Use them to ask which dimension matters most. Real behaviour may depend on cracking, restraint, imperfections and load history."
+  ],
+  "outcomes": [
+    "Use consistent force and length units for axial strain.",
+    "Explain why material far from a neutral axis matters in bending.",
+    "Distinguish an edge stress from a midspan deflection.",
+    "Predict the effect of doubling span at fixed point load."
+  ],
+  "chapters": [
+    {
+      "slug": "tension",
+      "title": "How far does a tie stretch?",
+      "summary": "Trace the steps from a tensile force to stress, strain and extension.",
+      "requires": [
+        "loads/truss"
+      ]
+    },
+    {
+      "slug": "bending",
+      "title": "Turn the beam on edge",
+      "summary": "Relate the stress gradient across a section to the bending moment.",
+      "requires": [
+        "members/tension"
+      ]
+    },
+    {
+      "slug": "sag",
+      "title": "A longer clear span",
+      "summary": "Derive the midspan deflection under a point load and test cubic scaling.",
+      "requires": [
+        "members/bending"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1638,
+      "title": "Galileo asks about scale",
+      "detail": "Two New Sciences considers how the strength of bodies changes with their dimensions. Modern beam theory develops later."
+    },
+    {
+      "year": 1678,
+      "title": "Hooke’s account of springs",
+      "detail": "Robert Hooke publishes his account of the proportionality between force and extension in springs."
+    },
+    {
+      "year": 1826,
+      "title": "Navier’s lectures in print",
+      "detail": "Claude-Louis Navier’s published lectures address elastic beams, including beams with more than two supports."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Stress, strain and elastic modulus](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus)",
+      "authors": "OpenStax",
+      "note": "Review the tensile test and the dimensions of an elastic modulus."
+    },
+    {
+      "title": "[Moments of inertia of common shapes](https://engineeringstatics.org/MOI-common-shapes.html)",
+      "authors": "Engineering Statics",
+      "note": "Check the integral for a rectangle about its centroid."
+    },
+    {
+      "title": "[Beam displacements](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/04%3A_Bending/4.03%3A_Beam_Displacements)",
+      "authors": "David Roylance",
+      "note": "Explore how supports specify boundary conditions for the elastic curve."
+    },
+    {
+      "title": "[Beam systems](https://www.cambridge.org/core/books/abs/history-of-the-theory-of-structures-in-the-nineteenth-century/beam-systems/818789D94EDC73B99C66CCBE5021E335)",
+      "authors": "Cambridge University Press",
+      "note": "Follow the development of beam analysis beyond simple supports."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "薄片与X射线",
+  "full_title": "光性矿物学与粉末衍射",
+  "tagline": "转动载物台时，什么会改变？",
+  "summary": "判读明亮边缘，测量消光，计算光程差，区分方向性吸收与干涉。最后分析两种叠加的粉末衍射图谱。",
+  "overview": [
+    "薄片能显示手标本中难以看到的信息。轻微改变焦点可能揭示边界哪侧折射率更高。旋转载物台可以使矿粒在正交偏光下消光，也可以在单偏光下改变颜色。",
+    "模型分别考察焦点、振动方向、厚度与波长，便于确定变化的原因。最后一个实验把显微视域换成模拟X射线记录。所有实例均使用虚拟观察与给定数值。"
+  ],
+  "outcomes": [
+    "根据贝克线记录判断折射率差的正负。",
+    "相对可见参照方向测定消光角。",
+    "把厚度和有效双折射率与光程差联系起来。",
+    "识别单偏光下的吸收变化。",
+    "由衍射角换算晶面间距，比较多个峰。"
+  ],
+  "chapters": [
+    {
+      "title": "沿矿粒边界移动的亮线",
+      "summary": "改变两个折射率与虚拟离焦量，判读贝克线。"
+    },
+    {
+      "title": "旋转载物台上的消光",
+      "summary": "在正交偏光下追踪带标记的矿粒，由四个消光位置求取角度偏差。"
+    },
+    {
+      "title": "从薄片厚度到光程差",
+      "summary": "固定载物台为45°，追踪可见波段内不同单色光的透射率。"
+    },
+    {
+      "title": "薄片颜色的方向性",
+      "summary": "在单偏光下旋转一个模拟吸收矿粒，比较红、绿、蓝三个波段的透射率。"
+    },
+    {
+      "title": "哪些衍射峰属于同一种矿物？",
+      "summary": "在用石英与方解石若干晶面间距构建的模拟粉末图谱中移动角度游标。"
+    }
+  ],
+  "history": [
+    {
+      "title": "贝克线",
+      "detail": "弗里德里希·贝克描述了显微镜焦点改变时沿界面移动的亮线。"
+    },
+    {
+      "title": "布拉格提出反射条件",
+      "detail": "威廉·劳伦斯·布拉格提出波长、角度与晶面间距之间的关系。"
+    },
+    {
+      "title": "粉末衍射",
+      "detail": "彼得·德拜与保罗·谢乐开创了由细晶粉末获得衍射图样的方法。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[薄片显微镜指南](https://cdn.serc.carleton.edu/files/NAGTWorkshops/mineralogy/thin_section_microscopy.pdf)",
+      "authors": "Michael Raith, Peter Raase and Jürgen Reinhardt",
+      "note": "查阅突起、贝克线以及双折射率与厚度的关系。"
+    },
+    {
+      "title": "[多色性](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.2.3)",
+      "authors": "The Open University",
+      "note": "比较振动方向相对于晶体旋转时的颜色变化。"
+    },
+    {
+      "title": "[双折射原理](https://www.microscopyu.com/techniques/polarized-light/principles-of-birefringence)",
+      "authors": "Nikon MicroscopyU",
+      "note": "把两个振动方向与相位延迟联系起来。"
+    },
+    {
+      "title": "[布拉格定律](https://dictionary.iucr.org/Bragg%27s_law)",
+      "authors": "International Union of Crystallography",
+      "note": "复习反射条件及其历史。"
+    },
+    {
+      "title": "[石英](https://www.handbookofmineralogy.org/wp-content/uploads/2022/07/quartz.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "查找石英曲线采用的粉末衍射晶面间距。"
+    },
+    {
+      "title": "[方解石](https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "查找方解石晶面间距，对照相邻的石英峰。"
+    }
+  ]
+}

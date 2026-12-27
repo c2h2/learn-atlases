@@ -260,7 +260,7 @@ A solution reaction has intrinsic activation rate constant $k_\text{act} = 2.0\t
 $$
 k = \frac{k_D\,k_\text{act}}{k_D + k_\text{act}} = \frac{7.4\times10^{9} \times 2.0\times10^{9}}{(7.4 + 2.0)\times10^{9}} = \frac{14.8}{9.4}\times10^{9} = 1.6\times10^{9}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
 $$
-The fraction of encounters that react is $k/k_D = 1.57/7.4 = 0.21$: four-fifths of encounter pairs separate without reacting. The observed $k$ sits $21\,\%$ below $k_D$ and $79\,\%$ below $k_\text{act}$ — neither limit alone describes it, which is why Collins and Kimball (1949) wrote the sum of reciprocals: diffusion and activation are *in series*, and the slower one dominates.
+The fraction of encounters that react is $k/k_D = 1.57/7.4 = 0.21$: four-fifths of encounter pairs separate without reacting. The observed $k$ sits $79\,\%$ below $k_D$ and $21\,\%$ below $k_\text{act}$ — neither limit alone describes it, which is why Collins and Kimball (1949) wrote the sum of reciprocals: diffusion and activation are *in series*, and the slower one dominates.
 :::
 :::
 

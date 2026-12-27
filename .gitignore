@@ -15,6 +15,16 @@
 /chinese/data/cache/
 /quant/data/cache/
 /europe/data/cache/
+/astronomy/data/cache/
+/music/data/cache/
+/food/data/cache/
+/things/data/cache/
+/civil/data/cache/
+/vision/data/cache/
+/training/data/cache/
+/film/data/cache/
+/production/data/cache/
+/minerals/data/cache/
 
 # Read-aloud audio for the Medicine Atlas lessons (~6 GB): remade by medicine/tools/tts.py
 /medicine/audio/

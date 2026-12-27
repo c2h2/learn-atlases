@@ -1,0 +1,75 @@
+{
+  "title": "场景布光",
+  "full_title": "场景布光",
+  "tagline": "用光比、色彩和阴影塑造空间",
+  "chapters": [
+    {
+      "title": "距离与照度衰减",
+      "summary": "移动小光源，比较小车和墙面上的照度。"
+    },
+    {
+      "title": "影子边缘",
+      "summary": "从有限宽度光源追踪光线，估计半影宽度。"
+    },
+    {
+      "title": "主光、补光与反差",
+      "summary": "区分主辅光光比与亮暗两侧的照度比。"
+    },
+    {
+      "title": "混合色温",
+      "summary": "在两种光源下比较倒色温偏移量。"
+    },
+    {
+      "title": "画内光源与布光依据",
+      "summary": "检验隐藏灯具的方向、亮度是否与画内灯光相符。"
+    }
+  ],
+  "summary": "让一盏小小的工作灯看似照亮整座栈桥。放置光源、塑造阴影，匹配画面中灯光的颜色。",
+  "overview": [
+    "灯芯的亮光和照在小车上的光可以来自不同灯具。先预测小光源的照度随距离衰减的速度，再改变表观尺寸，测量阴影边缘的过渡。",
+    "为两个角度各留一张灯位图。记下哪些表面受到补光、摄影机怎样解释白色，以及隐藏光源是否与入画灯具一致。把灯芯熄灭试拍，尤其容易发现问题。"
+  ],
+  "outcomes": [
+    "预测距离造成的照度比。",
+    "设计半影宽度。",
+    "标出光比两侧的测量对象。",
+    "解释倒色温差。",
+    "检查有来源依据的灯光方向与亮度。"
+  ],
+  "history": [
+    {
+      "title": "让摄影棚转向日光",
+      "detail": "美国国会图书馆记载，爱迪生在西奥兰治的摄影棚于 1892 年 12 月兴建。可开启的屋顶与旋转底座把太阳方位纳入了棚体设计。"
+    },
+    {
+      "title": "让发光二极管灯具聚光",
+      "detail": "阿莱在国际广播电视设备展上展示可调光束的发光二极管菲涅耳灯原型。改变光束范围与移动灯架距离是两种独立操作。"
+    },
+    {
+      "title": "可调节的柔光",
+      "detail": "阿莱推出 SkyPanel 系列柔光灯，其中包括可调色的型号。灯光颜色和灯位、强度一样可以作为灯具设置记录下来。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[早期电影制作](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/)",
+      "authors": "Library of Congress",
+      "note": "找出让建筑物跟随太阳转动的装置。"
+    },
+    {
+      "title": "[摄影与布光百年历程](https://www.arri.com/en/company/the-arri-philosophy/history/the-history-of-arri-in-a-century-of-cinema)",
+      "authors": "ARRI",
+      "note": "比较可聚光的菲涅耳灯与大面积光源。"
+    },
+    {
+      "title": "[2015 年柔光灯发布记录](https://www.arri.com/en/company/press/press-releases-2015/arri-releases-new-skypanel-family-of-led-soft-lights)",
+      "authors": "ARRI",
+      "note": "区分器材说明中的光束形状与调色功能。"
+    },
+    {
+      "title": "[电影制作者指南中的照明与曝光](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf)",
+      "authors": "Kodak",
+      "note": "查看测光值怎样对应拍摄光圈。"
+    }
+  ]
+}

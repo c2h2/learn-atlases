@@ -3,7 +3,7 @@ Velocity analysis tells you what the machine is doing. Acceleration analysis tel
 The mathematics is one more differentiation of the loop equation, with the same coefficient matrix as the velocity analysis. The physics is three terms, each with its own magnitude and direction: **the centripetal (normal) term, the tangential term and the Coriolis term.** The first two describe a rigid body; the third appears only where a point slides along a link that is itself rotating — a slider in a slotted lever, a block on a rotating guide, a telescoping arm — and it is the one most often forgotten.
 
 ::: warning Four acceleration errors that survive a velocity check
-**Dropping the centripetal term.** A link of length $r$ rotating at $\omega$ accelerates its far end at $r \omega^2$ **towards** the pivot even when $\dot{\omega} = 0$. The term grows as $\omega^2$, while the tangential term grows only with $\dot{\omega}$. At $3{,}000\ \mathrm{rev / min}$ a $100\ \mathrm{mm}$ crank pin accelerates at $0.1 \times 314.16^2 = 987\ \mathrm{m / s^2}$ — about a hundred times gravity — while a crank brought from rest to that speed in half a second ($\dot{\omega} = 628\ \mathrm{rad / s^2}$) has a tangential acceleration of only $62.8\ \mathrm{m / s^2}$. The centripetal term is almost sixteen times larger, and the total acceleration lies within $3.6^\circ$ of the crank axis.
+**Dropping the centripetal term.** A link of length $r$ rotating at $\omega$ accelerates its far end at $r \omega^2$ **towards** the pivot even when $\dot{\omega} = 0$. The term grows as $\omega^2$, while the tangential term grows only with $\dot{\omega}$. At $3{,}000\ \mathrm{rev / min}$ a $100\ \mathrm{mm}$ crank pin accelerates at $0.1 \times (100\pi)^2 \approx 9{,}870\ \mathrm{m / s^2}$ — about a thousand times gravity — while a crank brought from rest to that speed in half a second ($\dot{\omega} = 628\ \mathrm{rad / s^2}$) has a tangential acceleration of only $62.8\ \mathrm{m / s^2}$. The centripetal term is about 157 times the tangential term, and the total acceleration lies within $0.37^\circ$ of the crank axis.
 **Omitting Coriolis at a sliding pair on a rotating link.** The term $2 \vec{\omega} \times \vec{v}_{\mathrm{rel}}$ exists only when a point slides along a body that is itself rotating, and it is zero in most first-course dynamics examples. On a telescoping arm extending at $0.4\ \mathrm{m / s}$ while rotating at $4\ \mathrm{rad / s}$, the Coriolis acceleration is $3.2\ \mathrm{m / s^2}$, larger than the $2.8\ \mathrm{m / s^2}$ tangential term $R\alpha$ in the worked example below. Leaving it out does not make the answer slightly wrong; it removes more than half the transverse acceleration.
 **Confusing the instant centre of velocity with the instant centre of acceleration.** A link in plane motion has one point of zero velocity and, in general, a **different** point of zero acceleration (the acceleration pole). The two coincide only in special cases. Using the velocity instant centre as if it were a centre of zero acceleration gives wrong accelerations everywhere on the link.
 **Getting the direction of the normal term wrong.** For two points on one rigid body, $\vec{a}_B = \vec{a}_A + \vec{\alpha} \times \vec{r}_{B/A} - \omega^2 \vec{r}_{B/A}$: the normal term points **from $B$ towards $A$**, never from $A$ to $B$. A centripetal term drawn outward is wrong by twice its magnitude, $2 \omega^2 r$, because the sign is the whole of its direction. The same applies to adding a normal term computed about one centre to a tangential term computed about another: every term must refer to the same pair of points.
@@ -139,10 +139,10 @@ against a total weight of $13 \times 9.81 = 128\ \mathrm{N}$. At an input speed 
 :::
 
 ::: widget plot
-f: 986.96*(cos(x*pi/180)+0.25*cos(x*pi/90))
+f: 9869.6*(cos(x*pi/180)+0.25*cos(x*pi/90))
 x: 0, 360
-y: -900, 1400
-caption: The piston acceleration of the $100$–$400$ millimetre slider–crank ($\lambda = 0.25$) at $3{,}000$ revolutions per minute, in metres per second squared, positive towards the crank centre, against crank angle in degrees. **The curve is not a cosine: the second-harmonic term $0.25 \cos 2\theta$ raises the top-dead-centre peak to $1234$ and reduces the bottom-dead-centre value to $-740$.** The top-dead-centre peak is about $126$ times gravity. Notice how the second harmonic flattens the curve around bottom dead centre; with a shorter connecting rod (larger $\lambda$) the asymmetry grows.
+y: -9000, 14000
+caption: The piston acceleration of the $100$–$400$ millimetre slider–crank ($\lambda = 0.25$) at $3{,}000$ revolutions per minute, in metres per second squared, positive towards the crank centre, against crank angle in degrees. **The curve is not a cosine: the second-harmonic term $0.25 \cos 2\theta$ raises the top-dead-centre peak to $12{,}337$ and reduces the bottom-dead-centre value to $-7{,}402$.** The top-dead-centre peak is about $1{,}258$ times gravity. Notice how the second harmonic flattens the curve around bottom dead centre; with a shorter connecting rod (larger $\lambda$) the asymmetry grows.
 :::
 
 ## The polygon, the pole and the point that does not accelerate
@@ -435,10 +435,10 @@ The inertia forces computed here become the bearing loads of [[mechanisms/machin
 
 ## Exercises
 
-::: exercise Normal acceleration {level=1 check="987"}
+::: exercise Normal acceleration {level=1 check="9870"}
 A crank of $100$ millimetres runs at $3{,}000$ revolutions per minute at constant speed. Give the acceleration of the crankpin in metres per second squared.
 ::: solution
-$\omega = 3000 \times 2\pi/60 = 314.16$ rad/s, so $r\omega^2 = 0.1\times(314.16)^2 = 987$ m/s$^2$, directed towards the crank centre.
+$\omega = 3000 \times 2\pi/60 = 314.16$ rad/s, so $r\omega^2 = 0.1\times(100\pi)^2 \approx 9870$ m/s$^2$, directed towards the crank centre.
 :::
 :::
 
@@ -463,10 +463,10 @@ $\left|\vec a_G\right| = \sqrt{57.29^2 + 1.13^2} = 57.3$ m/s$^2$.
 :::
 :::
 
-::: exercise Piston acceleration {level=1 check="1234"}
+::: exercise Piston acceleration {level=1 check="12337"}
 For the $100$–$400$ millimetre slider–crank at $3{,}000$ revolutions per minute, give the magnitude of the piston acceleration at top dead centre in metres per second squared.
 ::: solution
-$\lambda = 100/400 = 0.25$ and $r\omega^2 = 0.1 \times 314.16^2 = 986.96$ m/s$^2$, so $r\omega^2(1+\lambda) = 986.96\times1.25 = 1234$ m/s$^2$.
+$\lambda = 100/400 = 0.25$ and $r\omega^2 = 0.1 \times (100\pi)^2 \approx 9869.6$ m/s$^2$, so $r\omega^2(1+\lambda) \approx 9869.6\times1.25 = 12337$ m/s$^2$.
 :::
 :::
 

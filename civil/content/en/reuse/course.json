@@ -1,0 +1,94 @@
+{
+  "slug": "reuse",
+  "title": "Reuse Studio",
+  "full_title": "Design Studio for an Old Market Hall",
+  "area": "movement",
+  "level": 4,
+  "order": 100,
+  "prerequisites": [
+    "rooms",
+    "members",
+    "soil",
+    "rain",
+    "facade",
+    "streets"
+  ],
+  "next": [],
+  "tagline": "One brief, two schemes and a public opening",
+  "summary": "Adapt a fictional 240 square metre hall for a 400 square metre community programme. Draw a site option, compare upfront emissions and test the opening date.",
+  "overview": [
+    "A good comparison fixes what the public receives. The two-storey annex, the retained hall and the new-build alternative must be described in the same area convention. A carbon balance also needs a common boundary and a statement of what is left out.",
+    "Carry a one-page project note through all three chapters. Keep the assumptions beside the drawings and revise a decision if its premise changes. The final exercise asks you to defend a recommendation and identify the evidence that could overturn it."
+  ],
+  "outcomes": [
+    "Compare site coverage with total floor area.",
+    "Hold the service provided constant across carbon comparisons.",
+    "Identify the branch that controls an opening date.",
+    "Write a conditional recommendation and an evidence request."
+  ],
+  "chapters": [
+    {
+      "slug": "mass",
+      "title": "Room for a public courtyard",
+      "summary": "Fit an annex on the site while tracking footprint and total floor area.",
+      "requires": [
+        "rooms/sight",
+        "members/sag",
+        "soil/settlement",
+        "rain/storage",
+        "facade/wall",
+        "streets/walk"
+      ]
+    },
+    {
+      "slug": "carbon",
+      "title": "When does retaining the hall help?",
+      "summary": "Compare equal-area schemes and find the threshold repair intensity.",
+      "requires": [
+        "reuse/mass"
+      ]
+    },
+    {
+      "slug": "phasing",
+      "title": "Which delay postpones opening?",
+      "summary": "Read a small precedence network and defend a proposal for the hall.",
+      "requires": [
+        "reuse/carbon"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1986,
+      "title": "A station becomes a museum",
+      "detail": "The Musée d’Orsay opens in a former Paris railway station. The large space of a transport building takes on a cultural role."
+    },
+    {
+      "year": 2017,
+      "title": "A whole-life carbon framework",
+      "detail": "RICS publishes the first edition of its whole life carbon assessment guidance for the built environment."
+    },
+    {
+      "year": 2023,
+      "title": "An expanded assessment standard",
+      "detail": "RICS publishes its second edition for a wider range of markets and assets. Comparing alternatives requires consistent reporting boundaries."
+    }
+  ],
+  "references": [
+    {
+      "title": "[A museum in a railway station](https://www.musee-orsay.fr/en/magazine/2025-12-31/2026-musee-dorsay)",
+      "authors": "Musée d’Orsay",
+      "note": "Compare the former use and the current programme of the station."
+    },
+    {
+      "title": "[Whole life carbon assessment](https://www.rics.org/news-insights/rics-launches-new-global-edition-of-its-ground-breaking-whole-life-carbon-assessment-standard)",
+      "authors": "RICS",
+      "note": "Identify which life cycle stages our classroom comparison leaves out."
+    },
+    {
+      "title": "[Fundamental scheduling procedures](https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html)",
+      "authors": "Carnegie Mellon University",
+      "note": "Work through the assumptions made in a critical path network."
+    }
+  ]
+}

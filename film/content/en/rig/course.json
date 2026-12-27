@@ -1,0 +1,108 @@
+{
+  "slug": "rig",
+  "title": "3D animation & rigs",
+  "full_title": "3D animation & rigs",
+  "area": "motion",
+  "level": 3,
+  "order": 110,
+  "prerequisites": [
+    "timing"
+  ],
+  "next": [
+    "studio"
+  ],
+  "tagline": "Connect geometry, pivots, joint motion and surface deformation",
+  "chapters": [
+    {
+      "slug": "pivot",
+      "title": "Local and world transforms",
+      "summary": "Rotate a hinged shade about two candidate pivot points and compare the endpoint.",
+      "requires": [
+        "timing/overlap"
+      ]
+    },
+    {
+      "slug": "fk",
+      "title": "A two-link arm",
+      "summary": "Accumulate parent and child rotations to predict the lamp tip.",
+      "requires": [
+        "rig/pivot"
+      ]
+    },
+    {
+      "slug": "ik",
+      "title": "Reach a target",
+      "summary": "Compare two inverse kinematics branches and identify unreachable targets.",
+      "requires": [
+        "rig/fk"
+      ]
+    },
+    {
+      "slug": "skin",
+      "title": "Weights and joint collapse",
+      "summary": "Blend two rotations and track a surface point through a bend.",
+      "requires": [
+        "rig/ik"
+      ]
+    },
+    {
+      "slug": "curves",
+      "title": "Edit a motion curve",
+      "summary": "Set start and end slopes on a cubic segment and inspect overshoot.",
+      "requires": [
+        "rig/skin"
+      ]
+    }
+  ],
+  "summary": "Make a two-link mechanism reach a socket. Work from the location of its pivot to the deformation of the surface around its elbow.",
+  "overview": [
+    "A joint angle means little until we specify the frame in which it is measured. Trace a rotating handle, combine parent and child angles, then reverse the task and find two solutions that reach the same target.",
+    "Check the surface and the path between keys. A mathematically correct endpoint can coexist with a collapsing elbow or a curve that briefly sends a hand through a wall. Draw the expected contact and sample on both sides of it."
+  ],
+  "outcomes": [
+    "Rotate around a specified pivot.",
+    "Accumulate relative joint angles.",
+    "Identify inverse solutions and reach limits.",
+    "Measure shrinkage from linear skinning.",
+    "Inspect slopes and overshoot on a cubic curve."
+  ],
+  "history": [
+    {
+      "year": 1963,
+      "title": "Drawing under constraints",
+      "detail": "Ivan Sutherland’s Sketchpad showed how a drawing could carry geometric relationships. A rig likewise gives an artist controls while preserving relationships among moving pieces."
+    },
+    {
+      "year": 2007,
+      "title": "Blending joint transformations",
+      "detail": "Ladislav Kavan and colleagues presented Skinning with Dual Quaternions. Their comparison with linear blending made geometric losses during twisting unusually easy to inspect."
+    },
+    {
+      "year": 2008,
+      "title": "Studying the approximation",
+      "detail": "A follow-up article on approximate dual quaternion blending analysed how rigid transformations can be combined for skinning. Choice of interpolation affects both surface shape and evaluation cost."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Sketchpad and interactive graphics](https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/209)",
+      "authors": "Computer History Museum",
+      "note": "Identify a constraint that should survive direct manipulation."
+    },
+    {
+      "title": "[Introduction to inverse kinematics](https://mathweb.ucsd.edu/~sbuss/ResearchWeb/ikmethods/)",
+      "authors": "Samuel R. Buss",
+      "note": "After solving a planar arm by hand, compare a general iterative method."
+    },
+    {
+      "title": "[Skinning with dual quaternions](https://users.cs.utah.edu/~ladislav/dq/)",
+      "authors": "Ladislav Kavan et al.",
+      "note": "Compare deformations on the same weighted mesh across methods."
+    },
+    {
+      "title": "[Inverse kinematics constraint](https://docs.blender.org/manual/en/5.0/animation/constraints/tracking/ik_solver.html)",
+      "authors": "Blender Manual",
+      "note": "Locate the chain length and the control for the direction of bend."
+    }
+  ]
+}

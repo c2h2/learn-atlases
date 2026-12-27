@@ -1,0 +1,97 @@
+{
+  "slug": "timbre",
+  "title": "Tone Colour",
+  "full_title": "Partials, Pitch Perception and Envelopes",
+  "area": "acoustics",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "sound"
+  ],
+  "tagline": "A sound has a shape in frequency and a shape in time",
+  "summary": "Build a complex tone, remove its lowest harmonic and reshape its attack. Compare what changes in the waveform with what changes to the ear.",
+  "overview": [
+    "Two instruments playing the same note can remain easy to tell apart. The spectrum shows which components are present at a given time and how strong they are. Combining a few of them makes the connection between peaks in a spectrum and bends in a waveform tangible.",
+    "The ear can also infer a low pitch when that component is absent. We use deliberately small sets of tones to explore this clue, then consider how a sound begins and ends. A still picture of a spectrum alone cannot capture these changes over time."
+  ],
+  "outcomes": [
+    "Identify the fundamental, harmonics and inharmonic partials.",
+    "Relate a bar spectrum to the sum of sinusoidal components.",
+    "Compute the shortest repeat time when only some harmonics remain.",
+    "Describe the amplitude envelope and distinguish it from the carrier waveform."
+  ],
+  "chapters": [
+    {
+      "slug": "partials",
+      "title": "Building a tone from parts",
+      "summary": "Turn individual harmonics up and down and relate each spectral line to the time trace.",
+      "requires": [
+        "sound/cycles",
+        "sound/levels"
+      ]
+    },
+    {
+      "slug": "pitch-cue",
+      "title": "Hearing a frequency that is absent",
+      "summary": "Remove the lowest harmonic, then compare the surviving pitches and their joint period.",
+      "requires": [
+        "timbre/partials"
+      ]
+    },
+    {
+      "slug": "envelope",
+      "title": "The first instant of a note",
+      "summary": "Keep the pitch fixed while changing the attack, the hold and the release of a note.",
+      "requires": [
+        "timbre/partials"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1822,
+      "title": "From heat to harmonic analysis",
+      "detail": "Fourier’s theory of heat develops trigonometric expansions that later become basic tools of sound analysis.",
+      "people": [
+        "Joseph Fourier"
+      ]
+    },
+    {
+      "year": 1843,
+      "title": "What does the ear analyse?",
+      "detail": "Ohm argues for analysing complex sounds into sinusoidal components. His dispute with August Seebeck exposes hard questions about perceived pitch.",
+      "people": [
+        "Georg Simon Ohm"
+      ]
+    },
+    {
+      "year": 1977,
+      "title": "Mapping timbre judgements",
+      "detail": "Grey’s study uses judgements of similarity to represent relationships among instrumental timbres in a space with several dimensions.",
+      "people": [
+        "John M. Grey"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[How harmonic are harmonics?](https://www.phys.unsw.edu.au/jw/harmonics.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Compare ideal harmonic spacing with measurements on instruments."
+    },
+    {
+      "title": "[Musical Sounds and Musical Signals](https://www.phys.unsw.edu.au/jw/reprints/Musical-Sounds-and-Musical-Signals.pdf)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Follow the relationship between the spectrum and tone colour."
+    },
+    {
+      "title": "[Multidimensional perceptual scaling of musical timbres](https://pubmed.ncbi.nlm.nih.gov/560400/)",
+      "authors": "John M. Grey",
+      "note": "A study of how listeners judge differences in timbre."
+    }
+  ],
+  "next": [
+    "instruments",
+    "digital"
+  ]
+}

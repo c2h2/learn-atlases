@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <g stroke="#36767a" stroke-width="2.5">
+    <rect x="28" y="57" width="240" height="225" rx="47" fill="#8cb1b5"/>
+    <rect x="28" y="47" width="240" height="225" rx="47" fill="#f9fff9"/>
+    <rect x="94" y="60" width="108" height="48" rx="10" fill="#cedecc"/>
+    <path d="M111 91Q146 56 186 91" fill="#f8eacf"/>
+    <path d="M148 94L166 73" stroke="#b65841" stroke-width="4"/>
+    <g fill="#bfd6cf" stroke-width="1.4">
+      <path d="M64 147q-9 19 10 56q1 31 17 36c29 7 28-20 26-36q-7-21-1-43q5-23-6-33q-33-9-46 20Z"/>
+      <path d="M232 147q9 19-10 56q-1 31-17 36c-29 7-28-20-26-36q7-21 1-43q-5-23 6-33q33-9 46 20Z"/>
+    </g>
+    <path d="M340 30q63 52 24 133q-20 39-14 108h208q12-57-15-111q-24-74 26-130" fill="#f4cbad" stroke="#bc795c"/>
+    <path d="M379 38q48 33 54 83m96-83q-46 32-54 83" stroke="#d79b77"/>
+    <path d="M365 176q52-3 67 45m110-45q-52-3-67 45" stroke="#d79b77"/>
+    <path d="M451 178q4 8 9 0" stroke="#ab745b" stroke-width="4"/>
+  </g>
+  <path d="M368 121Q455 103 543 121L540 149Q452 130 367 149Z" fill="#d29b39" stroke="#98662c" stroke-width="2"/>
+  <path d="M365 121Q454 143 545 121l-3 31Q454 174 365 152Z" fill="#ffe8aa" stroke="#98662c" stroke-width="2"/>
+  <path d="M370 126l1 15m10-13l1 9m10-8l1 10m10-9l1 9m10-8l1 19m10-17v10m11-9v10m12-10v10m12-10v20m10-20v10m10-10v10m10-12v11m11-12v19m10-20v11m11-12v10m11-12v10m10-13v20" stroke="#8e6226" stroke-width="1.6"/>
+  <path d="M299 41V253" stroke="#93b5b0" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M68 27L116 81" stroke="#12635f" stroke-width="1.6"/><circle cx="68" cy="27" r="15"/><text x="68" y="33" stroke="none" fill="white">1</text>
+    <path d="M138 207L111 193" stroke="#12635f" stroke-width="1.6"/><circle cx="138" cy="207" r="15"/><text x="138" y="213" stroke="none" fill="white">2</text>
+    <path d="M584 77L534 99" stroke="#12635f" stroke-width="1.6"/><circle cx="584" cy="77" r="15"/><text x="584" y="83" stroke="none" fill="white">3</text>
+    <path d="M573 221L496 144" stroke="#12635f" stroke-width="1.6"/><circle cx="573" cy="221" r="15"/><text x="573" y="227" stroke="none" fill="white">4</text>
+  </g>
+</svg>

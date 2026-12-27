@@ -1,0 +1,109 @@
+{
+  "slug": "print",
+  "title": "Export and delivery",
+  "full_title": "Render, verify and hand over an original project",
+  "area": "release",
+  "level": 4,
+  "order": 150,
+  "prerequisites": [
+    "finish"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "range",
+      "title": "Mark the exact render range",
+      "summary": "Set a common start, include the final decay and check what a trimmed bounce would lose.",
+      "requires": [
+        "finish/reference"
+      ]
+    },
+    {
+      "slug": "resample",
+      "title": "Export at another sample rate",
+      "summary": "Trace the fate of an ultrasonic test component with and without a low-pass stage before downsampling.",
+      "requires": [
+        "print/range",
+        "studio/format"
+      ]
+    },
+    {
+      "slug": "wordlength",
+      "title": "Reduce bit depth and inspect dither",
+      "summary": "Quantise a low-level test with deterministic triangular dither and compare error patterns.",
+      "requires": [
+        "print/resample"
+      ]
+    },
+    {
+      "slug": "stems",
+      "title": "Recombine stems and run a null test",
+      "summary": "Compare a printed group with its reconstruction, then introduce a gain or timing error.",
+      "requires": [
+        "print/range",
+        "console/subgroup"
+      ]
+    },
+    {
+      "slug": "handoff",
+      "title": "Deliver a project another person can reopen",
+      "summary": "Plan the common duration, file count and transfer size for an original short production.",
+      "requires": [
+        "print/stems",
+        "print/wordlength",
+        "studio/collect"
+      ]
+    }
+  ],
+  "overview": [
+    "Write the brief before opening the export window. Define the range, format, channel count, version names and which effects should travel with each group. A small calculation tells you how long the recipient should see on import.",
+    "Use your own recordings and patches for the final project. Check a full mix and aligned stems on a blank timeline. If a polarity test leaves sound behind, explain what the residue reveals before trying another export."
+  ],
+  "outcomes": [
+    "Calculate export bounds that preserve the last audible decay.",
+    "Recognise a folded frequency and explain the role of a conversion filter.",
+    "Read quantisation error in steps and choose where dither belongs.",
+    "Deliver a checked folder with a mix, stems and reconstruction notes."
+  ],
+  "history": [
+    {
+      "year": 1997,
+      "title": "Broadcast Wave Format",
+      "detail": "The EBU publishes version 0 of the Broadcast Wave Format as Tech 3285."
+    },
+    {
+      "year": 2001,
+      "title": "A programme identifier in BWF",
+      "detail": "BWF version 1 adds support for the SMPTE Unique Material Identifier."
+    },
+    {
+      "year": 2011,
+      "title": "Loudness fields in BWF",
+      "detail": "BWF version 2 adds fields for loudness and true-peak metadata."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ardour",
+      "title": "[Export dialog](https://manual.ardour.org/exporting/export-dialog/)",
+      "note": "Review the timespan, format, channel and file-name choices together."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Stem exports](https://manual.ardour.org/working-with-sessions/interchange-with-other-daws/stem-exports/)",
+      "note": "Plan interchange between sessions in different workstations."
+    },
+    {
+      "authors": "iZotope",
+      "title": "[What is dithering in audio?](https://izotope.com/community/blog/what-is-dithering-in-audio)",
+      "note": "Distinguish reducing bit depth from turning a signal down."
+    },
+    {
+      "authors": "EBU",
+      "title": "[Broadcast Wave File’s second coming](https://tech.ebu.ch/news/broadcast-wave-files-second-coming-24may11)",
+      "note": "Trace the addition of loudness metadata to BWF."
+    }
+  ],
+  "tagline": "Finish an original project and prove that the delivered files open, align and play to the end.",
+  "summary": "Allow for tails, change sample rate and word length, test a stem sum and prepare a documented session handoff."
+}

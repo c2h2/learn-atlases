@@ -84,13 +84,13 @@ where $E_0$ is the amplitude of the electric field and $E_{\mathrm{rms}} = E_0/\
 ::: example Intensity, and the field amplitude, of a laser on a target {#ex-laser}
 A $1.0\,\mathrm{W}$ laser, with a beam of diameter $1.0\,\mathrm{cm}$, is normally incident on a target. Find the intensity, the electric-field amplitude, and the magnetic-field amplitude.
 ::: solution
-The beam area is $A = \pi (0.005)^2 \approx 7.85\times 10^{-5}\,\mathrm{m^2}$, and the intensity (assuming a uniform disk, the approximation used for the order-of-magnitude calculation) is $I = P/A = 1.0/7.85\times 10^{-5} \approx 1.27\times 10^{4}\,\mathrm{W/m^2}$. The field amplitude, from $I = \tfrac12 c \varepsilon_0 E_0^2$, is
+Model the linearly polarised beam as a uniform disk of radius $0.005\,\mathrm m$. Its area is $A=\pi(0.005\,\mathrm m)^2\approx7.85\times10^{-5}\,\mathrm{m^2}$ and its intensity is $I=P/A\approx1.27\times10^4\,\mathrm{W/m^2}$. The peak electric field follows from $I=\tfrac12c\varepsilon_0 E_0^2$.
 
 $$
-E_0 = \sqrt{\frac{2I}{c\varepsilon_0}} = \sqrt{\frac{2 \times 1.27\times 10^{4}}{(2.998\times 10^{8})(8.854\times 10^{-12})}} \approx \sqrt{9.51\times 10^{5}} \approx 975\,\mathrm{V/m},
+E_0=\sqrt{\frac{2P}{c\varepsilon_0 A}}\approx\sqrt{9.59\times10^6}\,\mathrm{V/m}\approx3.10\times10^3\,\mathrm{V/m}.
 $$
 
-and $B_0 = E_0/c \approx 975/2.998\times 10^{8} \approx 3.25\times 10^{-6}\,\mathrm{T} = 3.25\,\mathrm{\mu T}$. The two are the amplitudes of the field the target sees: the $975\,\mathrm{V/m}$ is a field a diode or a semiconductor junction responds to, and the $3.25\,\mathrm{\mu T}$ is a field a Hall probe would read. The intensity is the energy flux, and it is the quantity that sets the heating rate of the target: $P = IA$ recovers the $1.0\,\mathrm{W}$.
+The magnetic field amplitude is $B_0=E_0/c\approx1.033\times10^{-5}\,\mathrm T=10.33\,\mu\mathrm T$. The product $IA$ recovers the incident power of $1.0\,\mathrm W$.
 :::
 :::
 
@@ -186,7 +186,7 @@ A photocell, a photodiode, and the rods of the retina all respond to the electri
 The simplest boundary-value problem the wave presents at finite frequency is the reflection from a perfect conductor, the case in which the normal $\mathbf{B}$ and the tangential $\mathbf{E}$ at the surface vanish, the boundary conditions of [[electrodynamics/electrostatics]] extended to time-dependent fields. The result, the standing wave formed by the interference of the incident and the reflected waves, was the worked example in [[magnetism/maxwell]], and the content here is the pressure, the momentum flux, and the energy content of the standing wave, which is the same as the sum of the two travelling waves, with the energy sloshing back and forth between the two regions in a way that the travelling wave does not have.
 
 ::: proposition Standing wave at a perfect conductor: energy and pressure {#prop-standing}
-The total energy density of the standing wave formed by the interference of an incident plane wave and its reflection from a perfect conductor is twice the energy density of the incident wave, at the antinodes of the electric field, and zero at the nodes; the time-averaged energy density is the same as that of the incident wave, and the radiation pressure on the surface is $2I/c$, the double of the absorbing case, as [[#thm-pressure]] states.
+At normal incidence on a perfect conductor, the electric field has a node at the surface and the magnetic field has an antinode there. Their time-averaged energy densities vary in space as $\sin^2(kx)$ and $\cos^2(kx)$, with $x$ measured from the surface. The time-averaged total is uniform and equals $2I/c$, twice the incident energy density averaged over a cycle. The net time-averaged energy flux vanishes. The radiation pressure is $2I/c$, as in [[#thm-pressure]].
 :::
 
 The proof is the same as the standing-wave field of the [[magnetism/maxwell]] example, with the energy density and the flux of the sum, and the content is the same as the reflection of a mechanical wave from a fixed end, with the same node and antinode structure and the same energy sloshing, and the electrical version is used in the analysis of the cavity, the resonant structure of the microwave oven, the laser cavity, and the resonator of the particle accelerator, all of which are standing waves of the electromagnetic field, with the boundary conditions of the conductors fixing the allowed modes. The modes of the cavity, and the field in a guide, are the content of the waveguide section of [[electrodynamics/waves-in-media]], and the cavity as a quantum system, a set of harmonic oscillators, is the quantisation of the radiation field, the subject of the quantum-mechanics course.
@@ -252,23 +252,21 @@ The boundary-value problems of the wave in material media — the dielectric, th
 
 ::: exercise level=1
 A plane wave, $\mathbf{E} = E_0 \cos(kz - \omega t)\, \hat{\mathbf{x}}$ in vacuum, has $E_0 = 100\,\mathrm{V/m}$. Find the amplitude of $\mathbf{B}$, the intensity, and the direction of propagation.
-check="4.1"
 ::: solution
-$\mathbf{B} = (\hat{\mathbf{z}}/c) \times \mathbf{E} = (100/c) \cos(kz - \omega t)\, \hat{\mathbf{y}}$, so $B_0 = E_0/c = 100/2.998\times 10^{8} \approx 3.336\times 10^{-7}\,\mathrm{T}$. The intensity is
+For propagation along $+z$, $\mathbf B=(\hat{\mathbf z}\times\mathbf E)/c$ points along $+y$ when the electric field points along $+x$. Its amplitude is $B_0=E_0/c\approx3.336\times10^{-7}\,\mathrm T$. The intensity is
 
 $$
-I = \frac{1}{2} c \varepsilon_0 E_0^2 = \frac{1}{2} (2.998\times 10^{8})(8.854\times 10^{-12})(100)^2 \approx \frac{1}{2}(2.654\times 10^{-3})(10^4) \approx 4.1\,\mathrm{W/m^2}.
+I=\tfrac12 c\varepsilon_0 E_0^2\approx \tfrac12(2.654\times10^{-3})(100)^2\,\mathrm{W/m^2}\approx13.27\,\mathrm{W/m^2}.
 $$
 
-The propagation is in the direction $\mathbf{E} \times \mathbf{B} = \hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}}$, the $+z$ direction, from the form of the phase $kz - \omega t$. The check value $4.1$ is the intensity in $\mathrm{W/m^2}$.
+The direction of $\mathbf E\times\mathbf B$ agrees with the motion of a point of fixed phase $kz-\omega t$.
 :::
 :::
 
-::: exercise level=1
+::: exercise {level=1 check="5/299792458"}
 A monochromatic wave of intensity $I = 5.0\,\mathrm{W/m^2}$ is normally incident on a perfectly absorbing surface. Find the radiation pressure.
-check="1.7e-8"
 ::: solution
-$p = I/c = 5.0/2.998\times 10^{8} \approx 1.67\times 10^{-8}\,\mathrm{Pa}$, matching the check value $1.7\times 10^{-8}\,\mathrm{Pa}$.
+For normal incidence and complete absorption, $p=I/c=(5.0\,\mathrm{W/m^2})/(2.998\times10^8\,\mathrm{m/s})\approx1.67\times10^{-8}\,\mathrm{Pa}$.
 :::
 :::
 

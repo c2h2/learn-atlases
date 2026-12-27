@@ -1,0 +1,109 @@
+{
+  "slug": "edits",
+  "title": "Audio editing",
+  "full_title": "Source regions, edit points and time maps",
+  "area": "material",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "capture"
+  ],
+  "next": [
+    "samples"
+  ],
+  "chapters": [
+    {
+      "slug": "handles",
+      "title": "Trim, move or slip a clip",
+      "summary": "Separate a source-file offset from the clip position and preserve material beyond the edges.",
+      "requires": [
+        "studio/collect",
+        "capture/comp"
+      ]
+    },
+    {
+      "slug": "ripple",
+      "title": "Remove time without losing sync",
+      "summary": "Compare deleting a region with closing a gap across one lane or the entire session.",
+      "requires": [
+        "edits/handles"
+      ]
+    },
+    {
+      "slug": "splice",
+      "title": "Choose the crossfade curve",
+      "summary": "Compare a linear fade with an equal-power fade on related and unrelated material.",
+      "requires": [
+        "edits/handles"
+      ]
+    },
+    {
+      "slug": "warp",
+      "title": "Move a beat between anchors",
+      "summary": "Place a warp marker on a late attack and measure the stretch on either side.",
+      "requires": [
+        "edits/handles",
+        "pulse/quantise"
+      ]
+    },
+    {
+      "slug": "varispeed",
+      "title": "Change pitch with or without speed",
+      "summary": "Compare linked playback and duration-preserving pitch shifts on the same short source.",
+      "requires": [
+        "edits/warp"
+      ]
+    }
+  ],
+  "overview": [
+    "Start with one source recording and two regions that refer to it. Trace their boundaries on both a source ruler and a timeline. This simple map makes it much easier to move the right material and to recover an attack after trimming too far.",
+    "For a longer edit, mark the tracks and anchors that must stay together. Test fades at the join, move a beat between fixed endpoints and compare coupled speed and pitch with a pitch-preserving stretch."
+  ],
+  "outcomes": [
+    "Read source in, source out and both spare handles.",
+    "Predict which later markers move in a ripple edit.",
+    "Choose fade gains based on the relationship between sources.",
+    "Calculate local stretch ratios and the pitch consequence of a speed change."
+  ],
+  "history": [
+    {
+      "year": 2004,
+      "title": "Sample reverse in Live 4",
+      "detail": "Live 4 adds sample reversal to the audio editing tools on offer."
+    },
+    {
+      "year": 2009,
+      "title": "A new warp editor",
+      "detail": "Live 8 changes the way users move audio transients against the timeline."
+    },
+    {
+      "year": 2021,
+      "title": "Audacity clip handles",
+      "detail": "Audacity 3.1 adds non-destructive clip trimming and handles for moving clips."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ardour",
+      "title": "[Move region contents](https://manual.ardour.org/editing/editing-regions-and-selections/move-region-contents/)",
+      "note": "Compare a slip edit with moving the region itself."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Region fades and crossfades](https://manual.ardour.org/editing-and-arranging/create-region-fades-and-crossfades/)",
+      "note": "Review the curves at the edges of overlapping regions."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Audio clips, tempo and warping](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/)",
+      "note": "See how anchors, material and the stretching mode interact."
+    },
+    {
+      "authors": "Audacity",
+      "title": "[Audacity 3.1 release notes](https://www.audacityteam.org/changelog/3.1.0/)",
+      "note": "Inspect an editor’s transition to recoverable clip edges."
+    }
+  ],
+  "tagline": "Change the timing or the join and keep the performance available for another pass.",
+  "summary": "Distinguish trim, slip, move and ripple edits, then choose a crossfade, a warp map or a speed change."
+}

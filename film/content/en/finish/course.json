@@ -1,0 +1,110 @@
+{
+  "slug": "finish",
+  "title": "Finishing & delivery",
+  "full_title": "Finishing & delivery",
+  "area": "delivery",
+  "level": 4,
+  "order": 140,
+  "prerequisites": [
+    "edit",
+    "colour"
+  ],
+  "next": [
+    "studio"
+  ],
+  "tagline": "Create a master, check it and leave a project someone can reopen",
+  "chapters": [
+    {
+      "slug": "conform",
+      "title": "Conform the locked cut",
+      "summary": "Relink a proxy cut to source frames and verify exclusive out points.",
+      "requires": [
+        "edit/retime",
+        "colour/look"
+      ]
+    },
+    {
+      "slug": "codec",
+      "title": "Frame size, bitrate and storage",
+      "summary": "Compare raw frame data with a stream at a target average bitrate.",
+      "requires": [
+        "finish/conform"
+      ]
+    },
+    {
+      "slug": "captions",
+      "title": "A readable caption",
+      "summary": "Time a cue against two cuts and calculate its reading rate.",
+      "requires": [
+        "finish/codec"
+      ]
+    },
+    {
+      "slug": "mix",
+      "title": "Headroom in the final mix",
+      "summary": "Combine a peak measurement and loudness adjustment before deciding whether to limit.",
+      "requires": [
+        "finish/captions"
+      ]
+    },
+    {
+      "slug": "qc",
+      "title": "Sampling and final quality control",
+      "summary": "Move through a 576-frame short and see which single-frame defects a regular spot check misses.",
+      "requires": [
+        "finish/mix"
+      ]
+    }
+  ],
+  "summary": "Relink a cut to the originals, plan delivery size, check timing and loudness, and inspect the exported file before sign-off.",
+  "overview": [
+    "A correct preview can conceal missing handles, an unexpected frame rate or an audio level change introduced on export. Take a locked cut through conform, compression, text timing and an optional audio pass.",
+    "Write the check as a set of claims about a specific file. Compare a spot check with full playback and a frame count. For the silent study film, absence of audio is itself a property to confirm. Other productions need their own delivery brief."
+  ],
+  "outcomes": [
+    "Check visible media and handles separately.",
+    "Estimate a compressed file size.",
+    "Place readable text across edits.",
+    "Estimate true peak after a gain change.",
+    "Explain what a sample inspection can miss."
+  ],
+  "history": [
+    {
+      "year": 2006,
+      "title": "Measuring programme loudness",
+      "detail": "The initial version of ITU-R BS.1770 set out algorithms for measuring programme loudness and true peak. These quantities address different questions about the same recording."
+    },
+    {
+      "year": 2010,
+      "title": "A format for timed text",
+      "detail": "W3C published TTML 1.0 as a Recommendation. A timed caption is an interval and a set of presentation decisions as well as a string of words."
+    },
+    {
+      "year": 2023,
+      "title": "A revision belongs in the report",
+      "detail": "ITU approved BS.1770-5 in November. Identifying the algorithm revision next to a measurement helps another facility reproduce a quality check."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Editorial time ranges](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "Match a clip’s source range to its position on a timeline."
+    },
+    {
+      "title": "[BS.1770 revision history](https://www.itu.int/rec/R-REC-BS.1770/en)",
+      "authors": "International Telecommunication Union",
+      "note": "Identify the version associated with a stated meter result."
+    },
+    {
+      "title": "[Timed Text Markup Language 1.0](https://www.w3.org/news/2010/timed-text-markup-language-ttml-10-is-a-w3c-recommendation/)",
+      "authors": "World Wide Web Consortium",
+      "note": "Distinguish an exchange format from a house rule for reading speed."
+    },
+    {
+      "title": "[Loudness guidance](https://tech.ebu.ch/loudness)",
+      "authors": "European Broadcasting Union",
+      "note": "Separate a measurement algorithm from a delivery target."
+    }
+  ]
+}

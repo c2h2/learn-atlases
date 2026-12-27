@@ -1,0 +1,108 @@
+{
+  "slug": "capture",
+  "title": "Recording",
+  "full_title": "Microphones, monitoring and multiple takes",
+  "area": "material",
+  "level": 1,
+  "order": 40,
+  "prerequisites": [
+    "studio"
+  ],
+  "next": [
+    "edits"
+  ],
+  "chapters": [
+    {
+      "slug": "trim",
+      "title": "Record a peak with room to spare",
+      "summary": "Set input gain from a rehearsal peak and stress-test a louder take before conversion.",
+      "requires": [
+        "studio/format"
+      ]
+    },
+    {
+      "slug": "pattern",
+      "title": "Aim the microphone",
+      "summary": "Rotate a cardioid around a wanted source and a spill source. Compare direction and distance.",
+      "requires": [
+        "capture/trim"
+      ]
+    },
+    {
+      "slug": "pair",
+      "title": "Check two microphones together",
+      "summary": "Predict the change in a mono sum when the second path is longer or its polarity flips.",
+      "requires": [
+        "capture/pattern"
+      ]
+    },
+    {
+      "slug": "cue",
+      "title": "Build one clear headphone feed",
+      "summary": "Route direct and software monitoring, then find out why a performer may hear a double attack.",
+      "requires": [
+        "studio/buffer",
+        "capture/trim"
+      ]
+    },
+    {
+      "slug": "comp",
+      "title": "Assemble a take from lanes",
+      "summary": "Move the two boundaries of a replacement and check which performance owns each transient.",
+      "requires": [
+        "capture/cue"
+      ]
+    }
+  ],
+  "overview": [
+    "A click from two wooden objects makes a useful original test source. It has a clear beginning and leaves room to hear the recording space. Use this kind of short sound to set levels, aim a microphone and make two inputs work together.",
+    "Keep a record of what went to the headphones and what actually went to disk. At the end, audition the joins between takes in real time and preserve enough material on each side to change your mind."
+  ],
+  "outcomes": [
+    "Plan headroom around an unexpectedly loud take.",
+    "Compare a target and a spill source with an ideal cardioid model.",
+    "Distinguish a path delay from a polarity reversal.",
+    "Make a single monitoring path and a composite take without duplicate attacks."
+  ],
+  "history": [
+    {
+      "year": 1949,
+      "title": "The Neumann U 47",
+      "detail": "Neumann introduces a condenser microphone with switchable directional patterns."
+    },
+    {
+      "year": 1965,
+      "title": "Shure SM57",
+      "detail": "Shure introduces the SM57, a directional dynamic microphone derived from the Unidyne III design."
+    },
+    {
+      "year": 2021,
+      "title": "Take lanes in Live 11",
+      "detail": "Live 11 brings comping tools into its arrangement timeline."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Shure",
+      "title": "[Microphone techniques for recording](https://content-files.shure.com/Pubs/microphone-techniques-for-studio-recording/microphonetechniques-recording-guide.pdf)",
+      "note": "Compare polar patterns, placement and the behaviour of multiple microphones."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Latency and latency compensation](https://manual.ardour.org/synchronization/latency-and-latency-compensation/)",
+      "note": "Separate monitoring delay from the position of recorded material."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Comping](https://www.ableton.com/en/live-manual/12/comping/)",
+      "note": "Work through recording, auditioning and selecting from take lanes."
+    },
+    {
+      "authors": "Neumann",
+      "title": "[U 47](https://www.neumann.com/en/products/historical/u-47)",
+      "note": "See what a pattern switch changed on an early studio microphone."
+    }
+  ],
+  "tagline": "Bring a sound into the session once, cleanly, with a monitor mix you can trust.",
+  "summary": "Set input gain, point a directional microphone, check two arrival times, route the cue and select a take."
+}

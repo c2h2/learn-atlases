@@ -1,0 +1,134 @@
+{
+  "slug": "decoder",
+  "title": "Build the decoder",
+  "full_title": "Build the decoder",
+  "area": "network",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "batches"
+  ],
+  "next": [
+    "loss"
+  ],
+  "tagline": "Read a forward pass as a chain of small tensor contracts",
+  "chapters": [
+    {
+      "slug": "lookup",
+      "title": "Embeddings and shared output rows",
+      "summary": "Trace a token from its row in the embedding matrix to logits using the same weights.",
+      "requires": [
+        "batches/accumulate"
+      ]
+    },
+    {
+      "slug": "causal",
+      "title": "Scaled dot products by hand",
+      "summary": "Compute a masked softmax row and mix four scalar values.",
+      "requires": [
+        "decoder/lookup"
+      ]
+    },
+    {
+      "slug": "rotate",
+      "title": "Rotary position pairs",
+      "summary": "Rotate a query and a key and test invariance under a shared shift.",
+      "requires": [
+        "decoder/causal"
+      ]
+    },
+    {
+      "slug": "heads",
+      "title": "Group query heads",
+      "summary": "Map eight query heads to shared key and value projections and count their weights.",
+      "requires": [
+        "decoder/rotate"
+      ]
+    },
+    {
+      "slug": "block",
+      "title": "A pre-normalised residual block",
+      "summary": "Normalise a small vector, add a residual update and budget a gated feed-forward layer.",
+      "requires": [
+        "decoder/heads"
+      ]
+    }
+  ],
+  "summary": "Read a decoder by tracking one token and recording every place where information can move between positions.",
+  "overview": [
+    "Walk from a table lookup to a vector of scores for the next token. A dot product selects how strongly one position addresses another. The mask fixes which addresses are even eligible. The value vectors determine what information returns.",
+    "Use paired rotations to see relative position emerge. Count the parameters saved by sharing key and value heads. Finally compare a small pre-normalised block with the gated variant used in the cost model, keeping the two architectures distinct."
+  ],
+  "outcomes": [
+    "Trace a repeated embedding row.",
+    "Compute one attention output by hand.",
+    "Explain common-shift invariance.",
+    "Count grouped key and value projections.",
+    "Check residual dimensions and normalisation."
+  ],
+  "history": [
+    {
+      "year": 2016,
+      "title": "Tying input and output vocabularies",
+      "detail": "Press and Wolf investigated the relationship between an input embedding and the matrix used for prediction. Sharing them changed the parameter count and the learning signal reaching each row."
+    },
+    {
+      "year": 2017,
+      "title": "Scaled dot-product attention",
+      "detail": "The Transformer combined several attention heads with position-wise networks and residual connections. This organisation supplies a useful shape checklist for a decoder implementation."
+    },
+    {
+      "year": 2019,
+      "title": "Root mean square normalisation",
+      "detail": "Zhang and Sennrich studied a normalisation that rescales features using their root mean square without first subtracting a mean. This distinction matters on vectors with a common offset."
+    },
+    {
+      "year": 2021,
+      "title": "Rotating queries and keys",
+      "detail": "The RoFormer paper presented rotary position embeddings. Rotations on pairs of components lead to a relative phase in a query–key dot product."
+    },
+    {
+      "year": 2023,
+      "title": "Grouped-query attention",
+      "detail": "Ainslie and colleagues placed grouped sharing between separate key–value heads and one shared pair. Different query heads can use the same bank of keys and values."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Using the Output Embedding to Improve Language Models](https://arxiv.org/abs/1608.05859)",
+      "authors": "Ofir Press & Lior Wolf",
+      "note": "Compare the gradients received by tied and untied rows.",
+      "year": 2016
+    },
+    {
+      "title": "[Attention Is All You Need](https://arxiv.org/abs/1706.03762)",
+      "authors": "Ashish Vaswani et al.",
+      "note": "Follow the attention dimensions and the decoder mask.",
+      "year": 2017
+    },
+    {
+      "title": "[Root Mean Square Layer Normalization](https://arxiv.org/abs/1910.07467)",
+      "authors": "Biao Zhang & Rico Sennrich",
+      "note": "Check the axes and scale factor.",
+      "year": 2019
+    },
+    {
+      "title": "[RoFormer](https://arxiv.org/abs/2104.09864)",
+      "authors": "Jianlin Su et al.",
+      "note": "Expand the rotation product for a pair of features.",
+      "year": 2021
+    },
+    {
+      "title": "[Grouped-query attention](https://arxiv.org/abs/2305.13245)",
+      "authors": "Joshua Ainslie et al.",
+      "note": "Identify which projections are shared within a group.",
+      "year": 2023
+    },
+    {
+      "title": "[GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)",
+      "authors": "Noam Shazeer",
+      "note": "Explain why the gated network uses three matrices.",
+      "year": 2020
+    }
+  ]
+}

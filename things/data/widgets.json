@@ -1,0 +1,1323 @@
+{
+  "_doc": "Catalogue of interactive figure types. Authors write ':::widget <type>' blocks with 'key: value' lines; tools/build.js validates them against this file. Param types: expr (expression in 'vars', plus slider names), exprs (';'-separated exprs), cexpr (complex expression in z), num (number or constant expression like pi/2), int, bool, range ('min, max'), enum (one of 'values'), str, list (';'-separated strings), points ('x,y; x,y'), sliders ('a=1:-3:3:0.1; b=…' = value:min:max[:step]), matrix ('a,b; c,d' rows separated by ';'). Every type also accepts 'title' (str) and 'caption' (inline markup, shown under the figure).",
+  "types": {
+    "bicycle": {
+      "file": "things",
+      "group": "motion",
+      "title": "What changes when you shift gear?",
+      "zh": "自行车换挡改变了什么？",
+      "desc": "Trace the chain from the pedals to the rear wheel and compare effort with distance per turn.",
+      "zh_desc": "顺着链条从脚踏板追踪到后轮，对比踩踏力与每圈行程。",
+      "params": {
+        "front": {
+          "type": "int",
+          "default": 42,
+          "min": 24,
+          "max": 54,
+          "step": 1,
+          "label": "Chainring",
+          "zh_label": "前链轮",
+          "unit": "teeth",
+          "zh_unit": "齿",
+          "desc": "Chainring (24–54 teeth)",
+          "zh_desc": "前链轮（24–54 齿）"
+        },
+        "rear": {
+          "type": "int",
+          "default": 21,
+          "min": 12,
+          "max": 36,
+          "step": 1,
+          "label": "Rear sprocket",
+          "zh_label": "后链轮",
+          "unit": "teeth",
+          "zh_unit": "齿",
+          "desc": "Rear sprocket (12–36 teeth)",
+          "zh_desc": "后链轮（12–36 齿）"
+        },
+        "rpm": {
+          "type": "int",
+          "default": 60,
+          "min": 30,
+          "max": 110,
+          "step": 5,
+          "label": "Cadence",
+          "zh_label": "踏频",
+          "unit": "rpm",
+          "zh_unit": "转/分",
+          "desc": "Cadence (30–110 rpm)",
+          "zh_desc": "踏频（30–110 转/分）"
+        }
+      },
+      "example": "front: 42\nrear: 21\nrpm: 60"
+    },
+    "pulley": {
+      "file": "things",
+      "group": "motion",
+      "title": "How does a pulley make a load feel lighter?",
+      "zh": "滑轮怎样省力？",
+      "desc": "Count the rope segments that lift a moving block, then measure the length hauled.",
+      "zh_desc": "数一数承托动滑轮的绳段，再测量需要拉出的绳长。",
+      "params": {
+        "pairs": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Moving wheels",
+          "zh_label": "动滑轮数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Moving wheels (1–4)",
+          "zh_desc": "动滑轮数（1–4）"
+        },
+        "load": {
+          "type": "int",
+          "default": 600,
+          "min": 100,
+          "max": 1000,
+          "step": 20,
+          "label": "Weight",
+          "zh_label": "重力",
+          "unit": "N",
+          "zh_unit": "N",
+          "desc": "Weight (100–1000 N)",
+          "zh_desc": "重力（100–1000 N）"
+        },
+        "rise": {
+          "type": "num",
+          "default": 1,
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "label": "Height lifted",
+          "zh_label": "提升高度",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Height lifted (0.1–2 m)",
+          "zh_desc": "提升高度（0.1–2 m）"
+        }
+      },
+      "example": "pairs: 2\nload: 600\nrise: 1"
+    },
+    "lift": {
+      "file": "things",
+      "group": "motion",
+      "title": "Why is there a second weight in a lift shaft?",
+      "zh": "电梯井里为什么还有一块配重？",
+      "desc": "Balance a lift car and counterweight. See which side supplies energy as the car rises.",
+      "zh_desc": "比较轿厢与配重，判断轿厢上升时哪一侧提供能量。",
+      "params": {
+        "cargo": {
+          "type": "int",
+          "default": 300,
+          "min": 0,
+          "max": 800,
+          "step": 20,
+          "label": "Payload",
+          "zh_label": "载荷",
+          "unit": "kg",
+          "zh_unit": "kg",
+          "desc": "Payload (0–800 kg)",
+          "zh_desc": "载荷（0–800 kg）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 400,
+          "min": 0,
+          "max": 800,
+          "step": 20,
+          "label": "Counterweight extra",
+          "zh_label": "配重超出空厢",
+          "unit": "kg",
+          "zh_unit": "kg",
+          "desc": "Counterweight extra (0–800 kg)",
+          "zh_desc": "配重超出空厢（0–800 kg）"
+        },
+        "height": {
+          "type": "int",
+          "default": 12,
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "label": "Car rise",
+          "zh_label": "上升高度",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Car rise (0–30 m)",
+          "zh_desc": "上升高度（0–30 m）"
+        }
+      },
+      "example": "cargo: 300\noffset: 400\nheight: 12"
+    },
+    "tap": {
+      "file": "things",
+      "group": "flow",
+      "title": "How does a mixer tap work?",
+      "zh": "混水龙头如何工作？",
+      "desc": "Follow two streams through a tap and use a heat balance to predict the outlet temperature.",
+      "zh_desc": "观察冷热两股水汇合，用热量平衡预测出水温度。",
+      "params": {
+        "hot": {
+          "type": "num",
+          "default": 3,
+          "min": 0,
+          "max": 8,
+          "step": 0.25,
+          "label": "Warm stream",
+          "zh_label": "温水流量",
+          "unit": "L/min",
+          "zh_unit": "L/min",
+          "desc": "Warm stream (0–8 L/min)",
+          "zh_desc": "温水流量（0–8 L/min）"
+        },
+        "cool": {
+          "type": "num",
+          "default": 5,
+          "min": 0,
+          "max": 8,
+          "step": 0.25,
+          "label": "Cool stream",
+          "zh_label": "凉水流量",
+          "unit": "L/min",
+          "zh_unit": "L/min",
+          "desc": "Cool stream (0–8 L/min)",
+          "zh_desc": "凉水流量（0–8 L/min）"
+        }
+      },
+      "example": "hot: 3\ncool: 5"
+    },
+    "jack": {
+      "file": "things",
+      "group": "flow",
+      "title": "How can a small piston lift a big load?",
+      "zh": "小活塞怎么顶起大载荷？",
+      "desc": "Compare pressure, force and movement in two cylinders connected by a liquid.",
+      "zh_desc": "比较液体连通的两个缸内的压强、作用力和位移。",
+      "params": {
+        "ratio": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 5,
+          "step": 0.5,
+          "label": "Diameter ratio",
+          "zh_label": "直径比",
+          "unit": "×",
+          "zh_unit": "×",
+          "desc": "Diameter ratio (1–5 ×)",
+          "zh_desc": "直径比（1–5 ×）"
+        },
+        "force": {
+          "type": "int",
+          "default": 50,
+          "min": 10,
+          "max": 200,
+          "step": 5,
+          "label": "Input force",
+          "zh_label": "输入力",
+          "unit": "N",
+          "zh_unit": "N",
+          "desc": "Input force (10–200 N)",
+          "zh_desc": "输入力（10–200 N）"
+        },
+        "stroke": {
+          "type": "int",
+          "default": 90,
+          "min": 0,
+          "max": 120,
+          "step": 5,
+          "label": "Input travel",
+          "zh_label": "输入行程",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Input travel (0–120 mm)",
+          "zh_desc": "输入行程（0–120 mm）"
+        }
+      },
+      "example": "ratio: 3\nforce: 50\nstroke: 90"
+    },
+    "siphon": {
+      "file": "things",
+      "group": "flow",
+      "title": "Why can water flow over a rim?",
+      "zh": "水怎么能越过容器边缘？",
+      "desc": "Move the outlet of a filled tube and test which height drives a siphon.",
+      "zh_desc": "移动充满水的管子的出口，判断哪一个高度差驱动虹吸。",
+      "params": {
+        "drop": {
+          "type": "num",
+          "default": 0.8,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "label": "Outlet drop",
+          "zh_label": "出口落差",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Outlet drop (0–2 m)",
+          "zh_desc": "出口落差（0–2 m）"
+        },
+        "crest": {
+          "type": "num",
+          "default": 0.6,
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.1,
+          "label": "Crest above water",
+          "zh_label": "管顶高出水面",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Crest above water (0.1–1.5 m)",
+          "zh_desc": "管顶高出水面（0.1–1.5 m）"
+        }
+      },
+      "example": "drop: 0.8\ncrest: 0.6"
+    },
+    "kettle": {
+      "file": "things",
+      "group": "temperature",
+      "title": "Why does a kettle click off?",
+      "zh": "电水壶为什么会跳闸断电？",
+      "desc": "Follow electricity into the water and trace steam to the switch in a traditional automatic kettle.",
+      "zh_desc": "追踪电能传给水的过程，看看蒸汽如何触发传统电水壶的开关。",
+      "params": {
+        "amount": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 2,
+          "step": 0.05,
+          "label": "Water mass",
+          "zh_label": "水的质量",
+          "unit": "kg",
+          "zh_unit": "kg",
+          "desc": "Water mass (0.25–2 kg)",
+          "zh_desc": "水的质量（0.25–2 kg）"
+        },
+        "watts": {
+          "type": "int",
+          "default": 1800,
+          "min": 800,
+          "max": 2400,
+          "step": 100,
+          "label": "Rated power",
+          "zh_label": "额定功率",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Rated power (800–2400 W)",
+          "zh_desc": "额定功率（800–2400 W）"
+        },
+        "eff": {
+          "type": "int",
+          "default": 85,
+          "min": 60,
+          "max": 100,
+          "step": 1,
+          "label": "To water",
+          "zh_label": "传给水的比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "To water (60–100 %)",
+          "zh_desc": "传给水的比例（60–100 %）"
+        }
+      },
+      "example": "amount: 1\nwatts: 1800\neff: 85"
+    },
+    "fridge": {
+      "file": "things",
+      "group": "temperature",
+      "title": "Why is the back of a fridge warm?",
+      "zh": "冰箱背面为何发热？",
+      "desc": "Trace a refrigerant through four components and balance work, heat taken in and heat released.",
+      "zh_desc": "沿四个部件追踪制冷剂，核对输入功、吸热量与放热量。",
+      "params": {
+        "cool": {
+          "type": "int",
+          "default": 180,
+          "min": 40,
+          "max": 300,
+          "step": 10,
+          "label": "Heat removed",
+          "zh_label": "吸热功率",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Heat removed (40–300 W)",
+          "zh_desc": "吸热功率（40–300 W）"
+        },
+        "work": {
+          "type": "int",
+          "default": 90,
+          "min": 40,
+          "max": 180,
+          "step": 10,
+          "label": "Electric input",
+          "zh_label": "输入电功率",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Electric input (40–180 W)",
+          "zh_desc": "输入电功率（40–180 W）"
+        }
+      },
+      "example": "cool: 180\nwork: 90"
+    },
+    "thermostat": {
+      "file": "things",
+      "group": "temperature",
+      "title": "Why does a thermostat wait?",
+      "zh": "温控器为何要等一等？",
+      "desc": "Widen the gap between two switching temperatures and count the starts in a model room.",
+      "zh_desc": "调整两个开关温度之间的间隔，统计模拟房间内暖气的启动次数。",
+      "params": {
+        "centre": {
+          "type": "num",
+          "default": 21,
+          "min": 18,
+          "max": 24,
+          "step": 0.5,
+          "label": "Set point",
+          "zh_label": "设定温度",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Set point (18–24 °C)",
+          "zh_desc": "设定温度（18–24 °C）"
+        },
+        "band": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5,
+          "label": "Full band",
+          "zh_label": "温差带宽",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Full band (0.5–4 °C)",
+          "zh_desc": "温差带宽（0.5–4 °C）"
+        },
+        "outside": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Outside",
+          "zh_label": "室外",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Outside (0–15 °C)",
+          "zh_desc": "室外（0–15 °C）"
+        }
+      },
+      "example": "centre: 21\nband: 2\noutside: 8"
+    },
+    "battery": {
+      "file": "things",
+      "group": "electric",
+      "title": "What does a battery percentage mean?",
+      "zh": "电池百分比表示什么？",
+      "desc": "Convert charge and nominal voltage to an energy estimate and see how a changing load affects runtime.",
+      "zh_desc": "用电荷量和标称电压估算能量，观察负载变化如何影响续航。",
+      "params": {
+        "capacity": {
+          "type": "int",
+          "default": 4000,
+          "min": 1000,
+          "max": 6000,
+          "step": 100,
+          "label": "Rated charge",
+          "zh_label": "额定容量",
+          "unit": "mAh",
+          "zh_unit": "mAh",
+          "desc": "Rated charge (1000–6000 mAh)",
+          "zh_desc": "额定容量（1000–6000 mAh）"
+        },
+        "level": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Indicated charge",
+          "zh_label": "剩余电量",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Indicated charge (0–100 %)",
+          "zh_desc": "剩余电量（0–100 %）"
+        },
+        "power": {
+          "type": "num",
+          "default": 3,
+          "min": 0.5,
+          "max": 8,
+          "step": 0.25,
+          "label": "Average draw",
+          "zh_label": "平均功耗",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Average draw (0.5–8 W)",
+          "zh_desc": "平均功耗（0.5–8 W）"
+        }
+      },
+      "example": "capacity: 4000\nlevel: 75\npower: 3"
+    },
+    "dimmer": {
+      "file": "things",
+      "group": "electric",
+      "title": "How can a flashing LED look dimmer?",
+      "zh": "一闪一灭的灯怎么实现调光？",
+      "desc": "Change pulse width and frequency independently. Measure the time a light is on.",
+      "zh_desc": "分别调节脉宽和频率，测量灯的点亮时间。",
+      "params": {
+        "duty": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Duty cycle",
+          "zh_label": "占空比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Duty cycle (0–100 %)",
+          "zh_desc": "占空比（0–100 %）"
+        },
+        "freq": {
+          "type": "int",
+          "default": 400,
+          "min": 100,
+          "max": 1000,
+          "step": 50,
+          "label": "Frequency",
+          "zh_label": "频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Frequency (100–1000 Hz)",
+          "zh_desc": "频率（100–1000 Hz）"
+        }
+      },
+      "example": "duty: 40\nfreq: 400"
+    },
+    "motor": {
+      "file": "things",
+      "group": "electric",
+      "title": "What limits the speed of a motor?",
+      "zh": "电动机为什么不会越转越快？",
+      "desc": "Compare the applied voltage with the voltage generated by a spinning rotor and predict torque.",
+      "zh_desc": "比较电源电压与转子转动产生的电压，预测转矩。",
+      "params": {
+        "supply": {
+          "type": "num",
+          "default": 9,
+          "min": 3,
+          "max": 12,
+          "step": 0.5,
+          "label": "Supply",
+          "zh_label": "电源电压",
+          "unit": "V",
+          "zh_unit": "V",
+          "desc": "Supply (3–12 V)",
+          "zh_desc": "电源电压（3–12 V）"
+        },
+        "speed": {
+          "type": "int",
+          "default": 200,
+          "min": 0,
+          "max": 300,
+          "step": 10,
+          "label": "Rotation rate",
+          "zh_label": "角速度",
+          "unit": "rad/s",
+          "zh_unit": "rad/s",
+          "desc": "Rotation rate (0–300 rad/s)",
+          "zh_desc": "角速度（0–300 rad/s）"
+        }
+      },
+      "example": "supply: 9\nspeed: 200"
+    },
+    "lens": {
+      "file": "things",
+      "group": "waves",
+      "title": "How does a camera focus?",
+      "zh": "相机怎样对焦？",
+      "desc": "Trace two rays through a thin lens. Move the subject and find where the sensor belongs.",
+      "zh_desc": "追踪穿过薄透镜的两条光线，移动物体，找出感光面的位置。",
+      "params": {
+        "object": {
+          "type": "int",
+          "default": 180,
+          "min": 100,
+          "max": 400,
+          "step": 5,
+          "label": "Object distance",
+          "zh_label": "物距",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Object distance (100–400 mm)",
+          "zh_desc": "物距（100–400 mm）"
+        },
+        "focal": {
+          "type": "int",
+          "default": 50,
+          "min": 20,
+          "max": 60,
+          "step": 1,
+          "label": "Focal length",
+          "zh_label": "焦距",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Focal length (20–60 mm)",
+          "zh_desc": "焦距（20–60 mm）"
+        },
+        "sensor": {
+          "type": "int",
+          "default": 69,
+          "min": 20,
+          "max": 150,
+          "step": 1,
+          "label": "Sensor distance",
+          "zh_label": "感光面距离",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Sensor distance (20–150 mm)",
+          "zh_desc": "感光面距离（20–150 mm）"
+        }
+      },
+      "example": "object: 180\nfocal: 50\nsensor: 69"
+    },
+    "aperture": {
+      "file": "things",
+      "group": "waves",
+      "title": "Why does a smaller f-number let in more light?",
+      "zh": "为什么光圈数越小进光越多？",
+      "desc": "Change aperture and exposure time to match the light collected in a reference shot.",
+      "zh_desc": "调节光圈和曝光时间，使进光量与参照照片相同。",
+      "params": {
+        "fstop": {
+          "type": "num",
+          "default": 4,
+          "min": 2,
+          "max": 16,
+          "step": 0.1,
+          "label": "F-number",
+          "zh_label": "光圈数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "F-number (2–16)",
+          "zh_desc": "光圈数（2–16）"
+        },
+        "duration": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "label": "Exposure time",
+          "zh_label": "曝光时间",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Exposure time (1–40 ms)",
+          "zh_desc": "曝光时间（1–40 ms）"
+        }
+      },
+      "example": "fstop: 4\nduration: 8"
+    },
+    "shutter": {
+      "file": "things",
+      "group": "waves",
+      "title": "Why do fan blades bend in a photograph?",
+      "zh": "为何照片中的扇叶是弯的？",
+      "desc": "Compare an instantaneous exposure with a sensor that records successive rows at different times.",
+      "zh_desc": "比较瞬间曝光和逐行曝光时扇叶的形状。",
+      "params": {
+        "rpm": {
+          "type": "int",
+          "default": 900,
+          "min": -1800,
+          "max": 1800,
+          "step": 30,
+          "label": "Fan speed",
+          "zh_label": "扇叶转速",
+          "unit": "rpm",
+          "zh_unit": "转/分",
+          "desc": "Fan speed (-1800–1800 rpm)",
+          "zh_desc": "扇叶转速（-1800–1800 转/分）"
+        },
+        "scan": {
+          "type": "num",
+          "default": 16,
+          "min": 0,
+          "max": 35,
+          "step": 0.5,
+          "label": "Frame scan",
+          "zh_label": "全幅扫描",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Frame scan (0–35 ms)",
+          "zh_desc": "全幅扫描（0–35 ms）"
+        },
+        "angle": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 120,
+          "step": 1,
+          "label": "Initial angle",
+          "zh_label": "初始角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Initial angle (0–120 °)",
+          "zh_desc": "初始角度（0–120 °）"
+        }
+      },
+      "example": "rpm: 900\nscan: 16\nangle: 20"
+    },
+    "speaker": {
+      "file": "things",
+      "group": "waves",
+      "title": "How does a loudspeaker move air?",
+      "zh": "扬声器怎样推动空气？",
+      "desc": "Compare cone motion with sound travelling through the air. See why individual particles stay nearby.",
+      "zh_desc": "比较纸盆运动与声音传播，观察空气质点为什么只在原处附近往复。",
+      "params": {
+        "freq": {
+          "type": "int",
+          "default": 340,
+          "min": 100,
+          "max": 800,
+          "step": 10,
+          "label": "Frequency",
+          "zh_label": "频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Frequency (100–800 Hz)",
+          "zh_desc": "频率（100–800 Hz）"
+        },
+        "amplitude": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Excursion",
+          "zh_label": "振幅",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Excursion (0–100 %)",
+          "zh_desc": "振幅（0–100 %）"
+        }
+      },
+      "example": "freq: 340\namplitude: 75"
+    },
+    "sampling": {
+      "file": "things",
+      "group": "waves",
+      "title": "How does a microphone store a wave?",
+      "zh": "麦克风怎样记录波形？",
+      "desc": "Sample a pure tone at regular intervals and look for a second tone that fits the same points.",
+      "zh_desc": "等间隔采样一个纯音，寻找经过相同采样点的另一个纯音。",
+      "params": {
+        "tone": {
+          "type": "int",
+          "default": 1300,
+          "min": 100,
+          "max": 1900,
+          "step": 50,
+          "label": "Tone",
+          "zh_label": "纯音频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Tone (100–1900 Hz)",
+          "zh_desc": "纯音频率（100–1900 Hz）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 2000,
+          "min": 1000,
+          "max": 5000,
+          "step": 100,
+          "label": "Sample rate",
+          "zh_label": "采样率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Sample rate (1000–5000 Hz)",
+          "zh_desc": "采样率（1000–5000 Hz）"
+        }
+      },
+      "example": "tone: 1300\nrate: 2000"
+    },
+    "quiet": {
+      "file": "things",
+      "group": "waves",
+      "title": "Where does the noise go in noise-cancelling headphones?",
+      "zh": "降噪耳机里的噪声去哪儿了？",
+      "desc": "Add a second sound at one ear and measure the residual when amplitude or timing is wrong.",
+      "zh_desc": "在一只耳朵处叠加第二道声波，测量振幅或时序不准时的残余声。",
+      "params": {
+        "gain": {
+          "type": "int",
+          "default": 100,
+          "min": 0,
+          "max": 150,
+          "step": 5,
+          "label": "Anti-noise level",
+          "zh_label": "抵消声振幅",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Anti-noise level (0–150 %)",
+          "zh_desc": "抵消声振幅（0–150 %）"
+        },
+        "delay": {
+          "type": "num",
+          "default": 0.25,
+          "min": 0,
+          "max": 2,
+          "step": 0.05,
+          "label": "Extra delay",
+          "zh_label": "额外延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Extra delay (0–2 ms)",
+          "zh_desc": "额外延迟（0–2 ms）"
+        },
+        "freq": {
+          "type": "int",
+          "default": 300,
+          "min": 100,
+          "max": 1000,
+          "step": 25,
+          "label": "Noise frequency",
+          "zh_label": "噪声频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Noise frequency (100–1000 Hz)",
+          "zh_desc": "噪声频率（100–1000 Hz）"
+        }
+      },
+      "example": "gain: 100\ndelay: 0.25\nfreq: 300"
+    },
+    "touch": {
+      "file": "things",
+      "group": "sensing",
+      "title": "How does a screen find your fingertip?",
+      "zh": "屏幕怎么找到指尖？",
+      "desc": "Move a fingertip over a grid of sensing electrodes and estimate its centre from a patch of readings.",
+      "zh_desc": "让指尖在电极网格上移动，根据一片读数估计触点中心。",
+      "params": {
+        "x": {
+          "type": "num",
+          "default": 3.3,
+          "min": 0,
+          "max": 8,
+          "step": 0.1,
+          "label": "Horizontal",
+          "zh_label": "横坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal (0–8)",
+          "zh_desc": "横坐标（0–8）"
+        },
+        "y": {
+          "type": "num",
+          "default": 1.8,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Vertical",
+          "zh_label": "纵坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical (0–5)",
+          "zh_desc": "纵坐标（0–5）"
+        },
+        "size": {
+          "type": "num",
+          "default": 0.8,
+          "min": 0.3,
+          "max": 1.5,
+          "step": 0.1,
+          "label": "Spread",
+          "zh_label": "扩散宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Spread (0.3–1.5)",
+          "zh_desc": "扩散宽度（0.3–1.5）"
+        }
+      },
+      "example": "x: 3.3\ny: 1.8\nsize: 0.8"
+    },
+    "pixel": {
+      "file": "things",
+      "group": "sensing",
+      "title": "How can three tiny lights make yellow?",
+      "zh": "三盏小灯怎么合成黄色？",
+      "desc": "Magnify red, green and blue subpixels, then compare their combined colour with the individual channels.",
+      "zh_desc": "放大红绿蓝子像素，比较单个通道和混合后的颜色。",
+      "params": {
+        "red": {
+          "type": "int",
+          "default": 245,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "Red",
+          "zh_label": "红",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Red (0–255)",
+          "zh_desc": "红（0–255）"
+        },
+        "green": {
+          "type": "int",
+          "default": 195,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "Green",
+          "zh_label": "绿",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Green (0–255)",
+          "zh_desc": "绿（0–255）"
+        },
+        "blue": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "Blue",
+          "zh_label": "蓝",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blue (0–255)",
+          "zh_desc": "蓝（0–255）"
+        }
+      },
+      "example": "red: 245\ngreen: 195\nblue: 40"
+    },
+    "tilt": {
+      "file": "things",
+      "group": "sensing",
+      "title": "How does a phone know which way is up?",
+      "zh": "手机如何识别方向？",
+      "desc": "Tilt a phone at rest, then introduce horizontal acceleration and see when the estimate fails.",
+      "zh_desc": "先倾斜静止的手机，再加入水平加速度，观察角度估计的偏差。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 30,
+          "min": -80,
+          "max": 80,
+          "step": 1,
+          "label": "True tilt",
+          "zh_label": "实际倾角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "True tilt (-80–80 °)",
+          "zh_desc": "实际倾角（-80–80 °）"
+        },
+        "push": {
+          "type": "num",
+          "default": 0,
+          "min": -0.8,
+          "max": 0.8,
+          "step": 0.05,
+          "label": "Horizontal bias",
+          "zh_label": "水平附加分量",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Horizontal bias (-0.8–0.8 g)",
+          "zh_desc": "水平附加分量（-0.8–0.8 g）"
+        }
+      },
+      "example": "angle: 30\npush: 0"
+    },
+    "echo": {
+      "file": "things",
+      "group": "sensing",
+      "title": "How does a parking sensor measure a gap?",
+      "zh": "倒车雷达怎么测距？",
+      "desc": "Send out a sound pulse and time its round trip to a wall.",
+      "zh_desc": "发出声脉冲，测量它往返墙面的时间。",
+      "params": {
+        "gap": {
+          "type": "num",
+          "default": 1.7,
+          "min": 0.2,
+          "max": 3,
+          "step": 0.05,
+          "label": "Gap",
+          "zh_label": "距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Gap (0.2–3 m)",
+          "zh_desc": "距离（0.2–3 m）"
+        },
+        "speed": {
+          "type": "int",
+          "default": 340,
+          "min": 320,
+          "max": 360,
+          "step": 1,
+          "label": "Sound speed",
+          "zh_label": "声速",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Sound speed (320–360 m/s)",
+          "zh_desc": "声速（320–360 m/s）"
+        }
+      },
+      "example": "gap: 1.7\nspeed: 340"
+    },
+    "quartz": {
+      "file": "things",
+      "group": "sensing",
+      "title": "Why do two clocks drift apart?",
+      "zh": "两只钟为何渐渐走岔？",
+      "desc": "Count oscillations in a quartz watch and accumulate the effect of a small frequency error.",
+      "zh_desc": "数一数石英表的振荡周期，观察微小频率误差如何累积。",
+      "params": {
+        "error": {
+          "type": "int",
+          "default": 15,
+          "min": -40,
+          "max": 40,
+          "step": 1,
+          "label": "Rate error",
+          "zh_label": "频率误差",
+          "unit": "ppm",
+          "zh_unit": "ppm",
+          "desc": "Rate error (-40–40 ppm)",
+          "zh_desc": "频率误差（-40–40 ppm）"
+        },
+        "days": {
+          "type": "int",
+          "default": 30,
+          "min": 1,
+          "max": 90,
+          "step": 1,
+          "label": "Elapsed days",
+          "zh_label": "天数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Elapsed days (1–90)",
+          "zh_desc": "天数（1–90）"
+        }
+      },
+      "example": "error: 15\ndays: 30"
+    },
+    "gps": {
+      "file": "things",
+      "group": "sensing",
+      "title": "How does GPS use a fourth satellite?",
+      "zh": "卫星定位为什么常要第四颗卫星？",
+      "desc": "Correct a common clock offset in a flat map of ranges, then add the missing dimension.",
+      "zh_desc": "在平面测距图上校正共同的时钟偏差，再思考增加高度维会怎样。",
+      "params": {
+        "bias": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Clock bias",
+          "zh_label": "时钟偏差",
+          "unit": "µs",
+          "zh_unit": "µs",
+          "desc": "Clock bias (0–5 µs)",
+          "zh_desc": "时钟偏差（0–5 µs）"
+        },
+        "fix": {
+          "type": "num",
+          "default": 0,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Correction",
+          "zh_label": "校正量",
+          "unit": "µs",
+          "zh_unit": "µs",
+          "desc": "Correction (0–5 µs)",
+          "zh_desc": "校正量（0–5 µs）"
+        }
+      },
+      "example": "bias: 2\nfix: 0"
+    },
+    "stopping": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Why does stopping distance grow so fast?",
+      "zh": "停车距离为什么增长得这么快？",
+      "desc": "Separate the distance covered during a delay from the distance under steady braking.",
+      "zh_desc": "分别计算反应期间和匀减速期间行驶的距离。",
+      "params": {
+        "speed": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 120,
+          "step": 5,
+          "label": "Initial speed",
+          "zh_label": "初速度",
+          "unit": "km/h",
+          "zh_unit": "km/h",
+          "desc": "Initial speed (10–120 km/h)",
+          "zh_desc": "初速度（10–120 km/h）"
+        },
+        "wait": {
+          "type": "num",
+          "default": 1,
+          "min": 0.2,
+          "max": 2,
+          "step": 0.1,
+          "label": "Delay",
+          "zh_label": "反应时间",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Delay (0.2–2 s)",
+          "zh_desc": "反应时间（0.2–2 s）"
+        },
+        "decel": {
+          "type": "num",
+          "default": 5,
+          "min": 2,
+          "max": 9,
+          "step": 0.5,
+          "label": "Deceleration",
+          "zh_label": "减速度",
+          "unit": "m/s²",
+          "zh_unit": "m/s²",
+          "desc": "Deceleration (2–9 m/s²)",
+          "zh_desc": "减速度（2–9 m/s²）"
+        }
+      },
+      "example": "speed: 60\nwait: 1\ndecel: 5"
+    },
+    "abs": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Why do anti-lock brakes release pressure?",
+      "zh": "防抱死系统为什么要减小制动压力？",
+      "desc": "Compare wheel and vehicle speeds and read a schematic grip curve as slip changes.",
+      "zh_desc": "比较车轮周速与车速，观察示意附着曲线随滑移率的变化。",
+      "params": {
+        "speed": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "label": "Road speed",
+          "zh_label": "车速",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Road speed (5–30 m/s)",
+          "zh_desc": "车速（5–30 m/s）"
+        },
+        "slip": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Slip",
+          "zh_label": "滑移率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Slip (0–100 %)",
+          "zh_desc": "滑移率（0–100 %）"
+        }
+      },
+      "example": "speed: 20\nslip: 20"
+    },
+    "regen": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Can a car recover all its braking energy?",
+      "zh": "制动能量能全部收回吗？",
+      "desc": "Track kinetic energy through a motor and battery subject to a charging limit.",
+      "zh_desc": "追踪动能经电机传给电池的过程，观察充电功率限制的影响。",
+      "params": {
+        "speed": {
+          "type": "int",
+          "default": 72,
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "label": "Initial speed",
+          "zh_label": "初速度",
+          "unit": "km/h",
+          "zh_unit": "km/h",
+          "desc": "Initial speed (10–100 km/h)",
+          "zh_desc": "初速度（10–100 km/h）"
+        },
+        "seconds": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "label": "Braking time",
+          "zh_label": "制动时间",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Braking time (2–20 s)",
+          "zh_desc": "制动时间（2–20 s）"
+        },
+        "limit": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Charge limit",
+          "zh_label": "充电上限",
+          "unit": "kW",
+          "zh_unit": "kW",
+          "desc": "Charge limit (0–100 kW)",
+          "zh_desc": "充电上限（0–100 kW）"
+        }
+      },
+      "example": "speed: 72\nseconds: 6\nlimit: 40"
+    },
+    "queue": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Why does the last bit of capacity matter?",
+      "zh": "为何剩余服务能力如此重要？",
+      "desc": "Model a single checkout with random arrivals and see what happens as demand approaches capacity.",
+      "zh_desc": "模拟随机到达的单个收银台，看看需求接近服务能力时会发生什么。",
+      "params": {
+        "arrivals": {
+          "type": "int",
+          "default": 36,
+          "min": 10,
+          "max": 60,
+          "step": 1,
+          "label": "Arrivals per hour",
+          "zh_label": "每小时到达",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Arrivals per hour (10–60)",
+          "zh_desc": "每小时到达（10–60）"
+        },
+        "service": {
+          "type": "int",
+          "default": 45,
+          "min": 30,
+          "max": 75,
+          "step": 1,
+          "label": "Served per hour",
+          "zh_label": "每小时可服务",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Served per hour (30–75)",
+          "zh_desc": "每小时可服务（30–75）"
+        }
+      },
+      "example": "arrivals: 36\nservice: 45"
+    },
+    "buses": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Why do buses arrive in pairs?",
+      "zh": "公交车为何扎堆到站？",
+      "desc": "Delay one bus, add waiting passengers and compare gaps at successive stops.",
+      "zh_desc": "让一辆车晚点，计入候车乘客，比较沿途各站的发车间隔。",
+      "params": {
+        "delay": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 0.1,
+          "label": "Initial delay",
+          "zh_label": "初始晚点",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Initial delay (0–3 min)",
+          "zh_desc": "初始晚点（0–3 min）"
+        },
+        "arrivals": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 0.25,
+          "label": "Riders per minute",
+          "zh_label": "每分钟乘客数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Riders per minute (0–5)",
+          "zh_desc": "每分钟乘客数（0–5）"
+        },
+        "hold": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 60,
+          "step": 5,
+          "label": "Holding strength",
+          "zh_label": "调节强度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Holding strength (0–60 %)",
+          "zh_desc": "调节强度（0–60 %）"
+        }
+      },
+      "example": "delay: 1\narrivals: 2\nhold: 0"
+    },
+    "signals": {
+      "file": "things",
+      "group": "mobility",
+      "title": "Can one green light lead to another?",
+      "zh": "如何让下一个路口也是绿灯？",
+      "desc": "Put three signals on a time–distance diagram and adjust the offset to find a green wave.",
+      "zh_desc": "在时空图上布置三个信号灯，调整相位差，寻找绿波通行条件。",
+      "params": {
+        "speed": {
+          "type": "int",
+          "default": 36,
+          "min": 20,
+          "max": 60,
+          "step": 1,
+          "label": "Travel speed",
+          "zh_label": "行驶速度",
+          "unit": "km/h",
+          "zh_unit": "km/h",
+          "desc": "Travel speed (20–60 km/h)",
+          "zh_desc": "行驶速度（20–60 km/h）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 59,
+          "step": 1,
+          "label": "Offset per block",
+          "zh_label": "每段相位差",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Offset per block (0–59 s)",
+          "zh_desc": "每段相位差（0–59 s）"
+        },
+        "depart": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 59,
+          "step": 1,
+          "label": "Departure",
+          "zh_label": "出发时刻",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Departure (0–59 s)",
+          "zh_desc": "出发时刻（0–59 s）"
+        }
+      },
+      "example": "speed: 36\noffset: 15\ndepart: 5"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "salts",
+  "title": "Carbonates and salts",
+  "full_title": "Carbonates, Sulphates, Halides and Phosphates",
+  "area": "mineral",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "bench"
+  ],
+  "next": [],
+  "tagline": "Which part of the formula gives the clue?",
+  "summary": "Compare carbonate fragments, account for structural water, turn halide coordination groups and interpret the anion sites of apatite. A blue and green copper specimen brings several lines of evidence together.",
+  "overview": [
+    "A colourless rhombohedron, a white tabular crystal and a pale cube can belong to minerals built around different kinds of negative ion. Recognising the anion group narrows the question. The cations, water content and arrangement of sites then help distinguish members of a group.",
+    "Use model formulae and archived observations throughout. A number in a bulk analysis can represent several minerals at once. Work out what a ratio predicts in the simplest case, then look deliberately for a second explanation."
+  ],
+  "outcomes": [
+    "Relate calcite and dolomite proportions to two different analytical ratios.",
+    "Calculate water mass in calcium sulphates and compare a barium sulphate.",
+    "Reconcile halide coordination numbers with formula ratios.",
+    "Describe an apatite composition by its channel occupants.",
+    "Account for copper, carbon and water in an ideal replacement model."
+  ],
+  "chapters": [
+    {
+      "slug": "carbonate",
+      "title": "Calcite and dolomite in one sample",
+      "summary": "Combine two carbonate formulae and compare the proportion of dolomite with bulk magnesium ratios.",
+      "requires": [
+        "bench/density"
+      ]
+    },
+    {
+      "slug": "sulphate",
+      "title": "The water in gypsum",
+      "summary": "Compare four sulphate formulae and estimate the water mass in a virtual sample.",
+      "requires": [
+        "salts/carbonate"
+      ]
+    },
+    {
+      "slug": "halides",
+      "title": "Cubes, octahedra and halides",
+      "summary": "Turn the nearest-neighbour groups around both ionic species in halite and fluorite.",
+      "requires": [
+        "salts/sulphate"
+      ]
+    },
+    {
+      "slug": "phosphate",
+      "title": "Apatite and its channels",
+      "summary": "Fill ten channel positions with fluoride, chloride and hydroxyl and compare their contributions.",
+      "requires": [
+        "salts/halides"
+      ]
+    },
+    {
+      "slug": "copper",
+      "title": "When malachite follows azurite",
+      "summary": "Trace copper and carbon through a balanced conversion and compare groups of blue and green formula units.",
+      "requires": [
+        "salts/phosphate"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1792,
+      "title": "A name for dolomitic rock",
+      "detail": "Nicolas Théodore de Saussure uses the name dolomie in honour of Déodat de Dolomieu."
+    },
+    {
+      "year": 1914,
+      "title": "An early fluorite structure",
+      "detail": "William Lawrence Bragg determines the crystal structure of calcium fluoride in the early years of X-ray crystallography."
+    },
+    {
+      "year": 1930,
+      "title": "Two studies of fluorapatite",
+      "detail": "Náray-Szabó and Mehmel independently report determinations of the structure of fluorapatite."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Dolomite](https://commonminerals.esci.umn.edu/minerals-f/dolomite)",
+      "authors": "University of Minnesota",
+      "note": "Compare dolomite and calcite records, especially the overlap in cleavage habit."
+    },
+    {
+      "title": "[Gypsum](https://handbookofmineralogy.org/pdfs/gypsum.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Read a mineral data sheet for a hydrated calcium sulphate."
+    },
+    {
+      "title": "[Baryte](https://handbookofmineralogy.org/pdfs/baryte.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Compare the density of a barium-bearing sulphate with the calcium minerals."
+    },
+    {
+      "title": "[The fluorite structure](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_%28Housecroft%29/06%3A_Structures_and_Energetics_of_Metallic_and_Ionic_solids/6.11%3A_Ionic_Lattices/6.11C%3A_Structure_-_Fluorite_%28CaF%29)",
+      "authors": "Chemistry LibreTexts",
+      "note": "Examine the different coordination of calcium and fluoride."
+    },
+    {
+      "title": "[Fluorapatite](https://handbookofmineralogy.org/pdfs/fluorapatite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Connect a phosphate formula with its structural and optical records."
+    },
+    {
+      "title": "[Azurite](https://handbookofmineralogy.org/pdfs/azurite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Check the copper carbonate formula and its associated minerals."
+    }
+  ]
+}

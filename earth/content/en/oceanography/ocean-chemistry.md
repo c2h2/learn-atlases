@@ -2,14 +2,14 @@ Seawater holds $38{,}000$ gigatonnes of dissolved inorganic carbon — sixty tim
 
 ## The carbonate system
 
-::: definition The four-carbon system and its two controls {#def-carb}
-Dissolved inorganic carbon exists in three inorganic species in acid–base equilibrium, plus dissolved organic carbon:
+::: definition Dissolved inorganic carbon and alkalinity {#def-carb}
+Dissolved inorganic carbon (DIC) includes three forms in acid–base equilibrium. Dissolved organic carbon is counted separately.
 $$
 \mathrm{CO_2^{*} \rightleftharpoons HCO_3^{-} \rightleftharpoons CO_3^{2-}}, \qquad K_1^{*} = \frac{[\mathrm{H^{+}}][\mathrm{HCO_3^{-}}]}{[\mathrm{CO_2^{*}}]}, \qquad K_2 = \frac{[\mathrm{H^{+}}][\mathrm{CO_3^{2-}}]}{[\mathrm{HCO_3^{-}}]}
 $$
-with $K_1^{*} \approx 1.5\times10^{-6}$ and $K_2 \approx 1.0\times10^{-9}$ at 25 °C and $S = 35$, so at the natural seawater pH of 8.1 the split is roughly $1\% : 88\% : 11\%$. Because $K_2/K_1^{*} \approx 7\times10^{-4}$, the ocean sits on the second dissociation — the bicarbonate/carbonate pair — which is exactly the pH at which a solution resists acid most strongly. That is not a coincidence; it is the carbonate compensation depth writing itself into surface chemistry over half a million years.
+Using $K_1^{*} \approx 1.5\times10^{-6}$ and $K_2 \approx 1.0\times10^{-9}$ at 25 °C and $S = 35$, a pH of 8.1 gives approximate fractions of $0.47\%$, $88.40\%$ and $11.13\%$, respectively. As pH falls, the ratio $[\mathrm{CO_3^{2-}}]/[\mathrm{HCO_3^-}]=K_2/[\mathrm{H^+}]$ falls too.
 
-Two conservative measurements fix the whole system, and any two of {DIC, TA, pH, pCO₂, [CO₃²⁻]} give the other three:
+For known temperature, salinity, pressure and other relevant solutes, a suitable pair of independent measurements such as dissolved inorganic carbon and total alkalinity constrains the carbonate system.
 
 - Dissolved inorganic carbon $\mathrm{DIC} = [\mathrm{CO_2^{*}}] + [\mathrm{HCO_3^{-}}] + [\mathrm{CO_3^{2-}}]$, typically $1950$–$2250\ \mu\mathrm{mol\,kg^{-1}}$, rising with depth as organic matter respires.
 - Total alkalinity $\mathrm{TA} = [\mathrm{HCO_3^{-}}] + 2[\mathrm{CO_3^{2-}}] + [\mathrm{B(OH)_4^{-}}] + [\mathrm{OH^{-}}] - [\mathrm{H^{+}}] - [\mathrm{HSO_4^{-}}] - \cdots$, typically $2300$–$2400\ \mu\mathrm{mol\,kg^{-1}}$ — the excess of proton acceptors over donors, set by river input of bicarbonate and removed by calcium carbonate burial.
@@ -18,7 +18,7 @@ The single most important derived number is the Revelle factor,
 $$
 R = \frac{\Delta\mathrm{pCO_2}/\mathrm{pCO_2}}{\Delta\mathrm{DIC}/\mathrm{DIC}} \approx 10\text{–}17\ \text{(surface), higher still in the deep},
 $$
-the degree to which the buffer amplifies a carbon addition into a partial pressure change. $R = 15$ means that adding one per cent of the DIC raises pCO₂ by fifteen per cent. The buffer is what lets the ocean hold fifty times the atmosphere's carbon at a pCO₂ near equilibrium — and the same buffer is why adding carbon to it costs nine tenths of the added carbon back out again at the surface. $R$ falls with rising temperature and rising alkalinity, and rises as the ocean takes up more carbon — which is a positive feedback on every emission scenario.
+This is the local fractional response of seawater pCO₂ to a fractional change in DIC at fixed alkalinity, temperature and salinity. For $R=15$, a small 1% increase in DIC would raise pCO₂ by about 15%. The factor varies as the chemistry changes.
 :::
 
 ::: definition Saturation, the compensation depth and the pumps {#def-saturation}
@@ -77,7 +77,7 @@ $$
 \frac{\Delta\mathrm{pCO_2}}{\mathrm{pCO_2}} = R\,\frac{\Delta\mathrm{DIC}}{\mathrm{DIC}} = 15\times\frac{100}{2100} = 0.714
 \quad\Longrightarrow\quad \mathrm{pCO_2} = 280\times1.714 = 480\ \mu\mathrm{atm}.
 $$
-A 4.8-per-cent addition of carbon produces a seventy-one-per-cent increase in partial pressure. Since the air–sea flux is proportional to $\Delta\mathrm{pCO_2}$, the ocean would have had to hold all $100$ µmol kg⁻¹ at a pCO₂ of $480$ — nearly double the atmosphere — which is impossible. Most of the added carbon is therefore left in the atmosphere. The inventory ratio follows: the same $100$ µmol kg⁻¹ would raise atmospheric CO₂ by only about $20$ µatm if the ocean were unbuffered, and by $100$ µatm or more once the Revelle buffering is imposed — which is why the airborne fraction of fossil emissions is forty-five per cent and not ten.
+In the constant-factor approximation, a 4.8% addition to DIC raises partial pressure by about 71%. If the water had to remain at its original pCO₂ with the same temperature, salinity and alkalinity, the model would allow no net increase in DIC. Water at 480 µatm can exist, but in contact with air at 280 µatm it tends to release CO₂. Calculating the share of emissions left in the atmosphere requires a wider carbon budget.
 
 The Revelle factor is not constant. It is $8$–$10$ in warm, alkaline, oligotrophic subtropical water and $15$–$18$ in cold, nutrient-rich polar water, and it rises as the ocean ages chemically. The global mean has risen from $\sim 10$ preindustrial to $\sim 12$ today, and models put it at $14$–$16$ by 2100 — meaning the fraction of emissions the ocean absorbs declines with every tonne emitted. This is the carbon-cycle feedback, and it is already detectable as a falling fractional uptake in the surface ocean $\mathrm{pCO_2}$ time series at Bermuda, Hawaii, ALOHA and the SOCAT transects.
 :::
@@ -86,7 +86,7 @@ The Revelle factor is not constant. It is $8$–$10$ in warm, alkaline, oligotro
 ::: example Carbonate speciation from alkalinity and DIC {#ex-speciation}
 A surface sample has $\mathrm{DIC} = 2020\ \mu\mathrm{mol\,kg^{-1}}$, $\mathrm{TA} = 2440\ \mu\mathrm{mol\,kg^{-1}}$, $[\mathrm{B(OH)_4^{-}}] = 200\ \mu\mathrm{mol\,kg^{-1}}$ and $[\mathrm{CO_2^{*}}] = 10\ \mu\mathrm{mol\,kg^{-1}}$. Find $[\mathrm{CO_3^{2-}}]$ and $[\mathrm{HCO_3^{-}}]$, and the saturation state if the saturation $[\mathrm{CO_3^{2-}}]$ is $55\ \mu\mathrm{mol\,kg^{-1}}$.
 ::: solution
-Dropping borate, sulphate and hydroxide from the alkalinity definition leaves two equations,
+Subtract the specified borate contribution from total alkalinity and neglect the remaining minor terms. The two equations in micromoles per kilogram are
 $$
 [\mathrm{HCO_3^{-}}] + [\mathrm{CO_3^{2-}}] = 2020 - 10 = 2010
 $$
@@ -97,7 +97,7 @@ whose **difference** gives $[\mathrm{CO_3^{2-}}] = 230$ and $[\mathrm{HCO_3^{-}}
 $$
 \Omega = \frac{230}{55} = 4.2 .
 $$
-The arithmetic is trivial; the point is what the numbers mean. Ninety per cent of the ocean's carbon is bicarbonate, which cannot outgas without first being protonated to CO₂, and carbonate is only eleven per cent of the total. Acidifying the ocean converts carbonate into bicarbonate, and that is the whole of ocean acidification — not the addition of acid, but the consumption of the base that made the ocean a buffer.
+In this example bicarbonate accounts for about 88.1% of the DIC, carbonate 11.4% and dissolved CO₂ including carbonic acid 0.5%. Adding CO₂ at fixed alkalinity shifts the balance towards bicarbonate and lowers carbonate saturation.
 
 The $\Omega = 4.2$ is a modern preindustrial-like surface value. At $\mathrm{pCO_2} = 560\ \mu\mathrm{atm}$ the same alkalinity gives $[\mathrm{CO_3^{2-}}] \approx 190$ and $\Omega \approx 3.4$; at $\mathrm{pCO_2} = 950$ it gives $\sim 150$ and $\Omega \approx 2.7$. Every calcifying organism in the surface ocean must pump against a thermodynamic gradient that weakens by twenty per cent per doubling of CO₂, and the cost of calcification rises accordingly.
 :::
@@ -181,7 +181,7 @@ The Revelle factor $R = (\Delta\mathrm{pCO_2}/\mathrm{pCO_2})/(\Delta\mathrm{DIC
 ::: exercise The Revelle response {level=1 check="540"}
 Water with $\mathrm{DIC} = 2050\ \mu\mathrm{mol\,kg^{-1}}$ and $\mathrm{pCO_2} = 400\ \mu\mathrm{atm}$ takes up $60\ \mu\mathrm{mol\,kg^{-1}}$ of anthropogenic carbon. With $R = 12$, find the new $\mathrm{pCO_2}$.
 ::: solution
-$\Delta\mathrm{pCO_2}/\mathrm{pCO_2} = 12\times60/2050 = 0.35$, so $\mathrm{pCO_2} = 540\ \mu\mathrm{atm}$. The water is now above the atmosphere and outgasses — which is the mechanism of the falling uptake efficiency: as the ocean ages chemically, its surface $\mathrm{pCO_2}$ rises faster than the atmosphere's, and the fractional sink declines.
+$\Delta\mathrm{pCO_2}/\mathrm{pCO_2} = 12\times60/2050 = 0.35$, so $\mathrm{pCO_2} = 540\ \mu\mathrm{atm}$. If the air remains at 400 µatm, the gradient favours release to the air. The actual direction depends on the atmospheric partial pressure.
 :::
 :::
 

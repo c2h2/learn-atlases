@@ -1,0 +1,75 @@
+{
+  "title": "分镜与动态分镜",
+  "full_title": "分镜与动态分镜",
+  "tagline": "让相邻的分镜在剪接后依然读得懂",
+  "chapters": [
+    {
+      "title": "选择画幅",
+      "summary": "比较同一栈桥在方形、宽屏和超宽画幅下的裁切。"
+    },
+    {
+      "title": "景别与重点",
+      "summary": "改变灯在画面中所占的比例，取舍环境和细节。"
+    },
+    {
+      "title": "越轴与方向",
+      "summary": "移动两个机位，观察跨过动作轴线时银幕方向如何改变。"
+    },
+    {
+      "title": "视线匹配",
+      "summary": "跟踪横向和纵向视线，比较注视镜头及其反打。"
+    },
+    {
+      "title": "从画格到动态分镜",
+      "summary": "以每秒 24 帧播放三个分镜画格，调节切换前的停顿。"
+    }
+  ],
+  "summary": "将文字变成连续的视点。清晰的画格能交代地点、方向与看下一格的理由。",
+  "overview": [
+    "观众得把搭扣和全景中的小车联系起来，搭扣特写才有用。先用明暗块面画动作，再逐一改变画幅、表观尺寸和视线，避免用细节掩盖问题。",
+    "把画格放到每秒 24 帧的时间线上。请同伴在切镜后立即指出渡船。若寻找时间太长，先试另一种构图，再考虑延长镜头。"
+  ],
+  "outcomes": [
+    "按固定高度比较裁切。",
+    "预判轮廓越过画框的范围。",
+    "保持或有意反转银幕方向。",
+    "衔接视线和目标。",
+    "编排并计时动态分镜。"
+  ],
+  "history": [
+    {
+      "title": "直接在视窗批注",
+      "detail": "约书亚·梁为 Blender 的三维视窗实现了蜡笔批注。导演与布局师可以在预定视图上作画，直接讨论同一个画面位置。"
+    },
+    {
+      "title": "用绘画工具制作短片",
+      "detail": "Blender 项目发布短片《英雄》，展示蜡笔工具在短片制作中的用法。创作者能在同一空间试画草图和运动视图。"
+    },
+    {
+      "title": "图画也成为对象",
+      "detail": "Blender 2.8 为蜡笔设立独立对象类型和动画工作区，图画可以直接参与三维场景布局。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[故事与分镜](https://disneyanimation.com/process/story/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "观察分镜师在最终布局前完成的工作。"
+    },
+    {
+      "title": "[布局与最终布局](https://www.disneyanimation.com/process/layout/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "从画稿追到机位和场景的调度。"
+    },
+    {
+      "title": "[蜡笔工具制作实例](https://www.blender.org/press/hero-blender-grease-pencil-showcase/)",
+      "authors": "Blender Foundation",
+      "note": "比较绘制单格与测试其运动的差别。"
+    },
+    {
+      "title": "[蜡笔工具的发展](https://code.blender.org/2023/05/the-next-big-step-grease-pencil-3-0/)",
+      "authors": "Blender Developers",
+      "note": "了解从批注发展到可编辑图画对象的历程。"
+    }
+  ]
+}

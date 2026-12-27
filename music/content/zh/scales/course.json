@@ -1,0 +1,71 @@
+{
+  "title": "音阶与调",
+  "full_title": "大调、小调与五声调式",
+  "tagline": "怎样的音列能让人听出调性？",
+  "summary": "构建大调和小调音阶，区分调号与调式中心，比较同一宫系统中的五种五声调式。",
+  "overview": [
+    "单看钢琴上的一组键，无法确定每个音的作用。同样一组白键既可以属于 C 大调，也可以属于 a 小调。结尾、伴奏和反复出现的停顿点都能为判断主音提供线索。",
+    "先保持音程的排列，构建不同高度的音阶。再反过来，固定所用的音，改变主音。通过五声音阶认识中国传统音名，也考察大小调分类的适用范围。"
+  ],
+  "outcomes": [
+    "每个基本音名字母使用一次，写出大调音阶。",
+    "由调号找出可能的大调和小调。",
+    "根据小调语境，判断何时升高第六级或第七级。",
+    "在宫音固定的条件下，判断五声调式的名称。"
+  ],
+  "chapters": [
+    {
+      "title": "从音程排列构建大调",
+      "summary": "改变主音，选用恰当的升降号重新构建大调音阶。"
+    },
+    {
+      "title": "一个小调，多种形式",
+      "summary": "对比自然小调、和声小调和旋律小调，理解各自的写法。"
+    },
+    {
+      "title": "五个音，不同的主音",
+      "summary": "以 C 为宫音，依次以宫、商、角、徵、羽为主音，比较各调式。"
+    }
+  ],
+  "history": [
+    {
+      "title": "十二种调式",
+      "detail": "格拉雷安的《十二弦论》将教会调式的分类扩充到十二种。这些名称有其特定的历史含义。",
+      "people": [
+        "海因里希·格拉雷安"
+      ]
+    },
+    {
+      "title": "调式与对位",
+      "detail": "扎利诺的《和声原理》把调式分类与多声部写作实践联系起来。",
+      "people": [
+        "焦塞福·扎利诺"
+      ]
+    },
+    {
+      "title": "随州的考古发现",
+      "detail": "随州发掘的曾侯乙墓出土了一套大型铭文编钟，为研究古代丰富的音高术语提供了实物证据。",
+      "people": [
+        "曾侯乙"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[大调音阶与调号](https://musictheory.pugetsound.edu/mt21c/MajorScalesAndKeySignatures.html)",
+      "note": "从音阶结构推到调号中升降号的顺序。"
+    },
+    {
+      "title": "[小调音阶与调号](https://musictheory.pugetsound.edu/mt21c/MinorScalesAndKeySignatures.html)",
+      "note": "对比临时升高的音级与调号。"
+    },
+    {
+      "title": "[中国的音乐与美术](https://www.metmuseum.org/essays/music-and-art-of-china)",
+      "note": "把五声模型放回中国乐器发展的历史背景中。"
+    },
+    {
+      "title": "[十二弦论](https://musiclib-exhibits.library.yale.edu/exhibits/histories/dodekachordon.html)",
+      "note": "了解格拉雷安的调式分类。"
+    }
+  ]
+}

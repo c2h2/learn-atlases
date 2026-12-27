@@ -1,0 +1,119 @@
+{
+  "slug": "forms",
+  "title": "Crystal forms",
+  "full_title": "Faces, Symmetry and Crystal Lattices",
+  "area": "crystal",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "bench"
+  ],
+  "next": [
+    "chemistry",
+    "microscope"
+  ],
+  "tagline": "What changes when a crystal turns?",
+  "summary": "Compare external faces with the symmetries of a pattern. Build a periodic lattice, draw a plane through a cubic cell and identify repeated orientation changes in a twinned grain.",
+  "overview": [
+    "A long quartz point and a stubby one may carry the same angles. A six-sided outline may hide a threefold axis. Learn which geometric features tell us about a structure and which depend on the view or on a crystal’s particular growth history.",
+    "The second half moves inside the crystal. Use fractional coordinates to account for shared lattice points and locate the trace of a plane. Finish with a specimen whose internal orientation changes repeatedly across narrow bands."
+  ],
+  "outcomes": [
+    "Separate the dimensions of a habit from the angles between corresponding faces.",
+    "Find the order of a rotation from the whole pattern.",
+    "Count lattice points in three cubic cell conventions.",
+    "Construct a plane from intercepts and interpret a zero index.",
+    "Recognise a repeated twin relation in a model section."
+  ],
+  "chapters": [
+    {
+      "slug": "habit",
+      "title": "Long prisms, short prisms",
+      "summary": "Rotate a prism, alter its proportions and compare a true face angle with an apparent width.",
+      "requires": [
+        "bench/density"
+      ]
+    },
+    {
+      "slug": "symmetry",
+      "title": "When does a pattern repeat?",
+      "summary": "Test rotations against a fixed pattern, including a six-sided outline with alternating marks.",
+      "requires": [
+        "forms/habit"
+      ]
+    },
+    {
+      "slug": "cell",
+      "title": "Who owns a lattice point?",
+      "summary": "Turn three cubic cells and separate the contributions of corner, face and interior points.",
+      "requires": [
+        "forms/symmetry"
+      ]
+    },
+    {
+      "slug": "planes",
+      "title": "Intercepts and Miller indices",
+      "summary": "Change three coefficients and watch a plane cut a unit cube, including the cases parallel to an axis.",
+      "requires": [
+        "forms/cell"
+      ]
+    },
+    {
+      "slug": "twins",
+      "title": "One grain, alternating orientations",
+      "summary": "Compare a mirrored trace in neighbouring domains and count boundaries as a twin repeats.",
+      "requires": [
+        "forms/planes"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1669,
+      "title": "Corresponding faces of quartz",
+      "detail": "Nicolas Steno describes a regularity in the angles of quartz crystals of different shapes."
+    },
+    {
+      "year": 1784,
+      "title": "Crystal faces from repeated blocks",
+      "detail": "René Just Haüy relates the geometry of crystal faces to the stacking of repeated elementary solids."
+    },
+    {
+      "year": 1839,
+      "title": "A notation for crystal planes",
+      "detail": "William Hallowes Miller uses the reciprocal index notation systematically in A Treatise on Crystallography."
+    },
+    {
+      "year": 1926,
+      "title": "Friedel’s lessons on crystallography",
+      "detail": "Georges Friedel presents a lattice-based treatment of twinning in Leçons de Cristallographie."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Constancy of interfacial angles](https://dictionary.iucr.org/Law_of_the_constancy_of_interfacial_angles)",
+      "authors": "International Union of Crystallography",
+      "note": "Read the statement and historical setting of Steno’s observation."
+    },
+    {
+      "title": "[Symbols for symmetry elements and operations](https://www.iucr.org/who-we-are/commissions/commission-on-crystallographic-nomenclature/published-reports/symsym)",
+      "authors": "International Union of Crystallography",
+      "note": "Look up the distinction between a rotation and its axis."
+    },
+    {
+      "title": "[Cubic lattices and close packing](https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_%28Lower%29/07%3A_Solids_and_Liquids/7.08%3A_Cubic_Lattices_and_Close_Packing)",
+      "authors": "Chemistry LibreTexts",
+      "note": "Compare diagrams of corner, body-centred and face-centred arrangements."
+    },
+    {
+      "title": "[Miller indices](https://dictionary.iucr.org/Miller_indices)",
+      "authors": "International Union of Crystallography",
+      "note": "Follow the construction from intercepts to reciprocal indices and lattice planes."
+    },
+    {
+      "title": "[Twinning](https://dictionary.iucr.org/Twinning)",
+      "authors": "International Union of Crystallography",
+      "note": "Learn how the orientation relation between individuals is described."
+    }
+  ]
+}

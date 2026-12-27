@@ -37,7 +37,7 @@ $$
 \pdv{p}{x} = -\rho a_x = -1000\times80.0 = -8.00\times10^{4}\,\mathrm{Pa/m},
 $$
 
-a drop of $0.8\,\mathrm{bar}$ per metre, or $8\,\mathrm{kPa}$ over the last ten centimetres. The pressure falls in the direction of flow, and the fluid accelerates towards the low pressure. A steady flow speeds up only where the pressure falls along it.
+a local drop of $0.8\,\mathrm{bar}$ per metre at the exit. Over the full ten centimetres the speed rises linearly from $2$ to $4\,\mathrm{m/s}$, so the pressure gradient varies from $-40$ to $-80\,\mathrm{kPa/m}$. The pressure drop is therefore $60\,\mathrm{kPa/m}\times0.100\,\mathrm m=6.00\,\mathrm{kPa}$. The water accelerates towards lower pressure.
 :::
 :::
 

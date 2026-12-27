@@ -1,0 +1,3612 @@
+{
+  "_doc": "Catalogue of interactive figure types. Authors write ':::widget <type>' blocks with 'key: value' lines; tools/build.js validates them against this file. Param types: expr (expression in 'vars', plus slider names), exprs (';'-separated exprs), cexpr (complex expression in z), num (number or constant expression like pi/2), int, bool, range ('min, max'), enum (one of 'values'), str, list (';'-separated strings), points ('x,y; x,y'), sliders ('a=1:-3:3:0.1; b=…' = value:min:max[:step]), matrix ('a,b; c,d' rows separated by ';'). Every type also accepts 'title' (str) and 'caption' (inline markup, shown under the figure).",
+  "types": {
+    "raster": {
+      "file": "vision",
+      "group": "pixels",
+      "title": "A pixel in memory",
+      "zh": "像素与存储位置",
+      "desc": "Move a cursor over a small colour array. Reconcile row and column indices with memory offsets and pixel centres.",
+      "zh_desc": "在小型彩色数组上移动光标，把行列索引与存储偏移量、像素中心对应起来。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 7,
+          "step": 1,
+          "label": "Column",
+          "zh_label": "列",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Column (0–7)",
+          "zh_desc": "列（0至7）"
+        },
+        "y": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Row",
+          "zh_label": "行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Row (0–4)",
+          "zh_desc": "行（0至4）"
+        },
+        "channel": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Channel index",
+          "zh_label": "通道索引",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Channel index (0–2)",
+          "zh_desc": "通道索引（0至2）"
+        }
+      },
+      "example": "x: 3\ny: 2\nchannel: 1"
+    },
+    "quantise": {
+      "file": "vision",
+      "group": "pixels",
+      "title": "Quantisation staircase",
+      "zh": "量化阶梯",
+      "desc": "Quantise a smooth ramp and connect the number of bits to visible bands and reconstruction error.",
+      "zh_desc": "对平滑灰度渐变进行量化，观察位数如何影响色带与重建误差。",
+      "params": {
+        "bits": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Bits",
+          "zh_label": "位数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bits (1–8)",
+          "zh_desc": "位数（1至8）"
+        },
+        "level": {
+          "type": "int",
+          "default": 96,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "Input code",
+          "zh_label": "输入值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Input code (0–255)",
+          "zh_desc": "输入值（0至255）"
+        }
+      },
+      "example": "bits: 3\nlevel: 96"
+    },
+    "aliasing": {
+      "file": "vision",
+      "group": "pixels",
+      "title": "Sampling a grating",
+      "zh": "条纹采样",
+      "desc": "Sample a grating and find a second spatial frequency that fits exactly the same samples.",
+      "zh_desc": "采样正弦条纹，找出另一种能产生相同样本的空间频率。",
+      "params": {
+        "cycles": {
+          "type": "int",
+          "default": 11,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Cycles across image",
+          "zh_label": "全图周期数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cycles across image (1–24)",
+          "zh_desc": "全图周期数（1至24）"
+        },
+        "samples": {
+          "type": "int",
+          "default": 16,
+          "min": 4,
+          "max": 48,
+          "step": 1,
+          "label": "Samples",
+          "zh_label": "采样点数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Samples (4–48)",
+          "zh_desc": "采样点数（4至48）"
+        },
+        "phase": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 360,
+          "step": 15,
+          "label": "Phase",
+          "zh_label": "相位",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Phase (0–360 °)",
+          "zh_desc": "相位（0至360 °）"
+        }
+      },
+      "example": "cycles: 11\nsamples: 16\nphase: 0"
+    },
+    "sensor": {
+      "file": "vision",
+      "group": "pixels",
+      "title": "Photon counts and readout",
+      "zh": "光子计数与读出",
+      "desc": "Separate photon-counting noise from read noise, then average independent exposures of a static scene.",
+      "zh_desc": "区分光子计数噪声与读出噪声，尝试平均同一静止场景的多次曝光。",
+      "params": {
+        "electrons": {
+          "type": "int",
+          "default": 25,
+          "min": 1,
+          "max": 200,
+          "step": 1,
+          "label": "Mean signal",
+          "zh_label": "平均信号",
+          "unit": "e⁻",
+          "zh_unit": "e⁻",
+          "desc": "Mean signal (1–200 e⁻)",
+          "zh_desc": "平均信号（1至200 e⁻）"
+        },
+        "read": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Read noise",
+          "zh_label": "读出噪声",
+          "unit": "e⁻",
+          "zh_unit": "e⁻",
+          "desc": "Read noise (0–15 e⁻)",
+          "zh_desc": "读出噪声（0至15 e⁻）"
+        },
+        "frames": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Exposures",
+          "zh_label": "曝光次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Exposures (1–16)",
+          "zh_desc": "曝光次数（1至16）"
+        }
+      },
+      "example": "electrons: 25\nread: 5\nframes: 1"
+    },
+    "linear": {
+      "file": "vision",
+      "group": "pixels",
+      "title": "Mixing two greys",
+      "zh": "两种灰色的混合",
+      "desc": "Decode sRGB values, average in linear light and compare two ways of shrinking a black and white pattern.",
+      "zh_desc": "解码sRGB，在线性光空间求平均，比较缩小黑白图样的两种做法。",
+      "params": {
+        "dark": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "First code",
+          "zh_label": "第一种编码",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First code (0–255)",
+          "zh_desc": "第一种编码（0至255）"
+        },
+        "light": {
+          "type": "int",
+          "default": 255,
+          "min": 0,
+          "max": 255,
+          "step": 1,
+          "label": "Second code",
+          "zh_label": "第二种编码",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second code (0–255)",
+          "zh_desc": "第二种编码（0至255）"
+        },
+        "share": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Second share",
+          "zh_label": "第二种占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Second share (0–100 %)",
+          "zh_desc": "第二种占比（0至100 %）"
+        }
+      },
+      "example": "dark: 0\nlight: 255\nshare: 50"
+    },
+    "histogram": {
+      "file": "vision",
+      "group": "colour",
+      "title": "Patterns with a shared histogram",
+      "zh": "直方图相同的图案",
+      "desc": "Rearrange the same intensity samples into different pictures while monitoring the mean, variance and histogram.",
+      "zh_desc": "把同一批灰度值重新排列成不同图像，观察均值、方差和直方图。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 32,
+          "min": 1,
+          "max": 63,
+          "step": 1,
+          "label": "Bright pixels",
+          "zh_label": "亮像素数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bright pixels (1–63)",
+          "zh_desc": "亮像素数（1至63）"
+        },
+        "high": {
+          "type": "int",
+          "default": 192,
+          "min": 65,
+          "max": 255,
+          "step": 1,
+          "label": "Bright code",
+          "zh_label": "亮部灰度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bright code (65–255)",
+          "zh_desc": "亮部灰度（65至255）"
+        },
+        "step": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Permutation",
+          "zh_label": "排列编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Permutation (0–15)",
+          "zh_desc": "排列编号（0至15）"
+        }
+      },
+      "example": "count: 32\nhigh: 192\nstep: 2"
+    },
+    "stretch": {
+      "file": "vision",
+      "group": "colour",
+      "title": "Contrast and clipping",
+      "zh": "对比度与截断",
+      "desc": "Expand a narrow tone range and inspect which details disappear at each clipping limit.",
+      "zh_desc": "拉伸狭窄的影调范围，观察两端截断分别损失哪些细节。",
+      "params": {
+        "black": {
+          "type": "int",
+          "default": 55,
+          "min": 0,
+          "max": 120,
+          "step": 1,
+          "label": "Black point",
+          "zh_label": "黑点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Black point (0–120)",
+          "zh_desc": "黑点（0至120）"
+        },
+        "white": {
+          "type": "int",
+          "default": 190,
+          "min": 130,
+          "max": 255,
+          "step": 1,
+          "label": "White point",
+          "zh_label": "白点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "White point (130–255)",
+          "zh_desc": "白点（130至255）"
+        },
+        "power": {
+          "type": "num",
+          "default": 1,
+          "min": 0.3,
+          "max": 3,
+          "step": 0.1,
+          "label": "Exponent",
+          "zh_label": "指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Exponent (0.3–3)",
+          "zh_desc": "指数（0.3至3）"
+        }
+      },
+      "example": "black: 55\nwhite: 190\npower: 1"
+    },
+    "equalise": {
+      "file": "vision",
+      "group": "colour",
+      "title": "A cumulative intensity map",
+      "zh": "累积分布映射",
+      "desc": "Build a cumulative histogram, apply a discrete equalisation map and inspect empty output bins.",
+      "zh_desc": "构造累积直方图，执行离散均衡映射，检查哪些输出灰度没有像素。",
+      "params": {
+        "middle": {
+          "type": "int",
+          "default": 16,
+          "min": 1,
+          "max": 32,
+          "step": 1,
+          "label": "Midtone count",
+          "zh_label": "中间调像素数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Midtone count (1–32)",
+          "zh_desc": "中间调像素数（1至32）"
+        },
+        "bins": {
+          "type": "int",
+          "default": 8,
+          "min": 3,
+          "max": 12,
+          "step": 1,
+          "label": "Output levels",
+          "zh_label": "输出级数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Output levels (3–12)",
+          "zh_desc": "输出级数（3至12）"
+        }
+      },
+      "example": "middle: 16\nbins: 8"
+    },
+    "balance": {
+      "file": "vision",
+      "group": "colour",
+      "title": "Two white-balance estimates",
+      "zh": "两种白平衡估计",
+      "desc": "Compare neutral-patch gains with a grey-world estimate under coloured light and an uneven scene mix.",
+      "zh_desc": "在有色光照和偏色场景中，对比中性块定标与灰度世界估计。",
+      "params": {
+        "red": {
+          "type": "num",
+          "default": 1.4,
+          "min": 0.5,
+          "max": 1.6,
+          "step": 0.05,
+          "label": "Red lighting",
+          "zh_label": "红光系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Red lighting (0.5–1.6)",
+          "zh_desc": "红光系数（0.5至1.6）"
+        },
+        "blue": {
+          "type": "num",
+          "default": 0.7,
+          "min": 0.5,
+          "max": 1.6,
+          "step": 0.05,
+          "label": "Blue lighting",
+          "zh_label": "蓝光系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blue lighting (0.5–1.6)",
+          "zh_desc": "蓝光系数（0.5至1.6）"
+        },
+        "share": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Warm tiles",
+          "zh_label": "暖色块占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Warm tiles (0–100 %)",
+          "zh_desc": "暖色块占比（0至100 %）"
+        }
+      },
+      "example": "red: 1.4\nblue: 0.7\nshare: 70"
+    },
+    "alpha": {
+      "file": "vision",
+      "group": "colour",
+      "title": "Layer order and coverage",
+      "zh": "图层顺序与覆盖率",
+      "desc": "Layer translucent colours, distinguish straight and premultiplied alpha, and trace a dark fringe to its source.",
+      "zh_desc": "叠加半透明色块，比较直通与预乘透明度，追踪暗边的来源。",
+      "params": {
+        "front": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Orange opacity",
+          "zh_label": "橙色不透明度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Orange opacity (0–100 %)",
+          "zh_desc": "橙色不透明度（0至100 %）"
+        },
+        "back": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Blue opacity",
+          "zh_label": "蓝色不透明度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Blue opacity (0–100 %)",
+          "zh_desc": "蓝色不透明度（0至100 %）"
+        },
+        "reverse": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Reverse order",
+          "zh_label": "交换顺序",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reverse order (0–1)",
+          "zh_desc": "交换顺序（0至1）"
+        }
+      },
+      "example": "front: 60\nback: 80\nreverse: 0"
+    },
+    "kernel": {
+      "file": "vision",
+      "group": "filters",
+      "title": "Correlation or convolution?",
+      "zh": "相关还是卷积？",
+      "desc": "Compute a filter response by hand and see how reversing an asymmetric kernel changes its sign.",
+      "zh_desc": "手算滤波响应，观察翻转非对称核如何改变结果的符号。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Column",
+          "zh_label": "列",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Column (0–6)",
+          "zh_desc": "列（0至6）"
+        },
+        "y": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Row",
+          "zh_label": "行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Row (0–4)",
+          "zh_desc": "行（0至4）"
+        },
+        "flip": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Flip kernel",
+          "zh_label": "翻转卷积核",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Flip kernel (0–1)",
+          "zh_desc": "翻转卷积核（0至1）"
+        },
+        "border": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Repeat edge",
+          "zh_label": "复制边界",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Repeat edge (0–1)",
+          "zh_desc": "复制边界（0至1）"
+        }
+      },
+      "example": "x: 3\ny: 2\nflip: 0\nborder: 1"
+    },
+    "gaussian": {
+      "file": "vision",
+      "group": "filters",
+      "title": "A separable Gaussian",
+      "zh": "可分离高斯核",
+      "desc": "Construct a normalised Gaussian kernel and compare separable filtering with a full two-dimensional window.",
+      "zh_desc": "构造归一化高斯核，对比可分离滤波与完整二维窗口。",
+      "params": {
+        "sigma": {
+          "type": "num",
+          "default": 1.2,
+          "min": 0.4,
+          "max": 4,
+          "step": 0.1,
+          "label": "Standard deviation",
+          "zh_label": "标准差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Standard deviation (0.4–4 px)",
+          "zh_desc": "标准差（0.4至4 px）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Kernel radius",
+          "zh_label": "核半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Kernel radius (1–8 px)",
+          "zh_desc": "核半径（1至8 px）"
+        }
+      },
+      "example": "sigma: 1.2\nradius: 3"
+    },
+    "median": {
+      "file": "vision",
+      "group": "filters",
+      "title": "Mean versus median",
+      "zh": "均值与中值",
+      "desc": "Inject salt-and-pepper noise and compare the mean and median at narrow lines and isolated specks.",
+      "zh_desc": "加入椒盐噪声，在细线与孤立斑点处比较均值和中值滤波。",
+      "params": {
+        "noise": {
+          "type": "int",
+          "default": 14,
+          "min": 0,
+          "max": 60,
+          "step": 2,
+          "label": "Impulse rate",
+          "zh_label": "脉冲比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Impulse rate (0–60 %)",
+          "zh_desc": "脉冲比例（0至60 %）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Window radius",
+          "zh_label": "窗口半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Window radius (1–3 px)",
+          "zh_desc": "窗口半径（1至3 px）"
+        }
+      },
+      "example": "noise: 14\nradius: 1"
+    },
+    "bilateral": {
+      "file": "vision",
+      "group": "filters",
+      "title": "Spatial and range weights",
+      "zh": "空间权重与值域权重",
+      "desc": "Give neighbours weights for both distance and similarity, then watch the contributions across a step edge.",
+      "zh_desc": "同时按距离与灰度相似程度分配邻域权重，观察阶跃两侧的贡献。",
+      "params": {
+        "space": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 5,
+          "step": 0.25,
+          "label": "Spatial width",
+          "zh_label": "空间标准差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Spatial width (0.5–5 px)",
+          "zh_desc": "空间标准差（0.5至5 px）"
+        },
+        "range": {
+          "type": "int",
+          "default": 30,
+          "min": 5,
+          "max": 180,
+          "step": 5,
+          "label": "Intensity width",
+          "zh_label": "灰度标准差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Intensity width (5–180)",
+          "zh_desc": "灰度标准差（5至180）"
+        },
+        "contrast": {
+          "type": "int",
+          "default": 100,
+          "min": 10,
+          "max": 150,
+          "step": 5,
+          "label": "Edge height",
+          "zh_label": "边缘高度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Edge height (10–150)",
+          "zh_desc": "边缘高度（10至150）"
+        }
+      },
+      "example": "space: 2\nrange: 30\ncontrast: 100"
+    },
+    "sharpen": {
+      "file": "vision",
+      "group": "filters",
+      "title": "Unsharp masking",
+      "zh": "反锐化掩膜",
+      "desc": "Extract high-frequency detail from a blurred copy and predict over- and undershoot after sharpening.",
+      "zh_desc": "从模糊副本中提取高频细节，估算锐化造成的上下过冲。",
+      "params": {
+        "gain": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Detail gain",
+          "zh_label": "细节增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Detail gain (0–4)",
+          "zh_desc": "细节增益（0至4）"
+        },
+        "sigma": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 5,
+          "step": 0.25,
+          "label": "Blur width",
+          "zh_label": "模糊宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Blur width (0.5–5 px)",
+          "zh_desc": "模糊宽度（0.5至5 px）"
+        },
+        "noise": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 25,
+          "step": 1,
+          "label": "Noise scale",
+          "zh_label": "噪声幅度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Noise scale (0–25)",
+          "zh_desc": "噪声幅度（0至25）"
+        }
+      },
+      "example": "gain: 1.5\nsigma: 2\nnoise: 4"
+    },
+    "spectrum": {
+      "file": "vision",
+      "group": "frequency",
+      "title": "Fourier coefficients",
+      "zh": "傅里叶系数",
+      "desc": "Measure sine and cosine coefficients of a sampled row and identify the peaks of its discrete Fourier transform.",
+      "zh_desc": "测量采样行的正弦、余弦系数，找出离散傅里叶变换的峰值。",
+      "params": {
+        "freq": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Input cycles",
+          "zh_label": "输入周期数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Input cycles (1–12)",
+          "zh_desc": "输入周期数（1至12）"
+        },
+        "bin": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 16,
+          "step": 1,
+          "label": "Frequency bin",
+          "zh_label": "频率编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Frequency bin (0–16)",
+          "zh_desc": "频率编号（0至16）"
+        },
+        "phase": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 360,
+          "step": 15,
+          "label": "Phase",
+          "zh_label": "相位",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Phase (0–360 °)",
+          "zh_desc": "相位（0至360 °）"
+        }
+      },
+      "example": "freq: 3\nbin: 3\nphase: 30"
+    },
+    "phase": {
+      "file": "vision",
+      "group": "frequency",
+      "title": "Shift a Fourier grating",
+      "zh": "平移二维条纹",
+      "desc": "Translate a two-dimensional pattern and measure the phase change while its Fourier magnitudes stay fixed.",
+      "zh_desc": "平移二维图案，测量相位变化，同时观察傅里叶幅度保持不变。",
+      "params": {
+        "kx": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Horizontal cycles",
+          "zh_label": "横向周期数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal cycles (1–8)",
+          "zh_desc": "横向周期数（1至8）"
+        },
+        "ky": {
+          "type": "int",
+          "default": 2,
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "label": "Vertical cycles",
+          "zh_label": "纵向周期数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical cycles (-6–6)",
+          "zh_desc": "纵向周期数（-6至6）"
+        },
+        "dx": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 31,
+          "step": 1,
+          "label": "Right shift",
+          "zh_label": "右移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Right shift (0–31 px)",
+          "zh_desc": "右移（0至31 px）"
+        },
+        "dy": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 31,
+          "step": 1,
+          "label": "Down shift",
+          "zh_label": "下移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Down shift (0–31 px)",
+          "zh_desc": "下移（0至31 px）"
+        }
+      },
+      "example": "kx: 3\nky: 2\ndx: 3\ndy: 1"
+    },
+    "ringing": {
+      "file": "vision",
+      "group": "frequency",
+      "title": "Truncation and ringing",
+      "zh": "截断与振铃",
+      "desc": "Reconstruct a square pulse with a limited set of harmonics and compare hard and tapered frequency cutoffs.",
+      "zh_desc": "用有限谐波重建矩形脉冲，比较硬截断与逐渐衰减的频率窗口。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 9,
+          "min": 1,
+          "max": 31,
+          "step": 2,
+          "label": "Highest harmonic",
+          "zh_label": "最高谐波次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Highest harmonic (1–31)",
+          "zh_desc": "最高谐波次数（1至31）"
+        },
+        "taper": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Taper window",
+          "zh_label": "使用渐变窗",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Taper window (0–1)",
+          "zh_desc": "使用渐变窗（0至1）"
+        }
+      },
+      "example": "cut: 9\ntaper: 0"
+    },
+    "restore": {
+      "file": "vision",
+      "group": "frequency",
+      "title": "Regularised deconvolution",
+      "zh": "正则化反卷积",
+      "desc": "Reconstruct a noisy signal from an attenuated spectrum and examine how regularisation controls noise amplification.",
+      "zh_desc": "由衰减且含噪的频谱恢复信号，考察正则化如何控制噪声放大。",
+      "params": {
+        "blur": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.25,
+          "label": "Blur width",
+          "zh_label": "模糊宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Blur width (0.5–4 px)",
+          "zh_desc": "模糊宽度（0.5至4 px）"
+        },
+        "noise": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Noise scale",
+          "zh_label": "噪声幅度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Noise scale (0–20)",
+          "zh_desc": "噪声幅度（0至20）"
+        },
+        "penalty": {
+          "type": "num",
+          "default": -2,
+          "min": -6,
+          "max": 0,
+          "step": 0.25,
+          "label": "Log regularisation",
+          "zh_label": "正则系数常用对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Log regularisation (-6–0)",
+          "zh_desc": "正则系数常用对数（-6至0）"
+        }
+      },
+      "example": "blur: 2\nnoise: 4\npenalty: -2"
+    },
+    "cosines": {
+      "file": "vision",
+      "group": "frequency",
+      "title": "Block cosine coding",
+      "zh": "分块余弦编码",
+      "desc": "Quantise cosine coefficients of an 8 × 8 patch and reconstruct it from the coefficients that survive.",
+      "zh_desc": "量化8×8小块的余弦系数，用保留下来的系数重建图像。",
+      "params": {
+        "step": {
+          "type": "int",
+          "default": 24,
+          "min": 1,
+          "max": 160,
+          "step": 1,
+          "label": "Quantisation step",
+          "zh_label": "量化步长",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Quantisation step (1–160)",
+          "zh_desc": "量化步长（1至160）"
+        },
+        "keep": {
+          "type": "int",
+          "default": 12,
+          "min": 1,
+          "max": 64,
+          "step": 1,
+          "label": "Coefficients kept",
+          "zh_label": "保留系数数目",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Coefficients kept (1–64)",
+          "zh_desc": "保留系数数目（1至64）"
+        }
+      },
+      "example": "step: 24\nkeep: 12"
+    },
+    "threshold": {
+      "file": "vision",
+      "group": "shapes",
+      "title": "Between-class variance",
+      "zh": "类间方差",
+      "desc": "Split an intensity histogram using Otsu’s criterion and compare the result with a manually selected threshold.",
+      "zh_desc": "用大津法划分灰度直方图，再与手选阈值比较。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Last dark bin",
+          "zh_label": "暗类最高灰度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Last dark bin (0–6)",
+          "zh_desc": "暗类最高灰度（0至6）"
+        },
+        "level": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "label": "Middle-bin count",
+          "zh_label": "中间灰度频数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Middle-bin count (0–40)",
+          "zh_desc": "中间灰度频数（0至40）"
+        }
+      },
+      "example": "cut: 3\nlevel: 10"
+    },
+    "morphology": {
+      "file": "vision",
+      "group": "shapes",
+      "title": "A moving footprint",
+      "zh": "移动结构元素",
+      "desc": "Erode, dilate, open and close a binary mask. Inspect bridges, holes and isolated pixels.",
+      "zh_desc": "对二值掩膜做腐蚀、膨胀、开运算与闭运算，观察细桥、孔洞和孤立点。",
+      "params": {
+        "op": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Operation",
+          "zh_label": "运算编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Operation (0–3)",
+          "zh_desc": "运算编号（0至3）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Radius",
+          "zh_label": "半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Radius (1–3 px)",
+          "zh_desc": "半径（1至3 px）"
+        },
+        "cross": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Use diamond",
+          "zh_label": "采用菱形",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Use diamond (0–1)",
+          "zh_desc": "采用菱形（0至1）"
+        }
+      },
+      "example": "op: 2\nradius: 1\ncross: 0"
+    },
+    "components": {
+      "file": "vision",
+      "group": "shapes",
+      "title": "Connected regions",
+      "zh": "连通区域",
+      "desc": "Label connected components and examine the effect of diagonal contact on object counts and centroids.",
+      "zh_desc": "标记连通分量，观察对角接触如何影响目标个数和质心。",
+      "params": {
+        "diagonal": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Include diagonals",
+          "zh_label": "计入对角邻居",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Include diagonals (0–1)",
+          "zh_desc": "计入对角邻居（0至1）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Separation",
+          "zh_label": "间距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Separation (0–3 px)",
+          "zh_desc": "间距（0至3 px）"
+        },
+        "size": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Minimum area",
+          "zh_label": "最小面积",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Minimum area (1–5)",
+          "zh_desc": "最小面积（1至5）"
+        }
+      },
+      "example": "diagonal: 0\ngap: 1\nsize: 2"
+    },
+    "distance": {
+      "file": "vision",
+      "group": "shapes",
+      "title": "Distance transform",
+      "zh": "距离变换",
+      "desc": "Calculate distances to background pixels and compare Euclidean, city-block and chessboard metrics.",
+      "zh_desc": "计算到背景像素的距离，比较欧氏距离、街区距离和棋盘距离。",
+      "params": {
+        "metric": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Metric",
+          "zh_label": "距离类型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Metric (0–2)",
+          "zh_desc": "距离类型（0至2）"
+        },
+        "x": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 18,
+          "step": 1,
+          "label": "Probe column",
+          "zh_label": "探针列",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Probe column (2–18)",
+          "zh_desc": "探针列（2至18）"
+        },
+        "y": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 13,
+          "step": 1,
+          "label": "Probe row",
+          "zh_label": "探针行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Probe row (1–13)",
+          "zh_desc": "探针行（1至13）"
+        }
+      },
+      "example": "metric: 0\nx: 8\ny: 7"
+    },
+    "watershed": {
+      "file": "vision",
+      "group": "shapes",
+      "title": "Marker-controlled watershed",
+      "zh": "标记控制分水岭",
+      "desc": "Flood an inverted distance map from selected markers and explore the boundary between two touching discs.",
+      "zh_desc": "从选定的标记出发淹没反转距离图，探索两个相连圆盘之间的边界。",
+      "params": {
+        "spread": {
+          "type": "int",
+          "default": 10,
+          "min": 6,
+          "max": 14,
+          "step": 1,
+          "label": "Centre separation",
+          "zh_label": "圆心间距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Centre separation (6–14 px)",
+          "zh_desc": "圆心间距（6至14 px）"
+        },
+        "second": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Right marker",
+          "zh_label": "右侧标记",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Right marker (0–1)",
+          "zh_desc": "右侧标记（0至1）"
+        },
+        "depth": {
+          "type": "num",
+          "default": 7,
+          "min": 0,
+          "max": 8,
+          "step": 0.25,
+          "label": "Flood height",
+          "zh_label": "水位",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Flood height (0–8)",
+          "zh_desc": "水位（0至8）"
+        }
+      },
+      "example": "spread: 10\nsecond: 1\ndepth: 7"
+    },
+    "gradient": {
+      "file": "vision",
+      "group": "features",
+      "title": "Sobel derivatives",
+      "zh": "索贝尔导数",
+      "desc": "Apply Sobel masks to a small intensity ramp and recover the edge normal from two signed responses.",
+      "zh_desc": "对灰度斜坡应用索贝尔模板，从两个带符号的响应求出边缘法向。",
+      "params": {
+        "dx": {
+          "type": "int",
+          "default": 20,
+          "min": -45,
+          "max": 45,
+          "step": 1,
+          "label": "Horizontal slope",
+          "zh_label": "横向斜率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal slope (-45–45)",
+          "zh_desc": "横向斜率（-45至45）"
+        },
+        "dy": {
+          "type": "int",
+          "default": 15,
+          "min": -45,
+          "max": 45,
+          "step": 1,
+          "label": "Vertical slope",
+          "zh_label": "纵向斜率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical slope (-45–45)",
+          "zh_desc": "纵向斜率（-45至45）"
+        }
+      },
+      "example": "dx: 20\ndy: 15"
+    },
+    "canny": {
+      "file": "vision",
+      "group": "features",
+      "title": "Thinning and hysteresis",
+      "zh": "细化与滞后阈值",
+      "desc": "Suppress responses away from local peaks and connect weak edges to confident seeds with two thresholds.",
+      "zh_desc": "抑制偏离局部峰值的响应，用双阈值把弱边缘连接到可靠种子。",
+      "params": {
+        "low": {
+          "type": "int",
+          "default": 30,
+          "min": 5,
+          "max": 55,
+          "step": 5,
+          "label": "Low threshold",
+          "zh_label": "低阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Low threshold (5–55)",
+          "zh_desc": "低阈值（5至55）"
+        },
+        "high": {
+          "type": "int",
+          "default": 85,
+          "min": 60,
+          "max": 120,
+          "step": 5,
+          "label": "High threshold",
+          "zh_label": "高阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "High threshold (60–120)",
+          "zh_desc": "高阈值（60至120）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Gap width",
+          "zh_label": "断口宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Gap width (0–3 px)",
+          "zh_desc": "断口宽度（0至3 px）"
+        }
+      },
+      "example": "low: 30\nhigh: 85\ngap: 0"
+    },
+    "hough": {
+      "file": "vision",
+      "group": "features",
+      "title": "A Hough vote map",
+      "zh": "霍夫投票图",
+      "desc": "Move a normal through a scatter of edge points and locate a peak in a discretised Hough accumulator.",
+      "zh_desc": "在散布的边缘点间转动法线，寻找离散霍夫累加器中的峰值。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 175,
+          "step": 5,
+          "label": "Normal angle",
+          "zh_label": "法线角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Normal angle (0–175 °)",
+          "zh_desc": "法线角度（0至175 °）"
+        },
+        "rho": {
+          "type": "int",
+          "default": 10,
+          "min": -15,
+          "max": 20,
+          "step": 1,
+          "label": "Distance bin",
+          "zh_label": "距离格",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Distance bin (-15–20)",
+          "zh_desc": "距离格（-15至20）"
+        },
+        "noise": {
+          "type": "int",
+          "default": 12,
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "label": "Extra points",
+          "zh_label": "额外点数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Extra points (0–50)",
+          "zh_desc": "额外点数（0至50）"
+        }
+      },
+      "example": "angle: 45\nrho: 10\nnoise: 12"
+    },
+    "corner": {
+      "file": "vision",
+      "group": "features",
+      "title": "The structure tensor",
+      "zh": "结构张量",
+      "desc": "Accumulate gradient outer products and contrast a flat patch, a straight edge and a corner.",
+      "zh_desc": "累加梯度外积，比较平坦区域、直边与角点。",
+      "params": {
+        "gx": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Horizontal strength",
+          "zh_label": "水平梯度强度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal strength (0–12)",
+          "zh_desc": "水平梯度强度（0至12）"
+        },
+        "gy": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Vertical strength",
+          "zh_label": "竖直梯度强度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical strength (0–12)",
+          "zh_desc": "竖直梯度强度（0至12）"
+        },
+        "k": {
+          "type": "num",
+          "default": 0.05,
+          "min": 0.03,
+          "max": 0.1,
+          "step": 0.005,
+          "label": "Harris constant",
+          "zh_label": "哈里斯系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Harris constant (0.03–0.1)",
+          "zh_desc": "哈里斯系数（0.03至0.1）"
+        }
+      },
+      "example": "gx: 8\ngy: 6\nk: 0.05"
+    },
+    "scale": {
+      "file": "vision",
+      "group": "features",
+      "title": "Scale selection",
+      "zh": "尺度选择",
+      "desc": "Sweep the width of a normalised Laplacian of Gaussian and locate the response maximum for a smooth blob.",
+      "zh_desc": "调整尺度归一化高斯拉普拉斯算子的宽度，找出平滑斑点的最大响应。",
+      "params": {
+        "radius": {
+          "type": "num",
+          "default": 4,
+          "min": 1,
+          "max": 9,
+          "step": 0.5,
+          "label": "Blob width",
+          "zh_label": "斑点宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Blob width (1–9 px)",
+          "zh_desc": "斑点宽度（1至9 px）"
+        },
+        "sigma": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 12,
+          "step": 0.25,
+          "label": "Filter scale",
+          "zh_label": "滤波尺度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Filter scale (0.5–12 px)",
+          "zh_desc": "滤波尺度（0.5至12 px）"
+        }
+      },
+      "example": "radius: 4\nsigma: 2"
+    },
+    "patch": {
+      "file": "vision",
+      "group": "matches",
+      "title": "A template search",
+      "zh": "模板搜索",
+      "desc": "Move a small template through an image and contrast squared error with normalised correlation after lighting changes.",
+      "zh_desc": "移动小模板，比较光照改变后平方误差与归一化相关的表现。",
+      "params": {
+        "shift": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Template offset",
+          "zh_label": "模板偏移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Template offset (0–12 px)",
+          "zh_desc": "模板偏移（0至12 px）"
+        },
+        "gain": {
+          "type": "num",
+          "default": 1,
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.05,
+          "label": "Contrast gain",
+          "zh_label": "对比度增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Contrast gain (0.5–1.5)",
+          "zh_desc": "对比度增益（0.5至1.5）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 15,
+          "min": -40,
+          "max": 40,
+          "step": 5,
+          "label": "Brightness offset",
+          "zh_label": "亮度偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Brightness offset (-40–40)",
+          "zh_desc": "亮度偏移（-40至40）"
+        }
+      },
+      "example": "shift: 6\ngain: 1\noffset: 15"
+    },
+    "orientations": {
+      "file": "vision",
+      "group": "matches",
+      "title": "Gradient orientation votes",
+      "zh": "梯度方向投票",
+      "desc": "Split a gradient vote between orientation bins and inspect a normalised descriptor under contrast changes.",
+      "zh_desc": "将梯度投票分配到方向区间，观察对比度变化下的归一化描述子。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 35,
+          "min": 0,
+          "max": 180,
+          "step": 1,
+          "label": "Angle",
+          "zh_label": "角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Angle (0–180 °)",
+          "zh_desc": "角度（0至180 °）"
+        },
+        "magnitude": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Magnitude",
+          "zh_label": "梯度幅值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Magnitude (0–20)",
+          "zh_desc": "梯度幅值（0至20）"
+        },
+        "gain": {
+          "type": "num",
+          "default": 1,
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "label": "Common gain",
+          "zh_label": "整体增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Common gain (0.5–3)",
+          "zh_desc": "整体增益（0.5至3）"
+        }
+      },
+      "example": "angle: 35\nmagnitude: 8\ngain: 1"
+    },
+    "comparisons": {
+      "file": "vision",
+      "group": "matches",
+      "title": "Pairwise intensity tests",
+      "zh": "成对灰度测试",
+      "desc": "Compare pairs of intensities, pack the decisions into a short binary string and count disagreements after noise.",
+      "zh_desc": "比较像素对的灰度，组成短二进制串，统计加噪后有多少位不同。",
+      "params": {
+        "noise": {
+          "type": "int",
+          "default": 12,
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "label": "Noise scale",
+          "zh_label": "噪声幅度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Noise scale (0–60)",
+          "zh_desc": "噪声幅度（0至60）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": -40,
+          "max": 40,
+          "step": 5,
+          "label": "Common offset",
+          "zh_label": "共同偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Common offset (-40–40)",
+          "zh_desc": "共同偏移（-40至40）"
+        },
+        "pair": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 7,
+          "step": 1,
+          "label": "Selected test",
+          "zh_label": "选中测试",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Selected test (0–7)",
+          "zh_desc": "选中测试（0至7）"
+        }
+      },
+      "example": "noise: 12\noffset: 0\npair: 3"
+    },
+    "ratio": {
+      "file": "vision",
+      "group": "matches",
+      "title": "A match ratio test",
+      "zh": "匹配比值检验",
+      "desc": "Compare the first and second nearest descriptors and see how repetition changes a match decision.",
+      "zh_desc": "比较最近与次近描述子，观察重复图案如何改变匹配判断。",
+      "params": {
+        "x": {
+          "type": "num",
+          "default": 3,
+          "min": 0,
+          "max": 10,
+          "step": 0.1,
+          "label": "Query x",
+          "zh_label": "查询点横坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query x (0–10)",
+          "zh_desc": "查询点横坐标（0至10）"
+        },
+        "y": {
+          "type": "num",
+          "default": 3,
+          "min": 0,
+          "max": 8,
+          "step": 0.1,
+          "label": "Query y",
+          "zh_label": "查询点纵坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query y (0–8)",
+          "zh_desc": "查询点纵坐标（0至8）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": 0.75,
+          "min": 0.4,
+          "max": 1,
+          "step": 0.05,
+          "label": "Ratio threshold",
+          "zh_label": "比值阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ratio threshold (0.4–1)",
+          "zh_desc": "比值阈值（0.4至1）"
+        }
+      },
+      "example": "x: 3\ny: 3\nratio: 0.75"
+    },
+    "consensus": {
+      "file": "vision",
+      "group": "matches",
+      "title": "Consensus line fit",
+      "zh": "一致集直线拟合",
+      "desc": "Draw pairs of points, score their line hypotheses and relate consensus size to the required RANSAC trials.",
+      "zh_desc": "抽取点对，给候选直线打分，分析一致集大小与所需随机抽样次数的关系。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "First point",
+          "zh_label": "第一点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First point (0–6)",
+          "zh_desc": "第一点（0至6）"
+        },
+        "second": {
+          "type": "int",
+          "default": 8,
+          "min": 7,
+          "max": 13,
+          "step": 1,
+          "label": "Second point",
+          "zh_label": "第二点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second point (7–13)",
+          "zh_desc": "第二点（7至13）"
+        },
+        "tolerance": {
+          "type": "num",
+          "default": 0.6,
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "label": "Vertical tolerance",
+          "zh_label": "纵向容差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical tolerance (0.1–2)",
+          "zh_desc": "纵向容差（0.1至2）"
+        }
+      },
+      "example": "first: 1\nsecond: 8\ntolerance: 0.6"
+    },
+    "pinhole": {
+      "file": "vision",
+      "group": "cameras",
+      "title": "Pinhole projection",
+      "zh": "针孔投影",
+      "desc": "Project a point with known focal length and principal point. Separate a change in size from a change in depth.",
+      "zh_desc": "按已知焦距和主点投影空间点，区分尺寸变化与深度变化。",
+      "params": {
+        "x": {
+          "type": "num",
+          "default": 0.6,
+          "min": -1.2,
+          "max": 1.2,
+          "step": 0.1,
+          "label": "Horizontal position",
+          "zh_label": "横向位置",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Horizontal position (-1.2–1.2 m)",
+          "zh_desc": "横向位置（-1.2至1.2 m）"
+        },
+        "z": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 0.1,
+          "label": "Depth",
+          "zh_label": "深度",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Depth (1–8 m)",
+          "zh_desc": "深度（1至8 m）"
+        },
+        "focal": {
+          "type": "int",
+          "default": 500,
+          "min": 200,
+          "max": 800,
+          "step": 10,
+          "label": "Focal length",
+          "zh_label": "焦距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Focal length (200–800 px)",
+          "zh_desc": "焦距（200至800 px）"
+        }
+      },
+      "example": "x: 0.6\nz: 3\nfocal: 500"
+    },
+    "extrinsics": {
+      "file": "vision",
+      "group": "cameras",
+      "title": "World and camera frames",
+      "zh": "世界坐标与相机坐标",
+      "desc": "Translate and rotate a camera in a plan view. Transform a fixed point into camera coordinates and check its visibility.",
+      "zh_desc": "在俯视图中移动与旋转相机，把固定点换算到相机坐标系并判断是否可见。",
+      "params": {
+        "cx": {
+          "type": "num",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.1,
+          "label": "Camera x",
+          "zh_label": "相机横坐标",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Camera x (-3–3 m)",
+          "zh_desc": "相机横坐标（-3至3 m）"
+        },
+        "cz": {
+          "type": "num",
+          "default": 0,
+          "min": -1,
+          "max": 5,
+          "step": 0.1,
+          "label": "Camera z",
+          "zh_label": "相机纵深坐标",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Camera z (-1–5 m)",
+          "zh_desc": "相机纵深坐标（-1至5 m）"
+        },
+        "yaw": {
+          "type": "int",
+          "default": 20,
+          "min": -100,
+          "max": 100,
+          "step": 1,
+          "label": "Yaw",
+          "zh_label": "偏航角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Yaw (-100–100 °)",
+          "zh_desc": "偏航角（-100至100 °）"
+        }
+      },
+      "example": "cx: 1\ncz: 0\nyaw: 20"
+    },
+    "calibration": {
+      "file": "vision",
+      "group": "cameras",
+      "title": "Calibrating radial distortion",
+      "zh": "标定径向畸变",
+      "desc": "Apply radial distortion to a grid and estimate a correction by minimising reprojection error at known points.",
+      "zh_desc": "给网格施加径向畸变，利用已知点的重投影误差估计校正参数。",
+      "params": {
+        "actual": {
+          "type": "num",
+          "default": -0.15,
+          "min": -0.25,
+          "max": 0.25,
+          "step": 0.01,
+          "label": "True coefficient",
+          "zh_label": "真实系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "True coefficient (-0.25–0.25)",
+          "zh_desc": "真实系数（-0.25至0.25）"
+        },
+        "guess": {
+          "type": "num",
+          "default": 0,
+          "min": -0.25,
+          "max": 0.25,
+          "step": 0.01,
+          "label": "Model coefficient",
+          "zh_label": "模型系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Model coefficient (-0.25–0.25)",
+          "zh_desc": "模型系数（-0.25至0.25）"
+        },
+        "radius": {
+          "type": "num",
+          "default": 1,
+          "min": 0.2,
+          "max": 1,
+          "step": 0.05,
+          "label": "Target extent",
+          "zh_label": "标定板范围",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target extent (0.2–1)",
+          "zh_desc": "标定板范围（0.2至1）"
+        }
+      },
+      "example": "actual: -0.15\nguess: 0\nradius: 1"
+    },
+    "homography": {
+      "file": "vision",
+      "group": "cameras",
+      "title": "A projective grid",
+      "zh": "射影网格",
+      "desc": "Map a square grid with homogeneous coordinates and locate the vanishing point shared by parallel lines.",
+      "zh_desc": "用齐次坐标映射方格，找出一组平行线共有的消失点。",
+      "params": {
+        "perspective": {
+          "type": "num",
+          "default": 0.35,
+          "min": -0.5,
+          "max": 0.8,
+          "step": 0.05,
+          "label": "Perspective",
+          "zh_label": "透视系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Perspective (-0.5–0.8)",
+          "zh_desc": "透视系数（-0.5至0.8）"
+        },
+        "shear": {
+          "type": "num",
+          "default": 0.15,
+          "min": -0.5,
+          "max": 0.5,
+          "step": 0.05,
+          "label": "Shear",
+          "zh_label": "错切系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Shear (-0.5–0.5)",
+          "zh_desc": "错切系数（-0.5至0.5）"
+        },
+        "row": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Grid row",
+          "zh_label": "网格行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Grid row (0–8)",
+          "zh_desc": "网格行（0至8）"
+        }
+      },
+      "example": "perspective: 0.35\nshear: 0.15\nrow: 5"
+    },
+    "resample": {
+      "file": "vision",
+      "group": "cameras",
+      "title": "A rotated pixel grid",
+      "zh": "旋转像素网格",
+      "desc": "Map output pixels back to a source grid and compare nearest-neighbour and bilinear interpolation at subpixel positions.",
+      "zh_desc": "从输出像素反查原图网格，比较最近邻与双线性插值在亚像素位置的结果。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 23,
+          "min": -45,
+          "max": 45,
+          "step": 1,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (-45–45 °)",
+          "zh_desc": "旋转角（-45至45 °）"
+        },
+        "x": {
+          "type": "num",
+          "default": 0.35,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Horizontal fraction",
+          "zh_label": "横向小数部分",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal fraction (0–1)",
+          "zh_desc": "横向小数部分（0至1）"
+        },
+        "y": {
+          "type": "num",
+          "default": 0.6,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Vertical fraction",
+          "zh_label": "纵向小数部分",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Vertical fraction (0–1)",
+          "zh_desc": "纵向小数部分（0至1）"
+        }
+      },
+      "example": "angle: 23\nx: 0.35\ny: 0.6"
+    },
+    "epipolar": {
+      "file": "vision",
+      "group": "stereo",
+      "title": "An epipolar constraint",
+      "zh": "极线约束",
+      "desc": "Trace a viewing ray into a second image and measure the residual from a candidate point to its epipolar line.",
+      "zh_desc": "将一条视线映射到第二幅图像，测量候选点到极线的残差。",
+      "params": {
+        "row": {
+          "type": "int",
+          "default": 12,
+          "min": -35,
+          "max": 35,
+          "step": 1,
+          "label": "Source row",
+          "zh_label": "原图行坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Source row (-35–35)",
+          "zh_desc": "原图行坐标（-35至35）"
+        },
+        "slope": {
+          "type": "num",
+          "default": 0.2,
+          "min": -0.45,
+          "max": 0.45,
+          "step": 0.05,
+          "label": "Baseline tilt",
+          "zh_label": "基线斜率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Baseline tilt (-0.45–0.45)",
+          "zh_desc": "基线斜率（-0.45至0.45）"
+        },
+        "dx": {
+          "type": "int",
+          "default": 30,
+          "min": 5,
+          "max": 55,
+          "step": 1,
+          "label": "Horizontal disparity",
+          "zh_label": "水平视差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Horizontal disparity (5–55 px)",
+          "zh_desc": "水平视差（5至55 px）"
+        },
+        "error": {
+          "type": "int",
+          "default": 7,
+          "min": -25,
+          "max": 25,
+          "step": 1,
+          "label": "Vertical error",
+          "zh_label": "垂直误差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Vertical error (-25–25 px)",
+          "zh_desc": "垂直误差（-25至25 px）"
+        }
+      },
+      "example": "row: 12\nslope: 0.2\ndx: 30\nerror: 7"
+    },
+    "disparity": {
+      "file": "vision",
+      "group": "stereo",
+      "title": "A rectified stereo pair",
+      "zh": "校正后的双目图像",
+      "desc": "Triangulate a point seen by aligned cameras and connect focal length, baseline and disparity to depth.",
+      "zh_desc": "用对齐的双目相机三角测量空间点，理解焦距、基线、视差与深度的关系。",
+      "params": {
+        "baseline": {
+          "type": "int",
+          "default": 12,
+          "min": 4,
+          "max": 30,
+          "step": 1,
+          "label": "Baseline",
+          "zh_label": "基线",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Baseline (4–30 cm)",
+          "zh_desc": "基线（4至30 cm）"
+        },
+        "focal": {
+          "type": "int",
+          "default": 600,
+          "min": 200,
+          "max": 1000,
+          "step": 10,
+          "label": "Focal length",
+          "zh_label": "焦距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Focal length (200–1000 px)",
+          "zh_desc": "焦距（200至1000 px）"
+        },
+        "depth": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 12,
+          "step": 0.1,
+          "label": "Depth",
+          "zh_label": "深度",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Depth (1–12 m)",
+          "zh_desc": "深度（1至12 m）"
+        }
+      },
+      "example": "baseline: 12\nfocal: 600\ndepth: 3"
+    },
+    "costs": {
+      "file": "vision",
+      "group": "stereo",
+      "title": "A stereo cost curve",
+      "zh": "双目匹配代价曲线",
+      "desc": "Build a row of matching costs and test how support size changes the most convincing disparity in repeated texture.",
+      "zh_desc": "计算一排匹配代价，观察重复纹理中支持窗口大小怎样影响视差选择。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 21,
+          "min": 12,
+          "max": 36,
+          "step": 1,
+          "label": "Reference column",
+          "zh_label": "参考列",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reference column (12–36)",
+          "zh_desc": "参考列（12至36）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Window radius",
+          "zh_label": "窗口半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Window radius (0–5 px)",
+          "zh_desc": "窗口半径（0至5 px）"
+        },
+        "d": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Trial disparity",
+          "zh_label": "试探视差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Trial disparity (0–8 px)",
+          "zh_desc": "试探视差（0至8 px）"
+        }
+      },
+      "example": "x: 21\nradius: 2\nd: 4"
+    },
+    "occlusion": {
+      "file": "vision",
+      "group": "stereo",
+      "title": "Left–right consistency",
+      "zh": "左右一致性",
+      "desc": "Test a disparity by mapping a pixel to the opposite view and back. Locate regions hidden by the foreground.",
+      "zh_desc": "把像素映射到另一视图再映回，检查视差并找出被前景挡住的区域。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 16,
+          "min": 8,
+          "max": 46,
+          "step": 1,
+          "label": "Left column",
+          "zh_label": "左图列号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Left column (8–46)",
+          "zh_desc": "左图列号（8至46）"
+        },
+        "front": {
+          "type": "int",
+          "default": 8,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "Near disparity",
+          "zh_label": "前景视差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Near disparity (4–12 px)",
+          "zh_desc": "前景视差（4至12 px）"
+        },
+        "threshold": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 6,
+          "step": 0.5,
+          "label": "Tolerance",
+          "zh_label": "容差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Tolerance (0–6 px)",
+          "zh_desc": "容差（0至6 px）"
+        }
+      },
+      "example": "x: 16\nfront: 8\nthreshold: 1"
+    },
+    "uncertainty": {
+      "file": "vision",
+      "group": "stereo",
+      "title": "Depth sensitivity",
+      "zh": "深度灵敏度",
+      "desc": "Propagate a disparity tolerance into a depth interval and compare the near and far errors in a point cloud.",
+      "zh_desc": "把视差容差换算为深度区间，比较点云中近处与远处的误差。",
+      "params": {
+        "d": {
+          "type": "num",
+          "default": 8,
+          "min": 1,
+          "max": 48,
+          "step": 0.5,
+          "label": "Disparity",
+          "zh_label": "视差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Disparity (1–48 px)",
+          "zh_desc": "视差（1至48 px）"
+        },
+        "error": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "label": "Uncertainty",
+          "zh_label": "不确定度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Uncertainty (0.1–2 px)",
+          "zh_desc": "不确定度（0.1至2 px）"
+        },
+        "baseline": {
+          "type": "int",
+          "default": 10,
+          "min": 5,
+          "max": 25,
+          "step": 1,
+          "label": "Baseline",
+          "zh_label": "基线",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Baseline (5–25 cm)",
+          "zh_desc": "基线（5至25 cm）"
+        }
+      },
+      "example": "d: 8\nerror: 0.5\nbaseline: 10"
+    },
+    "difference": {
+      "file": "vision",
+      "group": "motion",
+      "title": "Two-frame differencing",
+      "zh": "两帧差分",
+      "desc": "Subtract two images of a moving block, then add a lighting change and inspect the resulting change mask.",
+      "zh_desc": "将移动方块的两帧图像相减，加入光照变化并观察变化掩膜。",
+      "params": {
+        "shift": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 14,
+          "step": 1,
+          "label": "Motion",
+          "zh_label": "位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Motion (0–14 px)",
+          "zh_desc": "位移（0至14 px）"
+        },
+        "light": {
+          "type": "int",
+          "default": 10,
+          "min": -50,
+          "max": 50,
+          "step": 5,
+          "label": "Brightness change",
+          "zh_label": "亮度变化",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Brightness change (-50–50)",
+          "zh_desc": "亮度变化（-50至50）"
+        },
+        "threshold": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Threshold",
+          "zh_label": "阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Threshold (0–180)",
+          "zh_desc": "阈值（0至180）"
+        }
+      },
+      "example": "shift: 4\nlight: 10\nthreshold: 30"
+    },
+    "flow": {
+      "file": "vision",
+      "group": "motion",
+      "title": "A local flow constraint",
+      "zh": "局部光流约束",
+      "desc": "Find the component of motion constrained by a local brightness change and visualise the family of possible velocities.",
+      "zh_desc": "求亮度变化约束的局部运动分量，画出所有可能的速度。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Gradient angle",
+          "zh_label": "梯度方向",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Gradient angle (0–180 °)",
+          "zh_desc": "梯度方向（0至180 °）"
+        },
+        "speed": {
+          "type": "num",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Normal flow",
+          "zh_label": "法向速度",
+          "unit": "px/frame",
+          "zh_unit": "像素/帧",
+          "desc": "Normal flow (-3–3 px/frame)",
+          "zh_desc": "法向速度（-3至3 像素/帧）"
+        },
+        "tangent": {
+          "type": "num",
+          "default": 2,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Tangential flow",
+          "zh_label": "切向速度",
+          "unit": "px/frame",
+          "zh_unit": "像素/帧",
+          "desc": "Tangential flow (-3–3 px/frame)",
+          "zh_desc": "切向速度（-3至3 像素/帧）"
+        }
+      },
+      "example": "angle: 30\nspeed: 1\ntangent: 2"
+    },
+    "lucas-kanade": {
+      "file": "vision",
+      "group": "motion",
+      "title": "A patch flow solve",
+      "zh": "图像块光流求解",
+      "desc": "Combine local gradient equations by least squares and see why nearly parallel edges give unreliable motion.",
+      "zh_desc": "用最小二乘法合并局部梯度方程，观察近乎平行的边缘为何使运动估计不可靠。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 90,
+          "step": 1,
+          "label": "Gradient separation",
+          "zh_label": "梯度夹角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Gradient separation (0–90 °)",
+          "zh_desc": "梯度夹角（0至90 °）"
+        },
+        "error": {
+          "type": "num",
+          "default": 0.1,
+          "min": -0.5,
+          "max": 0.5,
+          "step": 0.05,
+          "label": "Second reading error",
+          "zh_label": "第二项读数误差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second reading error (-0.5–0.5)",
+          "zh_desc": "第二项读数误差（-0.5至0.5）"
+        }
+      },
+      "example": "angle: 45\nerror: 0.1"
+    },
+    "pyramid": {
+      "file": "vision",
+      "group": "motion",
+      "title": "Coarse-to-fine alignment",
+      "zh": "由粗到细的配准",
+      "desc": "Propagate an estimate from coarse to fine scales and check when a local search window can recover the remaining displacement.",
+      "zh_desc": "从粗到细传递位移估计，检查局部搜索窗口什么时候能恢复剩余位移。",
+      "params": {
+        "shift": {
+          "type": "int",
+          "default": 13,
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "label": "True motion",
+          "zh_label": "真实位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "True motion (0–30 px)",
+          "zh_desc": "真实位移（0至30 px）"
+        },
+        "levels": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Levels",
+          "zh_label": "层数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Levels (1–5)",
+          "zh_desc": "层数（1至5）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Search radius",
+          "zh_label": "搜索半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Search radius (1–4 px)",
+          "zh_desc": "搜索半径（1至4 px）"
+        }
+      },
+      "example": "shift: 13\nlevels: 3\nradius: 2"
+    },
+    "tracking": {
+      "file": "vision",
+      "group": "motion",
+      "title": "A scalar Kalman update",
+      "zh": "标量卡尔曼更新",
+      "desc": "Track a synthetic cart by combining a noisy position measurement with a prediction and its uncertainty.",
+      "zh_desc": "将带噪位置测量与预测值及其不确定性结合，追踪模拟小车。",
+      "params": {
+        "prior": {
+          "type": "num",
+          "default": 2,
+          "min": 0.2,
+          "max": 5,
+          "step": 0.2,
+          "label": "Prior σ",
+          "zh_label": "预测标准差",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Prior σ (0.2–5 m)",
+          "zh_desc": "预测标准差（0.2至5 m）"
+        },
+        "noise": {
+          "type": "num",
+          "default": 1,
+          "min": 0.2,
+          "max": 5,
+          "step": 0.2,
+          "label": "Measurement σ",
+          "zh_label": "测量标准差",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Measurement σ (0.2–5 m)",
+          "zh_desc": "测量标准差（0.2至5 m）"
+        },
+        "measured": {
+          "type": "num",
+          "default": 7,
+          "min": 0,
+          "max": 10,
+          "step": 0.1,
+          "label": "Observed position",
+          "zh_label": "实测位置",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Observed position (0–10 m)",
+          "zh_desc": "实测位置（0至10 m）"
+        }
+      },
+      "example": "prior: 2\nnoise: 1\nmeasured: 7"
+    },
+    "linear-score": {
+      "file": "vision",
+      "group": "learning",
+      "title": "A linear decision boundary",
+      "zh": "线性决策边界",
+      "desc": "Score two simple image features, vary their weights and inspect which pictures switch classes.",
+      "zh_desc": "给两个简单图像特征加权，观察调整权重会让哪些图像改变分类。",
+      "params": {
+        "w1": {
+          "type": "num",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Weight x",
+          "zh_label": "横向权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Weight x (-3–3)",
+          "zh_desc": "横向权重（-3至3）"
+        },
+        "w2": {
+          "type": "num",
+          "default": -1,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Weight y",
+          "zh_label": "纵向权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Weight y (-3–3)",
+          "zh_desc": "纵向权重（-3至3）"
+        },
+        "bias": {
+          "type": "num",
+          "default": 0.25,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Bias",
+          "zh_label": "偏置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bias (-3–3)",
+          "zh_desc": "偏置（-3至3）"
+        }
+      },
+      "example": "w1: 1\nw2: -1\nbias: 0.25"
+    },
+    "softmax": {
+      "file": "vision",
+      "group": "learning",
+      "title": "Class scores and log loss",
+      "zh": "类别分数与对数损失",
+      "desc": "Normalise three class scores, adjust the temperature and read the log loss for the true class.",
+      "zh_desc": "归一化三个类别分数，调整温度，读出真实类别的对数损失。",
+      "params": {
+        "a": {
+          "type": "num",
+          "default": 2,
+          "min": -4,
+          "max": 4,
+          "step": 0.25,
+          "label": "Score A",
+          "zh_label": "甲类分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Score A (-4–4)",
+          "zh_desc": "甲类分数（-4至4）"
+        },
+        "b": {
+          "type": "num",
+          "default": 1,
+          "min": -4,
+          "max": 4,
+          "step": 0.25,
+          "label": "Score B",
+          "zh_label": "乙类分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Score B (-4–4)",
+          "zh_desc": "乙类分数（-4至4）"
+        },
+        "temp": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 4,
+          "step": 0.25,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.25–4)",
+          "zh_desc": "温度（0.25至4）"
+        }
+      },
+      "example": "a: 2\nb: 1\ntemp: 1"
+    },
+    "descent": {
+      "file": "vision",
+      "group": "learning",
+      "title": "Gradient descent on a loss curve",
+      "zh": "损失曲线上的梯度下降",
+      "desc": "Calculate a gradient from a tiny training set and inspect convergence, oscillation and divergence.",
+      "zh_desc": "在小训练集上计算梯度，观察收敛、振荡和发散。",
+      "params": {
+        "step": {
+          "type": "num",
+          "default": 0.2,
+          "min": 0.02,
+          "max": 0.6,
+          "step": 0.02,
+          "label": "Learning rate",
+          "zh_label": "学习率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Learning rate (0.02–0.6)",
+          "zh_desc": "学习率（0.02至0.6）"
+        },
+        "iterations": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Steps",
+          "zh_label": "步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Steps (0–12)",
+          "zh_desc": "步数（0至12）"
+        },
+        "start": {
+          "type": "num",
+          "default": 0,
+          "min": -2,
+          "max": 3,
+          "step": 0.25,
+          "label": "Initial weight",
+          "zh_label": "初始权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Initial weight (-2–3)",
+          "zh_desc": "初始权重（-2至3）"
+        }
+      },
+      "example": "step: 0.2\niterations: 4\nstart: 0"
+    },
+    "regularise": {
+      "file": "vision",
+      "group": "learning",
+      "title": "A ridge fit with two features",
+      "zh": "双特征岭回归",
+      "desc": "Fit correlated visual features and see how a quadratic penalty trades training error for smaller weights.",
+      "zh_desc": "对相关视觉特征进行拟合，观察二次惩罚如何在训练误差与较小权重间取得平衡。",
+      "params": {
+        "similarity": {
+          "type": "num",
+          "default": 0.95,
+          "min": 0.5,
+          "max": 1,
+          "step": 0.01,
+          "label": "Correlation",
+          "zh_label": "相关系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Correlation (0.5–1)",
+          "zh_desc": "相关系数（0.5至1）"
+        },
+        "penalty": {
+          "type": "num",
+          "default": 0.1,
+          "min": 0,
+          "max": 1,
+          "step": 0.01,
+          "label": "Penalty",
+          "zh_label": "惩罚系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Penalty (0–1)",
+          "zh_desc": "惩罚系数（0至1）"
+        },
+        "error": {
+          "type": "num",
+          "default": 0.04,
+          "min": -0.1,
+          "max": 0.1,
+          "step": 0.01,
+          "label": "Target perturbation",
+          "zh_label": "目标扰动",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target perturbation (-0.1–0.1)",
+          "zh_desc": "目标扰动（-0.1至0.1）"
+        }
+      },
+      "example": "similarity: 0.95\npenalty: 0.1\nerror: 0.04"
+    },
+    "augment": {
+      "file": "vision",
+      "group": "learning",
+      "title": "Transforming image and label",
+      "zh": "同步变换图像与标签",
+      "desc": "Apply flips and crops to labelled geometric objects. Test whether the target remains visible and the annotation still matches.",
+      "zh_desc": "翻转与裁剪标注过的几何物体，检验目标是否仍可见、标注是否仍然匹配。",
+      "params": {
+        "flip": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Horizontal flip",
+          "zh_label": "水平翻转",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Horizontal flip (0–1)",
+          "zh_desc": "水平翻转（0至1）"
+        },
+        "left": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Crop start",
+          "zh_label": "裁剪起点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Crop start (0–12)",
+          "zh_desc": "裁剪起点（0至12）"
+        },
+        "sync": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Transform label",
+          "zh_label": "同步变换标注",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Transform label (0–1)",
+          "zh_desc": "同步变换标注（0至1）"
+        }
+      },
+      "example": "flip: 1\nleft: 4\nsync: 1"
+    },
+    "conv-layer": {
+      "file": "vision",
+      "group": "networks",
+      "title": "Stride and padding",
+      "zh": "步幅与填充",
+      "desc": "Slide a trainable kernel over a small feature map and predict output dimensions, parameter count and local scores.",
+      "zh_desc": "在小特征图上滑动可学习核，计算输出形状、参数量与局部得分。",
+      "params": {
+        "stride": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Stride",
+          "zh_label": "步幅",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stride (1–3)",
+          "zh_desc": "步幅（1至3）"
+        },
+        "pad": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Padding",
+          "zh_label": "填充",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Padding (0–2)",
+          "zh_desc": "填充（0至2）"
+        },
+        "index": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Output index",
+          "zh_label": "输出序号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Output index (0–6)",
+          "zh_desc": "输出序号（0至6）"
+        }
+      },
+      "example": "stride: 1\npad: 1\nindex: 0"
+    },
+    "pool": {
+      "file": "vision",
+      "group": "networks",
+      "title": "Activation and pooling",
+      "zh": "激活与池化",
+      "desc": "Rectify signed responses and compare max pooling and average pooling after a one-pixel shift.",
+      "zh_desc": "整流带符号响应，比较平移一个像素前后最大池化与平均池化的结果。",
+      "params": {
+        "shift": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Offset",
+          "zh_label": "偏移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Offset (0–3 px)",
+          "zh_desc": "偏移（0至3 px）"
+        },
+        "bias": {
+          "type": "num",
+          "default": 0,
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "label": "Bias",
+          "zh_label": "偏置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bias (-3–3)",
+          "zh_desc": "偏置（-3至3）"
+        },
+        "mean": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Average instead of max",
+          "zh_label": "使用平均池化",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Average instead of max (0–1)",
+          "zh_desc": "使用平均池化（0至1）"
+        }
+      },
+      "example": "shift: 1\nbias: 0\nmean: 0"
+    },
+    "receptive": {
+      "file": "vision",
+      "group": "networks",
+      "title": "Receptive-field tracing",
+      "zh": "感受野追踪",
+      "desc": "Trace one output back through strided and dilated layers. Compare receptive-field extent with actual sampled positions.",
+      "zh_desc": "从输出反查经过步幅与空洞卷积的输入位置，对比感受野跨度与实际采样点。",
+      "params": {
+        "stride": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "First stride",
+          "zh_label": "第一层步幅",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First stride (1–3)",
+          "zh_desc": "第一层步幅（1至3）"
+        },
+        "dilation": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Second dilation",
+          "zh_label": "第二层空洞率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second dilation (1–4)",
+          "zh_desc": "第二层空洞率（1至4）"
+        },
+        "layers": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Layers",
+          "zh_label": "层数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Layers (1–4)",
+          "zh_desc": "层数（1至4）"
+        }
+      },
+      "example": "stride: 2\ndilation: 2\nlayers: 3"
+    },
+    "residual": {
+      "file": "vision",
+      "group": "networks",
+      "title": "Plain and residual paths",
+      "zh": "普通路径与残差路径",
+      "desc": "Compare a plain stack with additive residual blocks and trace the derivative through a scalar model.",
+      "zh_desc": "比较普通堆叠与带加法捷径的残差块，追踪标量模型中的导数。",
+      "params": {
+        "weight": {
+          "type": "num",
+          "default": 0.2,
+          "min": -1.2,
+          "max": 1.2,
+          "step": 0.05,
+          "label": "Branch weight",
+          "zh_label": "分支权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Branch weight (-1.2–1.2)",
+          "zh_desc": "分支权重（-1.2至1.2）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Blocks",
+          "zh_label": "块数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blocks (1–12)",
+          "zh_desc": "块数（1至12）"
+        }
+      },
+      "example": "weight: 0.2\ndepth: 5"
+    },
+    "upsample": {
+      "file": "vision",
+      "group": "networks",
+      "title": "Upsampling and overlap",
+      "zh": "上采样与重叠",
+      "desc": "Reconstruct a coarse activation map and examine uneven overlap in a transposed convolution.",
+      "zh_desc": "重建粗尺度激活图，观察转置卷积中的不均匀重叠。",
+      "params": {
+        "stride": {
+          "type": "int",
+          "default": 2,
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "label": "Stride",
+          "zh_label": "步幅",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stride (2–4)",
+          "zh_desc": "步幅（2至4）"
+        },
+        "size": {
+          "type": "int",
+          "default": 3,
+          "min": 2,
+          "max": 7,
+          "step": 1,
+          "label": "Kernel width",
+          "zh_label": "核宽",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Kernel width (2–7)",
+          "zh_desc": "核宽（2至7）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Highlight one input",
+          "zh_label": "标亮单个输入",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Highlight one input (0–1)",
+          "zh_desc": "标亮单个输入（0至1）"
+        }
+      },
+      "example": "stride: 2\nsize: 3\ngap: 1"
+    },
+    "boxes": {
+      "file": "vision",
+      "group": "detection",
+      "title": "Box overlap",
+      "zh": "检测框重叠",
+      "desc": "Move and resize a predicted rectangle. Compare centre error with intersection over union.",
+      "zh_desc": "移动并缩放预测矩形，比较中心误差与交并比。",
+      "params": {
+        "dx": {
+          "type": "int",
+          "default": 10,
+          "min": -40,
+          "max": 40,
+          "step": 1,
+          "label": "Horizontal error",
+          "zh_label": "水平误差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Horizontal error (-40–40 px)",
+          "zh_desc": "水平误差（-40至40 px）"
+        },
+        "dy": {
+          "type": "int",
+          "default": 5,
+          "min": -30,
+          "max": 30,
+          "step": 1,
+          "label": "Vertical error",
+          "zh_label": "垂直误差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Vertical error (-30–30 px)",
+          "zh_desc": "垂直误差（-30至30 px）"
+        },
+        "width": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "label": "Predicted width",
+          "zh_label": "预测宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Predicted width (10–100 px)",
+          "zh_desc": "预测宽度（10至100 px）"
+        }
+      },
+      "example": "dx: 10\ndy: 5\nwidth: 60"
+    },
+    "suppression": {
+      "file": "vision",
+      "group": "detection",
+      "title": "Suppressing overlapping boxes",
+      "zh": "抑制重叠框",
+      "desc": "Sort overlapping predictions by confidence and step through greedy non-maximum suppression.",
+      "zh_desc": "按置信度排序重叠预测，逐步执行贪心非极大值抑制。",
+      "params": {
+        "threshold": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 0.95,
+          "step": 0.05,
+          "label": "IoU threshold",
+          "zh_label": "交并比阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "IoU threshold (0.1–0.95)",
+          "zh_desc": "交并比阈值（0.1至0.95）"
+        },
+        "score": {
+          "type": "num",
+          "default": 0.8,
+          "min": 0.3,
+          "max": 1,
+          "step": 0.05,
+          "label": "Middle score",
+          "zh_label": "中框分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Middle score (0.3–1)",
+          "zh_desc": "中框分数（0.3至1）"
+        },
+        "distance": {
+          "type": "int",
+          "default": 25,
+          "min": 5,
+          "max": 50,
+          "step": 1,
+          "label": "Spacing",
+          "zh_label": "间距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Spacing (5–50 px)",
+          "zh_desc": "间距（5至50 px）"
+        }
+      },
+      "example": "threshold: 0.5\nscore: 0.8\ndistance: 25"
+    },
+    "instances": {
+      "file": "vision",
+      "group": "detection",
+      "title": "Semantic and instance views",
+      "zh": "语义与实例视图",
+      "desc": "Compare semantic labels and instance masks for touching shapes, including pixels hidden by overlap.",
+      "zh_desc": "比较相连形状的语义标签与实例掩膜，检查重叠遮挡的像素。",
+      "params": {
+        "distance": {
+          "type": "int",
+          "default": 10,
+          "min": 2,
+          "max": 18,
+          "step": 1,
+          "label": "Centre spacing",
+          "zh_label": "圆心间距",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Centre spacing (2–18 px)",
+          "zh_desc": "圆心间距（2至18 px）"
+        },
+        "order": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Swap front object",
+          "zh_label": "交换前景",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Swap front object (0–1)",
+          "zh_desc": "交换前景（0至1）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 6,
+          "min": 3,
+          "max": 8,
+          "step": 1,
+          "label": "Disc radius",
+          "zh_label": "圆盘半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Disc radius (3–8 px)",
+          "zh_desc": "圆盘半径（3至8 px）"
+        }
+      },
+      "example": "distance: 10\norder: 0\nradius: 6"
+    },
+    "mask-loss": {
+      "file": "vision",
+      "group": "detection",
+      "title": "Two mask objectives",
+      "zh": "两种掩膜目标",
+      "desc": "Change foreground size and predicted probabilities to compare soft Dice overlap with pixelwise cross-entropy.",
+      "zh_desc": "改变前景大小和预测概率，对比软Dice重叠与逐像素交叉熵。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 80,
+          "step": 1,
+          "label": "Foreground pixels",
+          "zh_label": "前景像素数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Foreground pixels (1–80)",
+          "zh_desc": "前景像素数（1至80）"
+        },
+        "hit": {
+          "type": "num",
+          "default": 0.8,
+          "min": 0.01,
+          "max": 0.99,
+          "step": 0.01,
+          "label": "Probability on object",
+          "zh_label": "物体处前景概率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Probability on object (0.01–0.99)",
+          "zh_desc": "物体处前景概率（0.01至0.99）"
+        },
+        "falsep": {
+          "type": "num",
+          "default": 0.1,
+          "min": 0.01,
+          "max": 0.99,
+          "step": 0.01,
+          "label": "Probability off object",
+          "zh_label": "背景处前景概率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Probability off object (0.01–0.99)",
+          "zh_desc": "背景处前景概率（0.01至0.99）"
+        }
+      },
+      "example": "count: 8\nhit: 0.8\nfalsep: 0.1"
+    },
+    "average-precision": {
+      "file": "vision",
+      "group": "detection",
+      "title": "Average precision from detections",
+      "zh": "由检测结果求平均精度",
+      "desc": "Match predictions to annotations and integrate a precision–recall curve under a stated convention.",
+      "zh_desc": "将预测逐一匹配到标注，按明确约定计算精确率与召回率曲线的面积。",
+      "params": {
+        "threshold": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.3,
+          "max": 0.9,
+          "step": 0.05,
+          "label": "IoU threshold",
+          "zh_label": "交并比阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "IoU threshold (0.3–0.9)",
+          "zh_desc": "交并比阈值（0.3至0.9）"
+        },
+        "rank": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Predictions seen",
+          "zh_label": "已查看预测数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Predictions seen (1–6)",
+          "zh_desc": "已查看预测数（1至6）"
+        },
+        "swap": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Promote duplicate",
+          "zh_label": "提高重复框排名",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Promote duplicate (0–1)",
+          "zh_desc": "提高重复框排名（0至1）"
+        }
+      },
+      "example": "threshold: 0.5\nrank: 5\nswap: 0"
+    },
+    "tokens": {
+      "file": "vision",
+      "group": "attention",
+      "title": "Image patches as tokens",
+      "zh": "图像块词元",
+      "desc": "Flatten non-overlapping patches and inspect the number and cost of pairwise token interactions.",
+      "zh_desc": "展平互不重叠的图像块，考察词元两两交互的数量与计算量。",
+      "params": {
+        "power": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Log₂ patch side",
+          "zh_label": "块边长以2为底的对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Log₂ patch side (1–4)",
+          "zh_desc": "块边长以2为底的对数（1至4）"
+        },
+        "patch": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Selected token",
+          "zh_label": "选中词元",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Selected token (0–15)",
+          "zh_desc": "选中词元（0至15）"
+        }
+      },
+      "example": "power: 2\npatch: 2"
+    },
+    "attention-map": {
+      "file": "vision",
+      "group": "attention",
+      "title": "A single attention query",
+      "zh": "单个注意力查询",
+      "desc": "Compute scaled dot-product attention over small patch vectors and read the weighted output.",
+      "zh_desc": "对小型图像块向量计算缩放点积注意力，读出加权输出。",
+      "params": {
+        "x": {
+          "type": "num",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Query x",
+          "zh_label": "查询横分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query x (-3–3)",
+          "zh_desc": "查询横分量（-3至3）"
+        },
+        "y": {
+          "type": "num",
+          "default": 2,
+          "min": -3,
+          "max": 3,
+          "step": 0.25,
+          "label": "Query y",
+          "zh_label": "查询纵分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query y (-3–3)",
+          "zh_desc": "查询纵分量（-3至3）"
+        },
+        "temp": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 3,
+          "step": 0.25,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.25–3)",
+          "zh_desc": "温度（0.25至3）"
+        }
+      },
+      "example": "x: 1\ny: 2\ntemp: 1"
+    },
+    "position": {
+      "file": "vision",
+      "group": "attention",
+      "title": "Position-aware attention",
+      "zh": "考虑位置的注意力",
+      "desc": "Permute image patches and compare content-only attention with a relative position bias.",
+      "zh_desc": "重排图像块，比较只看内容与加入相对位置偏置的注意力。",
+      "params": {
+        "query": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 7,
+          "step": 1,
+          "label": "Query position",
+          "zh_label": "查询位置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query position (0–7)",
+          "zh_desc": "查询位置（0至7）"
+        },
+        "shift": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 7,
+          "step": 1,
+          "label": "Cyclic shift",
+          "zh_label": "循环移位",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cyclic shift (0–7)",
+          "zh_desc": "循环移位（0至7）"
+        },
+        "strength": {
+          "type": "num",
+          "default": 0.7,
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "label": "Distance penalty",
+          "zh_label": "距离惩罚",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Distance penalty (0–2)",
+          "zh_desc": "距离惩罚（0至2）"
+        }
+      },
+      "example": "query: 2\nshift: 1\nstrength: 0.7"
+    },
+    "contrastive": {
+      "file": "vision",
+      "group": "attention",
+      "title": "A contrastive objective",
+      "zh": "对比学习目标",
+      "desc": "Move a positive view and a competing example on a unit circle. Inspect cosine similarities and contrastive loss.",
+      "zh_desc": "在单位圆上移动正样本与竞争样本，观察余弦相似度与对比损失。",
+      "params": {
+        "positive": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Positive angle",
+          "zh_label": "正样本角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Positive angle (0–180 °)",
+          "zh_desc": "正样本角度（0至180 °）"
+        },
+        "negative": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Negative angle",
+          "zh_label": "负样本角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Negative angle (0–180 °)",
+          "zh_desc": "负样本角度（0至180 °）"
+        },
+        "temp": {
+          "type": "num",
+          "default": 0.3,
+          "min": 0.1,
+          "max": 1,
+          "step": 0.05,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.1–1)",
+          "zh_desc": "温度（0.1至1）"
+        }
+      },
+      "example": "positive: 25\nnegative: 70\ntemp: 0.3"
+    },
+    "alignment": {
+      "file": "vision",
+      "group": "attention",
+      "title": "Image and text similarities",
+      "zh": "图文相似度",
+      "desc": "Rank synthetic image and text embeddings in a common space and compare the two retrieval directions.",
+      "zh_desc": "在同一空间内对模拟图像和文本嵌入排序，比较两种检索方向。",
+      "params": {
+        "image": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 160,
+          "step": 5,
+          "label": "First image angle",
+          "zh_label": "首图向量角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "First image angle (0–160 °)",
+          "zh_desc": "首图向量角度（0至160 °）"
+        },
+        "word": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 160,
+          "step": 5,
+          "label": "First text angle",
+          "zh_label": "首句向量角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "First text angle (0–160 °)",
+          "zh_desc": "首句向量角度（0至160 °）"
+        },
+        "temp": {
+          "type": "num",
+          "default": 0.4,
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.1–2)",
+          "zh_desc": "温度（0.1至2）"
+        }
+      },
+      "example": "image: 30\nword: 10\ntemp: 0.4"
+    },
+    "splits": {
+      "file": "vision",
+      "group": "evaluation",
+      "title": "Splitting related views",
+      "zh": "划分同源视图",
+      "desc": "Split related views by image or by scene and quantify how often the same scene appears on both sides.",
+      "zh_desc": "按图像或场景划分相关视图，统计同一场景同时出现在两边的频率。",
+      "params": {
+        "views": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "label": "Views per scene",
+          "zh_label": "每个场景视图数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Views per scene (2–8)",
+          "zh_desc": "每个场景视图数（2至8）"
+        },
+        "fraction": {
+          "type": "int",
+          "default": 30,
+          "min": 20,
+          "max": 50,
+          "step": 5,
+          "label": "Test probability",
+          "zh_label": "测试概率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Test probability (20–50 %)",
+          "zh_desc": "测试概率（20至50 %）"
+        },
+        "seed": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Split seed",
+          "zh_label": "划分种子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Split seed (1–24)",
+          "zh_desc": "划分种子（1至24）"
+        }
+      },
+      "example": "views: 4\nfraction: 30\nseed: 4"
+    },
+    "confusion": {
+      "file": "vision",
+      "group": "evaluation",
+      "title": "Threshold and decision cost",
+      "zh": "阈值与决策代价",
+      "desc": "Move a classification threshold through a scored batch and compare precision, recall and decision cost.",
+      "zh_desc": "在一批分类得分上调节阈值，比较精确率、召回率和决策代价。",
+      "params": {
+        "threshold": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Decision threshold",
+          "zh_label": "决策阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Decision threshold (0–1)",
+          "zh_desc": "决策阈值（0至1）"
+        },
+        "miss": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Cost per miss",
+          "zh_label": "每次漏检代价",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cost per miss (1–10)",
+          "zh_desc": "每次漏检代价（1至10）"
+        }
+      },
+      "example": "threshold: 0.5\nmiss: 4"
+    },
+    "reliability": {
+      "file": "vision",
+      "group": "evaluation",
+      "title": "A reliability diagram",
+      "zh": "可靠性图",
+      "desc": "Group predictions by reported probability. Compare empirical frequencies, calibration error and the Brier score.",
+      "zh_desc": "按预测概率分组，比较经验频率、校准误差与布里尔评分。",
+      "params": {
+        "temp": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 3,
+          "step": 0.05,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.25–3)",
+          "zh_desc": "温度（0.25至3）"
+        },
+        "bins": {
+          "type": "int",
+          "default": 5,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Equal-width bins",
+          "zh_label": "等宽分组数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Equal-width bins (2–10)",
+          "zh_desc": "等宽分组数（2至10）"
+        }
+      },
+      "example": "temp: 1\nbins: 5"
+    },
+    "shift": {
+      "file": "vision",
+      "group": "evaluation",
+      "title": "Performance by scene",
+      "zh": "分场景表现",
+      "desc": "Reweight bright and dim scenes to see how aggregate accuracy can change without any within-group improvement.",
+      "zh_desc": "重新分配明暗场景的权重，观察组内表现没有改善时总体准确率如何变化。",
+      "params": {
+        "fraction": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Bright scenes",
+          "zh_label": "明亮场景占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Bright scenes (0–100 %)",
+          "zh_desc": "明亮场景占比（0至100 %）"
+        },
+        "bright": {
+          "type": "int",
+          "default": 95,
+          "min": 50,
+          "max": 100,
+          "step": 1,
+          "label": "Bright accuracy",
+          "zh_label": "明亮场景准确率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Bright accuracy (50–100 %)",
+          "zh_desc": "明亮场景准确率（50至100 %）"
+        },
+        "dim": {
+          "type": "int",
+          "default": 60,
+          "min": 20,
+          "max": 100,
+          "step": 1,
+          "label": "Dim accuracy",
+          "zh_label": "昏暗场景准确率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Dim accuracy (20–100 %)",
+          "zh_desc": "昏暗场景准确率（20至100 %）"
+        }
+      },
+      "example": "fraction: 70\nbright: 95\ndim: 60"
+    },
+    "bootstrap": {
+      "file": "vision",
+      "group": "evaluation",
+      "title": "Paired scene bootstrap",
+      "zh": "配对场景自助法",
+      "desc": "Resample paired results from whole scenes and compare the observed gain with a bootstrap interval.",
+      "zh_desc": "按完整场景重采样配对结果，把观测提升与自助法区间比较。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 8,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "Scenes",
+          "zh_label": "场景数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Scenes (4–12)",
+          "zh_desc": "场景数（4至12）"
+        },
+        "gain": {
+          "type": "int",
+          "default": 1,
+          "min": -5,
+          "max": 8,
+          "step": 1,
+          "label": "Added gain",
+          "zh_label": "附加增益",
+          "unit": "pp",
+          "zh_unit": "百分点",
+          "desc": "Added gain (-5–8 pp)",
+          "zh_desc": "附加增益（-5至8 百分点）"
+        },
+        "seed": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "label": "Resampling seed",
+          "zh_label": "重采样种子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Resampling seed (1–40)",
+          "zh_desc": "重采样种子（1至40）"
+        }
+      },
+      "example": "count: 8\ngain: 1\nseed: 7"
+    }
+  }
+}

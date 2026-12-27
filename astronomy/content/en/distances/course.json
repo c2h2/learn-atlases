@@ -1,0 +1,95 @@
+{
+  "slug": "distances",
+  "title": "Cosmic Distances",
+  "full_title": "Building the Distance Ladder",
+  "area": "stellar",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "light"
+  ],
+  "next": [
+    "stars",
+    "galaxies",
+    "expansion"
+  ],
+  "chapters": [
+    {
+      "slug": "parallax",
+      "title": "A year of tiny movements",
+      "summary": "Separate annual parallax from a steady drift across the sky and estimate a nearby distance.",
+      "requires": [
+        "light/magnitudes"
+      ]
+    },
+    {
+      "slug": "modulus",
+      "title": "A light source at ten parsecs",
+      "summary": "Use absolute magnitude and attenuation to infer distance and track the cost of a calibration error.",
+      "requires": [
+        "distances/parallax"
+      ]
+    },
+    {
+      "slug": "cepheids",
+      "title": "Pulses as distance markers",
+      "summary": "Fold a variable star’s observations by trial period, then use an illustrative period–luminosity calibration.",
+      "requires": [
+        "distances/modulus"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1838,
+      "people": [
+        "Friedrich Bessel"
+      ],
+      "title": "A geometric distance to 61 Cygni",
+      "detail": "Bessel published a stellar parallax for 61 Cygni, measuring an angular shift far below one arcsecond."
+    },
+    {
+      "year": 1912,
+      "people": [
+        "Henrietta Swan Leavitt"
+      ],
+      "title": "Periods and brightness",
+      "detail": "Leavitt reported a clear relationship between period and brightness for variables in the Small Magellanic Cloud."
+    },
+    {
+      "year": 2013,
+      "people": [],
+      "title": "Gaia takes astrometry to space",
+      "detail": "ESA launched Gaia to repeatedly measure stellar positions, enabling precise parallaxes and proper motions across the sky."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Celestial Distances](https://openstax.org/books/astronomy-2e/pages/19-summary)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "The geometric first rungs of the distance ladder."
+    },
+    {
+      "title": "[Variable Stars](https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "The common-distance argument for Cepheids."
+    },
+    {
+      "title": "[Measuring the expansion rate](https://science.nasa.gov/missions/hubble/hubble-space-telescope-on-track-for-measuring-the-expansion-rate-of-the-universe/)",
+      "authors": "NASA",
+      "note": "How a local calibration reaches galaxies beyond our own."
+    }
+  ],
+  "overview": [
+    "A nearby star seems to trace a small loop as Earth travels round the Sun. Its own motion can hide that signature. Plot one coordinate over several seasons and separate the repeating part from the steady drift.",
+    "A distance can then calibrate an absolute magnitude. In the last experiment, recover the rhythm of a variable star from irregular samples before trusting the distance predicted by its brightness."
+  ],
+  "outcomes": [
+    "Separate peak-to-peak motion from the parallax angle.",
+    "Translate a precise parallax into a distance in parsecs.",
+    "Correct a distance modulus for foreground extinction.",
+    "Test a proposed period by folding a light curve."
+  ],
+  "tagline": "How far away is a point of light?",
+  "summary": "Follow the calibration chain from a geometric baseline to pulsating stars in other galaxies."
+}

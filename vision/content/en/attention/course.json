@@ -1,0 +1,120 @@
+{
+  "slug": "attention",
+  "title": "Visual Attention",
+  "full_title": "Tokens, Attention and Representation Learning",
+  "area": "recognition",
+  "level": 4,
+  "order": 140,
+  "prerequisites": [
+    "networks"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "tokens",
+      "title": "Breaking a picture into tokens",
+      "summary": "Flatten non-overlapping patches and inspect the number and cost of pairwise token interactions.",
+      "requires": [
+        "networks/upsample"
+      ]
+    },
+    {
+      "slug": "attention-map",
+      "title": "Which patches share information?",
+      "summary": "Compute scaled dot-product attention over small patch vectors and read the weighted output.",
+      "requires": [
+        "attention/tokens"
+      ]
+    },
+    {
+      "slug": "position",
+      "title": "When order matters",
+      "summary": "Permute image patches and compare content-only attention with a relative position bias.",
+      "requires": [
+        "attention/attention-map"
+      ]
+    },
+    {
+      "slug": "contrastive",
+      "title": "Learning from paired views",
+      "summary": "Move a positive view and a competing example on a unit circle. Inspect cosine similarities and contrastive loss.",
+      "requires": [
+        "attention/position"
+      ]
+    },
+    {
+      "slug": "alignment",
+      "title": "Retrieving pictures with words",
+      "summary": "Rank synthetic image and text embeddings in a common space and compare the two retrieval directions.",
+      "requires": [
+        "attention/contrastive"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 2017,
+      "people": [],
+      "title": "Attention as a sequence model",
+      "detail": "The Transformer paper described a sequence model built around attention layers and position information."
+    },
+    {
+      "year": 2020,
+      "people": [
+        "Ting Chen",
+        "Simon Kornblith",
+        "Mohammad Norouzi",
+        "Geoffrey Hinton"
+      ],
+      "title": "Contrasting augmented views",
+      "detail": "SimCLR examined how image transformations and a contrastive objective can train visual representations without class labels."
+    },
+    {
+      "year": 2020,
+      "people": [],
+      "title": "Patches as a sequence",
+      "detail": "The Vision Transformer preprint described feeding a sequence of projected image patches to a Transformer encoder for classification."
+    },
+    {
+      "year": 2021,
+      "people": [],
+      "title": "A common image and text space",
+      "detail": "The CLIP paper described learning image and text representations by identifying matching pairs in a batch."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Transformers](https://visionbook.mit.edu/transformers.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Self-attention and position information."
+    },
+    {
+      "title": "[An Image is Worth 16x16 Words](https://arxiv.org/abs/2010.11929)",
+      "authors": "A. Dosovitskiy et al.",
+      "note": "Patch embedding and the Vision Transformer."
+    },
+    {
+      "title": "[A Simple Framework for Contrastive Learning of Visual Representations](https://proceedings.mlr.press/v119/chen20j.html)",
+      "authors": "T. Chen et al.",
+      "note": "How augmentations define the positive pairs."
+    },
+    {
+      "title": "[Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020)",
+      "authors": "A. Radford et al.",
+      "note": "An example of a joint image and text objective."
+    }
+  ],
+  "overview": [
+    "Cut a small image into square patches. Each patch becomes a vector that can exchange information with any other patch. One query, a few keys and a short list of values let you work out what that exchange actually computes.",
+    "The placement of a patch matters to a picture. Test what changes when you rearrange the tokens, then use similar geometry to compare pairs of views and to rank pictures against short text descriptions."
+  ],
+  "outcomes": [
+    "Calculate the length of a patch sequence and the size of its attention matrix.",
+    "Evaluate one attention query with explicit keys and values.",
+    "Predict how a permutation interacts with position information.",
+    "Interpret temperature and negative examples in contrastive learning.",
+    "Compare the two directions of image–text retrieval."
+  ],
+  "tagline": "When should two distant patches influence one another?",
+  "summary": "Project a picture into tokens, calculate attention weights and compare the geometry of learned image and text representations."
+}

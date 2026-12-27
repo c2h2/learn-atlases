@@ -30,9 +30,9 @@ z_\mathrm{A} = n_\mathrm{B}\, \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}},
 $$
 而对单一物种$Z_\mathrm{AA} = \tfrac{1}{2} n^{2} \sigma \sqrt{16 k_\mathrm{B} T / \pi m}$（把相对速率显式写出后，$\sqrt{2}$已被吸收）。若*每次*$\mathrm{A}$–$\mathrm{B}$碰撞都生成产物，速率将是$v = Z_\mathrm{AB}$，即二级，其**碰撞速率常数**为
 $$
-k_\text{coll} = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{-3}\ \text{，单位 } \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
+k_\text{coll} = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{3}\ \text{，单位 } \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
 $$
-其中$10^{-3}$把$\mathrm{m^{3}}$化为$\mathrm{dm^{3}}$。室温附近的小分子$k_\text{coll} \sim 10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$：这是任何双分子气相速率常数的天花板，也是衡量每一个实测$A$因子的基准。
+其中$10^{3}$把$\mathrm{m^{3}}$化为$\mathrm{dm^{3}}$。室温附近的小分子$k_\text{coll} \sim 10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$：这是任何双分子气相速率常数的天花板，也是衡量每一个实测$A$因子的基准。
 :::
 
 ::: proof 由相对速度分布求碰撞频率 {#proof-collision-frequency}
@@ -71,13 +71,13 @@ $$
 $$
 z = n \sigma \langle v_\mathrm{r} \rangle = 2.43\times10^{25} \times 3.85\times10^{-19} \times 649 = 6.1\times10^{9}\ \mathrm{s^{-1}}.
 $$
-一个分子每秒碰撞约六十亿次——平均碰撞间隔$1.6\times10^{-10}\ \mathrm{s}$，即自由程只有几个分子直径。
+一个分子每秒碰撞约六十亿次——平均碰撞间隔$1.6\times10^{-10}\ \mathrm{s}$，即平均自由程约为分子直径的两百倍。
 (d)
 $$
 Z = \tfrac{1}{2} n^{2} \sigma \langle v_\mathrm{r} \rangle = \tfrac{1}{2} \times \left(2.43\times10^{25}\right)^{2} \times 3.85\times10^{-19} \times 649 = 7.4\times10^{34}\ \mathrm{m^{-3}\,s^{-1}},
 $$
 即$7.4\times10^{31}\ \mathrm{dm^{-3}\,s^{-1}}$。
-(e) 换算成摩尔单位，$k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3} = 3.85\times10^{-19} \times 649 \times 6.022\times10^{23} \times 10^{-3} = 1.5\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$。纯气体的$[\mathrm{NO}] = n / N_\mathrm{A} \times 10^{-3} = 0.0403\ \mathrm{mol\,dm^{-3}}$，所以"每次碰撞都反应"意味着$v = k_\text{coll} [\mathrm{NO}]^{2} = 1.5\times10^{11} \times (0.0403)^{2} = 2.4\times10^{8}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$——烧瓶里的东西将在纳秒内反应殆尽。
+(e) 换算成摩尔单位，$k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3} = 3.85\times10^{-19} \times 649 \times 6.022\times10^{23} \times 10^{3} = 1.5\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$。纯气体的$[\mathrm{NO}] = n / N_\mathrm{A} \times 10^{-3} = 0.0403\ \mathrm{mol\,dm^{-3}}$，所以"每次碰撞都反应"给出的初始分子消耗速率为$-\mathrm{d}[\mathrm{NO}]/\mathrm{d}t = k_\text{coll} [\mathrm{NO}]^{2} = 1.5\times10^{11} \times (0.0403)^{2} = 2.4\times10^{8}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$——烧瓶里的东西将在纳秒内反应殆尽。
 :::
 :::
 
@@ -94,7 +94,7 @@ f = e^{-\varepsilon_0 / k_\mathrm{B} T} = e^{-E_0 / RT},
 $$
 对$\varepsilon_1$的碰撞加权分布而言这是精确的。于是反应性碰撞密度为$Z_\mathrm{AB}^{\,*} = Z_\mathrm{AB}\, e^{-E_0/RT}$，硬球碰撞理论预言的速率常数为
 $$
-k = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{-3}\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
+k = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{3}\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
 $$
 阿伦尼乌斯指数不是关于分子行为的假设——它是把平衡统计用于*碰撞坐标上*可用的能量所得的定理。
 :::
@@ -165,8 +165,8 @@ $$
 $$
 截面$\sigma = \pi (4.0\times10^{-10}\ \mathrm{m})^{2} = 5.03\times10^{-19}\ \mathrm{m^{2}}$，故
 $$
-k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3}
-= 5.03\times10^{-19} \times 704 \times 6.022\times10^{23} \times 10^{-3}
+k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3}
+= 5.03\times10^{-19} \times 704 \times 6.022\times10^{23} \times 10^{3}
 = 2.1\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
 $$
 于是
@@ -184,7 +184,7 @@ $$
 ::: proposition 温度依赖：$k \propto T^{1/2} e^{-E_0/RT}$与$E_\mathrm{a} = E_0 + \tfrac{1}{2}RT$ {#prop-temperature-dependence}
 硬球碰撞理论预言
 $$
-k(T) = \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}}\, N_\mathrm{A} \times 10^{-3}\, P\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
+k(T) = \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}}\, N_\mathrm{A} \times 10^{3}\, P\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
 $$
 按$E_\mathrm{a} = -\mathrm{d}\ln k / \mathrm{d}(1/T)$定义的阿伦尼乌斯活化能于是为
 $$
@@ -337,13 +337,13 @@ $E_0 / RT = 90\,000 / (8.314 \times 400) = 27.06$，故$f = e^{-27.06} = 1.8\tim
 :::
 
 ::: exercise 原子–原子相遇的碰撞速率常数 {level=1 check="8.8"}
-两个原子，约化质量$\mu = 40\ \mathrm{u}$，碰撞直径$d_\mathrm{AB} = 0.30\ \mathrm{nm}$，在$500\ \mathrm{K}$相遇。计算碰撞速率常数$k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3}$。（以$10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$为单位输入$k_\text{coll}$。）
+两个原子，约化质量$\mu = 40\ \mathrm{u}$，碰撞直径$d_\mathrm{AB} = 0.30\ \mathrm{nm}$，在$500\ \mathrm{K}$相遇。计算碰撞速率常数$k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3}$。（以$10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$为单位输入$k_\text{coll}$。）
 ::: solution
 $\mu = 40 \times 1.661\times10^{-27}\ \mathrm{kg} = 6.64\times10^{-26}\ \mathrm{kg}$；
 $\langle v_\mathrm{r} \rangle = \sqrt{8 \times 1.381\times10^{-23} \times 500 / (\pi \times 6.64\times10^{-26})} = 515\ \mathrm{m\,s^{-1}}$；
 $\sigma = \pi (3.0\times10^{-10}\ \mathrm{m})^{2} = 2.83\times10^{-19}\ \mathrm{m^{2}}$。于是
 $$
-k_\text{coll} = 2.83\times10^{-19} \times 515 \times 6.022\times10^{23} \times 10^{-3} = 8.8\times10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
+k_\text{coll} = 2.83\times10^{-19} \times 515 \times 6.022\times10^{23} \times 10^{3} = 8.8\times10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
 $$
 原子–原子复合的实测值与此相差几倍以内（由第三体带走键能），这就是其$P$被说成"约等于1"的原因。
 :::
@@ -361,7 +361,7 @@ $E_\mathrm{a} = E_0 + \tfrac{1}{2} R T = 60 + \tfrac{1}{2} \times 8.314 \times 3
 ::: solution
 $\mu = 20 \times 1.661\times10^{-27} = 3.32\times10^{-26}\ \mathrm{kg}$；$\langle v_\mathrm{r} \rangle = \sqrt{8 \times 1.381\times10^{-23} \times 450 / (\pi \times 3.32\times10^{-26})} = 690\ \mathrm{m\,s^{-1}}$；$\sigma = \pi (4.5\times10^{-10})^{2} = 6.36\times10^{-19}\ \mathrm{m^{2}}$。
 $$
-k_\text{coll} = 6.36\times10^{-19} \times 690 \times 6.022\times10^{23} \times 10^{-3} = 2.6\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
+k_\text{coll} = 6.36\times10^{-19} \times 690 \times 6.022\times10^{23} \times 10^{3} = 2.6\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
 \qquad
 P = \frac{4.0\times10^{9}}{2.6\times10^{11}} = 0.015.
 $$

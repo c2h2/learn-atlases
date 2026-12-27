@@ -51,21 +51,21 @@ $$
 这一项的物理内容是直接的，而且它不是虚构。变化的电场像传导电流一样是磁场的源，而二者在 $\mathbf{B}$ 的旋度中不可区分：场"不知道"是两者中的哪一个产生了它。在正在充电的电容器里，导线中的电流是 [[#eq-ampere-maxwell]] 右边的传导部分，极板之间的位移电流是 $\varepsilon_0 \partial \mathbf{E}/\partial t$ 部分；两者在极板处衔接（到达极板的传导电流等于离开极板进入间隙的位移电流），而导线周围的磁场以同样的振幅延续进间隙里。场中的"裂缝"由这一项闭合，而安培定律的闭合形式，才与导线中早已满足电荷守恒的那条传导电流形式相容。
 
 ::: example 充电电容器两极板之间的场 {#ex-charging}
-一个极板半径为 $a$ 的圆形平行板电容器，其接线方式使馈线中的传导电流为 $I(t) = I_0 \cos \\omega t$。求极板之间半径 $r < a$ 处的磁场随 $t$ 的变化。
+一个极板半径为 $a$ 的圆形平行板电容器，其接线方式使馈线中的传导电流为 $I(t) = I_0 \cos \omega t$。求极板之间半径 $r < a$ 处的磁场随 $t$ 的变化。
 ::: solution
-极板之间 $\rho = 0$（电荷在极板上，不在间隙里），位移电流密度为 $\varepsilon_0 \partial \mathbf{E}/\partial t$，其中 $\mathbf{E} = \sigma(t)/\varepsilon_0 \, \hat{\mathbf{z}}$ 是极板的均匀场，$\sigma = Q(t)/(\pi a^2) = I(t)/(\omega \pi a^2) \cdot \omega/\omega$……直接算，$Q(t) = I_0 \sin \\omega t / \omega$，所以 $\sigma(t) = I_0 \sin \\omega t/(\omega \pi a^2)$，而 $\partial \mathbf{E}/\partial t = \\partial \sigma / \\partial t / \varepsilon_0 = I_0 \cos \\omega t/(\pi a^2 \varepsilon_0)\, \hat{\mathbf{z}}$。把 [[#eq-ampere-maxwell]] 用于极板之间平面内以轴线为中心、半径为 $r$ 的圆形回路。回路不包围传导电流（间隙中没有电流流过），只包围穿过它所张的圆盘的位移电流：
+忽略边缘效应，并假设变化足够缓慢，可以把极板间的电场视为均匀场。取 $Q(0)=0$，对电流积分得 $Q(t)=I_0\sin(\omega t)/\omega$。间隙中的场强为 $E=Q/(\varepsilon_0\pi a^2)$，所以 $\partial E/\partial t=I(t)/(\varepsilon_0\pi a^2)$。以轴为中心、半径为 $r<a$ 的圆形回路只包围位移电流。由 [[#eq-ampere-maxwell]] 得
 
 $$
 \oint \mathbf{B} \cdot d\mathbf{l} = B (2\pi r) = \mu_0 \varepsilon_0 \frac{\partial}{\partial t} \int_{\text{半径为 r 的圆盘}} \mathbf{E} \cdot d\mathbf{S} = \mu_0 \varepsilon_0 \frac{\partial}{\partial t}\left(E(t) \pi r^2\right) = \mu_0 \varepsilon_0 \pi r^2 \frac{\partial E}{\partial t}.
 $$
 
-代入 $\partial E/\partial t = I_0 \cos \\omega t/(\pi a^2 \varepsilon_0)$：
+代入 $\partial E/\partial t = I_0 \cos \omega t/(\pi a^2 \varepsilon_0)$：
 
 $$
-B(r,t) = \frac{\mu_0 \varepsilon_0 \pi r^2}{2\pi r} \cdot \frac{I_0 \cos \\omega t}{\pi a^2 \varepsilon_0} = \frac{\mu_0 r}{2\pi a^2} I_0 \cos \\omega t.
+B(r,t) = \frac{\mu_0 \varepsilon_0 \pi r^2}{2\pi r} \cdot \frac{I_0 \cos \omega t}{\pi a^2 \varepsilon_0} = \frac{\mu_0 r}{2\pi a^2} I_0 \cos \omega t.
 $$
 
-间隙中的磁场，正是若电流 $I(t)$ 真的流过该圆盘时、传导电流 $I(t)$ 会在半径 $r$ 处给出的那个随 $r$ 变化、随时间振荡的场：间隙中的位移电流起着传导电流在导线中起的作用，而且间隙中的场与导线周围的场相连续。对 $r > a$，回路所张的面包围全部位移电流 $\varepsilon_0 \partial E/\partial t \cdot \pi a^2 = \partial Q/\partial t = I(t)$，于是场为 $B = \\mu_0 I(t)/(2\pi r)$，与导线本身周围的相同。裂缝闭合了。
+该圆盘所包围的位移电流占总位移电流的比例为 $r^2/a^2$。当 $r\ge a$ 时，全部位移电流 $I(t)$ 均有贡献，此时 $B=\mu_0 I(t)/(2\pi r)$。在 $r=a$ 处，内外两式给出相同的磁场。
 :::
 :::
 
@@ -163,13 +163,13 @@ $$
 ::: example 真空中的平面波：它的 $\mathbf{E}$ 与 $\mathbf{B}$ {#ex-plane}
 真空中一列沿 $+x$ 方向传播的平面电磁波满足 $\mathbf{E} = E_0 \cos(kx - \omega t)\, \hat{\mathbf{y}}$。求磁场 $\mathbf{B}$。
 ::: solution
-真空中的平面波满足 $\nabla \times \mathbf{E} = -\partial \mathbf{B}/\partial t$ 与 $\nabla \times \mathbf{B} = \mu_0\varepsilon_0\, \partial \mathbf{E}/\partial t$，而传播方向、偏振方向与比值 $E_0/B_0$ 由这两条确定。取 $\mathbf{E} = E_0 \cos(kx - \omega t)\, \hat{\mathbf{y}}$。逐分量计算旋度：$(\nabla \times \mathbf{E})_z = \partial_x E_y - \partial_y E_x = \partial_x (E_0 \cos(kx - \omega t)) = -k E_0 \sin(kx - \omega t)$，其余分量为零（$E_y$ 除上述外不依赖 $x$ 或 $z$，且 $E_x = E_z = 0$）。于是 $\nabla \times \mathbf{E} = -k E_0 \sin(kx - \omega t)\, \hat{\mathbf{z}}$。法拉第定律给出 $\partial \mathbf{B}/\partial t = k E_0 \sin(kx - \omega t)\, \hat{\mathbf{z}}$，对时间积分（$\sin(kx - \omega t)$ 的积分是 $-\cos(kx - \omega t)/\omega$），
+电场旋度只有 $z$ 分量不为零，即 $(\nabla\times\mathbf E)_z=\partial_x E_y=-kE_0\sin(kx-\omega t)$。由法拉第定律得 $\partial_t B_z=kE_0\sin(kx-\omega t)$。由于 $\partial_t\cos(kx-\omega t)=\omega\sin(kx-\omega t)$，对时间积分并取静态背景场为零，得到波的磁场。
 
 $$
 \mathbf{B}(x,t) = \frac{k E_0}{\omega} \cos(kx - \omega t)\, \hat{\mathbf{z}}.
 $$
 
-安培–麦克斯韦定律对同一拟设，$\nabla \times \mathbf{B}$，$(\nabla \times \mathbf{B})_y = \partial_z B_x - \partial_x B_z = -\partial_x (B_0 \cos(kx - \omega t)) = k B_0 \sin(kx - \omega t)$，而 $\mu_0\varepsilon_0\, \partial \mathbf{E}/\partial t = \mu_0\varepsilon_0 (\\omega E_0 \sin(kx - \omega t))\, \hat{\mathbf{y}}$，于是 $k B_0 = \mu_0\varepsilon_0 \omega E_0$，$B_0 = (\omega/(k)) \mu_0\varepsilon_0 E_0 = (1/c) E_0 \cdot \mu_0\varepsilon_0 c \cdot ... $ 直接算，速度为 $c$ 的波有 $k/\omega = 1/v = 1/c$，所以 $B_0 = (k/\omega) E_0 \cdot (1/(\mu_0\varepsilon_0 c)) \cdot \mu_0\varepsilon_0$……干净的算法是 $B_0 = \mu_0\varepsilon_0 \omega E_0/k = \mu_0\varepsilon_0 (\\omega/k) E_0 = \mu_0\varepsilon_0 c E_0 = E_0/c$，因为 $\omega/k = c$ 且 $\mu_0\varepsilon_0 c = 1/c$……直接算，$\mu_0\varepsilon_0 c = \mu_0\varepsilon_0 \cdot 1/\sqrt{\mu_0\varepsilon_0} = \sqrt{\mu_0\varepsilon_0} = 1/c$。于是 $B_0 = E_0/c$，且
+安培–麦克斯韦方程的 $y$ 分量给出 $-\partial_x B_z=\mu_0\varepsilon_0\,\partial_t E_y$，因此 $k B_0=\mu_0\varepsilon_0\omega E_0$。代入 $\omega/k=c$ 和 $\mu_0\varepsilon_0=1/c^2$ 得 $B_0=E_0/c$。于是磁场为
 
 $$
 \mathbf{B}(x,t) = \frac{E_0}{c} \cos(kx - \omega t)\, \hat{\mathbf{z}}.
@@ -185,10 +185,10 @@ $$
 平面波的时间平均坡印廷通量为 $I = \langle S \rangle = \tfrac12 \varepsilon_0 c E_0^2$（$\cos^2$ 的平均是 $\tfrac12$），于是
 
 $$
-E_0 = \sqrt{\frac{2I}{\varepsilon_0 c}} = \sqrt{\frac{2}{(8.854\times 10^{-12})(2.998\times 10^{8})}} \approx \sqrt{7.52\times 10^{3}} \approx 86.7\,\mathrm{V/m}.
+E_0 = \sqrt{\frac{2I}{\varepsilon_0 c}}\approx \sqrt{\frac{2}{(8.854\times 10^{-12})(2.998\times 10^8)}}\,\mathrm{V/m}\approx27.45\,\mathrm{V/m}.
 $$
 
-磁场振幅为 $B_0 = E_0/c \approx 86.7/2.998\times 10^{8} \approx 2.89\times 10^{-7}\,\mathrm{T} = 0.289\,\mathrm{\mu T}$，与地磁场相当。两个振幅由平面波的 $E_0/B_0 = c$ 拴在一起，强度固定了其中一个，另一个由比值随即便得。$1\,\mathrm{W/m^2}$ 的束流是一个不大的强度——大气层顶的太阳约为其同量级，大约 $1.3\,\mathrm{kW/m^2}$ 乘以入射角余弦的一个因子——而 $86.7\,\mathrm{V/m}$ 是光电管看到的场的振幅：远在真空管或半导体结能够响应的范围之内，并且在 [[quantum-1/origins]] 的量子处理中，与驱动光电效应的场同量级。
+磁场振幅为 $B_0=E_0/c\approx9.16\times10^{-8}\,\mathrm T=91.6\,\mathrm{nT}$。两种场的振幅都与强度的平方根成正比。
 :::
 :::
 
@@ -240,17 +240,16 @@ $t = 0$ 时电动势为 $0$。$t = 0.01\,\mathrm{s}$ 时，$\sin(2.0) \approx 0.
 :::
 :::
 
-::: exercise level=1
-一个 $N = 500$ 匝、面积 $A = 20\,\mathrm{cm^2}$ 的线圈处在均匀场中，场在 $0.020\,\mathrm{s}$ 内从 $0.15\,\mathrm{T}$ 降到零。求平均电动势。
-check="7.5"
+::: exercise {level=1 check="7.5"}
+一个 $500$ 匝线圈每匝面积为 $20\,\mathrm{cm^2}$，线圈法线沿均匀磁场方向。磁场在 $0.020\,\mathrm s$ 内从 $0.15\,\mathrm T$ 降至零。求平均感应电动势的大小，以伏特为单位。
 ::: solution
-$A = 20\,\mathrm{cm}^2 = 2.0\times 10^{-3}\,\mathrm{m}^2$，磁链的变化为 $\Delta\Lambda = N A \, \Delta B = 500 \times 2.0\times 10^{-3} \times 0.15 = 0.15\,\mathrm{Wb}$（匝数已计入）。平均电动势为
+换算面积得 $A=20\,\mathrm{cm^2}=2.0\times10^{-3}\,\mathrm{m^2}$。磁通链的变化为 $\Delta\Lambda=NA\Delta B=-0.15\,\mathrm{Wb}$。由法拉第定律得
 
 $$
-\mathcal{E}_{\mathrm{avg}} = \frac{\Delta\Lambda}{\Delta t} = \frac{0.15}{0.020} = 7.5\,\mathrm{V},
+\mathcal{E}_{\mathrm{avg}}=-\frac{\Delta\Lambda}{\Delta t}=\frac{0.15}{0.020}=7.5\,\mathrm V.
 $$
 
-与 check 值相符。均匀下降给出的平均值与任何端点相同的下降相同； 骤降在所取的区间上给出同样的 $\Delta\Lambda/\Delta t$。符号由楞次定律确定，使感应电流反抗磁通的减小，但题目只问大小。
+正号表示，如果线圈构成闭合的电阻回路，感应电流产生的磁场将与正在减弱的原磁场同向。
 :::
 :::
 

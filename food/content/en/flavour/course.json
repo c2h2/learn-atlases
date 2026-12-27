@@ -1,0 +1,92 @@
+{
+  "slug": "flavour",
+  "title": "Taste & aroma",
+  "full_title": "Taste & aroma",
+  "area": "sensory",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "water"
+  ],
+  "next": [
+    "trials"
+  ],
+  "tagline": "How ingredients reach the tongue and the nose",
+  "chapters": [
+    {
+      "slug": "blend",
+      "title": "Balancing sweet and sour",
+      "summary": "Blend two juices and compare a sugar-to-acid ratio with the separate concentrations.",
+      "requires": [
+        "water/ice"
+      ]
+    },
+    {
+      "slug": "aroma",
+      "title": "Where does the aroma go?",
+      "summary": "Follow a model aroma compound as it partitions between oil, water and the air in a jar.",
+      "requires": [
+        "flavour/blend"
+      ]
+    },
+    {
+      "slug": "saltiness",
+      "title": "When a difference is noticeable",
+      "summary": "Use a model tasting panel to separate discrimination from a preference.",
+      "requires": [
+        "flavour/aroma"
+      ]
+    }
+  ],
+  "summary": "Flavour starts with the composition of food, depends on where its molecules travel and ends in a human judgement.",
+  "overview": [
+    "Blend two juices and then add water. The sugar-to-acid ratio can stay fixed while the drink becomes less intense. Counting grams alone also misses the role of the air above a liquid, where volatile molecules can reach the nose.",
+    "The last experiment asks a different question. How often can a panel identify the saltier sample? The response curve here is deliberately hypothetical. Use it to practise asking what a real trial would need to establish."
+  ],
+  "outcomes": [
+    "Blend by ingredient mass.",
+    "Interpret a ratio without losing the concentrations.",
+    "Apply an equilibrium partition coefficient.",
+    "Distinguish an amount from a headspace concentration.",
+    "Read a discrimination curve."
+  ],
+  "history": [
+    {
+      "year": 1908,
+      "title": "A name for umami",
+      "detail": "Kikunae Ikeda identified glutamate as a source of the savoury taste of kombu broth. A specific compound helped make a sensory description testable."
+    },
+    {
+      "year": 1991,
+      "title": "A family of smell receptors",
+      "detail": "Linda Buck and Richard Axel reported a large gene family encoding candidate odour receptors. Distinguishing odours involves patterns of receptor activity."
+    },
+    {
+      "year": 2004,
+      "title": "Recognition for olfaction research",
+      "detail": "The Nobel Prize in Physiology or Medicine recognised Buck and Axel for work on odour receptors and the organisation of the olfactory system."
+    }
+  ],
+  "references": [
+    {
+      "title": "[What is umami?](https://www.psu.edu/news/research/story/probing-question-what-umami)",
+      "authors": "Penn State",
+      "note": "Connect a taste descriptor with particular ingredients."
+    },
+    {
+      "title": "[Nobel lecture on olfaction](https://www.nobelprize.org/uploads/2018/06/buck-lecture.pdf)",
+      "authors": "Linda Buck",
+      "note": "Read how a receptor population represents odours."
+    },
+    {
+      "title": "[Predicting flavour release in emulsions](https://pubmed.ncbi.nlm.nih.gov/28873626/)",
+      "authors": "PubMed",
+      "note": "See why a single partition coefficient can be a poor predictor for a complex food."
+    },
+    {
+      "title": "[Approaches to studying sensation and perception](https://manifold.open.umn.edu/read/sensation-perception-v3/section/de9afddd-ac1d-4b2e-a89f-72bd905ebe1e)",
+      "authors": "University of Minnesota",
+      "note": "Compare the design and interpretation of threshold measurements."
+    }
+  ]
+}

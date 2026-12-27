@@ -1,0 +1,109 @@
+{
+  "slug": "lighting",
+  "title": "Lighting a scene",
+  "full_title": "Lighting a scene",
+  "area": "picture",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "camera"
+  ],
+  "next": [
+    "composite",
+    "colour"
+  ],
+  "tagline": "Use ratios, colour and shadow to shape space",
+  "chapters": [
+    {
+      "slug": "falloff",
+      "title": "Distance and falloff",
+      "summary": "Move a compact source and compare illuminance at the cart and the wall.",
+      "requires": [
+        "camera/exposure"
+      ]
+    },
+    {
+      "slug": "soft",
+      "title": "Shadow edges",
+      "summary": "Trace rays from a finite source to estimate the width of a penumbra.",
+      "requires": [
+        "lighting/falloff"
+      ]
+    },
+    {
+      "slug": "contrast",
+      "title": "Key, fill and contrast",
+      "summary": "Distinguish the key-to-fill ratio from the contrast between two lit surfaces.",
+      "requires": [
+        "lighting/soft"
+      ]
+    },
+    {
+      "slug": "balance",
+      "title": "Mixing colour temperatures",
+      "summary": "Compare reciprocal colour temperature shifts under two light sources.",
+      "requires": [
+        "lighting/contrast"
+      ]
+    },
+    {
+      "slug": "practical",
+      "title": "Motivating a light",
+      "summary": "Test whether the direction and brightness of a hidden light agree with a visible lamp.",
+      "requires": [
+        "lighting/balance"
+      ]
+    }
+  ],
+  "summary": "Make a small working lamp look as though it lights the entire pier. Place the source, shape its shadow and match the colour of the light we see.",
+  "overview": [
+    "The glowing core and the light falling on the cart need not come from one fixture. First predict how fast a compact light falls off with distance. Then change its apparent size and measure the transition at a shadow edge.",
+    "Keep a lighting diagram for two angles. Record which surface receives the fill, how the camera interprets white and whether a hidden source agrees with the visible practical. A test with the core switched off is particularly revealing."
+  ],
+  "outcomes": [
+    "Predict a distance ratio.",
+    "Design the width of a penumbra.",
+    "Label both sides of a contrast ratio.",
+    "Interpret a reciprocal colour-temperature offset.",
+    "Audit the direction and level of a motivated light."
+  ],
+  "history": [
+    {
+      "year": 1892,
+      "title": "Turning a studio toward daylight",
+      "detail": "The Library of Congress dates construction of Edison’s West Orange studio to December 1892. Its opening roof and rotating base made the direction of the sun part of the studio design."
+    },
+    {
+      "year": 2010,
+      "title": "Focusing an LED fixture",
+      "detail": "ARRI showed prototypes of a focusable LED Fresnel at the IBC exhibition. The ability to change the beam spread is a separate control from moving the stand closer."
+    },
+    {
+      "year": 2015,
+      "title": "Adjustable soft light",
+      "detail": "ARRI introduced its SkyPanel family of soft lights, including versions with adjustable colour. A colour change could now be recorded as a fixture setting alongside placement and intensity."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Early motion picture productions](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/)",
+      "authors": "Library of Congress",
+      "note": "Look for the mechanism that let a building follow the sun."
+    },
+    {
+      "title": "[A century of camera and lighting practice](https://www.arri.com/en/company/the-arri-philosophy/history/the-history-of-arri-in-a-century-of-cinema)",
+      "authors": "ARRI",
+      "note": "Compare a focusable Fresnel with a broad source."
+    },
+    {
+      "title": "[The 2015 soft light announcement](https://www.arri.com/en/company/press/press-releases-2015/arri-releases-new-skypanel-family-of-led-soft-lights)",
+      "authors": "ARRI",
+      "note": "Separate beam shape and colour adjustment in the equipment description."
+    },
+    {
+      "title": "[Lighting and exposure in the filmmaker’s guide](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf)",
+      "authors": "Kodak",
+      "note": "Check how a meter reading relates to the working stop."
+    }
+  ]
+}

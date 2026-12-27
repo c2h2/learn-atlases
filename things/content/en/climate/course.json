@@ -1,0 +1,85 @@
+{
+  "slug": "climate",
+  "title": "Heat at home",
+  "full_title": "Heat at home",
+  "area": "temperature",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "water"
+  ],
+  "next": [],
+  "tagline": "Why a kettle stops and the back of a fridge gets warm",
+  "chapters": [
+    {
+      "slug": "kettle",
+      "title": "Why does a kettle click off?",
+      "summary": "Follow electricity into the water and trace steam to the switch in a traditional automatic kettle.",
+      "requires": [
+        "water/siphon"
+      ]
+    },
+    {
+      "slug": "fridge",
+      "title": "Why is the back of a fridge warm?",
+      "summary": "Trace a refrigerant through four components and balance work, heat taken in and heat released.",
+      "requires": [
+        "climate/kettle"
+      ]
+    },
+    {
+      "slug": "thermostat",
+      "title": "Why does a thermostat wait?",
+      "summary": "Widen the gap between two switching temperatures and count the starts in a model room.",
+      "requires": [
+        "climate/fridge"
+      ]
+    }
+  ],
+  "summary": "Heating and cooling both involve moving energy, measuring a temperature and deciding when to stop.",
+  "overview": [
+    "Take a kettle and a refrigerator as contrasting energy accounts. The kettle converts electrical work to heat. A fridge uses work to move heat and can remove more heat from a shelf than the electrical energy it draws.",
+    "A thermostat joins a sensor to a decision rule. Trace one hour of modelled room temperature. You can count the starts and compare them with the total time the heater actually ran."
+  ],
+  "outcomes": [
+    "Distinguish electrical input from useful heating.",
+    "Explain how steam can act as a signal.",
+    "Follow a refrigerant around a loop.",
+    "Calculate a cooling coefficient of performance.",
+    "Interpret a switching band."
+  ],
+  "history": [
+    {
+      "year": 1834,
+      "title": "A vapour-compression patent",
+      "detail": "Jacob Perkins patented a refrigeration system based on compressing a vapour and condensing it. The closed loop allowed a working fluid to be used repeatedly."
+    },
+    {
+      "year": 1883,
+      "title": "An electric room signal",
+      "detail": "Warren Johnson received a US patent for an electric tele-thermoscope. It could signal that a room needed attention without a caretaker visiting every room."
+    },
+    {
+      "year": 1955,
+      "title": "An automatic electric kettle",
+      "detail": "Russell Hobbs launched its K1 kettle in Britain. Automatic shut-off became a familiar household example of a physical change operating a switch."
+    }
+  ],
+  "references": [
+    {
+      "title": "[How electric kettles work](https://www.explainthatstuff.com/how-electric-kettles-work.html)",
+      "authors": "Chris Woodford",
+      "note": "Identify the route from steam to the switch in a cutaway."
+    },
+    {
+      "title": "[Refrigerators and heat pumps](https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps)",
+      "authors": "OpenStax",
+      "note": "Trace heat flows with an explicit system boundary."
+    },
+    {
+      "title": "[Warren Johnson and temperature control](https://www.johnsoncontrols.com/about-us/history/our-founder)",
+      "authors": "Johnson Controls",
+      "note": "Read the maker’s account of the early classroom device."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "银幕写作",
+  "full_title": "银幕写作",
+  "tagline": "让目标、代价与选择无需台词就能被看懂",
+  "chapters": [
+    {
+      "title": "能拍出来的故事构想",
+      "summary": "把无声故事凝练成动作、障碍和结果。"
+    },
+    {
+      "title": "安排情节节拍",
+      "summary": "在 24 秒内安排铺垫、发现、选择和后果。"
+    },
+    {
+      "title": "谁在何时知道什么？",
+      "summary": "错开两次发现，让意外变成期待。"
+    },
+    {
+      "title": "动作行与银幕时间",
+      "summary": "按实际时间排演一段动作，标记同时发生的部分。"
+    },
+    {
+      "title": "视觉母题的埋设、重复与转化",
+      "summary": "追踪镜头间的琥珀色灯光，检验末尾画面能否回应开头。"
+    }
+  ],
+  "summary": "给小车一个明确愿望，再拍出实现愿望的代价。关掉声音，观众也要能跟上它的选择。",
+  "overview": [
+    "一句话就能说机器慷慨，摄影机却只能拍到光离开小车、驶近的渡船找到航道，空灯槽被短暂照亮。把故事写成能在银幕上指出来的变化。",
+    "从一句话的构想写到带有时间标记的动作段落。给同一发现试两种顺序，计时朗读动作，为最后一幅画面分配任务。记录初看者实际注意到的细节。"
+  ],
+  "outcomes": [
+    "把抽象目标转成可见的检验。",
+    "为不同变化分配片长。",
+    "区分观众和角色掌握的信息。",
+    "为重叠动作计时。",
+    "设计含义会转变的视觉呼应。"
+  ],
+  "history": [
+    {
+      "title": "与歌曲并行的故事",
+      "detail": "爱迪生公司制作了包括《爱与战争》在内的故事歌曲影片。写作者可以反问，去掉伴随画面的歌词之后，观众还能还原哪些情节？"
+    },
+    {
+      "title": "一个行动横跨多个场景",
+      "detail": "埃德温·波特的《火车大劫案》组合了棚拍与外景素材。让每件事都改变下一步的必要行动，编剧就能把相隔很远的场景串在一起。"
+    },
+    {
+      "title": "消息一到，竞速开始",
+      "detail": "洛伊斯·韦伯与菲利普斯·斯莫利执导的《悬念》中，电话把险情传给不在现场的人。观众可以同时追踪危险与争分夺秒的救援。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[《诗学》第一部分](https://classics.mit.edu/Aristotle/poetics.1.1.html)",
+      "authors": "Aristotle",
+      "note": "读第七、八节，讨论各个事件与完整行动之间的联系。"
+    },
+    {
+      "title": "[爱迪生影片的类型](https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/overview-of-the-edison-motion-pictures-by-genre.html)",
+      "authors": "Library of Congress",
+      "note": "比较简短实录与情节表演的叙事需要。"
+    },
+    {
+      "title": "[《火车大劫案》馆藏记录](https://www.loc.gov/item/00694220/)",
+      "authors": "Library of Congress",
+      "note": "追踪条目中的地点与行动。"
+    },
+    {
+      "title": "[《悬念》入选登记说明](https://www.loc.gov/item/prn-20-082/national-film-registry-spotlights-diverse-filmmakers-in-new-selections/2020-12-14/)",
+      "authors": "Library of Congress",
+      "note": "找到一条信息使场景转向的时刻。"
+    },
+    {
+      "title": "[《火车大劫案》登记说明](https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/)",
+      "authors": "Library of Congress",
+      "note": "查阅末尾画面还可安放在哪里的说明。"
+    }
+  ]
+}

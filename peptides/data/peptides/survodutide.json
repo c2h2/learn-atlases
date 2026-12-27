@@ -10,15 +10,15 @@
   "drug_class": "Glucagon/GLP-1 receptor dual agonist",
   "subclass": "Fatty-acid acylated glucagon analogue (29 amino acids)",
   "status": "clinical",
-  "status_note": "Investigational and not approved in any country. The phase 3 SYNCHRONIZE-1 (obesity) and SYNCHRONIZE-MASLD trials met their primary endpoints in 2026; results from SYNCHRONIZE-2 and the cardiovascular outcomes trial were expected in the second half of 2026, and the LIVERAGE MASH trials are still running.",
+  "status_note": "Survodutide remains investigational. Phase 3 results in obesity with and without type 2 diabetes and a cardiovascular safety study were published in 2026. Its use in MASH is under investigation.",
   "evidence": 4,
-  "evidence_note": "Phase 2 trials in about 1,100 people with obesity, type 2 diabetes or MASH were published in 2023–2024, and six SYNCHRONIZE phase 3 trials enrolled more than 7,500 participants. Only SYNCHRONIZE-1 and SYNCHRONIZE-MASLD had been published by September 2026; outcome data (cardiovascular and liver) are still pending.",
+  "evidence_note": "SYNCHRONIZE-1 and SYNCHRONIZE-2 found greater mean weight reductions than placebo over 76 weeks. The separate cardiovascular study met its noninferiority criterion. Its confidence interval still allows for either a reduction or an increase in risk.",
   "tagline": "Investigational once-weekly glucagon/GLP-1 dual agonist from Boehringer Ingelheim",
   "summary": "Survodutide is an experimental once-weekly injection that activates two hormone receptors at once: the GLP-1 receptor, which curbs appetite, and the glucagon receptor, which acts mainly on the liver. Developed by Boehringer Ingelheim under licence from Zealand Pharma, it is being tested for obesity and for fatty-liver disease (MASH). In the phase 3 SYNCHRONIZE-1 trial, people who stayed on treatment lost up to 16.6% of their body weight over 76 weeks.",
   "overview": [
     "Survodutide belongs to a group of experimental drugs that combine GLP-1 and glucagon activity. The idea comes from oxyntomodulin, a gut hormone cut from the same precursor as glucagon and GLP-1, which weakly activates both receptors and in people reduces food intake while raising energy expenditure. Oxyntomodulin itself has a very short half-life, so several companies set out to build long-acting dual agonists.",
     "The molecule, coded BI 456906, came out of a research collaboration on glucagon/GLP-1 dual agonists that Zealand Pharma and Boehringer Ingelheim signed in June 2011. It was co-invented by the two companies; Boehringer holds the worldwide licence and runs and pays for development, while Zealand is eligible for milestone payments and royalties. Rather than copying oxyntomodulin, Boehringer's chemists started from the 29-residue glucagon sequence, kept most of its first half, placed the non-coded amino acid 1-aminocyclobutane-1-carboxylic acid (Ac4c) at position 2 to resist the enzyme DPP-4, and made further substitutions to balance activity at the two receptors. A C18 fatty diacid attached to lysine 24 through a short glycine–serine linker binds albumin and allows once-weekly dosing.",
-    "After first human studies in 2017, phase 2 trials reported up to 14.9% weight loss after 46 weeks in obesity, HbA1c reductions in type 2 diabetes, and improvement of MASH without worsening of fibrosis in up to 62% of participants after 48 weeks. The phase 3 SYNCHRONIZE programme in obesity began in November 2023 and includes a cardiovascular outcomes trial of 5,531 people; the LIVERAGE programme in MASH followed in October 2024, after the US FDA granted breakthrough therapy designation.",
+    "After first human studies in 2017, phase 2 trials reported up to 14.9% weight loss after 46 weeks in obesity, HbA1c reductions in type 2 diabetes, and improvement of MASH without worsening of fibrosis in up to 62% of participants after 48 weeks. The phase 3 SYNCHRONIZE programme in obesity began in November 2023 and includes a cardiovascular outcomes trial that randomised 5,530 people; the LIVERAGE programme in MASH followed in October 2024, after the US FDA granted breakthrough therapy designation.",
     "In 2026 the first phase 3 results were published. In SYNCHRONIZE-1, mean weight loss at 76 weeks was 12.2% (3.6 mg) and 13.0% (6.0 mg) versus 5.4% with placebo in the treatment-regimen analysis, and up to 16.6% versus 3.2% in the efficacy analysis, which estimates the effect when treatment is taken as intended; SYNCHRONIZE-MASLD showed large reductions in liver fat. Commentators noted that the weight loss was closer to that of semaglutide than of tirzepatide, while Boehringer emphasised reductions in liver and visceral fat."
   ],
   "mechanism": [
@@ -144,8 +144,8 @@
       },
       {
         "use": "Obesity with type 2 diabetes",
-        "stage": "Phase 3 — results expected 2026",
-        "detail": "SYNCHRONIZE-2 treated 752 people for 76 weeks. In a 16-week phase 2 trial (413 participants), survodutide lowered HbA1c by up to 1.71 percentage points and weight by up to 8.7%, versus 5.3% with open-label semaglutide 1 mg."
+        "stage": "Phase 3 results published in 2026",
+        "detail": "SYNCHRONIZE-2 enrolled 752 adults. At week 76, mean weight fell 8.2% and 9.8% in the active groups and 3.9% on placebo in the analysis that counted treatment interruptions. HbA1c fell 0.9, 0.8 and 0.2 percentage points respectively."
       },
       {
         "use": "MASLD with obesity",
@@ -164,8 +164,8 @@
       },
       {
         "use": "Cardiovascular safety and outcomes in obesity",
-        "stage": "Phase 3 — completed, results pending",
-        "detail": "SYNCHRONIZE-CVOT enrolled 5,531 people with overweight or obesity and cardiovascular disease, chronic kidney disease or cardiovascular risk factors; the primary endpoint is five-point major adverse cardiovascular events."
+        "stage": "Phase 3 cardiovascular safety trial published in 2026",
+        "detail": "SYNCHRONIZE-CVOT counted cardiovascular death, nonfatal heart attack or stroke, coronary revascularisation for ischaemia and heart failure events. Over a median 22 months, a first event occurred in 3.7% with survodutide and 4.1% with placebo. The hazard ratio was 0.89 (95% CI 0.67–1.18). The trial established noninferiority but could not establish a cardiovascular benefit."
       },
       {
         "use": "Glycaemic control in type 2 diabetes",
@@ -270,7 +270,21 @@
       "year": 2026,
       "date": "2026-06",
       "title": "Cardiovascular outcomes trial completes",
-      "detail": "SYNCHRONIZE-CVOT, with 5,531 participants, reached its primary completion in June 2026; results were expected later in the year.",
+      "detail": "The primary follow-up period for the cardiovascular outcomes study ended in June. Investigators subsequently published the results in The Lancet.",
+      "kind": "trial"
+    },
+    {
+      "year": 2026,
+      "date": "2026-10-01",
+      "title": "SYNCHRONIZE-2 reports results",
+      "detail": "The phase 3 trial in adults with obesity and type 2 diabetes found greater weight loss than placebo at 76 weeks. Digestive symptoms were common.",
+      "kind": "trial"
+    },
+    {
+      "year": 2026,
+      "date": "2026-11-09",
+      "title": "SYNCHRONIZE-CVOT reports cardiovascular safety",
+      "detail": "The trial met its predefined safety margin for a composite of five cardiovascular outcomes compared with placebo.",
       "kind": "trial"
     }
   ],
@@ -326,7 +340,7 @@
     "Survodutide is built on the glucagon sequence: residues 1–15 are identical to human glucagon except at position 2.",
     "Position 2 holds 1-aminocyclobutane-1-carboxylic acid, a ring-shaped relative of the Aib residue that protects semaglutide and tirzepatide from DPP-4.",
     "Its fatty acid is attached through a short peptide linker (γGlu-Gly-Ser-Gly-Ser-Gly-Gly) instead of the OEG spacers used in semaglutide and tirzepatide.",
-    "SYNCHRONIZE-CVOT, with 5,531 participants, is the largest trial in the survodutide programme."
+    "SYNCHRONIZE-CVOT randomly assigned 5,530 people. The publication reports outcomes in the 5,507 who received at least one treatment."
   ],
   "related": [
     "mazdutide",
@@ -406,6 +420,20 @@
       "journal": "Mol Metab",
       "year": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/41638399/"
+    },
+    {
+      "title": "Survodutide once weekly in adults with obesity and type 2 diabetes",
+      "authors": "Wharton S, et al.",
+      "journal": "N Engl J Med",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42820639/"
+    },
+    {
+      "title": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT)",
+      "authors": "Bozkurt B, et al.",
+      "journal": "Lancet",
+      "year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43003106/"
     }
   ]
 }

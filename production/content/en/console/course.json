@@ -1,0 +1,109 @@
+{
+  "slug": "console",
+  "title": "The mixer",
+  "full_title": "Gain, routing and the stereo image",
+  "area": "mix",
+  "level": 2,
+  "order": 100,
+  "prerequisites": [
+    "studio"
+  ],
+  "next": [
+    "tone",
+    "control",
+    "space"
+  ],
+  "chapters": [
+    {
+      "slug": "gain",
+      "title": "Trace gain through a channel strip",
+      "summary": "Place gain before and after a level-sensitive insert and identify where overload occurs.",
+      "requires": [
+        "studio/signal"
+      ]
+    },
+    {
+      "slug": "subgroup",
+      "title": "Sum tracks on a group bus",
+      "summary": "Compare copies of the same take with independent layers at a shared bus.",
+      "requires": [
+        "console/gain"
+      ]
+    },
+    {
+      "slug": "sends",
+      "title": "Choose a pre- or post-fader send",
+      "summary": "Move the dry fader and watch the signal arriving at a headphone bus or a shared effect.",
+      "requires": [
+        "console/subgroup"
+      ]
+    },
+    {
+      "slug": "pan",
+      "title": "Place a mono source in stereo",
+      "summary": "Compare two pan laws at the centre and sides. Inspect each channel and the summed power.",
+      "requires": [
+        "console/gain"
+      ]
+    },
+    {
+      "slug": "mono",
+      "title": "Check what a mono listener receives",
+      "summary": "Combine left and right test tones and track the side component that disappears in mono.",
+      "requires": [
+        "console/pan"
+      ]
+    }
+  ],
+  "overview": [
+    "Draw the signal path for two dry tracks, a subgroup and a shared effect. Change one gain control at a time. The point where two routes part company tells you which copies of the signal will change together.",
+    "Next, inspect the signal on two speakers and on a single summed feed. A stereo decision that looks symmetric can still produce a large level change in mono. The test tones keep the left and right relationship measurable."
+  ],
+  "outcomes": [
+    "Predict each meter in a linear chain of gain stages.",
+    "Estimate a bus level for coherent and independent inputs.",
+    "Choose the right send position for a cue or effect.",
+    "Test a pan law and a mono downmix using known signals."
+  ],
+  "history": [
+    {
+      "year": 1976,
+      "title": "SSL 4000 B",
+      "detail": "Solid State Logic builds its first SL 4000 B Series desk."
+    },
+    {
+      "year": 2004,
+      "title": "AWS joins analogue and workstation controls",
+      "detail": "SSL introduces a console combining analogue mixing with DAW control."
+    },
+    {
+      "year": 2006,
+      "title": "Duality",
+      "detail": "SSL extends this hybrid approach to its Duality console."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ardour",
+      "title": "[Audio and MIDI mixer strips](https://manual.ardour.org/ardours-interface/audio-midi-mixer-strips/)",
+      "note": "Find the input, processors, meters and output routing along a strip."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Processor box](https://manual.ardour.org/working-with-plugins/processor-box/)",
+      "note": "Compare insert positions with the placement of the fader and sends."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Mono panner](https://manual.ardour.org/mixing/panning/mono_panner/)",
+      "note": "Relate the pan control to the signal delivered to each output."
+    },
+    {
+      "authors": "Solid State Logic",
+      "title": "[Our history](https://www.solidstatelogic.com/our-history)",
+      "note": "Trace the move from a large-format desk to hybrid DAW control."
+    }
+  ],
+  "tagline": "Know which control moves the recording, the mix, the headphone feed or all three.",
+  "summary": "Read a channel strip, sum tracks on a bus, tap a send before or after a fader, pan a source and check mono playback."
+}

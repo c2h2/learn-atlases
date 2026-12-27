@@ -1,0 +1,110 @@
+{
+  "slug": "colour",
+  "title": "Colour management & grading",
+  "full_title": "Colour management & grading",
+  "area": "post",
+  "level": 3,
+  "order": 130,
+  "prerequisites": [
+    "lighting",
+    "edit"
+  ],
+  "next": [
+    "finish"
+  ],
+  "tagline": "Move from exposure values to a matched sequence",
+  "chapters": [
+    {
+      "slug": "linear",
+      "title": "Average light before encoding",
+      "summary": "Compare a light-linear blend and a blend of power-encoded values.",
+      "requires": [
+        "lighting/practical",
+        "edit/retime"
+      ]
+    },
+    {
+      "slug": "stops",
+      "title": "A scene-referred exposure ladder",
+      "summary": "Shift a grey card in stops and inspect the highlight margin.",
+      "requires": [
+        "colour/linear"
+      ]
+    },
+    {
+      "slug": "scopes",
+      "title": "Reading a waveform",
+      "summary": "Relate horizontal position and brightness to a trace on a waveform monitor.",
+      "requires": [
+        "colour/stops"
+      ]
+    },
+    {
+      "slug": "matching",
+      "title": "Match adjacent shots",
+      "summary": "Balance a neutral patch and inspect the residual cast before moving to a creative grade.",
+      "requires": [
+        "colour/scopes"
+      ]
+    },
+    {
+      "slug": "look",
+      "title": "Protect the lamp in a creative grade",
+      "summary": "Bend a highlight curve while retaining separation in the shadows.",
+      "requires": [
+        "colour/matching"
+      ]
+    }
+  ],
+  "summary": "Follow the glow from a scene value to the display. Use test patches and scopes to separate a technical mismatch from a creative choice.",
+  "overview": [
+    "Light can add before the image is encoded, and equally bright steps in a signal need not represent equal increments of light. Blend test patches, build an exposure ladder and label the domain in which you take each measurement.",
+    "Match the tower across two angles before shaping the highlights. A wave on a scope tells us where many values sit but cannot tell us whether the cart should still feel warm after it gives up the core. Judge that in sequence."
+  ],
+  "outcomes": [
+    "Compare encoded and linear averages.",
+    "Calculate highlight headroom.",
+    "Trace a patch to a waveform.",
+    "Neutralise a measured cast.",
+    "Shape a highlight response and check for clipping."
+  ],
+  "history": [
+    {
+      "year": 2000,
+      "title": "A common image format",
+      "detail": "Version 4 of ITU-R BT.709 was approved in May. The common 1920 by 1080 image format is a reminder that display conversations require a shared sampling geometry as well as colour definitions."
+    },
+    {
+      "year": 2015,
+      "title": "A shared colour workflow",
+      "detail": "The Academy launched ACES 1.0 for production and archiving. Retaining the meaning of a scene value across departments is a different task from choosing a look for a particular display."
+    },
+    {
+      "year": 2016,
+      "title": "High dynamic range television",
+      "detail": "ITU announced BT.2100 for high dynamic range television. A graded image needs a specified display path if viewers are to evaluate its highlights as intended."
+    }
+  ],
+  "references": [
+    {
+      "title": "[High definition television and a common image format](https://www.itu.int/itunews/issue/2001/02/hdtv.html)",
+      "authors": "International Telecommunication Union",
+      "note": "Locate the approval of BT.709-4 and the specified raster."
+    },
+    {
+      "title": "[The launch of ACES](https://www.oscars.org/news/academy-launches-aces-global-digital-production-and-archiving-standard)",
+      "authors": "Academy of Motion Picture Arts and Sciences",
+      "note": "Find the production problems a common colour system set out to solve."
+    },
+    {
+      "title": "[Output transforms](https://docs.acescentral.com/system-components/output-transforms/)",
+      "authors": "ACES Documentation",
+      "note": "Follow the path from a scene description to a chosen display."
+    },
+    {
+      "title": "[High dynamic range television](https://www.itu.int/en/mediacentre/Pages/2016-PR27.aspx)",
+      "authors": "International Telecommunication Union",
+      "note": "Identify what changes in the description of the viewing target."
+    }
+  ]
+}

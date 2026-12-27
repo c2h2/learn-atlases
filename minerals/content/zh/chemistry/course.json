@@ -1,0 +1,80 @@
+{
+  "title": "晶体化学",
+  "full_title": "晶体结构能容纳哪些组分？",
+  "tagline": "哪些原子可以交换位置？",
+  "summary": "构造配位环境，核算氧化物电荷，解读两种固溶体。以金刚石和石墨为例，认识同一种元素构成的不同结构。",
+  "overview": [
+    "矿物的化学式是晶体的一种简明描述。解读它涉及三个不同问题。一个位置周围有哪些近邻？正负电荷怎样平衡？保持结构时可以发生哪些替换？",
+    "从球体几何与理想化离子电荷出发，追踪橄榄石系列中的铁与镁，再把斜长石中的两项替换配对。最后比较碳的两种形式，理解为什么即使化学分析十分准确，也会有些问题得不到答案。"
+  ],
+  "outcomes": [
+    "区分几何上的容纳条件和稳定结构的预测。",
+    "检验所拟化学式的形式电荷平衡。",
+    "在橄榄石位点占比、端元比例与质量之间换算。",
+    "由长石化学式还原两种耦合的替换。",
+    "把碳的配位、结构与密度联系起来。"
+  ],
+  "chapters": [
+    {
+      "title": "近邻之间的空隙",
+      "summary": "转动三种理想配位多面体，把中心球与大小固定的空隙相比较。"
+    },
+    {
+      "title": "配平氧化物的电荷",
+      "summary": "计算镁、铝和氧的电荷，辨认三种理想化学式的等比例组合。"
+    },
+    {
+      "title": "镁橄榄石与铁橄榄石之间",
+      "summary": "排列二十个镁铁位点，比较端元摩尔分数与铁的质量分数。"
+    },
+    {
+      "title": "斜长石的两项替换",
+      "summary": "在十个长石化学式单位内用钙替换钠，用铝替换硅。"
+    },
+    {
+      "title": "石墨与金刚石",
+      "summary": "转动两种碳的局部排列，比较等质量样品的体积。"
+    }
+  ],
+  "history": [
+    {
+      "title": "金刚石的结构",
+      "detail": "威廉·亨利·布拉格与威廉·劳伦斯·布拉格用X射线衍射研究金刚石中的原子排列。"
+    },
+    {
+      "title": "三维尖晶石结构",
+      "detail": "威廉·亨利·布拉格与西川正治分别研究尖晶石结构。"
+    },
+    {
+      "title": "鲍林规则",
+      "detail": "莱纳斯·鲍林发表有关以离子键为主的晶体结构几何与成键关系的规则。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[矿物结构研究的拓展](https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/mineral-structures)",
+      "authors": "International Union of Crystallography",
+      "note": "追溯早期矿物结构的测定与晶体化学的发展。"
+    },
+    {
+      "title": "[显微镜下的矿物与岩石入门](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-0/?printable=1)",
+      "authors": "The Open University",
+      "note": "比较成键、离子替换与常见矿物的结构。"
+    },
+    {
+      "title": "[矿物体系中的固溶体](https://hacker.faculty.geol.ucsb.edu/geo102C/lectures/part6.html)",
+      "authors": "University of California, Santa Barbara",
+      "note": "查找描述橄榄石和斜长石成分的替换关系。"
+    },
+    {
+      "title": "[标准原子量](https://ciaaw.org/atomic-weights.htm)",
+      "authors": "Commission on Isotopic Abundances and Atomic Weights",
+      "note": "核对估算矿物式量所需的数值。"
+    },
+    {
+      "title": "[碳的化学](https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch10/carbon.php)",
+      "authors": "Purdue University",
+      "note": "对照石墨与金刚石的结构和密度。"
+    }
+  ]
+}

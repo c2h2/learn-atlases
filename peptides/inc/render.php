@@ -149,7 +149,7 @@ function residue_legend(bool $withD = true): string
 function page_head(string $title, string $active = '', array $opt = []): void
 {
     $desc = $opt['description'] ?? t('An illustrated atlas of therapeutic and research peptides: sequences, 3D structures, history of use and worldwide popularity.');
-    $nav = ['index' => ['index.php', 'Atlas'], 'timeline' => ['timeline.php', 'Timeline'], 'world' => ['world.php', 'World'],
+    $nav = ['index' => ['index.php', 'Atlas'], 'glp1' => ['glp1.php', 'GLP-1 special'], 'timeline' => ['timeline.php', 'Timeline'], 'world' => ['world.php', 'World'],
         'families' => ['families.php', 'Families'], 'structures' => ['structures.php', 'Structures'], 'compare' => ['compare.php', 'Compare'],
         'about' => ['about.php', 'About']];
     $site = t('Peptide Atlas');
@@ -164,6 +164,9 @@ function page_head(string $title, string $active = '', array $opt = []): void
     echo '<link rel="icon" href="data:image/svg+xml,' . rawurlencode('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 16"><line x1="6" y1="8" x2="32" y2="8" stroke="#c3c9cf" stroke-width="1.5"/><circle cx="6" cy="8" r="5.6" fill="#2a78d6"/><circle cx="19" cy="8" r="5.6" fill="#eda100"/><circle cx="32" cy="8" r="5.6" fill="#4a3aa7"/></svg>') . '">';
     echo '<link rel="stylesheet" href="' . h(asset('assets/fonts/fonts.css')) . '">';
     echo '<link rel="stylesheet" href="' . h(asset('assets/css/atlas.css')) . '">';
+    foreach ($opt['styles'] ?? [] as $s) {
+        echo '<link rel="stylesheet" href="' . h(asset($s)) . '">';
+    }
     echo '<meta property="og:title" content="' . h($fullTitle) . '"><meta property="og:description" content="' . h($desc) . '">';
     echo '<script>window.ATLAS_LANG=' . json_embed(lang()) . ';window.ATLAS_T=' . json_embed((object)js_dict()) . ';</script>';
     echo '<script src="' . h(asset('assets/js/atlas.js')) . '"></script>';

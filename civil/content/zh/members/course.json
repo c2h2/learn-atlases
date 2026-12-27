@@ -1,0 +1,66 @@
+{
+  "title": "结构构件",
+  "full_title": "拉伸、弯曲与挠度",
+  "tagline": "比较材料、高度与跨度的影响",
+  "summary": "由平衡求出内力后，变形还取决于截面形状与材料特性。依次研究拉杆、矩形梁和改变的跨度。",
+  "overview": [
+    "两根杆件的轴力相同，伸长量却可能相差很大。矩形条立放以后，材料没有增加，刚度却可能大幅提高。这些现象引出应力、应变与刚度的区分。",
+    "计算假设理想构件发生小变形并保持弹性，据此可以比较各尺寸的影响。实际表现还可能受开裂、约束、初始缺陷与加载历史的影响。"
+  ],
+  "outcomes": [
+    "采用协调的力和长度单位求轴向应变。",
+    "解释材料距中性轴越远为何对抗弯越有利。",
+    "区分边缘应力与跨中挠度。",
+    "预测集中荷载不变而跨度加倍的影响。"
+  ],
+  "chapters": [
+    {
+      "title": "拉杆伸长多少？",
+      "summary": "从拉力依次求出应力、应变和伸长量。"
+    },
+    {
+      "title": "把梁立起来",
+      "summary": "把截面上的应力梯度与弯矩联系起来。"
+    },
+    {
+      "title": "增大净跨",
+      "summary": "推导集中荷载下的跨中挠度，检验立方关系。"
+    }
+  ],
+  "history": [
+    {
+      "title": "伽利略研究尺度",
+      "detail": "《两门新科学》讨论物体的强度怎样随尺寸而变化，现代梁理论则在此后发展起来。"
+    },
+    {
+      "title": "胡克论弹簧",
+      "detail": "罗伯特·胡克发表有关弹簧受力与伸长成正比的论述。"
+    },
+    {
+      "title": "纳维讲义出版",
+      "detail": "克洛德·路易·纳维出版的讲义讨论弹性梁，包括支座多于两个的梁。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[应力、应变与弹性模量](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus)",
+      "authors": "OpenStax",
+      "note": "回顾拉伸试验及弹性模量的量纲。"
+    },
+    {
+      "title": "[常见图形的截面惯性矩](https://engineeringstatics.org/MOI-common-shapes.html)",
+      "authors": "Engineering Statics",
+      "note": "核对矩形绕形心轴的积分过程。"
+    },
+    {
+      "title": "[梁的位移](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/04%3A_Bending/4.03%3A_Beam_Displacements)",
+      "authors": "David Roylance",
+      "note": "研究支承方式怎样确定挠曲线的边界条件。"
+    },
+    {
+      "title": "[梁体系](https://www.cambridge.org/core/books/abs/history-of-the-theory-of-structures-in-the-nineteenth-century/beam-systems/818789D94EDC73B99C66CCBE5021E335)",
+      "authors": "Cambridge University Press",
+      "note": "了解梁分析从简支梁向复杂体系的发展。"
+    }
+  ]
+}

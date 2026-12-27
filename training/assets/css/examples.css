@@ -1,0 +1,27 @@
+/* Keep the visible source and the measured output selectable independently. */
+.py-example { border: 1px solid var(--rule-2); border-radius: 12px; margin-block: 1.2em; background: var(--sheet); overflow: hidden; }
+.py-bar, .py-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 14px; font-size: .84rem; }
+.py-bar { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.py-language { font-weight: 700; margin-right: auto; }
+.py-bar .w-btn { font-size: .82rem; min-height: 32px; }
+.py-bar [aria-pressed="true"] { background: var(--accent-wash); border-color: var(--accent); color: var(--accent-ink); }
+.lesson-body .py-example pre.code, .lesson-body .py-example pre.py-output { margin: 0; padding: 14px; border: 0; border-radius: 0; overflow: auto; font-variant-ligatures: none; tab-size: 4; }
+.py-example pre:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.py-wrap pre.code, .py-wrap pre.code code, .py-example pre.py-output { white-space: pre-wrap; overflow-wrap: anywhere; }
+.py-run { border-top: 1px solid var(--rule); background: var(--paper); font-size: .89rem; }
+.py-run summary { padding: 9px 14px; cursor: pointer; font-weight: 600; color: var(--accent-ink); }
+.py-run summary:focus-visible { outline-offset: -2px; }
+.lesson-body .py-example pre.py-output { padding-top: 3px; font-size: .84rem; }
+.py-foot { border-top: 1px solid var(--rule); gap: 2px 12px; }
+.py-foot a { margin-left: auto; }
+.py-status { color: var(--ink-2); }
+.py-status:empty, .py-foot:not(:has(a)):has(.py-status:empty) { display: none; }
+@media (max-width: 420px) {
+  .py-bar, .py-foot { padding: 8px 10px; gap: 4px; }
+  .py-bar .w-btn { padding-inline: 9px; }
+}
+@media print {
+  .py-example pre.code, .py-example pre.code code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .py-bar .w-btn, .py-foot { display:none; }
+}
+

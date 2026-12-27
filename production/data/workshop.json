@@ -1,0 +1,28 @@
+{
+  "format": "atlas-tone-v1",
+  "groups": [
+    {
+      "label": ["Oscillator and filter", "振荡器与滤波器"],
+      "controls": [
+        { "id": "frequency", "label": ["Fundamental", "基频"], "unit": "Hz", "min": 100, "max": 500, "step": 20, "default": 200 },
+        { "id": "cutoff", "label": ["Low-pass cutoff", "低通截止频率"], "unit": "Hz", "min": 100, "max": 6000, "step": 50, "default": 2000 }
+      ]
+    },
+    {
+      "label": ["Amplitude envelope", "振幅包络"],
+      "controls": [
+        { "id": "attack", "label": ["Attack", "起音"], "unit": "ms", "min": 5, "max": 250, "step": 5, "default": 20 },
+        { "id": "decay", "label": ["Decay", "衰减"], "unit": "ms", "min": 20, "max": 300, "step": 10, "default": 140 },
+        { "id": "sustain", "label": ["Sustain", "延音电平"], "unit": "%", "min": 10, "max": 100, "step": 5, "default": 60 },
+        { "id": "release", "label": ["Release", "释音"], "unit": "ms", "min": 20, "max": 600, "step": 10, "default": 200 }
+      ]
+    },
+    {
+      "label": ["Stereo output", "立体声输出"],
+      "controls": [
+        { "id": "pan", "label": ["Pan", "声像"], "unit": "%", "min": -100, "max": 100, "step": 5, "default": 0 },
+        { "id": "gain", "label": ["Output gain", "输出增益"], "unit": "dB", "min": -12, "max": 6, "step": 0.5, "default": 0 }
+      ]
+    }
+  ]
+}

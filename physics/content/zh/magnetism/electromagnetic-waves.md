@@ -84,13 +84,13 @@ $$
 ::: example 激光打到靶上的强度与场振幅 {#ex-laser}
 一台 $1.0\,\mathrm{W}$ 的激光器，光束直径 $1.0\,\mathrm{cm}$，垂直入射到一个靶上。求强度、电场振幅与磁场振幅。
 ::: solution
-光束面积 $A = \pi (0.005)^2 \approx 7.85\times 10^{-5}\,\mathrm{m^2}$，强度（假定光斑是均匀圆盘，这是数量级计算所用的近似）为 $I = P/A = 1.0/7.85\times 10^{-5} \approx 1.27\times 10^{4}\,\mathrm{W/m^2}$。由 $I = \tfrac12 c \varepsilon_0 E_0^2$ 得场振幅
+将线偏振光束的横截面视为半径 $0.005\,\mathrm m$ 的均匀圆斑。面积为 $A=\pi(0.005\,\mathrm m)^2\approx7.85\times10^{-5}\,\mathrm{m^2}$，强度为 $I=P/A\approx1.27\times10^4\,\mathrm{W/m^2}$。由 $I=\tfrac12 c\varepsilon_0 E_0^2$ 可求得电场峰值。
 
 $$
-E_0 = \sqrt{\frac{2I}{c\varepsilon_0}} = \sqrt{\frac{2 \times 1.27\times 10^{4}}{(2.998\times 10^{8})(8.854\times 10^{-12})}} \approx \sqrt{9.51\times 10^{5}} \approx 975\,\mathrm{V/m},
+E_0=\sqrt{\frac{2P}{c\varepsilon_0 A}}\approx\sqrt{9.59\times10^6}\,\mathrm{V/m}\approx3.10\times10^3\,\mathrm{V/m}.
 $$
 
-而 $B_0 = E_0/c \approx 975/2.998\times 10^{8} \approx 3.25\times 10^{-6}\,\mathrm{T} = 3.25\,\mathrm{\mu T}$。这两个是靶"看到"的场的振幅：$975\,\mathrm{V/m}$ 是二极管或半导体结能响应的场，$3.25\,\mathrm{\mu T}$ 是霍尔探针会读出的场。强度是能流，是决定靶加热速率的量：$P = IA$ 正好回到 $1.0\,\mathrm{W}$。
+磁场振幅为 $B_0=E_0/c\approx1.033\times10^{-5}\,\mathrm T=10.33\,\mu\mathrm T$。用 $IA$ 可算回入射功率 $1.0\,\mathrm W$。
 :::
 :::
 
@@ -186,7 +186,7 @@ $$
 这列波在有限频率下呈现的最简单的边值问题，是完全导体上的反射，即表面处法向 $\mathbf{B}$ 与切向 $\mathbf{E}$ 为零的情形，也就是 [[electrodynamics/electrostatics]] 的边界条件向含时场的推广。其结果——入射波与反射波干涉形成的驻波——已在 [[magnetism/maxwell]] 的例题中算过，这里的内容是驻波的辐射压、动量流与能量内容：它与两列行波之和相同，只是能量在两处之间来回涌动，这是行波所没有的。
 
 ::: proposition 完全导体处的驻波：能量与辐射压 {#prop-standing}
-入射平面波与其在完全导体上反射的干涉所成驻波的总能量密度，在电场的波腹处是入射波能量密度的两倍，在波节处为零；时间平均能量密度与入射波相同；表面的辐射压为 $2I/c$，是吸收情形的两倍，正如 [[#thm-pressure]] 所述。
+平面波垂直入射完全导体时，导体表面是电场波节和磁场波腹。以到表面的距离为 $x$，电场和磁场的周期平均能量密度分别正比于 $\sin^2(kx)$ 和 $\cos^2(kx)$。总能量密度的周期平均值处处相同，为 $2I/c$，即入射波周期平均能量密度的两倍。平均净能流为零，辐射压为 $2I/c$，与 [[#thm-pressure]] 一致。
 :::
 
 证明与 [[magnetism/maxwell]] 那道例题里的驻波场相同，只需对两场之和算能量密度与通量；其内容与机械波在固定端的反射相同——同样的波节波腹结构，同样的能量涌动。电磁版本用于腔的分析：微波炉的共振结构、激光腔、粒子加速器的共振腔，它们都是电磁场的驻波，由导体的边界条件固定允许的模。腔的模与波导中的场是 [[electrodynamics/waves-in-media]] 波导部分的内容；腔作为量子系统——一组谐振子——就是辐射场的量子化，那是量子力学课程的主题。
@@ -252,23 +252,21 @@ $$
 
 ::: exercise level=1
 真空中一列平面波 $\mathbf{E} = E_0 \cos(kz - \omega t)\, \hat{\mathbf{x}}$，$E_0 = 100\,\mathrm{V/m}$。求 $\mathbf{B}$ 的振幅、强度以及传播方向。
-check="4.1"
 ::: solution
-$\mathbf{B} = (\hat{\mathbf{z}}/c) \times \mathbf{E} = (100/c) \cos(kz - \omega t)\, \hat{\mathbf{y}}$，故 $B_0 = E_0/c = 100/2.998\times 10^{8} \approx 3.336\times 10^{-7}\,\mathrm{T}$。强度为
+波沿 $+z$ 方向传播，$\mathbf B=(\hat{\mathbf z}\times\mathbf E)/c$。当电场指向 $+x$ 时，磁场指向 $+y$。磁场振幅为 $B_0=E_0/c\approx3.336\times10^{-7}\,\mathrm T$。强度为
 
 $$
-I = \frac{1}{2} c \varepsilon_0 E_0^2 = \frac{1}{2} (2.998\times 10^{8})(8.854\times 10^{-12})(100)^2 \approx \frac{1}{2}(2.654\times 10^{-3})(10^4) \approx 4.1\,\mathrm{W/m^2}.
+I=\tfrac12 c\varepsilon_0 E_0^2\approx \tfrac12(2.654\times10^{-3})(100)^2\,\mathrm{W/m^2}\approx13.27\,\mathrm{W/m^2}.
 $$
 
-由相位 $kz - \omega t$ 的形式可知，传播沿 $\mathbf{E} \times \mathbf{B} = \hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}}$，即 $+z$ 方向。check 值 $4.1$ 是以 $\mathrm{W/m^2}$ 计的强度。
+$\mathbf E\times\mathbf B$ 的方向与等相位点 $kz-\omega t=\text{常量}$ 的运动方向一致。
 :::
 :::
 
-::: exercise level=1
+::: exercise {level=1 check="5/299792458"}
 强度 $I = 5.0\,\mathrm{W/m^2}$ 的单色波垂直入射到完全吸收的表面。求辐射压。
-check="1.7e-8"
 ::: solution
-$p = I/c = 5.0/2.998\times 10^{8} \approx 1.67\times 10^{-8}\,\mathrm{Pa}$，与 check 值 $1.7\times 10^{-8}\,\mathrm{Pa}$ 相符。
+光束垂直入射且被完全吸收时，$p=I/c=(5.0\,\mathrm{W/m^2})/(2.998\times10^8\,\mathrm{m/s})\approx1.67\times10^{-8}\,\mathrm{Pa}$。
 :::
 :::
 

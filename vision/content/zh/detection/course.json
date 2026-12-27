@@ -1,0 +1,83 @@
+{
+  "title": "检测与掩膜",
+  "full_title": "目标检测与像素标注",
+  "chapters": [
+    {
+      "title": "一只检测框有多准确？",
+      "summary": "移动并缩放预测矩形，比较中心误差与交并比。"
+    },
+    {
+      "title": "在重复检测中取舍",
+      "summary": "按置信度排序重叠预测，逐步执行贪心非极大值抑制。"
+    },
+    {
+      "title": "同一类别，多个实例",
+      "summary": "比较相连形状的语义标签与实例掩膜，检查重叠遮挡的像素。"
+    },
+    {
+      "title": "稀少前景的损失函数",
+      "summary": "改变前景大小和预测概率，对比软Dice重叠与逐像素交叉熵。"
+    },
+    {
+      "title": "评价有序检测列表",
+      "summary": "将预测逐一匹配到标注，按明确约定计算精确率与召回率曲线的面积。"
+    }
+  ],
+  "history": [
+    {
+      "people": [],
+      "title": "场景中的物体",
+      "detail": "COCO论文介绍了为研究日常场景中的物体而标注的图像集合，其中包括各个物体的独立轮廓。"
+    },
+    {
+      "people": [
+        "Jonathan Long",
+        "Evan Shelhamer",
+        "Trevor Darrell"
+      ],
+      "title": "网络生成稠密预测",
+      "detail": "朗、谢尔哈默与达雷尔在计算机视觉与模式识别会议上介绍了用于语义分割的全卷积网络。"
+    },
+    {
+      "people": [
+        "Kaiming He",
+        "Georgia Gkioxari",
+        "Piotr Dollár",
+        "Ross Girshick"
+      ],
+      "title": "为每个检测目标预测掩膜",
+      "detail": "Mask R-CNN在分类与检测框回归之外增加一条分支，为候选物体区域预测掩膜。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[物体识别](https://visionbook.mit.edu/object_recognition_v3.html)",
+      "note": "识别、定位与检测任务。"
+    },
+    {
+      "title": "[非极大值抑制](https://docs.pytorch.org/vision/main/generated/torchvision.ops.nms.html)",
+      "note": "具体实现的重叠判据与同分处理。"
+    },
+    {
+      "title": "[掩膜区域卷积神经网络](https://arxiv.org/abs/1703.06870)",
+      "note": "区域分类和掩膜预测的独立分支。"
+    },
+    {
+      "title": "[平均精度](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)",
+      "note": "以召回率增量为权重的非插值精确率求和。"
+    }
+  ],
+  "overview": [
+    "桌面上摆着彼此重叠的纸圆片。检测器可能在一个圆片上给出好几个框，却漏掉旁边的圆片。先比较重叠度与中心距离，再尝试用简单规则剔除重复预测。",
+    "物体掩膜把判断细化到像素层面。区分像素所属类别与物体实例，比较稀少前景下的两种目标函数，再用有序检测列表重建评估曲线。"
+  ],
+  "outcomes": [
+    "计算矩形交并比。",
+    "应用贪心非极大值抑制并检查哪些预测被剔除。",
+    "区分语义标注与实例掩膜。",
+    "比较软重叠损失与逐像素交叉熵。",
+    "在指定匹配规则下重建平均精度。"
+  ],
+  "tagline": "类别判断正确，轮廓也可能画错。",
+  "summary": "从矩形检测框逐步过渡到物体掩膜。匹配预测与标注，度量重复检测和区域漏检的影响。"
+}

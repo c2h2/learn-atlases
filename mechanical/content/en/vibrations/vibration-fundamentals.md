@@ -55,7 +55,7 @@ $$
 $$
 f_n = \frac{1}{2 \pi} \sqrt{\frac{2160}{5}} = 3.31\ \mathrm{Hz}.
 $$
-**Including the beam.** A uniform beam in its first mode carries the fraction $33 / 140$ of its own mass into the tip, and its mass is
+**Including the beam.** Using the static tip-load deflection as the assumed shape, a uniform beam contributes $33 / 140$ of its mass at the tip, and its mass is
 $$
 m_b = 7850 \times 0.025 \times 0.006 \times 0.5 = 0.589\ \mathrm{kg},
 \qquad m_{\text{eff}} = \frac{33}{140} \times 0.589 = 0.139\ \mathrm{kg},
@@ -214,7 +214,7 @@ The free response and the definition of damping are in [[vibrations/free-vibrati
 
 ::: summary
 - A linear single-degree-of-freedom model has $\omega_n = \sqrt{k / m}$, and equivalent masses and stiffnesses are found by equating energies, not forces.
-- A distributed member contributes a **fraction** of its own mass — $33 / 140$ of a cantilever, $1 / 2$ of a spring in axial motion — because the fraction is the square of the velocity ratio.
+- A member’s effective mass follows from its assumed motion. Integrate the squared ratio of local speed to tip speed over its mass. The static tip-load shape gives $33 / 140$ of a uniform cantilever’s mass.
 - The static-deflection shortcut $\omega_n = \sqrt{g / \delta_{\text{st}}}$ is the same formula and is the fastest estimate available.
 - Rotational systems are identical with $m \to I$, $k \to k_\theta$; a shaft is $G J / L$ and two halves in parallel double it.
 - Rayleigh's quotient gives an upper bound on the first frequency and is good to a per cent or two from a hand-drawn shape.
@@ -255,7 +255,7 @@ $\tau = 2 \pi \sqrt{0.1 / 9.81} = 0.634\ \mathrm{s}$.
 ::: exercise Equivalent mass {level=1 check="0.236"}
 What fraction of a uniform cantilever's own mass appears at its tip in the lumped model, and what fraction of a uniform spring's mass appears at its end in axial motion?
 ::: solution
-$33 / 140 = 0.236$ for the cantilever in bending and $1 / 2$ for the spring in axial motion.
+The static tip-load shape gives $33 / 140 \approx 0.236$ for the cantilever. For the spring, a linear axial displacement profile gives $\int_0^1 u^2\,\mathrm du=1/3$. A fixed-free sinusoidal mode gives $\int_0^1\sin^2(\pi u/2)\,\mathrm du=1/2$, with $u$ measured from the fixed end as a fraction of the length.
 *Note.* The answer to enter is the cantilever fraction, $0.236$.
 :::
 :::

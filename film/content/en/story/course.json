@@ -1,0 +1,109 @@
+{
+  "slug": "story",
+  "title": "Writing for the screen",
+  "full_title": "Writing for the screen",
+  "area": "development",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "boards"
+  ],
+  "tagline": "A want, a cost and a choice visible without dialogue",
+  "chapters": [
+    {
+      "slug": "premise",
+      "title": "A premise you can photograph",
+      "summary": "Distil a silent story into an action, an obstacle and a consequence.",
+      "requires": []
+    },
+    {
+      "slug": "beats",
+      "title": "Budgeting story beats",
+      "summary": "Time a setup, a discovery, a choice and its consequence within 24 seconds.",
+      "requires": [
+        "story/premise"
+      ]
+    },
+    {
+      "slug": "reveal",
+      "title": "Who knows what, and when?",
+      "summary": "Offset two discoveries to turn surprise into anticipation.",
+      "requires": [
+        "story/beats"
+      ]
+    },
+    {
+      "slug": "script",
+      "title": "Action lines and screen time",
+      "summary": "Block a piece of business in real time and mark overlapping actions.",
+      "requires": [
+        "story/reveal"
+      ]
+    },
+    {
+      "slug": "motif",
+      "title": "Plant, repeat and transform a motif",
+      "summary": "Trace the amber light across shots and check whether the final image pays off the first.",
+      "requires": [
+        "story/script"
+      ]
+    }
+  ],
+  "summary": "Give the cart something it wants, then show the price of getting it. The audience must be able to follow the decision with the sound off.",
+  "overview": [
+    "A sentence can tell us a machine is generous. A camera can show the glow leaving a cart, an approaching ferry finding its way and an empty socket briefly catching light. Write in changes that someone can point to on screen.",
+    "Work from a one-line premise to a timed sequence of actions. Try two orders for the same discovery, read the action aloud against a clock and give the final image a job. Keep a record of what an unfamiliar viewer actually noticed."
+  ],
+  "outcomes": [
+    "Turn an abstract aim into a visible test.",
+    "Divide a running time among distinct changes.",
+    "Separate audience knowledge from character knowledge.",
+    "Time overlapping action.",
+    "Design a visual echo whose meaning changes."
+  ],
+  "history": [
+    {
+      "year": 1899,
+      "title": "A story alongside a song",
+      "detail": "The Edison company’s story-song films included Love and War. A useful writing exercise is to ask which parts of a staged story a viewer could still recover without the accompanying words."
+    },
+    {
+      "year": 1903,
+      "title": "One action across locations",
+      "detail": "Edwin S. Porter’s The Great Train Robbery assembled material made in a studio and on location. A writer can link geographically separate scenes by making each event change what must happen next."
+    },
+    {
+      "year": 1913,
+      "title": "Knowledge starts a race",
+      "detail": "In Suspense, associated with directors Lois Weber and Phillips Smalley, a telephone call carries news of danger to an absent character. The audience can track both a threat and the effort to arrive in time."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Poetics, part I](https://classics.mit.edu/Aristotle/poetics.1.1.html)",
+      "authors": "Aristotle",
+      "note": "Read sections VII and VIII for the relation between events and a whole action."
+    },
+    {
+      "title": "[Edison motion pictures by genre](https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/overview-of-the-edison-motion-pictures-by-genre.html)",
+      "authors": "Library of Congress",
+      "note": "Compare the storytelling demands of a short record and a staged narrative."
+    },
+    {
+      "title": "[The Great Train Robbery, catalogue record](https://www.loc.gov/item/00694220/)",
+      "authors": "Library of Congress",
+      "note": "Trace the places and actions listed in the record."
+    },
+    {
+      "title": "[Registry notes on Suspense](https://www.loc.gov/item/prn-20-082/national-film-registry-spotlights-diverse-filmmakers-in-new-selections/2020-12-14/)",
+      "authors": "Library of Congress",
+      "note": "Identify the moment when information changes the direction of a scene."
+    },
+    {
+      "title": "[Film Registry notes on The Great Train Robbery](https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/)",
+      "authors": "Library of Congress",
+      "note": "Find the note about the possible placement of the last image."
+    }
+  ]
+}

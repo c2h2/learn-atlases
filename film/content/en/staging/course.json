@@ -1,0 +1,108 @@
+{
+  "slug": "staging",
+  "title": "Blocking & camera movement",
+  "full_title": "Blocking & camera movement",
+  "area": "picture",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "camera"
+  ],
+  "next": [
+    "studio"
+  ],
+  "tagline": "Stage a readable action across foreground and background",
+  "chapters": [
+    {
+      "slug": "blocking",
+      "title": "A clear silhouette",
+      "summary": "Stage two figures in depth and inspect the overlap of their projected silhouettes.",
+      "requires": [
+        "camera/exposure"
+      ]
+    },
+    {
+      "slug": "track",
+      "title": "Tracking a moving subject",
+      "summary": "Match two velocities to keep a cart within a moving frame.",
+      "requires": [
+        "staging/blocking"
+      ]
+    },
+    {
+      "slug": "pan",
+      "title": "How fast is the pan?",
+      "summary": "Measure the angular step and approximate central image displacement per frame.",
+      "requires": [
+        "staging/track"
+      ]
+    },
+    {
+      "slug": "parallax",
+      "title": "Depth through parallax",
+      "summary": "Move a camera sideways and compare the screen travel of two planes.",
+      "requires": [
+        "staging/pan"
+      ]
+    },
+    {
+      "slug": "coverage",
+      "title": "Plan the coverage",
+      "summary": "Assemble a master, a detail and a reaction and look for a missing slice of action.",
+      "requires": [
+        "staging/parallax"
+      ]
+    }
+  ],
+  "summary": "A cart, a lamp and a ferry compete for space. Organise their paths so the audience can see a decision even while the camera moves.",
+  "overview": [
+    "Start with the silhouettes in one still view. When the camera follows a cart, the background can drift through its outline and briefly erase the detail that matters. Mark the problem frames and revise the path or timing.",
+    "Plan one travelling shot, one pan and a set of angles that can be intercut. Compare relative motion in metres with motion on screen in pixels. Check the whole action for gaps before releasing a setup."
+  ],
+  "outcomes": [
+    "Measure a silhouette overlap.",
+    "Predict a framing error during a tracking move.",
+    "Estimate the centre displacement of a pan.",
+    "Use parallax to separate planes.",
+    "Identify an uncovered interval of action."
+  ],
+  "history": [
+    {
+      "year": 1924,
+      "title": "A moving viewpoint",
+      "detail": "F. W. Murnau’s The Last Laugh became a widely studied example of camera movement in German silent cinema. Plotting a view against the path of a performer reveals when a movement starts expressing a state of mind."
+    },
+    {
+      "year": 1976,
+      "title": "From crane to ground",
+      "detail": "For Bound for Glory, operator and inventor Garrett Brown began a Steadicam move on a crane and continued on foot. Planning the transition between two kinds of support was part of the staging."
+    },
+    {
+      "year": 1989,
+      "title": "Repetition as a staging choice",
+      "detail": "Alan Clarke’s Elephant repeatedly uses extended following shots. Similar camera relationships across different locations make small changes in route and duration conspicuous."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The peak of silent cinema](https://www.bfi.org.uk/sight-and-sound/features/peak-silent-cinema)",
+      "authors": "British Film Institute",
+      "note": "Trace camera movement across the German films discussed here."
+    },
+    {
+      "title": "[Twelve Steadicam movements](https://www.bfi.org.uk/lists/50-years-steadicam-history-gliding-movement-12-shots)",
+      "authors": "British Film Institute",
+      "note": "Compare who leads or follows and where each view comes to rest."
+    },
+    {
+      "title": "[Haskell Wexler and the moving camera](https://www.bfi.org.uk/lists/haskell-wexler-10-key-films-from-master-cinematographer)",
+      "authors": "British Film Institute",
+      "note": "Diagram the transition from a high view to a walk in the crowd."
+    },
+    {
+      "title": "[Layout and final layout](https://www.disneyanimation.com/process/layout/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "Map the same staging questions to a virtual camera."
+    }
+  ]
+}

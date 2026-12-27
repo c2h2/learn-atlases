@@ -30,9 +30,9 @@ z_\mathrm{A} = n_\mathrm{B}\, \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}},
 $$
 and for a single species $Z_\mathrm{AA} = \tfrac{1}{2} n^{2} \sigma \sqrt{16 k_\mathrm{B} T / \pi m}$ (the $\sqrt{2}$ has been absorbed by writing the relative speed explicitly). If *every* $\mathrm{A}$–$\mathrm{B}$ collision produced product, the rate would be $v = Z_\mathrm{AB}$, i.e. second order with the **collision rate constant**
 $$
-k_\text{coll} = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{-3}\ \text{in } \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
+k_\text{coll} = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{3}\ \text{in } \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
 $$
-where the $10^{-3}$ converts $\mathrm{m^{3}}$ to $\mathrm{dm^{3}}$. For small molecules near room temperature $k_\text{coll} \sim 10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$: this is the ceiling on any bimolecular gas-phase rate constant, and the reference against which every observed $A$ factor must be judged.
+where the $10^{3}$ converts $\mathrm{m^{3}}$ to $\mathrm{dm^{3}}$. For small molecules near room temperature $k_\text{coll} \sim 10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$: this is the ceiling on any bimolecular gas-phase rate constant, and the reference against which every observed $A$ factor must be judged.
 :::
 
 ::: proof Collision frequency from the relative-velocity distribution {#proof-collision-frequency}
@@ -71,13 +71,13 @@ which is $\sqrt{2} \times 459\ \mathrm{m\,s^{-1}}$, the $\sqrt{2}$ being the lik
 $$
 z = n \sigma \langle v_\mathrm{r} \rangle = 2.43\times10^{25} \times 3.85\times10^{-19} \times 649 = 6.1\times10^{9}\ \mathrm{s^{-1}}.
 $$
-One molecule collides some six billion times a second — a mean time between collisions of $1.6\times10^{-10}\ \mathrm{s}$, a few molecular diameters of free flight.
+One molecule collides some six billion times a second — a mean time between collisions of $1.6\times10^{-10}\ \mathrm{s}$, roughly two hundred molecular diameters of free flight.
 (d)
 $$
 Z = \tfrac{1}{2} n^{2} \sigma \langle v_\mathrm{r} \rangle = \tfrac{1}{2} \times \left(2.43\times10^{25}\right)^{2} \times 3.85\times10^{-19} \times 649 = 7.4\times10^{34}\ \mathrm{m^{-3}\,s^{-1}},
 $$
 or $7.4\times10^{31}\ \mathrm{dm^{-3}\,s^{-1}}$.
-(e) Converting to molar units, $k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3} = 3.85\times10^{-19} \times 649 \times 6.022\times10^{23} \times 10^{-3} = 1.5\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$. The pure gas has $[\mathrm{NO}] = n / N_\mathrm{A} \times 10^{-3} = 0.0403\ \mathrm{mol\,dm^{-3}}$, so "every collision reacts" would mean $v = k_\text{coll} [\mathrm{NO}]^{2} = 1.5\times10^{11} \times (0.0403)^{2} = 2.4\times10^{8}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$ — the contents of the flask would react in nanoseconds.
+(e) Converting to molar units, $k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3} = 3.85\times10^{-19} \times 649 \times 6.022\times10^{23} \times 10^{3} = 1.5\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$. The pure gas has $[\mathrm{NO}] = n / N_\mathrm{A} \times 10^{-3} = 0.0403\ \mathrm{mol\,dm^{-3}}$, so "every collision reacts" would give an initial molecular disappearance rate $-\mathrm{d}[\mathrm{NO}]/\mathrm{d}t = k_\text{coll} [\mathrm{NO}]^{2} = 1.5\times10^{11} \times (0.0403)^{2} = 2.4\times10^{8}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$ — the contents of the flask would react in nanoseconds.
 :::
 :::
 
@@ -94,7 +94,7 @@ f = e^{-\varepsilon_0 / k_\mathrm{B} T} = e^{-E_0 / RT},
 $$
 exactly, for the collision-weighted distribution of $\varepsilon_1$. Consequently the reactive collision density is $Z_\mathrm{AB}^{\,*} = Z_\mathrm{AB}\, e^{-E_0/RT}$ and the rate constant predicted by hard-sphere collision theory is
 $$
-k = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{-3}\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
+k = \sigma \left\langle v_\mathrm{r} \right\rangle N_\mathrm{A} \times 10^{3}\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
 $$
 The Arrhenius exponential is not an assumption about molecular behaviour — it is a theorem of equilibrium statistics applied to the energy available *in the collision coordinate*.
 :::
@@ -166,8 +166,8 @@ $$
 $$
 Cross-section $\sigma = \pi (4.0\times10^{-10}\ \mathrm{m})^{2} = 5.03\times10^{-19}\ \mathrm{m^{2}}$, so
 $$
-k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3}
-= 5.03\times10^{-19} \times 704 \times 6.022\times10^{23} \times 10^{-3}
+k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3}
+= 5.03\times10^{-19} \times 704 \times 6.022\times10^{23} \times 10^{3}
 = 2.1\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
 $$
 Then
@@ -185,7 +185,7 @@ It is tempting to recite "$A = PZ$" as if $A$ were a measured collision rate and
 ::: proposition Temperature dependence: $k \propto T^{1/2} e^{-E_0/RT}$ and $E_\mathrm{a} = E_0 + \tfrac{1}{2}RT$ {#prop-temperature-dependence}
 Hard-sphere collision theory predicts
 $$
-k(T) = \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}}\, N_\mathrm{A} \times 10^{-3}\, P\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
+k(T) = \sigma \sqrt{\frac{8 k_\mathrm{B} T}{\pi \mu}}\, N_\mathrm{A} \times 10^{3}\, P\, e^{-E_0 / RT} \;\propto\; T^{1/2}\, e^{-E_0 / RT}.
 $$
 The Arrhenius activation energy, defined as $E_\mathrm{a} = -\mathrm{d}\ln k / \mathrm{d}(1/T)$, is then
 $$
@@ -339,13 +339,13 @@ $E_0 / RT = 90\,000 / (8.314 \times 400) = 27.06$, so $f = e^{-27.06} = 1.8\time
 :::
 
 ::: exercise Collision rate constant for atom–atom encounter {level=1 check="8.8"}
-Two atoms with reduced mass $\mu = 40\ \mathrm{u}$ and collision diameter $d_\mathrm{AB} = 0.30\ \mathrm{nm}$ meet at $500\ \mathrm{K}$. Compute the collision rate constant $k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{-3}$. (Enter $k_\text{coll}$ in units of $10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$.)
+Two atoms with reduced mass $\mu = 40\ \mathrm{u}$ and collision diameter $d_\mathrm{AB} = 0.30\ \mathrm{nm}$ meet at $500\ \mathrm{K}$. Compute the collision rate constant $k_\text{coll} = \sigma \langle v_\mathrm{r} \rangle N_\mathrm{A} \times 10^{3}$. (Enter $k_\text{coll}$ in units of $10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$.)
 ::: solution
 $\mu = 40 \times 1.661\times10^{-27}\ \mathrm{kg} = 6.64\times10^{-26}\ \mathrm{kg}$;
 $\langle v_\mathrm{r} \rangle = \sqrt{8 \times 1.381\times10^{-23} \times 500 / (\pi \times 6.64\times10^{-26})} = 515\ \mathrm{m\,s^{-1}}$;
 $\sigma = \pi (3.0\times10^{-10}\ \mathrm{m})^{2} = 2.83\times10^{-19}\ \mathrm{m^{2}}$. Then
 $$
-k_\text{coll} = 2.83\times10^{-19} \times 515 \times 6.022\times10^{23} \times 10^{-3} = 8.8\times10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
+k_\text{coll} = 2.83\times10^{-19} \times 515 \times 6.022\times10^{23} \times 10^{3} = 8.8\times10^{10}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}.
 $$
 Atom–atom recombinations are observed within a factor of a few of this (with a third body carrying away the bond energy), which is why their $P$ is quoted as "about 1".
 :::
@@ -363,7 +363,7 @@ A bimolecular gas reaction with $\mu = 20\ \mathrm{u}$, $d_\mathrm{AB} = 0.45\ \
 ::: solution
 $\mu = 20 \times 1.661\times10^{-27} = 3.32\times10^{-26}\ \mathrm{kg}$; $\langle v_\mathrm{r} \rangle = \sqrt{8 \times 1.381\times10^{-23} \times 450 / (\pi \times 3.32\times10^{-26})} = 690\ \mathrm{m\,s^{-1}}$; $\sigma = \pi (4.5\times10^{-10})^{2} = 6.36\times10^{-19}\ \mathrm{m^{2}}$.
 $$
-k_\text{coll} = 6.36\times10^{-19} \times 690 \times 6.022\times10^{23} \times 10^{-3} = 2.6\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
+k_\text{coll} = 6.36\times10^{-19} \times 690 \times 6.022\times10^{23} \times 10^{3} = 2.6\times10^{11}\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}},
 \qquad
 P = \frac{4.0\times10^{9}}{2.6\times10^{11}} = 0.015.
 $$

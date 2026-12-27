@@ -1,0 +1,65 @@
+{
+  "title": "宇宙距离",
+  "full_title": "建立宇宙距离阶梯",
+  "chapters": [
+    {
+      "title": "一年里的微小位移",
+      "summary": "将周年视差与匀速自行区分开来，估算近邻恒星的距离。"
+    },
+    {
+      "title": "把光源放在十秒差距处",
+      "summary": "由绝对星等和消光推算距离，考察定标误差的影响。"
+    },
+    {
+      "title": "用脉动标记距离",
+      "summary": "按试探周期折叠变星的观测数据，再运用示例周光关系定标。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Friedrich Bessel"
+      ],
+      "title": "天鹅座61的几何距离",
+      "detail": "贝塞尔发表天鹅座61的视差测量结果，所测角位移远小于1角秒。"
+    },
+    {
+      "people": [
+        "Henrietta Swan Leavitt"
+      ],
+      "title": "周期与亮度",
+      "detail": "勒维特报告了小麦哲伦云中一批变星的周期与亮度之间的清晰关系。"
+    },
+    {
+      "people": [],
+      "title": "盖亚的空间天体测量",
+      "detail": "欧洲空间局发射盖亚卫星，反复测定恒星位置，进而获得全天范围的精确视差和自行。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[天体距离](https://openstax.org/books/astronomy-2e/pages/19-summary)",
+      "note": "距离阶梯最初几级的几何基础。"
+    },
+    {
+      "title": "[变星与宇宙距离](https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances)",
+      "note": "造父变星研究中利用近似共同距离的思路。"
+    },
+    {
+      "title": "[测量宇宙膨胀率](https://science.nasa.gov/missions/hubble/hubble-space-telescope-on-track-for-measuring-the-expansion-rate-of-the-universe/)",
+      "note": "如何将近处的定标推广到银河系外。"
+    }
+  ],
+  "overview": [
+    "地球绕日运行时，近邻恒星似乎在天上画出一个小圈。恒星本身的运动可能掩盖这一信号。把几个季节的某一维坐标画出来，分开周期项和匀速漂移项。",
+    "有了距离，就能定标绝对星等。最后一个实验中，你需要从不规则采样中找出变星的节律，才能判断依据亮度推算的距离是否可靠。"
+  ],
+  "outcomes": [
+    "区分往返位移的峰峰值与视差角。",
+    "把精确的视差换算为以秒差距计的距离。",
+    "改正前景消光对距离模数的影响。",
+    "用光变曲线的相位折叠检验候选周期。"
+  ],
+  "tagline": "一个光点离我们有多远？",
+  "summary": "从几何测距的基线出发，逐步建立定标关系，用邻近星系中的脉动星测距。"
+}

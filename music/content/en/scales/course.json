@@ -1,0 +1,100 @@
+{
+  "slug": "scales",
+  "title": "Scales and Keys",
+  "full_title": "Major, Minor and Pentatonic Modes",
+  "area": "tonality",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "reading"
+  ],
+  "tagline": "What makes a collection of pitches feel like a key?",
+  "summary": "Construct major and minor scales, distinguish a key signature from a tonal centre and explore five modes in a Chinese pentatonic collection.",
+  "overview": [
+    "A list of keys on the piano leaves out the role of each note. The same white keys can suggest C major or A minor. An ending, an accompaniment and repeated points of repose all contribute evidence about the centre.",
+    "We first build scales by preserving a sequence of gaps. We then reverse the question and keep the collection fixed while moving the centre. The five-note case introduces Chinese pitch names and illustrates the limits of applying the major–minor distinction everywhere."
+  ],
+  "outcomes": [
+    "Spell a major scale using each of the seven letters once.",
+    "Infer the major and minor candidates for a key signature.",
+    "Raise scale degrees six and seven appropriately in a minor-key example.",
+    "Name a pentatonic mode relative to a fixed gong pitch."
+  ],
+  "chapters": [
+    {
+      "slug": "major",
+      "title": "A major scale from its gaps",
+      "summary": "Move the tonic and rebuild the major scale with a fresh set of accidentals.",
+      "requires": [
+        "reading/interval"
+      ]
+    },
+    {
+      "slug": "minor",
+      "title": "One minor key, several forms",
+      "summary": "Compare natural, harmonic and melodic minor and recognise where each spelling comes from.",
+      "requires": [
+        "scales/major"
+      ]
+    },
+    {
+      "slug": "pentatonic",
+      "title": "Five pitches and a changing centre",
+      "summary": "Keep C as gong while the final moves among gong, shang, jue, zhi and yu.",
+      "requires": [
+        "scales/major"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1547,
+      "title": "A system of twelve modes",
+      "detail": "Glarean’s Dodekachordon expands a classification of church modes to twelve. The named modes belong to their historical system.",
+      "people": [
+        "Heinrich Glarean"
+      ]
+    },
+    {
+      "year": 1558,
+      "title": "Modes and counterpoint",
+      "detail": "In Le istitutioni harmoniche, Zarlino relates modal classification to the practice of combining voices.",
+      "people": [
+        "Gioseffo Zarlino"
+      ]
+    },
+    {
+      "year": 1978,
+      "title": "Excavation at Suizhou",
+      "detail": "The excavation of the tomb of Marquis Yi of Zeng brings a large set of inscribed bells to light, evidence of an elaborate pitch vocabulary.",
+      "people": [
+        "Marquis Yi of Zeng"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Major Scales and Key Signatures](https://musictheory.pugetsound.edu/mt21c/MajorScalesAndKeySignatures.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Work from scale patterns to the order of sharps and flats."
+    },
+    {
+      "title": "[Minor Scales and Key Signatures](https://musictheory.pugetsound.edu/mt21c/MinorScalesAndKeySignatures.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Compare raised degrees and key signatures."
+    },
+    {
+      "title": "[Music and Art of China](https://www.metmuseum.org/essays/music-and-art-of-china)",
+      "authors": "The Metropolitan Museum of Art",
+      "note": "Place five-note models in a broader history of Chinese instruments."
+    },
+    {
+      "title": "[Dodekachordon](https://musiclib-exhibits.library.yale.edu/exhibits/histories/dodekachordon.html)",
+      "authors": "Yale University Library",
+      "note": "An introduction to Glarean’s scheme."
+    }
+  ],
+  "next": [
+    "harmony"
+  ]
+}

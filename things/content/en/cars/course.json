@@ -1,0 +1,89 @@
+{
+  "slug": "cars",
+  "title": "Cars & braking",
+  "full_title": "Cars & braking",
+  "area": "mobility",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "machines",
+    "power"
+  ],
+  "next": [
+    "streets"
+  ],
+  "tagline": "A delay, a rolling wheel and energy returning to a battery",
+  "chapters": [
+    {
+      "slug": "stopping",
+      "title": "Why does stopping distance grow so fast?",
+      "summary": "Separate the distance covered during a delay from the distance under steady braking.",
+      "requires": [
+        "machines/lift",
+        "power/motor"
+      ]
+    },
+    {
+      "slug": "abs",
+      "title": "Why do anti-lock brakes release pressure?",
+      "summary": "Compare wheel and vehicle speeds and read a schematic grip curve as slip changes.",
+      "requires": [
+        "cars/stopping"
+      ]
+    },
+    {
+      "slug": "regen",
+      "title": "Can a car recover all its braking energy?",
+      "summary": "Track kinetic energy through a motor and battery subject to a charging limit.",
+      "requires": [
+        "cars/abs"
+      ]
+    }
+  ],
+  "summary": "Consider a single change of speed from three viewpoints. How far does the car go, what happens at the tyre and where does the energy end up?",
+  "overview": [
+    "Use a constant deceleration to separate a delay from a braking distance. Then let the road speed and the speed of the wheel rim differ. Their mismatch is a signal a feedback controller can use.",
+    "A motor running as a generator has to respect a power limit as well as a total energy balance. The diagrams explore those ideas on paper. Their values cannot be used to set driving distances, assess a road or adjust a braking system."
+  ],
+  "outcomes": [
+    "Compute the distance covered during a delay.",
+    "Relate braking distance to speed squared.",
+    "Compare rolling and sliding speeds.",
+    "Explain the purpose of feedback in ABS.",
+    "Account for energy and charging limits."
+  ],
+  "history": [
+    {
+      "year": 1886,
+      "title": "A patent for a motor car",
+      "detail": "Carl Benz filed a patent for a vehicle driven by a gas engine. The vehicle brought propulsion, steering and stopping into a single design."
+    },
+    {
+      "year": 1978,
+      "title": "Electronic anti-lock braking",
+      "detail": "Bosch and Mercedes-Benz presented an electronic anti-lock braking system for production cars. Wheel-speed signals became part of a rapid feedback loop."
+    },
+    {
+      "year": 1997,
+      "title": "A production hybrid",
+      "detail": "Toyota launched the Prius in Japan. Regenerative braking made the exchange of energy between wheels and an electrical store part of everyday motoring."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Antilock braking system](https://www.bosch-mobility.com/en/solutions/braking-systems/antilock-braking-system/)",
+      "authors": "Bosch Mobility",
+      "note": "Identify the sensors, controller and hydraulic modulator."
+    },
+    {
+      "title": "[Electric vehicle technology overview](https://www.energy.gov/cmei/femp/articles/electric-vehicle-technology-overview-federal-fleet-training)",
+      "authors": "US Department of Energy",
+      "note": "Trace the role of motors and electrical storage during deceleration."
+    },
+    {
+      "title": "[Introducing the Prius](https://global.toyota/en/detail/7905316)",
+      "authors": "Toyota",
+      "note": "Read a primary account of an early mass-produced hybrid."
+    }
+  ]
+}

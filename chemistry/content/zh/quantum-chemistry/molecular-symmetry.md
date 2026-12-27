@@ -139,7 +139,7 @@ $E$：$4\times3=12$。$C_{3}$：只有 N 不动，贡献 $1+2\cos120^\circ=0$，
 ::: example 水的基团轨道 {#ex-h2o-salc}
 求水分子两个氢 $1\mathrm{s}$ 轨道的对称性，并构造价层分子轨道。
 ::: solution
-以两个 $1\mathrm{s}$ 轨道为基的特征标：$E$ 两个都不动（$2$），$C_{2}$ 互换（$0$），$\sigma_{v}(xz)$ 都不动（$2$），$\sigma_{v}'(yz)$ 互换（$0$）。约化得 $\mathrm{A_{1}}+\mathrm{B_{1}}$：SALC 为 $(1\mathrm{s}_{\mathrm{A}}+1\mathrm{s}_{\mathrm{B}})/\sqrt{2}$（$\mathrm{A_{1}}$）与 $(1\mathrm{s}_{\mathrm{A}}-1\mathrm{s}_{\mathrm{B}})/\sqrt{2}$（$\mathrm{B_{1}}$）。氧的价轨道为 $2\mathrm{s}\rightarrow\mathrm{A_{1}}$、$2\mathrm{p}_{z}\rightarrow\mathrm{A_{1}}$、$2\mathrm{p}_{x}\rightarrow\mathrm{B_{1}}$、$2\mathrm{p}_{y}\rightarrow\mathrm{B_{2}}$。于是 $\mathrm{A_{1}}$ SALC 与 $2\mathrm{s}$、$2\mathrm{p}_{z}$ 混合（给出成键与反键组合各两个），$\mathrm{B_{1}}$ SALC 与 $2\mathrm{p}_{x}$ 混合，而 $2\mathrm{p}_{y}$ 轨道——$\mathrm{B_{2}}$，找不到对称性匹配的伙伴——是**非键**轨道：由对称性注定的孤对电子。八个价电子填满三个成键轨道与这个孤对，水的全部电子结构——包括它为什么是弯曲的——都由 [[quantum-chemistry/chemical-bond-qm]] 加上这套计数得出。
+以两个 $1\mathrm{s}$ 轨道为基的特征标：$E$ 两个都不动（$2$），$C_{2}$ 互换（$0$），$\sigma_{v}(xz)$ 都不动（$2$），$\sigma_{v}'(yz)$ 互换（$0$）。约化得 $\mathrm{A_{1}}+\mathrm{B_{1}}$：SALC 为 $(1\mathrm{s}_{\mathrm{A}}+1\mathrm{s}_{\mathrm{B}})/\sqrt{2}$（$\mathrm{A_{1}}$）与 $(1\mathrm{s}_{\mathrm{A}}-1\mathrm{s}_{\mathrm{B}})/\sqrt{2}$（$\mathrm{B_{1}}$）。氧的价轨道为 $2\mathrm{s}\rightarrow\mathrm{A_{1}}$、$2\mathrm{p}_{z}\rightarrow\mathrm{A_{1}}$、$2\mathrm{p}_{x}\rightarrow\mathrm{B_{1}}$、$2\mathrm{p}_{y}\rightarrow\mathrm{B_{2}}$。于是 $\mathrm{A_{1}}$ SALC 与 $2\mathrm{s}$、$2\mathrm{p}_{z}$ 混合（三个基函数给出三个分子轨道），$\mathrm{B_{1}}$ SALC 与 $2\mathrm{p}_{x}$ 混合，而 $2\mathrm{p}_{y}$ 轨道——$\mathrm{B_{2}}$，找不到对称性匹配的伙伴——是**非键**轨道：由对称性注定的孤对电子。六个基函数给出六个分子轨道，八个价电子填满其中四个。对称性告诉我们哪些轨道可以混合。要预测平衡键角，还需要像 [[quantum-chemistry/chemical-bond-qm]] 中那样考察能量随几何构型的变化。
 :::
 :::
 

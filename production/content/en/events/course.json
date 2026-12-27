@@ -1,0 +1,109 @@
+{
+  "slug": "events",
+  "title": "MIDI performance",
+  "full_title": "Turning MIDI events into expressive gestures",
+  "area": "timing",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "pulse"
+  ],
+  "next": [
+    "synth"
+  ],
+  "chapters": [
+    {
+      "slug": "notes",
+      "title": "Draw one playable note",
+      "summary": "Place a note-on and a note-off, then compare pitch, gate length and the sounding tail.",
+      "requires": [
+        "pulse/grid",
+        "studio/signal"
+      ]
+    },
+    {
+      "slug": "velocity",
+      "title": "Shape a velocity response",
+      "summary": "Remap the incoming strike to a gain curve and protect the difference between soft and strong gestures.",
+      "requires": [
+        "events/notes"
+      ]
+    },
+    {
+      "slug": "modwheel",
+      "title": "Map a continuous controller",
+      "summary": "Turn a seven-bit wheel into a logarithmic filter sweep and inspect the middle of the range.",
+      "requires": [
+        "events/velocity"
+      ]
+    },
+    {
+      "slug": "bend",
+      "title": "Match the pitch-bend range",
+      "summary": "Compare a fourteen-bit bend message with the range selected on the receiving instrument.",
+      "requires": [
+        "events/modwheel"
+      ]
+    },
+    {
+      "slug": "pedal",
+      "title": "Find the source of a hanging note",
+      "summary": "Follow key release and pedal release on separate lanes. Test the exact switch threshold.",
+      "requires": [
+        "events/notes",
+        "events/modwheel"
+      ]
+    }
+  ],
+  "overview": [
+    "Draw one note and watch where the audible tail ends. The gate length comes from the performance, while the sound after release depends on the patch. This separation explains why two instruments playing identical events can behave so differently.",
+    "Keep the test note fixed as you reshape its response to velocity, wheel position and the hold pedal. Learn to inspect the controller lanes before changing synthesis parameters or erasing a take."
+  ],
+  "outcomes": [
+    "Separate the note gate from the audible duration.",
+    "Convert a seven-bit value into an instrument parameter.",
+    "Match pitch-bend sensitivity between a sequence and its destination.",
+    "Locate the controller state that keeps a note alive beyond its end."
+  ],
+  "history": [
+    {
+      "year": 1983,
+      "title": "MIDI 1.0",
+      "detail": "The published MIDI 1.0 specification defines a common language for instruments."
+    },
+    {
+      "year": 1991,
+      "title": "General MIDI Level 1",
+      "detail": "General MIDI defines a shared set of capabilities and instrument assignments for compatible devices."
+    },
+    {
+      "year": 2020,
+      "title": "Core MIDI 2.0 documents",
+      "detail": "The MIDI Manufacturers Association adopts five core MIDI 2.0 specifications, including higher-resolution messages."
+    }
+  ],
+  "references": [
+    {
+      "authors": "MIDI Association",
+      "title": "[Summary of MIDI 1.0 messages](https://midi.org/summary-of-midi-1-0-messages)",
+      "note": "Read the data fields of Note On, Note Off and Pitch Bend."
+    },
+    {
+      "authors": "MIDI Association",
+      "title": "[MIDI 1.0 Control Change messages](https://midi.org/midi-1-0-control-change-messages)",
+      "note": "Look up CC 1 and the on/off convention for CC 64."
+    },
+    {
+      "authors": "MIDI Association",
+      "title": "[General MIDI Level 1](https://midi.org/general-midi-level-1)",
+      "note": "Check what compatible instruments agree on and what remains up to the designer."
+    },
+    {
+      "authors": "MIDI Association",
+      "title": "[MIDI 2.0 specifications](https://midi.org/the-mma-adopts-8-new-midi-2-0-specifications)",
+      "note": "Place the legacy value ranges in the wider family of MIDI protocols."
+    }
+  ],
+  "tagline": "Make the instrument respond to a performance you can inspect event by event.",
+  "summary": "Read MIDI 1.0 note and controller data, set a velocity curve, map pitch and filter gestures and diagnose stuck sounds."
+}

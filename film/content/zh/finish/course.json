@@ -1,0 +1,75 @@
+{
+  "title": "成片与交付",
+  "full_title": "成片与交付",
+  "tagline": "制作并检查母版，保留可重新打开的项目",
+  "chapters": [
+    {
+      "title": "按锁定剪辑套底",
+      "summary": "把代理剪辑重新链接到源帧，检查不含出点的区间。"
+    },
+    {
+      "title": "画幅、码率与存储",
+      "summary": "比较原始逐帧数据与目标平均码率下的数据流。"
+    },
+    {
+      "title": "可读的字幕",
+      "summary": "对照两个剪点安排字幕，计算阅读速度。"
+    },
+    {
+      "title": "终混的电平余量",
+      "summary": "结合峰值测量与响度调整，判断是否要限制峰值。"
+    },
+    {
+      "title": "抽检与最终质检",
+      "summary": "逐帧检查 576 帧短片，观察等间隔抽检会漏掉哪些单帧问题。"
+    }
+  ],
+  "summary": "把剪辑重新链接到原始素材，规划交付体积，核对时间与响度，在签收前检查导出的文件。",
+  "overview": [
+    "正确的预览可能掩盖剪辑余量缺失、帧率异常或导出时引入的音量变化。让锁定剪辑依次通过套底、压缩、字幕计时与可选音频检查。",
+    "把检查写成针对特定文件的一组可核实陈述。对比抽检、完整播放与总帧数核对。无声练习片还要确认没有音频。其他作品需要各自的交付说明。"
+  ],
+  "outcomes": [
+    "分别核对可见素材与剪辑余量。",
+    "估算压缩文件大小。",
+    "跨剪点安排可读的文字。",
+    "估计改变增益后的真峰值。",
+    "解释抽检可能漏掉的问题。"
+  ],
+  "history": [
+    {
+      "title": "测量节目响度",
+      "detail": "国际电联 BS.1770 初版给出了节目响度和真峰值的测量算法。两者回答同一段录音的不同问题。"
+    },
+    {
+      "title": "定时文本格式",
+      "detail": "万维网联盟将 TTML 1.0 发布为推荐标准。一条定时字幕同时包含文字、时间区间和一组呈现决定。"
+    },
+    {
+      "title": "在报告中注明版本",
+      "detail": "国际电联于十一月批准 BS.1770 第五次修订版。在测量结果旁标明算法版本，有助于另一家机构复现质检。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[剪辑时间区间](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "匹配片段源区间与其时间线位置。"
+    },
+    {
+      "title": "[节目响度算法的修订记录](https://www.itu.int/rec/R-REC-BS.1770/en)",
+      "authors": "International Telecommunication Union",
+      "note": "识别某次测量结果所用的版本。"
+    },
+    {
+      "title": "[定时文本标记语言第一版](https://www.w3.org/news/2010/timed-text-markup-language-ttml-10-is-a-w3c-recommendation/)",
+      "authors": "World Wide Web Consortium",
+      "note": "区分交换格式与制作团队的阅读速度规则。"
+    },
+    {
+      "title": "[响度指南](https://tech.ebu.ch/loudness)",
+      "authors": "European Broadcasting Union",
+      "note": "区分测量算法与交付目标。"
+    }
+  ]
+}

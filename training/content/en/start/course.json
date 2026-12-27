@@ -1,0 +1,106 @@
+{
+  "slug": "start",
+  "title": "Design a training run",
+  "full_title": "Design a training run",
+  "area": "design",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "corpus"
+  ],
+  "tagline": "Turn a promise about learning into a measurement that can fail",
+  "chapters": [
+    {
+      "slug": "target",
+      "title": "Which token is the target?",
+      "summary": "Lay a short harbour report on a timeline and align each visible prefix with its next token.",
+      "requires": []
+    },
+    {
+      "slug": "baseline",
+      "title": "Beat a frequency table",
+      "summary": "Count conditional outcomes and see why a baseline needs support for an unseen event.",
+      "requires": [
+        "start/target"
+      ]
+    },
+    {
+      "slug": "holdout",
+      "title": "Hold out a different world",
+      "summary": "Contrast row-level and family-level splits when reports repeat a template.",
+      "requires": [
+        "start/baseline"
+      ]
+    },
+    {
+      "slug": "pilot",
+      "title": "A pilot with a token budget",
+      "summary": "Allocate a fixed pool of target tokens across model comparisons, seeds and a final fit.",
+      "requires": [
+        "start/holdout"
+      ]
+    },
+    {
+      "slug": "stop",
+      "title": "When to stop training",
+      "summary": "Apply a patience rule to a validation trace and recover the selected checkpoint.",
+      "requires": [
+        "start/pilot"
+      ]
+    }
+  ],
+  "summary": "A useful training plan names the prediction, the data the model may see and the evidence that would change your mind.",
+  "overview": [
+    "A harbour clerk records the colour of a flag at the beginning and end of a message. A model can predict many routine words without connecting those two mentions. Use this small problem to decide which events to score and build a baseline that exploits the obvious regularities.",
+    "Turn an idea into a short experiment plan. Freeze groups before splitting examples, budget a pilot in predictions and decide in advance which checkpoint to keep. The final project returns to this plan with actual measurements."
+  ],
+  "outcomes": [
+    "Align a prefix and a target.",
+    "Calculate a smoothed baseline.",
+    "Separate families across splits.",
+    "Budget independent repetitions.",
+    "Apply a stopping rule to a trace."
+  ],
+  "history": [
+    {
+      "year": 2003,
+      "title": "A neural probability model for language",
+      "detail": "Bengio and colleagues published a model that learned distributed word representations while predicting a word from a preceding context. A finite history made the conditional probability concrete."
+    },
+    {
+      "year": 2010,
+      "title": "Selection has its own error",
+      "detail": "Cawley and Talbot demonstrated how fitting a model selection criterion can bias performance estimates. Searching many settings changes what a winning validation score means."
+    },
+    {
+      "year": 2023,
+      "title": "Training snapshots as research material",
+      "detail": "The Pythia suite released intermediate checkpoints for runs trained on data in the same order. This let researchers compare stages along a trajectory rather than only endpoints."
+    }
+  ],
+  "references": [
+    {
+      "title": "[A Neural Probabilistic Language Model](https://jmlr.org/papers/v3/bengio03a.html)",
+      "authors": "Yoshua Bengio et al.",
+      "note": "Locate the context window and the predicted word in the original formulation."
+    },
+    {
+      "title": "[Selection bias in model evaluation](https://jmlr.org/papers/v11/cawley10a.html)",
+      "authors": "Gavin Cawley & Nicola Talbot",
+      "note": "Consider how often the validation set participates in a decision."
+    },
+    {
+      "title": "[Pythia](https://arxiv.org/abs/2304.01373)",
+      "authors": "Stella Biderman et al.",
+      "note": "Identify the controls that make checkpoint comparisons interpretable.",
+      "year": 2023
+    },
+    {
+      "title": "[Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)",
+      "authors": "Tom B. Brown et al.",
+      "note": "Distinguish an inference-time example from an update to model weights.",
+      "year": 2020
+    }
+  ]
+}

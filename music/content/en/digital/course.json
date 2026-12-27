@@ -1,0 +1,101 @@
+{
+  "slug": "digital",
+  "title": "Digital Audio",
+  "full_title": "Sampling, Quantisation and Spectral Analysis",
+  "area": "recording",
+  "level": 4,
+  "order": 100,
+  "prerequisites": [
+    "timbre"
+  ],
+  "tagline": "What evidence survives in a short recording?",
+  "summary": "Choose a sample rate, assign binary codes to measured values and analyse a finite recording without mistaking its window for the signal.",
+  "overview": [
+    "A recorder measures at discrete instants and stores each result with finite precision. A faster clock and more bits solve different problems. The first two labs let you identify which loss has occurred from the pattern of the errors.",
+    "A spectrum is another measurement. A single sinusoid can leave a cluster of peaks when observed through a short window. We compute the spectrum of a signal whose exact frequency is known, so you can compare the display with the answer."
+  ],
+  "outcomes": [
+    "Test whether two cosine frequencies make identical samples.",
+    "Identify what an anti-aliasing filter must do before sampling.",
+    "Calculate quantisation step, code, error and raw data size.",
+    "Predict bin spacing and compare rectangular and Hann windows."
+  ],
+  "chapters": [
+    {
+      "slug": "sampling",
+      "title": "One set of samples, two possible waves",
+      "summary": "Fold a frequency into the base band and test the limit on reconstructing a waveform.",
+      "requires": [
+        "timbre/partials",
+        "sound/cycles"
+      ]
+    },
+    {
+      "slug": "bits",
+      "title": "How many values fit in a sample?",
+      "summary": "Follow one amplitude through a uniform quantiser and calculate its storage cost and error.",
+      "requires": [
+        "digital/sampling"
+      ]
+    },
+    {
+      "slug": "spectrum",
+      "title": "Why a single tone spreads across bins",
+      "summary": "Calculate a short spectrum and compare the effects of window shape, record length and bin alignment.",
+      "requires": [
+        "digital/sampling",
+        "digital/bits"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1928,
+      "title": "Signals in a limited band",
+      "detail": "Nyquist’s study of telegraph transmission relates the signalling rate to the bandwidth of a channel.",
+      "people": [
+        "Harry Nyquist"
+      ]
+    },
+    {
+      "year": 1949,
+      "title": "Sampling in communication theory",
+      "detail": "Communication in the Presence of Noise presents a reconstruction argument for band-limited signals from equally spaced samples.",
+      "people": [
+        "Claude Shannon"
+      ]
+    },
+    {
+      "year": 1965,
+      "title": "An efficient transform",
+      "detail": "Cooley and Tukey publish a way of factoring a discrete Fourier transform into smaller computations. The fast algorithm makes frequent spectral measurements practical.",
+      "people": [
+        "James Cooley",
+        "John Tukey"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[The Sampling Theorem](https://www.dspguide.com/ch03/2.htm)",
+      "authors": "Steven W. Smith",
+      "note": "Work through examples of different signals that produce the same samples."
+    },
+    {
+      "title": "[ADC and DAC](https://dspguide.com/ch3.htm)",
+      "authors": "Steven W. Smith",
+      "note": "Review quantisation, sampling and reconstruction."
+    },
+    {
+      "title": "[Hann Window Spectrum Analysis Results](https://www.dsprelated.com/freebooks/mDFT/Hann_Window_Spectrum_Analysis.html)",
+      "authors": "Julius O. Smith III",
+      "note": "Inspect what windowing and zero padding change in a spectrum."
+    },
+    {
+      "title": "[An Algorithm for the Machine Calculation of Complex Fourier Series](https://web.stanford.edu/class/cme324/classics/cooley-tukey.pdf)",
+      "authors": "James Cooley and John Tukey",
+      "note": "The 1965 paper on efficient computation of the discrete transform."
+    }
+  ],
+  "next": []
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "museum",
+  "title": "Museum cases",
+  "full_title": "From a Locality Record to a Museum Label",
+  "area": "records",
+  "level": 4,
+  "order": 150,
+  "prerequisites": [
+    "field",
+    "ores",
+    "microscope",
+    "reports"
+  ],
+  "next": [],
+  "tagline": "Audit a label from accession to revision",
+  "summary": "Reconnect a specimen with its archive. Inspect a humidity log, a tomographic section and a meteorite enquiry before revising an iron sulphide label from diffraction evidence.",
+  "overview": [
+    "A museum catalogue can preserve several names for one object. It may record a collector’s wording, a curator’s determination and a later analysis of a particular grain. Each belongs with its own date, source and scope. Follow six invented specimen records and see what it takes to connect a measurement to one of them.",
+    "An apparent change can originate in the specimen, the way it was measured or a gap in the archive. Work exclusively with the records supplied here. No activity calls for handling, treating or testing a physical object."
+  ],
+  "outcomes": [
+    "Resolve a local catalogue identifier and detect a plausible wrong link.",
+    "Bound the effect of missing intervals in an environmental record.",
+    "Distinguish a small inclusion from a partial-volume image.",
+    "Quantify false referrals in a fictional meteorite survey.",
+    "Revise an identification while preserving previous evidence and uncertainty."
+  ],
+  "chapters": [
+    {
+      "slug": "catalogue",
+      "title": "Whose catalogue number?",
+      "summary": "Match an analytical slip to six records. Add fields one by one and see whether an inverted digit pair can survive the checks.",
+      "requires": [
+        "field/locality",
+        "ores/gossan",
+        "microscope/diffraction",
+        "reports/pearl"
+      ]
+    },
+    {
+      "slug": "storage",
+      "title": "A gap in the humidity log",
+      "summary": "Compare two days with the same mean relative humidity. Hide part of the record and bound the hours above a chosen reference.",
+      "requires": [
+        "museum/catalogue"
+      ]
+    },
+    {
+      "slug": "imaging",
+      "title": "A vein between voxels",
+      "summary": "Move a thin vein across a computed tomography grid. Compare its width with the peak contrast and the sum of the voxel signals.",
+      "requires": [
+        "museum/storage"
+      ]
+    },
+    {
+      "slug": "meteorites",
+      "title": "A meteorite enquiry",
+      "summary": "Track real and false referrals through an invented screen of ten thousand submitted records. Change the fraction of true meteorites.",
+      "requires": [
+        "museum/imaging"
+      ]
+    },
+    {
+      "slug": "curator",
+      "title": "A new label for an iron sulphide",
+      "summary": "Compare three specimen records with selected pyrite and marcasite diffraction spacings. Expand the window and revise a proposed label.",
+      "requires": [
+        "museum/meteorites"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1976,
+      "title": "Mineral type specimens",
+      "detail": "Arthur Roe and John White compile a catalogue of mineral type specimens in the National Museum of Natural History."
+    },
+    {
+      "year": 1996,
+      "title": "Two iron sulphides",
+      "detail": "Dódony, Pósfai and Buseck report on the structural relationship between pyrite and marcasite."
+    },
+    {
+      "year": 2009,
+      "title": "A shared vocabulary",
+      "detail": "Biodiversity Information Standards adopts Darwin Core, a standard that includes terms for the records of natural history collections."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Catalogue of mineral type specimens](https://www.si.edu/object/catalog-type-specimens-mineral-collection-national-museum-natural-history-arthur-roe-and-john-s%3Asiris_sil_75336)",
+      "authors": "A. Roe and J. White, Smithsonian Institution",
+      "note": "See which details link a defining specimen to the original mineral description."
+    },
+    {
+      "title": "[Darwin Core terms](https://dwc.tdwg.org/list/2021-07-15)",
+      "authors": "Biodiversity Information Standards",
+      "note": "Compare local collection codes and catalogue numbers in natural history records."
+    },
+    {
+      "title": "[Caring for natural history collections](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/natural-history.html)",
+      "authors": "Canadian Conservation Institute",
+      "note": "Read how collection data, moisture and mineral alteration affect specimen conservation."
+    },
+    {
+      "title": "[Artefacts and partial-volume effects](https://www.ctlab.geo.utexas.edu/about-ct/artifacts-and-partial-volume-effects/)",
+      "authors": "University of Texas at Austin",
+      "note": "Compare ideal voxel averages with real reconstructed CT data."
+    },
+    {
+      "title": "[A possible meteorite](https://www.usgs.gov/faqs/i-think-i-found-a-meteorite-how-can-i-tell-sure)",
+      "authors": "US Geological Survey",
+      "note": "Consider common terrestrial lookalikes and the limits of a visual screen."
+    },
+    {
+      "title": "[Pyrite](https://handbookofmineralogy.org/pdfs/pyrite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Check the cubic structure and selected powder spacings used in the final case."
+    },
+    {
+      "title": "[Marcasite](https://www.handbookofmineralogy.org/pdfs/marcasite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Compare this orthorhombic polymorph with pyrite."
+    }
+  ]
+}

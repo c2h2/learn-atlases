@@ -1,0 +1,82 @@
+{
+  "title": "二值形状",
+  "full_title": "区域分割与测量",
+  "chapters": [
+    {
+      "title": "由数据决定阈值",
+      "summary": "用大津法划分灰度直方图，再与手选阈值比较。"
+    },
+    {
+      "title": "结构元素怎样改变形状？",
+      "summary": "对二值掩膜做腐蚀、膨胀、开运算与闭运算，观察细桥、孔洞和孤立点。"
+    },
+    {
+      "title": "哪些像素属于同一区域？",
+      "summary": "标记连通分量，观察对角接触如何影响目标个数和质心。"
+    },
+    {
+      "title": "掩膜内部的距离",
+      "summary": "计算到背景像素的距离，比较欧氏距离、街区距离和棋盘距离。"
+    },
+    {
+      "title": "分开彼此接触的物体",
+      "summary": "从选定的标记出发淹没反转距离图，探索两个相连圆盘之间的边界。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Azriel Rosenfeld",
+        "John Pfaltz"
+      ],
+      "title": "逐点运算处理图像",
+      "detail": "罗森费尔德与普法尔茨讨论了数字图像上的顺序算法，包括计算距离和标记连通集合。"
+    },
+    {
+      "people": [
+        "Nobuyuki Otsu"
+      ],
+      "title": "阈值选择",
+      "detail": "大津展之提出一种直方图判据，按两类的权重及其均值差来选择阈值。"
+    },
+    {
+      "people": [
+        "Luc Vincent",
+        "Pierre Soille"
+      ],
+      "title": "淹没数字地形",
+      "detail": "文森特和苏瓦耶介绍了基于模拟浸没过程的数字分水岭算法。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[阈值分割](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_thresholding.html)",
+      "note": "对照灰度直方图与分割后的前景掩膜。"
+    },
+    {
+      "title": "[形态学滤波](https://scikit-image.org/docs/stable/auto_examples/applications/plot_morphology.html)",
+      "note": "观察开运算、闭运算及相关操作。"
+    },
+    {
+      "title": "[精确欧氏距离变换](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_edt.html)",
+      "note": "距离、最近点与各向异性的采样间距。"
+    },
+    {
+      "title": "[分水岭分割](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_watershed.html)",
+      "note": "借助负距离图分离相连物体。"
+    }
+  ],
+  "overview": [
+    "设想均匀背景上摆着一盘彩色筹码。阈值可以把明暗分开，但一个孤立斑点或一条细桥仍可能改变计数。先在小网格上检查每步操作，再判断它在大图上的影响。",
+    "再让几个筹码互相接触。到最近背景点的距离能揭示掩膜中较厚的部分。把这些位置作为淹没过程的种子，看看哪些选择会让边界移动。"
+  ],
+  "outcomes": [
+    "最大化类间方差来选择阈值。",
+    "用结构元素清除斑点或填补缺口。",
+    "在明确的连通性假设下标记分量。",
+    "用不同的网格度量计算距离变换。",
+    "说明标记位置对分水岭分割的影响。"
+  ],
+  "tagline": "一片前景里藏着几个物体？",
+  "summary": "从灰度图构建掩膜，再提取可测量的连通区域。研究哪些选择会把两个物体合成一个。"
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "adapt",
+  "title": "Instruction tuning & adapters",
+  "full_title": "Instruction tuning & adapters",
+  "area": "tuning",
+  "level": 3,
+  "order": 120,
+  "prerequisites": [
+    "optim"
+  ],
+  "next": [
+    "prefer"
+  ],
+  "tagline": "Pick the tokens and weights that should change",
+  "chapters": [
+    {
+      "slug": "sft",
+      "title": "Supervise the response",
+      "summary": "Compare training on a whole conversation with learning only from assistant turns.",
+      "requires": [
+        "optim/clip"
+      ]
+    },
+    {
+      "slug": "rehearsal",
+      "title": "Domain gains and forgetting",
+      "summary": "Compare two held-out losses while adjusting rehearsal of earlier data.",
+      "requires": [
+        "adapt/sft"
+      ]
+    },
+    {
+      "slug": "lora",
+      "title": "Low-rank updates",
+      "summary": "Factor a weight update and compare the trainable count to a dense matrix.",
+      "requires": [
+        "adapt/rehearsal"
+      ]
+    },
+    {
+      "slug": "quant",
+      "title": "Quantised base, trainable adapter",
+      "summary": "Separate code storage, block metadata and trainable state in a memory estimate.",
+      "requires": [
+        "adapt/lora"
+      ]
+    },
+    {
+      "slug": "distil",
+      "title": "Distil a distribution",
+      "summary": "Change temperature and compare how two small distributions teach different gradients.",
+      "requires": [
+        "adapt/quant"
+      ]
+    }
+  ],
+  "summary": "Adapting a model begins with two decisions. Choose the tokens that receive supervision and the parameters that can change.",
+  "overview": [
+    "Construct an answer mask before batching conversations. Revisit earlier examples while learning a new domain and plot two validation losses independently. The right trade-off depends on what the adapted model must still be able to do.",
+    "Compare a dense update with a low-rank one. Work out how much memory remains after storing a quantised base, its scale metadata and the trainable state. Then study the different signal provided by a teacher distribution."
+  ],
+  "outcomes": [
+    "Place response targets correctly.",
+    "Measure a new-domain gain against retention.",
+    "Count adapter weights and rank limits.",
+    "Estimate a quantised storage budget.",
+    "Compute the effect of distillation temperature."
+  ],
+  "history": [
+    {
+      "year": 2015,
+      "title": "A teacher distribution",
+      "detail": "Hinton, Vinyals and Dean described distilling a network by training a smaller model on softened outputs. A temperature changes how visible the less likely alternatives are."
+    },
+    {
+      "year": 2020,
+      "title": "Continued pretraining within a domain",
+      "detail": "Gururangan and collaborators evaluated additional pretraining on domain and task text before supervised learning. Their comparisons encourage a separate baseline for every stage."
+    },
+    {
+      "year": 2021,
+      "title": "Low-rank adaptation",
+      "detail": "Hu and collaborators introduced LoRA, freezing the original matrix and training a pair of smaller factors that represent its update. The rank describes the change rather than the base matrix."
+    },
+    {
+      "year": 2023,
+      "title": "A quantised base for fine-tuning",
+      "detail": "The QLoRA study backpropagated through a frozen four-bit representation into trainable low-rank adapters. Storage precision and arithmetic precision became separate design decisions."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Finetuned Language Models Are Zero-Shot Learners](https://arxiv.org/abs/2109.01652)",
+      "authors": "Jason Wei et al.",
+      "note": "Check how instructions, examples and held-out tasks were prepared.",
+      "year": 2021
+    },
+    {
+      "title": "[Continued pretraining](https://arxiv.org/abs/2004.10964)",
+      "authors": "Suchin Gururangan et al.",
+      "note": "Compare the data used at each stage.",
+      "year": 2020
+    },
+    {
+      "title": "[LoRA](https://arxiv.org/abs/2106.09685)",
+      "authors": "Edward J. Hu et al.",
+      "note": "Reconstruct the factor shapes and initialisation.",
+      "year": 2021
+    },
+    {
+      "title": "[QLoRA](https://arxiv.org/abs/2305.14314)",
+      "authors": "Tim Dettmers et al.",
+      "note": "Separate base storage from the gradient path.",
+      "year": 2023
+    },
+    {
+      "title": "[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)",
+      "authors": "Geoffrey Hinton et al.",
+      "note": "Trace the role of temperature in matching soft targets.",
+      "year": 2015
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "studio",
+  "title": "First session",
+  "full_title": "The DAW, the signal path and the project folder",
+  "area": "session",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "pulse",
+    "capture",
+    "console"
+  ],
+  "chapters": [
+    {
+      "slug": "signal",
+      "title": "From a MIDI event to the speakers",
+      "summary": "Trace a note through an instrument, a track fader and the output. Find the first silent stage.",
+      "requires": []
+    },
+    {
+      "slug": "ruler",
+      "title": "Read bars and seconds together",
+      "summary": "Locate a cue on two rulers and see how far it travels when the tempo changes.",
+      "requires": [
+        "studio/signal"
+      ]
+    },
+    {
+      "slug": "format",
+      "title": "Choose a recording format",
+      "summary": "Size a multitrack recording and check which setting changes the number of sample frames.",
+      "requires": [
+        "studio/ruler"
+      ]
+    },
+    {
+      "slug": "buffer",
+      "title": "Set a buffer for the job",
+      "summary": "Compare the processing deadline with the time needed by a plug-in chain and estimate the round trip.",
+      "requires": [
+        "studio/format"
+      ]
+    },
+    {
+      "slug": "collect",
+      "title": "Reopen the project somewhere else",
+      "summary": "Count the files a session actually needs, collect external media and test a portable copy.",
+      "requires": [
+        "studio/signal"
+      ]
+    }
+  ],
+  "overview": [
+    "Start with one empty track. Put an instrument on it, draw a single event and find the meters that tell you which stage received it. Compare the positions on the bars ruler and the seconds ruler before changing tempo.",
+    "A workstation has to meet deadlines as well as play sounds. Plan a recording with enough disk space, pick a buffer that can handle the workload and make a transportable copy. End by opening it with the original media out of reach."
+  ],
+  "outcomes": [
+    "Diagnose silence with an event indicator and two audio meters.",
+    "Convert bars and beats to seconds from a stated origin.",
+    "Estimate recording size and the time available for each audio buffer.",
+    "List external dependencies and verify a collected session."
+  ],
+  "history": [
+    {
+      "year": 2001,
+      "title": "Live brings an audio sequencer on stage",
+      "detail": "Ableton releases Live, an audio sequencer built around performance."
+    },
+    {
+      "year": 2004,
+      "title": "Instruments enter Live 4",
+      "detail": "Ableton announces MIDI sequencing and virtual instruments alongside the audio tracks in Live 4."
+    },
+    {
+      "year": 2021,
+      "title": "One Audacity project file",
+      "detail": "Audacity 3.0 moves project data into an AUP3 file, changing how a project travels between machines."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ardour",
+      "title": "[What’s in a session?](https://manual.ardour.org/working-with-sessions/whats-in-a-session/)",
+      "note": "Inspect the relationship between the session description, media and supporting files."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live concepts](https://www.ableton.com/en/live-manual/12/live-concepts/)",
+      "note": "Trace the distinction between an audio clip, a MIDI clip, a track and an instrument."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[How latency works](https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works)",
+      "note": "Compare buffer length with total system latency."
+    },
+    {
+      "authors": "Audacity",
+      "title": "[Audacity 3.0.0 release notes](https://www.audacityteam.org/changelog/3.0.0/)",
+      "note": "A contrasting approach to packaging project data."
+    }
+  ],
+  "tagline": "Follow the most basic sound in a session from key press to saved project.",
+  "summary": "Make sound, find your place, budget time and storage, and reopen a session away from its source files."
+}

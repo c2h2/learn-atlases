@@ -1,0 +1,62 @@
+{
+  "title": "排队与交通",
+  "full_title": "排队与交通",
+  "tagline": "在收银台、公交车站和路口等待",
+  "chapters": [
+    {
+      "title": "为何剩余服务能力如此重要？",
+      "summary": "模拟随机到达的单个收银台，看看需求接近服务能力时会发生什么。"
+    },
+    {
+      "title": "公交车为何扎堆到站？",
+      "summary": "让一辆车晚点，计入候车乘客，比较沿途各站的发车间隔。"
+    },
+    {
+      "title": "如何让下一个路口也是绿灯？",
+      "summary": "在时空图上布置三个信号灯，调整相位差，寻找绿波通行条件。"
+    }
+  ],
+  "summary": "短队可能越来越长，等间隔的公交车可能扎堆，信号相位的一点改变也可能省掉整轮等待。",
+  "overview": [
+    "从一个收银台开始。即使平均到达率低于服务能力，乘客或顾客随机集中到达也会造成等待。只看平均需求会漏掉这种效应。",
+    "接着追踪一次延误如何传到后续公交站，最后在时空图上研究按周期切换的交通信号。比较随机排队、反馈过程和按计划施加的约束。"
+  ],
+  "outcomes": [
+    "定义到达率与服务率。",
+    "识别队列的稳定条件。",
+    "预测不均等车距对等待的影响。",
+    "检验公交车停站调节规则。",
+    "在时空图上读出绿灯窗口。"
+  ],
+  "history": [
+    {
+      "title": "电话业务与概率",
+      "detail": "阿格纳·爱尔朗发表关于概率与电话通话的研究。如何共享有限线路的问题推动了排队论的发展。"
+    },
+    {
+      "title": "电动交通信号",
+      "detail": "克利夫兰安装电动交通信号。不同方向轮流通行，让车辆到达的时刻变得越来越重要。"
+    },
+    {
+      "title": "控制公交车之间的间隔",
+      "detail": "卡洛斯·达甘佐发表以车头时距为依据缓解公交串车的分析，比较按时刻表运行与调节乘客实际感受到的车距。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[单服务台排队模型](https://live.ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016/927056a1af54772a587fd84ad4951e71_MIT2_854F16_Mm1Queue.pdf)",
+      "authors": "MIT OpenCourseWare",
+      "note": "学习 M/M/1 模型及其前提。"
+    },
+    {
+      "title": "[基于车头时距的公交串车控制](https://its.berkeley.edu/node/4645)",
+      "authors": "Carlos F. Daganzo",
+      "note": "对比双车示例与交通研究中的模型。"
+    },
+    {
+      "title": "[《交通信号配时手册》第六章](https://transops.s3.amazonaws.com/uploaded_files/FHWA-HOP-08-024-Traffic-Signal-Timing-Manual.pdf#page=175)",
+      "authors": "Federal Highway Administration",
+      "note": "查阅信号协调、相位差与时空图。"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "precedents",
+  "title": "Built Precedents",
+  "full_title": "Courts, Arches and Exhibition Halls",
+  "area": "space",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "drawing"
+  ],
+  "next": [
+    "rooms"
+  ],
+  "tagline": "Reading the space between repeated parts",
+  "summary": "Read three historical works through the space each leaves open. A court, a river crossing and an exhibition grid pose different counting problems.",
+  "overview": [
+    "A precedent is most informative when you can say which feature you are borrowing. Beijing suggests a sequence of thresholds. The Pont du Gard prompts a study of repeated clear spans. The Crystal Palace asks how many elements go into a regular grid.",
+    "The drawings abstract one relationship from each work. The dimensions belong to the exercise. Use the linked records to see where each actual building departs from the simplified geometry."
+  ],
+  "outcomes": [
+    "Distinguish an axis in a drawing from a route through a building.",
+    "Calculate the open share of a courtyard plan.",
+    "Count shared piers in an arcade and account for end supports.",
+    "Relate a grid of bays to the posts that support it."
+  ],
+  "chapters": [
+    {
+      "slug": "court",
+      "title": "What makes a court a room?",
+      "summary": "Track thresholds and measure the open centre left by four building wings.",
+      "requires": [
+        "drawing/section"
+      ]
+    },
+    {
+      "slug": "arcade",
+      "title": "The spaces under an aqueduct",
+      "summary": "Distinguish clear spans, piers and the repeating distance from one arch to the next.",
+      "requires": [
+        "precedents/court"
+      ]
+    },
+    {
+      "slug": "bays",
+      "title": "How many posts make a hall?",
+      "summary": "Read a modular roof as a grid of bays and shared supports.",
+      "requires": [
+        "precedents/arcade"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1420,
+      "title": "Beijing’s palace complex",
+      "detail": "The major Ming construction campaign of the Forbidden City reaches completion. Subsequent rulers alter and rebuild parts of the complex."
+    },
+    {
+      "year": 1851,
+      "title": "The Great Exhibition",
+      "detail": "Joseph Paxton’s Crystal Palace houses the exhibition in Hyde Park. Repeated components give an enormous enclosure a legible rhythm."
+    },
+    {
+      "year": 1985,
+      "title": "The Pont du Gard is listed",
+      "detail": "UNESCO adds the Roman aqueduct bridge in France to the World Heritage List, centuries after its construction."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Imperial palaces of the Ming and Qing dynasties](https://whc.unesco.org/en/list/439/)",
+      "authors": "UNESCO",
+      "note": "Read the account of Beijing’s palace precinct and its successive phases."
+    },
+    {
+      "title": "[The Imperial Garden](https://www.dpm.org.cn/explore/building/236519.html)",
+      "authors": "故宫博物院",
+      "note": "Compare an enclosed garden with the geometric court studied here."
+    },
+    {
+      "title": "[Pont du Gard](https://whc.unesco.org/en/list/344/)",
+      "authors": "UNESCO",
+      "note": "Inspect the superposed tiers of the aqueduct crossing."
+    },
+    {
+      "title": "[The Great Exhibition of 1851](https://www.vam.ac.uk/articles/the-great-exhibition-of-1851/)",
+      "authors": "Victoria and Albert Museum",
+      "note": "Follow the design and assembly of the exhibition building."
+    }
+  ]
+}

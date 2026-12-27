@@ -1,0 +1,108 @@
+{
+  "slug": "structure",
+  "title": "Arrangement",
+  "full_title": "Develop a loop into a complete arrangement",
+  "area": "form",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "pulse"
+  ],
+  "next": [
+    "console"
+  ],
+  "chapters": [
+    {
+      "slug": "sections",
+      "title": "Build a section map from a loop",
+      "summary": "Repeat an original sketch, locate a contrasting section and estimate the running time.",
+      "requires": [
+        "pulse/cycles"
+      ]
+    },
+    {
+      "slug": "density",
+      "title": "Give each layer a role",
+      "summary": "Place rhythm, sustained and accent parts across eight bars. Find the busiest overlap.",
+      "requires": [
+        "structure/sections"
+      ]
+    },
+    {
+      "slug": "contrast",
+      "title": "Create contrast by subtraction",
+      "summary": "Remove a layer for a chosen span, then compare the energy and role of its return.",
+      "requires": [
+        "structure/density"
+      ]
+    },
+    {
+      "slug": "pickup",
+      "title": "Land a transition on a marker",
+      "summary": "Back-time a rise from the next downbeat and check how much space the preceding phrase leaves.",
+      "requires": [
+        "structure/contrast",
+        "studio/ruler"
+      ]
+    },
+    {
+      "slug": "automation",
+      "title": "Draw an automation move you can revise",
+      "summary": "Use four breakpoints to protect a steady level while moving a transition in time.",
+      "requires": [
+        "structure/pickup"
+      ]
+    }
+  ],
+  "overview": [
+    "Work with a sketch of your own, even if it consists only of a recorded knock and a sustained texture. Lay out a section map before copying clips. Give each part a job so you can decide what needs to continue when the main idea changes.",
+    "Keep the last moment before a boundary in view. A pickup, a brief removal or a deliberately placed automation point can change the impact of the next section. Render a rough pass and listen through without looping the join."
+  ],
+  "outcomes": [
+    "Budget bars and seconds for a section map.",
+    "Identify overlapping roles and reduce density without losing the pulse.",
+    "Locate a pickup relative to an arrival marker.",
+    "Write an automation move with stable values on either side."
+  ],
+  "history": [
+    {
+      "year": 2009,
+      "title": "Groups on the arrangement timeline",
+      "detail": "Live 8 introduces group tracks and arrangement crossfades."
+    },
+    {
+      "year": 2013,
+      "title": "Automation inside session clips",
+      "detail": "Live 9 allows real-time automation recording inside Session View clips."
+    },
+    {
+      "year": 2021,
+      "title": "Variants on take lanes",
+      "detail": "Live 11 adds take lanes that can hold different performances or alternate material for an arrangement."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ableton",
+      "title": "[Arrangement View](https://www.ableton.com/en/manual/arrangement-view/)",
+      "note": "Inspect locators, time selections and changes that affect several tracks at once."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Automation and editing envelopes](https://www.ableton.com/en/live-manual/12/automation-and-editing-envelopes/)",
+      "note": "Distinguish drawn breakpoints, recorded moves and manual overrides."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live 9 and Push](https://www.ableton.com/en/press/press-archive/press-archive-release-9-push/)",
+      "note": "Read how clip automation changed the relationship between improvisation and a fixed arrangement."
+    },
+    {
+      "authors": "Ardour",
+      "title": "[Region fades and crossfades](https://manual.ardour.org/editing-and-arranging/create-region-fades-and-crossfades/)",
+      "note": "Compare a local edge fade with a longer mix automation gesture."
+    }
+  ],
+  "tagline": "Turn a promising short loop into a piece with a beginning, a change of direction and an ending.",
+  "summary": "Plan section lengths, assign roles, remove layers to create contrast, place pickups and automate a transition."
+}

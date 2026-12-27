@@ -1,0 +1,67 @@
+{
+  "title": "简单机械",
+  "full_title": "简单机械",
+  "tagline": "链条、动滑轮和电梯背后的配重",
+  "chapters": [
+    {
+      "title": "自行车换挡改变了什么？",
+      "summary": "顺着链条从脚踏板追踪到后轮，对比踩踏力与每圈行程。"
+    },
+    {
+      "title": "滑轮怎样省力？",
+      "summary": "数一数承托动滑轮的绳段，再测量需要拉出的绳长。"
+    },
+    {
+      "title": "电梯井里为什么还有一块配重？",
+      "summary": "比较轿厢与配重，判断轿厢上升时哪一侧提供能量。"
+    }
+  ],
+  "summary": "只要手、脚踏板或电机多走一段路，或者有另一块重物帮忙，较小的力也能搬动较大的载荷。",
+  "overview": [
+    "先沿着自行车链条观察。前链轮送出多少个链节，后链轮就经过多少个链节。数一数就能预测车轮转速，也能解释两种挡位爬坡时的感受为何不同。",
+    "接着沿起重装置的动滑轮组画一条边界，跨过边界的绳段共同承重。分析电梯时，还要在系统里算进另一个运动物体，才能解释为什么电机所做的功可能很少。"
+  ],
+  "outcomes": [
+    "用齿数计算车轮转数。",
+    "区分转矩与功率。",
+    "数出承重绳段。",
+    "比较输入功与输出功。",
+    "计入下降配重的作用。"
+  ],
+  "history": [
+    {
+      "title": "升降机的公开演示",
+      "detail": "伊莱沙·奥的斯在纽约演示了提升绳失效时制停平台的装置。独立的制停机构拓展了载人电梯的应用前景。"
+    },
+    {
+      "title": "罗孚安全自行车",
+      "detail": "罗孚安全自行车采用链条驱动后轮，使设计者能分别选择车轮大小和每踩一圈走过的距离。"
+    },
+    {
+      "title": "埃菲尔铁塔的升降机",
+      "detail": "巴黎埃菲尔铁塔开放，其升降机为特别的塔身几何形状而设计。绳索与滑轮把游客送上倾斜的塔腿，成为引人注目的应用实例。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[简单机械](https://openstax.org/books/college-physics/pages/9-5-simple-machines)",
+      "authors": "OpenStax",
+      "note": "画出滑轮受力，追踪力与距离的交换。"
+    },
+    {
+      "title": "[罗孚安全自行车](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)",
+      "authors": "Science Museum Group",
+      "note": "观察曲柄和后轮驱动的布局。"
+    },
+    {
+      "title": "[伊莱沙·格雷夫斯·奥的斯](https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+      "authors": "ASME",
+      "note": "了解早期防坠机构。"
+    },
+    {
+      "title": "[铁塔的升降机](https://www.toureiffel.paris/en/the-monument/lifts)",
+      "authors": "Eiffel Tower",
+      "note": "比较塔身不同高度的提升装置。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "改造设计课",
+  "full_title": "旧市场大厅改造设计课",
+  "tagline": "一份任务书、两种方案和一次开放",
+  "summary": "将一座假想的240平方米大厅改造为400平方米的社区设施。画出场地方案，比较前期排放，检验开放日期。",
+  "overview": [
+    "要使比较成立，先明确公众将得到什么。两层附楼、保留大厅和全新建造的备选方案必须使用同一种面积口径。碳排放比较还需统一边界，说明省略了什么。",
+    "三章共用一页项目说明。把假设写在图纸旁，条件变化时重新考虑决定。最后一道练习要求阐明建议的理由，并指出哪些证据可能使你改判。"
+  ],
+  "outcomes": [
+    "比较建筑密度与总楼面面积。",
+    "比较碳排放时保持提供的服务相同。",
+    "找出决定开放日期的工作线。",
+    "撰写附有条件的建议，并列出需要补充的证据。"
+  ],
+  "chapters": [
+    {
+      "title": "给公共庭院留出空间",
+      "summary": "在场地布置附楼，同时核算建筑基底面积和总楼面面积。"
+    },
+    {
+      "title": "保留大厅何时有助于减排？",
+      "summary": "比较面积相同的方案，找出修缮排放强度的临界点。"
+    },
+    {
+      "title": "哪项延误会推迟开放？",
+      "summary": "解读简短的工作先后关系网络，为大厅改造提案陈述理由。"
+    }
+  ],
+  "history": [
+    {
+      "title": "火车站改作博物馆",
+      "detail": "奥赛博物馆在巴黎旧火车站内开放，大跨度交通建筑转为文化空间。"
+    },
+    {
+      "title": "全寿命期碳评估框架",
+      "detail": "英国皇家特许测量师学会发布首版建成环境全寿命期碳评估指南。"
+    },
+    {
+      "title": "评估标准扩充",
+      "detail": "英国皇家特许测量师学会发布覆盖更多市场和资产类型的第二版标准。比较备选方案有赖于一致的报告边界。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[火车站中的博物馆](https://www.musee-orsay.fr/en/magazine/2025-12-31/2026-musee-dorsay)",
+      "authors": "Musée d’Orsay",
+      "note": "对照车站原来的用途和如今的功能。"
+    },
+    {
+      "title": "[全寿命期碳评估](https://www.rics.org/news-insights/rics-launches-new-global-edition-of-its-ground-breaking-whole-life-carbon-assessment-standard)",
+      "authors": "RICS",
+      "note": "找出课堂比较省略的生命周期阶段。"
+    },
+    {
+      "title": "[基本进度安排方法](https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html)",
+      "authors": "Carnegie Mellon University",
+      "note": "逐一检验关键路径网络中的假设。"
+    }
+  ]
+}

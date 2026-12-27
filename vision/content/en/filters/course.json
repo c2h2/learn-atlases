@@ -1,0 +1,122 @@
+{
+  "slug": "filters",
+  "title": "Spatial Filters",
+  "full_title": "Local Filters and Image Detail",
+  "area": "processing",
+  "level": 1,
+  "order": 30,
+  "prerequisites": [
+    "pixels"
+  ],
+  "next": [
+    "frequency",
+    "shapes",
+    "features",
+    "networks"
+  ],
+  "chapters": [
+    {
+      "slug": "kernel",
+      "title": "Slide a small kernel",
+      "summary": "Compute a filter response by hand and see how reversing an asymmetric kernel changes its sign.",
+      "requires": [
+        "pixels/linear"
+      ]
+    },
+    {
+      "slug": "gaussian",
+      "title": "Blur in two passes",
+      "summary": "Construct a normalised Gaussian kernel and compare separable filtering with a full two-dimensional window.",
+      "requires": [
+        "filters/kernel"
+      ]
+    },
+    {
+      "slug": "median",
+      "title": "Remove isolated impulses",
+      "summary": "Inject salt-and-pepper noise and compare the mean and median at narrow lines and isolated specks.",
+      "requires": [
+        "filters/gaussian"
+      ]
+    },
+    {
+      "slug": "bilateral",
+      "title": "Smoothing across an edge",
+      "summary": "Give neighbours weights for both distance and similarity, then watch the contributions across a step edge.",
+      "requires": [
+        "filters/median"
+      ]
+    },
+    {
+      "slug": "sharpen",
+      "title": "How halos appear",
+      "summary": "Extract high-frequency detail from a blurred copy and predict over- and undershoot after sharpening.",
+      "requires": [
+        "filters/bilateral"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1983,
+      "people": [
+        "Andrew Witkin"
+      ],
+      "title": "Scale-space filtering",
+      "detail": "Witkin described following features across progressively smoothed versions of a signal."
+    },
+    {
+      "year": 1990,
+      "people": [
+        "Pietro Perona",
+        "Jitendra Malik"
+      ],
+      "title": "Variable diffusion",
+      "detail": "Perona and Malik proposed an image-dependent diffusion process intended to smooth regions while preserving significant boundaries."
+    },
+    {
+      "year": 1998,
+      "people": [
+        "Carlo Tomasi",
+        "Roberto Manduchi"
+      ],
+      "title": "Bilateral filtering",
+      "detail": "Tomasi and Manduchi described combining spatial closeness and similarity of values to smooth grey and colour images."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Linear Image Filtering](https://visionbook.mit.edu/linear_image_filtering.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Derive local filtering from linearity and translation invariance."
+    },
+    {
+      "title": "[Blur Filters](https://visionbook.mit.edu/blurring_2.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Compare box and Gaussian kernels at several scales."
+    },
+    {
+      "title": "[Gaussian filtering](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_filter.html)",
+      "authors": "SciPy",
+      "note": "Boundary extensions, axis choices and kernel support."
+    },
+    {
+      "title": "[Image restoration](https://scikit-image.org/docs/stable/api/skimage.restoration.html)",
+      "authors": "scikit-image",
+      "note": "Inspect the two different widths in a bilateral filter."
+    }
+  ],
+  "overview": [
+    "A local filter changes a pixel using a small neighbourhood. Work one output by hand before moving the window. The order of the weights, the treatment of a missing neighbour and the normalisation can all change the result.",
+    "Averaging helps with small random variations. A single extreme value can defeat it, and even a noise-free edge can lose contrast. Compare the median, a similarity-weighted average and a method that deliberately puts some high-frequency variation back."
+  ],
+  "outcomes": [
+    "Distinguish convolution from correlation with an asymmetric mask.",
+    "Factor a Gaussian filter into horizontal and vertical passes.",
+    "Measure the response of a median filter to impulse noise.",
+    "Choose the spatial and intensity scales of a bilateral filter.",
+    "Predict halos and clipping in an unsharp mask."
+  ],
+  "tagline": "Which neighbours should influence a pixel?",
+  "summary": "Slide a kernel across a patch, smooth different kinds of noise and check what happens at the boundaries of an object."
+}

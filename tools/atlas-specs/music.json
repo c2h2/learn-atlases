@@ -1,0 +1,396 @@
+{
+  "slug": "music",
+  "lesson_labs": true,
+  "name": "Music Theory & Acoustics Atlas",
+  "name_zh": "乐理与声学图谱",
+  "card_name": "Music Theory & Acoustics Atlas",
+  "card_name_zh": "乐理与声学图谱",
+  "desc": "Explore how notes, rhythms and chords work, how instruments and rooms shape sound, and how a recording stores a wave.",
+  "desc_zh": "从识谱、节奏与和弦入门，探究乐器和房间怎样改变声音，录音又怎样保存声波。",
+  "lede": "Why do two steady tones seem to pulse? What changes when you put the third of a chord in the bass? Explore pitch, rhythm, harmony, tuning, instruments, rooms and digital audio. Move the controls to test a prediction. Where a listening button appears, you can hear a short example at your own volume.",
+  "lede_zh": "两个稳定的音同时响起，为什么会忽强忽弱？把和弦的三音放到最低声部，听感有什么变化？从音高、节奏、和声与律制出发，进一步探索乐器、房间和数字音频。先猜一猜，再调整图中的参数验证。遇到试听按钮时，可以调好音量，听一段简短的示范。",
+  "foot": "a free bilingual guide to reading music, understanding sound and testing ideas by ear and by measurement.",
+  "foot_zh": "一套免费的中英双语课程，带你识谱，探索声音，用耳朵和测量结果检验自己的判断。",
+  "about_lede": "Music Theory & Acoustics Atlas connects the marks on a score with what you can hear and measure. Start with a pulse or a pure tone. Follow a note from the instrument through the room and into a recording. Each lab works visually, with optional short listening tests on selected figures.",
+  "about_lede_zh": "《乐理与声学图谱》把谱面上的记号同耳听、实测的结果联系起来。可以从一个拍子或一个纯音入手，追踪一个音怎样从乐器传入房间，又怎样被录制下来。每项实验都能通过看图完成，部分图形还可试听。",
+  "timeline_desc": "Selected developments in music notation, tuning, acoustics and the analysis of recorded sound.",
+  "timeline_desc_zh": "记谱、律制、声学与录音分析发展史上的若干节点。",
+  "timeline_title": "Music and sound through time",
+  "timeline_title_zh": "乐理与声学时间线",
+  "timeline_lede": "Follow an idea from a treatise to an instrument or an experiment. Dates identify publications, surviving evidence and particular events. Many of the musical practices they describe are older.",
+  "timeline_lede_zh": "沿着论著、乐器和实验的线索，追溯一个个观念的来历。这里标出的是出版、留存的实物证据或具体事件的年代，许多音乐实践早在这些记录出现之前就已存在。",
+  "card_desc": "Read a staff, count a rhythm and build a chord. Hear beats, tune intervals and explore how vibrating strings, air columns, concert halls and digital recordings shape sound.",
+  "card_desc_zh": "读五线谱、打拍子、构建和弦。聆听拍音，调整音程，探索琴弦与空气柱的振动、音乐厅的混响和数字录音怎样影响声音。",
+  "sources": "The lessons and diagrams are original. The theory courses introduce staff notation and tonal conventions alongside a comparison with Chinese pentatonic modes. Each course lists further reading. The acoustics labs use stated idealisations and illustrative numbers. Playback is optional, uses no microphone and cannot measure sound pressure at your ear.",
+  "sources_zh": "课文和图解均为原创。乐理部分介绍五线谱和调性音乐中的惯例，并与中国五声调式作比较。各门课程均列出延伸阅读。声学实验注明所用的理想化条件，数据用于演示。试听由你自行开启，无需麦克风，也无法测量耳边的实际声压。",
+  "brand": "<path d=\"M1 8h36\" stroke=\"var(--rule-2)\"/><path d=\"M4 6v4M8 3v10M12 5v6M16 7v2\" stroke=\"var(--a-listening)\" stroke-linecap=\"round\" stroke-width=\"2.5\"/><path d=\"M22 9V2l11 2v7\" stroke=\"var(--a-tonality)\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"20\" cy=\"10\" rx=\"3.3\" ry=\"2.5\" fill=\"var(--a-tonality)\"/><ellipse cx=\"31\" cy=\"12\" rx=\"3.3\" ry=\"2.5\" fill=\"var(--a-tonality)\"/>",
+  "levels": {
+    "labels": [
+      "First steps",
+      "Building blocks",
+      "Connections",
+      "Applications"
+    ],
+    "labels_zh": [
+      "入门",
+      "基础",
+      "融会",
+      "应用"
+    ],
+    "filter": "Stage",
+    "filter_zh": "阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    550,
+    600,
+    650,
+    700
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Why it works",
+      "原理说明"
+    ],
+    "end_proof": [
+      "End of explanation",
+      "说明完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Key terms and principles of music theory and acoustics with links to their explanations.",
+      "乐理和声学中的重要术语与原理，附相应的课文链接。"
+    ],
+    "page_lede": [
+      "Find a definition or principle, then follow its link to try a listening experiment or work through an example.",
+      "查找定义或原理，跟随链接进入课文，动手做实验或研读例题。"
+    ],
+    "about_definition": [
+      "Terms for what you read, hear and measure.",
+      "描述谱面、听觉和测量结果的术语。"
+    ],
+    "about_theorem": [
+      "A relationship or a convention, with the conditions under which it applies.",
+      "说明某种关系或惯例，以及它适用的条件。"
+    ],
+    "about_example": [
+      "Worked problems that connect the score, the instrument and the sound.",
+      "逐步演算或分析的例题，把谱面、乐器和声音联系起来。"
+    ],
+    "about_intuition": [
+      "A way to try out an idea by listening, moving a control or sketching a diagram.",
+      "通过试听、调整参数或绘图来理解一个概念。"
+    ],
+    "report": [
+      "Please report any error on %s and include the chapter and the number of the principle, example or exercise.",
+      "如有错误，请在 %s 上反馈，注明所在章节以及原理、例题或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "listening",
+      "palette": "analysis",
+      "label": "Listening and waves",
+      "label_zh": "听觉与声波",
+      "blurb": "Connect pressure changes and cycles to pitch, level and beats.",
+      "blurb_zh": "从声压变化和振动周期认识音高、声级与拍音。"
+    },
+    {
+      "key": "notation",
+      "palette": "geometry",
+      "label": "Reading music",
+      "label_zh": "识谱",
+      "blurb": "Locate a pitch on the staff and measure the distance to its neighbour.",
+      "blurb_zh": "在五线谱上定位音高，辨认相邻两音的距离。"
+    },
+    {
+      "key": "rhythm",
+      "palette": "probability",
+      "label": "Musical time",
+      "label_zh": "节奏与节拍",
+      "blurb": "Divide a beat, group a bar and count two pulses against three.",
+      "blurb_zh": "细分拍子，辨认小节中的组合，练习二对三的复节奏。"
+    },
+    {
+      "key": "tonality",
+      "palette": "algebra",
+      "label": "Scales and harmony",
+      "label_zh": "音阶与和声",
+      "blurb": "Hear a tonal centre, spell chords and trace voices at a cadence.",
+      "blurb_zh": "感受调式中心，写出和弦，追踪终止处各声部的走向。"
+    },
+    {
+      "key": "temperament",
+      "palette": "discrete",
+      "label": "Tuning systems",
+      "label_zh": "律制",
+      "blurb": "Compare pure ratios and equal steps on the same scale of cents.",
+      "blurb_zh": "用音分比较纯音程的频率比与平均律的等分结果。"
+    },
+    {
+      "key": "acoustics",
+      "palette": "applied",
+      "label": "Musical acoustics",
+      "label_zh": "音乐声学",
+      "blurb": "Follow a vibration from a string or a pipe to a listener in a room.",
+      "blurb_zh": "追踪琴弦或管中空气的振动如何传到室内听众的耳中。"
+    },
+    {
+      "key": "recording",
+      "palette": "foundations",
+      "label": "Digital audio",
+      "label_zh": "数字音频",
+      "blurb": "Sample a wave, round its values and see what a short spectrum can reveal.",
+      "blurb_zh": "对波形取样、量化，探究短时频谱能反映哪些信息。"
+    }
+  ],
+  "widgets": [
+    "cycles",
+    "levels",
+    "beats",
+    "staff",
+    "keyboard",
+    "interval",
+    "duration",
+    "metre",
+    "cross-rhythm",
+    "major",
+    "minor",
+    "pentatonic",
+    "triad",
+    "inversion",
+    "cadence",
+    "ratio",
+    "cents",
+    "fifths",
+    "partials",
+    "pitch-cue",
+    "envelope",
+    "string",
+    "pipe",
+    "resonance",
+    "distance",
+    "reflection",
+    "decay",
+    "sampling",
+    "bits",
+    "spectrum"
+  ],
+  "lab_groups": {
+    "listen": "Waves and listening",
+    "read": "Staff and keyboard",
+    "count": "Time and rhythm",
+    "scale": "Keys and modes",
+    "chords": "Chords and cadences",
+    "tune": "Tuning",
+    "tone": "Tone colour",
+    "play": "Instrument physics",
+    "space": "Sound in rooms",
+    "signal": "Recording and analysis"
+  },
+  "lab_groups_zh": {
+    "listen": "声波与听觉",
+    "read": "五线谱与键盘",
+    "count": "节拍与节奏",
+    "scale": "调与调式",
+    "chords": "和弦与终止",
+    "tune": "调律",
+    "tone": "音色",
+    "play": "乐器物理",
+    "space": "室内声学",
+    "signal": "录音与分析"
+  },
+  "paths": {
+    "score": [
+      "Reading a score",
+      [
+        "reading",
+        "time",
+        "scales",
+        "harmony"
+      ]
+    ],
+    "ear": [
+      "How tuning works",
+      [
+        "sound",
+        "reading",
+        "tuning"
+      ]
+    ],
+    "stage": [
+      "From instrument to audience",
+      [
+        "sound",
+        "timbre",
+        "instruments",
+        "rooms"
+      ]
+    ],
+    "audio": [
+      "Inside a recording",
+      [
+        "sound",
+        "timbre",
+        "digital"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "score": "读懂乐谱",
+    "ear": "理解律制",
+    "stage": "从乐器到听众",
+    "audio": "探索录音"
+  },
+  "courses": [
+    {
+      "slug": "sound",
+      "title": "First Sounds",
+      "full_title": "Listening to Waves, Levels and Beats",
+      "area": "listening",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "timbre",
+        "tuning"
+      ]
+    },
+    {
+      "slug": "reading",
+      "title": "Pitch and Notation",
+      "full_title": "Pitch on the Staff and Keyboard",
+      "area": "notation",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [],
+      "next": [
+        "scales",
+        "tuning"
+      ]
+    },
+    {
+      "slug": "time",
+      "title": "Rhythm and Metre",
+      "full_title": "Duration, Metre and Cross-rhythm",
+      "area": "rhythm",
+      "level": 1,
+      "order": 30,
+      "prerequisites": [],
+      "next": [
+        "harmony"
+      ]
+    },
+    {
+      "slug": "scales",
+      "title": "Scales and Keys",
+      "full_title": "Major, Minor and Pentatonic Modes",
+      "area": "tonality",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "reading"
+      ],
+      "next": [
+        "harmony"
+      ]
+    },
+    {
+      "slug": "harmony",
+      "title": "Tonal Harmony",
+      "full_title": "Triads, Inversions and Cadences",
+      "area": "tonality",
+      "level": 3,
+      "order": 50,
+      "prerequisites": [
+        "scales",
+        "time"
+      ],
+      "next": [
+        "tuning"
+      ]
+    },
+    {
+      "slug": "tuning",
+      "title": "Tuning Systems",
+      "full_title": "Ratios, Equal Temperament and the Circle of Fifths",
+      "area": "temperament",
+      "level": 3,
+      "order": 60,
+      "prerequisites": [
+        "sound",
+        "reading"
+      ],
+      "next": [
+        "instruments"
+      ]
+    },
+    {
+      "slug": "timbre",
+      "title": "Tone Colour",
+      "full_title": "Partials, Pitch Perception and Envelopes",
+      "area": "acoustics",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "sound"
+      ],
+      "next": [
+        "instruments",
+        "digital"
+      ]
+    },
+    {
+      "slug": "instruments",
+      "title": "Instruments",
+      "full_title": "Vibrating Strings, Air Columns and Resonators",
+      "area": "acoustics",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "timbre"
+      ],
+      "next": [
+        "rooms"
+      ]
+    },
+    {
+      "slug": "rooms",
+      "title": "Room Acoustics",
+      "full_title": "Direct Sound, Reflections and Reverberation",
+      "area": "acoustics",
+      "level": 4,
+      "order": 90,
+      "prerequisites": [
+        "instruments"
+      ],
+      "next": [
+        "digital"
+      ]
+    },
+    {
+      "slug": "digital",
+      "title": "Digital Audio",
+      "full_title": "Sampling, Quantisation and Spectral Analysis",
+      "area": "recording",
+      "level": 4,
+      "order": 100,
+      "prerequisites": [
+        "timbre"
+      ],
+      "next": []
+    }
+  ]
+}

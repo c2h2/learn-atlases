@@ -1,0 +1,67 @@
+{
+  "title": "米饭与淀粉",
+  "full_title": "米饭与淀粉",
+  "tagline": "米粒、沥干的面条和芡汁中各有多少水",
+  "chapters": [
+    {
+      "title": "煮饭的水去哪儿了？",
+      "summary": "区分留在米饭中、散入空气中和米粒外的水。"
+    },
+    {
+      "title": "如何勾出细滑的芡汁",
+      "summary": "先用凉水分散淀粉，再观察酱汁中颗粒的膨胀。"
+    },
+    {
+      "title": "沥水后的面条有多重",
+      "summary": "把面条吸收的水、流失的干物质和表面水膜分别计算。"
+    }
+  ],
+  "summary": "米饭、面条和透亮的芡汁，各自讲述水在淀粉颗粒间如何分布。",
+  "overview": [
+    "每道菜都要先说清成品重量指什么。称量时包括汤水、表面水膜，还是只称沥水后留在米粒里的部分？先设计称量方法，再解释比例。",
+    "即使秤的读数几乎不变，淀粉也能改变质地。对比冷水中的悬浮液和加热后的芡汁，观察膨胀的颗粒及其释放的物质如何改变流动阻力。"
+  ],
+  "outcomes": [
+    "区分蒸发与吸水。",
+    "计入锅内的游离水。",
+    "解释调浆为何能减少干粉团。",
+    "联系粒径与颗粒所占体积。",
+    "校正面条表面挂水对出成率的影响。"
+  ],
+  "history": [
+    {
+      "title": "淀粉显蓝色",
+      "detail": "科兰和戈捷·德克洛布里报告了淀粉遇碘显色的现象。这种颜色变化后来成为一种有用的分析信号。"
+    },
+    {
+      "title": "淀粉变成糖",
+      "detail": "安塞尔姆·佩扬和让-弗朗索瓦·佩尔索兹描述了麦芽中的淀粉酶，把淀粉分解与糖的生成联系起来。"
+    },
+    {
+      "title": "分离淀粉组分",
+      "detail": "托马斯·肖赫发表了影响深远的淀粉分级研究。分开研究各组分有助于理解分子结构和质地的关系。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[糊化](https://opentextbc.ca/modernpastryandplateddesserts/chapter/gelatinization/)",
+      "authors": "BCcampus",
+      "note": "追踪加热时颗粒的变化。"
+    },
+    {
+      "title": "[增稠剂的种类](https://opentextbc.ca/ingredients/chapter/types-of-thickening-agents/)",
+      "authors": "BCcampus",
+      "note": "比较各种淀粉及其他增稠材料。"
+    },
+    {
+      "title": "[米凝胶与黏度测量](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367638/)",
+      "authors": "NARO",
+      "note": "了解研究米饭质地的一种实验方法。"
+    },
+    {
+      "title": "[碘、碘离子与淀粉的复合物](https://pmc.ncbi.nlm.nih.gov/articles/PMC10856212/)",
+      "authors": "Molecules",
+      "note": "追溯蓝色的来源。"
+    }
+  ]
+}

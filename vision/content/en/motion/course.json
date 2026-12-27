@@ -1,0 +1,117 @@
+{
+  "slug": "motion",
+  "title": "Motion Estimation",
+  "full_title": "Motion Between Video Frames",
+  "area": "space",
+  "level": 3,
+  "order": 100,
+  "prerequisites": [
+    "features"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "difference",
+      "title": "What changed between frames?",
+      "summary": "Subtract two images of a moving block, then add a lighting change and inspect the resulting change mask.",
+      "requires": [
+        "features/scale"
+      ]
+    },
+    {
+      "slug": "flow",
+      "title": "The aperture problem",
+      "summary": "Find the component of motion constrained by a local brightness change and visualise the family of possible velocities.",
+      "requires": [
+        "motion/difference"
+      ]
+    },
+    {
+      "slug": "lucas-kanade",
+      "title": "Motion from a patch",
+      "summary": "Combine local gradient equations by least squares and see why nearly parallel edges give unreliable motion.",
+      "requires": [
+        "motion/flow"
+      ]
+    },
+    {
+      "slug": "pyramid",
+      "title": "Following large motion",
+      "summary": "Propagate an estimate from coarse to fine scales and check when a local search window can recover the remaining displacement.",
+      "requires": [
+        "motion/lucas-kanade"
+      ]
+    },
+    {
+      "slug": "tracking",
+      "title": "Predict, measure and update",
+      "summary": "Track a synthetic cart by combining a noisy position measurement with a prediction and its uncertainty.",
+      "requires": [
+        "motion/pyramid"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1960,
+      "people": [
+        "Rudolf Kalman"
+      ],
+      "title": "Recursive estimation",
+      "detail": "Kalman described a recursive solution to linear filtering and prediction that updates a state estimate and its error covariance."
+    },
+    {
+      "year": 1981,
+      "people": [
+        "Berthold Horn",
+        "Brian Schunck"
+      ],
+      "title": "Estimating a flow field",
+      "detail": "Horn and Schunck combined brightness constancy with a smoothness constraint on the motion field."
+    },
+    {
+      "year": 1981,
+      "people": [
+        "Bruce Lucas",
+        "Takeo Kanade"
+      ],
+      "title": "Iterative registration",
+      "detail": "Lucas and Kanade proposed iteratively aligning images using spatial intensity gradients, with an application to stereo vision."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Optical Flow Estimation](https://visionbook.mit.edu/optical_flow.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "From differential constraints to motion estimates."
+    },
+    {
+      "title": "[Image Pyramids](https://visionbook.mit.edu/pyramids_new_notation.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Coarse representations and their coordinate systems."
+    },
+    {
+      "title": "[An Iterative Image Registration Technique with an Application to Stereo Vision](https://publications.ri.cmu.edu/storage/publications/pub_files/pub3/lucas_bruce_d_1981_1/lucas_bruce_d_1981_1.pdf)",
+      "authors": "B. Lucas & T. Kanade",
+      "note": "The original local image registration argument."
+    },
+    {
+      "title": "[A New Approach to Linear Filtering and Prediction Problems](https://people.duke.edu/~hpgavin/SystemID/References/Kalman-JBE-1960.pdf)",
+      "authors": "R. E. Kalman",
+      "note": "State estimates and uncertainty updates in the original formulation."
+    }
+  ],
+  "overview": [
+    "Two video frames can differ because a lamp brightened, a block moved or the camera turned. Begin with a difference image, then ask what assumptions convert its changes into a velocity.",
+    "One edge leaves a direction unmeasured. A patch may provide the missing evidence if its gradients span enough directions. Image pyramids help with larger motion, and a state estimate lets several uncertain observations tell a coherent story over time."
+  ],
+  "outcomes": [
+    "Separate frame changes from estimates of object movement.",
+    "Derive the local brightness-constancy equation.",
+    "Diagnose an ill-conditioned patch flow estimate.",
+    "Transfer a displacement between pyramid levels.",
+    "Update a position and its uncertainty from one measurement."
+  ],
+  "tagline": "Changing brightness, moving patterns and uncertain positions.",
+  "summary": "Predict how pixels change across time, infer a displacement from several gradients and follow a moving model cart."
+}

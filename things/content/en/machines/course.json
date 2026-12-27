@@ -1,0 +1,88 @@
+{
+  "slug": "machines",
+  "title": "Simple machines",
+  "full_title": "Simple machines",
+  "area": "motion",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "cars"
+  ],
+  "tagline": "Chains, moving pulleys and the weight behind a lift",
+  "chapters": [
+    {
+      "slug": "bicycle",
+      "title": "What changes when you shift gear?",
+      "summary": "Trace the chain from the pedals to the rear wheel and compare effort with distance per turn.",
+      "requires": []
+    },
+    {
+      "slug": "pulley",
+      "title": "How does a pulley make a load feel lighter?",
+      "summary": "Count the rope segments that lift a moving block, then measure the length hauled.",
+      "requires": [
+        "machines/bicycle"
+      ]
+    },
+    {
+      "slug": "lift",
+      "title": "Why is there a second weight in a lift shaft?",
+      "summary": "Balance a lift car and counterweight. See which side supplies energy as the car rises.",
+      "requires": [
+        "machines/pulley"
+      ]
+    }
+  ],
+  "summary": "A small effort can move a large load when the hand, pedal or motor travels further, or when another weight helps.",
+  "overview": [
+    "Start by following a bicycle chain. A tooth at the front moves just as many links past the rear sprocket. That counting argument predicts the speed of a wheel and also explains why a hill feels different in two gears.",
+    "Next draw a boundary around the moving pulleys of a hoist. The ropes crossing that boundary carry the load. In a lift the boundary has to include a second moving object to explain how little work the motor may have to do."
+  ],
+  "outcomes": [
+    "Calculate wheel turns from tooth counts.",
+    "Distinguish torque from power.",
+    "Count the strands supporting a load.",
+    "Compare input and output work.",
+    "Account for a descending counterweight."
+  ],
+  "history": [
+    {
+      "year": 1854,
+      "title": "A public lift demonstration",
+      "detail": "Elisha Otis demonstrated a device in New York that could arrest a platform if its hoisting rope failed. A separate stopping mechanism changed the prospects for passenger lifts."
+    },
+    {
+      "year": 1885,
+      "title": "The Rover safety bicycle",
+      "detail": "The Rover safety bicycle used a chain to drive the rear wheel. This arrangement let the designer choose wheel size and distance per pedal turn separately."
+    },
+    {
+      "year": 1889,
+      "title": "Lifts for the Eiffel Tower",
+      "detail": "The Eiffel Tower opened in Paris with lifts designed for its unusual geometry. Moving visitors through the inclined legs was a striking application of ropes and pulleys."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Simple machines](https://openstax.org/books/college-physics/pages/9-5-simple-machines)",
+      "authors": "OpenStax",
+      "note": "Draw the forces on a pulley and trace the distance trade."
+    },
+    {
+      "title": "[Rover safety bicycle](https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle)",
+      "authors": "Science Museum Group",
+      "note": "Inspect the position of the crank and rear drive."
+    },
+    {
+      "title": "[Elisha Graves Otis](https://www.asme.org/topics-resources/content/elisha-graves-otis)",
+      "authors": "ASME",
+      "note": "Read about an early arresting mechanism."
+    },
+    {
+      "title": "[The lifts](https://www.toureiffel.paris/en/the-monument/lifts)",
+      "authors": "Eiffel Tower",
+      "note": "Compare the arrangements at different levels of the tower."
+    }
+  ]
+}

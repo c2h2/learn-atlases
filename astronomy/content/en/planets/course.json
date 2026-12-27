@@ -1,0 +1,95 @@
+{
+  "slug": "planets",
+  "title": "Planet Hunting",
+  "full_title": "Orbits and the Search for Planets",
+  "area": "worlds",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "light"
+  ],
+  "next": [
+    "stars",
+    "galaxies"
+  ],
+  "chapters": [
+    {
+      "slug": "kepler",
+      "title": "An orbit is a clock",
+      "summary": "Advance time in an eccentric orbit, compare equal-time arcs and infer a mass from the period.",
+      "requires": [
+        "light/magnitudes"
+      ]
+    },
+    {
+      "slug": "transit",
+      "title": "The missing starlight",
+      "summary": "Move a planet across a stellar disc and compare central, grazing and missed transits.",
+      "requires": [
+        "planets/kepler"
+      ]
+    },
+    {
+      "slug": "wobble",
+      "title": "The moving star",
+      "summary": "Project a circular stellar orbit onto the line of sight and test the minimum-mass ambiguity.",
+      "requires": [
+        "planets/transit"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1609,
+      "people": [
+        "Johannes Kepler"
+      ],
+      "title": "Ellipses and equal areas",
+      "detail": "Kepler published the first two laws of planetary motion in his study of the orbit of Mars."
+    },
+    {
+      "year": 1995,
+      "people": [
+        "Michel Mayor",
+        "Didier Queloz"
+      ],
+      "title": "A wobble in 51 Pegasi",
+      "detail": "Mayor and Queloz announced a short-period planet orbiting a Sun-like star, detected through stellar velocities."
+    },
+    {
+      "year": 2009,
+      "people": [],
+      "title": "A dedicated transit survey",
+      "detail": "NASA launched the Kepler spacecraft to monitor many stars for repeated dips in light."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The Laws of Planetary Motion](https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "The geometric reasoning behind the three laws."
+    },
+    {
+      "title": "[What’s a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/)",
+      "authors": "NASA",
+      "note": "Connect a brightness dip with the silhouette of a planet."
+    },
+    {
+      "title": "[Finding and characterising exoplanets](https://science.nasa.gov/exoplanets/how-we-find-and-characterize/)",
+      "authors": "NASA",
+      "note": "Survey the complementary discovery methods."
+    }
+  ],
+  "overview": [
+    "Kepler’s laws supply the clock. Before interpreting any data, follow an eccentric orbit at equal intervals of time. The changing spacing of successive positions explains why an average speed misses much of the geometry.",
+    "A transit measures a ratio of radii in a favourable alignment. The velocity curve instead records the star’s own response to its companion. Put the results together and track which uncertainties in the star propagate into the planet."
+  ],
+  "outcomes": [
+    "Use a period to infer the scale of a two-body orbit.",
+    "Identify when a transit is grazing or absent.",
+    "Estimate the radius of a dark companion from transit depth.",
+    "Explain how inclination changes a velocity-based mass estimate."
+  ],
+  "tagline": "Infer the orbit of a world its star outshines.",
+  "summary": "A repeated dip and a repeating velocity shift provide two complementary views of an orbit."
+}

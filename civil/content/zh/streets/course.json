@@ -1,0 +1,66 @@
+{
+  "title": "街道与公共交通",
+  "full_title": "街道空间、公共交通与可达性",
+  "tagline": "有限的街宽、不均的班次和缺少的过河通道",
+  "summary": "比较街道空间、车辆到站时刻和过河通道布局如何影响前往公共建筑的出行。",
+  "overview": [
+    "横断面能解释街道宽度分给了谁，却不能说明人们要等多久或某条路能否通往目的地。我们先读断面，再分析时间图，最后研究路网。",
+    "始终关注分布。平均发车间隔可能掩盖长时间等待，统计可达路口也默认各路口同等重要。要把这些指标与前往特定入口的人的需要相比较。"
+  ],
+  "outcomes": [
+    "核对街道断面中相互竞争的空间分配。",
+    "计算两种发车间隔交替时的平均等待时间。",
+    "在给定步行时间内找出可达路口。",
+    "辨认哪些出行者会从新增通道中受益。"
+  ],
+  "chapters": [
+    {
+      "title": "多出一米分给谁？",
+      "summary": "把固定街宽重新分给人行道、绿化带和车行道。"
+    },
+    {
+      "title": "为什么等车这么久？",
+      "summary": "从循环时刻表推导随机到站乘客的等待时间。"
+    },
+    {
+      "title": "多一座桥能改变什么？",
+      "summary": "在有河流的方格路网上追踪路径，计数限时可达的目的地。"
+    }
+  ],
+  "history": [
+    {
+      "title": "伦敦大都会铁路",
+      "detail": "帕丁顿与法灵顿街之间的地下铁路开通，乘客在特定站点进入新线路。"
+    },
+    {
+      "title": "图上的最短路径",
+      "detail": "艾兹赫尔·戴克斯特拉发表短文，其中给出带权图上最短路径问题的一种解法。"
+    },
+    {
+      "title": "库里蒂巴公交专用道",
+      "detail": "巴西库里蒂巴开辟公交专用走廊，把运营选择和道路空间分配联系起来。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[人行道](https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/sidewalks/design-guidance/)",
+      "authors": "Global Designing Cities Initiative",
+      "note": "了解人行道沿线空间的不同功能。"
+    },
+    {
+      "title": "[公交服务规划基础](https://brtguide.itdp.org/branch/master/guide/service-planning/basic-service-planning-concepts)",
+      "authors": "ITDP",
+      "note": "比较均匀与不均匀的发车间隔。"
+    },
+    {
+      "title": "[交通与可达性](https://transportgeography.org/contents/methods/transportation-accessibility/)",
+      "authors": "The Geography of Transport Systems",
+      "note": "了解给目的地和距离赋权的不同方法。"
+    },
+    {
+      "title": "[关于图的两个问题](https://ir.cwi.nl/pub/9256)",
+      "authors": "E. W. Dijkstra",
+      "note": "阅读研究带权路径的原始论文。"
+    }
+  ]
+}

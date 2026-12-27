@@ -1,0 +1,67 @@
+{
+  "title": "面包与酥皮",
+  "full_title": "面包与酥皮",
+  "tagline": "一份面团配方、疏松的气孔与层叠的薄片",
+  "chapters": [
+    {
+      "title": "饺子皮里的水",
+      "summary": "读懂以面粉为基准的配方，把面团总重换算成面粉和水。"
+    },
+    {
+      "title": "面包中有多少空气？",
+      "summary": "切开虚拟面包，观察密度与气孔所占体积分数的关系。"
+    },
+    {
+      "title": "数一数酥皮的层次",
+      "summary": "把一层黄油反复折叠、擀开，分清变化量和守恒量。"
+    }
+  ],
+  "summary": "饺子皮、面包和酥皮都从面粉和水开始，内部结构却大不相同。",
+  "overview": [
+    "用克数和相对于面粉的百分比记录原料，得到可缩放的配方。面粉实际吸水量仍受粉质、储存及操作方式影响。",
+    "再看切面。面包中的气孔记录膨胀与定型的过程，酥皮的薄片则保留折叠的痕迹。先计算几何模型预测的层数，再寻找破裂或粘连的地方。"
+  ],
+  "outcomes": [
+    "按面粉基准计算加水率。",
+    "按饺子皮数量换算面团。",
+    "由表观密度估计气孔体积。",
+    "计算多次折叠后的层数。",
+    "判断酥皮层次丢失的原因。"
+  ],
+  "history": [
+    {
+      "title": "洗出面筋",
+      "detail": "雅科波·贝卡里关于从面粉分离黏弹性物质的记述出版。面团中的各种组分在水里的表现很不一样。"
+    },
+    {
+      "title": "干粉膨松剂",
+      "detail": "拉姆福德化学厂开始生产含有淀粉的泡打粉。淀粉有助于在储存时隔开容易发生反应的原料。"
+    },
+    {
+      "title": "工业化搅拌",
+      "detail": "英国推出乔利伍德面包工艺。强力搅拌让人们注意到机械功对面团形成的影响。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[开酥面团的要点](https://www.kingarthurbaking.com/blog/2018/11/26/how-to-make-croissants)",
+      "authors": "King Arthur Baking",
+      "note": "对比折叠几何与黄油的实际操作。"
+    },
+    {
+      "title": "[面包的科学](https://www.exploratorium.edu/explore/cooking/bread-science)",
+      "authors": "Exploratorium",
+      "note": "了解包围气孔的面筋网络。"
+    },
+    {
+      "title": "[泡打粉的发展](https://www.acs.org/education/whatischemistry/landmarks/bakingpowder.html)",
+      "authors": "American Chemical Society",
+      "note": "了解烘焙中产气技术的历史。"
+    },
+    {
+      "title": "[生面粉与生面团](https://www.cdc.gov/food-safety/foods/no-raw-dough.html)",
+      "authors": "CDC",
+      "note": "了解为什么试吃环节应排除生面团和生面糊。"
+    }
+  ]
+}

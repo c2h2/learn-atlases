@@ -1,0 +1,119 @@
+{
+  "slug": "microscope",
+  "title": "Thin sections and X-rays",
+  "full_title": "Optical Mineralogy and Powder Diffraction",
+  "area": "lab",
+  "level": 3,
+  "order": 70,
+  "prerequisites": [
+    "forms"
+  ],
+  "next": [
+    "metamorphic",
+    "museum"
+  ],
+  "tagline": "What changes when the stage turns?",
+  "summary": "Read a bright boundary, measure extinction, calculate optical path difference and distinguish directional absorption from interference. Finish with two overlapping powder diffraction patterns.",
+  "overview": [
+    "A thin section carries information that a hand specimen seldom shows. A slight focus change can reveal which side of a boundary has the higher refractive index. Rotation can make a grain vanish between crossed polarisers or change its colour in plane-polarised light.",
+    "The models separate focus, vibration direction, thickness and wavelength so you can identify the cause of a change. The final experiment replaces the microscope field with a simulated X-ray record. All examples use virtual observations and supplied numerical data."
+  ],
+  "outcomes": [
+    "Infer the sign of index contrast from a Becke line record.",
+    "Measure extinction relative to a visible reference direction.",
+    "Connect thickness and effective birefringence to retardation.",
+    "Identify absorption changes under a single polariser.",
+    "Convert diffraction angles to plane spacings and compare several peaks."
+  ],
+  "chapters": [
+    {
+      "slug": "relief",
+      "title": "A moving line at the grain boundary",
+      "summary": "Change two refractive indices and a virtual focus offset to read a Becke line.",
+      "requires": [
+        "forms/twins"
+      ]
+    },
+    {
+      "slug": "extinction",
+      "title": "Extinction on a rotating stage",
+      "summary": "Follow a marked grain between crossed polarisers and recover an angular offset from four dark positions.",
+      "requires": [
+        "microscope/relief"
+      ]
+    },
+    {
+      "slug": "retardation",
+      "title": "From section thickness to optical delay",
+      "summary": "Trace monochromatic transmission across a visible wavelength range at a fixed 45° stage setting.",
+      "requires": [
+        "microscope/extinction"
+      ]
+    },
+    {
+      "slug": "pleochroism",
+      "title": "Directional colour in a thin section",
+      "summary": "Rotate a virtual absorbing grain under one polariser and compare red, green and blue transmission.",
+      "requires": [
+        "microscope/retardation"
+      ]
+    },
+    {
+      "slug": "diffraction",
+      "title": "Which peaks belong together?",
+      "summary": "Move an angle cursor across a synthetic powder pattern built from selected quartz and calcite spacings.",
+      "requires": [
+        "microscope/pleochroism"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1893,
+      "title": "The Becke line",
+      "detail": "Friedrich Becke describes a moving bright line near an interface when microscope focus changes."
+    },
+    {
+      "year": 1912,
+      "title": "Bragg presents a reflection condition",
+      "detail": "William Lawrence Bragg presents a relation between the wavelength, angle and spacing of crystal planes."
+    },
+    {
+      "year": 1916,
+      "title": "Powder diffraction",
+      "detail": "Peter Debye and Paul Scherrer pioneer a method of obtaining diffraction patterns from fine crystalline powders."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Guide to Thin Section Microscopy](https://cdn.serc.carleton.edu/files/NAGTWorkshops/mineralogy/thin_section_microscopy.pdf)",
+      "authors": "Michael Raith, Peter Raase and Jürgen Reinhardt",
+      "note": "Look up relief, the Becke line and the relation between birefringence and thickness."
+    },
+    {
+      "title": "[Pleochroism](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.2.3)",
+      "authors": "The Open University",
+      "note": "Compare changes of colour as the vibration direction is rotated relative to a crystal."
+    },
+    {
+      "title": "[Principles of birefringence](https://www.microscopyu.com/techniques/polarized-light/principles-of-birefringence)",
+      "authors": "Nikon MicroscopyU",
+      "note": "Relate the two vibration directions to phase delay."
+    },
+    {
+      "title": "[Bragg’s law](https://dictionary.iucr.org/Bragg%27s_law)",
+      "authors": "International Union of Crystallography",
+      "note": "Review the reflection condition and its history."
+    },
+    {
+      "title": "[Quartz](https://www.handbookofmineralogy.org/wp-content/uploads/2022/07/quartz.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Find the powder spacings used for the quartz trace."
+    },
+    {
+      "title": "[Calcite](https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Find the calcite spacings and compare the nearby quartz peaks."
+    }
+  ]
+}

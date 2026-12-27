@@ -1,0 +1,3377 @@
+{
+  "types": {
+    "premise": {
+      "file": "film",
+      "group": "development",
+      "title": "A premise you can photograph",
+      "zh": "能拍出来的故事构想",
+      "desc": "Distil a silent story into an action, an obstacle and a consequence.",
+      "zh_desc": "把无声故事凝练成动作、障碍和结果。",
+      "params": {
+        "approach": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Approach",
+          "zh_label": "接近",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Approach (2–10 s)",
+          "zh_desc": "接近（2–10 s）"
+        },
+        "pause": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "label": "Decision",
+          "zh_label": "抉择",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Decision (1–9 s)",
+          "zh_desc": "抉择（1–9 s）"
+        },
+        "payoff": {
+          "type": "int",
+          "default": 7,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Result",
+          "zh_label": "结果",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Result (2–10 s)",
+          "zh_desc": "结果（2–10 s）"
+        }
+      },
+      "example": "approach: 6\npause: 4\npayoff: 7"
+    },
+    "beats": {
+      "file": "film",
+      "group": "development",
+      "title": "Budgeting story beats",
+      "zh": "安排情节节拍",
+      "desc": "Time a setup, a discovery, a choice and its consequence within 24 seconds.",
+      "zh_desc": "在 24 秒内安排铺垫、发现、选择和后果。",
+      "params": {
+        "intro": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "label": "Setup",
+          "zh_label": "铺垫",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Setup (2–8 s)",
+          "zh_desc": "铺垫（2–8 s）"
+        },
+        "reveal": {
+          "type": "int",
+          "default": 6,
+          "min": 3,
+          "max": 8,
+          "step": 1,
+          "label": "Discovery",
+          "zh_label": "发现",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Discovery (3–8 s)",
+          "zh_desc": "发现（3–8 s）"
+        },
+        "choice": {
+          "type": "int",
+          "default": 5,
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "label": "Choice",
+          "zh_label": "抉择",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Choice (2–6 s)",
+          "zh_desc": "抉择（2–6 s）"
+        }
+      },
+      "example": "intro: 4\nreveal: 6\nchoice: 5"
+    },
+    "reveal": {
+      "file": "film",
+      "group": "development",
+      "title": "Who knows what, and when?",
+      "zh": "谁在何时知道什么？",
+      "desc": "Offset two discoveries to turn surprise into anticipation.",
+      "zh_desc": "错开两次发现，让意外变成期待。",
+      "params": {
+        "viewer": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Audience sees",
+          "zh_label": "观众看见",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Audience sees (1–16 s)",
+          "zh_desc": "观众看见（1–16 s）"
+        },
+        "hero": {
+          "type": "int",
+          "default": 9,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Cart sees",
+          "zh_label": "小车看见",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Cart sees (1–16 s)",
+          "zh_desc": "小车看见（1–16 s）"
+        }
+      },
+      "example": "viewer: 4\nhero: 9"
+    },
+    "script": {
+      "file": "film",
+      "group": "development",
+      "title": "Action lines and screen time",
+      "zh": "动作行与银幕时间",
+      "desc": "Block a piece of business in real time and mark overlapping actions.",
+      "zh_desc": "按实际时间排演一段动作，标记同时发生的部分。",
+      "params": {
+        "move": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 96,
+          "step": 4,
+          "label": "Travel",
+          "zh_label": "移动",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Travel (12–96 frames)",
+          "zh_desc": "移动（12–96 帧）"
+        },
+        "look": {
+          "type": "int",
+          "default": 24,
+          "min": 8,
+          "max": 48,
+          "step": 4,
+          "label": "Look",
+          "zh_label": "观察",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Look (8–48 frames)",
+          "zh_desc": "观察（8–48 帧）"
+        },
+        "overlap": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Overlap",
+          "zh_label": "重叠",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Overlap (0–8 frames)",
+          "zh_desc": "重叠（0–8 帧）"
+        }
+      },
+      "example": "move: 48\nlook: 24\noverlap: 6"
+    },
+    "motif": {
+      "file": "film",
+      "group": "development",
+      "title": "Plant, repeat and transform a motif",
+      "zh": "视觉母题的埋设、重复与转化",
+      "desc": "Trace the amber light across shots and check whether the final image pays off the first.",
+      "zh_desc": "追踪镜头间的琥珀色灯光，检验末尾画面能否回应开头。",
+      "params": {
+        "plant": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "First glow",
+          "zh_label": "首次发光",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "First glow (1–5 s)",
+          "zh_desc": "首次发光（1–5 s）"
+        },
+        "return": {
+          "type": "int",
+          "default": 19,
+          "min": 16,
+          "max": 23,
+          "step": 1,
+          "label": "Beacon lights",
+          "zh_label": "信标亮起",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Beacon lights (16–23 s)",
+          "zh_desc": "信标亮起（16–23 s）"
+        },
+        "hold": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "End hold",
+          "zh_label": "尾镜停留",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "End hold (1–6 s)",
+          "zh_desc": "尾镜停留（1–6 s）"
+        }
+      },
+      "example": "plant: 2\nreturn: 19\nhold: 5"
+    },
+    "aspect": {
+      "file": "film",
+      "group": "development",
+      "title": "Choosing the frame",
+      "zh": "选择画幅",
+      "desc": "Compare a square, widescreen and scope crop on the same pier.",
+      "zh_desc": "比较同一栈桥在方形、宽屏和超宽画幅下的裁切。",
+      "params": {
+        "ratio": {
+          "type": "int",
+          "default": 178,
+          "min": 100,
+          "max": 250,
+          "step": 1,
+          "label": "Width per 100 high",
+          "zh_label": "高为100时的宽",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Width per 100 high (100–250)",
+          "zh_desc": "高为100时的宽（100–250）"
+        },
+        "height": {
+          "type": "int",
+          "default": 40,
+          "min": 15,
+          "max": 85,
+          "step": 1,
+          "label": "Horizon from top",
+          "zh_label": "地平线距顶",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Horizon from top (15–85 %)",
+          "zh_desc": "地平线距顶（15–85 %）"
+        }
+      },
+      "example": "ratio: 178\nheight: 40"
+    },
+    "scale": {
+      "file": "film",
+      "group": "development",
+      "title": "Shot size and emphasis",
+      "zh": "景别与重点",
+      "desc": "Trade context for detail by changing the share of the frame occupied by the lamp.",
+      "zh_desc": "改变灯在画面中所占的比例，取舍环境和细节。",
+      "params": {
+        "size": {
+          "type": "int",
+          "default": 45,
+          "min": 10,
+          "max": 95,
+          "step": 5,
+          "label": "Subject height",
+          "zh_label": "主体高度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Subject height (10–95 %)",
+          "zh_desc": "主体高度（10–95 %）"
+        },
+        "x": {
+          "type": "int",
+          "default": 35,
+          "min": 15,
+          "max": 85,
+          "step": 5,
+          "label": "Centre from left",
+          "zh_label": "中心距左",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Centre from left (15–85 %)",
+          "zh_desc": "中心距左（15–85 %）"
+        }
+      },
+      "example": "size: 45\nx: 35"
+    },
+    "direction": {
+      "file": "film",
+      "group": "development",
+      "title": "Crossing the line",
+      "zh": "越轴与方向",
+      "desc": "Move two camera positions across an action axis and track screen direction.",
+      "zh_desc": "移动两个机位，观察跨过动作轴线时银幕方向如何改变。",
+      "params": {
+        "one": {
+          "type": "int",
+          "default": 45,
+          "min": -85,
+          "max": 85,
+          "step": 5,
+          "label": "Camera A angle",
+          "zh_label": "甲机位角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Camera A angle (-85–85 °)",
+          "zh_desc": "甲机位角度（-85–85 °）"
+        },
+        "two": {
+          "type": "int",
+          "default": -30,
+          "min": -85,
+          "max": 85,
+          "step": 5,
+          "label": "Camera B angle",
+          "zh_label": "乙机位角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Camera B angle (-85–85 °)",
+          "zh_desc": "乙机位角度（-85–85 °）"
+        }
+      },
+      "example": "one: 45\ntwo: -30"
+    },
+    "gaze": {
+      "file": "film",
+      "group": "development",
+      "title": "A match on an eyeline",
+      "zh": "视线匹配",
+      "desc": "Compare a look and its reverse angle using horizontal and vertical eye traces.",
+      "zh_desc": "跟踪横向和纵向视线，比较注视镜头及其反打。",
+      "params": {
+        "eye": {
+          "type": "int",
+          "default": 40,
+          "min": 10,
+          "max": 90,
+          "step": 5,
+          "label": "Eye row from top",
+          "zh_label": "眼睛距顶",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Eye row from top (10–90 %)",
+          "zh_desc": "眼睛距顶（10–90 %）"
+        },
+        "target": {
+          "type": "int",
+          "default": 45,
+          "min": 10,
+          "max": 90,
+          "step": 5,
+          "label": "Reverse target row",
+          "zh_label": "反打目标距顶",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Reverse target row (10–90 %)",
+          "zh_desc": "反打目标距顶（10–90 %）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 10,
+          "min": -40,
+          "max": 40,
+          "step": 5,
+          "label": "Look angle",
+          "zh_label": "视线角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Look angle (-40–40 °)",
+          "zh_desc": "视线角度（-40–40 °）"
+        }
+      },
+      "example": "eye: 40\ntarget: 45\nturn: 10"
+    },
+    "animatic": {
+      "file": "film",
+      "group": "development",
+      "title": "From panels to an animatic",
+      "zh": "从画格到动态分镜",
+      "desc": "Play three timed panels at 24 frames per second and adjust the pause before the cut.",
+      "zh_desc": "以每秒 24 帧播放三个分镜画格，调节切换前的停顿。",
+      "params": {
+        "a": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 96,
+          "step": 4,
+          "label": "Wide shot",
+          "zh_label": "远景",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Wide shot (12–96 frames)",
+          "zh_desc": "远景（12–96 帧）"
+        },
+        "b": {
+          "type": "int",
+          "default": 24,
+          "min": 8,
+          "max": 72,
+          "step": 4,
+          "label": "Look",
+          "zh_label": "注视",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Look (8–72 frames)",
+          "zh_desc": "注视（8–72 帧）"
+        },
+        "c": {
+          "type": "int",
+          "default": 36,
+          "min": 12,
+          "max": 96,
+          "step": 4,
+          "label": "Detail",
+          "zh_label": "细节",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Detail (12–96 frames)",
+          "zh_desc": "细节（12–96 帧）"
+        }
+      },
+      "example": "a: 48\nb: 24\nc: 36"
+    },
+    "breakdown": {
+      "file": "film",
+      "group": "development",
+      "title": "Break down a scene",
+      "zh": "拆解场景",
+      "desc": "Map cast, props and backgrounds to the shots that need them.",
+      "zh_desc": "把角色、道具和背景对应到具体镜头。",
+      "params": {
+        "shots": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "label": "Shot count",
+          "zh_label": "镜头数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Shot count (2–8)",
+          "zh_desc": "镜头数（2–8）"
+        },
+        "reused": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Shared setups",
+          "zh_label": "共用机位次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Shared setups (0–5)",
+          "zh_desc": "共用机位次数（0–5）"
+        },
+        "takes": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Takes per shot",
+          "zh_label": "每镜拍摄次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Takes per shot (1–6)",
+          "zh_desc": "每镜拍摄次数（1–6）"
+        }
+      },
+      "example": "shots: 6\nreused: 2\ntakes: 3"
+    },
+    "schedule": {
+      "file": "film",
+      "group": "development",
+      "title": "Shoot by setup",
+      "zh": "按机位安排拍摄",
+      "desc": "Compare shooting in story order with batching by camera and light setup.",
+      "zh_desc": "比较按故事顺序和按机位灯位分组拍摄所需的时间。",
+      "params": {
+        "setup": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 45,
+          "step": 5,
+          "label": "Setup change",
+          "zh_label": "调整机位",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Setup change (5–45 min)",
+          "zh_desc": "调整机位（5–45 min）"
+        },
+        "take": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Each take",
+          "zh_label": "每条用时",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Each take (1–6 min)",
+          "zh_desc": "每条用时（1–6 min）"
+        },
+        "reset": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Continuity reset",
+          "zh_label": "还原场景",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Continuity reset (0–8 min)",
+          "zh_desc": "还原场景（0–8 min）"
+        }
+      },
+      "example": "setup: 20\ntake: 3\nreset: 2"
+    },
+    "budget": {
+      "file": "film",
+      "group": "development",
+      "title": "Time, money and contingency",
+      "zh": "时间、预算与预备金",
+      "desc": "Build a cost estimate from crew days, rentals and a reserve.",
+      "zh_desc": "按照人员工日、器材租金和预备金编制费用估算。",
+      "params": {
+        "days": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Days",
+          "zh_label": "天数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Days (1–5)",
+          "zh_desc": "天数（1–5）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 600,
+          "min": 200,
+          "max": 1200,
+          "step": 50,
+          "label": "Team per day",
+          "zh_label": "团队日费",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Team per day (200–1200)",
+          "zh_desc": "团队日费（200–1200）"
+        },
+        "reserve": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 25,
+          "step": 1,
+          "label": "Reserve",
+          "zh_label": "预备金",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Reserve (0–25 %)",
+          "zh_desc": "预备金（0–25 %）"
+        }
+      },
+      "example": "days: 2\nrate: 600\nreserve: 10"
+    },
+    "assets": {
+      "file": "film",
+      "group": "development",
+      "title": "Permissions and versions",
+      "zh": "授权与素材版本",
+      "desc": "Filter a shot list using independent approval and revision states.",
+      "zh_desc": "根据授权和修订两类独立状态筛选镜头清单。",
+      "params": {
+        "approved": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Approved assets",
+          "zh_label": "已获授权素材",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Approved assets (0–6)",
+          "zh_desc": "已获授权素材（0–6）"
+        },
+        "latest": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Current versions",
+          "zh_label": "当前版本",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Current versions (0–6)",
+          "zh_desc": "当前版本（0–6）"
+        },
+        "shift": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Offset in list",
+          "zh_label": "名单偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Offset in list (0–5)",
+          "zh_desc": "名单偏移（0–5）"
+        }
+      },
+      "example": "approved: 5\nlatest: 4\nshift: 1"
+    },
+    "dailies": {
+      "file": "film",
+      "group": "development",
+      "title": "Logs, slates and dailies",
+      "zh": "场记、拍板与样片",
+      "desc": "Read take identifiers, select a clean performance and preserve handles.",
+      "zh_desc": "识别条次，选取合适的表演，保留剪辑余量。",
+      "params": {
+        "take": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Take number",
+          "zh_label": "条次",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Take number (1–4)",
+          "zh_desc": "条次（1–4）"
+        },
+        "start": {
+          "type": "int",
+          "default": 24,
+          "min": 0,
+          "max": 48,
+          "step": 1,
+          "label": "First frame",
+          "zh_label": "首帧",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First frame (0–48)",
+          "zh_desc": "首帧（0–48）"
+        },
+        "length": {
+          "type": "int",
+          "default": 72,
+          "min": 24,
+          "max": 120,
+          "step": 1,
+          "label": "Use length",
+          "zh_label": "采用长度",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Use length (24–120 frames)",
+          "zh_desc": "采用长度（24–120 帧）"
+        }
+      },
+      "example": "take: 2\nstart: 24\nlength: 72"
+    },
+    "view": {
+      "file": "film",
+      "group": "picture",
+      "title": "Focal length and field of view",
+      "zh": "焦距与视场角",
+      "desc": "Compare horizontal coverage at different sensor widths and focal lengths.",
+      "zh_desc": "改变感光面宽度和焦距，比较水平视场。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 36,
+          "min": 12,
+          "max": 36,
+          "step": 1,
+          "label": "Sensor width",
+          "zh_label": "感光面宽度",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Sensor width (12–36 mm)",
+          "zh_desc": "感光面宽度（12–36 mm）"
+        },
+        "focal": {
+          "type": "int",
+          "default": 50,
+          "min": 15,
+          "max": 120,
+          "step": 1,
+          "label": "Focal length",
+          "zh_label": "焦距",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Focal length (15–120 mm)",
+          "zh_desc": "焦距（15–120 mm）"
+        },
+        "distance": {
+          "type": "int",
+          "default": 5,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "label": "Subject distance",
+          "zh_label": "物距",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Subject distance (2–12 m)",
+          "zh_desc": "物距（2–12 m）"
+        }
+      },
+      "example": "width: 36\nfocal: 50\ndistance: 5"
+    },
+    "perspective": {
+      "file": "film",
+      "group": "picture",
+      "title": "The dolly zoom",
+      "zh": "移动变焦",
+      "desc": "Track a subject while changing focal length to hold its size against a shifting background.",
+      "zh_desc": "移动摄影机同时调整焦距，保持主体大小，观察背景变化。",
+      "params": {
+        "distance": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 0.5,
+          "label": "Camera to cart",
+          "zh_label": "摄影机到小车",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Camera to cart (1–8 m)",
+          "zh_desc": "摄影机到小车（1–8 m）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 16,
+          "step": 1,
+          "label": "Cart to beacon",
+          "zh_label": "小车到信标",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Cart to beacon (2–16 m)",
+          "zh_desc": "小车到信标（2–16 m）"
+        }
+      },
+      "example": "distance: 3\ngap: 6"
+    },
+    "focus": {
+      "file": "film",
+      "group": "picture",
+      "title": "Matching a focus pull",
+      "zh": "跟焦与焦点转移",
+      "desc": "Place a focus plane between a cart and a tower and measure defocus blur.",
+      "zh_desc": "在小车和灯塔之间移动对焦平面，测量离焦模糊。",
+      "params": {
+        "focus": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 12,
+          "step": 0.1,
+          "label": "Focus distance",
+          "zh_label": "对焦距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Focus distance (1–12 m)",
+          "zh_desc": "对焦距离（1–12 m）"
+        },
+        "lens": {
+          "type": "int",
+          "default": 50,
+          "min": 25,
+          "max": 85,
+          "step": 5,
+          "label": "Focal length",
+          "zh_label": "焦距",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Focal length (25–85 mm)",
+          "zh_desc": "焦距（25–85 mm）"
+        },
+        "stop": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 16,
+          "step": 1,
+          "label": "F-number",
+          "zh_label": "光圈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "F-number (2–16)",
+          "zh_desc": "光圈值（2–16）"
+        }
+      },
+      "example": "focus: 3\nlens: 50\nstop: 4"
+    },
+    "shutter": {
+      "file": "film",
+      "group": "picture",
+      "title": "Exposure time and motion blur",
+      "zh": "曝光时间与运动模糊",
+      "desc": "Convert shutter angle to time and a moving edge to a streak in pixels.",
+      "zh_desc": "把快门角换算成时间，计算移动边缘的像素拖影。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 180,
+          "min": 30,
+          "max": 360,
+          "step": 15,
+          "label": "Shutter angle",
+          "zh_label": "快门角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Shutter angle (30–360 °)",
+          "zh_desc": "快门角（30–360 °）"
+        },
+        "fps": {
+          "type": "int",
+          "default": 24,
+          "min": 24,
+          "max": 60,
+          "step": 1,
+          "label": "Frame rate",
+          "zh_label": "帧率",
+          "unit": "fps",
+          "zh_unit": "fps",
+          "desc": "Frame rate (24–60 fps)",
+          "zh_desc": "帧率（24–60 fps）"
+        },
+        "speed": {
+          "type": "int",
+          "default": 480,
+          "min": 60,
+          "max": 960,
+          "step": 20,
+          "label": "Image velocity",
+          "zh_label": "像面速度",
+          "unit": "px/s",
+          "zh_unit": "px/s",
+          "desc": "Image velocity (60–960 px/s)",
+          "zh_desc": "像面速度（60–960 px/s）"
+        }
+      },
+      "example": "angle: 180\nfps: 24\nspeed: 480"
+    },
+    "exposure": {
+      "file": "film",
+      "group": "picture",
+      "title": "Balancing stop changes",
+      "zh": "平衡曝光档位",
+      "desc": "Follow relative light through the aperture, exposure time and neutral density filter.",
+      "zh_desc": "跟踪光圈、曝光时间和中性灰滤镜对相对进光量的影响。",
+      "params": {
+        "ap": {
+          "type": "num",
+          "default": 1,
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "label": "Aperture opens",
+          "zh_label": "光圈开大",
+          "unit": "stops",
+          "zh_unit": "档",
+          "desc": "Aperture opens (-3–3 stops)",
+          "zh_desc": "光圈开大（-3–3 档）"
+        },
+        "time": {
+          "type": "num",
+          "default": 0,
+          "min": -3,
+          "max": 3,
+          "step": 0.5,
+          "label": "Longer exposure",
+          "zh_label": "延长曝光",
+          "unit": "stops",
+          "zh_unit": "档",
+          "desc": "Longer exposure (-3–3 stops)",
+          "zh_desc": "延长曝光（-3–3 档）"
+        },
+        "nd": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 6,
+          "step": 0.5,
+          "label": "ND filter",
+          "zh_label": "减光镜",
+          "unit": "stops",
+          "zh_unit": "档",
+          "desc": "ND filter (0–6 stops)",
+          "zh_desc": "减光镜（0–6 档）"
+        }
+      },
+      "example": "ap: 1\ntime: 0\nnd: 1"
+    },
+    "falloff": {
+      "file": "film",
+      "group": "picture",
+      "title": "Distance and falloff",
+      "zh": "距离与照度衰减",
+      "desc": "Move a compact source and compare illuminance at the cart and the wall.",
+      "zh_desc": "移动小光源，比较小车和墙面上的照度。",
+      "params": {
+        "near": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 5,
+          "step": 0.1,
+          "label": "Source to cart",
+          "zh_label": "光源到车",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Source to cart (0.5–5 m)",
+          "zh_desc": "光源到车（0.5–5 m）"
+        },
+        "gap": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Wall behind",
+          "zh_label": "车到墙",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Wall behind (0–5 m)",
+          "zh_desc": "车到墙（0–5 m）"
+        }
+      },
+      "example": "near: 2\ngap: 2"
+    },
+    "soft": {
+      "file": "film",
+      "group": "picture",
+      "title": "Shadow edges",
+      "zh": "影子边缘",
+      "desc": "Trace rays from a finite source to estimate the width of a penumbra.",
+      "zh_desc": "从有限宽度光源追踪光线，估计半影宽度。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 40,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Source width",
+          "zh_label": "光源宽度",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Source width (5–100 cm)",
+          "zh_desc": "光源宽度（5–100 cm）"
+        },
+        "distance": {
+          "type": "int",
+          "default": 200,
+          "min": 50,
+          "max": 300,
+          "step": 10,
+          "label": "Source to flag",
+          "zh_label": "光源到遮光板",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Source to flag (50–300 cm)",
+          "zh_desc": "光源到遮光板（50–300 cm）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 50,
+          "min": 10,
+          "max": 150,
+          "step": 5,
+          "label": "Flag to wall",
+          "zh_label": "遮光板到墙",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Flag to wall (10–150 cm)",
+          "zh_desc": "遮光板到墙（10–150 cm）"
+        }
+      },
+      "example": "width: 40\ndistance: 200\ngap: 50"
+    },
+    "contrast": {
+      "file": "film",
+      "group": "picture",
+      "title": "Key, fill and contrast",
+      "zh": "主光、补光与反差",
+      "desc": "Distinguish the key-to-fill ratio from the contrast between two lit surfaces.",
+      "zh_desc": "区分主辅光光比与亮暗两侧的照度比。",
+      "params": {
+        "key": {
+          "type": "int",
+          "default": 300,
+          "min": 50,
+          "max": 800,
+          "step": 25,
+          "label": "Key only",
+          "zh_label": "仅主光",
+          "unit": "lx",
+          "zh_unit": "lx",
+          "desc": "Key only (50–800 lx)",
+          "zh_desc": "仅主光（50–800 lx）"
+        },
+        "fill": {
+          "type": "int",
+          "default": 100,
+          "min": 25,
+          "max": 400,
+          "step": 25,
+          "label": "Fill both sides",
+          "zh_label": "两侧补光",
+          "unit": "lx",
+          "zh_unit": "lx",
+          "desc": "Fill both sides (25–400 lx)",
+          "zh_desc": "两侧补光（25–400 lx）"
+        }
+      },
+      "example": "key: 300\nfill: 100"
+    },
+    "balance": {
+      "file": "film",
+      "group": "picture",
+      "title": "Mixing colour temperatures",
+      "zh": "混合色温",
+      "desc": "Compare reciprocal colour temperature shifts under two light sources.",
+      "zh_desc": "在两种光源下比较倒色温偏移量。",
+      "params": {
+        "source": {
+          "type": "int",
+          "default": 3200,
+          "min": 2500,
+          "max": 8000,
+          "step": 100,
+          "label": "Source",
+          "zh_label": "光源",
+          "unit": "K",
+          "zh_unit": "K",
+          "desc": "Source (2500–8000 K)",
+          "zh_desc": "光源（2500–8000 K）"
+        },
+        "white": {
+          "type": "int",
+          "default": 5600,
+          "min": 2500,
+          "max": 8000,
+          "step": 100,
+          "label": "Camera white",
+          "zh_label": "相机白平衡",
+          "unit": "K",
+          "zh_unit": "K",
+          "desc": "Camera white (2500–8000 K)",
+          "zh_desc": "相机白平衡（2500–8000 K）"
+        }
+      },
+      "example": "source: 3200\nwhite: 5600"
+    },
+    "practical": {
+      "file": "film",
+      "group": "picture",
+      "title": "Motivating a light",
+      "zh": "画内光源与布光依据",
+      "desc": "Test whether the direction and brightness of a hidden light agree with a visible lamp.",
+      "zh_desc": "检验隐藏灯具的方向、亮度是否与画内灯光相符。",
+      "params": {
+        "seen": {
+          "type": "int",
+          "default": -45,
+          "min": -80,
+          "max": 80,
+          "step": 5,
+          "label": "Visible lamp angle",
+          "zh_label": "画内灯角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Visible lamp angle (-80–80 °)",
+          "zh_desc": "画内灯角度（-80–80 °）"
+        },
+        "hidden": {
+          "type": "int",
+          "default": -35,
+          "min": -80,
+          "max": 80,
+          "step": 5,
+          "label": "Hidden light angle",
+          "zh_label": "隐藏灯角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Hidden light angle (-80–80 °)",
+          "zh_desc": "隐藏灯角度（-80–80 °）"
+        },
+        "level": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Brightness",
+          "zh_label": "亮度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Brightness (0–100 %)",
+          "zh_desc": "亮度（0–100 %）"
+        }
+      },
+      "example": "seen: -45\nhidden: -35\nlevel: 60"
+    },
+    "blocking": {
+      "file": "film",
+      "group": "picture",
+      "title": "A clear silhouette",
+      "zh": "清晰的剪影",
+      "desc": "Stage two figures in depth and inspect the overlap of their projected silhouettes.",
+      "zh_desc": "纵深调度两个形体，检查投影轮廓的重叠。",
+      "params": {
+        "left": {
+          "type": "int",
+          "default": 35,
+          "min": 15,
+          "max": 85,
+          "step": 1,
+          "label": "Cart centre",
+          "zh_label": "小车中心",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Cart centre (15–85 %)",
+          "zh_desc": "小车中心（15–85 %）"
+        },
+        "right": {
+          "type": "int",
+          "default": 58,
+          "min": 15,
+          "max": 85,
+          "step": 1,
+          "label": "Lantern centre",
+          "zh_label": "灯笼中心",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Lantern centre (15–85 %)",
+          "zh_desc": "灯笼中心（15–85 %）"
+        },
+        "width": {
+          "type": "int",
+          "default": 24,
+          "min": 10,
+          "max": 30,
+          "step": 1,
+          "label": "Cart width",
+          "zh_label": "车宽",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Cart width (10–30 %)",
+          "zh_desc": "车宽（10–30 %）"
+        }
+      },
+      "example": "left: 35\nright: 58\nwidth: 24"
+    },
+    "track": {
+      "file": "film",
+      "group": "picture",
+      "title": "Tracking a moving subject",
+      "zh": "跟拍运动主体",
+      "desc": "Match two velocities to keep a cart within a moving frame.",
+      "zh_desc": "匹配两种速度，让小车在移动画框中保持位置。",
+      "params": {
+        "subject": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Cart speed",
+          "zh_label": "车速",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Cart speed (0–4 m/s)",
+          "zh_desc": "车速（0–4 m/s）"
+        },
+        "camera": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Camera speed",
+          "zh_label": "机位速度",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Camera speed (0–4 m/s)",
+          "zh_desc": "机位速度（0–4 m/s）"
+        },
+        "seconds": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Duration",
+          "zh_label": "时长",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Duration (1–6 s)",
+          "zh_desc": "时长（1–6 s）"
+        }
+      },
+      "example": "subject: 2\ncamera: 1.5\nseconds: 3"
+    },
+    "pan": {
+      "file": "film",
+      "group": "picture",
+      "title": "How fast is the pan?",
+      "zh": "摇镜头有多快？",
+      "desc": "Measure the angular step and approximate central image displacement per frame.",
+      "zh_desc": "测量每帧转角和画面中央附近的位移。",
+      "params": {
+        "sweep": {
+          "type": "int",
+          "default": 60,
+          "min": 15,
+          "max": 120,
+          "step": 5,
+          "label": "Pan angle",
+          "zh_label": "水平转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Pan angle (15–120 °)",
+          "zh_desc": "水平转角（15–120 °）"
+        },
+        "seconds": {
+          "type": "int",
+          "default": 6,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Duration",
+          "zh_label": "时长",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Duration (1–12 s)",
+          "zh_desc": "时长（1–12 s）"
+        },
+        "field": {
+          "type": "int",
+          "default": 60,
+          "min": 25,
+          "max": 90,
+          "step": 5,
+          "label": "Horizontal view",
+          "zh_label": "水平视场",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Horizontal view (25–90 °)",
+          "zh_desc": "水平视场（25–90 °）"
+        }
+      },
+      "example": "sweep: 60\nseconds: 6\nfield: 60"
+    },
+    "parallax": {
+      "file": "film",
+      "group": "picture",
+      "title": "Depth through parallax",
+      "zh": "用视差表现纵深",
+      "desc": "Move a camera sideways and compare the screen travel of two planes.",
+      "zh_desc": "横移摄影机，比较前后两层的画面位移。",
+      "params": {
+        "travel": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 0.1,
+          "label": "Sideways travel",
+          "zh_label": "横移",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Sideways travel (0–2 m)",
+          "zh_desc": "横移（0–2 m）"
+        },
+        "near": {
+          "type": "num",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 0.5,
+          "label": "Front plane",
+          "zh_label": "前层距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Front plane (2–8 m)",
+          "zh_desc": "前层距离（2–8 m）"
+        },
+        "far": {
+          "type": "int",
+          "default": 16,
+          "min": 8,
+          "max": 32,
+          "step": 1,
+          "label": "Rear plane",
+          "zh_label": "后层距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Rear plane (8–32 m)",
+          "zh_desc": "后层距离（8–32 m）"
+        }
+      },
+      "example": "travel: 1\nnear: 4\nfar: 16"
+    },
+    "coverage": {
+      "file": "film",
+      "group": "picture",
+      "title": "Plan the coverage",
+      "zh": "规划镜头覆盖",
+      "desc": "Assemble a master, a detail and a reaction and look for a missing slice of action.",
+      "zh_desc": "组合主镜头、细节与反应镜头，找出漏拍的动作段。",
+      "params": {
+        "end": {
+          "type": "int",
+          "default": 56,
+          "min": 24,
+          "max": 96,
+          "step": 4,
+          "label": "Master ends",
+          "zh_label": "主镜头结束",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Master ends (24–96 frames)",
+          "zh_desc": "主镜头结束（24–96 帧）"
+        },
+        "start": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 108,
+          "step": 4,
+          "label": "Insert begins",
+          "zh_label": "插入镜头开始",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Insert begins (12–108 frames)",
+          "zh_desc": "插入镜头开始（12–108 帧）"
+        },
+        "reaction": {
+          "type": "int",
+          "default": 96,
+          "min": 72,
+          "max": 120,
+          "step": 4,
+          "label": "Reaction starts",
+          "zh_label": "反应镜头开始",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Reaction starts (72–120 frames)",
+          "zh_desc": "反应镜头开始（72–120 帧）"
+        }
+      },
+      "example": "end: 56\nstart: 48\nreaction: 96"
+    },
+    "mic": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Place a microphone",
+      "zh": "摆放麦克风",
+      "desc": "Compare direct sound with a steady room floor as the microphone moves.",
+      "zh_desc": "移动麦克风，比较直达声与稳定的室内底噪。",
+      "params": {
+        "distance": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 4,
+          "step": 0.05,
+          "label": "Distance",
+          "zh_label": "距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Distance (0.25–4 m)",
+          "zh_desc": "距离（0.25–4 m）"
+        },
+        "room": {
+          "type": "int",
+          "default": 40,
+          "min": 20,
+          "max": 65,
+          "step": 1,
+          "label": "Room floor",
+          "zh_label": "室内底噪",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Room floor (20–65 dB)",
+          "zh_desc": "室内底噪（20–65 dB）"
+        }
+      },
+      "example": "distance: 1\nroom: 40"
+    },
+    "slate": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Synchronise a slate",
+      "zh": "用场记板同步",
+      "desc": "Align the frame where the sticks close with a transient in a separate recording.",
+      "zh_desc": "把场记板闭合帧与单独录音中的瞬态对齐。",
+      "params": {
+        "frame": {
+          "type": "int",
+          "default": 24,
+          "min": 10,
+          "max": 60,
+          "step": 1,
+          "label": "Picture frame",
+          "zh_label": "画面帧号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Picture frame (10–60)",
+          "zh_desc": "画面帧号（10–60）"
+        },
+        "ms": {
+          "type": "int",
+          "default": 1120,
+          "min": 300,
+          "max": 2600,
+          "step": 10,
+          "label": "Audio peak",
+          "zh_label": "声音峰值",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Audio peak (300–2600 ms)",
+          "zh_desc": "声音峰值（300–2600 ms）"
+        }
+      },
+      "example": "frame: 24\nms: 1120"
+    },
+    "drift": {
+      "file": "film",
+      "group": "editorial",
+      "title": "When two clocks drift",
+      "zh": "时钟漂移",
+      "desc": "Separate a constant sync offset from clock error that grows throughout a take.",
+      "zh_desc": "区分固定同步偏移与随拍摄时长累积的时钟误差。",
+      "params": {
+        "ppm": {
+          "type": "int",
+          "default": 50,
+          "min": -100,
+          "max": 100,
+          "step": 5,
+          "label": "Clock error",
+          "zh_label": "时钟误差",
+          "unit": "ppm",
+          "zh_unit": "ppm",
+          "desc": "Clock error (-100–100 ppm)",
+          "zh_desc": "时钟误差（-100–100 ppm）"
+        },
+        "minutes": {
+          "type": "int",
+          "default": 20,
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "label": "Take length",
+          "zh_label": "拍摄时长",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Take length (1–60 min)",
+          "zh_desc": "拍摄时长（1–60 min）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": -50,
+          "max": 50,
+          "step": 5,
+          "label": "Initial delay",
+          "zh_label": "起始延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Initial delay (-50–50 ms)",
+          "zh_desc": "起始延迟（-50–50 ms）"
+        }
+      },
+      "example": "ppm: 50\nminutes: 20\noffset: 0"
+    },
+    "roomtone": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Cutting a bed of room tone",
+      "zh": "剪接环境底声",
+      "desc": "Bridge a dialogue edit with continuous ambience and compare two crossfade curves.",
+      "zh_desc": "用连续环境声衔接对白，比较两种交叉淡化曲线。",
+      "params": {
+        "mix": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Fade position",
+          "zh_label": "淡化进度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Fade position (0–100 %)",
+          "zh_desc": "淡化进度（0–100 %）"
+        },
+        "corr": {
+          "type": "num",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Correlation",
+          "zh_label": "相关系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Correlation (0–1)",
+          "zh_desc": "相关系数（0–1）"
+        }
+      },
+      "example": "mix: 50\ncorr: 0"
+    },
+    "foley": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Foley, perspective and cues",
+      "zh": "拟音、声距与提示点",
+      "desc": "Place a wheel click, a distant horn and a latch relative to their picture events.",
+      "zh_desc": "依据画面安排车轮声、远处汽笛和搭扣声。",
+      "params": {
+        "distance": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 343,
+          "step": 7,
+          "label": "Horn distance",
+          "zh_label": "汽笛距离",
+          "unit": "m",
+          "zh_unit": "m",
+          "desc": "Horn distance (0–343 m)",
+          "zh_desc": "汽笛距离（0–343 m）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 1,
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "label": "Latch shift",
+          "zh_label": "搭扣偏移",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Latch shift (-6–6 frames)",
+          "zh_desc": "搭扣偏移（-6–6 帧）"
+        }
+      },
+      "example": "distance: 70\noffset: 1"
+    },
+    "trim": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Ripple and roll trims",
+      "zh": "波纹修剪与滚动修剪",
+      "desc": "Compare how two kinds of trim affect the following shots and total duration.",
+      "zh_desc": "比较两种修剪对后续镜头和总时长的影响。",
+      "params": {
+        "trim": {
+          "type": "int",
+          "default": 6,
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "label": "Trim amount",
+          "zh_label": "修剪量",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Trim amount (-20–20 frames)",
+          "zh_desc": "修剪量（-20–20 帧）"
+        },
+        "length": {
+          "type": "int",
+          "default": 48,
+          "min": 24,
+          "max": 96,
+          "step": 4,
+          "label": "Middle shot",
+          "zh_label": "中间镜头",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Middle shot (24–96 frames)",
+          "zh_desc": "中间镜头（24–96 帧）"
+        }
+      },
+      "example": "trim: 6\nlength: 48"
+    },
+    "match": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Cut on an action",
+      "zh": "动作匹配剪辑",
+      "desc": "Match the position and direction of a turning wheel across two takes.",
+      "zh_desc": "让两个条次中的车轮位置和转动方向连贯。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 47,
+          "step": 1,
+          "label": "Outgoing frame",
+          "zh_label": "前镜出点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Outgoing frame (0–47)",
+          "zh_desc": "前镜出点（0–47）"
+        },
+        "shift": {
+          "type": "int",
+          "default": 3,
+          "min": -12,
+          "max": 12,
+          "step": 1,
+          "label": "Incoming offset",
+          "zh_label": "后镜偏移",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Incoming offset (-12–12 frames)",
+          "zh_desc": "后镜偏移（-12–12 帧）"
+        },
+        "speed": {
+          "type": "int",
+          "default": 9,
+          "min": 3,
+          "max": 15,
+          "step": 1,
+          "label": "Degrees per frame",
+          "zh_label": "每帧转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Degrees per frame (3–15 °)",
+          "zh_desc": "每帧转角（3–15 °）"
+        }
+      },
+      "example": "cut: 16\nshift: 3\nspeed: 9"
+    },
+    "jcut": {
+      "file": "film",
+      "group": "editorial",
+      "title": "J cuts and L cuts",
+      "zh": "声音先入与延后",
+      "desc": "Move a sound edit across a picture cut and listen in your mind for a change of viewpoint.",
+      "zh_desc": "让声音剪点越过画面剪点，设想听觉视点如何改变。",
+      "params": {
+        "picture": {
+          "type": "int",
+          "default": 60,
+          "min": 24,
+          "max": 96,
+          "step": 1,
+          "label": "Picture cut",
+          "zh_label": "画面剪点",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Picture cut (24–96 frames)",
+          "zh_desc": "画面剪点（24–96 帧）"
+        },
+        "sound": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 108,
+          "step": 1,
+          "label": "Sound cut",
+          "zh_label": "声音剪点",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Sound cut (12–108 frames)",
+          "zh_desc": "声音剪点（12–108 帧）"
+        }
+      },
+      "example": "picture: 60\nsound: 48"
+    },
+    "pace": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Pace beyond the average",
+      "zh": "平均值之外的剪辑节奏",
+      "desc": "Hold total duration constant while changing the rhythm of a shot sequence.",
+      "zh_desc": "保持总时长不变，改变镜头组的节奏。",
+      "params": {
+        "spread": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 36,
+          "step": 2,
+          "label": "Shorten three shots",
+          "zh_label": "三镜各缩短",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Shorten three shots (0–36 frames)",
+          "zh_desc": "三镜各缩短（0–36 帧）"
+        },
+        "group": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Group short shots",
+          "zh_label": "短镜头集中",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Group short shots (0–1)",
+          "zh_desc": "短镜头集中（0–1）"
+        }
+      },
+      "example": "spread: 16\ngroup: 0"
+    },
+    "retime": {
+      "file": "film",
+      "group": "editorial",
+      "title": "Retime a clip",
+      "zh": "素材变速",
+      "desc": "Map output frames back to source positions and identify repeats or dropped samples.",
+      "zh_desc": "把输出帧映射到源素材，找出重复帧和跳过的帧。",
+      "params": {
+        "rate": {
+          "type": "int",
+          "default": 75,
+          "min": 25,
+          "max": 200,
+          "step": 5,
+          "label": "Speed",
+          "zh_label": "速度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Speed (25–200 %)",
+          "zh_desc": "速度（25–200 %）"
+        },
+        "source": {
+          "type": "int",
+          "default": 24,
+          "min": 24,
+          "max": 60,
+          "step": 1,
+          "label": "Source rate",
+          "zh_label": "源帧率",
+          "unit": "fps",
+          "zh_unit": "fps",
+          "desc": "Source rate (24–60 fps)",
+          "zh_desc": "源帧率（24–60 fps）"
+        },
+        "length": {
+          "type": "int",
+          "default": 16,
+          "min": 8,
+          "max": 24,
+          "step": 1,
+          "label": "Output length",
+          "zh_label": "输出长度",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Output length (8–24 frames)",
+          "zh_desc": "输出长度（8–24 帧）"
+        }
+      },
+      "example": "rate: 75\nsource: 24\nlength: 16"
+    },
+    "spacing": {
+      "file": "film",
+      "group": "motion",
+      "title": "Timing versus spacing",
+      "zh": "时间与间距",
+      "desc": "Keep the endpoints fixed and redistribute the drawings between them.",
+      "zh_desc": "固定起终点，重新安排中间画的位置。",
+      "params": {
+        "frames": {
+          "type": "int",
+          "default": 12,
+          "min": 6,
+          "max": 36,
+          "step": 1,
+          "label": "Frame intervals",
+          "zh_label": "帧间隔数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Frame intervals (6–36)",
+          "zh_desc": "帧间隔数（6–36）"
+        },
+        "ease": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Ease blend",
+          "zh_label": "缓动比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Ease blend (0–100 %)",
+          "zh_desc": "缓动比例（0–100 %）"
+        }
+      },
+      "example": "frames: 12\nease: 75"
+    },
+    "holds": {
+      "file": "film",
+      "group": "motion",
+      "title": "On ones, twos and holds",
+      "zh": "一拍一、一拍二与停格",
+      "desc": "Step through a 24 fps shot and count the distinct drawings and repeated frames.",
+      "zh_desc": "逐帧观察每秒 24 帧的镜头，统计不同画稿与重复帧。",
+      "params": {
+        "frames": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 72,
+          "step": 1,
+          "label": "Shot frames",
+          "zh_label": "镜头帧数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Shot frames (12–72)",
+          "zh_desc": "镜头帧数（12–72）"
+        },
+        "step": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Exposure length",
+          "zh_label": "每张拍摄帧数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Exposure length (1–4)",
+          "zh_desc": "每张拍摄帧数（1–4）"
+        },
+        "hold": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Hold at end",
+          "zh_label": "结尾停格",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Hold at end (0–10 frames)",
+          "zh_desc": "结尾停格（0–10 帧）"
+        }
+      },
+      "example": "frames: 48\nstep: 2\nhold: 6"
+    },
+    "arcs": {
+      "file": "film",
+      "group": "motion",
+      "title": "Chart an arc",
+      "zh": "画出运动弧线",
+      "desc": "Plot the flight and landing of a loose brass wheel bearing in a single shot.",
+      "zh_desc": "在同一镜头中画出脱落的黄铜滚珠的飞行与落地轨迹。",
+      "params": {
+        "speed": {
+          "type": "num",
+          "default": 3,
+          "min": 0.5,
+          "max": 6,
+          "step": 0.1,
+          "label": "Horizontal speed",
+          "zh_label": "水平速度",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Horizontal speed (0.5–6 m/s)",
+          "zh_desc": "水平速度（0.5–6 m/s）"
+        },
+        "rise": {
+          "type": "num",
+          "default": 4,
+          "min": 1,
+          "max": 6,
+          "step": 0.1,
+          "label": "Upward speed",
+          "zh_label": "向上速度",
+          "unit": "m/s",
+          "zh_unit": "m/s",
+          "desc": "Upward speed (1–6 m/s)",
+          "zh_desc": "向上速度（1–6 m/s）"
+        }
+      },
+      "example": "speed: 3\nrise: 4"
+    },
+    "anticipation": {
+      "file": "film",
+      "group": "motion",
+      "title": "Prepare the push",
+      "zh": "预备动作与发力",
+      "desc": "Allocate time to a wind-up, a release and a settle without moving the cut.",
+      "zh_desc": "保持剪点不动，分配蓄势、释放与落定的时间。",
+      "params": {
+        "wind": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 16,
+          "step": 1,
+          "label": "Wind-up",
+          "zh_label": "预备动作",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Wind-up (2–16 frames)",
+          "zh_desc": "预备动作（2–16 帧）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 40,
+          "step": 2,
+          "label": "Pull back",
+          "zh_label": "回拉",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Pull back (0–40 px)",
+          "zh_desc": "回拉（0–40 px）"
+        },
+        "settle": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 14,
+          "step": 1,
+          "label": "Settle",
+          "zh_label": "落定",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Settle (2–14 frames)",
+          "zh_desc": "落定（2–14 帧）"
+        }
+      },
+      "example": "wind: 8\ndepth: 16\nsettle: 8"
+    },
+    "overlap": {
+      "file": "film",
+      "group": "motion",
+      "title": "Follow-through and overlap",
+      "zh": "跟随与重叠动作",
+      "desc": "Delay a hinged lamp shade behind the cart body and see when it settles.",
+      "zh_desc": "让铰接灯罩的运动滞后于车身，观察它何时停稳。",
+      "params": {
+        "lag": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Lag",
+          "zh_label": "滞后",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Lag (0–10 frames)",
+          "zh_desc": "滞后（0–10 帧）"
+        },
+        "decay": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 18,
+          "step": 1,
+          "label": "Decay time",
+          "zh_label": "衰减时间",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Decay time (2–18 frames)",
+          "zh_desc": "衰减时间（2–18 帧）"
+        }
+      },
+      "example": "lag: 4\ndecay: 8"
+    },
+    "poses": {
+      "file": "film",
+      "group": "motion",
+      "title": "Keys, extremes and breakdowns",
+      "zh": "关键姿势、极值与过渡姿势",
+      "desc": "Move an intermediate pose and compare two paths between the same extremes.",
+      "zh_desc": "移动过渡姿势，比较两个相同极值之间的不同路径。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 50,
+          "min": 20,
+          "max": 80,
+          "step": 5,
+          "label": "Middle pose time",
+          "zh_label": "中间姿势时刻",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Middle pose time (20–80 %)",
+          "zh_desc": "中间姿势时刻（20–80 %）"
+        },
+        "y": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Arc lift",
+          "zh_label": "弧线抬升",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Arc lift (0–100 px)",
+          "zh_desc": "弧线抬升（0–100 px）"
+        }
+      },
+      "example": "x: 50\ny: 60"
+    },
+    "squash": {
+      "file": "film",
+      "group": "motion",
+      "title": "Squash without a shrinking volume",
+      "zh": "挤压变形与体积保持",
+      "desc": "Compare a two-dimensional area rule with an axially symmetric volume rule.",
+      "zh_desc": "比较二维面积守恒与轴对称体积守恒。",
+      "params": {
+        "height": {
+          "type": "int",
+          "default": 75,
+          "min": 50,
+          "max": 160,
+          "step": 5,
+          "label": "Height scale",
+          "zh_label": "高度比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Height scale (50–160 %)",
+          "zh_desc": "高度比例（50–160 %）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 30,
+          "min": 16,
+          "max": 42,
+          "step": 1,
+          "label": "Rest radius",
+          "zh_label": "原半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Rest radius (16–42 px)",
+          "zh_desc": "原半径（16–42 px）"
+        }
+      },
+      "example": "height: 75\nradius: 30"
+    },
+    "loop": {
+      "file": "film",
+      "group": "motion",
+      "title": "Close a wheel cycle",
+      "zh": "闭合车轮循环",
+      "desc": "Choose a drawing count and travel distance that keep contact with the floor.",
+      "zh_desc": "选择画稿数与行进距离，避免车轮离地打滑。",
+      "params": {
+        "radius": {
+          "type": "int",
+          "default": 24,
+          "min": 10,
+          "max": 36,
+          "step": 1,
+          "label": "Radius",
+          "zh_label": "半径",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Radius (10–36 px)",
+          "zh_desc": "半径（10–36 px）"
+        },
+        "frames": {
+          "type": "int",
+          "default": 24,
+          "min": 8,
+          "max": 36,
+          "step": 1,
+          "label": "Loop frames",
+          "zh_label": "循环帧数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Loop frames (8–36)",
+          "zh_desc": "循环帧数（8–36）"
+        },
+        "step": {
+          "type": "num",
+          "default": 6,
+          "min": 1,
+          "max": 15,
+          "step": 0.5,
+          "label": "Travel per frame",
+          "zh_label": "每帧位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Travel per frame (1–15 px)",
+          "zh_desc": "每帧位移（1–15 px）"
+        }
+      },
+      "example": "radius: 24\nframes: 24\nstep: 6"
+    },
+    "layers": {
+      "file": "film",
+      "group": "motion",
+      "title": "Separate cels and backgrounds",
+      "zh": "分离动画层与背景",
+      "desc": "Offset three painted layers and inspect the extra width each needs.",
+      "zh_desc": "错动三层绘景，检查每层需要的额外宽度。",
+      "params": {
+        "move": {
+          "type": "int",
+          "default": 120,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Front travel",
+          "zh_label": "前层位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Front travel (0–180 px)",
+          "zh_desc": "前层位移（0–180 px）"
+        },
+        "middle": {
+          "type": "int",
+          "default": 55,
+          "min": 20,
+          "max": 90,
+          "step": 5,
+          "label": "Middle speed",
+          "zh_label": "中层速度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Middle speed (20–90 %)",
+          "zh_desc": "中层速度（20–90 %）"
+        },
+        "back": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 40,
+          "step": 5,
+          "label": "Rear speed",
+          "zh_label": "后层速度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Rear speed (0–40 %)",
+          "zh_desc": "后层速度（0–40 %）"
+        }
+      },
+      "example": "move: 120\nmiddle: 55\nback: 20"
+    },
+    "puppet": {
+      "file": "film",
+      "group": "motion",
+      "title": "Measure a puppet move",
+      "zh": "测量偶动画的步幅",
+      "desc": "Turn a real tabletop move into increments and estimate the effect of a placement error.",
+      "zh_desc": "把桌面实拍位移分成小步，估计摆放误差对画面的影响。",
+      "params": {
+        "distance": {
+          "type": "int",
+          "default": 120,
+          "min": 12,
+          "max": 240,
+          "step": 6,
+          "label": "Travel",
+          "zh_label": "移动距离",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Travel (12–240 mm)",
+          "zh_desc": "移动距离（12–240 mm）"
+        },
+        "frames": {
+          "type": "int",
+          "default": 24,
+          "min": 6,
+          "max": 60,
+          "step": 1,
+          "label": "Move intervals",
+          "zh_label": "移动间隔数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Move intervals (6–60)",
+          "zh_desc": "移动间隔数（6–60）"
+        },
+        "error": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0,
+          "max": 3,
+          "step": 0.1,
+          "label": "Placement error",
+          "zh_label": "摆放误差",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Placement error (0–3 mm)",
+          "zh_desc": "摆放误差（0–3 mm）"
+        }
+      },
+      "example": "distance: 120\nframes: 24\nerror: 0.5"
+    },
+    "pivot": {
+      "file": "film",
+      "group": "motion",
+      "title": "Local and world transforms",
+      "zh": "局部与世界变换",
+      "desc": "Rotate a hinged shade about two candidate pivot points and compare the endpoint.",
+      "zh_desc": "让铰接灯罩绕两个备选枢轴旋转，比较端点位置。",
+      "params": {
+        "pivot": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Pivot from left",
+          "zh_label": "枢轴距左端",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Pivot from left (0–100 %)",
+          "zh_desc": "枢轴距左端（0–100 %）"
+        },
+        "angle": {
+          "type": "int",
+          "default": 45,
+          "min": -80,
+          "max": 80,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (-80–80 °)",
+          "zh_desc": "旋转（-80–80 °）"
+        }
+      },
+      "example": "pivot: 25\nangle: 45"
+    },
+    "fk": {
+      "file": "film",
+      "group": "motion",
+      "title": "A two-link arm",
+      "zh": "双连杆机械臂",
+      "desc": "Accumulate parent and child rotations to predict the lamp tip.",
+      "zh_desc": "累积父子关节转角，预测灯头位置。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": 40,
+          "min": -60,
+          "max": 120,
+          "step": 5,
+          "label": "Shoulder",
+          "zh_label": "肩关节",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Shoulder (-60–120 °)",
+          "zh_desc": "肩关节（-60–120 °）"
+        },
+        "second": {
+          "type": "int",
+          "default": 55,
+          "min": -120,
+          "max": 120,
+          "step": 5,
+          "label": "Relative elbow",
+          "zh_label": "肘关节相对角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Relative elbow (-120–120 °)",
+          "zh_desc": "肘关节相对角（-120–120 °）"
+        }
+      },
+      "example": "first: 40\nsecond: 55"
+    },
+    "ik": {
+      "file": "film",
+      "group": "motion",
+      "title": "Reach a target",
+      "zh": "触及目标",
+      "desc": "Compare two inverse kinematics branches and identify unreachable targets.",
+      "zh_desc": "比较逆运动学的两支解，识别不可达目标。",
+      "params": {
+        "x": {
+          "type": "int",
+          "default": 55,
+          "min": -100,
+          "max": 100,
+          "step": 5,
+          "label": "Target X",
+          "zh_label": "目标横坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target X (-100–100)",
+          "zh_desc": "目标横坐标（-100–100）"
+        },
+        "y": {
+          "type": "int",
+          "default": 55,
+          "min": -75,
+          "max": 95,
+          "step": 5,
+          "label": "Target Y",
+          "zh_label": "目标纵坐标",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target Y (-75–95)",
+          "zh_desc": "目标纵坐标（-75–95）"
+        },
+        "bend": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Elbow branch",
+          "zh_label": "肘部解支",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Elbow branch (0–1)",
+          "zh_desc": "肘部解支（0–1）"
+        }
+      },
+      "example": "x: 55\ny: 55\nbend: 0"
+    },
+    "skin": {
+      "file": "film",
+      "group": "motion",
+      "title": "Weights and joint collapse",
+      "zh": "权重与关节塌陷",
+      "desc": "Blend two rotations and track a surface point through a bend.",
+      "zh_desc": "混合两个旋转，追踪弯曲时的表面点。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 90,
+          "min": 0,
+          "max": 160,
+          "step": 5,
+          "label": "Bend",
+          "zh_label": "弯曲角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Bend (0–160 °)",
+          "zh_desc": "弯曲角（0–160 °）"
+        },
+        "weight": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Child weight",
+          "zh_label": "子骨骼权重",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Child weight (0–100 %)",
+          "zh_desc": "子骨骼权重（0–100 %）"
+        }
+      },
+      "example": "angle: 90\nweight: 50"
+    },
+    "curves": {
+      "file": "film",
+      "group": "motion",
+      "title": "Edit a motion curve",
+      "zh": "调整运动曲线",
+      "desc": "Set start and end slopes on a cubic segment and inspect overshoot.",
+      "zh_desc": "设定三次曲线的起止斜率，观察过冲。",
+      "params": {
+        "start": {
+          "type": "num",
+          "default": 0,
+          "min": -2,
+          "max": 5,
+          "step": 0.1,
+          "label": "Initial slope",
+          "zh_label": "起始斜率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Initial slope (-2–5)",
+          "zh_desc": "起始斜率（-2–5）"
+        },
+        "end": {
+          "type": "num",
+          "default": 0,
+          "min": -2,
+          "max": 5,
+          "step": 0.1,
+          "label": "Final slope",
+          "zh_label": "末端斜率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Final slope (-2–5)",
+          "zh_desc": "末端斜率（-2–5）"
+        }
+      },
+      "example": "start: 0\nend: 0"
+    },
+    "alpha": {
+      "file": "film",
+      "group": "post",
+      "title": "Straight and premultiplied alpha",
+      "zh": "直通与预乘 Alpha",
+      "desc": "Compare a correct source-over pixel with a twice-multiplied edge.",
+      "zh_desc": "比较正确的前景覆盖像素与重复预乘的边缘。",
+      "params": {
+        "alpha": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Opacity",
+          "zh_label": "不透明度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Opacity (0–100 %)",
+          "zh_desc": "不透明度（0–100 %）"
+        },
+        "front": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Foreground",
+          "zh_label": "前景",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Foreground (0–100 %)",
+          "zh_desc": "前景（0–100 %）"
+        },
+        "back": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Background",
+          "zh_label": "背景",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Background (0–100 %)",
+          "zh_desc": "背景（0–100 %）"
+        }
+      },
+      "example": "alpha: 50\nfront: 80\nback: 20"
+    },
+    "matte": {
+      "file": "film",
+      "group": "post",
+      "title": "Shape a holdout matte",
+      "zh": "调整遮挡蒙版",
+      "desc": "Move a mask edge, change its feather and inspect coverage at a point.",
+      "zh_desc": "移动遮罩边缘，改变羽化宽度，检查一点的覆盖率。",
+      "params": {
+        "edge": {
+          "type": "int",
+          "default": 50,
+          "min": 20,
+          "max": 80,
+          "step": 1,
+          "label": "Edge position",
+          "zh_label": "边缘位置",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Edge position (20–80 %)",
+          "zh_desc": "边缘位置（20–80 %）"
+        },
+        "width": {
+          "type": "int",
+          "default": 16,
+          "min": 2,
+          "max": 40,
+          "step": 2,
+          "label": "Feather width",
+          "zh_label": "羽化宽度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Feather width (2–40 %)",
+          "zh_desc": "羽化宽度（2–40 %）"
+        },
+        "probe": {
+          "type": "int",
+          "default": 45,
+          "min": 5,
+          "max": 95,
+          "step": 1,
+          "label": "Sample position",
+          "zh_label": "采样位置",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Sample position (5–95 %)",
+          "zh_desc": "采样位置（5–95 %）"
+        }
+      },
+      "example": "edge: 50\nwidth: 16\nprobe: 45"
+    },
+    "key": {
+      "file": "film",
+      "group": "post",
+      "title": "Screen separation and spill",
+      "zh": "色键分离与溢色",
+      "desc": "Vary the green excess of a pixel and compare matte extraction with despill.",
+      "zh_desc": "改变像素中的绿色超量，比较提取遮罩与去溢色。",
+      "params": {
+        "green": {
+          "type": "int",
+          "default": 65,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Green channel",
+          "zh_label": "绿通道",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Green channel (0–100 %)",
+          "zh_desc": "绿通道（0–100 %）"
+        },
+        "threshold": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "label": "Threshold",
+          "zh_label": "阈值",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Threshold (0–60 %)",
+          "zh_desc": "阈值（0–60 %）"
+        },
+        "width": {
+          "type": "int",
+          "default": 15,
+          "min": 1,
+          "max": 30,
+          "step": 1,
+          "label": "Soft width",
+          "zh_label": "过渡宽度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Soft width (1–30 %)",
+          "zh_desc": "过渡宽度（1–30 %）"
+        }
+      },
+      "example": "green: 65\nthreshold: 20\nwidth: 15"
+    },
+    "trackfit": {
+      "file": "film",
+      "group": "post",
+      "title": "A plate that slips",
+      "zh": "合成层为何打滑",
+      "desc": "Estimate translation from marked points and measure the residual of a held-out point.",
+      "zh_desc": "由标记点估算平移量，用未参与拟合的点测量残差。",
+      "params": {
+        "dx": {
+          "type": "int",
+          "default": 16,
+          "min": -40,
+          "max": 40,
+          "step": 1,
+          "label": "Horizontal shift",
+          "zh_label": "水平位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Horizontal shift (-40–40 px)",
+          "zh_desc": "水平位移（-40–40 px）"
+        },
+        "dy": {
+          "type": "int",
+          "default": -6,
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "label": "Vertical shift",
+          "zh_label": "垂直位移",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Vertical shift (-20–20 px)",
+          "zh_desc": "垂直位移（-20–20 px）"
+        },
+        "bias": {
+          "type": "int",
+          "default": 9,
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "label": "One bad track",
+          "zh_label": "单点误差",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "One bad track (-20–20 px)",
+          "zh_desc": "单点误差（-20–20 px）"
+        }
+      },
+      "example": "dx: 16\ndy: -6\nbias: 9"
+    },
+    "render": {
+      "file": "film",
+      "group": "post",
+      "title": "Render a useful set of passes",
+      "zh": "渲染分层与重组",
+      "desc": "Recombine diffuse, specular and emission passes in linear light and spot clipped values.",
+      "zh_desc": "在线性光空间重组漫反射、镜面反射与自发光分层，识别截断值。",
+      "params": {
+        "diffuse": {
+          "type": "int",
+          "default": 55,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Diffuse",
+          "zh_label": "漫反射",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Diffuse (0–100 %)",
+          "zh_desc": "漫反射（0–100 %）"
+        },
+        "spec": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Specular",
+          "zh_label": "镜面反射",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Specular (0–100 %)",
+          "zh_desc": "镜面反射（0–100 %）"
+        },
+        "glow": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 200,
+          "step": 5,
+          "label": "Emission",
+          "zh_label": "自发光",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Emission (0–200 %)",
+          "zh_desc": "自发光（0–200 %）"
+        }
+      },
+      "example": "diffuse: 55\nspec: 25\nglow: 60"
+    },
+    "linear": {
+      "file": "film",
+      "group": "post",
+      "title": "Average light before encoding",
+      "zh": "先平均光量再编码",
+      "desc": "Compare a light-linear blend and a blend of power-encoded values.",
+      "zh_desc": "比较线性光混合与幂函数编码后的混合。",
+      "params": {
+        "dark": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "label": "Dark patch",
+          "zh_label": "暗块",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Dark patch (0–50 %)",
+          "zh_desc": "暗块（0–50 %）"
+        },
+        "light": {
+          "type": "int",
+          "default": 100,
+          "min": 50,
+          "max": 100,
+          "step": 1,
+          "label": "Light patch",
+          "zh_label": "亮块",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Light patch (50–100 %)",
+          "zh_desc": "亮块（50–100 %）"
+        },
+        "power": {
+          "type": "num",
+          "default": 2.2,
+          "min": 1,
+          "max": 3,
+          "step": 0.1,
+          "label": "Display power",
+          "zh_label": "显示幂次",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Display power (1–3)",
+          "zh_desc": "显示幂次（1–3）"
+        }
+      },
+      "example": "dark: 4\nlight: 100\npower: 2.2"
+    },
+    "stops": {
+      "file": "film",
+      "group": "post",
+      "title": "A scene-referred exposure ladder",
+      "zh": "场景参照的曝光阶梯",
+      "desc": "Shift a grey card in stops and inspect the highlight margin.",
+      "zh_desc": "按档位移动灰卡曝光，观察高光余量。",
+      "params": {
+        "offset": {
+          "type": "num",
+          "default": 1,
+          "min": -4,
+          "max": 4,
+          "step": 0.5,
+          "label": "Exposure",
+          "zh_label": "曝光",
+          "unit": "stops",
+          "zh_unit": "档",
+          "desc": "Exposure (-4–4 stops)",
+          "zh_desc": "曝光（-4–4 档）"
+        },
+        "white": {
+          "type": "num",
+          "default": 2,
+          "min": 1,
+          "max": 8,
+          "step": 0.5,
+          "label": "Clip threshold",
+          "zh_label": "截断阈值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Clip threshold (1–8)",
+          "zh_desc": "截断阈值（1–8）"
+        }
+      },
+      "example": "offset: 1\nwhite: 2"
+    },
+    "scopes": {
+      "file": "film",
+      "group": "post",
+      "title": "Reading a waveform",
+      "zh": "读懂波形图",
+      "desc": "Relate horizontal position and brightness to a trace on a waveform monitor.",
+      "zh_desc": "把画面水平位置与亮度对应到示波器上的轨迹。",
+      "params": {
+        "sky": {
+          "type": "int",
+          "default": 75,
+          "min": 10,
+          "max": 100,
+          "step": 1,
+          "label": "Sky level",
+          "zh_label": "天空电平",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Sky level (10–100 %)",
+          "zh_desc": "天空电平（10–100 %）"
+        },
+        "pier": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "label": "Pier level",
+          "zh_label": "栈桥电平",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Pier level (0–60 %)",
+          "zh_desc": "栈桥电平（0–60 %）"
+        },
+        "patch": {
+          "type": "int",
+          "default": 65,
+          "min": 10,
+          "max": 90,
+          "step": 1,
+          "label": "Patch position",
+          "zh_label": "色块位置",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Patch position (10–90 %)",
+          "zh_desc": "色块位置（10–90 %）"
+        }
+      },
+      "example": "sky: 75\npier: 20\npatch: 65"
+    },
+    "matching": {
+      "file": "film",
+      "group": "post",
+      "title": "Match adjacent shots",
+      "zh": "匹配相邻镜头",
+      "desc": "Balance a neutral patch and inspect the residual cast before moving to a creative grade.",
+      "zh_desc": "平衡中性块，检查残余偏色，再进行风格调色。",
+      "params": {
+        "red": {
+          "type": "num",
+          "default": 1,
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.05,
+          "label": "Red gain",
+          "zh_label": "红通道增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Red gain (0.5–1.5)",
+          "zh_desc": "红通道增益（0.5–1.5）"
+        },
+        "blue": {
+          "type": "num",
+          "default": 1,
+          "min": 0.5,
+          "max": 1.5,
+          "step": 0.05,
+          "label": "Blue gain",
+          "zh_label": "蓝通道增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blue gain (0.5–1.5)",
+          "zh_desc": "蓝通道增益（0.5–1.5）"
+        }
+      },
+      "example": "red: 1\nblue: 1"
+    },
+    "look": {
+      "file": "film",
+      "group": "post",
+      "title": "Protect the lamp in a creative grade",
+      "zh": "风格调色中保护灯光",
+      "desc": "Bend a highlight curve while retaining separation in the shadows.",
+      "zh_desc": "弯曲高光曲线，保持暗部层次。",
+      "params": {
+        "knee": {
+          "type": "int",
+          "default": 70,
+          "min": 40,
+          "max": 95,
+          "step": 5,
+          "label": "Shoulder starts",
+          "zh_label": "肩部起点",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Shoulder starts (40–95 %)",
+          "zh_desc": "肩部起点（40–95 %）"
+        },
+        "compression": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Compression",
+          "zh_label": "压缩",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Compression (0–100 %)",
+          "zh_desc": "压缩（0–100 %）"
+        }
+      },
+      "example": "knee: 70\ncompression: 60"
+    },
+    "conform": {
+      "file": "film",
+      "group": "delivery",
+      "title": "Conform the locked cut",
+      "zh": "按锁定剪辑套底",
+      "desc": "Relink a proxy cut to source frames and verify exclusive out points.",
+      "zh_desc": "把代理剪辑重新链接到源帧，检查不含出点的区间。",
+      "params": {
+        "start": {
+          "type": "int",
+          "default": 36,
+          "min": 0,
+          "max": 120,
+          "step": 1,
+          "label": "Source in",
+          "zh_label": "源入点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Source in (0–120)",
+          "zh_desc": "源入点（0–120）"
+        },
+        "count": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 96,
+          "step": 1,
+          "label": "Used frames",
+          "zh_label": "采用帧数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Used frames (12–96)",
+          "zh_desc": "采用帧数（12–96）"
+        },
+        "handle": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "label": "Each handle",
+          "zh_label": "单侧余量",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Each handle (0–24 frames)",
+          "zh_desc": "单侧余量（0–24 帧）"
+        }
+      },
+      "example": "start: 36\ncount: 48\nhandle: 8"
+    },
+    "codec": {
+      "file": "film",
+      "group": "delivery",
+      "title": "Frame size, bitrate and storage",
+      "zh": "画幅、码率与存储",
+      "desc": "Compare raw frame data with a stream at a target average bitrate.",
+      "zh_desc": "比较原始逐帧数据与目标平均码率下的数据流。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 1920,
+          "min": 960,
+          "max": 3840,
+          "step": 160,
+          "label": "Width",
+          "zh_label": "宽度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Width (960–3840 px)",
+          "zh_desc": "宽度（960–3840 px）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Average bitrate",
+          "zh_label": "平均码率",
+          "unit": "Mb/s",
+          "zh_unit": "Mb/s",
+          "desc": "Average bitrate (5–100 Mb/s)",
+          "zh_desc": "平均码率（5–100 Mb/s）"
+        },
+        "seconds": {
+          "type": "int",
+          "default": 24,
+          "min": 12,
+          "max": 120,
+          "step": 6,
+          "label": "Duration",
+          "zh_label": "时长",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Duration (12–120 s)",
+          "zh_desc": "时长（12–120 s）"
+        }
+      },
+      "example": "width: 1920\nrate: 20\nseconds: 24"
+    },
+    "captions": {
+      "file": "film",
+      "group": "delivery",
+      "title": "A readable caption",
+      "zh": "可读的字幕",
+      "desc": "Time a cue against two cuts and calculate its reading rate.",
+      "zh_desc": "对照两个剪点安排字幕，计算阅读速度。",
+      "params": {
+        "chars": {
+          "type": "int",
+          "default": 36,
+          "min": 8,
+          "max": 72,
+          "step": 1,
+          "label": "Character count",
+          "zh_label": "字符数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Character count (8–72)",
+          "zh_desc": "字符数（8–72）"
+        },
+        "start": {
+          "type": "int",
+          "default": 32,
+          "min": 0,
+          "max": 84,
+          "step": 1,
+          "label": "First frame",
+          "zh_label": "首帧",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First frame (0–84)",
+          "zh_desc": "首帧（0–84）"
+        },
+        "duration": {
+          "type": "int",
+          "default": 48,
+          "min": 12,
+          "max": 96,
+          "step": 1,
+          "label": "Cue frames",
+          "zh_label": "字幕帧数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cue frames (12–96)",
+          "zh_desc": "字幕帧数（12–96）"
+        }
+      },
+      "example": "chars: 36\nstart: 32\nduration: 48"
+    },
+    "mix": {
+      "file": "film",
+      "group": "delivery",
+      "title": "Headroom in the final mix",
+      "zh": "终混的电平余量",
+      "desc": "Combine a peak measurement and loudness adjustment before deciding whether to limit.",
+      "zh_desc": "结合峰值测量与响度调整，判断是否要限制峰值。",
+      "params": {
+        "loud": {
+          "type": "int",
+          "default": -26,
+          "min": -32,
+          "max": -12,
+          "step": 1,
+          "label": "Integrated",
+          "zh_label": "综合响度",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Integrated (-32–-12 LUFS)",
+          "zh_desc": "综合响度（-32–-12 LUFS）"
+        },
+        "target": {
+          "type": "int",
+          "default": -23,
+          "min": -28,
+          "max": -14,
+          "step": 1,
+          "label": "Target",
+          "zh_label": "目标",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Target (-28–-14 LUFS)",
+          "zh_desc": "目标（-28–-14 LUFS）"
+        },
+        "peak": {
+          "type": "num",
+          "default": -4,
+          "min": -12,
+          "max": 0,
+          "step": 0.5,
+          "label": "True peak",
+          "zh_label": "真峰值",
+          "unit": "dBTP",
+          "zh_unit": "dBTP",
+          "desc": "True peak (-12–0 dBTP)",
+          "zh_desc": "真峰值（-12–0 dBTP）"
+        }
+      },
+      "example": "loud: -26\ntarget: -23\npeak: -4"
+    },
+    "qc": {
+      "file": "film",
+      "group": "delivery",
+      "title": "Sampling and final quality control",
+      "zh": "抽检与最终质检",
+      "desc": "Move through a 576-frame short and see which single-frame defects a regular spot check misses.",
+      "zh_desc": "逐帧检查 576 帧短片，观察等间隔抽检会漏掉哪些单帧问题。",
+      "params": {
+        "every": {
+          "type": "int",
+          "default": 12,
+          "min": 1,
+          "max": 36,
+          "step": 1,
+          "label": "Inspect every",
+          "zh_label": "抽检间隔",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Inspect every (1–36 frames)",
+          "zh_desc": "抽检间隔（1–36 帧）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "label": "Start frame",
+          "zh_label": "起始帧",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Start frame (0–11)",
+          "zh_desc": "起始帧（0–11）"
+        },
+        "defect": {
+          "type": "int",
+          "default": 315,
+          "min": 0,
+          "max": 575,
+          "step": 1,
+          "label": "Defective frame",
+          "zh_label": "问题帧",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Defective frame (0–575)",
+          "zh_desc": "问题帧（0–575）"
+        }
+      },
+      "example": "every: 12\noffset: 0\ndefect: 315"
+    },
+    "brief": {
+      "file": "film",
+      "group": "studio",
+      "title": "The pitch and its constraint",
+      "zh": "提案与限制",
+      "desc": "Check whether each necessary action is budgeted within a 576-frame brief.",
+      "zh_desc": "在 576 帧的限制下为每个必要动作分配时间。",
+      "params": {
+        "early": {
+          "type": "int",
+          "default": 7,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "First pair",
+          "zh_label": "前两镜",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "First pair (4–12 s)",
+          "zh_desc": "前两镜（4–12 s）"
+        },
+        "middle": {
+          "type": "int",
+          "default": 8,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "Middle pair",
+          "zh_label": "中间两镜",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Middle pair (4–12 s)",
+          "zh_desc": "中间两镜（4–12 s）"
+        },
+        "late": {
+          "type": "int",
+          "default": 9,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "Last pair",
+          "zh_label": "末两镜",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Last pair (4–12 s)",
+          "zh_desc": "末两镜（4–12 s）"
+        }
+      },
+      "example": "early: 7\nmiddle: 8\nlate: 9"
+    },
+    "layouts": {
+      "file": "film",
+      "group": "studio",
+      "title": "Cut a route across the pier",
+      "zh": "剪出栈桥上的路线",
+      "desc": "Follow screen position across two views and predict where the eye lands.",
+      "zh_desc": "跨两个视点追踪画面位置，预测观众的视线落点。",
+      "params": {
+        "exit": {
+          "type": "int",
+          "default": 70,
+          "min": 5,
+          "max": 95,
+          "step": 5,
+          "label": "Last position",
+          "zh_label": "前镜位置",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Last position (5–95 %)",
+          "zh_desc": "前镜位置（5–95 %）"
+        },
+        "entry": {
+          "type": "int",
+          "default": 65,
+          "min": 5,
+          "max": 95,
+          "step": 5,
+          "label": "Next position",
+          "zh_label": "后镜位置",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Next position (5–95 %)",
+          "zh_desc": "后镜位置（5–95 %）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "label": "Gap between views",
+          "zh_label": "视点间隔",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Gap between views (0–24 frames)",
+          "zh_desc": "视点间隔（0–24 帧）"
+        }
+      },
+      "example": "exit: 70\nentry: 65\ngap: 6"
+    },
+    "transfer": {
+      "file": "film",
+      "group": "studio",
+      "title": "The handover",
+      "zh": "交出灯芯",
+      "desc": "Coordinate the cart, the travelling light and the beacon in the key shot.",
+      "zh_desc": "在关键镜头中协调小车、移动的光与信标。",
+      "params": {
+        "leave": {
+          "type": "int",
+          "default": 24,
+          "min": 8,
+          "max": 56,
+          "step": 1,
+          "label": "Light leaves",
+          "zh_label": "灯芯离开",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Light leaves (8–56 frames)",
+          "zh_desc": "灯芯离开（8–56 帧）"
+        },
+        "flight": {
+          "type": "int",
+          "default": 36,
+          "min": 12,
+          "max": 48,
+          "step": 1,
+          "label": "Travel",
+          "zh_label": "移动时长",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Travel (12–48 frames)",
+          "zh_desc": "移动时长（12–48 帧）"
+        },
+        "fade": {
+          "type": "int",
+          "default": 12,
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "label": "Afterglow",
+          "zh_label": "余辉",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Afterglow (2–20 frames)",
+          "zh_desc": "余辉（2–20 帧）"
+        }
+      },
+      "example": "leave: 24\nflight: 36\nfade: 12"
+    },
+    "review": {
+      "file": "film",
+      "group": "studio",
+      "title": "A screening with a question",
+      "zh": "带着问题试映",
+      "desc": "Compare two cuts with a small audience and keep uncertainty visible.",
+      "zh_desc": "通过小规模试映比较两版剪辑，同时呈现不确定性。",
+      "params": {
+        "a": {
+          "type": "int",
+          "default": 12,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Understood cut A",
+          "zh_label": "看懂甲版",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Understood cut A (0–20)",
+          "zh_desc": "看懂甲版（0–20）"
+        },
+        "b": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Understood cut B",
+          "zh_label": "看懂乙版",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Understood cut B (0–20)",
+          "zh_desc": "看懂乙版（0–20）"
+        }
+      },
+      "example": "a: 12\nb: 16"
+    },
+    "master": {
+      "file": "film",
+      "group": "studio",
+      "title": "Deliver the six-shot film",
+      "zh": "交付六镜头短片",
+      "desc": "Check a delivery report against the approved cut and protect the final hold.",
+      "zh_desc": "对照获批剪辑核对交付记录，确保最后的停留时长。",
+      "params": {
+        "last": {
+          "type": "int",
+          "default": 120,
+          "min": 48,
+          "max": 168,
+          "step": 1,
+          "label": "Final shot",
+          "zh_label": "末镜时长",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Final shot (48–168 frames)",
+          "zh_desc": "末镜时长（48–168 帧）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 24,
+          "min": 20,
+          "max": 30,
+          "step": 1,
+          "label": "Playback rate",
+          "zh_label": "播放帧率",
+          "unit": "fps",
+          "zh_unit": "fps",
+          "desc": "Playback rate (20–30 fps)",
+          "zh_desc": "播放帧率（20–30 fps）"
+        }
+      },
+      "example": "last: 120\nrate: 24"
+    }
+  }
+}

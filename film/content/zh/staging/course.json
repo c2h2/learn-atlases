@@ -1,0 +1,75 @@
+{
+  "title": "场面调度与运镜",
+  "full_title": "场面调度与运镜",
+  "tagline": "安排前景与背景动作，让观众一眼看懂",
+  "chapters": [
+    {
+      "title": "清晰的剪影",
+      "summary": "纵深调度两个形体，检查投影轮廓的重叠。"
+    },
+    {
+      "title": "跟拍运动主体",
+      "summary": "匹配两种速度，让小车在移动画框中保持位置。"
+    },
+    {
+      "title": "摇镜头有多快？",
+      "summary": "测量每帧转角和画面中央附近的位移。"
+    },
+    {
+      "title": "用视差表现纵深",
+      "summary": "横移摄影机，比较前后两层的画面位移。"
+    },
+    {
+      "title": "规划镜头覆盖",
+      "summary": "组合主镜头、细节与反应镜头，找出漏拍的动作段。"
+    }
+  ],
+  "summary": "小车、灯与渡船争夺画面空间。安排好各自的路径，让观众在摄影机移动时也能看清抉择。",
+  "overview": [
+    "先看单张画面的剪影。摄影机跟随小车时，背景可能滑过小车轮廓，短暂掩盖关键细节。标出问题帧，修改路径或时间。",
+    "规划一次移动拍摄、一次摇摄与一组可交叉剪辑的角度。比较以米计的相对运动和以像素计的银幕运动。撤掉机位前核对动作是否拍全。"
+  ],
+  "outcomes": [
+    "测量剪影重叠量。",
+    "预测跟拍中的构图偏差。",
+    "估算摇摄时画面中心的位移。",
+    "借助视差分开景层。",
+    "找出未被拍到的动作区间。"
+  ],
+  "history": [
+    {
+      "title": "运动的视点",
+      "detail": "茂瑙的《最卑贱的人》成为德国默片运镜的研究范例。把视点路径和演员路径放在一起，便能判断运镜何时开始表现心理。"
+    },
+    {
+      "title": "从摇臂到地面",
+      "detail": "拍摄《奔向光荣》时，斯坦尼康发明人兼操作员加勒特·布朗在摇臂上开始运镜，落地后步行跟拍。安排两种支撑方式之间的过渡也是调度的一部分。"
+    },
+    {
+      "title": "让重复成为调度选择",
+      "detail": "艾伦·克拉克的《大象》反复使用长时间跟拍。不同地点沿用相似的机位关系，路线与时长上的微小变化因此格外显眼。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[默片高峰期](https://www.bfi.org.uk/sight-and-sound/features/peak-silent-cinema)",
+      "authors": "British Film Institute",
+      "note": "追踪文中德国影片的运镜发展。"
+    },
+    {
+      "title": "[十二个斯坦尼康运动镜头](https://www.bfi.org.uk/lists/50-years-steadicam-history-gliding-movement-12-shots)",
+      "authors": "British Film Institute",
+      "note": "比较摄影机与人物谁先谁后，视点最终停在哪里。"
+    },
+    {
+      "title": "[哈斯克尔·韦克斯勒与运动摄影](https://www.bfi.org.uk/lists/haskell-wexler-10-key-films-from-master-cinematographer)",
+      "authors": "British Film Institute",
+      "note": "画出从高视点到跟随人群行走的过渡。"
+    },
+    {
+      "title": "[布局与最终布局](https://www.disneyanimation.com/process/layout/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "把这些调度问题移到虚拟摄影机中。"
+    }
+  ]
+}

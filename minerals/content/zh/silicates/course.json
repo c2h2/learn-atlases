@@ -1,0 +1,80 @@
+{
+  "title": "硅酸盐",
+  "full_title": "硅酸盐结构与常见造岩矿物",
+  "tagline": "四个角怎样构成众多造岩矿物",
+  "summary": "沿氧的共用关系从孤立四面体走到骨架。比较辉石与角闪石，读懂层状堆叠，区分石英与长石，绘制石榴子石成分点。",
+  "overview": [
+    "硅氧四面体角顶的氧可以连接两个中心。这类连接的数量会改变氧计数、需要其他离子补偿的电荷以及结构延伸的方向。",
+    "在两个尺度间来回切换。先用结构图预测比例或方向，再看标本记录，判断该视角能否显示所预期的区别。最后研究一个颜色多样且彼此重叠的矿物族。"
+  ],
+  "outcomes": [
+    "推导每个四面体中心分得的氧数。",
+    "用校准横截面区分单链与双链矿物。",
+    "判读理想黏土矿物和云母叠层的底面间距。",
+    "评价解理、细纹和矿粒颜色提供的证据。",
+    "用三个端元比例标出石榴子石成分。"
+  ],
+  "chapters": [
+    {
+      "title": "角顶上的共用氧",
+      "summary": "转动硅氧四面体，核算桥氧与非桥氧的贡献。"
+    },
+    {
+      "title": "辉石还是角闪石？",
+      "summary": "比较两组解理迹线，观察倾斜视角怎样改变测得的夹角。"
+    },
+    {
+      "title": "云母与膨胀性黏土矿物",
+      "summary": "在高岭石、云母与蒙皂石的虚拟叠层中辨认结构层和底面间距。"
+    },
+    {
+      "title": "花岗岩中的浅色矿粒",
+      "summary": "用带标尺的表面图和逐步出示的观察记录区分石英与两类长石。"
+    },
+    {
+      "title": "石榴子石族的三个端元",
+      "summary": "绘制镁铝、铁铝和锰铝榴石的端元成分点，还原二价位点化学式。"
+    }
+  ],
+  "history": [
+    {
+      "title": "石榴子石结构",
+      "detail": "格奥尔格·门策尔测定石榴子石的晶体结构，成为硅酸盐晶体学早期的重要成果。"
+    },
+    {
+      "title": "硅酸盐结构中的规律",
+      "detail": "到1930年，结构研究已将硅氧比与四面体在链、层和骨架中的排列联系起来。"
+    },
+    {
+      "title": "黏土膨胀为何各不相同",
+      "detail": "玛格丽特·福斯特在美国地质调查局的一份报告中比较成分和可交换离子在黏土膨胀中的作用。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[硅酸盐矿物](https://opentextbc.ca/physicalgeology2ed/chapter/2-4-silicate-minerals/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "追踪共角顶连接如何改变硅酸盐的成分和结构。"
+    },
+    {
+      "title": "[辉石](https://commonminerals.esci.umn.edu/minerals-o-s/pyroxene)",
+      "authors": "University of Minnesota",
+      "note": "比较辉石和角闪石的两组解理夹角。"
+    },
+    {
+      "title": "[黏土成分与膨胀的关系](https://pubs.usgs.gov/publication/ofr5491)",
+      "authors": "Margaret D. Foster, US Geological Survey",
+      "note": "思考层间离子怎样影响水合响应。"
+    },
+    {
+      "title": "[斜长石](https://commonminerals.esci.umn.edu/minerals-o-s/plagioclase-feldspar)",
+      "authors": "University of Minnesota",
+      "note": "了解解理面上细纹的鉴定价值与局限。"
+    },
+    {
+      "title": "[石榴石](https://www.gia.edu/garnet)",
+      "authors": "Gemological Institute of America",
+      "note": "比较石榴石种类、颜色与化学式。"
+    }
+  ]
+}

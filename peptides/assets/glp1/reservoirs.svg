@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <g id="drug" stroke="#5a4189" stroke-width="1.5" fill="#b4a2dc">
+      <path d="m-22 6 12-12 11 9 10 4 12-12" fill="none" stroke-width="5"/>
+      <circle cx="-22" cy="6" r="5"/><circle cx="-10" cy="-6" r="5"/><circle cx="1" cy="3" r="5"/><circle cx="11" cy="7" r="5"/><circle cx="23" cy="-5" r="5"/>
+    </g>
+    <g id="alb" fill="#89c9bc" stroke="#28685e" stroke-width="2">
+      <path d="M-44 1Q-68-33-30-40-16-65 14-37 61-54 47-9 72 10 40 19 30 51 1 34-41 49-36 24-68 23-44 1Z"/>
+      <path d="M-29-40q15 34 30 4t19 27M40 19q-12-24-30-9t-46 14" fill="none" opacity=".7"/>
+    </g>
+  </defs>
+  <path d="M318 12v270" stroke="#afcbc5" stroke-dasharray="4 6" stroke-width="2"/>
+  <g transform="translate(80 100)">
+    <circle r="59" fill="#ffe4bc" stroke="#98613b" stroke-width="2"/>
+    <circle r="55" fill="url(#hatch)"/>
+    <use href="#drug" transform="translate(-11 -27) rotate(25) scale(.8)"/><use href="#drug" transform="translate(26 8) rotate(-65) scale(.8)"/><use href="#drug" transform="translate(-23 13) rotate(-39) scale(.88)"/><use href="#drug" transform="translate(2 38) scale(.83)"/>
+  </g>
+  <path d="M152 99H193" stroke="#196860" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M245 61q-49 17-38 59l10-12 22 32q4 11 20-6l19 7-4-30 16-12q-6-29-23-37l-7 17Z" fill="#f5d7a8" stroke="#966849" stroke-width="2"/>
+  <path d="m219 80 15 15-24 6m47 41-9-22 23-10" fill="url(#hatch)" stroke="#ae7957" stroke-width="2"/>
+  <use href="#drug" transform="translate(246 93) rotate(-24) scale(.7)"/>
+  <use href="#drug" transform="translate(186 170) rotate(-30) scale(.8)"/>
+  <path d="M27 214Q120 185 211 209t86-3v52q-55 25-112-1T27 270Z" fill="#f1b7ad" stroke="#bb6656" stroke-width="2"/>
+  <use href="#drug" transform="translate(92 229) rotate(9)"/><use href="#drug" transform="translate(229 236)"/>
+  <path d="M179 126q-43 21-37 96" stroke="#196860" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <path d="M340 96q104-26 282 8v137q-139-32-282-9Z" fill="#fad7cf" stroke="#bf7768" stroke-width="2"/>
+  <use href="#alb" transform="translate(418 172) rotate(-28)"/>
+  <path d="m417 167 8-7-7-12 7-10-8-9 5-15" stroke="#a05121" stroke-width="4"/>
+  <use href="#drug" x="418" y="110"/>
+  <use href="#drug" x="563" y="126"/>
+  <path d="m564 130 5 10 9-2 4 11 9-3 3 11" stroke="#a05121" stroke-width="4"/>
+  <path d="M468 112h58m0 21h-58" stroke="#196860" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#e39b7c" stroke="#985344" stroke-width="2">
+    <rect x="521" y="189" width="14" height="61" rx="7"/><rect x="539" y="184" width="14" height="62" rx="7"/><rect x="557" y="198" width="14" height="59" rx="7"/><rect x="575" y="187" width="14" height="60" rx="7"/>
+  </g>
+  <path d="M557 141v42" stroke="#196860" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M32 34L68 71" stroke="#12635f" stroke-width="1.6"/><circle cx="32" cy="34" r="15"/><text x="32" y="40" stroke="none" fill="white">1</text>
+    <path d="M244 186L224 120" stroke="#12635f" stroke-width="1.6"/><circle cx="244" cy="186" r="15"/><text x="244" y="192" stroke="none" fill="white">2</text>
+    <path d="M378 49L412 127" stroke="#12635f" stroke-width="1.6"/><circle cx="378" cy="49" r="15"/><text x="378" y="55" stroke="none" fill="white">3</text>
+    <path d="M602 66L582 119" stroke="#12635f" stroke-width="1.6"/><circle cx="602" cy="66" r="15"/><text x="602" y="72" stroke="none" fill="white">4</text>
+  </g>
+</svg>

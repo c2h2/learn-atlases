@@ -1,0 +1,132 @@
+{
+  "slug": "tokens",
+  "title": "Tokenizer engineering",
+  "full_title": "Tokenizer engineering",
+  "area": "data",
+  "level": 1,
+  "order": 30,
+  "prerequisites": [
+    "corpus"
+  ],
+  "next": [
+    "batches"
+  ],
+  "tagline": "Make the representation measurable, reversible and affordable",
+  "chapters": [
+    {
+      "slug": "bytes",
+      "title": "Text, code points and bytes",
+      "summary": "Walk through UTF-8 on an original bilingual report and count the units at each boundary.",
+      "requires": [
+        "corpus/overlap"
+      ]
+    },
+    {
+      "slug": "merges",
+      "title": "Learn byte-pair merges",
+      "summary": "Recount adjacent pairs after each non-overlapping merge in a tiny word list.",
+      "requires": [
+        "tokens/bytes"
+      ]
+    },
+    {
+      "slug": "segment",
+      "title": "Best path through a unigram vocabulary",
+      "summary": "Use dynamic programming to find the lowest-cost segmentation of a short string.",
+      "requires": [
+        "tokens/merges"
+      ]
+    },
+    {
+      "slug": "fertility",
+      "title": "Different tokenizers, same bytes",
+      "summary": "Compare bits per byte and context coverage across two segmentations of the same file.",
+      "requires": [
+        "tokens/segment"
+      ]
+    },
+    {
+      "slug": "vocab",
+      "title": "How large should the vocabulary be?",
+      "summary": "Balance embedding parameters against shorter sequences under a stated compression curve.",
+      "requires": [
+        "tokens/fertility"
+      ]
+    }
+  ],
+  "summary": "A tokenizer is a reversible interface only if its normalisation, boundaries and unknown-input policy allow the original text to be reconstructed.",
+  "overview": [
+    "Start with a byte budget. A visible symbol may occupy several code points and even more bytes. Trace the merges of a small vocabulary and compare the greedy history of those merges with a search for a minimum-cost segmentation.",
+    "Compare two models on exactly the same byte stream. A vocabulary changes the number of predictions, the reach of the context window and the parameter cost of reading and writing words. These quantities can move in opposite directions."
+  ],
+  "outcomes": [
+    "Count UTF-8 bytes and code points.",
+    "Replay a sequence of pair merges.",
+    "Recover a segmentation from backpointers.",
+    "Compare losses per source byte.",
+    "Budget shared and separate embedding tables."
+  ],
+  "history": [
+    {
+      "year": 2015,
+      "title": "Subword merges for rare words",
+      "detail": "Sennrich, Haddow and Birch adapted byte-pair encoding to subword segmentation in neural translation. Their merge rules gave a way to compose less familiar words from known pieces."
+    },
+    {
+      "year": 2018,
+      "title": "More than one segmentation",
+      "detail": "Kudo described subword regularisation using alternative segmentations, including sampling from a unigram model. The best path is just one possible encoding of a sentence."
+    },
+    {
+      "year": 2023,
+      "title": "Measuring token counts across languages",
+      "detail": "Petrov and colleagues compared the number of tokens needed for equivalent material in different languages. Equal token limits can admit very different amounts of text."
+    }
+  ],
+  "references": [
+    {
+      "title": "[UTF-8 FAQ](https://www.unicode.org/faq/utf_bom.html)",
+      "authors": "Unicode Consortium",
+      "note": "Check byte lengths and the distinction between code points and encoding units."
+    },
+    {
+      "title": "[Neural Machine Translation of Rare Words with Subword Units](https://arxiv.org/abs/1508.07909)",
+      "authors": "Rico Sennrich et al.",
+      "note": "Trace the vocabulary-building procedure.",
+      "year": 2015
+    },
+    {
+      "title": "[Subword regularization](https://arxiv.org/abs/1804.10959)",
+      "authors": "Taku Kudo",
+      "note": "Compare minimum cost with sampling a segmentation.",
+      "year": 2018
+    },
+    {
+      "title": "[SentencePiece](https://arxiv.org/abs/1808.06226)",
+      "authors": "Taku Kudo & John Richardson",
+      "note": "Read how whitespace and normalisation fit into an end-to-end interface.",
+      "year": 2018
+    },
+    {
+      "title": "[Language Model Tokenizers Introduce Unfairness Between Languages](https://arxiv.org/abs/2305.15425)",
+      "authors": "Aleksandar Petrov et al.",
+      "note": "Inspect what the study holds constant when comparing languages.",
+      "year": 2023
+    },
+    {
+      "title": "[Unicode text segmentation](https://unicode.org/reports/tr29/)",
+      "authors": "Unicode Consortium",
+      "note": "Examine the difference between a code point and an extended grapheme cluster."
+    },
+    {
+      "title": "[Unicode normalization forms](https://www.unicode.org/reports/tr15/)",
+      "authors": "Unicode Consortium",
+      "note": "Distinguish canonical equivalence from byte equality."
+    },
+    {
+      "title": "[Using the Output Embedding to Improve Language Models](https://arxiv.org/abs/1608.05859)",
+      "authors": "Ofir Press & Lior Wolf",
+      "note": "Compare the roles of shared rows during reading and prediction."
+    }
+  ]
+}

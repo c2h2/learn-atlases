@@ -1,0 +1,93 @@
+{
+  "slug": "expansion",
+  "title": "Cosmic Expansion",
+  "full_title": "Reading the Expansion of the Universe",
+  "area": "cosmic",
+  "level": 4,
+  "order": 90,
+  "prerequisites": [
+    "distances"
+  ],
+  "next": [
+    "cosmos"
+  ],
+  "chapters": [
+    {
+      "slug": "redshift",
+      "title": "A spectrum stretched in transit",
+      "summary": "Match several spectral lines with a common redshift and recover the relative cosmic scale at emission.",
+      "requires": [
+        "distances/cepheids"
+      ]
+    },
+    {
+      "slug": "hubble",
+      "title": "How steep is the Hubble diagram?",
+      "summary": "Fit a local expansion rate and see how peculiar velocities and a shared distance bias affect it.",
+      "requires": [
+        "expansion/redshift"
+      ]
+    },
+    {
+      "slug": "lookback",
+      "title": "Looking back in time",
+      "summary": "Integrate a model expansion history and compare light travel time, comoving distance and angular size distance.",
+      "requires": [
+        "expansion/hubble"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1927,
+      "people": [
+        "Georges Lemaître"
+      ],
+      "title": "Expansion and observations",
+      "detail": "Lemaître linked an expanding relativistic model to galaxy distances and velocities and estimated a rate of expansion."
+    },
+    {
+      "year": 1929,
+      "people": [
+        "Edwin Hubble"
+      ],
+      "title": "A velocity–distance diagram",
+      "detail": "Hubble published a relation between distance estimates and radial velocities for nearby galaxies."
+    },
+    {
+      "year": 1998,
+      "people": [],
+      "title": "Evidence for accelerating expansion",
+      "detail": "Observations of distant Type Ia supernovae began to show that the expansion of the universe had accelerated."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Cosmological Redshift](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/)",
+      "authors": "NASA",
+      "note": "The physical origin of the wavelength stretch."
+    },
+    {
+      "title": "[Dark Energy](https://science.nasa.gov/dark-energy/)",
+      "authors": "NASA",
+      "note": "The role of supernova distances in reconstructing expansion."
+    },
+    {
+      "title": "[Distance measures in cosmology](https://arxiv.org/abs/astro-ph/9905116)",
+      "authors": "David W. Hogg",
+      "note": "Definitions and integrals, including the case of spatial curvature."
+    }
+  ],
+  "overview": [
+    "A single stretched spectrum gives a ratio of scale factors under a cosmological interpretation. A nearby sample with independent distances allows a slope to be fitted. Both measurements are vulnerable to motion within the region observed.",
+    "At larger redshift the expansion rate varied while the light was travelling. Integrating that history in a flat matter-plus-vacuum model yields several useful quantities. Which one belongs in a calculation depends on whether you have a clock, a ruler or a standard candle."
+  ],
+  "outcomes": [
+    "Check a spectral identification against multiple lines.",
+    "Fit a local expansion rate and trace a common calibration error.",
+    "Compare the effect of local motion at different distances.",
+    "Identify the appropriate cosmological distance for an angular-size measurement."
+  ],
+  "tagline": "What does a galaxy’s redshift measure?",
+  "summary": "Use the spacing of spectral lines to recover a redshift, then decide which further evidence is needed to turn that redshift into a distance or a time."
+}

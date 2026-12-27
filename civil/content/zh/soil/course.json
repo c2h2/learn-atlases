@@ -1,0 +1,66 @@
+{
+  "title": "土体与基础",
+  "full_title": "土中应力、基础与沉降",
+  "tagline": "地基如何受力，又会变形多少",
+  "summary": "比较土柱、基础底面的接触与成层土的压缩。通过图解说明为何一个压力数值无法回答这三个问题。",
+  "overview": [
+    "水能分担某点的一部分应力。基础一侧的压力可能更大。在同样的有效应力增量下，软土层比硬土层压缩得更多。共同问题是要讲清楚所说的应力究竟指什么。",
+    "简化模型依赖给定的地下水条件、理想化接触和假定的材料参数。实际勘察需要观测当地地层和地下水，例题均不提供地基承载力的许可值。"
+  ],
+  "outcomes": [
+    "将竖向总应力分成孔隙水压力和有效应力。",
+    "解读地下水位变化时的应力剖面。",
+    "从假定的线性分布计算基底边缘压力。",
+    "统一应力单位后累加各层压缩量。"
+  ],
+  "chapters": [
+    {
+      "title": "水分担了多少压力？",
+      "summary": "追踪总应力、孔隙水压力和有效应力随深度的变化。"
+    },
+    {
+      "title": "基底一侧受压更大时",
+      "summary": "移动合力，找出全接触基底压力模型的适用边界。"
+    },
+    {
+      "title": "大厅下的软弱夹层",
+      "summary": "累加一维应变引起的压缩量，区分沉降量与沉降速率。"
+    }
+  ],
+  "history": [
+    {
+      "title": "太沙基的土力学著作出版",
+      "detail": "卡尔·太沙基出版《以土的物理学为基础的土力学》，把土的物理性质与基础研究结合起来。"
+    },
+    {
+      "title": "哈佛大学的基础工程会议",
+      "detail": "第一届国际土力学与基础工程会议汇集了理论研究与现场经验。"
+    },
+    {
+      "title": "观测法",
+      "detail": "拉尔夫·佩克在兰金讲座中讨论怎样用观测和预定的应对措施处理岩土工程的不确定性。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[地基中的竖向应力](https://environment.uwe.ac.uk/geocal/SoilMech/stresses/stresses.htm)",
+      "authors": "University of the West of England",
+      "note": "对比静水孔压与上覆土体产生的应力。"
+    },
+    {
+      "title": "[基底压力与偏心距](https://rosap.ntl.bts.gov/view/dot/41533/dot_41533_DS1.pdf#page=87)",
+      "authors": "Federal Highway Administration",
+      "note": "研究线性接触压力图背后的假定。"
+    },
+    {
+      "title": "[固结](https://environment.uwe.ac.uk/geocal/SoilMech/consol/soilcons.htm)",
+      "authors": "University of the West of England",
+      "note": "观察受压土层随时间排水的过程。"
+    },
+    {
+      "title": "[观测法](https://www.issmge.org/committees/technical-committees/applications/observational-method)",
+      "authors": "ISSMGE",
+      "note": "了解测量为何须与应对方案配合。"
+    }
+  ]
+}

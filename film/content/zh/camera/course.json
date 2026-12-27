@@ -1,0 +1,75 @@
+{
+  "title": "摄影机与镜头",
+  "full_title": "摄影机与镜头",
+  "tagline": "理解焦距、视点、焦点和曝光之间的关系",
+  "chapters": [
+    {
+      "title": "焦距与视场角",
+      "summary": "改变感光面宽度和焦距，比较水平视场。"
+    },
+    {
+      "title": "移动变焦",
+      "summary": "移动摄影机同时调整焦距，保持主体大小，观察背景变化。"
+    },
+    {
+      "title": "跟焦与焦点转移",
+      "summary": "在小车和灯塔之间移动对焦平面，测量离焦模糊。"
+    },
+    {
+      "title": "曝光时间与运动模糊",
+      "summary": "把快门角换算成时间，计算移动边缘的像素拖影。"
+    },
+    {
+      "title": "平衡曝光档位",
+      "summary": "跟踪光圈、曝光时间和中性灰滤镜对相对进光量的影响。"
+    }
+  ],
+  "summary": "把栈桥装进画框，让小车清晰可辨，再决定一次曝光要记录多少车轮转动。",
+  "overview": [
+    "先让两种画幅的视场一致，再移动摄影机。地平线上高度几乎不变的灯塔有助于分辨裁切和移动机位的差异。选择焦距之前，先画出几何关系。",
+    "把选择换算成焦点标记、曝光时间与光量预算。用运动主体试拍，静止测试图可能十分清晰，却无法揭示动作难以辨认的问题。"
+  ],
+  "outcomes": [
+    "计算水平视场角。",
+    "区分视点和放大率。",
+    "估计两个平面的离焦量。",
+    "将快门角换算为曝光时间。",
+    "用挡数平衡曝光变化。"
+  ],
+  "history": [
+    {
+      "title": "从拍摄到放映",
+      "detail": "六月，卢米埃尔兄弟在里昂演示电影机。与会代表在被拍摄后不久就能在银幕上看到自己。摄取和展示视图属于同一流程。"
+    },
+    {
+      "title": "快门中的反光镜",
+      "detail": "阿莱的 35 毫米摄影机采用旋转反光快门。通过拍摄镜头直接取景，摄影师可以从胶片记录的视点判断构图与焦点。"
+    },
+    {
+      "title": "电子成像链",
+      "detail": "阿莱展示量产的 ALEXA 摄影机。数字流程中，记录的传感器信号、现场处理过的监看画面和最终显示画面可能以三种方式表现同一次曝光。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[卢米埃尔兄弟](https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography/)",
+      "authors": "National Science and Media Museum",
+      "note": "比较早期演示及其观众实际看到的内容。"
+    },
+    {
+      "title": "[阿莱 35 毫米摄影机系列](https://www.arri.com/en/learn/legacy-analog-cameras/older-arriflex-cameras/arriflex-35-series)",
+      "authors": "ARRI",
+      "note": "追踪经过反光快门的光路。"
+    },
+    {
+      "title": "[ALEXA 简史](https://www.arri.com/resource/blob/212162/99e14a680bd1169f68e7ae204eabca05/alexa-10-years-fdt-special-edition-data.pdf)",
+      "authors": "Jon Fauer",
+      "note": "找出现场监看和记录选择的联系。"
+    },
+    {
+      "title": "[电影制作者实用参考指南](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf)",
+      "authors": "Kodak",
+      "note": "用镜头与曝光章节核对单位与假设。"
+    }
+  ]
+}

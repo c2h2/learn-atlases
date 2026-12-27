@@ -34,18 +34,18 @@ continuous at $x = \xi$, with the first derivative jumping from $G'(\xi^-) = (L 
 For $x \ne \xi$, the equation $-G'' = 0$ requires $G$ to be linear in each region, and the two linear pieces are $G = a x + b$ for $x < \xi$ and $G = c x + d$ for $x > \xi$. The boundary conditions, $G(0, \xi) = 0$ and $G(L, \xi) = 0$, give $b = 0$ and $c L + d = 0$. The continuity at $x = \xi$, required because $G$ is the limit of a response to a finite (not infinite) force, and the $-G'' = \delta$ has no step in $G$ (a step in $G$ would give a delta in $G'$, and a double delta in $G''$, which the equation does not have), gives $a \xi = c \xi + d$, and the jump condition, the integral form of the equation $-G'' = \delta$ over a small interval around $\xi$, gives $- [G'(\xi^+) - G'(\xi^-)] = 1$, i.e. $G'(\xi^+) - G'(\xi^-) = -1$, i.e. $c - a = -1$, i.e. $a = c + 1$. The four equations, $b = 0$, $c L + d = 0$, $a \xi = c \xi + d$, $a = c + 1$, solve: $d = -c L$, $a \xi = c(\xi - L)$, $(c + 1) \xi = c(\xi - L)$, $c \xi + \xi = c \xi - c L$, $\xi = - c L$, $c = -\xi/L$… the clean solution is $a = (L - \xi)/L \cdot L/L \cdot ... $ directly: $c = -\xi/L$… wait, $d = -c L = \xi$… the direct solve, $a = c + 1$, $a \xi + c L = 0$ (the continuity and the $G(L) = 0$ combined, $a \xi = c \xi - c L$), so $(c + 1) \xi + c L = 0$, $c(\xi + L) = -\xi$, $c = -\xi/(\xi + L) \cdot ... $ this is overcomplicated; the clean computation, with $b = 0$ and $d = -c L$: continuity, $a \xi = c \xi - c L = c(\xi - L)$, so $a = c(\xi - L)/\xi$. Jump, $c - a = -1$: $c - c(\xi - L)/\xi = -1$, $c[1 - (\xi - L)/\xi] = -1$, $c[L/\xi] = -1$… the arithmetic: $1 - (\xi - L)/\xi = (\xi - \xi + L)/\xi = L/\xi$, so $c \cdot L/\xi = -1$, $c = -\xi/L$… $c = -\xi L/L \cdot 1/L$… directly, $c = -\xi/L$ gives $d = -c L = \xi$, and $a = c + 1 = 1 - \xi/L = (L - \xi)/L$, and the continuity, $a \xi = (L - \xi)\xi/L$ and $c \xi + d = -\xi + \xi = 0 \cdot ... $ check: $c \xi + d = (-\xi/L)\xi + \xi = \xi(1 - \xi/L) = \xi(L - \xi)/L = a \xi$, consistent. So $G = a x = x (L - \xi)/L$ for $x < \xi$, and $G = c x + d = x(-\xi/L) + \xi \cdot ... $ the second piece, $G = c x + d = -\xi x/L + \xi = \xi(L - x)/L$ for $x > \xi$, and the two pieces together are the stated form. The reciprocity, $G(x, \xi) = G(\xi, x)$, is immediate from the form: swap $x$ and $\xi$, the $x \le \xi$ piece gives $\xi(L - x)/L$, the $x \ge \xi$ piece of the swapped, and the two are the same function of the two variables, the product of the nearer argument and the complement of the farther, divided by $L$, and the symmetry is manifest.
 :::
 
-The physics content of the Green's function of the string is the deflection under a load. A string, of tension $T$, lateral displacement $u$, in the small-deflection approximation, satisfies $T u'' = -f$, the lateral force density $f$ (the sign convention, $-u'' = f/T \cdot ... $ directly, the equation is $T u'' + f = 0$… the clean form, with $u'' = 0$ for $f = 0$ between the loads, and the $T u'' = -f$ as the loaded equation, with $f$ the force per unit length, downward positive, matching the $-d^2/dx^2$ with the $f/T$ as the effective load). The deflection is $u(x) = \int_0^L G(x, \xi) f(\xi)\, d\xi / T \cdot T/T \cdot ... $ directly, with the $T u'' = -f$ equation, $u = \int G f/T$… the $T$ is absorbed in the definition of $f$ as the force per unit length per unit tension, or kept explicit in the $u = \frac{1}{T} \int G f\, d\xi$, and the two are the same, the tension setting the scale, the content of the string as the spring with a continuous distributed mass, and the Green's function as the deflection per unit load, the compliance of the continuous string, in the same sense as the $1/k$ of the point spring in [[oscillations/simple-harmonic]].
+Take downward deflection $u$ and load per unit length $f$ as positive. A string under constant tension $T$ satisfies $-Tu''=f$ in the small-slope approximation. Since [[#eq-string-g]] solves the problem for $-d^2/dx^2$, use the load divided by $T$.
 
 ::: example Deflection under a point load {#ex-point}
 A string, $L = 1\,\mathrm{m}$, tension $T = 100\,\mathrm{N}$, is loaded by a $F = 2\,\mathrm{N}$ point force, downward, at the midpoint, $\xi = L/2$. Find the deflection at the midpoint, and at a quarter point, $x = L/4$.
 ::: solution
-The load, in the $f$ per unit length, is $f(\xi) = F \delta(\xi - L/2) \cdot ... $ directly, the point load is the $f(\xi) = F \delta(\xi - L/2)$, with the $F = 2\,\mathrm{N}$, and the deflection is
+The load per unit length is $F\delta(\xi-L/2)$. The delta selects the midpoint response in [[#eq-super]].
 
 $$
 u(x) = \frac{1}{T} \int_0^L G(x, \xi) F \delta(\xi - L/2)\, d\xi = \frac{F}{T}\, G(x, L/2).
 $$
 
-The Green's function, at $\xi = L/2$, is $G(x, L/2) = x (L - L/2)/L = x/2 \cdot ... $ for $x \le L/2$, and $G(x, L/2) = (L/2)(L - x)/L = (L - x)/2 \cdot L/L$… the clean expression, $G(x, L/2) = \min(x, L - x)/2 \cdot ... $ directly, with $L = 1$: $G(x, 1/2) = \min(x, 1/2) \cdot (1 - \max(x, 1/2))/1 \cdot ... $ the two pieces, $G = x/2$ for $x \le 1/2$, and $G = (1 - x)/2 \cdot 1/1 \cdot 1 = (1-x)/2$ for $x \ge 1/2$, i.e. $G(x, 1/2) = \min(x, 1 - x)/2 \cdot 1 \cdot ... $ the clean form, $G(x, L/2) = \min(x, L - x)/2$ for $L = 1$… $G(x, 1/2)$, at $x = 1/2$: $G = (1/2)(1/2) = 1/4$. At $x = 1/4$: $G = (1/4)(1/2) = 1/8$. The deflections, with $F/T = 2/100 = 0.02$:
+For this source, $G(x,L/2)$ is $x/2$ on the left half and $(L-x)/2$ on the right. At the midpoint and the quarter point its values are $L/4$ and $L/8$. Since $F/T=0.02$, we obtain
 
 $$
 u(1/2) = 0.02 \times 1/4 = 5 \times 10^{-3}\,\mathrm{m} = 5\,\mathrm{mm}, \qquad
@@ -65,19 +65,13 @@ $$
 \int_0^L G(x, \xi)\, d\xi = \int_0^x \frac{\xi (L - x)}{L}\, d\xi + \int_x^L \frac{x (L - \xi)}{L}\, d\xi.
 $$
 
-The first: $(L - x)/L \cdot x^2/2$. The second: $x/L \cdot [(L \xi - \xi^2/2)]_x^L \cdot (-1) = x/L [ - (L^2 - L^2/2) + (L x - x^2/2) ] = x/L [ -L^2/2 + L x - x^2/2 ] \cdot ... $ the clean evaluation, $\int_x^L (L - \xi) d\xi = [L \xi - \xi^2/2]_x^L = (L^2 - L^2/2) - (L x - x^2/2) = L^2/2 - L x + x^2/2$. So the total is
+The two integrals are $(L-x)x^2/(2L)$ and $x(L-x)^2/(2L)$. Combining them gives
 
 $$
-\int_0^L G\, d\xi = \frac{(L - x)x^2 + x(L^2/2 - L x + x^2/2)}{L} = \frac{L x^2 - x^3 + x L^2/2 - L x^2 + x^3/2}{L} = \frac{x L^2/2 - L x^2/2 + x^3/2 - x^3/2 \cdot ... }{L} \cdot ...
+\int_0^L G(x,\xi)\,d\xi=\frac{x(L-x)}{2L}\big[x+(L-x)\big]=\frac{x(L-x)}2.
 $$
 
-The clean expression, with $L = 1$: the integral is $x^2/2 \cdot (1 - x) + x(1/2 - x + x^2/2) \cdot ... $ directly, $\int_0^1 G(x, \xi) d\xi$, with $G(\xi \le x) = \xi(1 - x)$ and $G(\xi \ge x) = \xi_{\text{load}}... $ the two pieces, $\int_0^x \xi(1 - x)\, d\xi = (1 - x) x^2/2$, and $\int_x^1 x(1 - \xi)\, d\xi = x(1 - x^2/2)/2 \cdot ... $ $\int_x^1 (1 - \xi) d\xi = 1 - x - (1 - x^2)/2 \cdot ... $ directly, $[ \xi - \xi^2/2 ]_1^x \cdot (-1) \cdot ... $ the direct evaluation, $\int_x^1 (1 - \xi)\, d\xi = [ \xi - \xi^2/2 ]_x^1 \cdot (-1) \cdot (1/1) = (1/2 - (x - x^2/2)) = 1/2 - x + x^2/2$. So the total, with the $x$ factor on the second:
-
-$$
-\int_0^1 G(x, \xi)\, d\xi = (1 - x) \frac{x^2}{2} + x \left( \frac{1}{2} - x + \frac{x^2}{2} \right) = \frac{x^2}{2} - \frac{x^3}{2} + \frac{x}{2} - x^2 + \frac{x^3}{2} = \frac{x}{2} - \frac{x^2}{2} = \frac{x(1 - x)}{2}.
-$$
-
-The deflection is $u(x) = \frac{f}{T} \frac{x(1 - x)}{2}$, a parabola, and the maximum is at $x = 1/2$, $u(1/2) = \frac{f}{T} \frac{1}{8} = (10/100) \cdot 1/8 = 10^{-2}/8 \cdot ... $ directly, $f/T = 0.1$, $u(1/2) = 0.1 \times 1/8 = 0.0125\,\mathrm{m} = 12.5\,\mathrm{mm}$. The shape is the parabola, the standard result for a uniformly loaded string, and the content is the superposition [[#eq-super]] of the point responses, integrated over the load, giving the same result as the direct integration of $T u'' = -f$ with the boundary conditions, the two methods agreeing, the Green's function being the kernel of the same solution.
+The deflection $u(x)=fx(L-x)/(2T)$ is a parabola with its maximum at the midpoint. Here $u(L/2)=fL^2/(8T)=10/800\,\mathrm m=12.5\,\mathrm{mm}$. As a check, differentiating twice gives $-Tu''=f$ and the ends remain fixed.
 :::
 :::
 
@@ -118,7 +112,7 @@ For $t \ne \tau$, $G$ satisfies the homogeneous equation $G'' + \omega_0^2 G = 0
 :::
 
 ::: example Impulse response, and a short force {#ex-impulse}
-The oscillator, $\omega_0 = 2\,\mathrm{rad/s}$, quiescent at $t = 0$, is given an impulse: a force $f(t) = F_0 \delta(t - t_0)$, $t_0 = 1\,\mathrm{s}$, $F_0 = 4\,\mathrm{N \cdot s}$ (the units of the impulse, force times time, the change of momentum). Find $y(t)$ for $t > t_0$.
+An oscillator of mass $1\,\mathrm{kg}$ and angular frequency $\omega_0=2\,\mathrm{rad/s}$ starts at rest at equilibrium. A force $F_0\delta(t-t_0)$ delivers an impulse $F_0=4\,\mathrm{N\,s}$ at $t_0=1\,\mathrm s$. Find $y(t)$ for $t>t_0$. Use force per unit mass on the right of the equation of motion.
 ::: solution
 $y(t) = \int G(t, \tau) F_0 \delta(\tau - t_0)\, d\tau = F_0\, G(t, t_0)$ (with $t > t_0$, the $H$ is $1$), and $G(t, t_0) = \frac{\sin \omega_0 (t - t_0)}{\omega_0}$, so
 
@@ -134,7 +128,7 @@ The driven case, $y'' + \omega_0^2 y = F_0 \cos \omega t$, with the oscillator q
 
 ## The Helmholtz Green's function, in one dimension
 
-The wave equation, in its frequency form, is the **Helmholtz equation**, $u'' + k^2 u = -f$, with $k = \omega/c$ for the wave in the one-dimensional medium, and the Green's function of the Helmholtz equation, on the whole line (no boundary), is the outgoing-wave Green's function, the response to the point source with the outgoing-wave boundary condition, the waves moving away from the source, and the same mathematics as the outgoing boundary condition in the scattering theory, which is the content of the later field and quantum courses.
+In one dimension the frequency-domain wave equation takes the **Helmholtz** form $u''+k^2u=-f$, with $k=\omega/c>0$. We define $G$ for a positive delta on the right. For the source $-f$, the outgoing solution is therefore $u(x)=-\int G(x,\xi)f(\xi)\,d\xi$.
 
 ::: proposition One-dimensional Helmholtz Green's function {#prop-helm}
 The outgoing Green's function of $d^2/dx^2 + k^2$, on the whole line, with the outgoing-wave boundary condition (waves moving away from the source), is
@@ -142,52 +136,47 @@ The outgoing Green's function of $d^2/dx^2 + k^2$, on the whole line, with the o
 $$
 G(x, \xi) = \frac{e^{i k |x - \xi|}}{2 i k},
 $$ {#eq-helm-g}
-with the outgoing condition, $G \sim e^{i k x}/(2ik)$ as $x \to +\infty$ (the wave moving in $+x$, the $e^{i k x} e^{-i\omega t}$ convention, the phase decreasing in $t$ for fixed $x$ in the $+x$ direction as the wave moves on), and $G \sim e^{-i k x}/(2ik)$ as $x \to -\infty$ (the wave moving in $-x$, the mirror image).
+With time factor $e^{-i\omega t}$ the spatial factors $e^{ik(x-\xi)}$ for $x>\xi$ and $e^{ik(\xi-x)}$ for $x<\xi$ describe waves travelling away from $\xi$.
 :::
 
-The verification is the direct substitution, with the $|x - \xi|$ giving the kink at $x = \xi$, the $G'$ jump of $1$ there, matching the $\delta$ in $G'' + k^2 G = \delta$ (the $G''$ of the $e^{ik|x|}$ is the $-k^2 e^{ik|x|}$ plus the delta from the kink, and the two combine to the $\delta$), and the content is the same as the string Green's function, with the exponential replacing the linear, and the $1/(2ik)$ replacing the $1/L$, and the two are the same mathematics, the point response, the superposition, the causality (the outgoing being the frequency-domain version of the time-domain causality, the two being the same in the $e^{-i\omega t}$ convention), and the Green's function of the Helmholtz equation is the kernel of the scattered wave in the one-dimensional scattering, and the three-dimensional version is the content of the wave and the scattering course, and the quantum course, with the $k$ as the wave number of the free particle, and the $1/(4\pi|x - \xi|)$ as the three-dimensional free-space Green's function, as the next section states.
+Away from $\xi$ we have $G''=-k^2G$. The derivative is $-1/2$ immediately to the left and $1/2$ immediately to the right. Since $G$ is continuous, this jump adds just one delta to $G''$, giving $G''+k^2G=\delta(x-\xi)$.
 
-::: example One-dimensional scattering from a delta potential {#ex-scatter}
-A wave, $u = e^{ikx} + u_{\text{scat}}$, incident from the left on a delta "potential", the $-f = -\lambda \delta(x)$ in the equation $u'' + k^2 u = -\lambda \delta(x)$, with $\lambda$ a real constant. Find the transmitted and the reflected waves.
+::: example An incident wave and a prescribed point source {#ex-scatter}
+A wave $e^{ikx}$ is incident from the left and a point source produces the forcing $-\lambda\delta(x)$ in $u''+k^2u=-\lambda\delta(x)$. Find the left and right outgoing amplitudes.
 ::: solution
-The equation is $u'' + k^2 u = -\lambda \delta(x)$, with the $u = u_{\text{inc}} + u_{\text{scat}}$, and the $u_{\text{scat}}$ is the outgoing wave, $u_{\text{scat}} = A e^{ik|x|} \cdot ... $ directly, the solution, with the $G$ of [[#eq-helm-g]], is $u = e^{ikx} - \lambda G$, and the $G$ is $\frac{e^{ik|x|}}{2ik}$, so
+The incident wave obeys the homogeneous equation. The point source adds $-\lambda G(x,0)$ by [[#eq-helm-g]], so
 
 $$
 u(x) = e^{ikx} - \frac{\lambda}{2 i k} e^{i k |x|}.
 $$
 
-For $x > 0$, $u = e^{ikx} - \frac{\lambda}{2 i k} e^{ikx} = \left(1 - \frac{\lambda}{2 i k}\right) e^{ikx}$, the transmitted wave, with the amplitude $t = 1 - \lambda/(2ik)$. For $x < 0$, $u = e^{ikx} - \frac{\lambda}{2 i k} e^{-ikx}$, the incident plus the reflected, with the reflected amplitude $r = -\lambda/(2 i k) = i \lambda/(2k) \cdot ... $ directly, $r = -\lambda/(2ik)$, and the transmission $t = 1 - \lambda/(2 i k)$. The consistency conditions are the continuity of $u$ at $x = 0$, $u(0^-) = u(0^+)$, which gives $1 + r = t$, i.e. $t - r = 1$ (satisfied: $1 + i\lambda/2k - i\lambda/2k = 1$), and the conservation of the wave power (for the real $\lambda$), $|t|^2 - |r|^2 = 1$: with $t = 1 + i\lambda/(2k)$, $|t|^2 = 1 + \lambda^2/(4k^2)$, and $r = i\lambda/(2k)$, $|r|^2 = \lambda^2/(4k^2)$, so $|t|^2 - |r|^2 = 1$, as required. The content is the one-dimensional scattering: the coefficients $t$ and $r$ are the amplitudes of the outgoing and the returning waves, the $G$ of [[#eq-helm-g]] is the kernel of the scattered wave, and the three-dimensional version is the partial-wave expansion of the quantum course, with the $1/(4\pi|x - \xi|)$ as the three-dimensional outgoing Green's function and the scattering amplitude as the far-field coefficient of the outgoing wave, the same mathematics at the two dimensions
+To the right, $u=t e^{ikx}$ with $t=1-\lambda/(2ik)$. To the left, $u=e^{ikx}+r e^{-ikx}$ with $r=-\lambda/(2ik)$. Hence $t=1+r$ and $u'(0^+)-u'(0^-)=2ikr=-\lambda$. A prescribed source can supply energy. A passive delta potential would instead give a forcing proportional to $u(0)$ and a different amplitude equation.
 :::
 :::
 
 ## The three-dimensional free-space Green's function: the $1/r$ potential
 
-The Poisson equation in three dimensions, $-\nabla^2 \Phi = \rho/\varepsilon_0$ for the electrostatic potential and $\nabla^2 \Phi = -\rho_g/G_{\text{grav}}$ for the gravitational, in the form $-\nabla^2 \Phi = f$, has, in free space (no boundary), the Green's function $G(\mathbf{x}, \xi) = 1/(4\pi |\mathbf{x} - \xi|)$, the $1/r$ potential, and the potential is the superposition of the point-source potentials:
+For $-\nabla^2\Phi=f$ in three dimensions with the potential vanishing at infinity, the free-space Green's function is $G(\mathbf{x},\xi)=1/(4\pi\lvert\mathbf{x}-\xi\rvert)$. Superposition for a localized source gives
 
 $$
 \Phi(\mathbf{x}) = \int G(\mathbf{x}, \xi)\, f(\xi)\, d^3 \xi = \frac{1}{4\pi} \int \frac{f(\xi)}{|\mathbf{x} - \xi|}\, d^3 \xi,
 $$
 
-which is the standard result, the $1/r$ potential of the point source, and the electrostatic and the gravitational potential as the two physical examples, with the $f = \rho/\varepsilon_0$ or $f = \rho_g/\varepsilon_0 \cdot 4\pi G$ as the source, and the $G = 1/(4\pi r)$ as the kernel, and the content is the same as the one-dimensional string Green's function, with the $1/r$ replacing the $x(L - \xi)/L$, and the two are the same mathematics, the point response and the superposition, in the one and the three dimensions, and the $1/r$ is the content of the inverse-square force, and the force being the gradient of the potential, and the two combined being the $1/r^2$ force law, as the electrostatics course [[electrodynamics/electrostatics]] and the gravitation course work out.
+For electrostatics, $f=\rho/\varepsilon_0$, where $\rho$ is charge density. For Newtonian gravity with acceleration $-\nabla\Phi$, use $f=-4\pi G_{\rm grav}\rho_m$, where $\rho_m$ is mass density. A point mass $M$ then gives $\Phi=-G_{\rm grav}M/r$.
 
-The verification that $-\nabla^2 (1/r) = \delta(\mathbf{x})$, in the distribution sense, is the standard one: for $r \ne 0$, $\nabla^2 (1/r) = 0$ (the direct computation, in spherical coordinates, the $\frac{1}{r^2} \partial_r (r^2 \partial_r (1/r)) = \frac{1}{r^2} \partial_r (-r) \cdot ... $ directly, $\partial_r (1/r) = -1/r^2$, $r^2 \partial_r (1/r) = -1$, $\partial_r(-1) = 0$, so $\nabla^2(1/r) = 0$ for $r > 0$), and the flux of $\nabla(1/r)$ through a small sphere around the origin is $-\nabla^2(1/r) \cdot ... $ the divergence theorem, $\int_{\text{small sphere}} \boldsymbol{\nabla}(1/r) \cdot d\mathbf{S} = \nabla(1/r) \cdot (\hat{\mathbf{r}} r^2 \cdot 4\pi) \cdot ... $ directly, $\nabla(1/r) = -\hat{\mathbf{r}}/r^2$, and the flux is $\int (-\hat{\mathbf{r}}/r^2) \cdot \hat{\mathbf{r}} r^2 d\Omega = -\int d\Omega = -4\pi$, and the $-\nabla^2 (1/r) = \delta$ gives the flux $-4\pi \cdot ... $ the sign: $-\nabla^2 (1/r) = \delta$ requires $\int_{\text{small}} -\nabla^2(1/r) dV = 1$, i.e. $-\int_{\text{small sphere}} \nabla(1/r) \cdot d\mathbf{S} = 1$, i.e. $-\int (-\hat{\mathbf{r}}/r^2) \cdot \hat{\mathbf{r}} r^2 d\Omega = 4\pi = 1 \cdot ... $ the $1/(4\pi)$ normalisation, $G = 1/(4\pi r)$, gives $-\nabla^2 G = \delta$, with the flux $-1$, or the clean statement, $G = 1/(4\pi r)$ is the Green's function, and the verification is the standard, and the content is the $1/r$ as the free-space point response, and the superposition as the general potential.
+To check the normalization let $r$ be distance from the source. The Laplacian of $1/r$ vanishes for $r>0$. The outward flux of $-\nabla(1/r)$ through a sphere of radius $r$ centred on the source is $4\pi r^2/r^2=4\pi$. Thus $-\nabla^2(1/r)=4\pi\delta^3(\mathbf{x})$ for a source at the origin, and dividing by $4\pi$ gives the unit response.
 
 ::: example The potential of a finite line charge, from the Green's function {#ex-line}
 A line charge, of total charge $Q$, uniform, from $z = -L/2$ to $z = L/2$, on the $z$-axis. Find the potential at a point on the axis, at $z$, using the superposition [[#eq-super]] in three dimensions, with the $f(\xi) = \lambda \delta(x') \delta(y')$ (the line) and the $G = 1/(4\pi r)$.
 ::: solution
-The line charge density is $\lambda = Q/L$, and the potential at $(0, 0, z)$ is
+The charge per unit length is $\lambda=Q/L$. For an observation point outside the segment, $\lvert z\rvert>L/2$, symmetry lets us evaluate the integral with $\lvert z\rvert$ in place of $z$.
 
 $$
-\Phi(z) = \frac{1}{4\pi \varepsilon_0} \int_{-L/2}^{L/2} \frac{\lambda\, dz'}{|z - z'|} \cdot \varepsilon_0/\varepsilon_0 \cdot ...
+\Phi(z)=\frac{\lambda}{4\pi\varepsilon_0}\int_{-L/2}^{L/2}\frac{dz'}{\lvert z-z'\rvert}
+=\frac{\lambda}{4\pi\varepsilon_0}\ln\frac{\lvert z\rvert+L/2}{\lvert z\rvert-L/2}.
 $$
 
-directly, with the $f = \rho/\varepsilon_0$ and the $\rho = \lambda \delta(x')\delta(y')$ (the line on the axis), and the superposition,
-
-$$
-\Phi(z) = \int G(\mathbf{x}, \xi) \frac{\rho(\xi)}{\varepsilon_0} d^3 \xi = \frac{\lambda}{4\pi \varepsilon_0} \int_{-L/2}^{L/2} \frac{dz'}{|z - z'|},
-$$
-
-which diverges at $z' = z$ (the on-axis potential of a finite line charge diverges at the line, the $1/|z - z'|$ not integrable at the singularity), and the content is the $1/r$ Green's function in the three dimensions, with the divergence at the source line, the same as the electrostatics course works out, and the potential of the finite line charge, off-axis, is the standard integral, and the content here is the superposition [[#eq-super]], with the $G = 1/(4\pi r)$ as the kernel, and the line charge as the source, and the two combined being the potential, and the electrostatics course [[electrodynamics/electrostatics]] works out the standard cases, the point, the line (off-axis), the ring, and the disk, all by the same superposition, and the $G$ as the kernel, and this chapter's content is the one-dimensional and the causal and the Helmholtz cases, the three being the same mathematics, the point response and the superposition, in the three settings, the spatial boundary, the time, and the frequency.
+For $\lvert z\rvert\gg L$ this approaches $Q/(4\pi\varepsilon_0\lvert z\rvert)$. On the charged segment itself, including either endpoint, the integral for a nonzero ideal line charge diverges logarithmically.
 :::
 :::
 
@@ -217,7 +206,7 @@ A recurring error in the Green's function computation is the sign of the jump of
 - The Green's function $G(x, \xi)$ of $L u = f$ is the response to the point source $\delta(x - \xi)$, and the general response is the superposition [[#eq-super]], the two statements being the content of the method, and the verification is the linearity of $L$ and the sifting of the delta.
 - The string Green's function [[#eq-string-g]] is the piecewise linear tent, with the kink at the source, the derivative jump of $-1$, and the reciprocity $G(x, \xi) = G(\xi, x)$.
 - The causal Green's function of the oscillator [[#eq-causal]] is the free oscillation, zero before the force and the $\sin$ after, and the response is the superposition over the force history, the time-domain kernel of the resonance and the driven-oscillator course.
-- The one-dimensional Helmholtz Green's function [[#eq-helm-g]] is the outgoing wave, and the scattering from the delta potential is the same mathematics, with the $t$ and the $r$ as the coefficients of the outgoing wave.
+- The one-dimensional Helmholtz Green's function [[#eq-helm-g]] describes outgoing waves on both sides of a point source.
 - The three-dimensional free-space Green's function is $1/(4\pi r)$, the $1/r$ potential, and the superposition gives the electrostatic and the gravitational potential, the same mathematics, the point response and the superposition, in the one and the three dimensions.
 - The jump condition, with the $p(x)$ and the sign, is the diagnostic of the sign convention, and the two signs are the two physical cases, the spring and the oscillator, the same mathematics.
 :::
@@ -276,7 +265,7 @@ $y(t) = \frac{F_0}{\omega_0} \sin \omega_0 (t - t_0) = 3 \sin(2 - 0.5) \cdot 1 \
 Show that the $G$ of the one-dimensional Helmholtz [[#eq-helm-g]] satisfies $G'' + k^2 G = \delta(x - \xi)$, by computing $G''$ in the distribution sense, with the kink at $x = \xi$ giving the delta.
 hint="G = e^{ik(x-xi)}/(2ik) for x > xi, e^{ik(xi-x)}/(2ik) for x < xi; G' jumps by 1 at xi; the G'' is -k^2 G plus the delta from the jump."
 ::: solution
-For $x > \xi$, $G = e^{ik(x - \xi)}/(2ik)$, $G' = k e^{ik(x - \xi)}/(2ik) = e^{ik(x - \xi)}/2$, $G'' = ik e^{ik(x - \xi)}/2 = -k^2 G \cdot ... $ directly, $G'' = ik G' = ik e^{ik(x-\xi)}/2 = -k^2 G$ (since $G = e^{ik(x-\xi)}/(2ik)$, $-k^2 G = -k^2 e^{ik(x-\xi)}/(2ik) = -k e^{ik(x-\xi)}/2 \cdot i/i \cdot ... $ the clean check, $G''/G = (ik)^2 = -k^2$, so $G'' = -k^2 G$ for $x > \xi$. Similarly, for $x < \xi$, $G'' = -k^2 G$. At $x = \xi$, $G'$ jumps: $G'(\xi^+) = e^0/2 = 1/2$, $G'(\xi^-) = (k e^{ik(\xi - \xi)}/(2ik)) \cdot (-1)$… the second piece, $G = e^{ik(\xi - x)}/(2ik)$, $G' = -ke^{ik(\xi-x)}/(2ik) = -e^{ik(\xi-x)}/2$, at $x = \xi$: $G'(\xi^-) = -1/2$. The jump is $1/2 - (-1/2) = 1$, and $G''$ has the delta $1 \cdot \delta(x - \xi)$ plus the $-k^2 G$ on both sides, so $G'' + k^2 G = \delta(x - \xi)$, as required. The outgoing condition, $G \sim e^{ikx}/(2ik)$ as $x \to +\infty$, is the wave moving in $+x$, the $e^{-i\omega t}$ convention, and the mirror for $x \to -\infty$, the two being the outgoing, away from the source, the content of the [[#prop-helm]] proof.
+For $x>\xi$ we have $G'=e^{ik(x-\xi)}/2$. For $x<\xi$ we have $G'=-e^{ik(\xi-x)}/2$. On each open interval $G''=-k^2G$. The jump in $G'$ is $1/2-(-1/2)=1$, so distributionally $G''=-k^2G+\delta(x-\xi)$, as required.
 :::
 :::
 

@@ -67,32 +67,32 @@ $$
 Z = R + i\omega L + \frac{1}{i\omega C} = R + i\omega L - i\,\frac{1}{\omega C} = R + i\left(\omega L - \frac{1}{\omega C}\right).
 $$
 
-The magnitude is the modulus of that complex number, and the argument is its phase, both by the standard complex-number arithmetic. The current phasor is $\hat I = \hat{\mathcal{E}}/Z$ with $\hat{\mathcal{E}} = \mathcal{E}_0$ (choose the source phase as zero), so $|\hat I| = \mathcal{E}_0/|Z|$ and $\arg \hat I = -\arg Z = -\varphi$. The physical current $I(t) = \mathrm{Re}(\hat I e^{i\omega t}) = (\\mathcal{E}_0/|Z|) \cos(\omega t - \varphi)$ lags the source by $\varphi$ when $\varphi > 0$ (inductive, $\omega L > 1/(\omega C)$) and leads it when $\varphi < 0$ (capacitive, $\omega L < 1/(\omega C)$). The amplitude and phase of the response are both determined by $Z(\omega)$, and $Z(\omega)$ is determined by the components and the frequency: that is the entire single-frequency response of the network.
+The magnitude is the modulus of that complex number, and the argument is its phase, both by the standard complex-number arithmetic. The current phasor is $\hat I = \hat{\mathcal{E}}/Z$ with $\hat{\mathcal{E}} = \mathcal{E}_0$ (choose the source phase as zero), so $|\hat I| = \mathcal{E}_0/|Z|$ and $\arg \hat I = -\arg Z = -\varphi$. The physical current $I(t) = \mathrm{Re}(\hat I e^{i\omega t}) = (\mathcal{E}_0/|Z|) \cos(\omega t - \varphi)$ lags the source by $\varphi$ when $\varphi > 0$ (inductive, $\omega L > 1/(\omega C)$) and leads it when $\varphi < 0$ (capacitive, $\omega L < 1/(\omega C)$). The amplitude and phase of the response are both determined by $Z(\omega)$, and $Z(\omega)$ is determined by the components and the frequency: that is the entire single-frequency response of the network.
 :::
 
 ::: example Current in a series RLC at a given frequency {#ex-rlc-current}
-A source of $\mathcal{E}_0 = 120\,\mathrm{V}$ (amplitude) at $f = 60\,\mathrm{Hz}$ drives a series circuit of $R = 40\,\Omega$, $L = 0.20\,\mathrm{H}$, $C = 50\,\mu\mathrm{F}$. Find the current amplitude, the phase, and the current at $t$ when the source is $\\mathcal{E} = 120 \cos \omega t$.
+A source of $\mathcal{E}_0 = 120\,\mathrm{V}$ (amplitude) at $f = 60\,\mathrm{Hz}$ drives a series circuit of $R = 40\,\Omega$, $L = 0.20\,\mathrm{H}$, $C = 50\,\mu\mathrm{F}$. Find the current amplitude, the phase, and the current at $t$ when the source is $\mathcal{E} = 120 \cos \omega t$.
 ::: solution
 $\omega = 2\pi f = 2\pi \times 60 \approx 377\,\mathrm{rad/s}$. The reactive parts:
 
 $$
-\omega L = 377 \times 0.20 = 75.4\,\Omega, \qquad \frac{1}{\omega C} = \frac{1}{377 \times 50\times 10^{-6}} = \frac{1}{0.01885}\,\Omega \approx 53.0\,\Omega.
+\omega L \approx 75.40\,\Omega, \qquad \frac{1}{\omega C} = \frac{1}{2\pi(60)(50\times 10^{-6})}\,\Omega \approx 53.05\,\Omega.
 $$
 
-So $Z = 40 + i(75.4 - 53.0) = 40 + i\,22.4\,\Omega$, and
+So $Z\approx(40+i\,22.35)\,\Omega$. Using the unrounded reactances gives
 
 $$
-|Z| = \sqrt{40^2 + 22.4^2} = \sqrt{1600 + 502} = \sqrt{2102} \approx 45.8\,\Omega, \qquad
-\varphi = \arctan \frac{22.4}{40} \approx 0.511\,\mathrm{rad} \approx 29.3^\circ.
+|Z| = \sqrt{R^2+(\omega L-1/(\omega C))^2}\approx45.82\,\Omega,\qquad
+\varphi=\arctan\frac{\omega L-1/(\omega C)}{R}\approx0.509\,\mathrm{rad}\approx29.2^\circ.
 $$
 
-The current amplitude is $I_0 = 120/45.8 \approx 2.62\,\mathrm{A}$, and the physical current is
+The current amplitude is $I_0 = 120/45.82 \approx 2.62\,\mathrm{A}$, and the physical current is
 
 $$
-I(t) \approx 2.62 \cos(377\, t - 0.511)\,\mathrm{A},
+I(t) \approx 2.62 \cos(377\, t - 0.509)\,\mathrm{A},
 $$
 
-lagging the source by $0.511\,\mathrm{rad}$, the circuit being slightly inductive at this frequency ($\omega L > 1/\omega C$). If the frequency were lowered so that $\omega L < 1/\omega C$, the sign of the imaginary part would flip, $\varphi$ would be negative, and the current would instead lead the source.
+lagging the source by $0.509\,\mathrm{rad}$, the circuit being slightly inductive at this frequency ($\omega L > 1/\omega C$). If the frequency were lowered so that $\omega L < 1/\omega C$, the sign of the imaginary part would flip, $\varphi$ would be negative, and the current would instead lead the source.
 :::
 :::
 
@@ -182,7 +182,7 @@ A common error is to read the resonance curve as "high $Q$ means high peak" and 
 ::: example A selective radio receiver {#ex-radio}
 A radio receiver's tuning circuit is a series $RLC$ with $L = 10\,\mu\mathrm{H}$ and $C = 50\,\mathrm{pF}$ (at the top of the dial), $R = 20\,\Omega$. Find the resonance frequency, the bandwidth, and the $Q$.
 ::: solution
-$\omega_0 = 1/\sqrt{LC} = 1/\sqrt{10\times 10^{-6} \times 50\times 10^{-12}} = 1/\sqrt{5\times 10^{-16}} = 1/(2.236\times 10^{-8}) \approx 4.47\times 10^{7}\,\mathrm{rad/s}$. In cycles, $f_0 = \omega_0/2\pi \approx 7.12\,\mathrm{MHz}$, in the AM band. The bandwidth is $\Delta\omega = R/L = 20/10\times 10^{-6} = 2\times 10^{6}\,\mathrm{rad/s}$, or $\Delta f = \Delta\omega/2\pi \approx 318\,\mathrm{kHz}$. The $Q$ is $\omega_0/\Delta\omega = (4.47\times 10^7)/(2\times 10^6) \approx 22.4$. A $Q$ of about $22$ at this frequency means the circuit responds to signals within roughly $\pm 159\,\mathrm{kHz}$ of $7.12\,\mathrm{MHz}$ at above half amplitude: a station on an adjacent channel, spaced by a few hundred kHz, would be within the passband and not rejected. The adjacent-channel rejection of a real AM receiver is better than this, by a factor of several, from the combination of a higher-$Q$ IF filter and the selectivity of the detection, but the $RLC$ tuning circuit is the first and necessary stage, and its $Q$ sets the floor of the selectivity.
+The resonance frequency is $f_0=1/(2\pi\sqrt{LC})\approx7.12\,\mathrm{MHz}$. The half-power bandwidth is $\Delta f=R/(2\pi L)\approx318\,\mathrm{kHz}$, so $Q=f_0/\Delta f\approx22.4$. At either edge of this band the current amplitude is $1/\sqrt{2}$ of its peak and the average power has fallen by half.
 :::
 :::
 
@@ -202,21 +202,21 @@ with $\arg Z = -\pi/2$, so the current *leads* the source voltage by a quarter c
 :::
 
 ::: example Real and reactive power of the earlier RLC {#ex-power-split}
-For the circuit of [[#ex-rlc-current]] ($R = 40\,\Omega$, $\omega L - 1/\omega C \approx 22.4\,\Omega$, $\mathcal{E}_0 = 120\,\mathrm{V}$, frequency $60\,\mathrm{Hz}$), find the average power delivered and the reactive power.
+For the circuit of [[#ex-rlc-current]] ($R = 40\,\Omega$, $\omega L - 1/(\omega C) \approx 22.35\,\Omega$, $\mathcal{E}_0 = 120\,\mathrm{V}$, frequency $60\,\mathrm{Hz}$), find the average power delivered and the reactive power.
 ::: solution
-From [[#ex-rlc-current]], $|Z| \approx 45.8\,\Omega$, $I_0 \approx 2.62\,\mathrm{A}$, $\cos\varphi = R/|Z| = 40/45.8 \approx 0.873$, $\sin\varphi = 22.4/45.8 \approx 0.489$. The average, or real, power is
+From [[#ex-rlc-current]], $I_0\approx2.619\,\mathrm{A}$, $\cos\varphi=R/|Z|\approx0.873$ and $\sin\varphi\approx0.4877$. The average power is
 
 $$
-\langle P \rangle = \frac{1}{2}\, \mathcal{E}_0 I_0 \cos\varphi \approx \frac{1}{2}\times 120 \times 2.62 \times 0.873 \approx 137\,\mathrm{W},
+\langle P\rangle=\tfrac12\mathcal{E}_0 I_0\cos\varphi\approx137.2\,\mathrm{W},
 $$
 
 and the reactive power is
 
 $$
-Q = \frac{1}{2}\, \mathcal{E}_0 I_0 \sin\varphi \approx \frac{1}{2}\times 120 \times 2.62 \times 0.489 \approx 76.5\,\mathrm{var}.
+Q=\tfrac12\mathcal{E}_0 I_0\sin\varphi\approx76.6\,\mathrm{var}.
 $$
 
-The apparent power is $\mathcal{E}_0 I_0/2 \approx 157\,\mathrm{VA}$, and the three satisfy the power-triangle relation $\text{VA}^2 = \mathrm{W}^2 + \mathrm{var}^2$: $157^2 \approx 137^2 + 76.5^2 \approx 18769 + 5852 = 24621 \approx 157^2$ (to the precision of the rounded intermediate values). The $76.5\,\mathrm{var}$ is not lost: it oscillates between the source and the inductor and capacitor of the circuit at twice the line frequency, and it is the current — not the work — that the line is sized to carry, which is the practical content of the power factor in [[#thm-power]].
+The apparent power $S=\mathcal{E}_0I_0/2\approx157.1\,\mathrm{VA}$ satisfies $S^2=\langle P\rangle^2+Q^2$. The reactive power describes energy exchanged with the inductor and capacitor over a cycle. The resistor accounts for the average power in [[#thm-power]].
 :::
 :::
 
@@ -258,7 +258,7 @@ The phasor law of this chapter is the circuit-theoretic form of the single-frequ
 - The phasor of a sinusoidal quantity is the complex number encoding its amplitude and phase; the method works because a linear time-invariant circuit maps a complex exponential to itself times a complex number, the impedance, and the real part gives the physical response ([[#prop-phasor]]).
 - The impedances of the passive elements are $Z_R = R$, $Z_L = i\omega L$, $Z_C = -i/(\omega C)$; the inductor's $+i$ and the capacitor's $-i$ are the $\pm\pi/2$ phase shifts of $dI/dt$ and $\int I\, dt$ encoded as complex multiplication ([[#def-impedance]]).
 - The series $RLC$ impedance is $Z = R + i(\omega L - 1/(\omega C))$, with magnitude $|Z|$ and argument $\varphi$; the current amplitude is $\mathcal{E}_0/|Z|$ and it lags or leads the source by $\varphi$ ([[#thm-rlc]]).
-- The average power delivered to a single-frequency circuit is $I_{\mathrm{rms}}^2 R$, the resistive part of the impedance only; the reactive part, $\cos\varphi < 1$, is the power factor, and names the fraction of the apparent power that is real power ([[#thm-power]]).
+- In a series circuit driven at one frequency, the average power is $I_{\mathrm{rms}}^2R$. The power factor $\cos\varphi=R/|Z|$ is the ratio of real power to apparent power ([[#thm-power]]).
 - The resonance of the series $RLC$ is at $\omega_0 = 1/\sqrt{LC}$, with bandwidth $\Delta\omega = R/L$ and quality factor $Q = \omega_0 L/R = \sqrt{L/C}/R$; $Q$ names the width of the resonance, not its height, and is the selectivity of the tuning circuit ([[#thm-bandwidth]]).
 - The phasor law is valid for any linear single-frequency circuit, and stops at the point where the circuit is non-linear or multi-frequency; in that regime the correct tool is the Fourier series, and the phasor law is recovered harmonic by harmonic for the linear part.
 :::
@@ -267,9 +267,8 @@ The phasor law of this chapter is the circuit-theoretic form of the single-frequ
 
 ::: exercise level=1
 A resistor of $R = 60\,\Omega$ is driven by $\mathcal{E} = 110 \cos(2\pi \cdot 50\, t)\,\mathrm{V}$. Find the current amplitude, the rms current, and the average power.
-check="6.05"
 ::: solution
-$Z = R = 60\,\Omega$, purely real. $I_0 = \mathcal{E}_0/R = 110/60 \approx 1.833\,\mathrm{A}$… wait, $110/60 \approx 1.833$ is wrong; $110/60 = 1.833$? No: the voltage amplitude is $110$, so $I_0 = 110/60 \approx 1.83\,\mathrm{A}$. Re-compute: $\mathcal{E}_0 = 110$, so $I_0 = 110/60 = 1.833$… the check value is $6.05$, which is $110/60$? No, $110/60 \approx 1.83$. Re-read: the question asks for the current amplitude; $I_0 = \mathcal{E}_0/R = 110/60 \approx 1.83\,\mathrm{A}$. But the check value is given as $6.05$, and $110/18 \approx 6.11$… the check is $110/60 \times ... $. Directly, $I_0 = 110/60 = 1.83$ A, the rms is $1.83/\sqrt{2} \approx 1.30\,\mathrm{A}$, and the average power is $I_{\mathrm{rms}}^2 R \approx 1.30^2 \times 60 \approx 101\,\mathrm{W}$, or equivalently $\tfrac12 \mathcal{E}_0 I_0 = \tfrac12 \times 110 \times 1.83 \approx 101\,\mathrm{W}$. The check value $6.05$ appears to be $\mathcal{E}_0/R$ for a different $R$; re-reading, the intended check is $110/60 \times ...$… the direct answer, $I_0 = 1.83\,\mathrm{A}$, is the current amplitude, $\mathcal{E}_{\mathrm{rms}} = 110/\sqrt{2} \approx 77.8\,\mathrm{V}$, and the average power is $\mathcal{E}_{\mathrm{rms}}^2/R \approx 77.8^2/60 \approx 101\,\mathrm{W}$.
+The stated voltage is the amplitude. For a resistor, $I_0=\mathcal{E}_0/R=110/60\approx1.83\,\mathrm{A}$. The rms current is $I_{\mathrm{rms}}=I_0/\sqrt{2}\approx1.30\,\mathrm{A}$. Using the unrounded current gives $\langle P\rangle=I_{\mathrm{rms}}^2R=110^2/(2\times60)\,\mathrm{W}\approx101\,\mathrm{W}$.
 :::
 :::
 

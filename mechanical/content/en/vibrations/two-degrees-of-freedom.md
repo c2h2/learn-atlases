@@ -121,7 +121,7 @@ $$
 :::
 
 ::: example Beats and energy transfer {#ex-beats}
-For the system of Example 1, mass 1 is displaced $10\ \mathrm{mm}$, mass 2 is left at rest, and both are released. Find the time at which mass 1 first comes to rest and describe what happens to the energy.
+For the system of Example 1, mass 1 is displaced $10\ \mathrm{mm}$, mass 2 is left at rest, and both are released. Find the time at which the displacement envelope of mass 1 first vanishes and describe what happens to the energy.
 ::: solution
 Superposing the modes with $x_1 (0 ) = d$, $x_2 (0 ) = 0$,
 $$
@@ -135,9 +135,9 @@ with $\bar{\omega} = 27.32$ and $\Delta \omega = 14.64\ \mathrm{rad / s}$. The e
 $$
 t = \frac{\pi}{\Delta \omega} = \frac{\pi}{14.64} = 0.215\ \mathrm{s}.
 $$
-At that instant mass 2 carries the whole motion and mass 1 is exactly still.
+At that instant the envelope of mass 2 is at its maximum. Mass 1 is passing through equilibrium with velocity $\dot{x}_1=-d(\Delta\omega/2)\cos(\bar{\omega}t)\approx-66.8\ \mathrm{mm/s}$, so it still carries kinetic energy.
 
-*Check.* At $t = 0.215\ \mathrm{s}$, $\cos \left( 7.32 t \right) = 0$ and $\sin \left( 7.32 t \right) = 1$, so the envelope of $x_2$ is $d$ and $x_1 = 0$ exactly. $\checkmark$
+*Check.* At $t=\pi/\Delta\omega$, $\cos(\Delta\omega\,t/2)=0$ and $\sin(\Delta\omega\,t/2)=1$, so the envelope of $x_2$ is $d$ and $x_1 = 0$ exactly. $\checkmark$
 
 *Sanity.* Energy migrates from one mass to the other and back with a period of $0.43\ \mathrm{s}$, and this is the mechanism behind every **beating** signature in a vibration spectrum: two closely spaced peaks that a technician reports as "the bearing is failing" are often two modes of a lightly coupled structure exchanging energy. It is also the operating principle of the **vibrational energy sink** — a light attachment tuned near the host's frequency, which does not isolate the host but **drains** energy out of it over a fraction of a second, and which works whether or not the host is being forced at that frequency, unlike a classical absorber.
 :::

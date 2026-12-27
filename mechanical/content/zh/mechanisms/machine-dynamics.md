@@ -335,7 +335,7 @@ $$
 
 除以 $r = 0.15\ \mathrm{m}$：**$m_a = 0.906\ \mathrm{kg}$，$m_b = 0.745\ \mathrm{kg}$。**
 
-**（b）平面在 $a = 0.2$、$b = 0.3$：**分母减半，
+**（b）平面在 $a = 0.2$、$b = 0.3$：**分母由 $0.3$ 减至 $0.1$，
 
 $$
 C_b = \frac{ 0.0200 - \mathrm{j} 0.0240 }{ 0.1 } = 0.200 - \mathrm{j} 0.240 \ \Rightarrow \ \left| C_b \right| = 0.3124 \ , \qquad C_a = - 0.300 + \mathrm{j} 0.160 \ \Rightarrow \ \left| C_a \right| = 0.3400

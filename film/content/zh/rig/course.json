@@ -1,0 +1,75 @@
+{
+  "title": "三维动画与绑定",
+  "full_title": "三维动画与绑定",
+  "tagline": "连接几何、枢轴、关节运动与表面变形",
+  "chapters": [
+    {
+      "title": "局部与世界变换",
+      "summary": "让铰接灯罩绕两个备选枢轴旋转，比较端点位置。"
+    },
+    {
+      "title": "双连杆机械臂",
+      "summary": "累积父子关节转角，预测灯头位置。"
+    },
+    {
+      "title": "触及目标",
+      "summary": "比较逆运动学的两支解，识别不可达目标。"
+    },
+    {
+      "title": "权重与关节塌陷",
+      "summary": "混合两个旋转，追踪弯曲时的表面点。"
+    },
+    {
+      "title": "调整运动曲线",
+      "summary": "设定三次曲线的起止斜率，观察过冲。"
+    }
+  ],
+  "summary": "让双连杆机构够到灯槽。从枢轴的位置一直研究到肘部周围的表面形变。",
+  "overview": [
+    "关节角必须在指定坐标系中测量。追踪旋转手柄，组合父子关节角，再把任务反过来，求到达同一目标的两组解。",
+    "核对表面与关键帧之间的路径。端点即使计算正确，肘部仍可能塌陷，曲线也可能让手短暂穿墙。画出预期接触位置并在前后采样。"
+  ],
+  "outcomes": [
+    "绕指定枢轴旋转。",
+    "累积相对关节角。",
+    "识别逆解和可达边界。",
+    "测量线性蒙皮引起的收缩。",
+    "检查三次曲线的斜率与过冲。"
+  ],
+  "history": [
+    {
+      "title": "约束下的绘图",
+      "detail": "伊凡·萨瑟兰的 Sketchpad 展示了如何让图画携带几何关系。绑定同样在给艺术家提供控制器的同时，保持各运动部件之间的关系。"
+    },
+    {
+      "title": "混合关节变换",
+      "detail": "拉迪斯拉夫·卡万等人发表双四元数蒙皮研究，与线性混合的比较让扭转时的形体损失很容易观察。"
+    },
+    {
+      "title": "研究近似方法",
+      "detail": "后续关于近似双四元数混合的论文分析了如何组合刚体变换以实现蒙皮。插值方法会同时影响表面形状与计算成本。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[Sketchpad 与交互图形](https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/209)",
+      "authors": "Computer History Museum",
+      "note": "找一条直接操纵时仍应保持的约束。"
+    },
+    {
+      "title": "[逆运动学导论](https://mathweb.ucsd.edu/~sbuss/ResearchWeb/ikmethods/)",
+      "authors": "Samuel R. Buss",
+      "note": "手算平面手臂后，再对比通用迭代方法。"
+    },
+    {
+      "title": "[双四元数蒙皮](https://users.cs.utah.edu/~ladislav/dq/)",
+      "authors": "Ladislav Kavan et al.",
+      "note": "用不同方法比较同一加权网格的变形。"
+    },
+    {
+      "title": "[逆运动学约束](https://docs.blender.org/manual/en/5.0/animation/constraints/tracking/ik_solver.html)",
+      "authors": "Blender Manual",
+      "note": "找出链长和控制弯曲方向的选项。"
+    }
+  ]
+}

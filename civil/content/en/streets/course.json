@@ -1,0 +1,91 @@
+{
+  "slug": "streets",
+  "title": "Streets and Transit",
+  "full_title": "Street Space, Transit and Access",
+  "area": "movement",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "drawing"
+  ],
+  "next": [
+    "reuse"
+  ],
+  "tagline": "A fixed width, an irregular service and a missing crossing",
+  "summary": "Compare how street space, vehicle arrivals and the arrangement of crossings affect a journey to a public building.",
+  "overview": [
+    "A cross-section can show where the street width has gone. It cannot tell us how long someone waits or whether a route really reaches a destination. We switch from a section to a time diagram and finally to a network.",
+    "Keep distribution in view. A mean headway can disguise long waits. A count of reachable junctions gives every junction equal weight. Compare these measures with the needs of someone travelling to a specific entrance."
+  ],
+  "outcomes": [
+    "Reconcile competing allocations across a street section.",
+    "Calculate expected waiting for a two-gap service pattern.",
+    "Find reachable junctions within a walking time budget.",
+    "Identify which travellers benefit from an additional crossing."
+  ],
+  "chapters": [
+    {
+      "slug": "street",
+      "title": "Who gets the next metre?",
+      "summary": "Reallocate a fixed street width among footways, verges and the carriageway.",
+      "requires": [
+        "drawing/section"
+      ]
+    },
+    {
+      "slug": "headway",
+      "title": "Why is the wait so long?",
+      "summary": "Work from a repeating timetable to the wait faced by a random arrival.",
+      "requires": [
+        "streets/street"
+      ]
+    },
+    {
+      "slug": "walk",
+      "title": "What does a second bridge change?",
+      "summary": "Trace paths on a river grid and count destinations within a time limit.",
+      "requires": [
+        "streets/headway"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1863,
+      "title": "London’s Metropolitan Railway",
+      "detail": "An underground railway opens between Paddington and Farringdon Street. Stations give access to the new line at specific points."
+    },
+    {
+      "year": 1959,
+      "title": "Shortest paths on a graph",
+      "detail": "Edsger Dijkstra publishes a short paper including a method for the shortest path problem on weighted graphs."
+    },
+    {
+      "year": 1974,
+      "title": "Busways in Curitiba",
+      "detail": "Curitiba in Brazil opens dedicated bus corridors, connecting choices about service with the use of street space."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Sidewalks](https://globaldesigningcities.org/publication/global-street-design-guide/designing-streets-people/designing-for-pedestrians/sidewalks/design-guidance/)",
+      "authors": "Global Designing Cities Initiative",
+      "note": "Read the different functions of space along a footway."
+    },
+    {
+      "title": "[Basic service planning concepts](https://brtguide.itdp.org/branch/master/guide/service-planning/basic-service-planning-concepts)",
+      "authors": "ITDP",
+      "note": "Compare a regular service with an irregular one."
+    },
+    {
+      "title": "[Transportation and accessibility](https://transportgeography.org/contents/methods/transportation-accessibility/)",
+      "authors": "The Geography of Transport Systems",
+      "note": "Examine ways to weight destinations and distances."
+    },
+    {
+      "title": "[A note on two problems in connexion with graphs](https://ir.cwi.nl/pub/9256)",
+      "authors": "E. W. Dijkstra",
+      "note": "Read the original paper on weighted paths."
+    }
+  ]
+}

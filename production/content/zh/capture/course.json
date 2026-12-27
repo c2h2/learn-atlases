@@ -1,0 +1,70 @@
+{
+  "title": "录音",
+  "full_title": "话筒、监听与多遍录音",
+  "chapters": [
+    {
+      "title": "为录音峰值留出余量",
+      "summary": "根据排练峰值设定输入增益，检验更响的演奏是否超出转换器范围。"
+    },
+    {
+      "title": "调整话筒朝向",
+      "summary": "转动心形指向话筒，对照目标声和串音的方位与距离。"
+    },
+    {
+      "title": "检查双话筒的叠加",
+      "summary": "第二条声程更长或极性翻转时，预测单声道合成的变化。"
+    },
+    {
+      "title": "建立清晰的耳机监听",
+      "summary": "设置直接监听与软件监听，查明演奏者为何会听到两次起音。"
+    },
+    {
+      "title": "从多遍录音中选编",
+      "summary": "移动替换片段的两个边界，检查各个瞬态来自哪一遍录音。"
+    }
+  ],
+  "overview": [
+    "用两块木头轻轻相碰，就能得到合用的原创测试声。起音明确，之后还有空间听清房间的反响。用这样的短音调电平、转动话筒，再设法让两个输入配合。",
+    "记录耳机里听到了什么、磁盘上又实际写入了什么。最后按原速试听各遍录音之间的接缝，在两侧都留下足够素材，以便日后修改。"
+  ],
+  "outcomes": [
+    "为突然增大的演奏音量规划余量。",
+    "用理想心形模型比较目标声与串音。",
+    "区分声程延迟和极性反转。",
+    "建立单一监听通路，拼出没有重复起音的选编版本。"
+  ],
+  "history": [
+    {
+      "title": "纽曼 U 47",
+      "detail": "纽曼推出可切换指向特性的电容话筒。"
+    },
+    {
+      "title": "舒尔 SM57",
+      "detail": "舒尔推出源于 Unidyne III 设计的指向性动圈话筒 SM57。"
+    },
+    {
+      "title": "Live 11 的多遍录音轨",
+      "detail": "Live 11 在编曲时间线上加入多遍录音选编工具。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[录音话筒技术](https://content-files.shure.com/Pubs/microphone-techniques-for-studio-recording/microphonetechniques-recording-guide.pdf)",
+      "note": "比较指向图、拾音位置和多支话筒的相互作用。"
+    },
+    {
+      "title": "[延迟与延迟补偿](https://manual.ardour.org/synchronization/latency-and-latency-compensation/)",
+      "note": "区分监听延迟与录下来的素材位置。"
+    },
+    {
+      "title": "[多遍录音选编](https://www.ableton.com/en/live-manual/12/comping/)",
+      "note": "了解多遍录音轨的录制、试听与选取。"
+    },
+    {
+      "title": "[U 47 话筒](https://www.neumann.com/en/products/historical/u-47)",
+      "note": "了解早期录音话筒的指向切换开关能改变什么。"
+    }
+  ],
+  "tagline": "让声音干净地进入工程，给演奏者一份清晰、可信的监听。",
+  "summary": "设置输入增益和指向性话筒角度，检查两路到达时间，安排耳机监听并选编录音。"
+}

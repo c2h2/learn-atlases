@@ -1,0 +1,85 @@
+{
+  "title": "金属与矿石矿物",
+  "full_title": "自然元素、硫化物与氧化物",
+  "tagline": "从发亮的矿粒到风化露头，追踪金属",
+  "summary": "判读金银合金分析，区分三种黄色矿物，估算混合硫化物中的金属总量，解读富铁风化剖面。",
+  "overview": [
+    "黄铜色的闪光、沉重的灰色方块和铁锈色的蜂窝状外壳，是尺度迥异的线索。先要确定所关注元素在哪个物相里，再考虑一颗矿粒能在多大程度上代表周围的全部材料。",
+    "使用模拟实验记录、物相图与地质剖面。成分计算都以物料平衡为目的，不能据此判断开采、商业价值或实际场地的处置。课程无须实际矿物测试或野外实习。"
+  ],
+  "outcomes": [
+    "在金银合金的原子数与质量分数之间换算。",
+    "借助存档硬度和条痕区分金、黄铁矿与黄铜矿。",
+    "分别核算混合样品中的矿物质量和金属质量。",
+    "借助形式氧化态区分铁氧化物化学式。",
+    "在理想化含硫化物剖面上追踪风化过程。"
+  ],
+  "chapters": [
+    {
+      "title": "金与银的原子比和质量比",
+      "summary": "改变理想金银合金的原子组成，对照两种记录金含量的方法。"
+    },
+    {
+      "title": "三个黄铜色候选",
+      "summary": "用虚拟条痕、硬度和变形观察筛选三份标本记录。"
+    },
+    {
+      "title": "方铅矿、闪锌矿与脉石",
+      "summary": "分配混合记录中的矿物质量，核算铅、锌和硫的贡献。"
+    },
+    {
+      "title": "磁铁矿与赤铁矿",
+      "summary": "固定十二个铁原子，改变氧的数量，追踪铁的形式价态。"
+    },
+    {
+      "title": "在剖面上读铁帽",
+      "summary": "让风化界面穿过硫化物透镜体，对照侵蚀面检查不同深度的记录。"
+    }
+  ],
+  "history": [
+    {
+      "title": "加利福尼亚发现金",
+      "detail": "科洛马附近一处磨坊发现金的消息，引起人们对加利福尼亚砂矿的关注。"
+    },
+    {
+      "title": "黄铁矿中的硫对",
+      "detail": "早期X射线研究揭示黄铁矿中硫原子紧密成对的结构。"
+    },
+    {
+      "title": "块状硫化物矿床研究综述",
+      "detail": "美国地质调查局出版火山成因块状硫化物矿床产出模型，其中一章讨论近地表变化。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[自然金](https://www.handbookofmineralogy.org/pdfs/gold.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "核对自然金及天然合金的性质记录。"
+    },
+    {
+      "title": "[黄铁矿](https://commonminerals.esci.umn.edu/minerals-o-s/pyrite)",
+      "authors": "University of Minnesota",
+      "note": "比较黄铁矿、自然金和黄铜矿的外观。"
+    },
+    {
+      "title": "[方铅矿](https://www.handbookofmineralogy.org/pdfs/galena.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "阅读硫化铅的化学式及常见伴生矿物。"
+    },
+    {
+      "title": "[闪锌矿](https://handbookofmineralogy.org/pdfs/sphalerite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "了解为何天然硫化锌常需要成分校正。"
+    },
+    {
+      "title": "[磁铁矿](https://commonminerals.esci.umn.edu/minerals-g-m/magnetite)",
+      "authors": "University of Minnesota",
+      "note": "比较磁铁矿与赤铁矿的磁性和条痕。"
+    },
+    {
+      "title": "[表生矿石与脉石特征](https://pubs.usgs.gov/sir/2010/5070/c/Chapter12SIR10-5070-C-3.pdf)",
+      "authors": "US Geological Survey",
+      "note": "了解块状硫化物矿床氧化界面上下的矿物变化。"
+    }
+  ]
+}

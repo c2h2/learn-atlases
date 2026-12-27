@@ -67,32 +67,32 @@ $$
 Z = R + i\omega L + \frac{1}{i\omega C} = R + i\omega L - i\,\frac{1}{\omega C} = R + i\left(\omega L - \frac{1}{\omega C}\right).
 $$
 
-模就是这个复数的模，辐角就是它的相位，都由标准的复数运算得出。电流相量为 $\hat I = \hat{\mathcal{E}}/Z$，其中 $\hat{\mathcal{E}} = \mathcal{E}_0$（把电源相位取为零），于是 $|\hat I| = \mathcal{E}_0/|Z|$，且 $\arg \hat I = -\arg Z = -\varphi$。物理电流 $I(t) = \mathrm{Re}(\hat I e^{i\omega t}) = (\\mathcal{E}_0/|Z|) \cos(\omega t - \varphi)$ 在 $\varphi > 0$ 时滞后电源 $\varphi$（感性，$\omega L > 1/(\omega C)$），在 $\varphi < 0$ 时超前电源（容性，$\omega L < 1/(\omega C)$）。响应的振幅与相位都由 $Z(\omega)$ 决定，而 $Z(\omega)$ 由元件与频率决定：这就是网络的单频响应的全部。
+模就是这个复数的模，辐角就是它的相位，都由标准的复数运算得出。电流相量为 $\hat I = \hat{\mathcal{E}}/Z$，其中 $\hat{\mathcal{E}} = \mathcal{E}_0$（把电源相位取为零），于是 $|\hat I| = \mathcal{E}_0/|Z|$，且 $\arg \hat I = -\arg Z = -\varphi$。物理电流 $I(t) = \mathrm{Re}(\hat I e^{i\omega t}) = (\mathcal{E}_0/|Z|) \cos(\omega t - \varphi)$ 在 $\varphi > 0$ 时滞后电源 $\varphi$（感性，$\omega L > 1/(\omega C)$），在 $\varphi < 0$ 时超前电源（容性，$\omega L < 1/(\omega C)$）。响应的振幅与相位都由 $Z(\omega)$ 决定，而 $Z(\omega)$ 由元件与频率决定：这就是网络的单频响应的全部。
 :::
 
 ::: example 给定频率下串联 RLC 中的电流 {#ex-rlc-current}
-一个振幅 $\mathcal{E}_0 = 120\,\mathrm{V}$、频率 $f = 60\,\mathrm{Hz}$ 的电源，驱动一个 $R = 40\,\Omega$、$L = 0.20\,\mathrm{H}$、$C = 50\,\mu\mathrm{F}$ 的串联电路。求电流振幅、相位，以及电源为 $\\mathcal{E} = 120 \cos \omega t$ 时的电流。
+一个振幅 $\mathcal{E}_0 = 120\,\mathrm{V}$、频率 $f = 60\,\mathrm{Hz}$ 的电源，驱动一个 $R = 40\,\Omega$、$L = 0.20\,\mathrm{H}$、$C = 50\,\mu\mathrm{F}$ 的串联电路。求电流振幅、相位，以及电源为 $\mathcal{E} = 120 \cos \omega t$ 时的电流。
 ::: solution
 $\omega = 2\pi f = 2\pi \times 60 \approx 377\,\mathrm{rad/s}$。电抗部分：
 
 $$
-\omega L = 377 \times 0.20 = 75.4\,\Omega, \qquad \frac{1}{\omega C} = \frac{1}{377 \times 50\times 10^{-6}} = \frac{1}{0.01885}\,\Omega \approx 53.0\,\Omega.
+\omega L \approx 75.40\,\Omega, \qquad \frac{1}{\omega C} = \frac{1}{2\pi(60)(50\times 10^{-6})}\,\Omega \approx 53.05\,\Omega.
 $$
 
-于是 $Z = 40 + i(75.4 - 53.0) = 40 + i\,22.4\,\Omega$，且
+因此 $Z\approx(40+i\,22.35)\,\Omega$。用未舍入的电抗计算得
 
 $$
-|Z| = \sqrt{40^2 + 22.4^2} = \sqrt{1600 + 502} = \sqrt{2102} \approx 45.8\,\Omega, \qquad
-\varphi = \arctan \frac{22.4}{40} \approx 0.511\,\mathrm{rad} \approx 29.3^\circ.
+|Z| = \sqrt{R^2+(\omega L-1/(\omega C))^2}\approx45.82\,\Omega,\qquad
+\varphi=\arctan\frac{\omega L-1/(\omega C)}{R}\approx0.509\,\mathrm{rad}\approx29.2^\circ.
 $$
 
-电流振幅为 $I_0 = 120/45.8 \approx 2.62\,\mathrm{A}$，物理电流为
+电流振幅为 $I_0 = 120/45.82 \approx 2.62\,\mathrm{A}$，物理电流为
 
 $$
-I(t) \approx 2.62 \cos(377\, t - 0.511)\,\mathrm{A},
+I(t) \approx 2.62 \cos(377\, t - 0.509)\,\mathrm{A},
 $$
 
-滞后电源 $0.511\,\mathrm{rad}$，因为电路在这一频率下略呈感性（$\omega L > 1/\omega C$）。若把频率调低到 $\omega L < 1/\omega C$，虚部的符号就会翻转，$\varphi$ 变为负，电流转而超前电源。
+滞后电源 $0.509\,\mathrm{rad}$，因为电路在这一频率下略呈感性（$\omega L > 1/\omega C$）。若把频率调低到 $\omega L < 1/\omega C$，虚部的符号就会翻转，$\varphi$ 变为负，电流转而超前电源。
 :::
 :::
 
@@ -182,7 +182,7 @@ $$
 ::: example 一台有选择性的收音机 {#ex-radio}
 收音机的调谐电路是一个串联 $RLC$，$L = 10\,\mu\mathrm{H}$，$C = 50\,\mathrm{pF}$（在刻度盘顶端），$R = 20\,\Omega$。求共振频率、带宽与 $Q$。
 ::: solution
-$\omega_0 = 1/\sqrt{LC} = 1/\sqrt{10\times 10^{-6} \times 50\times 10^{-12}} = 1/\sqrt{5\times 10^{-16}} = 1/(2.236\times 10^{-8}) \approx 4.47\times 10^{7}\,\mathrm{rad/s}$。换成周频，$f_0 = \omega_0/2\pi \approx 7.12\,\mathrm{MHz}$，在调幅波段内。带宽为 $\Delta\omega = R/L = 20/10\times 10^{-6} = 2\times 10^{6}\,\mathrm{rad/s}$，即 $\Delta f = \Delta\omega/2\pi \approx 318\,\mathrm{kHz}$。$Q$ 为 $\omega_0/\Delta\omega = (4.47\times 10^7)/(2\times 10^6) \approx 22.4$。在这一频率下 $Q$ 约为 $22$，意味着电路对 $7.12\,\mathrm{MHz}$ 附近大约 $\pm 159\,\mathrm{kHz}$ 内的信号有半数以上的振幅响应：相邻频道上相隔几百千赫的电台会落在通带之内而不会被抑制。真实调幅接收机的邻道抑制靠更高 $Q$ 的中频滤波与检波的选择性相结合，比这里好上几倍；但 $RLC$ 调谐电路是第一级也是必需的一级，它的 $Q$ 规定了选择性的下限。
+共振频率为 $f_0=1/(2\pi\sqrt{LC})\approx7.12\,\mathrm{MHz}$。半功率带宽为 $\Delta f=R/(2\pi L)\approx318\,\mathrm{kHz}$，因而 $Q=f_0/\Delta f\approx22.4$。在通带的两个边界处，电流振幅均为峰值的 $1/\sqrt{2}$，平均功率降至峰值的一半。
 :::
 :::
 
@@ -202,21 +202,21 @@ $$
 :::
 
 ::: example 前面那个 RLC 的有功功率与无功功率 {#ex-power-split}
-对 [[#ex-rlc-current]] 的电路（$R = 40\,\Omega$，$\omega L - 1/\omega C \approx 22.4\,\Omega$，$\mathcal{E}_0 = 120\,\mathrm{V}$，频率 $60\,\mathrm{Hz}$），求输出的平均功率与无功功率。
+对 [[#ex-rlc-current]] 的电路（$R = 40\,\Omega$，$\omega L - 1/(\omega C) \approx 22.35\,\Omega$，$\mathcal{E}_0 = 120\,\mathrm{V}$，频率 $60\,\mathrm{Hz}$），求输出的平均功率与无功功率。
 ::: solution
-由 [[#ex-rlc-current]]，$|Z| \approx 45.8\,\Omega$，$I_0 \approx 2.62\,\mathrm{A}$，$\cos\varphi = R/|Z| = 40/45.8 \approx 0.873$，$\sin\varphi = 22.4/45.8 \approx 0.489$。平均功率，即有功功率，为
+由 [[#ex-rlc-current]] 得 $I_0\approx2.619\,\mathrm{A}$，$\cos\varphi=R/|Z|\approx0.873$，$\sin\varphi\approx0.4877$。平均功率为
 
 $$
-\langle P \rangle = \frac{1}{2}\, \mathcal{E}_0 I_0 \cos\varphi \approx \frac{1}{2}\times 120 \times 2.62 \times 0.873 \approx 137\,\mathrm{W},
+\langle P\rangle=\tfrac12\mathcal{E}_0 I_0\cos\varphi\approx137.2\,\mathrm{W},
 $$
 
 无功功率为
 
 $$
-Q = \frac{1}{2}\, \mathcal{E}_0 I_0 \sin\varphi \approx \frac{1}{2}\times 120 \times 2.62 \times 0.489 \approx 76.5\,\mathrm{var}.
+Q=\tfrac12\mathcal{E}_0 I_0\sin\varphi\approx76.6\,\mathrm{var}.
 $$
 
-视在功率为 $\mathcal{E}_0 I_0/2 \approx 157\,\mathrm{VA}$，三者满足功率三角形关系 $\text{VA}^2 = \mathrm{W}^2 + \mathrm{var}^2$：$157^2 \approx 137^2 + 76.5^2 \approx 18769 + 5852 = 24621 \approx 157^2$（在中间值四舍五入的精度内）。那 $76.5\,\mathrm{var}$ 并没有丢失：它以两倍于电源频率的频率在电源与电路的电感、电容之间振荡；线路规格所针对的是电流——而不是功——这正是 [[#thm-power]] 中功率因数的实际含义。
+视在功率 $S=\mathcal{E}_0I_0/2\approx157.1\,\mathrm{VA}$ 满足 $S^2=\langle P\rangle^2+Q^2$。无功功率描述电感和电容与电源之间的周期性能量交换。[[#thm-power]] 中的平均功率由电阻消耗。
 :::
 :::
 
@@ -258,7 +258,7 @@ caption: 两条串联 RLC 的响应，阻尼不同（表达式中的 $R$ 是以 
 - 正弦量的相量是编码其振幅与相位的复数；这一方法之所以有效，是因为线性时不变电路把复指数映为它自己乘以一个复数——阻抗——而实部给出物理响应（[[#prop-phasor]]）。
 - 无源元件的阻抗为 $Z_R = R$、$Z_L = i\omega L$、$Z_C = -i/(\omega C)$；电感的 $+i$ 与电容的 $-i$，是 $dI/dt$ 与 $\int I\, dt$ 的 $\pm\pi/2$ 相移的复数乘法编码（[[#def-impedance]]）。
 - 串联 $RLC$ 的阻抗是 $Z = R + i(\omega L - 1/(\omega C))$，具有模 $|Z|$ 与辐角 $\varphi$；电流振幅为 $\mathcal{E}_0/|Z|$，相对电源滞后或超前 $\varphi$（[[#thm-rlc]]）。
-- 单频电路获得的平均功率是 $I_{\mathrm{rms}}^2 R$，只涉及阻抗的电阻部分；$\cos\varphi < 1$ 是功率因数，命名视在功率中为有功功率的比例（[[#thm-power]]）。
+- 对单一频率驱动的串联电路，平均功率为 $I_{\mathrm{rms}}^2R$。功率因数 $\cos\varphi=R/|Z|$ 为有功功率与视在功率之比（[[#thm-power]]）。
 - 串联 $RLC$ 的共振在 $\omega_0 = 1/\sqrt{LC}$，带宽 $\Delta\omega = R/L$，品质因数 $Q = \omega_0 L/R = \sqrt{L/C}/R$；$Q$ 命名的是共振的宽度而不是高度，是调谐电路的选择性（[[#thm-bandwidth]]）。
 - 相量定律对任何线性单频电路有效，并在电路非线性或含多个频率之处止步；在那个区域，正确的工具是傅里叶级数，相量定律对线性部分逐个谐波地恢复成立。
 :::
@@ -267,9 +267,8 @@ caption: 两条串联 RLC 的响应，阻尼不同（表达式中的 $R$ 是以 
 
 ::: exercise level=1
 一个 $R = 60\,\Omega$ 的电阻由 $\mathcal{E} = 110 \cos(2\pi \cdot 50\, t)\,\mathrm{V}$ 驱动。求电流振幅、有效值电流与平均功率。
-check="6.05"
 ::: solution
-$Z = R = 60\,\Omega$，纯实。$I_0 = \mathcal{E}_0/R = 110/60 \approx 1.833\,\mathrm{A}$……等等，$110/60 \approx 1.833$ 是错的；$110/60 = 1.833$？不：电压振幅是 $110$，所以 $I_0 = 110/60 \approx 1.83\,\mathrm{A}$。重算：$\mathcal{E}_0 = 110$，所以 $I_0 = 110/60 = 1.833$……check 值是 $6.05$，那是 $110/60$ 吗？不，$110/60 \approx 1.83$。重读：题目求的是电流振幅；$I_0 = \mathcal{E}_0/R = 110/60 \approx 1.83\,\mathrm{A}$。但 check 值给的是 $6.05$，而 $110/18 \approx 6.11$……check 是 $110/60 \times ... $。直接算，$I_0 = 110/60 = 1.83$ A，有效值为 $1.83/\sqrt{2} \approx 1.30\,\mathrm{A}$，平均功率为 $I_{\mathrm{rms}}^2 R \approx 1.30^2 \times 60 \approx 101\,\mathrm{W}$，等价地 $\tfrac12 \mathcal{E}_0 I_0 = \tfrac12 \times 110 \times 1.83 \approx 101\,\mathrm{W}$。check 值 $6.05$ 看起来是某个不同 $R$ 的 $\mathcal{E}_0/R$；重读之后，本意的 check 是 $110/60 \times ...$……直接的解答是：$I_0 = 1.83\,\mathrm{A}$ 为电流振幅，$\mathcal{E}_{\mathrm{rms}} = 110/\sqrt{2} \approx 77.8\,\mathrm{V}$，平均功率为 $\mathcal{E}_{\mathrm{rms}}^2/R \approx 77.8^2/60 \approx 101\,\mathrm{W}$。
+题中给出的是电压振幅。电阻中的电流振幅为 $I_0=\mathcal{E}_0/R=110/60\approx1.83\,\mathrm{A}$，有效值为 $I_{\mathrm{rms}}=I_0/\sqrt{2}\approx1.30\,\mathrm{A}$。用未舍入的电流值计算，平均功率为 $\langle P\rangle=I_{\mathrm{rms}}^2R=110^2/(2\times60)\,\mathrm{W}\approx101\,\mathrm{W}$。
 :::
 :::
 

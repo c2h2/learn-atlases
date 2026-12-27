@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <path d="M159 120L128 111C66 82 50 194 99 217Q129 234 197 227" stroke="#ac5c5a" stroke-width="57"/>
+  <path d="M159 120L128 111C66 82 50 194 99 217Q129 234 197 227" stroke="#efbb94" stroke-width="49"/>
+  <path d="M159 120L128 111C66 82 50 194 99 217Q129 234 197 227" stroke="#c57d66" stroke-width="38" stroke-dasharray="2 15"/>
+  <path d="M261 20Q255 57 294 76C355 106 314 160 236 135L176 99Q132 100 156 152C185 191 244 240 308 258Q430 285 501 191Q563 103 496 54Q451 22 394 49L344 69Q308 60 310 20Z" stroke="#934c52" fill="#dc837d" stroke-width="3"/>
+  <path d="M280 20Q274 67 325 77Q374 85 396 69Q449 40 485 78Q537 132 469 203C404 272 285 239 241 201L163 147Q146 116 178 124L225 149Q304 194 341 126Q355 87 303 69L293 20Z" fill="#ffe2b9" stroke="#af5d5a" stroke-width="2"/>
+  <path d="M234 151Q288 188 330 144Q362 120 393 136T507 123C501 213 396 264 303 235L232 201L165 149Z" fill="#edb757" opacity=".8"/>
+  <path d="M378 72Q403 54 428 60M400 85Q460 50 490 103M426 97Q467 77 488 123M413 103Q385 112 362 102M303 228Q354 225 386 203M286 204Q324 205 361 179M266 179Q313 194 345 157" stroke="#c8755e" stroke-width="5" opacity=".72"/>
+  <circle cx="462" cy="142" r="12" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="438" cy="193" r="12" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="408" cy="155" r="14" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="461" cy="172" r="7" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="383" cy="181" r="6" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="428" cy="167" r="6" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="393" cy="206" r="8" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="344" cy="207" r="9" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="327" cy="186" r="6" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="289" cy="179" r="4" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="260" cy="168" r="6" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="252" cy="188" r="3" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="226" cy="167" r="3" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="194" cy="147" r="2" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="129" cy="118" r="3" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="122" cy="127" r="2" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="101" cy="115" r="2" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/><circle cx="97" cy="139" r="2" fill="#c88544" stroke="#fff3d2" stroke-width="1.8"/>
+  <path d="M161 98Q188 99 177 128L161 131Q145 101 161 98ZM143 137L166 140Q187 160 159 165Q140 160 143 137Z" fill="#ed8472" stroke="#8f404b" stroke-width="3"/>
+  <path d="M363 117C342 176 268 187 186 138" stroke="#196860" stroke-width="3" marker-end="url(#arrow)"/><path d="M199 159Q292 225 377 203" stroke="#196860" stroke-width="3" marker-end="url(#arrow)"/><path d="M147 122Q92 93 90 160" stroke="#196860" stroke-width="3" marker-end="url(#arrow)"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M184 32L285 52" stroke="#12635f" stroke-width="1.6"/><circle cx="184" cy="32" r="15"/><text x="184" y="38" stroke="none" fill="white">1</text>
+    <path d="M540 39L456 82" stroke="#12635f" stroke-width="1.6"/><circle cx="540" cy="39" r="15"/><text x="540" y="45" stroke="none" fill="white">2</text>
+    <path d="M486 266L366 220" stroke="#12635f" stroke-width="1.6"/><circle cx="486" cy="266" r="15"/><text x="486" y="272" stroke="none" fill="white">3</text>
+    <path d="M44 57L158 127" stroke="#12635f" stroke-width="1.6"/><circle cx="44" cy="57" r="15"/><text x="44" y="63" stroke="none" fill="white">4</text>
+  </g>
+</svg>

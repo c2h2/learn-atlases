@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <g fill="#fcfdfc" stroke="#c6d9d5"><rect x="18" y="26" width="288" height="246" rx="8"/><rect x="334" y="26" width="288" height="246" rx="8"/></g>
+  <g stroke="#6e8b87" stroke-width="1.5">
+    <path d="M48 62v169h222m93-169v169h222"/>
+    <path d="M48 111h222M48 171h222m93-60h222m-222 60h222" opacity=".3" stroke-dasharray="3 5"/>
+  </g>
+  <path d="M49 206C82 206 92 100 143 98S210 202 269 204" stroke="#106761" stroke-width="5"/>
+  <path d="M49 207C86 205 91 105 142 102S209 201 269 207" stroke="#bd5936" stroke-width="4" stroke-dasharray="6 7"/>
+  <path d="M364 211C403 211 404 91 464 88S525 203 584 210C529 210 510 167 461 168S402 211 364 211Z" fill="url(#hatch)"/>
+  <path d="M364 211C403 211 404 91 464 88S525 203 584 210" stroke="#106761" stroke-width="5"/>
+  <path d="M364 211C402 211 415 168 461 168S529 210 584 210" stroke="#bd5936" stroke-width="4" stroke-dasharray="6 7"/>
+  <path d="M488 104v59m-5-53 5-6 5 6m-10 47 5 6 5-6" stroke="#51407e" stroke-width="2.5"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M147 58L145 96" stroke="#12635f" stroke-width="1.6"/><circle cx="147" cy="58" r="15"/><text x="147" y="64" stroke="none" fill="white">1</text>
+    <path d="M400 57L442 95" stroke="#12635f" stroke-width="1.6"/><circle cx="400" cy="57" r="15"/><text x="400" y="63" stroke="none" fill="white">2</text>
+    <path d="M403 147L433 175" stroke="#12635f" stroke-width="1.6"/><circle cx="403" cy="147" r="15"/><text x="403" y="153" stroke="none" fill="white">3</text>
+    <path d="M555 116L490 132" stroke="#12635f" stroke-width="1.6"/><circle cx="555" cy="116" r="15"/><text x="555" y="122" stroke="none" fill="white">4</text>
+  </g>
+</svg>

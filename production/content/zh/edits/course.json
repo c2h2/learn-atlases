@@ -1,0 +1,70 @@
+{
+  "title": "音频剪辑",
+  "full_title": "音源片段、剪辑点与时间映射",
+  "chapters": [
+    {
+      "title": "修剪、移动或滑移片段",
+      "summary": "区分源文件偏移与工程中的片段位置，保留边界之外的素材。"
+    },
+    {
+      "title": "删除时间并保持同步",
+      "summary": "比较删除片段、只在一轨合拢空隙和全工程合拢空隙的差别。"
+    },
+    {
+      "title": "选择交叉淡化曲线",
+      "summary": "对比线性与等功率交叉淡化在相关和不相关素材上的表现。"
+    },
+    {
+      "title": "在锚点间移动一拍",
+      "summary": "在偏晚的起音处放置变速标记，计算两侧各自的伸缩量。"
+    },
+    {
+      "title": "改变音高时是否联动变速",
+      "summary": "用同一段短素材对比联动变速与保持时长的移调。"
+    }
+  ],
+  "overview": [
+    "用一段原始录音建立两个引用它的片段。在素材标尺与时间线上分别标出边界。有了这张简单的对应图，就更容易移动正确的内容，也能找回修剪过头时丢掉的起音。",
+    "进行较长的剪辑时，先标出必须保持同步的轨道和锚点。检查接缝处的淡化，把一个拍点在固定端点之间移动，再比较音高随速度改变和保持音高的伸缩方式。"
+  ],
+  "outcomes": [
+    "读取素材入点、出点和两侧余量。",
+    "预测波纹剪辑会移动哪些后续标记。",
+    "根据两段素材的相关程度选择淡化增益。",
+    "计算局部伸缩比和变速导致的音高变化。"
+  ],
+  "history": [
+    {
+      "title": "Live 4 的采样反转",
+      "detail": "Live 4 在音频编辑工具中加入采样反向播放功能。"
+    },
+    {
+      "title": "时间映射编辑器更新",
+      "detail": "Live 8 改变了用户对照时间线移动音频瞬态的操作方式。"
+    },
+    {
+      "title": "Audacity 片段手柄",
+      "detail": "Audacity 3.1 新增非破坏性片段修剪和移动手柄。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[移动片段内部素材](https://manual.ardour.org/editing/editing-regions-and-selections/move-region-contents/)",
+      "note": "对照滑移与直接移动片段的区别。"
+    },
+    {
+      "title": "[片段淡化与交叉淡化](https://manual.ardour.org/editing-and-arranging/create-region-fades-and-crossfades/)",
+      "note": "查看片段重叠边缘的淡化曲线。"
+    },
+    {
+      "title": "[音频片段、速度与时间映射](https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/)",
+      "note": "了解锚点、素材和伸缩模式之间的相互作用。"
+    },
+    {
+      "title": "[Audacity 3.1 更新说明](https://www.audacityteam.org/changelog/3.1.0/)",
+      "note": "查看一款编辑软件如何引入可恢复边界的片段修剪。"
+    }
+  ],
+  "tagline": "调整时间或接缝，同时保留原始演奏以便再次修改。",
+  "summary": "区分修剪、滑移、移动和波纹剪辑，再选择交叉淡化、时间映射或变速。"
+}

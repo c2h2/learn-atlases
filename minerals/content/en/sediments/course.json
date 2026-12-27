@@ -1,0 +1,123 @@
+{
+  "slug": "sediments",
+  "title": "Sedimentary rocks",
+  "full_title": "From Loose Grains to Sedimentary Rocks",
+  "area": "rocks",
+  "level": 2,
+  "order": 90,
+  "prerequisites": [
+    "bench"
+  ],
+  "next": [
+    "field"
+  ],
+  "tagline": "A grain, a deposit and the space between",
+  "summary": "Measure sorting on a logarithmic scale and separate corner shape from elongation. See how counting rules move a sandstone on a plot, read limestone textures and reconstruct a pore budget.",
+  "overview": [
+    "A sandstone is a record of several events. The original material supplied minerals and rock fragments, transport selected and modified particles, and burial changed the space between them. Different questions require different measurements.",
+    "Compare two classification decisions. A point inside a granitic fragment could count towards a rock or a mineral category. In a limestone, a material between grains could be original lime mud or a later cement. Both distinctions matter before a name is assigned."
+  ],
+  "outcomes": [
+    "Compute spread on the phi scale and recognise a size mixture.",
+    "Describe corner rounding independently of overall grain proportions.",
+    "Document counting conventions on a quartz–feldspar–lithics plot.",
+    "Read grain support, lime mud and binding in carbonate rocks.",
+    "Balance solid, cement and pore volumes through burial."
+  ],
+  "chapters": [
+    {
+      "slug": "sorting",
+      "title": "A size distribution on the phi scale",
+      "summary": "Shift three grain-size classes and redistribute their masses. Separate the centre of a deposit from its spread.",
+      "requires": [
+        "bench/density"
+      ]
+    },
+    {
+      "slug": "roundness",
+      "title": "Corners and grain proportions",
+      "summary": "Change a grain outline from blocky to rounded. Compare local corner radius, aspect ratio and circularity.",
+      "requires": [
+        "sediments/sorting"
+      ]
+    },
+    {
+      "slug": "qfl",
+      "title": "Which grain gets the point?",
+      "summary": "Recount sandstone framework points under two rules. Follow the shift in quartz, feldspar and rock fragments.",
+      "requires": [
+        "sediments/roundness"
+      ]
+    },
+    {
+      "slug": "limestone",
+      "title": "How a limestone held together",
+      "summary": "Read five carbonate fabrics from grain contacts, original mud and binding, then inspect how later mineral fill changes the view.",
+      "requires": [
+        "sediments/qfl"
+      ]
+    },
+    {
+      "slug": "cement",
+      "title": "How pore volume disappears",
+      "summary": "Compact a virtual sediment and add cement. Track the changing bulk volume and recompute porosity at each stage.",
+      "requires": [
+        "sediments/limestone"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1922,
+      "title": "A sediment size scale",
+      "detail": "Chester Wentworth publishes a scale of sediment size terms in which adjacent principal limits follow powers of two."
+    },
+    {
+      "year": 1934,
+      "title": "Grain size as a logarithm",
+      "detail": "William Krumbein introduces the phi transformation, making ratios of grain diameter into differences along an axis."
+    },
+    {
+      "year": 1962,
+      "title": "Carbonate depositional texture",
+      "detail": "Robert Dunham publishes a classification based on depositional texture, including grain support and binding."
+    },
+    {
+      "year": 1984,
+      "title": "Revisiting sandstone counts",
+      "detail": "Ingersoll and colleagues evaluate how the point-counting method affects the grain-size dependence of sandstone composition."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Clastic sedimentary rocks](https://opentextbc.ca/physicalgeology2ed/chapter/6-1-clastic-sedimentary-rocks/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Connect sorting, size and rounding to clastic rock descriptions."
+    },
+    {
+      "title": "[Grain-size terminology and phi values](https://pubs.usgs.gov/bul/1161c/report.pdf)",
+      "authors": "US Geological Survey, Bulletin 1161-C",
+      "note": "Find the table comparing Wentworth classes and phi values."
+    },
+    {
+      "title": "[Particle Shape Analysis](https://cdn.serc.carleton.edu/files/NAGTWorkshops/sedimentary/activities/particle_shape.pdf)",
+      "authors": "Patricia Manley, Middlebury College",
+      "note": "Compare separate measures of grain shape."
+    },
+    {
+      "title": "[A global dataset of sandstone detrital composition](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.212)",
+      "authors": "Geoscience Data Journal",
+      "note": "Consult examples of categories in a Gazzi–Dickinson dataset."
+    },
+    {
+      "title": "[Classification of carbonate rocks by depositional texture](https://www.kgs.ku.edu/Publications/Bulletins/Sub13/06_app.html)",
+      "authors": "Kansas Geological Survey",
+      "note": "Read the Dunham classification in Appendix A."
+    },
+    {
+      "title": "[Diagenesis](https://ocw.mit.edu/courses/12-110-sedimentary-geology-spring-2007/3533ecd971cc08f0571d66d2a8edd477_ch7.pdf)",
+      "authors": "MIT OpenCourseWare, Sedimentary Geology",
+      "note": "Compare compaction and cementation with other changes after deposition."
+    }
+  ]
+}

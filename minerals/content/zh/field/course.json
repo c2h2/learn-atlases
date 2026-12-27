@@ -1,0 +1,84 @@
+{
+  "title": "露头证据",
+  "full_title": "解读露头与记录产地",
+  "tagline": "解读标本周围的证据",
+  "summary": "重建岩壁接触关系，从平面与剖面描述倾斜岩层。比较两条支流的沉积物，再标绘标本产地的不确定范围。",
+  "overview": [
+    "脱离背景的手标本不能显示哪条脉切过断层，也不能说明岩层有多厚。地图、实测剖面与野外笔记在不同尺度保存这些信息。本课程全部使用虚构的图示和记录。",
+    "前三项实验研究露头的几何关系。后两项讨论物质从何处来、产地描述能精确到什么程度。要区分记录标本的地点与矿物形成的地点。"
+  ],
+  "outcomes": [
+    "用截切与削截关系排列地质事件。",
+    "用明确的方位角约定表示走向与倾斜。",
+    "将水平测线长度换成岩层真厚度。",
+    "核算河流汇合处的沉积物组分。",
+    "用地图范围和位置不确定性构建产地半径。"
+  ],
+  "chapters": [
+    {
+      "title": "谁切过谁？",
+      "summary": "重放两种露头演化史，检验岩脉、断层与年轻盖层怎样记录相对时代。"
+    },
+    {
+      "title": "地图上的走向与倾斜",
+      "summary": "在地图网格下转动平面接触带，预测参考站周围圆周上某点的高程。"
+    },
+    {
+      "title": "从测线长度到真厚度",
+      "summary": "将水平测线先投影到垂直走向，再投影到垂直层面，识别无法穿过岩层的极限情形。"
+    },
+    {
+      "title": "河流汇合处的混合",
+      "summary": "合并两股输沙量，再在终点站上游截留部分石英。比较表观与真实来源比例。"
+    },
+    {
+      "title": "产地范围有多大？",
+      "summary": "把地图上的矩形范围换成地面尺寸，用圆包住可能的标本位置。"
+    }
+  ],
+  "history": [
+    {
+      "title": "地层叠覆关系",
+      "detail": "尼古拉斯·斯特诺描述沉积地层先后形成的顺序。"
+    },
+    {
+      "title": "区域地质图",
+      "detail": "威廉·史密斯绘制的英格兰、威尔士与部分苏格兰地质图出版。"
+    },
+    {
+      "title": "点半径法",
+      "detail": "维乔雷克等人说明如何为产地记录赋予中心位置与明确的不确定性半径。"
+    },
+    {
+      "title": "地理参照指南",
+      "detail": "查普曼和维乔雷克发表解读与记录藏品地点的指南。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[相对定年方法](https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "对比截切、叠覆与时代缺失实例。"
+    },
+    {
+      "title": "[地质图](https://sites.tufts.edu/fellsgeology/files/2021/08/Chap1-GeologicMaps.pdf)",
+      "authors": "Tufts University",
+      "note": "复习走向、倾斜与这里使用的右手规则。"
+    },
+    {
+      "title": "[特纳斯福尔斯实测剖面](https://www.amherst.edu/system/files/media/0623/Turners%20Falls%20I.pdf)",
+      "authors": "Amherst College",
+      "note": "查看水平地面上真厚度的几何关系。"
+    },
+    {
+      "title": "[河流沉积物的来源与搬运](https://pubs.usgs.gov/publication/b1181A)",
+      "authors": "US Geological Survey",
+      "note": "将泥沙供应和粒度与搬运联系起来。"
+    },
+    {
+      "title": "[地理参照最佳实践](https://docs.gbif.org/georeferencing-best-practices/1.0/en/)",
+      "authors": "A. Chapman and J. Wieczorek, GBIF",
+      "note": "比较保存产地描述及其不确定性的方法。"
+    }
+  ]
+}

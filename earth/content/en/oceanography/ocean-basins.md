@@ -84,7 +84,7 @@ The ocean's **heat capacity per unit area** is
 $$
 \rho_w c_w h = 1025\times4000\times h = 4.1\times10^{6}\,h\ \mathrm{J\,m^{-2}\,K^{-1}},
 $$
-against the atmosphere's $\;p_s g^{-1} c_a = 1.04\times10^{7}\ \mathrm{J\,m^{-2}\,K^{-1}}$. The two are **equal** at $h = 2.5\ \mathrm{m}$: **the top two and a half metres of the ocean hold as much heat as the entire atmosphere above it.** The **seasonally mixed layer** of **50–150 m** therefore has **20–60 times** the atmosphere's heat capacity, and the **whole** ocean about **1450 times** — which is the whole of the reason the **Southern Hemisphere** is less **seasonal** than the Northern, the **coastal** climate is **milder** than the **continental**, and the **effective thermal inertia** of the climate system is set by the **top hundred metres** of a **four-kilometre-deep** ocean.
+against the atmosphere's $\;p_s g^{-1} c_a = 1.04\times10^{7}\ \mathrm{J\,m^{-2}\,K^{-1}}$. The two are **equal** at $h = 2.5\ \mathrm{m}$: **the top two and a half metres of the ocean have about the same heat capacity per unit area as the entire atmosphere above them.** The **seasonally mixed layer** of **50–150 m** therefore has **20–60 times** the atmosphere's heat capacity, and the **whole** ocean about **1450 times** — which is the whole of the reason the **Southern Hemisphere** is less **seasonal** than the Northern, the **coastal** climate is **milder** than the **continental**, and the **effective thermal inertia** of the climate system is set by the **top hundred metres** of a **four-kilometre-deep** ocean.
 
 The same geometry sets the carbon and oxygen budgets. The ocean holds 38,000 Pg C against the atmosphere's 850 Pg C and the land biosphere's 2000 Pg C, and 93 per cent of the carbon in fast exchange with the atmosphere; it has taken up about a quarter of our emissions, at a present rate of 2.8 Pg C yr⁻¹ — an average of $0.65\ \mathrm{mol\,C\,m^{-2}\,yr^{-1}}$ spread over the whole surface. On oxygen the intuition must be reversed: the atmosphere holds far more oxygen than the ocean does, and the ocean's oxygen minimum zones are not a supply problem but a demand problem — respiration exceeds supply where the water is old and the productivity above it is high, which is exactly the eastern boundary current and North Pacific middle-depth regime.
 :::
@@ -151,7 +151,7 @@ The two peaks — shelf at about 130 m and abyssal plain at about 4400 m — are
 - The ocean covers 70.8 per cent of the planet, holds 1.335 × 10⁹ km³ at a mean depth of 3688 m, and its floor is bimodal: an 8.9 per cent shelf at 130 m and a 50 per cent abyssal plain at 4400 m.
 - The mid-ocean ridge is the longest mountain range on Earth, the trenches are 0.25 per cent of the area and the only place the surface reaches 11 km, and no ocean crust is older than about 180 Myr.
 - Passive margins carry the shelves, the basins, the petroleum and the sediment trap; active margins carry the megathrusts, the arcs and the tsunamis.
-- The top 2.5 m of the ocean holds as much heat as the whole atmosphere; the mixed layer holds 20–60 times as much and the whole ocean 1450 times as much.
+- The top 2.5 m of ocean and the whole atmosphere have similar heat capacities per unit area. The mixed layer has 20–60 times the atmospheric heat capacity and the full ocean column about 1450 times as much.
 - Pressure at the bottom of the Challenger Deep is 113 MPa, 1112 atmospheres, and compresses the water there by nearly 5 per cent — which is why potential temperature is required.
 - Ninety per cent of the terrestrial sediment is trapped on the shelf, so the deep-sea record is sparse, event-driven and biased toward catastrophe.
 - Most of the seafloor is mapped from satellite gravity at 200–400 m accuracy; the slope, the canyon and the trench remain effectively unknown.
@@ -162,7 +162,7 @@ The two peaks — shelf at about 130 m and abyssal plain at about 4400 m — are
 ::: exercise The global water film {level=1 check="2618"}
 If the Earth's surface were perfectly smooth, how deep would the ocean be? Use $1.335\times10^{9}\ \mathrm{km^{3}}$ and $5.10\times10^{8}\ \mathrm{km^{2}}$.
 ::: solution
-$h = 1.335\times10^{9}/5.10\times10^{8} = 2618\ \mathrm{m}$. A **2.6-km** global ocean would drown every mountain on Earth except the highest **Himalayan** peaks — a useful way to remember how **small** the planet's **topographic** range is compared with its **water** inventory, and why the **African** peneplain and the **Australian** shield are so **close** to being submerged.
+$h = 1.335\times10^{9}/5.10\times10^{8} = 2618\ \mathrm{m}$. This **2.6 km** layer assumes a completely smooth Earth. Spreading the same water over the entire surface reduces its mean depth to about 71 per cent of the depth obtained using only the ocean area.
 :::
 :::
 

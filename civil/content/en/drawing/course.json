@@ -1,0 +1,90 @@
+{
+  "slug": "drawing",
+  "title": "Reading Drawings",
+  "full_title": "Reading Drawings and Ground Levels",
+  "area": "drawing",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "precedents",
+    "loads",
+    "rain",
+    "streets"
+  ],
+  "tagline": "A copied plan, a sloping site and a roof with a step",
+  "summary": "Reconstruct dimensions from a scale bar, recover the gradient of a path and draw the profile that a cut reveals.",
+  "overview": [
+    "A survey records a building at a particular moment. The drawing selects from that record. Even a careful drawing can mislead if someone has resized the sheet, changed the height datum or omitted a change of roof level.",
+    "Keep a pencil beside you. Sketch an answer before moving the control and mark any dimension you had to assume. The same discipline will let you test a window view and compare alternative layouts later."
+  ],
+  "outcomes": [
+    "Calibrate a resized copy with its scale bar.",
+    "Distinguish linear scale from area scale.",
+    "Convert a pair of levels into a signed gradient.",
+    "Locate a cutting plane and identify the openings it crosses."
+  ],
+  "chapters": [
+    {
+      "slug": "scale",
+      "title": "Can a copied plan be trusted?",
+      "summary": "Recover a length after the page has been resized, and test the copy for distortion.",
+      "requires": []
+    },
+    {
+      "slug": "grade",
+      "title": "How steep is the path?",
+      "summary": "Relate spot levels and contours to a longitudinal profile, including a change of datum.",
+      "requires": [
+        "drawing/scale"
+      ]
+    },
+    {
+      "slug": "section",
+      "title": "Where does the section cut?",
+      "summary": "Read a roof step and wall openings by moving a section line through a plan.",
+      "requires": [
+        "drawing/grade"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1570,
+      "title": "Palladio publishes in Venice",
+      "detail": "The Four Books of Architecture brings plans and elevations into a printed discussion of buildings."
+    },
+    {
+      "year": 1933,
+      "title": "A measured record of buildings",
+      "detail": "The Historic American Buildings Survey begins, recording buildings in drawings, photographs and written accounts."
+    },
+    {
+      "year": 1947,
+      "title": "A systematic mapping programme",
+      "detail": "The US Geological Survey starts a formal programme to map the contiguous United States at 1 to 24,000."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The Four Books of Architecture](https://www.metmuseum.org/art/collection/search/591828)",
+      "authors": "The Metropolitan Museum of Art",
+      "note": "Consult the catalogue record for the 1570 Venetian edition."
+    },
+    {
+      "title": "[HABS drawing guidelines](https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf)",
+      "authors": "National Park Service",
+      "note": "Study the examples of measured plans, elevations and sections."
+    },
+    {
+      "title": "[What is a topographic map?](https://www.usgs.gov/faqs/what-a-topographic-map)",
+      "authors": "US Geological Survey",
+      "note": "See how contours encode height and steepness."
+    },
+    {
+      "title": "[The 1 to 24,000 mapping programme](https://www.usgs.gov/faqs/when-was-124000-scale-topographic-map-series-united-states-and-its-territories-completed)",
+      "authors": "US Geological Survey",
+      "note": "Follow the history of the map series."
+    }
+  ]
+}

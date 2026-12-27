@@ -1,0 +1,87 @@
+{
+  "slug": "sky",
+  "title": "The Night Sky",
+  "full_title": "The Sky from a Moving Earth",
+  "area": "observing",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "telescopes"
+  ],
+  "chapters": [
+    {
+      "slug": "altitude",
+      "title": "When does a star clear the roof?",
+      "summary": "Turn latitude, declination and hour angle into an altitude curve and an observing window.",
+      "requires": []
+    },
+    {
+      "slug": "moon",
+      "title": "A changing crescent",
+      "summary": "Compare the orbit from above with the fraction of the lunar disc illuminated as seen from Earth.",
+      "requires": [
+        "sky/altitude"
+      ]
+    },
+    {
+      "slug": "daylight",
+      "title": "The length of a day",
+      "summary": "Move north or south through the seasons and distinguish a low Sun from a short day.",
+      "requires": [
+        "sky/moon"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1675,
+      "people": [],
+      "title": "An observatory for navigation",
+      "detail": "The Royal Observatory was founded at Greenwich. Accurate sky positions and clocks mattered to sailors trying to establish longitude."
+    },
+    {
+      "year": 1968,
+      "people": [
+        "William Anders"
+      ],
+      "title": "Earthrise from lunar orbit",
+      "detail": "From lunar orbit the Apollo 8 crew photographed Earth above the lunar horizon. Another vantage point turns Earth into a world with phases."
+    },
+    {
+      "year": 2009,
+      "people": [],
+      "title": "Light at the lunar poles",
+      "detail": "NASA launched the Lunar Reconnaissance Orbiter. Its mapping of terrain and illumination helps distinguish long shadows from seasonal changes."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Computing altitude and azimuth](https://aa.usno.navy.mil/faq/alt_az)",
+      "authors": "US Naval Observatory",
+      "note": "The complete conversion from celestial to local coordinates."
+    },
+    {
+      "title": "[Moon facts](https://science.nasa.gov/moon/facts/)",
+      "authors": "NASA",
+      "note": "Compare the rotation period, the orbital period and the phase cycle."
+    },
+    {
+      "title": "[The Sky Above](https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "A geometric introduction to the celestial sphere."
+    }
+  ],
+  "overview": [
+    "Suppose a building blocks the lowest thirty degrees of sky. A star may spend fourteen hours above the horizon, yet clear that roof for fewer than nine. The first experiment lets you find those hours without waiting up all night.",
+    "Then turn to the Moon and the Sun. Use two views of a single orbit to explain the changing crescent. Reuse the altitude calculation to see why longer summer days and higher midday sunlight often arrive together."
+  ],
+  "outcomes": [
+    "Convert an hour angle to degrees and calculate the height of a star.",
+    "Find how long a target stays above an obstruction.",
+    "Draw the illuminated part of the Moon at a given elongation.",
+    "Estimate daylight duration at a chosen latitude and identify polar day or night."
+  ],
+  "tagline": "What can you see from where you stand?",
+  "summary": "A balcony, a patch of sky and a clock are enough to start doing astronomy."
+}

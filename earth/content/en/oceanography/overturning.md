@@ -3,7 +3,7 @@ The deep ocean is not a cellar but a conveyor: water that sank in the Labrador, 
 ## Water masses
 
 ::: definition Water masses and the property triangle {#def-watermasses}
-A water mass is a body of water with a coherent history, recognised by a narrow range of potential temperature and salinity and bounded by sharp gradients. Because both temperature and salinity change when water is moved adiabatically, the correct density variable is the potential density $\sigma_\theta$ (referenced to the surface) or, better, a neutral density $\gamma^n$ whose surface is everywhere perpendicular to the mean buoyancy flux, so that observed mixing follows it. The canonical water masses of the global ocean, in order of formation, are:
+A water mass is a body of water with a coherent history, often recognised by a characteristic range of potential temperature and salinity. Adiabatic displacement changes the in situ temperature through compression or expansion. In the absence of mixing, phase changes or exchange of salt or water, the salinity stays fixed. To compare samples from different depths, calculate their potential density at a common reference pressure. For a surface reference, $\sigma_\theta$ denotes the potential density anomaly. Examples of water masses include the following.
 
 $$
 \begin{array}{llccl}
@@ -76,7 +76,7 @@ The stability problem was posed by Stommel in 1961 and has never been closed. A 
 $$
 F = m(1 - m), \qquad m = \frac{1 \pm \sqrt{1 - 4F}}{2},
 $$
-where $m$ is the dimensionless haline contrast. For $F < 1/4$ there are two equilibria — a strongly overturning "thermal" state and a weakly overturning "haline" state — and the salt-advection feedback (a stronger flow carries more salt north, which increases the density contrast, which strengthens the flow) makes the good state self-reinforcing and the bad state self-trapping. The model is crude, but it captures the only mechanism the palaeoclimate record actually uses: the conveyor can be switched off, and it takes a large, sustained freshwater deficit to switch it back on.
+Here $m$ is the dimensionless salinity contrast. On the branch with positive transport $1-m$, this model represents a feedback between circulation and salt transport. Less northward flow can bring less salt to high latitudes, further reducing the density contrast that drives the flow. For $0<F<1/4$ the quadratic has two roots. To decide their stability one must specify how $m$ evolves in time.
 :::
 
 ::: example The heat transported by the overturning {#ex-heat}
@@ -86,7 +86,7 @@ With $\rho c_p = 4.08\times10^{6}\ \mathrm{J\,m^{-3}\,K^{-1}}$,
 $$
 \Delta T = \frac{H}{\rho c_p \mathcal{M}} = \frac{1.5\times10^{15}}{4.08\times10^{6}\times1.8\times10^{7}} = 20\ \mathrm{K}.
 $$
-The observed upper limb at $26.5\ \mathrm{^\circ N}$ is $21\ \mathrm{^\circ C}$ and the lower limb $4\ \mathrm{^\circ C}$, a difference of $17\ \mathrm{K}$. The remaining $3\ \mathrm{K}$ is made up by air–sea heat loss from the upper limb as it flows north and by the north Atlantic Current extension — that is, the overturning does not merely carry heat, it carries heat that it is losing on the way, which is exactly why the heat is released over the Nordic Seas and not at $26.5\ \mathrm{^\circ N}$.
+The representative temperatures $21\ \mathrm{^\circ C}$ and $4\ \mathrm{^\circ C}$ differ by $17\ \mathrm{K}$. With the same transport, this difference gives about $1.25\ \mathrm{PW}$. The effective contrast in the calculation is weighted by flow across the entire section. Two individual temperatures need not give that average. Heat exchange farther north affects the budget between sections.
 
 The number to remember is that $1.5\ \mathrm{PW}$ is about a quarter of the total northward energy the Earth moves at this latitude, and that the atmosphere carries most of the rest in the same direction. The two are coupled: if the overturning weakens by $5\ \mathrm{Sv}$, the atmosphere takes up most of the difference, and the surface warming of the subpolar North Atlantic is much smaller than the ocean-only argument suggests. This is the single most important reason the "AMOC collapse freezes Europe" scenario is not what models produce — the real signal is a regional cooling of $1$–$3\ \mathrm{K}$ over the subpolar Atlantic, a southward shift of the tropical rain belts, and an amplified sea-level rise along the North American east coast from the gravitational and dynamic response of the sea surface.
 :::
@@ -98,9 +98,9 @@ In the **two-box** model the steady states satisfy $F = m(1-m)$, where $m$ is th
 $$
 m^{2} - m + 0.16 = 0 \;\Longrightarrow\; m = \frac{1 \pm \sqrt{1 - 0.64}}{2} = \frac{1 \pm 0.60}{2} = 0.20 \;\text{or}\; 0.80 .
 $$
-The **low**-$m$ branch ($m = 0.20$) has a **transport** $1 - m = 0.80$ and is the **overturning** state; the **high**-$m$ branch ($m = 0.80$) has a transport of **$0.20$** and is the **stalled**, **salt-stratified** state. The **discriminant** vanishes at $4F = 1$, i.e. $F_c = 0.25$: **above a freshwater forcing of one quarter of the thermal forcing, no overturning state exists at all.**
+The **lower** root ($m=0.20$) gives a transport of $1-m=0.80$. The **upper** root ($m=0.80$) gives a weaker transport of $0.20$. They meet at $m=0.50$ when the discriminant vanishes at $F_c=0.25$. For larger $F$, the quadratic has no real solution.
 
-The hysteresis is the point. Starting from the overturning state, increasing $F$ past $0.25$ forces a jump to $m = 0.80$ and a collapse of the transport from $0.80$ to $0.20$; but reducing $F$ back to just below $0.25$ does not restore the original state — the system stays trapped on the haline branch until $F$ falls far below the value at which it left. The transition is irreversible over a wide range of forcing, and this is the mathematical content of every claim that the AMOC has a "tipping point".
+In particular, $m=0.80$ solves the equation at $F=0.16$ only. The quadratic describes the loss of a pair of steady solutions. Predicting where the system goes next, or whether it follows a different path as the forcing decreases (**hysteresis**), requires a time evolution law and a description of any other circulation states.
 
 The honest assessment is that no model of intermediate or full complexity produces a clean fold in the modern climate, and that the IPCC AR6 assessment of "very likely" weakening over the twenty-first century, with "medium confidence" that there will be no abrupt collapse before 2100, rests on hundreds of simulations in which the overturning slows by $10$–$40$ per cent and never crosses a threshold. The counter-argument — that all such models are tuned to be stable and that the palaeoclimate record contains at least twenty-five abrupt D/O-scale transitions — has not been refuted, and remains the sharpest open question in climate physics.
 :::
@@ -142,7 +142,7 @@ The Pacific has no deep source. Its deep water is NADW and AABW, two thousand ye
 - Deep water is made by buoyancy loss — winter cooling and evaporation in the North Atlantic, and salt rejection by sea-ice formation around Antarctica.
 - The deep water returns to the surface by mixing at about 3 m yr⁻¹, set by the diffusivity over the thermocline depth, and mostly in the Southern Ocean.
 - The overturning carries 1.3–1.8 PW of heat northward in the Atlantic, an amount the atmosphere largely offsets, so its weakening cools the subpolar Atlantic only slightly.
-- Stommel's two-box model has two equilibria below a critical freshwater forcing and an irreversible collapse above it; whether the real AMOC has such a threshold is unresolved.
+- In the two-box example the roots of $F=m(1-m)$ meet at $F=0.25$. That steady relation alone cannot predict hysteresis or locate a threshold for the real AMOC.
 - Oxygen and radiocarbon are clocks: the deep Pacific's 2400-year radiocarbon age is the age of the conveyor itself.
 :::
 
@@ -179,7 +179,7 @@ $\tau = -8033\ln(0.80) = 1790\ \mathrm{yr}$. Add $\sim 400$ years for the marine
 ::: exercise The Stommel threshold {level=2 check="0.3"}
 In the two-box model with $F = 0.21$, find the salinity contrast $m$ of the **strongly** overturning branch.
 ::: solution
-$m = \left[1 - \sqrt{1 - 4(0.21)}\right]/2 = (1 - 0.40)/2 = 0.3$, with a transport of $1 - m = 0.7$. The other root, $m = 0.7$ with a transport of 0.3, is the stalled state. At $F = 0.25$ the two merge and the overturning branch ceases to exist — the mathematical skeleton of every "climate tipping point" argument in the literature.
+$m = \left[1 - \sqrt{1 - 4(0.21)}\right]/2 = (1 - 0.40)/2 = 0.3$, with a transport of $1 - m = 0.7$. The other root, $m=0.7$, gives a weaker transport of $0.3$. At $F=0.25$ the roots meet. Above this value the quadratic has no real roots.
 :::
 :::
 

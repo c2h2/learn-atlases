@@ -1,0 +1,85 @@
+{
+  "title": "手标本鉴定",
+  "full_title": "手标本的矿物鉴定",
+  "tagline": "一张标签、五项观察与一个有依据的名称",
+  "summary": "区分矿粒与所在岩石，读出粉末颜色，限定硬度范围，把碎块形状与内部结构联系起来。最后用一份称量记录检验鉴定结果。",
+  "overview": [
+    "在博物馆的标本盘里，同种矿物可能有两副面孔，不同矿物也可能看起来几乎一样。先记录每项观察针对的是标本的哪一部分。图像尺度和眼前的表面与名称同样重要。",
+    "学习材料包括图解、照片的文字描述和模拟实验记录。课程中的物理测试均为虚拟实验。一次比较可以排除候选、缩小范围，也可能留下一道值得继续研究的问题。要记清实际得到的是哪一种结果。"
+  ],
+  "outcomes": [
+    "校准图像，报告矿粒的投影尺寸。",
+    "区分本色、光泽与条痕颜色。",
+    "通过两次比较限定摩氏硬度范围。",
+    "数出彼此不同的平行解理面组。",
+    "由两次称量示值推算相对密度并检查偏差。"
+  ],
+  "chapters": [
+    {
+      "title": "这一粒属于什么？",
+      "summary": "在有标尺的岩石图像上辨别矿物、矿粒与标本。"
+    },
+    {
+      "title": "赤铁矿的两副面孔",
+      "summary": "在四张虚拟标本卡上比较外观、条痕记录与参考名称。"
+    },
+    {
+      "title": "两个硬度标准之间",
+      "summary": "用两项独立的刻划比较筛选十种标准矿物，识别矛盾记录。"
+    },
+    {
+      "title": "数清解理方向",
+      "summary": "转动理想碎块，分辨平行面、直角、斜交棱与片状解理。"
+    },
+    {
+      "title": "两次称量一块石头",
+      "summary": "从成对的天平记录推算排水量和相对密度，并辨认不可能的示值。"
+    }
+  ],
+  "history": [
+    {
+      "title": "伽利略写成《小天平》",
+      "detail": "伽利略在一份有关空气中和水中称量的手稿中描述了灵敏的天平。"
+    },
+    {
+      "title": "矿物比较的方法",
+      "detail": "弗里德里希·摩斯在格拉茨出版矿物分类方法的著作。硬度成为他使用的特征中最广为人知的一项。"
+    },
+    {
+      "title": "史密森尼新展厅开放",
+      "detail": "史密森尼国家自然历史博物馆开放珍妮特·安嫩伯格·胡克地质、宝石与矿物厅，以新的展陈呈现馆藏标本。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[矿物的性质](https://opentextbc.ca/geology/chapter/2-6-mineral-properties/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "比较几种标本的条痕、光泽、解理、断口与密度。"
+    },
+    {
+      "title": "[赤铁矿](https://commonminerals.esci.umn.edu/minerals-g-m/hematite)",
+      "authors": "University of Minnesota",
+      "note": "对照同一种铁氧化物不同形态的照片与共同的条痕特征。"
+    },
+    {
+      "title": "[摩氏硬度表](https://www.nps.gov/articles/mohs-hardness-scale.htm)",
+      "authors": "US National Park Service",
+      "note": "核对十种标准矿物的次序。"
+    },
+    {
+      "title": "[弗里德里希·摩斯](https://www.sciencehistory.org/education/scientific-biographies/friedrich-mohs/)",
+      "authors": "Science History Institute",
+      "note": "了解物理性质比较在整体分类研究中的地位。"
+    },
+    {
+      "title": "[称量仪器](https://catalogue.museogalileo.it/indepth/WeighingInstruments.html)",
+      "authors": "Museo Galileo",
+      "note": "追溯流体静力天平的发展历史。"
+    },
+    {
+      "title": "[文物的照护与搬运](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/handling-heritage-objects.html)",
+      "authors": "Canadian Conservation Institute",
+      "note": "了解为什么需要评估成分或历史不明的藏品所含风险。"
+    }
+  ]
+}

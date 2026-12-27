@@ -1,0 +1,92 @@
+{
+  "slug": "dough",
+  "title": "Bread & pastry",
+  "full_title": "Bread & pastry",
+  "area": "cereal",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "scales",
+    "heat"
+  ],
+  "next": [],
+  "tagline": "A dough formula, an open crumb and a stack of fine sheets",
+  "chapters": [
+    {
+      "slug": "hydration",
+      "title": "Water in a dumpling wrapper",
+      "summary": "Read a flour-based formula and convert a target dough mass into flour and water.",
+      "requires": [
+        "scales/tin",
+        "heat/centre"
+      ]
+    },
+    {
+      "slug": "crumb",
+      "title": "How much of a loaf is air?",
+      "summary": "Cut a virtual loaf and relate its density to the fraction occupied by air cells.",
+      "requires": [
+        "dough/hydration"
+      ]
+    },
+    {
+      "slug": "folds",
+      "title": "Counting the layers in puff pastry",
+      "summary": "Fold and roll one butter layer to see what changes and what stays constant.",
+      "requires": [
+        "dough/crumb"
+      ]
+    }
+  ],
+  "summary": "A wrapper, a loaf and a sheet of puff pastry begin with flour and water but trap very different structures.",
+  "overview": [
+    "Write the ingredients in grams and as percentages of flour. That gives a formula you can resize. The exact water a flour takes up still depends on the flour, its storage and the way it is worked.",
+    "Now look at a cut surface. The air cells of a loaf tell you about expansion and setting. The thin sheets in a pastry record how the dough was folded. Count what the geometry predicts before looking for tears or merged layers."
+  ],
+  "outcomes": [
+    "Calculate hydration on a flour basis.",
+    "Scale dough for a set number of wrappers.",
+    "Estimate pore volume from bulk density.",
+    "Count layers across repeated folds.",
+    "Diagnose a lost layer in pastry."
+  ],
+  "history": [
+    {
+      "year": 1745,
+      "title": "Washing wheat flour",
+      "detail": "Jacopo Beccari’s account of separating a cohesive portion from wheat flour appeared in print. A bowl of dough contains components with very different behaviour in water."
+    },
+    {
+      "year": 1869,
+      "title": "A dry leavening blend",
+      "detail": "Rumford Chemical Works began making a baking powder that included starch to help keep the reactive ingredients apart during storage."
+    },
+    {
+      "year": 1961,
+      "title": "Mixing on an industrial scale",
+      "detail": "The Chorleywood bread process was introduced in Britain. Its intensive mixing brought attention to mechanical work as an ingredient in dough development."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Tips for laminated dough](https://www.kingarthurbaking.com/blog/2018/11/26/how-to-make-croissants)",
+      "authors": "King Arthur Baking",
+      "note": "Compare the geometry of folds with real butter handling."
+    },
+    {
+      "title": "[Bread science](https://www.exploratorium.edu/explore/cooking/bread-science)",
+      "authors": "Exploratorium",
+      "note": "Follow the network around the gas cells."
+    },
+    {
+      "title": "[Development of baking powder](https://www.acs.org/education/whatischemistry/landmarks/bakingpowder.html)",
+      "authors": "American Chemical Society",
+      "note": "Read the history of gas generation in baking."
+    },
+    {
+      "title": "[Raw Flour and Dough](https://www.cdc.gov/food-safety/foods/no-raw-dough.html)",
+      "authors": "CDC",
+      "note": "Read why raw dough and batter should stay out of tasting trials."
+    }
+  ]
+}

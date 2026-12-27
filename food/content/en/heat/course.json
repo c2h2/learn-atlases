@@ -1,0 +1,89 @@
+{
+  "slug": "heat",
+  "title": "Pans & heat",
+  "full_title": "Pans & heat",
+  "area": "thermal",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "scales"
+  ],
+  "next": [
+    "water",
+    "dough"
+  ],
+  "tagline": "What a hot pan gives up when cold food arrives",
+  "chapters": [
+    {
+      "slug": "warm",
+      "title": "Heating a pot of soup",
+      "summary": "Estimate the energy needed to warm a water-like soup and see why doubling a batch matters.",
+      "requires": [
+        "scales/tin"
+      ]
+    },
+    {
+      "slug": "pan",
+      "title": "Why a crowded pan cools",
+      "summary": "Balance the heat lost by a warm pan against the heat gained by a cold ingredient.",
+      "requires": [
+        "heat/warm"
+      ]
+    },
+    {
+      "slug": "centre",
+      "title": "When the centre is still cool",
+      "summary": "Compare temperature profiles across two slices with different thicknesses.",
+      "requires": [
+        "heat/pan"
+      ]
+    }
+  ],
+  "summary": "An energy budget predicts how much a whole pot warms. To predict what happens at its centre we also need a distance.",
+  "overview": [
+    "Begin with stirred soup, whose temperature is reasonably even. Then imagine taking the pan off the heat and adding a cold ingredient. The two calculations use the same balance, but a different body supplies the energy.",
+    "A thick slice exposes the limit of a single temperature. Use the centre probe in the diagram and compare equal times with equal fractions of the heating process. The profiles are idealisations and do not determine safe cooking times."
+  ],
+  "outcomes": [
+    "Convert power and time into energy.",
+    "Balance two heat capacities.",
+    "Explain the effect of crowding.",
+    "Read a temperature profile.",
+    "Scale a diffusion time with thickness."
+  ],
+  "history": [
+    {
+      "year": 1822,
+      "title": "A theory of heat flow",
+      "detail": "Joseph Fourier published his analytical theory of heat. Its treatment of diffusion explains why the centre of a thick slice responds slowly."
+    },
+    {
+      "year": 1824,
+      "title": "A question about heat engines",
+      "detail": "Sadi Carnot examined how a temperature difference can drive a machine. Cooking poses a related accounting question about the energy delivered to food."
+    },
+    {
+      "year": 1850,
+      "title": "Stirring and warming",
+      "detail": "James Joule published measurements of the mechanical equivalent of heat. Friction in a stirred liquid let him compare a known amount of work with a small temperature rise."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Heat transfer, specific heat and calorimetry](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry)",
+      "authors": "OpenStax",
+      "note": "Work through the units of heat and heat capacity."
+    },
+    {
+      "title": "[Mechanisms of heat transfer](https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer)",
+      "authors": "OpenStax",
+      "note": "Separate the effects of contact, moving fluid and radiation."
+    },
+    {
+      "title": "On Food and Cooking",
+      "authors": "Harold McGee",
+      "note": "Consult the revised edition on heat and kitchen equipment.",
+      "year": 2004
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "igneous",
+  "title": "Igneous rocks",
+  "full_title": "Reading the Crystallisation of a Melt",
+  "area": "rocks",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "silicates"
+  ],
+  "next": [],
+  "tagline": "Read the sequence left by a cooling melt",
+  "summary": "Model two generations of crystals, sample a grain mosaic and classify quartz-rich plutonic rocks. Compare a vesicle in section with its volume, then account for melt left after crystals separate.",
+  "overview": [
+    "Igneous rocks carry several kinds of evidence. Crystal sizes and shapes describe texture. The amount of each mineral defines a mode. Gas cavities and compositional changes record other processes. Treat each observation at its own scale before combining them.",
+    "Use two separate counting experiments to see why one field can mislead. A grid can miss a small mineral and a section can pass beside a large bubble. A final mass balance shows how a removed solid changes the composition of the remaining liquid."
+  ],
+  "outcomes": [
+    "Relate crystal size contrasts to nucleation and growth intervals.",
+    "Estimate mineral proportions on a fixed field and evaluate grid bias.",
+    "Normalise quartz and feldspar modes before reading a plutonic classification.",
+    "Compare two-dimensional pore area with three-dimensional vesicularity.",
+    "Solve a one-step fractional crystallisation balance for a melt component."
+  ],
+  "chapters": [
+    {
+      "slug": "texture",
+      "title": "Two generations of crystals",
+      "summary": "Compare the size of early crystals and a later population as their start times and growth speeds change.",
+      "requires": [
+        "silicates/garnets"
+      ]
+    },
+    {
+      "slug": "modes",
+      "title": "Count points on a rock section",
+      "summary": "Shift a point grid over a fixed mineral mosaic and compare the estimate with the exact area of each phase.",
+      "requires": [
+        "igneous/texture"
+      ]
+    },
+    {
+      "slug": "qap",
+      "title": "From a mineral count to a granite name",
+      "summary": "Normalise Q, A and P counts and read the quartz-rich band of a simplified plutonic rock diagram.",
+      "requires": [
+        "igneous/modes"
+      ]
+    },
+    {
+      "slug": "vesicles",
+      "title": "A section through a bubble",
+      "summary": "Move a cutting plane across a spherical vesicle and compare its changing area with the fixed pore volume.",
+      "requires": [
+        "igneous/qap"
+      ]
+    },
+    {
+      "slug": "fractionation",
+      "title": "The composition left behind",
+      "summary": "Remove a crystal fraction from a virtual melt and account for a component in the solid and residual liquid.",
+      "requires": [
+        "igneous/vesicles"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1847,
+      "title": "Area as a guide to volume",
+      "detail": "Auguste Delesse introduces the use of section areas to estimate the volume fractions of rock constituents."
+    },
+    {
+      "year": 1959,
+      "title": "Kīlauea Iki lava lake",
+      "detail": "An eruption forms a lava lake in Hawai‘i. Later drill cores record the development of crystals and residual liquids."
+    },
+    {
+      "year": 1976,
+      "title": "A classification for plutonic rocks",
+      "detail": "Albert Streckeisen publishes a synthesis of plutonic rock nomenclature and the mineral proportions used in classification."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Classification of igneous rock](https://opentextbc.ca/physicalgeology2ed/chapter/3-4-classification-of-igneous-rock/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Compare fine-grained, coarse-grained and porphyritic examples."
+    },
+    {
+      "title": "[Petrographic and modal data](https://www-odp.tamu.edu/publications/176_SR/chap_06/c6_4.htm)",
+      "authors": "Ocean Drilling Program, Leg 176",
+      "note": "See how a research report describes thin sections and point counts."
+    },
+    {
+      "title": "[Mineralogic classification of igneous rocks](https://www.science.smith.edu/geosciences/petrology/Notes/IUGS_Classes.pdf)",
+      "authors": "Smith College",
+      "note": "Compare the full classification with the restricted QAP diagram in this course."
+    },
+    {
+      "title": "[Granite](https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=GN)",
+      "authors": "British Geological Survey",
+      "note": "Read the granite definition and its two principal subdivisions."
+    },
+    {
+      "title": "[Crystallisation history of Kīlauea Iki lava lake](https://www.usgs.gov/publications/crystallization-history-kilauea-iki-lava-lake-seen-drill-core-recovered-1967-1979)",
+      "authors": "US Geological Survey",
+      "note": "Connect simplified balances with observations in cores from a cooling lava lake."
+    },
+    {
+      "title": "[Crystallisation of magma](https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Review how early minerals can become separated from the remaining melt."
+    }
+  ]
+}

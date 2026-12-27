@@ -75,6 +75,12 @@ page_head(t('Peptide Atlas'), 'index', ['scripts' => ['assets/vendor/d3.min.js',
     </dl>
   </section>
 
+  <a class="glp-feature" href="<?= h(url('glp1.php')) ?>">
+    <span><?= h(t('GLP-1 special')) ?></span>
+    <strong><?= h(t('GLP-1 medicines and the human body')) ?></strong>
+    <span><?= h(t('20 illustrated chapters and a searchable medicine index')) ?></span>
+    <b aria-hidden="true">↗</b>
+  </a>
   <div class="controls" role="search">
     <label class="search"><?= icon('search') ?><input id="reg-search" type="search" placeholder="<?= h(t('Search name, brand or target')) ?>" aria-label="<?= h(t('Search peptides')) ?>" autocomplete="off"></label>
     <div class="chips" role="group" aria-label="<?= h(t('Family')) ?>">

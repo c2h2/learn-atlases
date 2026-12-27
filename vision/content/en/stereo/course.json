@@ -1,0 +1,118 @@
+{
+  "slug": "stereo",
+  "title": "Stereo Depth",
+  "full_title": "Reconstructing Depth from Two Views",
+  "area": "space",
+  "level": 3,
+  "order": 90,
+  "prerequisites": [
+    "matches",
+    "cameras"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "epipolar",
+      "title": "Where can a match lie?",
+      "summary": "Trace a viewing ray into a second image and measure the residual from a candidate point to its epipolar line.",
+      "requires": [
+        "matches/consensus",
+        "cameras/resample"
+      ]
+    },
+    {
+      "slug": "disparity",
+      "title": "Depth from a horizontal shift",
+      "summary": "Triangulate a point seen by aligned cameras and connect focal length, baseline and disparity to depth.",
+      "requires": [
+        "stereo/epipolar"
+      ]
+    },
+    {
+      "slug": "costs",
+      "title": "Choosing a disparity",
+      "summary": "Build a row of matching costs and test how support size changes the most convincing disparity in repeated texture.",
+      "requires": [
+        "stereo/disparity"
+      ]
+    },
+    {
+      "slug": "occlusion",
+      "title": "When a match is missing",
+      "summary": "Test a disparity by mapping a pixel to the opposite view and back. Locate regions hidden by the foreground.",
+      "requires": [
+        "stereo/costs"
+      ]
+    },
+    {
+      "slug": "uncertainty",
+      "title": "A point with a depth interval",
+      "summary": "Propagate a disparity tolerance into a depth interval and compare the near and far errors in a point cloud.",
+      "requires": [
+        "stereo/occlusion"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1838,
+      "people": [
+        "Charles Wheatstone"
+      ],
+      "title": "Two views and a sense of depth",
+      "detail": "Wheatstone described his stereoscope and demonstrated depth perception from two different drawings presented separately to the eyes."
+    },
+    {
+      "year": 2002,
+      "people": [
+        "Daniel Scharstein",
+        "Richard Szeliski"
+      ],
+      "title": "A common stereo evaluation",
+      "detail": "Scharstein and Szeliski organised dense two-frame stereo methods into stages and compared results against reference disparities."
+    },
+    {
+      "year": 2008,
+      "people": [
+        "Heiko Hirschmüller"
+      ],
+      "title": "Combining costs along paths",
+      "detail": "Hirschmüller’s journal article described semiglobal matching, which aggregates stereo costs along multiple directions through an image."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Stereo Vision](https://visionbook.mit.edu/3d_scene_understanding_stereo.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Disparity geometry and stereoscopic perception."
+    },
+    {
+      "title": "[Multiview Geometry and Structure from Motion](https://visionbook.mit.edu/multiview.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Epipolar geometry and the recovery of camera and scene structure."
+    },
+    {
+      "title": "[Middlebury Stereo Vision](https://vision.middlebury.edu/stereo/)",
+      "authors": "D. Scharstein and collaborators",
+      "note": "Real examples of disparity maps and evaluation conventions."
+    },
+    {
+      "title": "[Stereo Processing by Semiglobal Matching and Mutual Information](https://pubmed.ncbi.nlm.nih.gov/18084062/)",
+      "authors": "H. Hirschmüller",
+      "note": "Go beyond a single local window when aggregating costs."
+    }
+  ],
+  "overview": [
+    "Photograph a row of model blocks with two cameras a known distance apart. A nearby block shifts farther across the picture than a distant one. Projection and correspondence now have to agree for the same physical point.",
+    "Work through the search one row at a time. Repeated texture can produce a convincing match in the wrong place. A foreground edge can prevent a match altogether. Report a plausible depth interval only after checking visibility and consistency."
+  ],
+  "outcomes": [
+    "Compute a point-to-epipolar-line residual.",
+    "Convert rectified disparity into metric depth.",
+    "Read and compare patch-matching costs.",
+    "Use left–right consistency to flag uncertain matches.",
+    "Explain why distant depth estimates have asymmetric errors."
+  ],
+  "tagline": "Recovering a third dimension from two images.",
+  "summary": "Constrain a match with camera geometry, measure disparity and carry its uncertainty through to a depth estimate."
+}

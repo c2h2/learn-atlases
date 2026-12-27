@@ -1,0 +1,553 @@
+{
+  "slug": "production",
+  "lesson_labs": true,
+  "exact_checks": true,
+  "diagrams": true,
+  "workshop": [
+    "synth",
+    "Open the signal chain workshop",
+    "打开信号链工作坊"
+  ],
+  "name": "Digital Music Creation Atlas",
+  "name_zh": "数字音乐制作图谱",
+  "card_name": "Digital Music Creation Atlas",
+  "card_name_zh": "数字音乐制作图谱",
+  "desc": "Make an original project in a digital audio workstation. Learn timing, recording, sound design, editing, arrangement, mixing, mastering and export with hands-on experiments.",
+  "desc_zh": "在数字音频工作站中完成自己的原创工程。通过交互实验学习节奏编排、录音、声音设计、剪辑、编曲、混音、母带处理和导出。",
+  "card_desc": "Turn a recorded sound or a MIDI idea into a finished session. Set the groove, build a synthesizer patch, edit takes, route a mix and check the files you deliver.",
+  "card_desc_zh": "把一段录音或一个 MIDI 构想做成完整工程。从调整律动、设计合成器音色和剪辑录音，到设置混音路由、检查交付文件。",
+  "lede": "Why does a note land late? Where did the bass go in mono? Start with a blank session or jump to a problem in your mix. Try the experiment, compare readings and repeat the change in a digital audio workstation of your choice.",
+  "lede_zh": "音符为什么落在拍子后面？切到单声道，低音怎么不见了？可以从空白工程开始，也可以直接查找混音中遇到的问题。先动手做实验、比较读数，再到自己熟悉的数字音频工作站里重现变化。",
+  "foot": "a bilingual workshop for recording, designing sounds, arranging, mixing and delivering digital music.",
+  "foot_zh": "一套学习录音、声音设计、编曲、混音和数字音乐交付的中英双语实践课程。",
+  "about_lede": "Follow an idea through a digital audio workstation (DAW). Each chapter pairs a practical studio decision with an experiment, a way to test the result and problems you can solve independently. You can use the figures on their own or repeat the exercises with sounds you make yourself.",
+  "about_lede_zh": "跟随一个创作构想到数字音频工作站（DAW）中实践。每章都围绕一个制作选择，配有交互实验、检验方法和独立练习。可以直接操作图中的模型，也可以用自己制作的声音重做实验。",
+  "timeline_desc": "Selected developments in instruments, recording, studio tools and digital interchange.",
+  "timeline_desc_zh": "乐器、录音、制作工具与数字音频交换技术的发展节点。",
+  "timeline_title": "Inside the changing studio",
+  "timeline_title_zh": "录音室的变迁",
+  "timeline_lede": "Trace recording equipment, production techniques, software releases and standards. Each event links to a course where you can try the underlying idea.",
+  "timeline_lede_zh": "沿时间线了解录音设备、制作手法、软件版本和技术标准的演变。每个事件都链接到可动手验证相关原理的课程。",
+  "sources": "The original diagrams use stated models and illustrative values. Course readings link to manuals, specifications, engineering notes and historical collections. Effects, meters and timing rules differ across DAWs. Short listening tests run in your browser when you choose to play them. All experiments can be completed silently.",
+  "sources_zh": "原创图解采用课文说明的模型和示例数值。课程阅读材料包括软件手册、技术规范、工程资料和历史馆藏。不同工作站的效果器、测量表和时间规则各有差异。试听由你选择是否在浏览器内启动，所有实验均可静音完成。",
+  "brand": "<path d=\"M1 3h36M1 8h36M1 13h36\" stroke=\"var(--rule-2)\" stroke-width=\"1.5\"/><path d=\"M3 3h14m4 0h5M8 8h12m4 0h9M3 13h7m5 0h17\" stroke=\"var(--a-making)\" stroke-linecap=\"round\" stroke-width=\"3\"/><path d=\"M22 0v16\" stroke=\"var(--a-timing)\" stroke-width=\"2\"/>",
+  "levels": {
+    "labels": [
+      "First session",
+      "Technique",
+      "Production",
+      "Finishing"
+    ],
+    "labels_zh": [
+      "初建工程",
+      "基本技法",
+      "制作实践",
+      "完成与交付"
+    ],
+    "filter": "Stage",
+    "filter_zh": "阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    800,
+    825,
+    850,
+    900
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Why it works",
+      "原理说明"
+    ],
+    "end_proof": [
+      "End of explanation",
+      "说明完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Studio terms and production principles with links to examples and experiments.",
+      "录音室术语与制作原理，附例题与实验链接。"
+    ],
+    "page_lede": [
+      "Look up a term or production principle, then open its chapter to work with the controls and test it in a session.",
+      "查找术语或制作原理，进入相应章节调整参数，再到工程中验证。"
+    ],
+    "about_definition": [
+      "A studio term, a control or a measurement and its units.",
+      "制作术语、控制参数或测量值及其单位。"
+    ],
+    "about_theorem": [
+      "A relationship, its assumptions and a way to verify it.",
+      "参数间的关系、成立条件与验证方法。"
+    ],
+    "about_example": [
+      "A production decision worked through using actual settings and readings.",
+      "结合实际设置与读数，逐步分析制作中的选择。"
+    ],
+    "about_intuition": [
+      "A practical task to repeat in your workstation.",
+      "可在自己的工作站中重做的实践任务。"
+    ],
+    "report": [
+      "If you spot an error, please report it on %s with the chapter and example or exercise number.",
+      "如发现错误，请在 %s 上反馈，注明章节及例题或习题编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "session",
+      "palette": "foundations",
+      "label": "Studio workflow",
+      "label_zh": "工程管理",
+      "blurb": "Trace the signal path, set up files and prepare a session for another computer.",
+      "blurb_zh": "追踪信号路径，设置工程文件，为换机工作作准备。"
+    },
+    {
+      "key": "timing",
+      "palette": "probability",
+      "label": "Time and MIDI",
+      "label_zh": "时间与 MIDI",
+      "blurb": "Place events on a grid, shape the groove and map performance gestures to a device.",
+      "blurb_zh": "在网格上放置事件、调整律动，把演奏动作映射到设备。"
+    },
+    {
+      "key": "material",
+      "palette": "geometry",
+      "label": "Recording and editing",
+      "label_zh": "录音与剪辑",
+      "blurb": "Capture a take, make a clean edit and build a playable sampler.",
+      "blurb_zh": "录制素材、平滑剪接，搭建可以演奏的采样器。"
+    },
+    {
+      "key": "making",
+      "palette": "algebra",
+      "label": "Synthesis and design",
+      "label_zh": "合成与声音设计",
+      "blurb": "Build a timbre from oscillators, modulation, noise and a changing envelope.",
+      "blurb_zh": "用振荡器、调制、噪声和变化的包络塑造音色。"
+    },
+    {
+      "key": "form",
+      "palette": "discrete",
+      "label": "Arrangement",
+      "label_zh": "编曲",
+      "blurb": "Turn a loop into sections with distinct roles, energy and transitions.",
+      "blurb_zh": "为循环素材安排声部、段落力度与过渡，形成完整结构。"
+    },
+    {
+      "key": "mix",
+      "palette": "analysis",
+      "label": "Mixing and effects",
+      "label_zh": "混音与效果",
+      "blurb": "Follow a bus, balance channels and hear what processors do to a test signal.",
+      "blurb_zh": "追踪总线、平衡各声道，试听处理器对测试信号的作用。"
+    },
+    {
+      "key": "release",
+      "palette": "applied",
+      "label": "Mastering and delivery",
+      "label_zh": "母带与交付",
+      "blurb": "Read meters, compare masters fairly and verify rendered files and stems.",
+      "blurb_zh": "读取电平表、公平比较母带、核验导出文件与分组分轨。"
+    }
+  ],
+  "paths": {
+    "track": [
+      "Build a first session",
+      [
+        "studio",
+        "pulse",
+        "events",
+        "synth",
+        "structure",
+        "console"
+      ]
+    ],
+    "record": [
+      "Record your own sounds",
+      [
+        "studio",
+        "capture",
+        "edits",
+        "samples"
+      ]
+    ],
+    "patch": [
+      "Design an instrument",
+      [
+        "studio",
+        "pulse",
+        "events",
+        "synth",
+        "design"
+      ]
+    ],
+    "balance": [
+      "From tracks to a mix",
+      [
+        "studio",
+        "console",
+        "tone",
+        "control",
+        "space"
+      ]
+    ],
+    "deliver": [
+      "Finish and share",
+      [
+        "studio",
+        "console",
+        "tone",
+        "control",
+        "finish",
+        "print"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "track": "创建第一个工程",
+    "record": "录制自己的声音",
+    "patch": "设计一件乐器",
+    "balance": "从分轨到混音",
+    "deliver": "制作完成与交付"
+  },
+  "courses": [
+    {
+      "slug": "studio",
+      "title": "First session",
+      "full_title": "The DAW, the signal path and the project folder",
+      "area": "session",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "pulse",
+        "capture",
+        "console"
+      ]
+    },
+    {
+      "slug": "pulse",
+      "title": "Rhythm programming",
+      "full_title": "Programming a pulse and shaping the groove",
+      "area": "timing",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "studio"
+      ],
+      "next": [
+        "events",
+        "structure"
+      ]
+    },
+    {
+      "slug": "events",
+      "title": "MIDI performance",
+      "full_title": "Turning MIDI events into expressive gestures",
+      "area": "timing",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "pulse"
+      ],
+      "next": [
+        "synth"
+      ]
+    },
+    {
+      "slug": "capture",
+      "title": "Recording",
+      "full_title": "Microphones, monitoring and multiple takes",
+      "area": "material",
+      "level": 1,
+      "order": 40,
+      "prerequisites": [
+        "studio"
+      ],
+      "next": [
+        "edits"
+      ]
+    },
+    {
+      "slug": "edits",
+      "title": "Audio editing",
+      "full_title": "Source regions, edit points and time maps",
+      "area": "material",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "capture"
+      ],
+      "next": [
+        "samples"
+      ]
+    },
+    {
+      "slug": "samples",
+      "title": "Sampling",
+      "full_title": "From a recorded sound to a playable instrument",
+      "area": "material",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "edits"
+      ],
+      "next": [
+        "design",
+        "structure"
+      ]
+    },
+    {
+      "slug": "synth",
+      "title": "Synthesis",
+      "full_title": "Build a patch from a blank synthesizer",
+      "area": "making",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "events"
+      ],
+      "next": [
+        "design"
+      ]
+    },
+    {
+      "slug": "design",
+      "title": "Sound design",
+      "full_title": "Designing transients, textures and expressive controls",
+      "area": "making",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "synth"
+      ],
+      "next": [
+        "structure",
+        "space"
+      ]
+    },
+    {
+      "slug": "structure",
+      "title": "Arrangement",
+      "full_title": "Develop a loop into a complete arrangement",
+      "area": "form",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "pulse"
+      ],
+      "next": [
+        "console"
+      ]
+    },
+    {
+      "slug": "console",
+      "title": "The mixer",
+      "full_title": "Gain, routing and the stereo image",
+      "area": "mix",
+      "level": 2,
+      "order": 100,
+      "prerequisites": [
+        "studio"
+      ],
+      "next": [
+        "tone",
+        "control",
+        "space"
+      ]
+    },
+    {
+      "slug": "tone",
+      "title": "Equalisation",
+      "full_title": "Frequency balance, filters and masking",
+      "area": "mix",
+      "level": 3,
+      "order": 110,
+      "prerequisites": [
+        "console"
+      ],
+      "next": [
+        "finish"
+      ]
+    },
+    {
+      "slug": "control",
+      "title": "Dynamics",
+      "full_title": "Control levels and transients without losing the performance",
+      "area": "mix",
+      "level": 3,
+      "order": 120,
+      "prerequisites": [
+        "console"
+      ],
+      "next": [
+        "finish"
+      ]
+    },
+    {
+      "slug": "space",
+      "title": "Depth and space",
+      "full_title": "Delays, reverberation and movement in a mix",
+      "area": "mix",
+      "level": 3,
+      "order": 130,
+      "prerequisites": [
+        "console"
+      ],
+      "next": [
+        "finish"
+      ]
+    },
+    {
+      "slug": "finish",
+      "title": "Mastering",
+      "full_title": "Loudness, peak control and critical comparison",
+      "area": "release",
+      "level": 4,
+      "order": 140,
+      "prerequisites": [
+        "tone",
+        "control"
+      ],
+      "next": [
+        "print"
+      ]
+    },
+    {
+      "slug": "print",
+      "title": "Export and delivery",
+      "full_title": "Render, verify and hand over an original project",
+      "area": "release",
+      "level": 4,
+      "order": 150,
+      "prerequisites": [
+        "finish"
+      ],
+      "next": []
+    }
+  ],
+  "widgets": [
+    "signal",
+    "ruler",
+    "format",
+    "buffer",
+    "collect",
+    "grid",
+    "swing",
+    "quantise",
+    "offset",
+    "cycles",
+    "notes",
+    "velocity",
+    "modwheel",
+    "bend",
+    "pedal",
+    "trim",
+    "pattern",
+    "pair",
+    "cue",
+    "comp",
+    "handles",
+    "ripple",
+    "splice",
+    "warp",
+    "varispeed",
+    "loop",
+    "zones",
+    "layers",
+    "choke",
+    "grains",
+    "oscillator",
+    "detune",
+    "lowpass",
+    "contour",
+    "lfo",
+    "transient",
+    "noise",
+    "fm",
+    "stack",
+    "macro",
+    "sections",
+    "density",
+    "contrast",
+    "pickup",
+    "automation",
+    "gain",
+    "subgroup",
+    "sends",
+    "pan",
+    "mono",
+    "highpass",
+    "bell",
+    "shelf",
+    "masking",
+    "match",
+    "threshold",
+    "attack",
+    "gate",
+    "duck",
+    "parallel",
+    "echo",
+    "feedback",
+    "pingpong",
+    "predelay",
+    "chorus",
+    "meters",
+    "loudness",
+    "truepeak",
+    "ceiling",
+    "reference",
+    "range",
+    "resample",
+    "wordlength",
+    "stems",
+    "handoff"
+  ],
+  "lab_groups": {
+    "studio": "First session",
+    "pulse": "Rhythm programming",
+    "events": "MIDI performance",
+    "capture": "Recording",
+    "edits": "Audio editing",
+    "samples": "Sampling",
+    "synth": "Synthesis",
+    "design": "Sound design",
+    "structure": "Arrangement",
+    "console": "The mixer",
+    "tone": "Equalisation",
+    "control": "Dynamics",
+    "space": "Depth and space",
+    "finish": "Mastering",
+    "print": "Export and delivery"
+  },
+  "lab_groups_zh": {
+    "studio": "初建工程",
+    "pulse": "节奏编排",
+    "events": "MIDI 演奏",
+    "capture": "录音",
+    "edits": "音频剪辑",
+    "samples": "采样器",
+    "synth": "声音合成",
+    "design": "声音设计",
+    "structure": "编曲",
+    "console": "混音台",
+    "tone": "均衡处理",
+    "control": "动态处理",
+    "space": "纵深与空间",
+    "finish": "母带处理",
+    "print": "导出与交付"
+  }
+}

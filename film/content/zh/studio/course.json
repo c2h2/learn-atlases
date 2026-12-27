@@ -1,0 +1,80 @@
+{
+  "title": "最后一盏灯",
+  "full_title": "最后一盏灯",
+  "tagline": "用六个镜头制作、测试并交付一部 24 秒短片",
+  "chapters": [
+    {
+      "title": "提案与限制",
+      "summary": "在 576 帧的限制下为每个必要动作分配时间。"
+    },
+    {
+      "title": "剪出栈桥上的路线",
+      "summary": "跨两个视点追踪画面位置，预测观众的视线落点。"
+    },
+    {
+      "title": "交出灯芯",
+      "summary": "在关键镜头中协调小车、移动的光与信标。"
+    },
+    {
+      "title": "带着问题试映",
+      "summary": "通过小规模试映比较两版剪辑，同时呈现不确定性。"
+    },
+    {
+      "title": "交付六镜头短片",
+      "summary": "对照获批剪辑核对交付记录，确保最后的停留时长。"
+    }
+  ],
+  "summary": "完成一部关于小车、渡船与灯芯易主的六镜头无声短片。用明确的故事问题检验重剪版。",
+  "overview": [
+    "定剪版正好有 576 帧。从这一限制出发，画出跨越栈桥的路线，协调交接镜头中的三个事件。在工作室中逐帧查看实际画面，保存另一版剪辑，比较两种时间安排。",
+    "试映时提出一个观众无需知道创作意图也能回答的问题。最后提交他人能够用下载影片核对的报告。分开保留画面源文件、镜头时长与渲染副本，以便重新打开项目。"
+  ],
+  "outcomes": [
+    "把提案转成帧数预算。",
+    "在景别变化中保持银幕方向。",
+    "协调发射、飞行与到达。",
+    "谨慎解释小规模试映。",
+    "核对剪辑表和导出文件。"
+  ],
+  "history": [
+    {
+      "title": "开放的动画短片",
+      "detail": "Blender 团队发布《大雄兔》。将制作素材与成片对照，可以看出哪些工作跨镜头共享，哪些只供某个视点使用。"
+    },
+    {
+      "title": "把实拍和动画结合起来",
+      "detail": "《钢铁之泪》利用开放电影项目探索实拍素材上的视觉特效。摄影机、底片和数字物体需要共用一套运动解释，合成效果才能经受剪辑。"
+    },
+    {
+      "title": "分享动画团队的经验",
+      "detail": "制作《精灵惊魂》期间，团队公开了动画决策笔记。有用的收尾报告要解释问题和艺术家采取的改动，让下一个团队能检验经验。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[开放影片目录](https://studio.blender.org/films/)",
+      "authors": "Blender Studio",
+      "note": "比较不同短片的规模与目标。"
+    },
+    {
+      "title": "[视觉特效项目](https://mango.blender.org/about/)",
+      "authors": "Blender Foundation",
+      "note": "辨认拍摄底片前必须规划的环节。"
+    },
+    {
+      "title": "[从制作中学到的动画经验](https://studio.blender.org/blog/sprite-fright-animation-tips-learned-hard-way/)",
+      "authors": "Blender Studio",
+      "note": "找出一次制作决定和促成它的证据。"
+    },
+    {
+      "title": "[时间线结构](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "把本片的简易剪辑表对应到完整剪辑模型中的片段和区间。"
+    },
+    {
+      "title": "[比例的置信区间](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)",
+      "authors": "NIST / SEMATECH",
+      "note": "了解二元结果的区间计算和抽样假设。"
+    }
+  ]
+}

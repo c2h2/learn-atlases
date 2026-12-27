@@ -1,0 +1,98 @@
+{
+  "slug": "harmony",
+  "title": "Tonal Harmony",
+  "full_title": "Triads, Inversions and Cadences",
+  "area": "tonality",
+  "level": 3,
+  "order": 50,
+  "prerequisites": [
+    "scales",
+    "time"
+  ],
+  "tagline": "Follow the root, the bass and the upper voices separately",
+  "summary": "Spell triads by thirds, keep track of their roots as the bass moves and judge the strength of a tonal phrase ending.",
+  "overview": [
+    "Pressing three keys together gives a vertical slice of music. To find the quality of a triad, rearrange its letters into thirds. To find its inversion, return to the actual pitches and inspect the lowest one.",
+    "At a cadence, timing changes how much that single slice can tell us. A tonic chord on a passing beat can leave a phrase open. To judge the close, inspect the bass, the top line, the harmonic approach and the position of the arrival."
+  ],
+  "outcomes": [
+    "Construct the four common triad qualities above a given root.",
+    "Separate inversion from spacing and doubling.",
+    "Read Roman numerals as degrees of the current key.",
+    "Distinguish authentic, half and deceptive endings from their harmonic and rhythmic context."
+  ],
+  "chapters": [
+    {
+      "slug": "triad",
+      "title": "Two thirds make a triad",
+      "summary": "Keep the letters, change the accidentals and identify four triad qualities.",
+      "requires": [
+        "scales/major",
+        "scales/minor"
+      ]
+    },
+    {
+      "slug": "inversion",
+      "title": "When the bass leaves the root",
+      "summary": "Recover a chord from its voicing and describe its position with slash symbols and figures.",
+      "requires": [
+        "harmony/triad"
+      ]
+    },
+    {
+      "slug": "cadence",
+      "title": "Has the phrase ended?",
+      "summary": "Follow four voices into a possible ending and look for evidence of closure.",
+      "requires": [
+        "harmony/inversion",
+        "time/metre"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1722,
+      "title": "A bass below the written bass",
+      "detail": "In his Traité de l’harmonie Rameau uses a fundamental bass to relate chords and inversions to their roots.",
+      "people": [
+        "Jean-Philippe Rameau"
+      ]
+    },
+    {
+      "year": 1725,
+      "title": "Counterpoint in stages",
+      "detail": "Gradus ad Parnassum organises exercises for combining lines in a sequence of species.",
+      "people": [
+        "Johann Joseph Fux"
+      ]
+    },
+    {
+      "year": 1817,
+      "title": "Roman numerals in a theory of harmony",
+      "detail": "Publication of Weber’s treatise begins. Across the volumes he develops a notation linking chords to scale degrees and distinguishing their qualities.",
+      "people": [
+        "Gottfried Weber"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Triads](https://musictheory.pugetsound.edu/mt21c/Triads.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Check root position, inversions and lead-sheet symbols."
+    },
+    {
+      "title": "[Roman Numerals and Cadences](https://musictheory.pugetsound.edu/mt21c/RomanNumeralsAndCadences.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Compare classifications of phrase endings."
+    },
+    {
+      "title": "[An Introduction to Music Theory](https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-9.1/?printable=1)",
+      "authors": "The Open University",
+      "note": "Review how notation, rhythm and basic chords fit together."
+    }
+  ],
+  "next": [
+    "tuning"
+  ]
+}

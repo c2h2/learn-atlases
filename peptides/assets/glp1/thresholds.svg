@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <g id="person">
+      <circle cy="-14" r="6"/>
+      <path d="M-8 4V-1Q-7-6 0-6T8-1V7L5 9V21H1V9H-1V21H-5V8L-8 6Z"/>
+    </g>
+  </defs>
+  <rect x="33" y="36" width="574" height="225" rx="17" fill="#fdfcf7" stroke="#92b6ae" stroke-width="2"/>
+  <rect x="44" y="71" width="441" height="147" rx="12" fill="#fee9b9" stroke="#c39148" stroke-width="2"/>
+  <rect x="54" y="85" width="314" height="119" rx="12" fill="#c6e5de" stroke="#6aafa3" stroke-width="2"/>
+  <rect x="64" y="99" width="194" height="91" rx="10" fill="#1d756e"/>
+  <use href="#person" x="107" y="122" fill="#fff"/><use href="#person" x="107" y="166" fill="#fff"/><use href="#person" x="162" y="122" fill="#fff"/><use href="#person" x="162" y="166" fill="#fff"/><use href="#person" x="217" y="122" fill="#fff"/><use href="#person" x="217" y="166" fill="#fff"/><use href="#person" x="284" y="122" fill="#28645d"/><use href="#person" x="284" y="166" fill="#28645d"/><use href="#person" x="339" y="122" fill="#28645d"/><use href="#person" x="339" y="166" fill="#28645d"/>
+  <g fill="#28645d">
+  <use href="#person" x="403" y="122"/><use href="#person" x="452" y="122"/><use href="#person" x="403" y="166"/><use href="#person" x="452" y="166"/>
+  <use href="#person" x="530" y="122"/><use href="#person" x="576" y="122"/><use href="#person" x="530" y="166"/><use href="#person" x="576" y="166"/>
+  <use href="#person" x="540" y="65"/><use href="#person" x="540" y="223"/>
+  </g>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M56 27L76 46" stroke="#12635f" stroke-width="1.6"/><circle cx="56" cy="27" r="15"/><text x="56" y="33" stroke="none" fill="white">1</text>
+    <path d="M457 253L436 214" stroke="#12635f" stroke-width="1.6"/><circle cx="457" cy="253" r="15"/><text x="457" y="259" stroke="none" fill="white">2</text>
+    <path d="M319 39L321 91" stroke="#12635f" stroke-width="1.6"/><circle cx="319" cy="39" r="15"/><text x="319" y="45" stroke="none" fill="white">3</text>
+    <path d="M147 250L157 182" stroke="#12635f" stroke-width="1.6"/><circle cx="147" cy="250" r="15"/><text x="147" y="256" stroke="none" fill="white">4</text>
+  </g>
+</svg>

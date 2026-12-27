@@ -1,0 +1,767 @@
+{
+  "_doc": "Catalogue of interactive figure types. Authors write ':::widget <type>' blocks with 'key: value' lines; tools/build.js validates them against this file. Param types: expr (expression in 'vars', plus slider names), exprs (';'-separated exprs), cexpr (complex expression in z), num (number or constant expression like pi/2), int, bool, range ('min, max'), enum (one of 'values'), str, list (';'-separated strings), points ('x,y; x,y'), sliders ('a=1:-3:3:0.1; b=…' = value:min:max[:step]), matrix ('a,b; c,d' rows separated by ';'). Every type also accepts 'title' (str) and 'caption' (inline markup, shown under the figure).",
+  "types": {
+    "altitude": {
+      "file": "astronomy",
+      "group": "observing",
+      "title": "A star above the horizon",
+      "zh": "恒星的地平高度",
+      "desc": "Turn latitude, declination and hour angle into an altitude curve and an observing window.",
+      "zh_desc": "由纬度、赤纬和时角绘制高度曲线，找出适合观测的时段。",
+      "params": {
+        "latitude": {
+          "type": "num",
+          "default": "35",
+          "desc": "Site latitude (°)",
+          "zh_desc": "观测地纬度（°）"
+        },
+        "declination": {
+          "type": "num",
+          "default": "20",
+          "desc": "Star declination (°)",
+          "zh_desc": "恒星赤纬（°）"
+        },
+        "hour": {
+          "type": "num",
+          "default": "3",
+          "desc": "Hour angle (sidereal hours)",
+          "zh_desc": "时角（小时）"
+        }
+      },
+      "example": "latitude: 35\ndeclination: 20\nhour: 3"
+    },
+    "moon": {
+      "file": "astronomy",
+      "group": "observing",
+      "title": "Moon phase viewer",
+      "zh": "月相仪",
+      "desc": "Compare the orbit from above with the fraction of the lunar disc illuminated as seen from Earth.",
+      "zh_desc": "对照月球轨道俯视图和地球上看到的月面亮区比例。",
+      "params": {
+        "angle": {
+          "type": "num",
+          "default": "60",
+          "desc": "Orbital angle from new Moon (°)",
+          "zh_desc": "自朔起算的轨道转角（°）"
+        }
+      },
+      "example": "angle: 60"
+    },
+    "daylight": {
+      "file": "astronomy",
+      "group": "observing",
+      "title": "Sunrise and sunset",
+      "zh": "日出与日落",
+      "desc": "Move north or south through the seasons and distinguish a low Sun from a short day.",
+      "zh_desc": "随季节改变观测纬度，分清太阳高度和白昼时长。",
+      "params": {
+        "latitude": {
+          "type": "num",
+          "default": "52",
+          "desc": "Site latitude (°)",
+          "zh_desc": "观测地纬度（°）"
+        },
+        "tilt": {
+          "type": "num",
+          "default": "23.4",
+          "desc": "Solar declination (°)",
+          "zh_desc": "太阳赤纬（°）"
+        }
+      },
+      "example": "latitude: 52\ntilt: 23.4"
+    },
+    "plate-scale": {
+      "file": "astronomy",
+      "group": "optics",
+      "title": "Camera field and pixel scale",
+      "zh": "相机视场与像元尺度",
+      "desc": "Change the pixel pitch and focal length to frame a target and check its sampling.",
+      "zh_desc": "改变像元间距与焦距，判断能否拍下整个目标，并检查采样情况。",
+      "params": {
+        "focal": {
+          "type": "num",
+          "default": "1000",
+          "desc": "Focal length (mm)",
+          "zh_desc": "焦距（毫米）"
+        },
+        "pitch": {
+          "type": "num",
+          "default": "5",
+          "desc": "Pixel pitch (µm)",
+          "zh_desc": "像元间距（微米）"
+        },
+        "width": {
+          "type": "num",
+          "default": "2048",
+          "desc": "Detector width (pixels)",
+          "zh_desc": "探测器宽度（像素）"
+        }
+      },
+      "example": "focal: 1000\npitch: 5\nwidth: 2048"
+    },
+    "diffraction": {
+      "file": "astronomy",
+      "group": "optics",
+      "title": "A double star at the diffraction limit",
+      "zh": "衍射极限下的双星",
+      "desc": "Inspect the overlapping diffraction profiles of two equally bright points at different apertures.",
+      "zh_desc": "调节孔径，观察两个等亮点光源的衍射轮廓如何重叠。",
+      "params": {
+        "diameter": {
+          "type": "num",
+          "default": "200",
+          "desc": "Clear aperture (mm)",
+          "zh_desc": "有效口径（毫米）"
+        },
+        "wave": {
+          "type": "num",
+          "default": "550",
+          "desc": "Wavelength (nm)",
+          "zh_desc": "波长（纳米）"
+        },
+        "separation": {
+          "type": "num",
+          "default": "0.7",
+          "desc": "Angular separation (arcsec)",
+          "zh_desc": "角距离（角秒）"
+        }
+      },
+      "example": "diameter: 200\nwave: 550\nseparation: 0.7"
+    },
+    "exposure": {
+      "file": "astronomy",
+      "group": "optics",
+      "title": "Exposure calculator",
+      "zh": "曝光时间计算器",
+      "desc": "Build a noise budget from source, sky and readout and decide how to split an exposure.",
+      "zh_desc": "计算目标、天光和读出的噪声贡献，决定如何分次曝光。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": "4",
+          "desc": "Source electrons per second",
+          "zh_desc": "目标每秒贡献的电子数"
+        },
+        "sky": {
+          "type": "num",
+          "default": "12",
+          "desc": "Sky electrons per second",
+          "zh_desc": "天光每秒贡献的电子数"
+        },
+        "time": {
+          "type": "num",
+          "default": "120",
+          "desc": "Total integration (s)",
+          "zh_desc": "总曝光时间（秒）"
+        },
+        "frames": {
+          "type": "num",
+          "default": "4",
+          "desc": "Number of frames",
+          "zh_desc": "曝光次数"
+        }
+      },
+      "example": "rate: 4\nsky: 12\ntime: 120\nframes: 4"
+    },
+    "blackbody": {
+      "file": "astronomy",
+      "group": "radiation",
+      "title": "A thermal spectrum",
+      "zh": "热辐射光谱",
+      "desc": "Find the peak of a thermal spectrum per unit wavelength and compare it with an observing band.",
+      "zh_desc": "找出按单位波长计的热辐射谱峰，考察它与观测波段的关系。",
+      "params": {
+        "temperature": {
+          "type": "num",
+          "default": "5800",
+          "desc": "Temperature (K)",
+          "zh_desc": "温度（开尔文）"
+        },
+        "probe": {
+          "type": "num",
+          "default": "550",
+          "desc": "Sample wavelength (nm)",
+          "zh_desc": "取样波长（纳米）"
+        }
+      },
+      "example": "temperature: 5800\nprobe: 550"
+    },
+    "doppler": {
+      "file": "astronomy",
+      "group": "radiation",
+      "title": "A moving absorption line",
+      "zh": "移动的吸收线",
+      "desc": "Measure a small radial velocity from a line shift and distinguish broadening from displacement.",
+      "zh_desc": "用谱线位移测算较小的视向速度，区分谱线展宽和整体平移。",
+      "params": {
+        "velocity": {
+          "type": "num",
+          "default": "90",
+          "desc": "Radial speed, positive away (km/s)",
+          "zh_desc": "视向速度，远离为正（千米每秒）"
+        },
+        "sigma": {
+          "type": "num",
+          "default": "0.08",
+          "desc": "Gaussian width σ (nm)",
+          "zh_desc": "高斯宽度σ（纳米）"
+        }
+      },
+      "example": "velocity: 90\nsigma: 0.08"
+    },
+    "magnitudes": {
+      "file": "astronomy",
+      "group": "radiation",
+      "title": "Two stars in one aperture",
+      "zh": "同一测光孔径内的两颗星",
+      "desc": "Compare fluxes in the same band, add unresolved light and convert back to magnitudes.",
+      "zh_desc": "比较同波段的流量，将无法分辨的两颗星的光相加，再换算为星等。",
+      "params": {
+        "first": {
+          "type": "num",
+          "default": "5",
+          "desc": "Magnitude of star A",
+          "zh_desc": "甲星星等"
+        },
+        "second": {
+          "type": "num",
+          "default": "6",
+          "desc": "Magnitude of star B",
+          "zh_desc": "乙星星等"
+        }
+      },
+      "example": "first: 5\nsecond: 6"
+    },
+    "kepler": {
+      "file": "astronomy",
+      "group": "worlds",
+      "title": "A Keplerian orbit",
+      "zh": "开普勒轨道",
+      "desc": "Advance time in an eccentric orbit, compare equal-time arcs and infer a mass from the period.",
+      "zh_desc": "推进椭圆轨道上的时间，比较等时间内走过的弧段，由周期估算质量。",
+      "params": {
+        "axis": {
+          "type": "num",
+          "default": "1",
+          "desc": "Semimajor axis (au)",
+          "zh_desc": "半长轴（天文单位）"
+        },
+        "eccentricity": {
+          "type": "num",
+          "default": "0.5",
+          "desc": "Orbital eccentricity",
+          "zh_desc": "轨道偏心率"
+        },
+        "mass": {
+          "type": "num",
+          "default": "1",
+          "desc": "Total mass in solar masses",
+          "zh_desc": "总质量（太阳质量）"
+        },
+        "phase": {
+          "type": "num",
+          "default": "15",
+          "desc": "Time since periapsis (% of period)",
+          "zh_desc": "过近心点后经过的周期百分比"
+        }
+      },
+      "example": "axis: 1\neccentricity: 0.5\nmass: 1\nphase: 15"
+    },
+    "transit": {
+      "file": "astronomy",
+      "group": "worlds",
+      "title": "Transit light curve",
+      "zh": "凌星光变曲线",
+      "desc": "Move a planet across a stellar disc and compare central, grazing and missed transits.",
+      "zh_desc": "让行星从恒星前方经过，比较中心凌星、擦边凌星和未发生凌星的情形。",
+      "params": {
+        "radius": {
+          "type": "num",
+          "default": "0.1",
+          "desc": "Planet radius in stellar radii",
+          "zh_desc": "行星半径（恒星半径）"
+        },
+        "impact": {
+          "type": "num",
+          "default": "0.45",
+          "desc": "Impact parameter in stellar radii",
+          "zh_desc": "冲击参数（恒星半径）"
+        },
+        "position": {
+          "type": "num",
+          "default": "-0.4",
+          "desc": "Horizontal position in stellar radii",
+          "zh_desc": "水平位置（恒星半径）"
+        }
+      },
+      "example": "radius: 0.1\nimpact: 0.45\nposition: -0.4"
+    },
+    "wobble": {
+      "file": "astronomy",
+      "group": "worlds",
+      "title": "Reflex velocity",
+      "zh": "反射运动的视向速度",
+      "desc": "Project a circular stellar orbit onto the line of sight and test the minimum-mass ambiguity.",
+      "zh_desc": "将恒星的圆轨道投影到视线方向，探究为何只能确定行星质量的下限。",
+      "params": {
+        "planet": {
+          "type": "num",
+          "default": "1",
+          "desc": "Planet mass in Jupiter masses",
+          "zh_desc": "行星质量（木星质量）"
+        },
+        "period": {
+          "type": "num",
+          "default": "365",
+          "desc": "Orbital period (days)",
+          "zh_desc": "轨道周期（天）"
+        },
+        "inclination": {
+          "type": "num",
+          "default": "60",
+          "desc": "Inclination from face-on (°)",
+          "zh_desc": "轨道倾角，正视为零（°）"
+        }
+      },
+      "example": "planet: 1\nperiod: 365\ninclination: 60"
+    },
+    "parallax": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "A star against the background",
+      "zh": "背景星空中的自行与视差",
+      "desc": "Separate annual parallax from a steady drift across the sky and estimate a nearby distance.",
+      "zh_desc": "将周年视差与匀速自行区分开来，估算近邻恒星的距离。",
+      "params": {
+        "distance": {
+          "type": "num",
+          "default": "25",
+          "desc": "Distance (pc)",
+          "zh_desc": "距离（秒差距）"
+        },
+        "motion": {
+          "type": "num",
+          "default": "15",
+          "desc": "Proper motion (mas per year)",
+          "zh_desc": "自行（毫角秒每年）"
+        },
+        "month": {
+          "type": "num",
+          "default": "8",
+          "desc": "Elapsed months",
+          "zh_desc": "经过的月数"
+        }
+      },
+      "example": "distance: 25\nmotion: 15\nmonth: 8"
+    },
+    "modulus": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "The distance modulus",
+      "zh": "距离模数",
+      "desc": "Use absolute magnitude and attenuation to infer distance and track the cost of a calibration error.",
+      "zh_desc": "由绝对星等和消光推算距离，考察定标误差的影响。",
+      "params": {
+        "apparent": {
+          "type": "num",
+          "default": "14",
+          "desc": "Apparent magnitude",
+          "zh_desc": "视星等"
+        },
+        "absolute": {
+          "type": "num",
+          "default": "4",
+          "desc": "Absolute magnitude",
+          "zh_desc": "绝对星等"
+        },
+        "extinction": {
+          "type": "num",
+          "default": "0",
+          "desc": "Attenuation in magnitudes",
+          "zh_desc": "消光（星等）"
+        }
+      },
+      "example": "apparent: 14\nabsolute: 4\nextinction: 0"
+    },
+    "cepheids": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "Fold a variable star",
+      "zh": "变星光变曲线的相位折叠",
+      "desc": "Fold a variable star’s observations by trial period, then use an illustrative period–luminosity calibration.",
+      "zh_desc": "按试探周期折叠变星的观测数据，再运用示例周光关系定标。",
+      "params": {
+        "period": {
+          "type": "num",
+          "default": "8",
+          "desc": "Trial period (days)",
+          "zh_desc": "试探周期（天）"
+        },
+        "span": {
+          "type": "num",
+          "default": "40",
+          "desc": "Observing span (days)",
+          "zh_desc": "观测跨度（天）"
+        }
+      },
+      "example": "period: 8\nspan: 40"
+    },
+    "hr": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "The Hertzsprung–Russell diagram",
+      "zh": "赫罗图",
+      "desc": "Change radius and effective temperature, then locate the star among lines of constant radius.",
+      "zh_desc": "调节半径和有效温度，借助等半径线在赫罗图上定位恒星。",
+      "params": {
+        "temperature": {
+          "type": "num",
+          "default": "5800",
+          "desc": "Effective temperature (K)",
+          "zh_desc": "有效温度（开尔文）"
+        },
+        "logradius": {
+          "type": "num",
+          "default": "0",
+          "desc": "Base-10 log of radius in solar units",
+          "zh_desc": "以太阳半径为单位的半径常用对数"
+        }
+      },
+      "example": "temperature: 5800\nlogradius: 0"
+    },
+    "binaries": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "Two stars around a barycentre",
+      "zh": "绕质心运行的双星",
+      "desc": "Use a pair of stellar orbits about a common centre to recover both masses from a measured separation and period.",
+      "zh_desc": "根据双星绕共同质心的运动，利用实测间距和周期求出两颗星的质量。",
+      "params": {
+        "axis": {
+          "type": "num",
+          "default": "4",
+          "desc": "Relative semimajor axis (au)",
+          "zh_desc": "相对轨道半长轴（天文单位）"
+        },
+        "period": {
+          "type": "num",
+          "default": "4",
+          "desc": "Period (yr)",
+          "zh_desc": "周期（年）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": "0.5",
+          "desc": "Mass ratio B/A",
+          "zh_desc": "质量比乙／甲"
+        },
+        "phase": {
+          "type": "num",
+          "default": "35",
+          "desc": "Orbital angle (°)",
+          "zh_desc": "轨道相位角（°）"
+        }
+      },
+      "example": "axis: 4\nperiod: 4\nratio: 0.5\nphase: 35"
+    },
+    "lifetimes": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "The main-sequence turnoff",
+      "zh": "主序转折点",
+      "desc": "Age a model star cluster and read the main-sequence turnoff using an approximate mass–luminosity law.",
+      "zh_desc": "让模型星团随时间演化，结合近似质光关系读出主序转折点。",
+      "params": {
+        "age": {
+          "type": "num",
+          "default": "2",
+          "desc": "Cluster age (billion years)",
+          "zh_desc": "星团年龄（十亿年）"
+        },
+        "slope": {
+          "type": "num",
+          "default": "3.5",
+          "desc": "Mass–luminosity exponent",
+          "zh_desc": "质光关系的指数"
+        }
+      },
+      "example": "age: 2\nslope: 3.5"
+    },
+    "compactness": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "Compactness and redshift",
+      "zh": "致密度与引力红移",
+      "desc": "Compare a physical radius with the Schwarzschild radius and track the changing gravitational redshift.",
+      "zh_desc": "比较天体半径与史瓦西半径，观察引力红移如何变化。",
+      "params": {
+        "mass": {
+          "type": "num",
+          "default": "1.4",
+          "desc": "Mass in solar masses",
+          "zh_desc": "质量（太阳质量）"
+        },
+        "radius": {
+          "type": "num",
+          "default": "12",
+          "desc": "Radius (km)",
+          "zh_desc": "半径（千米）"
+        }
+      },
+      "example": "mass: 1.4\nradius: 12"
+    },
+    "pulsars": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "Pulsar timing residuals",
+      "zh": "脉冲星计时残差",
+      "desc": "Plot cumulative pulse delays and distinguish an error in the initial period from steady spin-down.",
+      "zh_desc": "绘制脉冲的累积延迟，区分初始周期误差和稳定的自转减慢。",
+      "params": {
+        "offset": {
+          "type": "num",
+          "default": "1",
+          "desc": "Period error (µs)",
+          "zh_desc": "周期误差（微秒）"
+        },
+        "drift": {
+          "type": "num",
+          "default": "2",
+          "desc": "Period derivative in units of 10⁻¹²",
+          "zh_desc": "周期变化率（以10⁻¹²为单位）"
+        },
+        "days": {
+          "type": "num",
+          "default": "20",
+          "desc": "Time span (days)",
+          "zh_desc": "时间跨度（天）"
+        }
+      },
+      "example": "offset: 1\ndrift: 2\ndays: 20"
+    },
+    "chirp": {
+      "file": "astronomy",
+      "group": "stellar",
+      "title": "Gravitational-wave chirp",
+      "zh": "引力波啁啾信号",
+      "desc": "Compare the frequency histories of two inspirals and infer a chirp mass from the sweep rate.",
+      "zh_desc": "比较两个旋近系统的频率演化，根据扫频速率推断啁啾质量。",
+      "params": {
+        "mass": {
+          "type": "num",
+          "default": "8",
+          "desc": "Detector-frame chirp mass in solar masses",
+          "zh_desc": "探测器参考系下的啁啾质量（太阳质量）"
+        },
+        "frequency": {
+          "type": "num",
+          "default": "40",
+          "desc": "Wave frequency (Hz)",
+          "zh_desc": "引力波频率（赫兹）"
+        }
+      },
+      "example": "mass: 8\nfrequency: 40"
+    },
+    "dust": {
+      "file": "astronomy",
+      "group": "galactic",
+      "title": "Dust and reddening",
+      "zh": "尘埃与红化",
+      "desc": "Measure the colour excess caused by a foreground dust screen and test a correction in two bands.",
+      "zh_desc": "测量前景尘埃造成的色余，检验两个波段的消光改正。",
+      "params": {
+        "extinction": {
+          "type": "num",
+          "default": "1.55",
+          "desc": "V-band extinction (magnitudes)",
+          "zh_desc": "V波段消光（星等）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": "3.1",
+          "desc": "Ratio of total to selective extinction",
+          "zh_desc": "总消光与选择消光之比"
+        }
+      },
+      "example": "extinction: 1.55\nratio: 3.1"
+    },
+    "rotation": {
+      "file": "astronomy",
+      "group": "galactic",
+      "title": "Galaxy rotation curves",
+      "zh": "星系自转曲线",
+      "desc": "Compare circular speeds due to a central concentration and an extended halo, then estimate the enclosed mass.",
+      "zh_desc": "比较中心集中物质和延展晕对圆周速度的贡献，估计轨道内的质量。",
+      "params": {
+        "radius": {
+          "type": "num",
+          "default": "15",
+          "desc": "Orbital radius (kpc)",
+          "zh_desc": "轨道半径（千秒差距）"
+        },
+        "halo": {
+          "type": "num",
+          "default": "180",
+          "desc": "Asymptotic halo speed (km/s)",
+          "zh_desc": "晕贡献的渐近速度（千米每秒）"
+        }
+      },
+      "example": "radius: 15\nhalo: 180"
+    },
+    "lensing": {
+      "file": "astronomy",
+      "group": "galactic",
+      "title": "A point-mass lens",
+      "zh": "点质量引力透镜",
+      "desc": "Slide a distant source past a point lens, locate the images and read the scale of an Einstein ring.",
+      "zh_desc": "让遥远光源移过点质量透镜后方，确定像的位置并读出爱因斯坦环的尺度。",
+      "params": {
+        "mass": {
+          "type": "num",
+          "default": "1",
+          "desc": "Lens mass in 10¹¹ solar masses",
+          "zh_desc": "透镜质量（千亿太阳质量）"
+        },
+        "offset": {
+          "type": "num",
+          "default": "0.4",
+          "desc": "Source offset (arcsec)",
+          "zh_desc": "源偏离光轴的角度（角秒）"
+        }
+      },
+      "example": "mass: 1\noffset: 0.4"
+    },
+    "redshift": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "A cosmological spectrum",
+      "zh": "宇宙学红移光谱",
+      "desc": "Match several spectral lines with a common redshift and recover the relative cosmic scale at emission.",
+      "zh_desc": "利用多条谱线测定共同的红移，反推发光时宇宙的相对尺度。",
+      "params": {
+        "redshift": {
+          "type": "num",
+          "default": "1",
+          "desc": "Cosmological redshift",
+          "zh_desc": "宇宙学红移"
+        }
+      },
+      "example": "redshift: 1"
+    },
+    "hubble": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "A local Hubble diagram",
+      "zh": "近邻星系的哈勃图",
+      "desc": "Fit a local expansion rate and see how peculiar velocities and a shared distance bias affect it.",
+      "zh_desc": "拟合局部膨胀率，观察本动速度与共同的距离偏差怎样影响结果。",
+      "params": {
+        "slope": {
+          "type": "num",
+          "default": "65",
+          "desc": "Trial rate (km/s/Mpc)",
+          "zh_desc": "试探膨胀率（千米每秒每兆秒差距）"
+        },
+        "bias": {
+          "type": "num",
+          "default": "0",
+          "desc": "Distance scale bias (%)",
+          "zh_desc": "距离标尺偏差（百分比）"
+        }
+      },
+      "example": "slope: 65\nbias: 0"
+    },
+    "lookback": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "Cosmic time and distance",
+      "zh": "宇宙时间与距离",
+      "desc": "Integrate a model expansion history and compare light travel time, comoving distance and angular size distance.",
+      "zh_desc": "对模型中的膨胀史积分，比较光行时间、共动距离和角直径距离。",
+      "params": {
+        "redshift": {
+          "type": "num",
+          "default": "2",
+          "desc": "Cosmological redshift",
+          "zh_desc": "宇宙学红移"
+        },
+        "matter": {
+          "type": "num",
+          "default": "0.3",
+          "desc": "Matter density parameter today",
+          "zh_desc": "今天的物质密度参数"
+        }
+      },
+      "example": "redshift: 2\nmatter: 0.3"
+    },
+    "thermal": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "Thermal history of the microwave sky",
+      "zh": "微波背景的热历史",
+      "desc": "Trace a thermal photon bath backwards in time and distinguish its wavelength peak from its frequency peak.",
+      "zh_desc": "逆时间追踪热辐射场，区别波长谱峰值与频率谱峰值。",
+      "params": {
+        "factor": {
+          "type": "num",
+          "default": "3",
+          "desc": "Base-10 log of 1 + redshift",
+          "zh_desc": "红移加1的常用对数"
+        }
+      },
+      "example": "factor: 3"
+    },
+    "equality": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "Radiation–matter equality",
+      "zh": "辐射与物质等密度时刻",
+      "desc": "Follow the competing dilution laws of radiation and matter and locate their equality epoch.",
+      "zh_desc": "追踪辐射和物质不同的稀释规律，找出两者密度相等的时期。",
+      "params": {
+        "matter": {
+          "type": "num",
+          "default": "0.3",
+          "desc": "Matter density parameter today",
+          "zh_desc": "今天的物质密度参数"
+        },
+        "radiation": {
+          "type": "num",
+          "default": "9",
+          "desc": "Radiation density today in units of 10⁻⁵",
+          "zh_desc": "今天的辐射密度参数（以10⁻⁵为单位）"
+        },
+        "factor": {
+          "type": "num",
+          "default": "3",
+          "desc": "Base-10 log of 1 + redshift",
+          "zh_desc": "红移加1的常用对数"
+        }
+      },
+      "example": "matter: 0.3\nradiation: 9\nfactor: 3"
+    },
+    "acoustic": {
+      "file": "astronomy",
+      "group": "cosmic",
+      "title": "The acoustic angular scale",
+      "zh": "声学角尺度",
+      "desc": "Project a comoving sound horizon onto the microwave sky and test which combinations of length and distance look alike.",
+      "zh_desc": "将共动声视界投影到微波天空，检验哪些长度和距离的组合呈现相同的角尺度。",
+      "params": {
+        "ruler": {
+          "type": "num",
+          "default": "144",
+          "desc": "Comoving sound horizon (Mpc)",
+          "zh_desc": "共动声视界（兆秒差距）"
+        },
+        "distance": {
+          "type": "num",
+          "default": "13900",
+          "desc": "Transverse comoving distance (Mpc)",
+          "zh_desc": "横向共动距离（兆秒差距）"
+        }
+      },
+      "example": "ruler: 144\ndistance: 13900"
+    }
+  }
+}

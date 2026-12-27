@@ -1,0 +1,86 @@
+{
+  "slug": "rain",
+  "title": "Rain and Flow",
+  "full_title": "Rainfall, Pipe Flow and Storage",
+  "area": "water",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "drawing"
+  ],
+  "next": [
+    "reuse"
+  ],
+  "tagline": "Follow water across a site and through time",
+  "summary": "Translate a depth of rain into a volume, relate a flow rate to pipe velocity and keep a running account of a storm tank.",
+  "overview": [
+    "A roof can collect a surprisingly large volume in a short storm. The surface balance tells us how much water is available. The pipe calculation asks how fast water must travel if a given rate is maintained through a restricted section.",
+    "Time enters explicitly in the tank model. Counting every cubic metre reveals how overflow can occur even when a storm looks modest on average. Real drainage studies also need rainfall records, flow routing, outlet hydraulics and field checks."
+  ],
+  "outcomes": [
+    "Convert millimetres of rain over a catchment into cubic metres.",
+    "Combine surface runoff fractions by area.",
+    "Relate mean velocity to a full pipe’s area and discharge.",
+    "Reconcile cumulative inflow, release, storage and spill."
+  ],
+  "chapters": [
+    {
+      "slug": "runoff",
+      "title": "How much rain reaches the drain?",
+      "summary": "Calculate event runoff over planted and roofed portions of one block.",
+      "requires": [
+        "drawing/section"
+      ]
+    },
+    {
+      "slug": "continuity",
+      "title": "What changes at a narrow pipe?",
+      "summary": "Relate cross-sectional area and mean velocity at constant discharge.",
+      "requires": [
+        "rain/runoff"
+      ]
+    },
+    {
+      "slug": "storage",
+      "title": "A tank that fills between showers",
+      "summary": "Update storage in time steps and check the entire water balance.",
+      "requires": [
+        "rain/continuity"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1738,
+      "title": "Hydrodynamica",
+      "detail": "Daniel Bernoulli publishes his study of fluid motion, including relationships between speed and pressure."
+    },
+    {
+      "year": 1971,
+      "title": "An urban storm model",
+      "detail": "The Storm Water Management Model is first released. It connects rainfall, surface runoff and drainage networks."
+    },
+    {
+      "year": 2013,
+      "title": "National Stormwater Calculator",
+      "detail": "The US Environmental Protection Agency releases a tool to compare runoff from different site treatments."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Fluid dynamics](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics)",
+      "authors": "OpenStax",
+      "note": "Work through volume flow rate and the continuity equation."
+    },
+    {
+      "title": "[Storm Water Management Model](https://www.epa.gov/water-research/storm-water-management-model-swmm)",
+      "authors": "US EPA",
+      "note": "Compare the processes in a drainage simulation with the simplified storage ledger."
+    },
+    {
+      "title": "[National Stormwater Calculator release](https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/4dc74e69023f3ccf85257bb2005558e8.html)",
+      "authors": "US EPA",
+      "note": "See why a calculator needs site and rainfall information."
+    }
+  ]
+}

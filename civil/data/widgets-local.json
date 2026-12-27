@@ -1,0 +1,827 @@
+{
+  "_doc": "Original bilingual design studies drawn in assets/js/widgets/civil.js. The controls constrain editable starting values to the displayed domains and steps.",
+  "types": {
+    "scale": {
+      "file": "civil",
+      "group": "draft",
+      "title": "The shrinking sheet",
+      "zh": "图纸缩印",
+      "desc": "Compare a plan, a printed scale bar and the length that survives a change in print size.",
+      "zh_desc": "比较平面图与图示比例尺，考察缩印后能否读出实际长度。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": "8",
+          "desc": "Wall (3–12 m)",
+          "zh_desc": "墙长（3～12 m）"
+        },
+        "ratio": {
+          "type": "int",
+          "default": "100",
+          "desc": "Denominator (50–200)",
+          "zh_desc": "比例尺分母（50～200）"
+        },
+        "print": {
+          "type": "int",
+          "default": "80",
+          "desc": "Print size (50–125 %)",
+          "zh_desc": "打印比例（50～125 %）"
+        }
+      },
+      "example": "length: 8\nratio: 100\nprint: 80"
+    },
+    "grade": {
+      "file": "civil",
+      "group": "draft",
+      "title": "Contours and rise",
+      "zh": "等高线与高差",
+      "desc": "Read an inclined plane in plan and profile. The profile magnifies vertical distances five times.",
+      "zh_desc": "在平面图和纵断面图中观察斜面。纵断面竖向放大五倍。",
+      "params": {
+        "rise": {
+          "type": "num",
+          "default": "2",
+          "desc": "Rise (-3–3 m)",
+          "zh_desc": "高差（-3～3 m）"
+        },
+        "run": {
+          "type": "int",
+          "default": "20",
+          "desc": "Run (12–40 m)",
+          "zh_desc": "水平距离（12～40 m）"
+        }
+      },
+      "example": "rise: 2\nrun: 20"
+    },
+    "section": {
+      "file": "civil",
+      "group": "draft",
+      "title": "Cut a pitched roof",
+      "zh": "剖切坡屋顶",
+      "desc": "Slide a transverse cut through two roof heights and see which openings are cut.",
+      "zh_desc": "沿建筑移动横剖切面，辨认两个屋顶的高度以及切到的洞口。",
+      "params": {
+        "cut": {
+          "type": "num",
+          "default": "3",
+          "desc": "Cut position (0.5–11.5 m)",
+          "zh_desc": "剖切位置（0.5～11.5 m）"
+        },
+        "rise": {
+          "type": "num",
+          "default": "1.5",
+          "desc": "Roof rise (0–3 m)",
+          "zh_desc": "屋顶升高（0～3 m）"
+        }
+      },
+      "example": "cut: 3\nrise: 1.5"
+    },
+    "court": {
+      "file": "civil",
+      "group": "heritage",
+      "title": "Rooms around a court",
+      "zh": "庭院与周围房间",
+      "desc": "Within a fixed enclosure measure the open centre and the band of occupied space.",
+      "zh_desc": "固定外轮廓，量取中间的露天空地和四周的房间面积。",
+      "params": {
+        "depth": {
+          "type": "num",
+          "default": "3",
+          "desc": "Wing depth (1–5 m)",
+          "zh_desc": "厢房进深（1～5 m）"
+        },
+        "width": {
+          "type": "int",
+          "default": "20",
+          "desc": "Frontage (16–28 m)",
+          "zh_desc": "面宽（16～28 m）"
+        }
+      },
+      "example": "depth: 3\nwidth: 20"
+    },
+    "arcade": {
+      "file": "civil",
+      "group": "heritage",
+      "title": "An arcade over a valley",
+      "zh": "跨谷拱廊",
+      "desc": "Keep the clear width of each arch or the number of bays fixed, then count piers and openings.",
+      "zh_desc": "固定单孔净宽或孔数，观察墩与孔洞的数量和尺度。",
+      "params": {
+        "bays": {
+          "type": "int",
+          "default": "5",
+          "desc": "Openings (2–8)",
+          "zh_desc": "孔数（2～8）"
+        },
+        "span": {
+          "type": "int",
+          "default": "5",
+          "desc": "Clear span (3–9 m)",
+          "zh_desc": "净跨（3～9 m）"
+        },
+        "pier": {
+          "type": "num",
+          "default": "1.5",
+          "desc": "Pier (1–3 m)",
+          "zh_desc": "墩宽（1～3 m）"
+        }
+      },
+      "example": "bays: 5\nspan: 5\npier: 1.5"
+    },
+    "bays": {
+      "file": "civil",
+      "group": "heritage",
+      "title": "A hall assembled in bays",
+      "zh": "开间组合的大厅",
+      "desc": "Compare a repeating frame with a panel count and a count of shared supports.",
+      "zh_desc": "比较重复的框架、板块数以及共用支点数。",
+      "params": {
+        "rows": {
+          "type": "int",
+          "default": "3",
+          "desc": "Rows (2–6)",
+          "zh_desc": "行数（2～6）"
+        },
+        "cols": {
+          "type": "int",
+          "default": "6",
+          "desc": "Bays (3–10)",
+          "zh_desc": "列数（3～10）"
+        },
+        "pitch": {
+          "type": "num",
+          "default": "4",
+          "desc": "Grid step (2–6 m)",
+          "zh_desc": "柱距（2～6 m）"
+        }
+      },
+      "example": "rows: 3\ncols: 6\npitch: 4"
+    },
+    "schedule": {
+      "file": "civil",
+      "group": "rooms",
+      "title": "A brief within a shell",
+      "zh": "外壳内的面积分配",
+      "desc": "Divide a 20 by 12 metre shell into a shared strip, a fixed service room and a variable programme.",
+      "zh_desc": "在长20米、宽12米的建筑里安排共用带、固定设备间和面积可变的使用空间。",
+      "params": {
+        "strip": {
+          "type": "num",
+          "default": "2",
+          "desc": "Shared strip (1–4 m)",
+          "zh_desc": "共用带宽（1～4 m）"
+        },
+        "rooms": {
+          "type": "int",
+          "default": "5",
+          "desc": "Workrooms (2–8)",
+          "zh_desc": "工作室数（2～8）"
+        },
+        "size": {
+          "type": "int",
+          "default": "24",
+          "desc": "Each room (12–30 m²)",
+          "zh_desc": "单间面积（12～30 m²）"
+        }
+      },
+      "example": "strip: 2\nrooms: 5\nsize: 24"
+    },
+    "route": {
+      "file": "civil",
+      "group": "rooms",
+      "title": "Where to put the desk",
+      "zh": "服务台放在哪里",
+      "desc": "Balance the journeys to two destinations along a corridor when one attracts more trips.",
+      "zh_desc": "走廊一端的往来更频繁，比较服务台设在不同位置时的总路程。",
+      "params": {
+        "desk": {
+          "type": "int",
+          "default": "12",
+          "desc": "Desk from A (0–30 m)",
+          "zh_desc": "距甲端（0～30 m）"
+        },
+        "left": {
+          "type": "int",
+          "default": "8",
+          "desc": "Trips to A (1–20)",
+          "zh_desc": "去甲端次数（1～20）"
+        },
+        "right": {
+          "type": "int",
+          "default": "4",
+          "desc": "Trips to B (1–20)",
+          "zh_desc": "去乙端次数（1～20）"
+        }
+      },
+      "example": "desk: 12\nleft: 8\nright: 4"
+    },
+    "sight": {
+      "file": "civil",
+      "group": "rooms",
+      "title": "What the doorway reveals",
+      "zh": "从门洞能看见什么",
+      "desc": "Move an observer across a foyer and find the part of a display wall visible through the door.",
+      "zh_desc": "横向移动大厅中的观察点，找出透过门洞可见的展墙范围。",
+      "params": {
+        "eye": {
+          "type": "num",
+          "default": "1",
+          "desc": "Eye offset (-4–4 m)",
+          "zh_desc": "观察点偏移（-4～4 m）"
+        },
+        "opening": {
+          "type": "num",
+          "default": "2",
+          "desc": "Door width (1–4 m)",
+          "zh_desc": "门洞宽（1～4 m）"
+        },
+        "distance": {
+          "type": "int",
+          "default": "3",
+          "desc": "Eye to door (2–6 m)",
+          "zh_desc": "眼到门距离（2～6 m）"
+        }
+      },
+      "example": "eye: 1\nopening: 2\ndistance: 3"
+    },
+    "strip": {
+      "file": "civil",
+      "group": "equilibrium",
+      "title": "From floor to line load",
+      "zh": "楼面荷载如何分给梁",
+      "desc": "Allocate one-way floor strips to parallel beams at the midpoints between supports.",
+      "zh_desc": "以相邻梁间的中线为界，将单向板划分为分担带。",
+      "params": {
+        "left": {
+          "type": "num",
+          "default": "4",
+          "desc": "Left bay (2–6 m)",
+          "zh_desc": "左跨（2～6 m）"
+        },
+        "right": {
+          "type": "num",
+          "default": "6",
+          "desc": "Right bay (2–6 m)",
+          "zh_desc": "右跨（2～6 m）"
+        },
+        "pressure": {
+          "type": "num",
+          "default": "3",
+          "desc": "Area load (1–8 kPa)",
+          "zh_desc": "面荷载（1～8 kPa）"
+        }
+      },
+      "example": "left: 4\nright: 6\npressure: 3"
+    },
+    "reaction": {
+      "file": "civil",
+      "group": "equilibrium",
+      "title": "A moving point load",
+      "zh": "移动集中力",
+      "desc": "Move a force across a simply supported beam and compare reactions with the bending moment diagram.",
+      "zh_desc": "在简支梁上移动集中力，对照支座反力与弯矩图。",
+      "params": {
+        "span": {
+          "type": "int",
+          "default": "8",
+          "desc": "Span (4–12 m)",
+          "zh_desc": "跨度（4～12 m）"
+        },
+        "load": {
+          "type": "int",
+          "default": "12",
+          "desc": "Point load (2–24 kN)",
+          "zh_desc": "集中力（2～24 kN）"
+        },
+        "position": {
+          "type": "int",
+          "default": "25",
+          "desc": "From left (0–100 %)",
+          "zh_desc": "距左端占比（0～100 %）"
+        }
+      },
+      "example": "span: 8\nload: 12\nposition: 25"
+    },
+    "truss": {
+      "file": "civil",
+      "group": "equilibrium",
+      "title": "A shallow triangle",
+      "zh": "低矮的三角桁架",
+      "desc": "Raise the apex of a pin-jointed triangle. Compare compression in the rafters with tension in the tie.",
+      "zh_desc": "抬高铰接三角桁架的顶点，比较上弦的压力与拉杆的拉力。",
+      "params": {
+        "rise": {
+          "type": "num",
+          "default": "3",
+          "desc": "Rise (0.5–5 m)",
+          "zh_desc": "矢高（0.5～5 m）"
+        },
+        "load": {
+          "type": "int",
+          "default": "12",
+          "desc": "Apex load (2–30 kN)",
+          "zh_desc": "顶点荷载（2～30 kN）"
+        }
+      },
+      "example": "rise: 3\nload: 12"
+    },
+    "tension": {
+      "file": "civil",
+      "group": "stiffness",
+      "title": "A stretching tie",
+      "zh": "拉杆伸长",
+      "desc": "Compare axial stress and extension for a straight elastic bar. Extension is magnified in the drawing.",
+      "zh_desc": "比较直杆的轴向应力与伸长。图中将变形放大显示。",
+      "params": {
+        "load": {
+          "type": "int",
+          "default": "20",
+          "desc": "Pull (5–60 kN)",
+          "zh_desc": "拉力（5～60 kN）"
+        },
+        "length": {
+          "type": "num",
+          "default": "3",
+          "desc": "Length (1–5 m)",
+          "zh_desc": "长度（1～5 m）"
+        },
+        "area": {
+          "type": "int",
+          "default": "500",
+          "desc": "Area (200–1000 mm²)",
+          "zh_desc": "截面积（200～1000 mm²）"
+        }
+      },
+      "example": "load: 20\nlength: 3\narea: 500"
+    },
+    "bending": {
+      "file": "civil",
+      "group": "stiffness",
+      "title": "A rectangle in bending",
+      "zh": "矩形截面受弯",
+      "desc": "Change breadth and depth independently and read the stress at the edges of a rectangular section.",
+      "zh_desc": "分别改变宽度与高度，读取矩形截面边缘的弯曲应力。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": "120",
+          "desc": "Breadth (80–240 mm)",
+          "zh_desc": "宽度（80～240 mm）"
+        },
+        "depth": {
+          "type": "int",
+          "default": "240",
+          "desc": "Depth (100–400 mm)",
+          "zh_desc": "高度（100～400 mm）"
+        },
+        "moment": {
+          "type": "int",
+          "default": "6",
+          "desc": "Moment (1–12 kN·m)",
+          "zh_desc": "弯矩（1～12 kN·m）"
+        }
+      },
+      "example": "width: 120\ndepth: 240\nmoment: 6"
+    },
+    "sag": {
+      "file": "civil",
+      "group": "stiffness",
+      "title": "How far does the beam sag?",
+      "zh": "梁会下挠多少",
+      "desc": "Compare elastic midspan deflections of a simply supported beam and a fixed reference span.",
+      "zh_desc": "比较简支梁与参考跨度下的弹性跨中挠度。",
+      "params": {
+        "span": {
+          "type": "num",
+          "default": "6",
+          "desc": "Span (3–9 m)",
+          "zh_desc": "跨度（3～9 m）"
+        },
+        "load": {
+          "type": "int",
+          "default": "15",
+          "desc": "Centre load (5–30 kN)",
+          "zh_desc": "跨中荷载（5～30 kN）"
+        },
+        "ei": {
+          "type": "int",
+          "default": "15",
+          "desc": "Stiffness EI (5–30 MN·m²)",
+          "zh_desc": "抗弯刚度（5～30 MN·m²）"
+        }
+      },
+      "example": "span: 6\nload: 15\nei: 15"
+    },
+    "overburden": {
+      "file": "civil",
+      "group": "subsoil",
+      "title": "Water in the soil",
+      "zh": "土中的水",
+      "desc": "Move the water table through a level deposit. Compare total stress, water pressure and effective stress.",
+      "zh_desc": "移动水平土层中的地下水位，比对总应力、孔隙水压力和有效应力。",
+      "params": {
+        "depth": {
+          "type": "num",
+          "default": "6",
+          "desc": "Point depth (1–10 m)",
+          "zh_desc": "测点深度（1～10 m）"
+        },
+        "table": {
+          "type": "num",
+          "default": "2",
+          "desc": "Water depth (0–10 m)",
+          "zh_desc": "水位埋深（0～10 m）"
+        }
+      },
+      "example": "depth: 6\ntable: 2"
+    },
+    "footing": {
+      "file": "civil",
+      "group": "subsoil",
+      "title": "Load across a footing",
+      "zh": "基础底面的荷载",
+      "desc": "Shift a resultant on a rectangular base and observe the two edge pressures in a linear full-contact model.",
+      "zh_desc": "在矩形基底上移动合力，观察全接触线性模型中两端的压力。",
+      "params": {
+        "width": {
+          "type": "num",
+          "default": "3",
+          "desc": "Base width (2–5 m)",
+          "zh_desc": "基底宽（2～5 m）"
+        },
+        "force": {
+          "type": "int",
+          "default": "600",
+          "desc": "Resultant (300–900 kN)",
+          "zh_desc": "合力（300～900 kN）"
+        },
+        "ecc": {
+          "type": "num",
+          "default": "0",
+          "desc": "Offset ÷ (B/6) (-1–1)",
+          "zh_desc": "偏心距比值（-1～1）"
+        }
+      },
+      "example": "width: 3\nforce: 600\necc: 0"
+    },
+    "settlement": {
+      "file": "civil",
+      "group": "subsoil",
+      "title": "Two compressible layers",
+      "zh": "两个可压缩土层",
+      "desc": "Split predicted one-dimensional compression between two layers of different constrained moduli.",
+      "zh_desc": "在一维压缩模型中，分别计算两层压缩模量不同的土的变形。",
+      "params": {
+        "stress": {
+          "type": "int",
+          "default": "40",
+          "desc": "Added stress (10–80 kPa)",
+          "zh_desc": "附加应力（10～80 kPa）"
+        },
+        "thick": {
+          "type": "num",
+          "default": "2",
+          "desc": "Upper layer (1–5 m)",
+          "zh_desc": "上层厚度（1～5 m）"
+        },
+        "modulus": {
+          "type": "int",
+          "default": "8",
+          "desc": "Upper modulus (4–20 MPa)",
+          "zh_desc": "上层压缩模量（4～20 MPa）"
+        }
+      },
+      "example": "stress: 40\nthick: 2\nmodulus: 8"
+    },
+    "runoff": {
+      "file": "civil",
+      "group": "water",
+      "title": "A storm over a block",
+      "zh": "街区上空的一场雨",
+      "desc": "Divide the water arriving on 1,000 square metres between roof and planted surfaces.",
+      "zh_desc": "把落在1000平方米地块上的雨水按屋顶与绿地区分，比较径流量。",
+      "params": {
+        "rain": {
+          "type": "int",
+          "default": "30",
+          "desc": "Rain depth (5–80 mm)",
+          "zh_desc": "降雨量（5～80 mm）"
+        },
+        "roof": {
+          "type": "int",
+          "default": "60",
+          "desc": "Roof share (0–100 %)",
+          "zh_desc": "屋面占比（0～100 %）"
+        }
+      },
+      "example": "rain: 30\nroof: 60"
+    },
+    "continuity": {
+      "file": "civil",
+      "group": "water",
+      "title": "One flow, two pipes",
+      "zh": "同一流量，两种管径",
+      "desc": "Compare mean velocities before and after a change of diameter in a full pipe.",
+      "zh_desc": "对比满管水流在管径变化前后的平均流速。",
+      "params": {
+        "flow": {
+          "type": "int",
+          "default": "20",
+          "desc": "Flow (5–50 L/s)",
+          "zh_desc": "流量（5～50 L/s）"
+        },
+        "d1": {
+          "type": "int",
+          "default": "200",
+          "desc": "Diameter A (100–300 mm)",
+          "zh_desc": "甲管直径（100～300 mm）"
+        },
+        "d2": {
+          "type": "int",
+          "default": "100",
+          "desc": "Diameter B (100–300 mm)",
+          "zh_desc": "乙管直径（100～300 mm）"
+        }
+      },
+      "example": "flow: 20\nd1: 200\nd2: 100"
+    },
+    "storage": {
+      "file": "civil",
+      "group": "water",
+      "title": "The storm tank ledger",
+      "zh": "调蓄池的水量账",
+      "desc": "Step through six ten-minute intervals. Follow inflow, release, stored volume and cumulative spill.",
+      "zh_desc": "按十分钟一步推演六个时段，追踪入流、出流、蓄水量与累计溢流。",
+      "params": {
+        "capacity": {
+          "type": "int",
+          "default": "20",
+          "desc": "Capacity (5–40 m³)",
+          "zh_desc": "容量（5～40 m³）"
+        },
+        "release": {
+          "type": "int",
+          "default": "4",
+          "desc": "Per step (0–10 m³)",
+          "zh_desc": "每步可排量（0～10 m³）"
+        },
+        "step": {
+          "type": "int",
+          "default": "4",
+          "desc": "Interval (0–6)",
+          "zh_desc": "时段（0～6）"
+        }
+      },
+      "example": "capacity: 20\nrelease: 4\nstep: 4"
+    },
+    "shade": {
+      "file": "civil",
+      "group": "envelope",
+      "title": "A sunshade in section",
+      "zh": "挑檐遮阳剖面",
+      "desc": "Trace a ray from an overhang tip to a two-metre window when the sun faces the wall.",
+      "zh_desc": "太阳正对墙面时，从挑檐外缘沿光线找到两米高窗户上的阴影边界。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": "45",
+          "desc": "Sun altitude (10–80 °)",
+          "zh_desc": "太阳高度角（10～80 °）"
+        },
+        "depth": {
+          "type": "num",
+          "default": "1",
+          "desc": "Projection (0–2 m)",
+          "zh_desc": "挑出长度（0～2 m）"
+        },
+        "gap": {
+          "type": "num",
+          "default": "0.2",
+          "desc": "Gap to head (0–1 m)",
+          "zh_desc": "距窗顶（0～1 m）"
+        }
+      },
+      "example": "angle: 45\ndepth: 1\ngap: 0.2"
+    },
+    "sky": {
+      "file": "civil",
+      "group": "envelope",
+      "title": "A slice of visible sky",
+      "zh": "一线天空",
+      "desc": "Look past a facing building through a high window. Measure the clear vertical angle in this section.",
+      "zh_desc": "透过高窗越过对面建筑看天空，量取剖面中可见天空的竖向夹角。",
+      "params": {
+        "distance": {
+          "type": "num",
+          "default": "3",
+          "desc": "From window (1–6 m)",
+          "zh_desc": "距窗（1～6 m）"
+        },
+        "height": {
+          "type": "num",
+          "default": "5",
+          "desc": "Neighbour (2–12 m)",
+          "zh_desc": "对面楼高（2～12 m）"
+        },
+        "street": {
+          "type": "int",
+          "default": "9",
+          "desc": "Street (4–14 m)",
+          "zh_desc": "街宽（4～14 m）"
+        }
+      },
+      "example": "distance: 3\nheight: 5\nstreet: 9"
+    },
+    "wall": {
+      "file": "civil",
+      "group": "envelope",
+      "title": "A temperature section",
+      "zh": "墙体温度剖面",
+      "desc": "Follow steady heat flow through a wall and see how a layer changes resistance and interface temperatures.",
+      "zh_desc": "追踪穿过墙体的稳态热流，观察各层如何改变热阻与界面温度。",
+      "params": {
+        "thick": {
+          "type": "int",
+          "default": "80",
+          "desc": "Insulation (0–160 mm)",
+          "zh_desc": "保温层厚度（0～160 mm）"
+        },
+        "outside": {
+          "type": "int",
+          "default": "5",
+          "desc": "Outside (-5–15 °C)",
+          "zh_desc": "室外温度（-5～15 °C）"
+        },
+        "area": {
+          "type": "int",
+          "default": "12",
+          "desc": "Wall area (5–30 m²)",
+          "zh_desc": "墙面积（5～30 m²）"
+        }
+      },
+      "example": "thick: 80\noutside: 5\narea: 12"
+    },
+    "street": {
+      "file": "civil",
+      "group": "city",
+      "title": "Sharing the street",
+      "zh": "街道空间分配",
+      "desc": "Allocate a 24 metre street cross-section among footways, planting and a central carriageway.",
+      "zh_desc": "在24米宽的街道断面中分配人行道、绿化带与中央车行道。",
+      "params": {
+        "walk": {
+          "type": "num",
+          "default": "3",
+          "desc": "Each footway (2–5 m)",
+          "zh_desc": "单侧人行道（2～5 m）"
+        },
+        "plant": {
+          "type": "num",
+          "default": "2",
+          "desc": "Each verge (0–3 m)",
+          "zh_desc": "单侧绿化带（0～3 m）"
+        },
+        "lanes": {
+          "type": "int",
+          "default": "3",
+          "desc": "Lanes (2–4)",
+          "zh_desc": "车道数（2～4）"
+        }
+      },
+      "example": "walk: 3\nplant: 2\nlanes: 3"
+    },
+    "headway": {
+      "file": "civil",
+      "group": "city",
+      "title": "The cost of an uneven timetable",
+      "zh": "发车不均的代价",
+      "desc": "Keep two departures per twenty minutes and compare expected waiting times for random arrivals.",
+      "zh_desc": "保持每二十分钟两班车，比较随机到站乘客的平均等待时间。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": "6",
+          "desc": "First gap (1–19 min)",
+          "zh_desc": "首段间隔（1～19 min）"
+        },
+        "minute": {
+          "type": "int",
+          "default": "3",
+          "desc": "Arrival (0–19 min)",
+          "zh_desc": "到站时刻（0～19 min）"
+        }
+      },
+      "example": "first: 6\nminute: 3"
+    },
+    "walk": {
+      "file": "civil",
+      "group": "city",
+      "title": "How far along the grid?",
+      "zh": "沿路网能走多远",
+      "desc": "Walk from a station on a grid with a river crossing. Compare reachable junctions before and after a second bridge.",
+      "zh_desc": "从车站沿方格路网出发，比较增设第二座桥前后可步行到达的路口。",
+      "params": {
+        "budget": {
+          "type": "int",
+          "default": "5",
+          "desc": "Time (2–10 min)",
+          "zh_desc": "时间（2～10 min）"
+        },
+        "speed": {
+          "type": "int",
+          "default": "80",
+          "desc": "Speed (50–100 m/min)",
+          "zh_desc": "步速（50～100 m/min）"
+        },
+        "bridge": {
+          "type": "int",
+          "default": "0",
+          "desc": "Extra bridge (0–1)",
+          "zh_desc": "增设桥梁（0～1）"
+        }
+      },
+      "example": "budget: 5\nspeed: 80\nbridge: 0"
+    },
+    "mass": {
+      "file": "civil",
+      "group": "studio",
+      "title": "A market and an annex",
+      "zh": "市场与附楼",
+      "desc": "Fit a new wing beside a retained hall. Read coverage, floor area ratio and remaining ground.",
+      "zh_desc": "在保留的大厅旁布置附楼，读取建筑密度、容积率与剩余空地。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": "8",
+          "desc": "Wing width (4–12 m)",
+          "zh_desc": "附楼宽度（4～12 m）"
+        },
+        "floors": {
+          "type": "int",
+          "default": "2",
+          "desc": "Storeys (1–4)",
+          "zh_desc": "层数（1～4）"
+        }
+      },
+      "example": "width: 8\nfloors: 2"
+    },
+    "carbon": {
+      "file": "civil",
+      "group": "studio",
+      "title": "Reusing the shell",
+      "zh": "利用既有外壳",
+      "desc": "Compare upfront emissions in two hypothetical schemes providing the same floor area.",
+      "zh_desc": "比较两种提供相同楼面面积的假想方案的前期碳排放。",
+      "params": {
+        "retain": {
+          "type": "int",
+          "default": "75",
+          "desc": "Hall retained (0–100 %)",
+          "zh_desc": "大厅保留率（0～100 %）"
+        },
+        "repair": {
+          "type": "int",
+          "default": "150",
+          "desc": "Repair factor (50–500 kg/m²)",
+          "zh_desc": "修缮因子（50～500 kg/m²）"
+        },
+        "newbuild": {
+          "type": "int",
+          "default": "400",
+          "desc": "New factor (250–600 kg/m²)",
+          "zh_desc": "新建因子（250～600 kg/m²）"
+        }
+      },
+      "example": "retain: 75\nrepair: 150\nnewbuild: 400"
+    },
+    "phasing": {
+      "file": "civil",
+      "group": "studio",
+      "title": "When can the hall open?",
+      "zh": "大厅何时开放",
+      "desc": "Follow two parallel work packages and a shared final activity. Watch which branch determines completion.",
+      "zh_desc": "追踪两条并行的工作线及其共同的收尾环节，观察哪条线决定完工时间。",
+      "params": {
+        "survey": {
+          "type": "int",
+          "default": "2",
+          "desc": "Survey (1–5 wk)",
+          "zh_desc": "调查（1～5 wk）"
+        },
+        "shell": {
+          "type": "int",
+          "default": "8",
+          "desc": "Hall (2–12 wk)",
+          "zh_desc": "大厅（2～12 wk）"
+        },
+        "wing": {
+          "type": "int",
+          "default": "6",
+          "desc": "Annex (2–12 wk)",
+          "zh_desc": "附楼（2～12 wk）"
+        }
+      },
+      "example": "survey: 2\nshell: 8\nwing: 6"
+    }
+  }
+}

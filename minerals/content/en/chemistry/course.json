@@ -1,0 +1,113 @@
+{
+  "slug": "chemistry",
+  "title": "Crystal chemistry",
+  "full_title": "What Fits in a Crystal Structure?",
+  "area": "crystal",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "forms"
+  ],
+  "next": [
+    "silicates"
+  ],
+  "tagline": "Which atoms can trade places?",
+  "summary": "Build a coordination environment, balance an oxide and account for two solid solutions. Use diamond and graphite to see how the same element can build different structures.",
+  "overview": [
+    "A mineral formula is a compact description of a crystal. Decoding it involves three different questions. Which neighbours surround each site? How are positive and negative charges balanced? Which substitutions can happen while the structure is maintained?",
+    "Start with sphere geometry and idealised ionic charges. Follow iron and magnesium through the olivine series, then couple two exchanges in plagioclase. A comparison between two kinds of carbon shows why even a perfect chemical analysis leaves some questions unanswered."
+  ],
+  "outcomes": [
+    "Distinguish a geometrical fit from a prediction of a stable structure.",
+    "Test formal charge balance in a proposed formula.",
+    "Convert olivine composition between site fraction, end-member fraction and mass.",
+    "Recover two coupled substitutions from a feldspar formula.",
+    "Connect carbon coordination with structure and density."
+  ],
+  "chapters": [
+    {
+      "slug": "coordination",
+      "title": "The space between neighbours",
+      "summary": "Rotate three ideal coordination polyhedra and compare a central sphere with a fixed cavity.",
+      "requires": [
+        "forms/twins"
+      ]
+    },
+    {
+      "slug": "charge",
+      "title": "Balancing an oxide formula",
+      "summary": "Count magnesium, aluminium and oxygen charges and detect proportional copies of three ideal formulae.",
+      "requires": [
+        "chemistry/coordination"
+      ]
+    },
+    {
+      "slug": "solution",
+      "title": "The forsterite–fayalite join",
+      "summary": "Arrange twenty Mg and Fe sites and compare a molar end-member fraction with iron by mass.",
+      "requires": [
+        "chemistry/charge"
+      ]
+    },
+    {
+      "slug": "coupled",
+      "title": "Two substitutions in plagioclase",
+      "summary": "Exchange sodium for calcium and silicon for aluminium across ten feldspar formula units.",
+      "requires": [
+        "chemistry/solution"
+      ]
+    },
+    {
+      "slug": "polymorph",
+      "title": "Graphite and diamond",
+      "summary": "Turn two local carbon arrangements and compare the volumes occupied by equal masses.",
+      "requires": [
+        "chemistry/coupled"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1913,
+      "title": "The structure of diamond",
+      "detail": "William Henry Bragg and William Lawrence Bragg study the arrangements of atoms in diamond by X-ray diffraction."
+    },
+    {
+      "year": 1915,
+      "title": "Spinel in three dimensions",
+      "detail": "William Henry Bragg and Shōji Nishikawa independently investigate the structure of spinel."
+    },
+    {
+      "year": 1929,
+      "title": "Pauling’s rules",
+      "detail": "Linus Pauling publishes rules relating the geometry and bonding of predominantly ionic crystal structures."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The growing field of mineral structures](https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/mineral-structures)",
+      "authors": "International Union of Crystallography",
+      "note": "Trace the first mineral structure determinations and the development of crystal chemistry."
+    },
+    {
+      "title": "[An introduction to minerals and rocks under the microscope](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-0/?printable=1)",
+      "authors": "The Open University",
+      "note": "Compare bonding, ionic substitution and the structure of common minerals."
+    },
+    {
+      "title": "[Solid solutions in mineral systems](https://hacker.faculty.geol.ucsb.edu/geo102C/lectures/part6.html)",
+      "authors": "University of California, Santa Barbara",
+      "note": "Find the paired exchanges that describe olivine and plagioclase compositions."
+    },
+    {
+      "title": "[Standard atomic weights](https://ciaaw.org/atomic-weights.htm)",
+      "authors": "Commission on Isotopic Abundances and Atomic Weights",
+      "note": "Check the values used in approximate mineral formula masses."
+    },
+    {
+      "title": "[The chemistry of carbon](https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch10/carbon.php)",
+      "authors": "Purdue University",
+      "note": "Compare the structures and densities of graphite and diamond."
+    }
+  ]
+}

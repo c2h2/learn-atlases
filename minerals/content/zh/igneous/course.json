@@ -1,0 +1,85 @@
+{
+  "title": "火成岩",
+  "full_title": "从火成岩解读熔体结晶",
+  "tagline": "解读熔体冷却留下的先后关系",
+  "summary": "模拟两期晶体，在矿粒镶嵌图上采样，分类富石英深成岩。比较气孔截面与体积，再核算晶体分离后的剩余熔体。",
+  "overview": [
+    "火成岩保存多类证据。晶体大小与形状描述结构，各种矿物的含量给出矿物组成，气孔与成分变化记录其他过程。先在合适尺度上解释每种观察，再将它们综合起来。",
+    "借两种计数实验看出单一视域为何可能造成误导。网格可能漏掉含量少的矿物，切面也可能从大气泡旁穿过。最后用质量平衡研究移去固体如何改变剩余液体的成分。"
+  ],
+  "outcomes": [
+    "把晶体大小差别与成核和生长时段联系起来。",
+    "在固定视域中估计矿物比例，评价网格偏差。",
+    "将石英和长石含量归一后判读深成岩分类。",
+    "对比二维孔隙面积与三维气孔体积分数。",
+    "求解熔体某组分的一步分离结晶平衡。"
+  ],
+  "chapters": [
+    {
+      "title": "两期晶体",
+      "summary": "改变起始时刻与生长速度，比较早期和晚期晶体的大小。"
+    },
+    {
+      "title": "岩石切面上的点计数",
+      "summary": "在固定矿物镶嵌图上移动点网格，将估计值与各相精确面积比较。"
+    },
+    {
+      "title": "从矿物计数到花岗岩名称",
+      "summary": "将Q、A、P计数归一，判读简化深成岩分类图中的富石英条带。"
+    },
+    {
+      "title": "气泡的切面",
+      "summary": "让切面穿过球形气孔，比较变化的面积与固定的孔隙体积。"
+    },
+    {
+      "title": "剩余熔体的成分",
+      "summary": "从虚拟熔体中移去一定比例的晶体，核算固体与残液中的组分。"
+    }
+  ],
+  "history": [
+    {
+      "title": "由面积估算体积",
+      "detail": "奥古斯特·德莱斯提出用截面面积估算岩石组分的体积分数。"
+    },
+    {
+      "title": "基拉韦厄伊基熔岩湖",
+      "detail": "夏威夷一次喷发形成熔岩湖。后来的岩芯记录晶体与残余液体的演变。"
+    },
+    {
+      "title": "深成岩的分类",
+      "detail": "阿尔贝特·施特雷克艾森发表深成岩命名与分类所用矿物比例的综述。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[火成岩分类](https://opentextbc.ca/physicalgeology2ed/chapter/3-4-classification-of-igneous-rock/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "对照细粒、粗粒与斑状结构实例。"
+    },
+    {
+      "title": "[岩相与矿物含量数据](https://www-odp.tamu.edu/publications/176_SR/chap_06/c6_4.htm)",
+      "authors": "Ocean Drilling Program, Leg 176",
+      "note": "了解研究报告如何描述薄片与点计数。"
+    },
+    {
+      "title": "[火成岩的矿物分类](https://www.science.smith.edu/geosciences/petrology/Notes/IUGS_Classes.pdf)",
+      "authors": "Smith College",
+      "note": "用完整分类对照本课程限定的QAP图。"
+    },
+    {
+      "title": "[花岗岩](https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=GN)",
+      "authors": "British Geological Survey",
+      "note": "阅读花岗岩定义及其两个主要亚类。"
+    },
+    {
+      "title": "[基拉韦厄伊基熔岩湖的结晶史](https://www.usgs.gov/publications/crystallization-history-kilauea-iki-lava-lake-seen-drill-core-recovered-1967-1979)",
+      "authors": "US Geological Survey",
+      "note": "将简化的平衡计算与冷却熔岩湖岩芯中的观察联系起来。"
+    },
+    {
+      "title": "[岩浆结晶](https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "回顾早期矿物怎样能与剩余熔体分离。"
+    }
+  ]
+}

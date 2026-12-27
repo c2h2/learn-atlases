@@ -1,0 +1,3651 @@
+{
+  "_doc": "Production experiments. The atlas generator merges these definitions into widgets.json.",
+  "types": {
+    "signal": {
+      "file": "production",
+      "group": "studio",
+      "title": "From a MIDI event to the speakers",
+      "zh": "从 MIDI 事件到扬声器",
+      "desc": "Trace a note through an instrument, a track fader and the output. Find the first silent stage.",
+      "zh_desc": "让音符依次通过乐器、轨道推子和输出端，找出信号在哪一级消失。",
+      "params": {
+        "velocity": {
+          "type": "int",
+          "default": 96,
+          "min": 0,
+          "max": 127,
+          "step": 1,
+          "label": "Note velocity",
+          "zh_label": "音符力度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Note velocity (0–127)",
+          "zh_desc": "音符力度（0–127）"
+        },
+        "level": {
+          "type": "int",
+          "default": -6,
+          "min": -36,
+          "max": 6,
+          "step": 1,
+          "label": "Track gain",
+          "zh_label": "轨道增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Track gain (-36–6 dB)",
+          "zh_desc": "轨道增益（-36–6 dB）"
+        },
+        "mute": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Mute (1 = on)",
+          "zh_label": "静音（1 为开）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mute (1 = on) (0–1)",
+          "zh_desc": "静音（1 为开）（0–1）"
+        }
+      },
+      "example": "velocity: 96\nlevel: -6\nmute: 0"
+    },
+    "ruler": {
+      "file": "production",
+      "group": "studio",
+      "title": "Read bars and seconds together",
+      "zh": "同时读小节和秒数",
+      "desc": "Locate a cue on two rulers and see how far it travels when the tempo changes.",
+      "zh_desc": "在两条标尺上定位提示点，改变速度，看它在时间轴上移动多远。",
+      "params": {
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        },
+        "bar": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Bar number",
+          "zh_label": "小节号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bar number (1–8)",
+          "zh_desc": "小节号（1–8）"
+        },
+        "beat": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Beat in bar",
+          "zh_label": "拍序",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Beat in bar (1–4)",
+          "zh_desc": "拍序（1–4）"
+        }
+      },
+      "example": "tempo: 120\nbar: 5\nbeat: 3"
+    },
+    "format": {
+      "file": "production",
+      "group": "studio",
+      "title": "Choose a recording format",
+      "zh": "选择录音格式",
+      "desc": "Size a multitrack recording and check which setting changes the number of sample frames.",
+      "zh_desc": "估算多轨录音的数据量，辨别哪些设置改变采样帧数。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": 48,
+          "min": 44.1,
+          "max": 96,
+          "step": 0.1,
+          "label": "Sample rate",
+          "zh_label": "采样率",
+          "unit": "kHz",
+          "zh_unit": "kHz",
+          "desc": "Sample rate (44.1–96 kHz)",
+          "zh_desc": "采样率（44.1–96 kHz）"
+        },
+        "bits": {
+          "type": "int",
+          "default": 24,
+          "min": 16,
+          "max": 32,
+          "step": 8,
+          "label": "Bits per sample",
+          "zh_label": "每样本位数",
+          "unit": "bit",
+          "zh_unit": "位",
+          "desc": "Bits per sample (16–32 bit)",
+          "zh_desc": "每样本位数（16–32 位）"
+        },
+        "tracks": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Mono channels",
+          "zh_label": "单声道数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mono channels (1–24)",
+          "zh_desc": "单声道数（1–24）"
+        },
+        "minutes": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 30,
+          "step": 1,
+          "label": "Duration",
+          "zh_label": "时长",
+          "unit": "min",
+          "zh_unit": "分钟",
+          "desc": "Duration (1–30 min)",
+          "zh_desc": "时长（1–30 分钟）"
+        }
+      },
+      "example": "rate: 48\nbits: 24\ntracks: 8\nminutes: 5"
+    },
+    "buffer": {
+      "file": "production",
+      "group": "studio",
+      "title": "Set a buffer for the job",
+      "zh": "按任务选择缓冲区",
+      "desc": "Compare the processing deadline with the time needed by a plug-in chain and estimate the round trip.",
+      "zh_desc": "比较处理时限与插件链耗时，估算信号往返延迟。",
+      "params": {
+        "size": {
+          "type": "int",
+          "default": 128,
+          "min": 32,
+          "max": 512,
+          "step": 32,
+          "label": "Buffer",
+          "zh_label": "缓冲区",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Buffer (32–512 frames)",
+          "zh_desc": "缓冲区（32–512 帧）"
+        },
+        "cost": {
+          "type": "num",
+          "default": 2,
+          "min": 0.25,
+          "max": 10,
+          "step": 0.25,
+          "label": "Processing time",
+          "zh_label": "处理耗时",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Processing time (0.25–10 ms)",
+          "zh_desc": "处理耗时（0.25–10 ms）"
+        },
+        "extra": {
+          "type": "num",
+          "default": 3,
+          "min": 0,
+          "max": 10,
+          "step": 0.5,
+          "label": "Other latency",
+          "zh_label": "其他延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Other latency (0–10 ms)",
+          "zh_desc": "其他延迟（0–10 ms）"
+        }
+      },
+      "example": "size: 128\ncost: 2\nextra: 3"
+    },
+    "collect": {
+      "file": "production",
+      "group": "studio",
+      "title": "Reopen the project somewhere else",
+      "zh": "换一台电脑打开工程",
+      "desc": "Count the files a session actually needs, collect external media and test a portable copy.",
+      "zh_desc": "清点工程实际引用的文件，收集外部媒体，验证可移植副本。",
+      "params": {
+        "outside": {
+          "type": "int",
+          "default": 7,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "External sources",
+          "zh_label": "外部源文件",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "External sources (0–12)",
+          "zh_desc": "外部源文件（0–12）"
+        },
+        "copied": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Copy budget",
+          "zh_label": "可复制文件数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Copy budget (0–12)",
+          "zh_desc": "可复制文件数（0–12）"
+        },
+        "reuse": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Regions per source",
+          "zh_label": "每个文件的片段数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Regions per source (1–6)",
+          "zh_desc": "每个文件的片段数（1–6）"
+        }
+      },
+      "example": "outside: 7\ncopied: 4\nreuse: 3"
+    },
+    "grid": {
+      "file": "production",
+      "group": "pulse",
+      "title": "Choose the step length",
+      "zh": "选择步长",
+      "desc": "Map straight or triplet divisions onto a drum editor and calculate the space between attacks.",
+      "zh_desc": "把均分与三连音网格映射到鼓编辑器，计算相邻起音间隔。",
+      "params": {
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        },
+        "parts": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Steps per beat",
+          "zh_label": "每拍步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Steps per beat (1–6)",
+          "zh_desc": "每拍步数（1–6）"
+        },
+        "step": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Selected step",
+          "zh_label": "选中步号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Selected step (1–4)",
+          "zh_desc": "选中步号（1–4）"
+        }
+      },
+      "example": "tempo: 120\nparts: 4\nstep: 3"
+    },
+    "swing": {
+      "file": "production",
+      "group": "pulse",
+      "title": "Swing a pair of steps",
+      "zh": "给一对步子加摇摆",
+      "desc": "Move only the second attack in each pair. Compare long and short gaps at two tempos.",
+      "zh_desc": "只移动每对音中的第二个起音，在两种速度下比较长短间隔。",
+      "params": {
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        },
+        "share": {
+          "type": "num",
+          "default": 60,
+          "min": 50,
+          "max": 75,
+          "step": 0.5,
+          "label": "First gap",
+          "zh_label": "第一段占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "First gap (50–75 %)",
+          "zh_desc": "第一段占比（50–75 %）"
+        }
+      },
+      "example": "tempo: 120\nshare: 60"
+    },
+    "quantise": {
+      "file": "production",
+      "group": "pulse",
+      "title": "Correct part of a timing error",
+      "zh": "只校正部分时差",
+      "desc": "Pull a late event towards a grid line, then decide whether another pass is justified.",
+      "zh_desc": "把偏晚的事件拉向网格，判断是否还需第二次校正。",
+      "params": {
+        "error": {
+          "type": "int",
+          "default": 36,
+          "min": -60,
+          "max": 60,
+          "step": 1,
+          "label": "Initial offset",
+          "zh_label": "初始偏移",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Initial offset (-60–60 ms)",
+          "zh_desc": "初始偏移（-60–60 ms）"
+        },
+        "strength": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Strength",
+          "zh_label": "强度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Strength (0–100 %)",
+          "zh_desc": "强度（0–100 %）"
+        },
+        "passes": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Passes",
+          "zh_label": "次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Passes (1–5)",
+          "zh_desc": "次数（1–5）"
+        }
+      },
+      "example": "error: 36\nstrength: 50\npasses: 1"
+    },
+    "offset": {
+      "file": "production",
+      "group": "pulse",
+      "title": "Nudge a layer without flattening it",
+      "zh": "平移一层，保留内部起伏",
+      "desc": "Separate a shared timing offset from the differences between three performed attacks.",
+      "zh_desc": "从三个演奏起音的时间差中分离整体偏移与局部差异。",
+      "params": {
+        "delay": {
+          "type": "int",
+          "default": 18,
+          "min": -40,
+          "max": 40,
+          "step": 1,
+          "label": "Common delay",
+          "zh_label": "共同延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Common delay (-40–40 ms)",
+          "zh_desc": "共同延迟（-40–40 ms）"
+        },
+        "spread": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 18,
+          "step": 1,
+          "label": "Variation",
+          "zh_label": "起伏",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Variation (0–18 ms)",
+          "zh_desc": "起伏（0–18 ms）"
+        },
+        "move": {
+          "type": "int",
+          "default": 0,
+          "min": -40,
+          "max": 40,
+          "step": 1,
+          "label": "Track nudge",
+          "zh_label": "轨道平移",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Track nudge (-40–40 ms)",
+          "zh_desc": "轨道平移（-40–40 ms）"
+        }
+      },
+      "example": "delay: 18\nspread: 6\nmove: 0"
+    },
+    "cycles": {
+      "file": "production",
+      "group": "pulse",
+      "title": "Let two patterns turn at different lengths",
+      "zh": "让两个循环各走各的长度",
+      "desc": "Find the bar where two step lanes meet again and make the repeat fit a section.",
+      "zh_desc": "找出两条步进轨重新对齐的位置，让整个循环适合段落长度。",
+      "params": {
+        "a": {
+          "type": "int",
+          "default": 12,
+          "min": 3,
+          "max": 16,
+          "step": 1,
+          "label": "Steps in A",
+          "zh_label": "A 轨长度",
+          "unit": "steps",
+          "zh_unit": "步",
+          "desc": "Steps in A (3–16 steps)",
+          "zh_desc": "A 轨长度（3–16 步）"
+        },
+        "b": {
+          "type": "int",
+          "default": 16,
+          "min": 3,
+          "max": 16,
+          "step": 1,
+          "label": "Steps in B",
+          "zh_label": "B 轨长度",
+          "unit": "steps",
+          "zh_unit": "步",
+          "desc": "Steps in B (3–16 steps)",
+          "zh_desc": "B 轨长度（3–16 步）"
+        },
+        "cursor": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 64,
+          "step": 1,
+          "label": "Elapsed steps",
+          "zh_label": "已过步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Elapsed steps (0–64)",
+          "zh_desc": "已过步数（0–64）"
+        }
+      },
+      "example": "a: 12\nb: 16\ncursor: 16"
+    },
+    "notes": {
+      "file": "production",
+      "group": "events",
+      "title": "Draw one playable note",
+      "zh": "画出一个可以发声的音符",
+      "desc": "Place a note-on and a note-off, then compare pitch, gate length and the sounding tail.",
+      "zh_desc": "放置音符开与音符关事件，比较音高、按键时长和尾音。",
+      "params": {
+        "key": {
+          "type": "int",
+          "default": 60,
+          "min": 48,
+          "max": 84,
+          "step": 1,
+          "label": "MIDI note",
+          "zh_label": "音符编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "MIDI note (48–84)",
+          "zh_desc": "音符编号（48–84）"
+        },
+        "gate": {
+          "type": "int",
+          "default": 500,
+          "min": 50,
+          "max": 1200,
+          "step": 25,
+          "label": "Key held",
+          "zh_label": "按键时长",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Key held (50–1200 ms)",
+          "zh_desc": "按键时长（50–1200 ms）"
+        },
+        "tail": {
+          "type": "int",
+          "default": 200,
+          "min": 0,
+          "max": 600,
+          "step": 25,
+          "label": "Release",
+          "zh_label": "释音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Release (0–600 ms)",
+          "zh_desc": "释音（0–600 ms）"
+        }
+      },
+      "example": "key: 60\ngate: 500\ntail: 200"
+    },
+    "velocity": {
+      "file": "production",
+      "group": "events",
+      "title": "Shape a velocity response",
+      "zh": "调整力度响应",
+      "desc": "Remap the incoming strike to a gain curve and protect the difference between soft and strong gestures.",
+      "zh_desc": "用曲线把输入力度映射到增益，保留轻重演奏的差别。",
+      "params": {
+        "strike": {
+          "type": "int",
+          "default": 64,
+          "min": 1,
+          "max": 127,
+          "step": 1,
+          "label": "Input velocity",
+          "zh_label": "输入力度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Input velocity (1–127)",
+          "zh_desc": "输入力度（1–127）"
+        },
+        "curve": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "label": "Exponent",
+          "zh_label": "指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Exponent (0.5–3)",
+          "zh_desc": "指数（0.5–3）"
+        }
+      },
+      "example": "strike: 64\ncurve: 2"
+    },
+    "modwheel": {
+      "file": "production",
+      "group": "events",
+      "title": "Map a continuous controller",
+      "zh": "映射连续控制器",
+      "desc": "Turn a seven-bit wheel into a logarithmic filter sweep and inspect the middle of the range.",
+      "zh_desc": "把七位调制轮映射到对数分布的滤波频率，观察中点。",
+      "params": {
+        "cc": {
+          "type": "int",
+          "default": 64,
+          "min": 0,
+          "max": 127,
+          "step": 1,
+          "label": "CC 1 value",
+          "zh_label": "CC 1 数值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "CC 1 value (0–127)",
+          "zh_desc": "CC 1 数值（0–127）"
+        },
+        "low": {
+          "type": "int",
+          "default": 200,
+          "min": 100,
+          "max": 500,
+          "step": 25,
+          "label": "Closed cutoff",
+          "zh_label": "最低截止频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Closed cutoff (100–500 Hz)",
+          "zh_desc": "最低截止频率（100–500 Hz）"
+        },
+        "span": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Range",
+          "zh_label": "范围",
+          "unit": "oct",
+          "zh_unit": "八度",
+          "desc": "Range (1–5 oct)",
+          "zh_desc": "范围（1–5 八度）"
+        }
+      },
+      "example": "cc: 64\nlow: 200\nspan: 4"
+    },
+    "bend": {
+      "file": "production",
+      "group": "events",
+      "title": "Match the pitch-bend range",
+      "zh": "匹配弯音范围",
+      "desc": "Compare a fourteen-bit bend message with the range selected on the receiving instrument.",
+      "zh_desc": "把十四位弯音消息与接收乐器设置的弯音范围对照。",
+      "params": {
+        "value": {
+          "type": "int",
+          "default": 12288,
+          "min": 0,
+          "max": 16383,
+          "step": 1,
+          "label": "Bend value",
+          "zh_label": "弯音数值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bend value (0–16383)",
+          "zh_desc": "弯音数值（0–16383）"
+        },
+        "range": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Range each way",
+          "zh_label": "单向范围",
+          "unit": "st",
+          "zh_unit": "半音",
+          "desc": "Range each way (1–12 st)",
+          "zh_desc": "单向范围（1–12 半音）"
+        }
+      },
+      "example": "value: 12288\nrange: 2"
+    },
+    "pedal": {
+      "file": "production",
+      "group": "events",
+      "title": "Find the source of a hanging note",
+      "zh": "查找延音不止的原因",
+      "desc": "Follow key release and pedal release on separate lanes. Test the exact switch threshold.",
+      "zh_desc": "分别追踪松键和松踏板的时刻，检验开关阈值。",
+      "params": {
+        "keyoff": {
+          "type": "int",
+          "default": 450,
+          "min": 200,
+          "max": 900,
+          "step": 25,
+          "label": "Key release",
+          "zh_label": "松键",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Key release (200–900 ms)",
+          "zh_desc": "松键（200–900 ms）"
+        },
+        "cc": {
+          "type": "int",
+          "default": 100,
+          "min": 0,
+          "max": 127,
+          "step": 1,
+          "label": "CC 64 value",
+          "zh_label": "CC 64 数值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "CC 64 value (0–127)",
+          "zh_desc": "CC 64 数值（0–127）"
+        },
+        "up": {
+          "type": "int",
+          "default": 1000,
+          "min": 100,
+          "max": 1500,
+          "step": 25,
+          "label": "Pedal up",
+          "zh_label": "松踏板",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Pedal up (100–1500 ms)",
+          "zh_desc": "松踏板（100–1500 ms）"
+        }
+      },
+      "example": "keyoff: 450\ncc: 100\nup: 1000"
+    },
+    "trim": {
+      "file": "production",
+      "group": "capture",
+      "title": "Record a peak with room to spare",
+      "zh": "为录音峰值留出余量",
+      "desc": "Set input gain from a rehearsal peak and stress-test a louder take before conversion.",
+      "zh_desc": "根据排练峰值设定输入增益，检验更响的演奏是否超出转换器范围。",
+      "params": {
+        "peak": {
+          "type": "int",
+          "default": -18,
+          "min": -36,
+          "max": -6,
+          "step": 1,
+          "label": "Rehearsal peak",
+          "zh_label": "排练峰值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Rehearsal peak (-36–-6 dBFS)",
+          "zh_desc": "排练峰值（-36–-6 dBFS）"
+        },
+        "gain": {
+          "type": "int",
+          "default": 6,
+          "min": -12,
+          "max": 24,
+          "step": 1,
+          "label": "Added gain",
+          "zh_label": "附加增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Added gain (-12–24 dB)",
+          "zh_desc": "附加增益（-12–24 dB）"
+        },
+        "extra": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Louder take",
+          "zh_label": "额外峰值",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Louder take (0–12 dB)",
+          "zh_desc": "额外峰值（0–12 dB）"
+        }
+      },
+      "example": "peak: -18\ngain: 6\nextra: 6"
+    },
+    "pattern": {
+      "file": "production",
+      "group": "capture",
+      "title": "Aim the microphone",
+      "zh": "调整话筒朝向",
+      "desc": "Rotate a cardioid around a wanted source and a spill source. Compare direction and distance.",
+      "zh_desc": "转动心形指向话筒，对照目标声和串音的方位与距离。",
+      "params": {
+        "angle": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Axis angle",
+          "zh_label": "话筒轴线",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Axis angle (0–180 °)",
+          "zh_desc": "话筒轴线（0–180 °）"
+        },
+        "distance": {
+          "type": "int",
+          "default": 50,
+          "min": 20,
+          "max": 200,
+          "step": 5,
+          "label": "Target distance",
+          "zh_label": "目标距离",
+          "unit": "cm",
+          "zh_unit": "厘米",
+          "desc": "Target distance (20–200 cm)",
+          "zh_desc": "目标距离（20–200 厘米）"
+        },
+        "spill": {
+          "type": "int",
+          "default": 120,
+          "min": 30,
+          "max": 180,
+          "step": 5,
+          "label": "Spill direction",
+          "zh_label": "串音方向",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Spill direction (30–180 °)",
+          "zh_desc": "串音方向（30–180 °）"
+        }
+      },
+      "example": "angle: 0\ndistance: 50\nspill: 120"
+    },
+    "pair": {
+      "file": "production",
+      "group": "capture",
+      "title": "Check two microphones together",
+      "zh": "检查双话筒的叠加",
+      "desc": "Predict the change in a mono sum when the second path is longer or its polarity flips.",
+      "zh_desc": "第二条声程更长或极性翻转时，预测单声道合成的变化。",
+      "params": {
+        "path": {
+          "type": "num",
+          "default": 34.5,
+          "min": 0,
+          "max": 100,
+          "step": 0.5,
+          "label": "Extra path",
+          "zh_label": "声程差",
+          "unit": "cm",
+          "zh_unit": "厘米",
+          "desc": "Extra path (0–100 cm)",
+          "zh_desc": "声程差（0–100 厘米）"
+        },
+        "freq": {
+          "type": "int",
+          "default": 500,
+          "min": 100,
+          "max": 1200,
+          "step": 1,
+          "label": "Test frequency",
+          "zh_label": "测试频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Test frequency (100–1200 Hz)",
+          "zh_desc": "测试频率（100–1200 Hz）"
+        },
+        "flip": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Invert (1 = yes)",
+          "zh_label": "反相（1 为是）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Invert (1 = yes) (0–1)",
+          "zh_desc": "反相（1 为是）（0–1）"
+        }
+      },
+      "example": "path: 34.5\nfreq: 500\nflip: 0"
+    },
+    "cue": {
+      "file": "production",
+      "group": "capture",
+      "title": "Build one clear headphone feed",
+      "zh": "建立清晰的耳机监听",
+      "desc": "Route direct and software monitoring, then find out why a performer may hear a double attack.",
+      "zh_desc": "设置直接监听与软件监听，查明演奏者为何会听到两次起音。",
+      "params": {
+        "direct": {
+          "type": "int",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Direct path",
+          "zh_label": "直接通路",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Direct path (0–100 %)",
+          "zh_desc": "直接通路（0–100 %）"
+        },
+        "software": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Software path",
+          "zh_label": "软件通路",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Software path (0–100 %)",
+          "zh_desc": "软件通路（0–100 %）"
+        },
+        "delay": {
+          "type": "int",
+          "default": 18,
+          "min": 0,
+          "max": 45,
+          "step": 1,
+          "label": "Round trip",
+          "zh_label": "往返延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Round trip (0–45 ms)",
+          "zh_desc": "往返延迟（0–45 ms）"
+        }
+      },
+      "example": "direct: 100\nsoftware: 80\ndelay: 18"
+    },
+    "comp": {
+      "file": "production",
+      "group": "capture",
+      "title": "Assemble a take from lanes",
+      "zh": "从多遍录音中选编",
+      "desc": "Move the two boundaries of a replacement and check which performance owns each transient.",
+      "zh_desc": "移动替换片段的两个边界，检查各个瞬态来自哪一遍录音。",
+      "params": {
+        "left": {
+          "type": "num",
+          "default": 1.2,
+          "min": 0.5,
+          "max": 1.8,
+          "step": 0.05,
+          "label": "Switch to B",
+          "zh_label": "切换到 B",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Switch to B (0.5–1.8 s)",
+          "zh_desc": "切换到 B（0.5–1.8 秒）"
+        },
+        "right": {
+          "type": "num",
+          "default": 2.8,
+          "min": 2.2,
+          "max": 3.5,
+          "step": 0.05,
+          "label": "Return to A",
+          "zh_label": "切回 A",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Return to A (2.2–3.5 s)",
+          "zh_desc": "切回 A（2.2–3.5 秒）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 60,
+          "min": -150,
+          "max": 150,
+          "step": 5,
+          "label": "Take B offset",
+          "zh_label": "B 偏移",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Take B offset (-150–150 ms)",
+          "zh_desc": "B 偏移（-150–150 ms）"
+        }
+      },
+      "example": "left: 1.2\nright: 2.8\noffset: 60"
+    },
+    "handles": {
+      "file": "production",
+      "group": "edits",
+      "title": "Trim, move or slip a clip",
+      "zh": "修剪、移动或滑移片段",
+      "desc": "Separate a source-file offset from the clip position and preserve material beyond the edges.",
+      "zh_desc": "区分源文件偏移与工程中的片段位置，保留边界之外的素材。",
+      "params": {
+        "start": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 6,
+          "step": 0.1,
+          "label": "Timeline start",
+          "zh_label": "时间轴起点",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Timeline start (0–6 s)",
+          "zh_desc": "时间轴起点（0–6 秒）"
+        },
+        "offset": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 6,
+          "step": 0.1,
+          "label": "Source in",
+          "zh_label": "源文件入点",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Source in (0–6 s)",
+          "zh_desc": "源文件入点（0–6 秒）"
+        },
+        "length": {
+          "type": "num",
+          "default": 3,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.1,
+          "label": "Clip length",
+          "zh_label": "片段长度",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Clip length (0.5–4 s)",
+          "zh_desc": "片段长度（0.5–4 秒）"
+        }
+      },
+      "example": "start: 2\noffset: 1\nlength: 3"
+    },
+    "ripple": {
+      "file": "production",
+      "group": "edits",
+      "title": "Remove time without losing sync",
+      "zh": "删除时间并保持同步",
+      "desc": "Compare deleting a region with closing a gap across one lane or the entire session.",
+      "zh_desc": "比较删除片段、只在一轨合拢空隙和全工程合拢空隙的差别。",
+      "params": {
+        "cut": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0.25,
+          "max": 3,
+          "step": 0.25,
+          "label": "Removed length",
+          "zh_label": "删除时长",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Removed length (0.25–3 s)",
+          "zh_desc": "删除时长（0.25–3 秒）"
+        },
+        "lanes": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Ripple lanes",
+          "zh_label": "波纹编辑轨数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ripple lanes (0–3)",
+          "zh_desc": "波纹编辑轨数（0–3）"
+        }
+      },
+      "example": "cut: 1.5\nlanes: 1"
+    },
+    "splice": {
+      "file": "production",
+      "group": "edits",
+      "title": "Choose the crossfade curve",
+      "zh": "选择交叉淡化曲线",
+      "desc": "Compare a linear fade with an equal-power fade on related and unrelated material.",
+      "zh_desc": "对比线性与等功率交叉淡化在相关和不相关素材上的表现。",
+      "params": {
+        "position": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Through fade",
+          "zh_label": "淡化进度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Through fade (0–100 %)",
+          "zh_desc": "淡化进度（0–100 %）"
+        },
+        "corr": {
+          "type": "num",
+          "default": 0,
+          "min": -1,
+          "max": 1,
+          "step": 0.1,
+          "label": "Correlation",
+          "zh_label": "相关系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Correlation (-1–1)",
+          "zh_desc": "相关系数（-1–1）"
+        },
+        "law": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Equal power (1)",
+          "zh_label": "等功率（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Equal power (1) (0–1)",
+          "zh_desc": "等功率（1）（0–1）"
+        }
+      },
+      "example": "position: 50\ncorr: 0\nlaw: 1"
+    },
+    "warp": {
+      "file": "production",
+      "group": "edits",
+      "title": "Move a beat between anchors",
+      "zh": "在锚点间移动一拍",
+      "desc": "Place a warp marker on a late attack and measure the stretch on either side.",
+      "zh_desc": "在偏晚的起音处放置变速标记，计算两侧各自的伸缩量。",
+      "params": {
+        "source": {
+          "type": "int",
+          "default": 1200,
+          "min": 400,
+          "max": 1600,
+          "step": 10,
+          "label": "Source attack",
+          "zh_label": "原始起音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Source attack (400–1600 ms)",
+          "zh_desc": "原始起音（400–1600 ms）"
+        },
+        "target": {
+          "type": "int",
+          "default": 1000,
+          "min": 400,
+          "max": 1600,
+          "step": 10,
+          "label": "Target attack",
+          "zh_label": "目标起音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Target attack (400–1600 ms)",
+          "zh_desc": "目标起音（400–1600 ms）"
+        }
+      },
+      "example": "source: 1200\ntarget: 1000"
+    },
+    "varispeed": {
+      "file": "production",
+      "group": "edits",
+      "title": "Change pitch with or without speed",
+      "zh": "改变音高时是否联动变速",
+      "desc": "Compare linked playback and duration-preserving pitch shifts on the same short source.",
+      "zh_desc": "用同一段短素材对比联动变速与保持时长的移调。",
+      "params": {
+        "shift": {
+          "type": "int",
+          "default": 7,
+          "min": -12,
+          "max": 12,
+          "step": 1,
+          "label": "Pitch interval",
+          "zh_label": "音高变化",
+          "unit": "st",
+          "zh_unit": "半音",
+          "desc": "Pitch interval (-12–12 st)",
+          "zh_desc": "音高变化（-12–12 半音）"
+        },
+        "length": {
+          "type": "num",
+          "default": 2,
+          "min": 0.25,
+          "max": 3,
+          "step": 0.25,
+          "label": "Original length",
+          "zh_label": "原始时长",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Original length (0.25–3 s)",
+          "zh_desc": "原始时长（0.25–3 秒）"
+        },
+        "link": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Linked (1)",
+          "zh_label": "联动（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Linked (1) (0–1)",
+          "zh_desc": "联动（1）（0–1）"
+        }
+      },
+      "example": "shift: 7\nlength: 2\nlink: 1"
+    },
+    "loop": {
+      "file": "production",
+      "group": "samples",
+      "title": "Make the loop seam quiet",
+      "zh": "让循环接缝安静下来",
+      "desc": "Inspect both the value and slope at a join. Decide whether a zero crossing will repeat cleanly.",
+      "zh_desc": "同时检查接缝的波形数值与斜率，判断过零点能否平滑循环。",
+      "params": {
+        "turns": {
+          "type": "num",
+          "default": 2.5,
+          "min": 1,
+          "max": 4,
+          "step": 0.05,
+          "label": "Cycles in loop",
+          "zh_label": "循环内周期数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cycles in loop (1–4)",
+          "zh_desc": "循环内周期数（1–4）"
+        },
+        "phase": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "label": "In-point phase",
+          "zh_label": "入点相位",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "In-point phase (0–360 °)",
+          "zh_desc": "入点相位（0–360 °）"
+        }
+      },
+      "example": "turns: 2.5\nphase: 0"
+    },
+    "zones": {
+      "file": "production",
+      "group": "samples",
+      "title": "Map a recording across the keyboard",
+      "zh": "把录音铺到键盘上",
+      "desc": "Assign a root key and move an upper zone boundary. Compare playback speed with tuning.",
+      "zh_desc": "指定根键，移动高音区边界，比较回放速度和调音。",
+      "params": {
+        "key": {
+          "type": "int",
+          "default": 67,
+          "min": 48,
+          "max": 84,
+          "step": 1,
+          "label": "Played note",
+          "zh_label": "演奏音符",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Played note (48–84)",
+          "zh_desc": "演奏音符（48–84）"
+        },
+        "split": {
+          "type": "int",
+          "default": 66,
+          "min": 60,
+          "max": 72,
+          "step": 1,
+          "label": "Upper zone starts",
+          "zh_label": "高音区起点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Upper zone starts (60–72)",
+          "zh_desc": "高音区起点（60–72）"
+        },
+        "root": {
+          "type": "int",
+          "default": 60,
+          "min": 48,
+          "max": 60,
+          "step": 1,
+          "label": "Lower root key",
+          "zh_label": "低音区根键",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Lower root key (48–60)",
+          "zh_desc": "低音区根键（48–60）"
+        }
+      },
+      "example": "key: 67\nsplit: 66\nroot: 60"
+    },
+    "layers": {
+      "file": "production",
+      "group": "samples",
+      "title": "Switch between soft and hard strikes",
+      "zh": "在轻击和重击采样之间切换",
+      "desc": "Blend two strikes across a velocity range and find discontinuities at a layer switch.",
+      "zh_desc": "在力度区间内混合两种敲击，查找切换采样层时的突变。",
+      "params": {
+        "value": {
+          "type": "int",
+          "default": 78,
+          "min": 1,
+          "max": 127,
+          "step": 1,
+          "label": "Velocity",
+          "zh_label": "力度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Velocity (1–127)",
+          "zh_desc": "力度（1–127）"
+        },
+        "centre": {
+          "type": "int",
+          "default": 80,
+          "min": 32,
+          "max": 96,
+          "step": 1,
+          "label": "Crossing",
+          "zh_label": "交点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Crossing (32–96)",
+          "zh_desc": "交点（32–96）"
+        },
+        "width": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 60,
+          "step": 2,
+          "label": "Blend width",
+          "zh_label": "混合带宽",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blend width (0–60)",
+          "zh_desc": "混合带宽（0–60）"
+        }
+      },
+      "example": "value: 78\ncentre: 80\nwidth: 20"
+    },
+    "choke": {
+      "file": "production",
+      "group": "samples",
+      "title": "Keep a one-shot under control",
+      "zh": "控制单次触发采样的尾音",
+      "desc": "Trigger a second event and decide which earlier tail a shared choke group should silence.",
+      "zh_desc": "触发第二个事件，判断互斥组应截断哪一段先前的尾音。",
+      "params": {
+        "decay": {
+          "type": "int",
+          "default": 950,
+          "min": 200,
+          "max": 1500,
+          "step": 25,
+          "label": "Tail length",
+          "zh_label": "尾音长度",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Tail length (200–1500 ms)",
+          "zh_desc": "尾音长度（200–1500 ms）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 400,
+          "min": 100,
+          "max": 1000,
+          "step": 25,
+          "label": "Second trigger",
+          "zh_label": "第二次触发",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Second trigger (100–1000 ms)",
+          "zh_desc": "第二次触发（100–1000 ms）"
+        },
+        "group": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Same group (1)",
+          "zh_label": "同一互斥组（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Same group (1) (0–1)",
+          "zh_desc": "同一互斥组（1）（0–1）"
+        }
+      },
+      "example": "decay: 950\ngap: 400\ngroup: 1"
+    },
+    "grains": {
+      "file": "production",
+      "group": "samples",
+      "title": "Stretch a texture with grains",
+      "zh": "用颗粒延展声音质感",
+      "desc": "Set grain length and density, then separate motion through the source from pitch inside a grain.",
+      "zh_desc": "设置颗粒长度与密度，区分源文件扫描速度与单个颗粒内部的音高。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 120,
+          "step": 5,
+          "label": "Grain duration",
+          "zh_label": "颗粒时长",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Grain duration (10–120 ms)",
+          "zh_desc": "颗粒时长（10–120 ms）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 25,
+          "min": 5,
+          "max": 60,
+          "step": 1,
+          "label": "Grains per second",
+          "zh_label": "每秒颗粒数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Grains per second (5–60)",
+          "zh_desc": "每秒颗粒数（5–60）"
+        },
+        "scan": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 150,
+          "step": 5,
+          "label": "Scan rate",
+          "zh_label": "扫描速率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Scan rate (0–150 %)",
+          "zh_desc": "扫描速率（0–150 %）"
+        }
+      },
+      "example": "length: 60\nrate: 25\nscan: 50"
+    },
+    "oscillator": {
+      "file": "production",
+      "group": "synth",
+      "title": "Build an oscillator one partial at a time",
+      "zh": "逐个分音搭建振荡器",
+      "desc": "Compare a sine, a truncated saw and an odd-harmonic wave in the time and frequency domains.",
+      "zh_desc": "在时域和频域中比较正弦波、有限谐波锯齿波与奇次谐波波形。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 220,
+          "min": 110,
+          "max": 440,
+          "step": 5,
+          "label": "Fundamental",
+          "zh_label": "基频",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Fundamental (110–440 Hz)",
+          "zh_desc": "基频（110–440 Hz）"
+        },
+        "count": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Highest harmonic",
+          "zh_label": "最高谐波序号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Highest harmonic (1–12)",
+          "zh_desc": "最高谐波序号（1–12）"
+        },
+        "odd": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Odd only (1)",
+          "zh_label": "只用奇次（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Odd only (1) (0–1)",
+          "zh_desc": "只用奇次（1）（0–1）"
+        }
+      },
+      "example": "base: 220\ncount: 8\nodd: 0"
+    },
+    "detune": {
+      "file": "production",
+      "group": "synth",
+      "title": "Tune a second oscillator",
+      "zh": "微调第二个振荡器",
+      "desc": "Set a pitch difference in cents and measure the rate of the combined envelope across octaves.",
+      "zh_desc": "用音分设置音高差，比较不同八度下合成包络的变化速率。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 220,
+          "min": 110,
+          "max": 660,
+          "step": 5,
+          "label": "First oscillator",
+          "zh_label": "第一振荡器",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "First oscillator (110–660 Hz)",
+          "zh_desc": "第一振荡器（110–660 Hz）"
+        },
+        "cents": {
+          "type": "int",
+          "default": 12,
+          "min": -30,
+          "max": 30,
+          "step": 1,
+          "label": "Second offset",
+          "zh_label": "第二振荡器偏差",
+          "unit": "cent",
+          "zh_unit": "音分",
+          "desc": "Second offset (-30–30 cent)",
+          "zh_desc": "第二振荡器偏差（-30–30 音分）"
+        }
+      },
+      "example": "base: 220\ncents: 12"
+    },
+    "lowpass": {
+      "file": "production",
+      "group": "synth",
+      "title": "Shape brightness with a filter",
+      "zh": "用滤波器塑造明亮度",
+      "desc": "Pass a harmonic stack through one or more simple low-pass stages and track a chosen partial.",
+      "zh_desc": "让一组谐波经过一级或多级低通滤波，追踪指定分音。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 880,
+          "min": 100,
+          "max": 3000,
+          "step": 20,
+          "label": "Cutoff per stage",
+          "zh_label": "单级截止频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Cutoff per stage (100–3000 Hz)",
+          "zh_desc": "单级截止频率（100–3000 Hz）"
+        },
+        "stages": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Stages",
+          "zh_label": "级数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stages (1–4)",
+          "zh_desc": "级数（1–4）"
+        },
+        "partial": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Inspect harmonic",
+          "zh_label": "观察谐波序号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Inspect harmonic (1–10)",
+          "zh_desc": "观察谐波序号（1–10）"
+        }
+      },
+      "example": "cut: 880\nstages: 2\npartial: 4"
+    },
+    "contour": {
+      "file": "production",
+      "group": "synth",
+      "title": "Set an envelope for a short key press",
+      "zh": "给短促按键设计包络",
+      "desc": "Release a key before the peak or during decay. Follow the level from which release begins.",
+      "zh_desc": "在到达峰值前或衰减中松键，追踪释音开始时的电平。",
+      "params": {
+        "attack": {
+          "type": "int",
+          "default": 100,
+          "min": 10,
+          "max": 500,
+          "step": 10,
+          "label": "Attack",
+          "zh_label": "起音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Attack (10–500 ms)",
+          "zh_desc": "起音（10–500 ms）"
+        },
+        "decay": {
+          "type": "int",
+          "default": 200,
+          "min": 50,
+          "max": 500,
+          "step": 10,
+          "label": "Decay",
+          "zh_label": "衰减",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Decay (50–500 ms)",
+          "zh_desc": "衰减（50–500 ms）"
+        },
+        "held": {
+          "type": "int",
+          "default": 250,
+          "min": 50,
+          "max": 1000,
+          "step": 10,
+          "label": "Key held",
+          "zh_label": "按键时长",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Key held (50–1000 ms)",
+          "zh_desc": "按键时长（50–1000 ms）"
+        },
+        "release": {
+          "type": "int",
+          "default": 300,
+          "min": 50,
+          "max": 700,
+          "step": 10,
+          "label": "Release",
+          "zh_label": "释音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Release (50–700 ms)",
+          "zh_desc": "释音（50–700 ms）"
+        }
+      },
+      "example": "attack: 100\ndecay: 200\nheld: 250\nrelease: 300"
+    },
+    "lfo": {
+      "file": "production",
+      "group": "synth",
+      "title": "Separate vibrato speed from depth",
+      "zh": "区分颤音速率和深度",
+      "desc": "Set the rate, depth and onset of pitch modulation without moving the reference pitch.",
+      "zh_desc": "在不移动基准音高的前提下调整音高调制速率、深度和起始时刻。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": 5,
+          "min": 1,
+          "max": 10,
+          "step": 0.5,
+          "label": "LFO rate",
+          "zh_label": "低频振荡器速率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "LFO rate (1–10 Hz)",
+          "zh_desc": "低频振荡器速率（1–10 Hz）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 80,
+          "step": 1,
+          "label": "Depth",
+          "zh_label": "深度",
+          "unit": "cent",
+          "zh_unit": "音分",
+          "desc": "Depth (0–80 cent)",
+          "zh_desc": "深度（0–80 音分）"
+        },
+        "delay": {
+          "type": "int",
+          "default": 250,
+          "min": 0,
+          "max": 700,
+          "step": 25,
+          "label": "Start delay",
+          "zh_label": "起始延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Start delay (0–700 ms)",
+          "zh_desc": "起始延迟（0–700 ms）"
+        }
+      },
+      "example": "rate: 5\ndepth: 25\ndelay: 250"
+    },
+    "transient": {
+      "file": "production",
+      "group": "design",
+      "title": "Design a pitched impact",
+      "zh": "设计带音高的冲击声",
+      "desc": "Set independent pitch and amplitude decays and judge where a short impact acquires a stable body.",
+      "zh_desc": "分开调整音高与振幅衰减，判断冲击声何时出现稳定的主体音高。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 90,
+          "min": 60,
+          "max": 180,
+          "step": 5,
+          "label": "Final pitch",
+          "zh_label": "最终音高",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Final pitch (60–180 Hz)",
+          "zh_desc": "最终音高（60–180 Hz）"
+        },
+        "drop": {
+          "type": "int",
+          "default": 45,
+          "min": 10,
+          "max": 180,
+          "step": 5,
+          "label": "Pitch decay",
+          "zh_label": "音高衰减",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Pitch decay (10–180 ms)",
+          "zh_desc": "音高衰减（10–180 ms）"
+        },
+        "body": {
+          "type": "int",
+          "default": 180,
+          "min": 30,
+          "max": 350,
+          "step": 5,
+          "label": "Level decay",
+          "zh_label": "振幅衰减",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Level decay (30–350 ms)",
+          "zh_desc": "振幅衰减（30–350 ms）"
+        }
+      },
+      "example": "base: 90\ndrop: 45\nbody: 180"
+    },
+    "noise": {
+      "file": "production",
+      "group": "design",
+      "title": "Blend air and tone",
+      "zh": "叠加气声与持续音",
+      "desc": "Combine a short noise burst with a sustained tone. Delay the tone while the burst starts at zero.",
+      "zh_desc": "把短噪声与延续音叠加，让噪声从零开始，推迟音高层，观察音头变化。",
+      "params": {
+        "amount": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Noise amount",
+          "zh_label": "噪声量",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Noise amount (0–100 %)",
+          "zh_desc": "噪声量（0–100 %）"
+        },
+        "length": {
+          "type": "int",
+          "default": 90,
+          "min": 10,
+          "max": 350,
+          "step": 5,
+          "label": "Burst length",
+          "zh_label": "噪声时长",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Burst length (10–350 ms)",
+          "zh_desc": "噪声时长（10–350 ms）"
+        },
+        "start": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 150,
+          "step": 5,
+          "label": "Tone delay",
+          "zh_label": "音高层延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Tone delay (0–150 ms)",
+          "zh_desc": "音高层延迟（0–150 ms）"
+        }
+      },
+      "example": "amount: 60\nlength: 90\nstart: 30"
+    },
+    "fm": {
+      "file": "production",
+      "group": "design",
+      "title": "Place the sidebands of a modulated tone",
+      "zh": "安排调制音的边带",
+      "desc": "Change the modulator ratio and modulation index, then locate sidebands around one carrier.",
+      "zh_desc": "调整调制频率比与调制指数，在载波两旁辨认边带。",
+      "params": {
+        "ratio": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.05,
+          "label": "Modulator ratio",
+          "zh_label": "调制频率比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Modulator ratio (0.1–1.5)",
+          "zh_desc": "调制频率比（0.1–1.5）"
+        },
+        "index": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Modulation index",
+          "zh_label": "调制指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Modulation index (0–4)",
+          "zh_desc": "调制指数（0–4）"
+        }
+      },
+      "example": "ratio: 0.5\nindex: 1.5"
+    },
+    "stack": {
+      "file": "production",
+      "group": "design",
+      "title": "Spread a unison patch",
+      "zh": "展开齐奏音色",
+      "desc": "Distribute voices across pitch and stereo position, then inspect what survives a mono fold.",
+      "zh_desc": "把多个声部分布在不同音高与声像位置，检查合成单声道后的变化。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "label": "Voices",
+          "zh_label": "声部数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Voices (1–7)",
+          "zh_desc": "声部数（1–7）"
+        },
+        "spread": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "label": "Detune each way",
+          "zh_label": "单侧失谐",
+          "unit": "cent",
+          "zh_unit": "音分",
+          "desc": "Detune each way (0–24 cent)",
+          "zh_desc": "单侧失谐（0–24 音分）"
+        },
+        "width": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Pan spread",
+          "zh_label": "声像宽度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Pan spread (0–100 %)",
+          "zh_desc": "声像宽度（0–100 %）"
+        }
+      },
+      "example": "count: 3\nspread: 10\nwidth: 75"
+    },
+    "macro": {
+      "file": "production",
+      "group": "design",
+      "title": "Make one knob perform several moves",
+      "zh": "让一个旋钮同时控制多项参数",
+      "desc": "Map one gesture to a rising filter cutoff, a shorter attack and a compensating level change.",
+      "zh_desc": "用一个动作同时提高截止频率、缩短起音并补偿电平。",
+      "params": {
+        "position": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Macro",
+          "zh_label": "宏旋钮",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Macro (0–100 %)",
+          "zh_desc": "宏旋钮（0–100 %）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Filter range",
+          "zh_label": "滤波器范围",
+          "unit": "oct",
+          "zh_unit": "八度",
+          "desc": "Filter range (1–4 oct)",
+          "zh_desc": "滤波器范围（1–4 八度）"
+        },
+        "trim": {
+          "type": "num",
+          "default": -6,
+          "min": -12,
+          "max": 0,
+          "step": 0.5,
+          "label": "End trim",
+          "zh_label": "终点增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "End trim (-12–0 dB)",
+          "zh_desc": "终点增益（-12–0 dB）"
+        }
+      },
+      "example": "position: 50\ndepth: 3\ntrim: -6"
+    },
+    "sections": {
+      "file": "production",
+      "group": "structure",
+      "title": "Build a section map from a loop",
+      "zh": "把循环发展成段落图",
+      "desc": "Repeat an original sketch, locate a contrasting section and estimate the running time.",
+      "zh_desc": "重复自己的草稿，定位对比段落，估算全曲时长。",
+      "params": {
+        "bars": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Loop length",
+          "zh_label": "循环长度",
+          "unit": "bars",
+          "zh_unit": "小节",
+          "desc": "Loop length (1–8 bars)",
+          "zh_desc": "循环长度（1–8 小节）"
+        },
+        "repeats": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Main repeats",
+          "zh_label": "主段重复次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Main repeats (1–6)",
+          "zh_desc": "主段重复次数（1–6）"
+        },
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        }
+      },
+      "example": "bars: 4\nrepeats: 3\ntempo: 120"
+    },
+    "density": {
+      "file": "production",
+      "group": "structure",
+      "title": "Give each layer a role",
+      "zh": "给每一层分配角色",
+      "desc": "Place rhythm, sustained and accent parts across eight bars. Find the busiest overlap.",
+      "zh_desc": "在八个小节中安排节奏、持续音与重音层，找出重叠最密集处。",
+      "params": {
+        "bed": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Bed enters",
+          "zh_label": "铺底进入小节",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bed enters (1–8)",
+          "zh_desc": "铺底进入小节（1–8）"
+        },
+        "accent": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Accent enters",
+          "zh_label": "重音进入小节",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Accent enters (1–8)",
+          "zh_desc": "重音进入小节（1–8）"
+        },
+        "breakat": {
+          "type": "int",
+          "default": 6,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Rhythm exits after",
+          "zh_label": "节奏结束小节",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Rhythm exits after (1–8)",
+          "zh_desc": "节奏结束小节（1–8）"
+        }
+      },
+      "example": "bed: 3\naccent: 5\nbreakat: 6"
+    },
+    "contrast": {
+      "file": "production",
+      "group": "structure",
+      "title": "Create contrast by subtraction",
+      "zh": "用减法制造对比",
+      "desc": "Remove a layer for a chosen span, then compare the energy and role of its return.",
+      "zh_desc": "让某层暂时退出，比较它回归时的能量变化与结构作用。",
+      "params": {
+        "drop": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "label": "Layer out at",
+          "zh_label": "退出小节",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Layer out at (2–5)",
+          "zh_desc": "退出小节（2–5）"
+        },
+        "back": {
+          "type": "int",
+          "default": 7,
+          "min": 6,
+          "max": 8,
+          "step": 1,
+          "label": "Return at",
+          "zh_label": "回归小节",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Return at (6–8)",
+          "zh_desc": "回归小节（6–8）"
+        },
+        "share": {
+          "type": "int",
+          "default": 50,
+          "min": 10,
+          "max": 90,
+          "step": 5,
+          "label": "Layer power share",
+          "zh_label": "该层功率占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Layer power share (10–90 %)",
+          "zh_desc": "该层功率占比（10–90 %）"
+        }
+      },
+      "example": "drop: 4\nback: 7\nshare: 50"
+    },
+    "pickup": {
+      "file": "production",
+      "group": "structure",
+      "title": "Land a transition on a marker",
+      "zh": "让过渡准确落在标记点",
+      "desc": "Back-time a rise from the next downbeat and check how much space the preceding phrase leaves.",
+      "zh_desc": "从下一段强拍倒推渐强素材的起点，检查前一乐句留出的空间。",
+      "params": {
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        },
+        "beats": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.25,
+          "label": "Rise duration",
+          "zh_label": "渐强时长",
+          "unit": "beats",
+          "zh_unit": "拍",
+          "desc": "Rise duration (0.5–4 beats)",
+          "zh_desc": "渐强时长（0.5–4 拍）"
+        },
+        "space": {
+          "type": "int",
+          "default": 800,
+          "min": 100,
+          "max": 2400,
+          "step": 50,
+          "label": "Available time",
+          "zh_label": "可用时长",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Available time (100–2400 ms)",
+          "zh_desc": "可用时长（100–2400 ms）"
+        }
+      },
+      "example": "tempo: 120\nbeats: 2\nspace: 800"
+    },
+    "automation": {
+      "file": "production",
+      "group": "structure",
+      "title": "Draw an automation move you can revise",
+      "zh": "绘制便于修改的自动化",
+      "desc": "Use four breakpoints to protect a steady level while moving a transition in time.",
+      "zh_desc": "用四个节点保留稳定电平，并移动过渡的位置。",
+      "params": {
+        "start": {
+          "type": "num",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 0.25,
+          "label": "Ramp starts",
+          "zh_label": "渐变起点",
+          "unit": "beats",
+          "zh_unit": "拍",
+          "desc": "Ramp starts (1–3 beats)",
+          "zh_desc": "渐变起点（1–3 拍）"
+        },
+        "end": {
+          "type": "num",
+          "default": 6,
+          "min": 4,
+          "max": 7,
+          "step": 0.25,
+          "label": "Ramp ends",
+          "zh_label": "渐变终点",
+          "unit": "beats",
+          "zh_unit": "拍",
+          "desc": "Ramp ends (4–7 beats)",
+          "zh_desc": "渐变终点（4–7 拍）"
+        },
+        "lift": {
+          "type": "num",
+          "default": -6,
+          "min": -12,
+          "max": 6,
+          "step": 0.5,
+          "label": "Change",
+          "zh_label": "变化",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Change (-12–6 dB)",
+          "zh_desc": "变化（-12–6 dB）"
+        },
+        "cursor": {
+          "type": "num",
+          "default": 4,
+          "min": 0,
+          "max": 8,
+          "step": 0.25,
+          "label": "Cursor",
+          "zh_label": "游标",
+          "unit": "beats",
+          "zh_unit": "拍",
+          "desc": "Cursor (0–8 beats)",
+          "zh_desc": "游标（0–8 拍）"
+        }
+      },
+      "example": "start: 2\nend: 6\nlift: -6\ncursor: 4"
+    },
+    "gain": {
+      "file": "production",
+      "group": "console",
+      "title": "Trace gain through a channel strip",
+      "zh": "追踪通道条中的增益",
+      "desc": "Place gain before and after a level-sensitive insert and identify where overload occurs.",
+      "zh_desc": "把增益放在电平敏感的插入效果器前后，定位过载环节。",
+      "params": {
+        "input": {
+          "type": "int",
+          "default": -12,
+          "min": -30,
+          "max": -3,
+          "step": 1,
+          "label": "Source peak",
+          "zh_label": "音源峰值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Source peak (-30–-3 dBFS)",
+          "zh_desc": "音源峰值（-30–-3 dBFS）"
+        },
+        "trim": {
+          "type": "int",
+          "default": 8,
+          "min": -12,
+          "max": 18,
+          "step": 1,
+          "label": "Input trim",
+          "zh_label": "输入增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Input trim (-12–18 dB)",
+          "zh_desc": "输入增益（-12–18 dB）"
+        },
+        "fader": {
+          "type": "int",
+          "default": -6,
+          "min": -24,
+          "max": 6,
+          "step": 1,
+          "label": "Fader",
+          "zh_label": "推子",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Fader (-24–6 dB)",
+          "zh_desc": "推子（-24–6 dB）"
+        }
+      },
+      "example": "input: -12\ntrim: 8\nfader: -6"
+    },
+    "subgroup": {
+      "file": "production",
+      "group": "console",
+      "title": "Sum tracks on a group bus",
+      "zh": "在编组总线上汇总轨道",
+      "desc": "Compare copies of the same take with independent layers at a shared bus.",
+      "zh_desc": "对比同一遍录音的副本和独立录制的多层素材在总线上的叠加。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Channels",
+          "zh_label": "轨道数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Channels (1–12)",
+          "zh_desc": "轨道数（1–12）"
+        },
+        "level": {
+          "type": "int",
+          "default": -24,
+          "min": -36,
+          "max": -12,
+          "step": 1,
+          "label": "Each RMS",
+          "zh_label": "单轨均方根",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Each RMS (-36–-12 dBFS)",
+          "zh_desc": "单轨均方根（-36–-12 dBFS）"
+        },
+        "corr": {
+          "type": "num",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Shared correlation",
+          "zh_label": "共同相关系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Shared correlation (0–1)",
+          "zh_desc": "共同相关系数（0–1）"
+        }
+      },
+      "example": "count: 4\nlevel: -24\ncorr: 0"
+    },
+    "sends": {
+      "file": "production",
+      "group": "console",
+      "title": "Choose a pre- or post-fader send",
+      "zh": "选择推子前或推子后发送",
+      "desc": "Move the dry fader and watch the signal arriving at a headphone bus or a shared effect.",
+      "zh_desc": "移动干声推子，观察送至耳机总线或共享效果器的信号。",
+      "params": {
+        "fader": {
+          "type": "int",
+          "default": -6,
+          "min": -30,
+          "max": 6,
+          "step": 1,
+          "label": "Track fader",
+          "zh_label": "轨道推子",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Track fader (-30–6 dB)",
+          "zh_desc": "轨道推子（-30–6 dB）"
+        },
+        "send": {
+          "type": "int",
+          "default": -12,
+          "min": -30,
+          "max": 0,
+          "step": 1,
+          "label": "Send gain",
+          "zh_label": "发送增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Send gain (-30–0 dB)",
+          "zh_desc": "发送增益（-30–0 dB）"
+        },
+        "post": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Post-fader (1)",
+          "zh_label": "推子后（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Post-fader (1) (0–1)",
+          "zh_desc": "推子后（1）（0–1）"
+        }
+      },
+      "example": "fader: -6\nsend: -12\npost: 1"
+    },
+    "pan": {
+      "file": "production",
+      "group": "console",
+      "title": "Place a mono source in stereo",
+      "zh": "在立体声中定位单声道音源",
+      "desc": "Compare two pan laws at the centre and sides. Inspect each channel and the summed power.",
+      "zh_desc": "比较两种声像规律在中央和两侧的表现，观察左右声道与功率之和。",
+      "params": {
+        "position": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Left to right",
+          "zh_label": "左至右",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Left to right (0–100 %)",
+          "zh_desc": "左至右（0–100 %）"
+        },
+        "law": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Equal power (1)",
+          "zh_label": "等功率（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Equal power (1) (0–1)",
+          "zh_desc": "等功率（1）（0–1）"
+        }
+      },
+      "example": "position: 50\nlaw: 1"
+    },
+    "mono": {
+      "file": "production",
+      "group": "console",
+      "title": "Check what a mono listener receives",
+      "zh": "检查单声道听者收到的声音",
+      "desc": "Combine left and right test tones and track the side component that disappears in mono.",
+      "zh_desc": "合并左右测试音，追踪在单声道中消失的侧向分量。",
+      "params": {
+        "phase": {
+          "type": "int",
+          "default": 90,
+          "min": 0,
+          "max": 360,
+          "step": 1,
+          "label": "Right phase",
+          "zh_label": "右声道相位",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Right phase (0–360 °)",
+          "zh_desc": "右声道相位（0–360 °）"
+        },
+        "gain": {
+          "type": "int",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Right level",
+          "zh_label": "右声道振幅",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Right level (0–100 %)",
+          "zh_desc": "右声道振幅（0–100 %）"
+        }
+      },
+      "example": "phase: 90\ngain: 100"
+    },
+    "highpass": {
+      "file": "production",
+      "group": "tone",
+      "title": "Separate rumble from the fundamental",
+      "zh": "区分低频杂音与基频",
+      "desc": "Move a high-pass cutoff past a low note and compare the attenuation of two components.",
+      "zh_desc": "移动高通截止频率使它经过低音的基频，比较两个分量的衰减。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 60,
+          "min": 20,
+          "max": 250,
+          "step": 5,
+          "label": "Cutoff per stage",
+          "zh_label": "单级截止频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Cutoff per stage (20–250 Hz)",
+          "zh_desc": "单级截止频率（20–250 Hz）"
+        },
+        "stages": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Stages",
+          "zh_label": "级数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stages (1–4)",
+          "zh_desc": "级数（1–4）"
+        },
+        "target": {
+          "type": "int",
+          "default": 100,
+          "min": 60,
+          "max": 220,
+          "step": 5,
+          "label": "Fundamental",
+          "zh_label": "基频",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Fundamental (60–220 Hz)",
+          "zh_desc": "基频（60–220 Hz）"
+        }
+      },
+      "example": "cut: 60\nstages: 1\ntarget: 100"
+    },
+    "bell": {
+      "file": "production",
+      "group": "tone",
+      "title": "Set the width of a corrective bell",
+      "zh": "调节校正钟形曲线的宽度",
+      "desc": "Move the centre, depth and Q of a bell cut. Check the two half-gain frequencies in decibels.",
+      "zh_desc": "调整钟形衰减的中心、深度和 Q 值，检查分贝变化减半的两个频率。",
+      "params": {
+        "centre": {
+          "type": "int",
+          "default": 1000,
+          "min": 200,
+          "max": 3000,
+          "step": 25,
+          "label": "Centre frequency",
+          "zh_label": "中心频率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Centre frequency (200–3000 Hz)",
+          "zh_desc": "中心频率（200–3000 Hz）"
+        },
+        "depth": {
+          "type": "num",
+          "default": 6,
+          "min": 1,
+          "max": 15,
+          "step": 0.5,
+          "label": "Cut depth",
+          "zh_label": "衰减深度",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Cut depth (1–15 dB)",
+          "zh_desc": "衰减深度（1–15 dB）"
+        },
+        "q": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 8,
+          "step": 0.25,
+          "label": "Quality factor",
+          "zh_label": "品质因数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Quality factor (0.5–8)",
+          "zh_desc": "品质因数（0.5–8）"
+        }
+      },
+      "example": "centre: 1000\ndepth: 6\nq: 2"
+    },
+    "shelf": {
+      "file": "production",
+      "group": "tone",
+      "title": "Reshape the top end with a shelf",
+      "zh": "用搁架均衡调整高频",
+      "desc": "Inspect two frequencies on a sloping shelf and judge how much of the change reaches the midrange.",
+      "zh_desc": "在倾斜的搁架曲线上检查两个频率，判断中频受到多大影响。",
+      "params": {
+        "pivot": {
+          "type": "int",
+          "default": 4000,
+          "min": 1000,
+          "max": 10000,
+          "step": 250,
+          "label": "Midpoint",
+          "zh_label": "转折中点",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Midpoint (1000–10000 Hz)",
+          "zh_desc": "转折中点（1000–10000 Hz）"
+        },
+        "gain": {
+          "type": "num",
+          "default": 6,
+          "min": -12,
+          "max": 12,
+          "step": 0.5,
+          "label": "High shelf",
+          "zh_label": "高架增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "High shelf (-12–12 dB)",
+          "zh_desc": "高架增益（-12–12 dB）"
+        },
+        "steep": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Steepness",
+          "zh_label": "陡峭程度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Steepness (1–5)",
+          "zh_desc": "陡峭程度（1–5）"
+        }
+      },
+      "example": "pivot: 4000\ngain: 6\nsteep: 2"
+    },
+    "masking": {
+      "file": "production",
+      "group": "tone",
+      "title": "Make a part easier to follow",
+      "zh": "让一个声部更容易听清",
+      "desc": "Compare the level of a target with a competing layer inside one band before changing the entire mix.",
+      "zh_desc": "先比较一个频带内目标声部与竞争声部的电平，再决定是否改变整体混音。",
+      "params": {
+        "target": {
+          "type": "int",
+          "default": -24,
+          "min": -36,
+          "max": -12,
+          "step": 1,
+          "label": "Target level",
+          "zh_label": "目标电平",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Target level (-36–-12 dBFS)",
+          "zh_desc": "目标电平（-36–-12 dBFS）"
+        },
+        "other": {
+          "type": "int",
+          "default": -18,
+          "min": -36,
+          "max": -12,
+          "step": 1,
+          "label": "Competing level",
+          "zh_label": "竞争声部电平",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Competing level (-36–-12 dBFS)",
+          "zh_desc": "竞争声部电平（-36–-12 dBFS）"
+        },
+        "cut": {
+          "type": "num",
+          "default": 6,
+          "min": 0,
+          "max": 15,
+          "step": 0.5,
+          "label": "Competing cut",
+          "zh_label": "竞争声部衰减",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Competing cut (0–15 dB)",
+          "zh_desc": "竞争声部衰减（0–15 dB）"
+        }
+      },
+      "example": "target: -24\nother: -18\ncut: 6"
+    },
+    "match": {
+      "file": "production",
+      "group": "tone",
+      "title": "Compare EQ at matched level",
+      "zh": "等电平比较均衡效果",
+      "desc": "Recombine three independent frequency bands and trim the result before deciding which setting to keep.",
+      "zh_desc": "重新合并三个独立频带，在选择均衡方案前校正输出电平。",
+      "params": {
+        "low": {
+          "type": "num",
+          "default": 3,
+          "min": -9,
+          "max": 9,
+          "step": 0.5,
+          "label": "Low gain",
+          "zh_label": "低频增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Low gain (-9–9 dB)",
+          "zh_desc": "低频增益（-9–9 dB）"
+        },
+        "high": {
+          "type": "num",
+          "default": -3,
+          "min": -9,
+          "max": 9,
+          "step": 0.5,
+          "label": "High gain",
+          "zh_label": "高频增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "High gain (-9–9 dB)",
+          "zh_desc": "高频增益（-9–9 dB）"
+        },
+        "trim": {
+          "type": "num",
+          "default": 0,
+          "min": -12,
+          "max": 12,
+          "step": 0.1,
+          "label": "Output trim",
+          "zh_label": "输出增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Output trim (-12–12 dB)",
+          "zh_desc": "输出增益（-12–12 dB）"
+        }
+      },
+      "example": "low: 3\nhigh: -3\ntrim: 0"
+    },
+    "threshold": {
+      "file": "production",
+      "group": "control",
+      "title": "Read a compressor curve",
+      "zh": "读懂压缩曲线",
+      "desc": "Move a level through a hard knee and verify the ratio from the change above threshold.",
+      "zh_desc": "让电平穿过硬拐点，从超过阈值的变化量核对压缩比。",
+      "params": {
+        "input": {
+          "type": "int",
+          "default": -12,
+          "min": -48,
+          "max": 0,
+          "step": 1,
+          "label": "Input",
+          "zh_label": "输入",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Input (-48–0 dBFS)",
+          "zh_desc": "输入（-48–0 dBFS）"
+        },
+        "threshold": {
+          "type": "int",
+          "default": -24,
+          "min": -36,
+          "max": -6,
+          "step": 1,
+          "label": "Threshold",
+          "zh_label": "阈值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Threshold (-36–-6 dBFS)",
+          "zh_desc": "阈值（-36–-6 dBFS）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": 4,
+          "min": 1,
+          "max": 12,
+          "step": 0.5,
+          "label": "Ratio",
+          "zh_label": "压缩比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ratio (1–12)",
+          "zh_desc": "压缩比（1–12）"
+        }
+      },
+      "example": "input: -12\nthreshold: -24\nratio: 4"
+    },
+    "attack": {
+      "file": "production",
+      "group": "control",
+      "title": "Give a transient room to pass",
+      "zh": "给瞬态留出空间",
+      "desc": "Set attack and release times for a short level step and follow actual gain reduction.",
+      "zh_desc": "给短暂的电平跃升设置启动和释放时间，追踪实际增益衰减。",
+      "params": {
+        "attack": {
+          "type": "int",
+          "default": 20,
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "label": "Attack",
+          "zh_label": "启动",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Attack (1–100 ms)",
+          "zh_desc": "启动（1–100 ms）"
+        },
+        "release": {
+          "type": "int",
+          "default": 120,
+          "min": 20,
+          "max": 300,
+          "step": 5,
+          "label": "Release",
+          "zh_label": "释放",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Release (20–300 ms)",
+          "zh_desc": "释放（20–300 ms）"
+        },
+        "length": {
+          "type": "int",
+          "default": 80,
+          "min": 10,
+          "max": 180,
+          "step": 5,
+          "label": "Loud interval",
+          "zh_label": "高电平持续",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Loud interval (10–180 ms)",
+          "zh_desc": "高电平持续（10–180 ms）"
+        }
+      },
+      "example": "attack: 20\nrelease: 120\nlength: 80"
+    },
+    "gate": {
+      "file": "production",
+      "group": "control",
+      "title": "Open and close a noise gate",
+      "zh": "让噪声门稳定开合",
+      "desc": "Set separate thresholds and a hold time. Count interruptions in a fluctuating performance.",
+      "zh_desc": "设置不同的开门和关门阈值及保持时间，统计起伏信号被截断的次数。",
+      "params": {
+        "open": {
+          "type": "int",
+          "default": -36,
+          "min": -48,
+          "max": -24,
+          "step": 1,
+          "label": "Open at",
+          "zh_label": "开启阈值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Open at (-48–-24 dBFS)",
+          "zh_desc": "开启阈值（-48–-24 dBFS）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Hysteresis",
+          "zh_label": "滞回宽度",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Hysteresis (0–15 dB)",
+          "zh_desc": "滞回宽度（0–15 dB）"
+        },
+        "hold": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 200,
+          "step": 25,
+          "label": "Hold",
+          "zh_label": "保持",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Hold (0–200 ms)",
+          "zh_desc": "保持（0–200 ms）"
+        }
+      },
+      "example": "open: -36\ngap: 6\nhold: 50"
+    },
+    "duck": {
+      "file": "production",
+      "group": "control",
+      "title": "Let a sidechain clear space",
+      "zh": "用侧链腾出空间",
+      "desc": "Use a separate key signal to reduce a sustained layer. Follow detector and audible paths independently.",
+      "zh_desc": "用独立触发信号压低持续层，分开追踪检测通路与听到的信号。",
+      "params": {
+        "key": {
+          "type": "int",
+          "default": -12,
+          "min": -36,
+          "max": 0,
+          "step": 1,
+          "label": "Key peak",
+          "zh_label": "触发峰值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Key peak (-36–0 dBFS)",
+          "zh_desc": "触发峰值（-36–0 dBFS）"
+        },
+        "threshold": {
+          "type": "int",
+          "default": -24,
+          "min": -36,
+          "max": -6,
+          "step": 1,
+          "label": "Threshold",
+          "zh_label": "阈值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Threshold (-36–-6 dBFS)",
+          "zh_desc": "阈值（-36–-6 dBFS）"
+        },
+        "release": {
+          "type": "int",
+          "default": 180,
+          "min": 30,
+          "max": 500,
+          "step": 10,
+          "label": "Recovery",
+          "zh_label": "恢复",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Recovery (30–500 ms)",
+          "zh_desc": "恢复（30–500 ms）"
+        }
+      },
+      "example": "key: -12\nthreshold: -24\nrelease: 180"
+    },
+    "parallel": {
+      "file": "production",
+      "group": "control",
+      "title": "Blend parallel compression",
+      "zh": "混合并行压缩通路",
+      "desc": "Blend dry and compressed paths. Check the peak and the quiet detail after make-up gain.",
+      "zh_desc": "混合干声和压缩通路，检查补偿增益后的峰值与微弱细节。",
+      "params": {
+        "mix": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Compressed share",
+          "zh_label": "压缩通路占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Compressed share (0–100 %)",
+          "zh_desc": "压缩通路占比（0–100 %）"
+        },
+        "ratio": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Ratio",
+          "zh_label": "压缩比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ratio (1–12)",
+          "zh_desc": "压缩比（1–12）"
+        },
+        "makeup": {
+          "type": "num",
+          "default": 6,
+          "min": 0,
+          "max": 16,
+          "step": 0.5,
+          "label": "Make-up gain",
+          "zh_label": "补偿增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Make-up gain (0–16 dB)",
+          "zh_desc": "补偿增益（0–16 dB）"
+        }
+      },
+      "example": "mix: 50\nratio: 4\nmakeup: 6"
+    },
+    "echo": {
+      "file": "production",
+      "group": "space",
+      "title": "Make a delay answer in time",
+      "zh": "让延迟按拍回应",
+      "desc": "Set a delay in beat fractions and fit the first repeat into a gap in the source.",
+      "zh_desc": "按拍长比例设置延迟，把第一声回响放进音源的空隙。",
+      "params": {
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 180,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–180 BPM)",
+          "zh_desc": "速度（60–180 BPM）"
+        },
+        "steps": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Sixteenth notes",
+          "zh_label": "十六分音符数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sixteenth notes (1–8)",
+          "zh_desc": "十六分音符数（1–8）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 500,
+          "min": 100,
+          "max": 1600,
+          "step": 25,
+          "label": "Gap after attack",
+          "zh_label": "起音后空隙",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Gap after attack (100–1600 ms)",
+          "zh_desc": "起音后空隙（100–1600 ms）"
+        }
+      },
+      "example": "tempo: 120\nsteps: 3\ngap: 500"
+    },
+    "feedback": {
+      "file": "production",
+      "group": "space",
+      "title": "Predict how many echoes remain",
+      "zh": "预测还剩多少声回响",
+      "desc": "Change the feedback fraction, watch successive levels fall and choose a render tail.",
+      "zh_desc": "改变反馈比例，观察每次回响电平如何降低，决定导出尾音的长度。",
+      "params": {
+        "gain": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Feedback",
+          "zh_label": "反馈",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Feedback (0–90 %)",
+          "zh_desc": "反馈（0–90 %）"
+        },
+        "delay": {
+          "type": "int",
+          "default": 250,
+          "min": 50,
+          "max": 500,
+          "step": 10,
+          "label": "Delay",
+          "zh_label": "延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Delay (50–500 ms)",
+          "zh_desc": "延迟（50–500 ms）"
+        },
+        "floor": {
+          "type": "int",
+          "default": -36,
+          "min": -60,
+          "max": -12,
+          "step": 3,
+          "label": "Count down to",
+          "zh_label": "计数下限",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Count down to (-60–-12 dB)",
+          "zh_desc": "计数下限（-60–-12 dB）"
+        }
+      },
+      "example": "gain: 50\ndelay: 250\nfloor: -36"
+    },
+    "pingpong": {
+      "file": "production",
+      "group": "space",
+      "title": "Pass a delay between channels",
+      "zh": "让延迟在两声道间往返",
+      "desc": "Follow alternating taps, narrow the stereo image and test the result in mono.",
+      "zh_desc": "追踪左右交替的回响，收窄立体声像，再检查单声道合成。",
+      "params": {
+        "delay": {
+          "type": "int",
+          "default": 180,
+          "min": 60,
+          "max": 400,
+          "step": 10,
+          "label": "Tap spacing",
+          "zh_label": "回响间隔",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Tap spacing (60–400 ms)",
+          "zh_desc": "回响间隔（60–400 ms）"
+        },
+        "width": {
+          "type": "int",
+          "default": 100,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Width",
+          "zh_label": "宽度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Width (0–100 %)",
+          "zh_desc": "宽度（0–100 %）"
+        },
+        "gain": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 85,
+          "step": 5,
+          "label": "Feedback",
+          "zh_label": "反馈",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Feedback (10–85 %)",
+          "zh_desc": "反馈（10–85 %）"
+        }
+      },
+      "example": "delay: 180\nwidth: 100\ngain: 60"
+    },
+    "predelay": {
+      "file": "production",
+      "group": "space",
+      "title": "Place the start of a room tail",
+      "zh": "安排混响尾音的起点",
+      "desc": "Set pre-delay and decay independently. Check the level still present at the next attack.",
+      "zh_desc": "单独调整预延迟和衰减时间，检查下一次起音时还剩多少混响。",
+      "params": {
+        "pre": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 150,
+          "step": 5,
+          "label": "Pre-delay",
+          "zh_label": "预延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Pre-delay (0–150 ms)",
+          "zh_desc": "预延迟（0–150 ms）"
+        },
+        "rt": {
+          "type": "num",
+          "default": 1.2,
+          "min": 0.3,
+          "max": 3,
+          "step": 0.1,
+          "label": "Decay to −60 dB",
+          "zh_label": "衰减至 −60 dB",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Decay to −60 dB (0.3–3 s)",
+          "zh_desc": "衰减至 −60 dB（0.3–3 秒）"
+        },
+        "next": {
+          "type": "int",
+          "default": 400,
+          "min": 50,
+          "max": 1500,
+          "step": 25,
+          "label": "Next attack",
+          "zh_label": "下一次起音",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Next attack (50–1500 ms)",
+          "zh_desc": "下一次起音（50–1500 ms）"
+        }
+      },
+      "example": "pre: 40\nrt: 1.2\nnext: 400"
+    },
+    "chorus": {
+      "file": "production",
+      "group": "space",
+      "title": "Move a delay with a slow oscillator",
+      "zh": "用慢速振荡器调制延迟",
+      "desc": "Inspect the changing read position of a chorus effect and predict the resulting pitch motion.",
+      "zh_desc": "观察合唱效果器中变化的读取位置，预测由此产生的音高起伏。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 16,
+          "min": 8,
+          "max": 30,
+          "step": 1,
+          "label": "Base delay",
+          "zh_label": "基准延迟",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Base delay (8–30 ms)",
+          "zh_desc": "基准延迟（8–30 ms）"
+        },
+        "depth": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 6,
+          "step": 0.25,
+          "label": "Depth",
+          "zh_label": "深度",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Depth (0–6 ms)",
+          "zh_desc": "深度（0–6 ms）"
+        },
+        "rate": {
+          "type": "num",
+          "default": 0.6,
+          "min": 0.1,
+          "max": 3,
+          "step": 0.1,
+          "label": "Rate",
+          "zh_label": "速率",
+          "unit": "Hz",
+          "zh_unit": "Hz",
+          "desc": "Rate (0.1–3 Hz)",
+          "zh_desc": "速率（0.1–3 Hz）"
+        }
+      },
+      "example": "base: 16\ndepth: 2\nrate: 0.6"
+    },
+    "meters": {
+      "file": "production",
+      "group": "finish",
+      "title": "Read peak and average together",
+      "zh": "同时看峰值与平均值",
+      "desc": "Compare peak, RMS and crest factor on a gated test tone without moving its peak.",
+      "zh_desc": "在峰值不变的条件下，用间歇测试音比较峰值、均方根与峰均比。",
+      "params": {
+        "peak": {
+          "type": "int",
+          "default": -6,
+          "min": -24,
+          "max": 0,
+          "step": 1,
+          "label": "Peak",
+          "zh_label": "峰值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Peak (-24–0 dBFS)",
+          "zh_desc": "峰值（-24–0 dBFS）"
+        },
+        "duty": {
+          "type": "int",
+          "default": 50,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Tone on",
+          "zh_label": "发声占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Tone on (5–100 %)",
+          "zh_desc": "发声占比（5–100 %）"
+        }
+      },
+      "example": "peak: -6\nduty: 50"
+    },
+    "loudness": {
+      "file": "production",
+      "group": "finish",
+      "title": "Find which blocks the loudness gate keeps",
+      "zh": "判断响度门限保留哪些测量块",
+      "desc": "Apply two gates to a set of premeasured loudness blocks and average their energy.",
+      "zh_desc": "对一组预先测得的响度块应用两道门限，并求其能量平均。",
+      "params": {
+        "main": {
+          "type": "int",
+          "default": -18,
+          "min": -32,
+          "max": -10,
+          "step": 1,
+          "label": "Main blocks",
+          "zh_label": "主体响度",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Main blocks (-32–-10 LUFS)",
+          "zh_desc": "主体响度（-32–-10 LUFS）"
+        },
+        "quiet": {
+          "type": "int",
+          "default": -38,
+          "min": -76,
+          "max": -20,
+          "step": 1,
+          "label": "Quiet level",
+          "zh_label": "弱段响度",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Quiet level (-76–-20 LUFS)",
+          "zh_desc": "弱段响度（-76–-20 LUFS）"
+        },
+        "count": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Quiet blocks",
+          "zh_label": "弱段块数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Quiet blocks (1–8)",
+          "zh_desc": "弱段块数（1–8）"
+        }
+      },
+      "example": "main: -18\nquiet: -38\ncount: 4"
+    },
+    "truepeak": {
+      "file": "production",
+      "group": "finish",
+      "title": "Look between sample peaks",
+      "zh": "在采样点之间寻找峰值",
+      "desc": "Move the sampling phase across a known sine wave and compare sampled and reconstructed maxima.",
+      "zh_desc": "改变已知正弦波的采样相位，比较采样峰值与重建峰值。",
+      "params": {
+        "phase": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 90,
+          "step": 1,
+          "label": "Starting phase",
+          "zh_label": "起始相位",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Starting phase (0–90 °)",
+          "zh_desc": "起始相位（0–90 °）"
+        },
+        "peak": {
+          "type": "num",
+          "default": 1,
+          "min": -6,
+          "max": 2,
+          "step": 0.1,
+          "label": "Waveform peak",
+          "zh_label": "波形峰值",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Waveform peak (-6–2 dB)",
+          "zh_desc": "波形峰值（-6–2 dB）"
+        }
+      },
+      "example": "phase: 45\npeak: 1"
+    },
+    "ceiling": {
+      "file": "production",
+      "group": "finish",
+      "title": "Set a limiter ceiling and inspect the cost",
+      "zh": "设置限制器上限并核对代价",
+      "desc": "Drive three peaks towards a ceiling and track how much gain reduction the loudest one needs.",
+      "zh_desc": "把三个峰推向上限，观察最高峰需要多少增益衰减。",
+      "params": {
+        "drive": {
+          "type": "num",
+          "default": 6,
+          "min": 0,
+          "max": 12,
+          "step": 0.5,
+          "label": "Input boost",
+          "zh_label": "输入提升",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Input boost (0–12 dB)",
+          "zh_desc": "输入提升（0–12 dB）"
+        },
+        "ceiling": {
+          "type": "num",
+          "default": -1,
+          "min": -6,
+          "max": 0,
+          "step": 0.1,
+          "label": "Ceiling",
+          "zh_label": "上限",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Ceiling (-6–0 dBFS)",
+          "zh_desc": "上限（-6–0 dBFS）"
+        },
+        "release": {
+          "type": "int",
+          "default": 150,
+          "min": 25,
+          "max": 500,
+          "step": 25,
+          "label": "Release",
+          "zh_label": "释放",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Release (25–500 ms)",
+          "zh_desc": "释放（25–500 ms）"
+        }
+      },
+      "example": "drive: 6\nceiling: -1\nrelease: 150"
+    },
+    "reference": {
+      "file": "production",
+      "group": "finish",
+      "title": "Compare two masters fairly",
+      "zh": "公平比较两版母带",
+      "desc": "Align corresponding excerpts and match their loudness without changing the dynamic contrast.",
+      "zh_desc": "对齐两版中对应的片段，匹配响度，保留各自动态差异。",
+      "params": {
+        "a": {
+          "type": "num",
+          "default": -18,
+          "min": -24,
+          "max": -10,
+          "step": 0.5,
+          "label": "Master A",
+          "zh_label": "A 版响度",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Master A (-24–-10 LUFS)",
+          "zh_desc": "A 版响度（-24–-10 LUFS）"
+        },
+        "b": {
+          "type": "num",
+          "default": -14,
+          "min": -24,
+          "max": -10,
+          "step": 0.5,
+          "label": "Master B",
+          "zh_label": "B 版响度",
+          "unit": "LUFS",
+          "zh_unit": "LUFS",
+          "desc": "Master B (-24–-10 LUFS)",
+          "zh_desc": "B 版响度（-24–-10 LUFS）"
+        },
+        "trim": {
+          "type": "num",
+          "default": 0,
+          "min": -15,
+          "max": 15,
+          "step": 0.5,
+          "label": "Trim B",
+          "zh_label": "B 版增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Trim B (-15–15 dB)",
+          "zh_desc": "B 版增益（-15–15 dB）"
+        }
+      },
+      "example": "a: -18\nb: -14\ntrim: 0"
+    },
+    "range": {
+      "file": "production",
+      "group": "print",
+      "title": "Mark the exact render range",
+      "zh": "标出精确渲染范围",
+      "desc": "Set a common start, include the final decay and check what a trimmed bounce would lose.",
+      "zh_desc": "统一导出起点、保留最后的衰减，检查裁剪范围会损失什么。",
+      "params": {
+        "lead": {
+          "type": "int",
+          "default": 250,
+          "min": 0,
+          "max": 1000,
+          "step": 25,
+          "label": "Lead-in",
+          "zh_label": "前置留白",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Lead-in (0–1000 ms)",
+          "zh_desc": "前置留白（0–1000 ms）"
+        },
+        "tail": {
+          "type": "num",
+          "default": 1.8,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Tail needed",
+          "zh_label": "所需尾音",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Tail needed (0–4 s)",
+          "zh_desc": "所需尾音（0–4 秒）"
+        },
+        "pad": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "End padding",
+          "zh_label": "末尾留白",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "End padding (0–5 s)",
+          "zh_desc": "末尾留白（0–5 秒）"
+        }
+      },
+      "example": "lead: 250\ntail: 1.8\npad: 1"
+    },
+    "resample": {
+      "file": "production",
+      "group": "print",
+      "title": "Export at another sample rate",
+      "zh": "按另一采样率导出",
+      "desc": "Trace the fate of an ultrasonic test component with and without a low-pass stage before downsampling.",
+      "zh_desc": "对比降采样前有无低通滤波时，一个高频测试分量的去向。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": 44.1,
+          "min": 32,
+          "max": 48,
+          "step": 0.1,
+          "label": "Output rate",
+          "zh_label": "输出采样率",
+          "unit": "kHz",
+          "zh_unit": "kHz",
+          "desc": "Output rate (32–48 kHz)",
+          "zh_desc": "输出采样率（32–48 kHz）"
+        },
+        "freq": {
+          "type": "num",
+          "default": 26,
+          "min": 10,
+          "max": 40,
+          "step": 0.1,
+          "label": "Input tone",
+          "zh_label": "输入频率",
+          "unit": "kHz",
+          "zh_unit": "kHz",
+          "desc": "Input tone (10–40 kHz)",
+          "zh_desc": "输入频率（10–40 kHz）"
+        },
+        "filter": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Ideal filter (1)",
+          "zh_label": "理想滤波（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ideal filter (1) (0–1)",
+          "zh_desc": "理想滤波（1）（0–1）"
+        }
+      },
+      "example": "rate: 44.1\nfreq: 26\nfilter: 1"
+    },
+    "wordlength": {
+      "file": "production",
+      "group": "print",
+      "title": "Reduce bit depth and inspect dither",
+      "zh": "降低位深并检查抖动",
+      "desc": "Quantise a low-level test with deterministic triangular dither and compare error patterns.",
+      "zh_desc": "对微弱测试信号量化，加入可重现的三角分布抖动，比较误差形状。",
+      "params": {
+        "bits": {
+          "type": "int",
+          "default": 8,
+          "min": 4,
+          "max": 12,
+          "step": 1,
+          "label": "Illustrative bits",
+          "zh_label": "演示位深",
+          "unit": "bit",
+          "zh_unit": "位",
+          "desc": "Illustrative bits (4–12 bit)",
+          "zh_desc": "演示位深（4–12 位）"
+        },
+        "level": {
+          "type": "int",
+          "default": -48,
+          "min": -72,
+          "max": -24,
+          "step": 1,
+          "label": "Signal peak",
+          "zh_label": "信号峰值",
+          "unit": "dBFS",
+          "zh_unit": "dBFS",
+          "desc": "Signal peak (-72–-24 dBFS)",
+          "zh_desc": "信号峰值（-72–-24 dBFS）"
+        },
+        "noise": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Dither (1)",
+          "zh_label": "抖动（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Dither (1) (0–1)",
+          "zh_desc": "抖动（1）（0–1）"
+        }
+      },
+      "example": "bits: 8\nlevel: -48\nnoise: 1"
+    },
+    "stems": {
+      "file": "production",
+      "group": "print",
+      "title": "Recombine stems and run a null test",
+      "zh": "重组分组分轨并做反相抵消测试",
+      "desc": "Compare a printed group with its reconstruction, then introduce a gain or timing error.",
+      "zh_desc": "将渲染的编组与重组结果比较，再引入增益或时间误差。",
+      "params": {
+        "trim": {
+          "type": "num",
+          "default": 0,
+          "min": -6,
+          "max": 6,
+          "step": 0.1,
+          "label": "Stem B gain",
+          "zh_label": "B 组增益",
+          "unit": "dB",
+          "zh_unit": "dB",
+          "desc": "Stem B gain (-6–6 dB)",
+          "zh_desc": "B 组增益（-6–6 dB）"
+        },
+        "shift": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 48,
+          "step": 1,
+          "label": "Stem B delay",
+          "zh_label": "B 组延迟",
+          "unit": "frames",
+          "zh_unit": "帧",
+          "desc": "Stem B delay (0–48 frames)",
+          "zh_desc": "B 组延迟（0–48 帧）"
+        },
+        "include": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Include return (1)",
+          "zh_label": "含返回轨（1）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Include return (1) (0–1)",
+          "zh_desc": "含返回轨（1）（0–1）"
+        }
+      },
+      "example": "trim: 0\nshift: 0\ninclude: 1"
+    },
+    "handoff": {
+      "file": "production",
+      "group": "print",
+      "title": "Deliver a project another person can reopen",
+      "zh": "交付他人能够重新打开的工程",
+      "desc": "Plan the common duration, file count and transfer size for an original short production.",
+      "zh_desc": "为原创短作品规划共同长度、文件数量与传输数据量。",
+      "params": {
+        "bars": {
+          "type": "int",
+          "default": 16,
+          "min": 8,
+          "max": 64,
+          "step": 4,
+          "label": "Arrangement",
+          "zh_label": "编曲长度",
+          "unit": "bars",
+          "zh_unit": "小节",
+          "desc": "Arrangement (8–64 bars)",
+          "zh_desc": "编曲长度（8–64 小节）"
+        },
+        "tempo": {
+          "type": "int",
+          "default": 120,
+          "min": 60,
+          "max": 160,
+          "step": 1,
+          "label": "Tempo",
+          "zh_label": "速度",
+          "unit": "BPM",
+          "zh_unit": "BPM",
+          "desc": "Tempo (60–160 BPM)",
+          "zh_desc": "速度（60–160 BPM）"
+        },
+        "stems": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Group stems",
+          "zh_label": "分组分轨数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Group stems (2–10)",
+          "zh_desc": "分组分轨数（2–10）"
+        },
+        "tail": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Extra tail",
+          "zh_label": "附加尾音",
+          "unit": "s",
+          "zh_unit": "秒",
+          "desc": "Extra tail (0–5 s)",
+          "zh_desc": "附加尾音（0–5 秒）"
+        }
+      },
+      "example": "bars: 16\ntempo: 120\nstems: 4\ntail: 2"
+    }
+  }
+}

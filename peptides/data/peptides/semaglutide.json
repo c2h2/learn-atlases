@@ -11,11 +11,11 @@
   "drug_class": "GLP-1 receptor agonist",
   "subclass": "Fatty-acid acylated GLP-1(7–37) analogue",
   "status": "approved",
-  "status_note": "Approved worldwide for type 2 diabetes (2017) and chronic weight management (2021), with later labels for cardiovascular risk (2024), diabetic kidney disease (2025) and MASH (2025). Generic versions launched in India, Canada and Brazil in 2026.",
+  "status_note": "Approved indications vary by product and country. They include type 2 diabetes, weight management, cardiovascular and kidney risk reduction and MASH. Ozempic and Wegovy each have both oral and injectable formulations in the US.",
   "evidence": 5,
   "evidence_note": "Tested in tens of thousands of participants across the SUSTAIN, PIONEER, STEP, OASIS, SELECT, SOUL, FLOW, ESSENCE and EVOKE phase 3 programmes, including hard-outcome trials.",
-  "tagline": "The once-weekly GLP-1 analogue behind Ozempic, Wegovy and Rybelsus",
-  "summary": "Semaglutide is a synthetic copy of the gut hormone GLP-1, re-engineered with a fatty-acid tail that makes it bind to albumin in the blood, so a single injection lasts about a week. Marketed by Novo Nordisk as Ozempic, Rybelsus and Wegovy, it lowers blood sugar, suppresses appetite and produces around 15% average weight loss at obesity doses.",
+  "tagline": "GLP-1 analogue in weekly injections and daily tablets, including Ozempic and Wegovy",
+  "summary": "Semaglutide is a modified form of the gut hormone GLP-1. A fatty-acid side chain binds albumin and helps it persist for about a week. Products include weekly injections and daily tablets for type 2 diabetes or weight management, and fixed combinations with insulin icodec or cagrilintide.",
   "overview": [
     "Semaglutide belongs to the incretin-mimetic family that began with the discovery in the 1980s that GLP-1, a 30-amino-acid hormone released from the gut after meals, amplifies glucose-dependent insulin secretion. Native GLP-1 is destroyed by the enzyme DPP-4 within about two minutes, so drug makers spent two decades engineering longer-lasting versions. Semaglutide is Novo Nordisk's second-generation answer after the once-daily liraglutide.",
     "Three changes turn GLP-1 into semaglutide: alanine 8 is replaced by the non-natural amino acid Aib, which blocks DPP-4; lysine 34 is swapped for arginine; and lysine 26 carries a C18 fatty diacid attached through a flexible γGlu-2×OEG linker. The fatty acid binds serum albumin tightly and reversibly, which slows kidney clearance and stretches the half-life to roughly 165 hours.",
@@ -44,7 +44,7 @@
   "developer": "Novo Nordisk",
   "brands": [
     {
-      "name": "Ozempic",
+      "name": "Ozempic injection",
       "company": "Novo Nordisk",
       "route": "Subcutaneous, once weekly",
       "use": "Type 2 diabetes; cardiovascular and kidney risk reduction in type 2 diabetes",
@@ -55,7 +55,7 @@
       "name": "Rybelsus",
       "company": "Novo Nordisk",
       "route": "Oral tablet, once daily",
-      "use": "Type 2 diabetes",
+      "use": "Type 2 diabetes. Original US tablet formulation, since superseded in US distribution.",
       "approved": "2019-09-20",
       "agency": "FDA"
     },
@@ -68,11 +68,35 @@
       "agency": "FDA"
     },
     {
+      "name": "Kyinsu",
+      "company": "Novo Nordisk",
+      "route": "Subcutaneous injection, once weekly",
+      "use": "Type 2 diabetes in eligible adults, in combination with insulin icodec",
+      "approved": "2025-11-24",
+      "agency": "EMA"
+    },
+    {
       "name": "Wegovy pill",
       "company": "Novo Nordisk",
       "route": "Oral tablet (25 mg), once daily",
       "use": "Chronic weight management; cardiovascular risk reduction",
       "approved": "2025-12-22",
+      "agency": "FDA"
+    },
+    {
+      "name": "Ozempic tablets",
+      "company": "Novo Nordisk",
+      "route": "Oral tablet, once daily",
+      "use": "Type 2 diabetes and cardiovascular risk reduction in eligible adults. US name for the newer formulation.",
+      "approved": "2026-01-30",
+      "agency": "FDA"
+    },
+    {
+      "name": "Wegovy HD",
+      "company": "Novo Nordisk",
+      "route": "Subcutaneous injection, once weekly",
+      "use": "Weight reduction and maintenance in eligible adults",
+      "approved": "2026-03-19",
       "agency": "FDA"
     },
     {
@@ -82,6 +106,14 @@
       "use": "MASH with F2–F3 liver fibrosis (conditional EU authorisation)",
       "approved": "2026-03-26",
       "agency": "EMA"
+    },
+    {
+      "name": "Glemway",
+      "company": "Novo Nordisk",
+      "route": "Subcutaneous injection, once weekly",
+      "use": "Weight management in eligible adults with the semaglutide and cagrilintide combination",
+      "approved": "2026-12-17",
+      "agency": "FDA"
     }
   ],
   "targets": [
@@ -211,7 +243,7 @@
     "approved": [
       {
         "use": "Type 2 diabetes",
-        "detail": "Glycaemic control as weekly injection (Ozempic) or daily tablet (Rybelsus).",
+        "detail": "Formulations include a weekly injection and a daily tablet. The US Ozempic name is used for both routes. Kyinsu also delivers basal insulin, with distinct precautions.",
         "since": 2017,
         "where": "Worldwide"
       },
@@ -223,7 +255,7 @@
       },
       {
         "use": "Chronic weight management",
-        "detail": "Adults with obesity, or overweight with a weight-related condition; adolescents aged 12 and over.",
+        "detail": "The eligible age groups and formulations depend on the local label. Glemway combines semaglutide with cagrilintide for adults with obesity or overweight plus a weight-related condition in the US.",
         "since": 2021,
         "where": "US, EU, UK, Japan, China and 50+ other countries"
       },
@@ -431,9 +463,30 @@
     },
     {
       "year": 2025,
+      "date": "2025-11-24",
+      "title": "EU authorises Kyinsu",
+      "detail": "Semaglutide and the basal insulin icodec share a weekly injection for adults with insufficiently controlled type 2 diabetes using oral treatment.",
+      "kind": "approval"
+    },
+    {
+      "year": 2025,
       "date": "2025-12-22",
       "title": "Wegovy pill approved",
       "detail": "FDA approved once-daily oral semaglutide 25 mg for weight management, the first oral GLP-1 for obesity (OASIS 4: 13.6% mean weight loss, 16.6% if adherent).",
+      "kind": "approval"
+    },
+    {
+      "year": 2026,
+      "date": "2026-01-30",
+      "title": "FDA approves Ozempic tablet name",
+      "detail": "The newer oral formulation of semaglutide for type 2 diabetes changed its US name from Rybelsus to Ozempic. The earlier tablets have different strengths and cannot be substituted milligram for milligram.",
+      "kind": "regulatory"
+    },
+    {
+      "year": 2026,
+      "date": "2026-03-19",
+      "title": "Wegovy HD approved in the US",
+      "detail": "The FDA approved a higher strength of the weekly injection for weight management in eligible adults.",
       "kind": "approval"
     },
     {
@@ -456,18 +509,25 @@
       "title": "First generic approved in Canada",
       "detail": "Health Canada approved the first generic semaglutide after data protection lapsed; Brazil's Anvisa approved its first generic in May 2026.",
       "kind": "market"
+    },
+    {
+      "year": 2026,
+      "date": "2026-12-17",
+      "title": "FDA approves Glemway",
+      "detail": "The US approval covers the fixed combination of semaglutide and cagrilintide for weight reduction and long-term maintenance in eligible adults.",
+      "kind": "approval"
     }
   ],
   "regulatory": [
     {
       "region": "US",
       "status": "approved",
-      "detail": "Ozempic (2017), Rybelsus (2019), Wegovy (2021), Wegovy pill (2025). Patent protection into the early 2030s."
+      "detail": "Ozempic and Wegovy each have injectable and tablet presentations. The FDA’s December 2026 letter records the transition from the older Rybelsus formulation. Glemway is a separate product for weight management containing cagrilintide as well as semaglutide."
     },
     {
       "region": "EU",
       "status": "approved",
-      "detail": "Ozempic (2018), Rybelsus (2020), Wegovy (2022); Kayshild conditional approval for MASH (2026)."
+      "detail": "Ozempic (2018), Rybelsus (2020), Wegovy (2022), Kyinsu with insulin icodec (2025) and Kayshild with conditional authorisation for MASH (2026)."
     },
     {
       "region": "UK",
@@ -508,13 +568,13 @@
   "pk": {
     "half_life": "About 1 week (≈ 165 h) for both injection and tablet",
     "tmax": "1–3 days after subcutaneous injection; about 1 hour after an oral dose",
-    "bioavailability": "≈ 89% subcutaneous; about 0.4–1% oral",
+    "bioavailability": "About 89% after injection. US tablet estimates depend on the formulation, about 0.4–1% for Rybelsus and 1–2% for Ozempic tablets.",
     "metabolism": "Proteolytic cleavage of the peptide backbone and β-oxidation of the fatty-acid side chain",
     "excretion": "Metabolites cleared in urine and faeces"
   },
   "dosing": [
     {
-      "product": "Ozempic",
+      "product": "Ozempic (injection)",
       "regimen": "0.25 mg once weekly for 4 weeks, then 0.5 mg; may be increased stepwise to 1 mg and 2 mg weekly."
     },
     {
@@ -530,7 +590,7 @@
       "regimen": "Once-daily tablet escalated monthly (1.5 → 4 → 9 → 25 mg)."
     }
   ],
-  "dosing_note": "Labelled regimens summarised for reference only; follow the prescribing information and a clinician's advice.",
+  "dosing_note": "These examples are specific to the presentations named. The older Rybelsus and newer US Ozempic tablets cannot be substituted milligram for milligram. Review any change with a prescriber or pharmacist using the current local product information.",
   "safety": {
     "common": [
       "Nausea",
@@ -705,6 +765,55 @@
       "journal": "N Engl J Med",
       "year": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/40934115/"
+    },
+    {
+      "title": "Glemway prescribing information, including the indication, contraindications and clinical trials",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573s000lbl.pdf"
+    },
+    {
+      "title": "Novel drug approvals for 2026, entry 60",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+      "title": "Ozempic tablets, US prescribing information",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/213051s032s035lbl.pdf"
+    },
+    {
+      "title": "Name change for the second oral formulation of semaglutide",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s030ltr.pdf"
+    },
+    {
+      "title": "Oral semaglutide labelling transition, December 2026",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032%2C%20213051Orig1s035ltr.pdf"
+    },
+    {
+      "title": "Kyinsu product information and authorisation",
+      "authors": "European Medicines Agency",
+      "journal": "EMA",
+      "year": 2025,
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+    },
+    {
+      "title": "Wegovy HD approval for adult weight management",
+      "authors": "US Food and Drug Administration",
+      "journal": "FDA",
+      "year": 2026,
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-fourth-product-under-national-priority-voucher-program-higher-dose-semaglutide"
     }
   ]
 }

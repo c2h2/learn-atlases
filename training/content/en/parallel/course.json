@@ -1,0 +1,133 @@
+{
+  "slug": "parallel",
+  "title": "Distributed training",
+  "full_title": "Distributed training",
+  "area": "systems",
+  "level": 3,
+  "order": 100,
+  "prerequisites": [
+    "compute"
+  ],
+  "next": [
+    "resume"
+  ],
+  "tagline": "Match the layout of tensors to the cost of moving them",
+  "chapters": [
+    {
+      "slug": "ring",
+      "title": "A ring all-reduce",
+      "summary": "Count chunks sent by each worker in reduce-scatter and all-gather.",
+      "requires": [
+        "compute/throughput"
+      ]
+    },
+    {
+      "slug": "shard",
+      "title": "Which states are sharded?",
+      "summary": "Distribute optimizer state, gradients and weights in stages and find the local footprint.",
+      "requires": [
+        "parallel/ring"
+      ]
+    },
+    {
+      "slug": "tensor",
+      "title": "Split a matrix multiplication",
+      "summary": "Contrast output-column and input-row partitions with their communication requirements.",
+      "requires": [
+        "parallel/shard"
+      ]
+    },
+    {
+      "slug": "pipeline",
+      "title": "Measure a pipeline bubble",
+      "summary": "Schedule microbatches on equal stages and inspect idle slots during filling and draining.",
+      "requires": [
+        "parallel/tensor"
+      ]
+    },
+    {
+      "slug": "expert",
+      "title": "Routing and expert capacity",
+      "summary": "Route a toy batch through four experts and count overflow and unused slots.",
+      "requires": [
+        "parallel/pipeline"
+      ]
+    }
+  ],
+  "summary": "A parallel layout changes the objects each worker owns and the messages it has to send before the next operation.",
+  "overview": [
+    "Trace a reduction by hand. A model replica can still keep only a fraction of the optimiser state. A layer may be partitioned with the outputs distributed or with the inputs distributed. These alternatives place communication at different points in the graph.",
+    "Move whole stages rather than columns of one matrix. Count the empty slots of a pipeline and inspect the queues created by a router that favours one expert. A lower bound on transferred bytes is useful even when it cannot predict the actual latency."
+  ],
+  "outcomes": [
+    "Account for bytes sent in a collective.",
+    "List states partitioned at each sharding stage.",
+    "Choose a matrix split for a downstream operation.",
+    "Measure ideal pipeline occupancy.",
+    "Calculate load imbalance and overflow."
+  ],
+  "history": [
+    {
+      "year": 2018,
+      "title": "Pipelining multiple minibatches",
+      "detail": "The PipeDream preprint investigated the scheduling of concurrent minibatches through stages of a deep network. Its design also raised the question of which weight version each step sees."
+    },
+    {
+      "year": 2019,
+      "title": "Splitting Transformer layers",
+      "detail": "Megatron-LM described arrangements of tensor partitions within a Transformer that exploit the order of linear and nonlinear operations. The location of reductions matters."
+    },
+    {
+      "year": 2019,
+      "title": "Removing repeated model states",
+      "detail": "The ZeRO work separated optimizer state, gradients and parameters into successive partitioning choices. A worker can take part in training without keeping every copy resident."
+    },
+    {
+      "year": 2021,
+      "title": "A single expert per token",
+      "detail": "Switch Transformers explored a sparse routing scheme with a single selected expert for each token. The capacity of each expert becomes a design constraint alongside total capacity."
+    }
+  ],
+  "references": [
+    {
+      "title": "[PipeDream](https://arxiv.org/abs/1806.03377)",
+      "authors": "Aaron Harlap et al.",
+      "note": "Locate differences between a real schedule and the balanced classroom pipeline.",
+      "year": 2018
+    },
+    {
+      "title": "[Megatron-LM](https://arxiv.org/abs/1909.08053)",
+      "authors": "Mohammad Shoeybi et al.",
+      "note": "Trace the reduction after a pair of matrix multiplications.",
+      "year": 2019
+    },
+    {
+      "title": "[ZeRO](https://arxiv.org/abs/1910.02054)",
+      "authors": "Samyam Rajbhandari et al.",
+      "note": "Use the notation for replicated and partitioned state.",
+      "year": 2019
+    },
+    {
+      "title": "[Switch Transformers](https://arxiv.org/abs/2101.03961)",
+      "authors": "William Fedus et al.",
+      "note": "Inspect the definition of expert capacity and load balancing.",
+      "year": 2021
+    },
+    {
+      "title": "[Scaling training with Megatron-LM](https://arxiv.org/abs/2104.04473)",
+      "authors": "Deepak Narayanan et al.",
+      "note": "Read the trade-offs when multiple parallel dimensions interact.",
+      "year": 2021
+    },
+    {
+      "title": "[Collective operations](https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html)",
+      "authors": "NVIDIA",
+      "note": "Compare the result layouts of reduce-scatter, all-gather and all-reduce."
+    },
+    {
+      "title": "[Horovod](https://arxiv.org/abs/1802.05799)",
+      "authors": "Alexander Sergeev & Mike Del Balso (2018)",
+      "note": "Identify the role of a ring reduction in data-parallel training."
+    }
+  ]
+}

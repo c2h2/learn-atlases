@@ -1,0 +1,88 @@
+{
+  "title": "卷积网络",
+  "full_title": "从局部滤波到深层特征",
+  "chapters": [
+    {
+      "title": "手算卷积层",
+      "summary": "在小特征图上滑动可学习核，计算输出形状、参数量与局部得分。"
+    },
+    {
+      "title": "哪些激活会保留？",
+      "summary": "整流带符号响应，比较平移一个像素前后最大池化与平均池化的结果。"
+    },
+    {
+      "title": "一个特征能看到多远？",
+      "summary": "从输出反查经过步幅与空洞卷积的输入位置，对比感受野跨度与实际采样点。"
+    },
+    {
+      "title": "网络中的捷径",
+      "summary": "比较普通堆叠与带加法捷径的残差块，追踪标量模型中的导数。"
+    },
+    {
+      "title": "从特征回到像素",
+      "summary": "重建粗尺度激活图，观察转置卷积中的不均匀重叠。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Yann LeCun",
+        "Léon Bottou",
+        "Yoshua Bengio",
+        "Patrick Haffner"
+      ],
+      "title": "学习文档图像的滤波器",
+      "detail": "勒昆等人介绍用卷积网络识别手写数字，以及如何把学习得到的模块整合进文档识别系统。"
+    },
+    {
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ],
+      "title": "大规模图像分类",
+      "detail": "克里热夫斯基、苏茨克维与辛顿报告了为ImageNet挑战赛训练的深层卷积分类网络。"
+    },
+    {
+      "people": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "title": "残差学习",
+      "detail": "何恺明等人在预印本中介绍带捷径连接的残差块，用它训练深层图像分类器。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[卷积神经网络](https://visionbook.mit.edu/convolutional_neural_nets.html)",
+      "note": "空间结构与权重共享。"
+    },
+    {
+      "title": "[计算卷积神经网络的感受野](https://distill.pub/2019/computing-receptive-fields/)",
+      "note": "从特征反查它所依赖的输入。"
+    },
+    {
+      "title": "[图像识别中的深度残差学习](https://arxiv.org/abs/1512.03385)",
+      "note": "捷径连接与网络深度。"
+    },
+    {
+      "title": "[反卷积与棋盘格伪影](https://distill.pub/2016/deconv-checkerboard/)",
+      "note": "学习式上采样中的不均匀覆盖。"
+    }
+  ],
+  "overview": [
+    "经过训练的卷积在许多位置共享同一组权重。先算出一个激活值，再研究步幅、填充、整流与池化决定了哪些信息能传到下一层。",
+    "多层网络既会改变输出能看到的图像范围，也会改变学习信号向后传递的路径。分别追踪这两种路径。最后用上采样实验把小型特征数组重新映射到精细网格。"
+  ],
+  "outcomes": [
+    "计算卷积层的输出数量与可学习参数量。",
+    "预测平移一个像素怎样改变池化后的激活值。",
+    "区分感受野宽度与真正参与采样的输入点集。",
+    "对连续的残差块求导。",
+    "识别转置卷积中的不均匀重叠。"
+  ],
+  "tagline": "追踪一个特征在网络中的变化。",
+  "summary": "追踪影响输出的输入样本、学习权重与导数，再重建与输入图像同样大小的预测。"
+}

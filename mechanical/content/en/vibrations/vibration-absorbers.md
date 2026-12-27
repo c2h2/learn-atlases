@@ -21,7 +21,7 @@ $$
 \frac{X_1}{F / k_1} = \frac{\rho^{2} - r^{2}}{\left( 1 + \mu \rho^{2} - r^{2} \right)\left( \rho^{2} - r^{2} \right) - \mu \rho^{4}},
 \qquad r = \omega / \omega_p , \quad \rho = f .
 $$
-Two features are exact when the absorber is undamped and tuned $\left( \rho = 1 \right)$: the numerator vanishes at $r = 1$, so the **primary does not move at all** at the tuning frequency, and the response has two resonances placed symmetrically about it.
+Two features are exact when the absorber is undamped and tuned $\left( \rho = 1 \right)$: the numerator vanishes at $r = 1$, so the **primary does not move at all** at the tuning frequency, and the response has two resonances whose frequency ratios are reciprocals, symmetric about it on a logarithmic axis.
 :::
 
 ::: proof The antiresonance and the two resonances {#proof-two-peaks}
@@ -106,7 +106,7 @@ k_2 = m_2 \omega_a^{2} = 50 \times \left( 2 \pi \times 4 \right)^{2} = 31\,600\ 
 $$
 $$
 r_{1,2}^{2} = \frac{2.1 \mp \sqrt{0.1 \times 4.1}}{2}
-= 1.3696 , 0.7304
+\approx 0.7298 , 1.3702
 \quad\Longrightarrow\quad
 r_{1,2} = 0.854 , 1.170 ,
 $$

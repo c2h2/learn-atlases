@@ -1,0 +1,104 @@
+{
+  "slug": "samples",
+  "title": "Sampling",
+  "full_title": "From a recorded sound to a playable instrument",
+  "area": "material",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "edits"
+  ],
+  "next": [
+    "design",
+    "structure"
+  ],
+  "chapters": [
+    {
+      "slug": "loop",
+      "title": "Make the loop seam quiet",
+      "summary": "Inspect both the value and slope at a join. Decide whether a zero crossing will repeat cleanly.",
+      "requires": [
+        "edits/splice"
+      ]
+    },
+    {
+      "slug": "zones",
+      "title": "Map a recording across the keyboard",
+      "summary": "Assign a root key and move an upper zone boundary. Compare playback speed with tuning.",
+      "requires": [
+        "edits/varispeed"
+      ]
+    },
+    {
+      "slug": "layers",
+      "title": "Switch between soft and hard strikes",
+      "summary": "Blend two strikes across a velocity range and find discontinuities at a layer switch.",
+      "requires": [
+        "samples/zones"
+      ]
+    },
+    {
+      "slug": "choke",
+      "title": "Keep a one-shot under control",
+      "summary": "Trigger a second event and decide which earlier tail a shared choke group should silence.",
+      "requires": [
+        "samples/layers"
+      ]
+    },
+    {
+      "slug": "grains",
+      "title": "Stretch a texture with grains",
+      "summary": "Set grain length and density, then separate motion through the source from pitch inside a grain.",
+      "requires": [
+        "samples/loop",
+        "edits/warp"
+      ]
+    }
+  ],
+  "overview": [
+    "Record a steady hum, a soft strike and a harder version of the same strike. Ask how each should behave when held, played higher, struck more firmly or interrupted. Those answers determine the sampler settings.",
+    "The diagrams let you isolate one issue at a time. Build the keyboard map before adding velocity, then check the boundaries in both directions. In the final experiment, separate how often grains start from how fast the read position advances."
+  ],
+  "outcomes": [
+    "Test a seam for a jump in value or slope.",
+    "Map keyboard zones to samples with known root keys.",
+    "Balance two velocity layers and choose a choke policy.",
+    "Relate grain duration and density to overlap and source travel."
+  ],
+  "history": [
+    {
+      "year": 1986,
+      "title": "Roland S-50",
+      "detail": "The S-50 brings sample recording, editing and playback to a keyboard instrument."
+    },
+    {
+      "year": 1998,
+      "title": "Roland SP-808",
+      "detail": "The SP-808 phrase sampler can play four stereo samples together."
+    },
+    {
+      "year": 2006,
+      "title": "Sampler for Live 6",
+      "detail": "Ableton announces a multisampling instrument with sample mapping and modulation inside Live."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ableton",
+      "title": "[Live instrument reference](https://www.ableton.com/en/live-manual/12/live-instrument-reference/)",
+      "note": "Study the zone editor, sustain loop and sample playback modes in Sampler and Simpler."
+    },
+    {
+      "authors": "Csound FLOSS Manual",
+      "title": "[Granular synthesis](https://flossmanual.csound.com/sound-modification/granular-synthesis)",
+      "note": "Inspect grain envelopes, density and read position as separate variables."
+    },
+    {
+      "authors": "Roland",
+      "title": "[A history of Roland samplers](https://articles.roland.com/a-history-of-roland-samplers/)",
+      "note": "Trace the shift from keyboard instruments to phrase samplers."
+    }
+  ],
+  "tagline": "Build an instrument from a small sound you recorded yourself.",
+  "summary": "Find a loop, assign root notes and velocity layers, control overlapping one-shots and stretch a texture with grains."
+}

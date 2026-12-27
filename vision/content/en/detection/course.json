@@ -1,0 +1,120 @@
+{
+  "slug": "detection",
+  "title": "Detection and Masks",
+  "full_title": "Object Detection and Pixel Labelling",
+  "area": "recognition",
+  "level": 4,
+  "order": 130,
+  "prerequisites": [
+    "shapes",
+    "networks"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "boxes",
+      "title": "How good is a bounding box?",
+      "summary": "Move and resize a predicted rectangle. Compare centre error with intersection over union.",
+      "requires": [
+        "shapes/watershed",
+        "networks/upsample"
+      ]
+    },
+    {
+      "slug": "suppression",
+      "title": "Choosing among duplicate detections",
+      "summary": "Sort overlapping predictions by confidence and step through greedy non-maximum suppression.",
+      "requires": [
+        "detection/boxes"
+      ]
+    },
+    {
+      "slug": "instances",
+      "title": "One class, several objects",
+      "summary": "Compare semantic labels and instance masks for touching shapes, including pixels hidden by overlap.",
+      "requires": [
+        "detection/suppression"
+      ]
+    },
+    {
+      "slug": "mask-loss",
+      "title": "A loss for rare foreground",
+      "summary": "Change foreground size and predicted probabilities to compare soft Dice overlap with pixelwise cross-entropy.",
+      "requires": [
+        "detection/instances"
+      ]
+    },
+    {
+      "slug": "average-precision",
+      "title": "Scoring a ranked detection list",
+      "summary": "Match predictions to annotations and integrate a precision–recall curve under a stated convention.",
+      "requires": [
+        "detection/mask-loss"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 2014,
+      "people": [],
+      "title": "Objects in context",
+      "detail": "The COCO paper described an image collection annotated to study objects in everyday scenes, including their individual outlines."
+    },
+    {
+      "year": 2015,
+      "people": [
+        "Jonathan Long",
+        "Evan Shelhamer",
+        "Trevor Darrell"
+      ],
+      "title": "Dense predictions from a network",
+      "detail": "Long, Shelhamer and Darrell presented fully convolutional networks for semantic segmentation at CVPR."
+    },
+    {
+      "year": 2017,
+      "people": [
+        "Kaiming He",
+        "Georgia Gkioxari",
+        "Piotr Dollár",
+        "Ross Girshick"
+      ],
+      "title": "A mask for each detection",
+      "detail": "Mask R-CNN added a branch that predicts a mask for a proposed object region alongside classification and box regression."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Object Recognition](https://visionbook.mit.edu/object_recognition_v3.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Recognition, localisation and detection tasks."
+    },
+    {
+      "title": "[Non-maximum suppression](https://docs.pytorch.org/vision/main/generated/torchvision.ops.nms.html)",
+      "authors": "Torchvision",
+      "note": "The overlap criterion and tie behaviour of an implementation."
+    },
+    {
+      "title": "[Mask R-CNN](https://arxiv.org/abs/1703.06870)",
+      "authors": "K. He et al.",
+      "note": "Separate branches for region classification and mask prediction."
+    },
+    {
+      "title": "[Average precision](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)",
+      "authors": "scikit-learn",
+      "note": "The non-interpolated sum of precision weighted by recall increments."
+    }
+  ],
+  "overview": [
+    "Imagine a tabletop covered in overlapping paper discs. A detector may place several boxes on one disc and miss its neighbour. Compare overlap with centre distance, then try a simple rule for discarding repeated predictions.",
+    "An object mask introduces decisions at the pixel level. Separate the class of a pixel from the identity of its object, compare two objectives for sparse foreground and rebuild an evaluation curve from ranked detections."
+  ],
+  "outcomes": [
+    "Calculate the intersection over union of rectangles.",
+    "Apply greedy non-maximum suppression and identify what it discards.",
+    "Distinguish semantic labelling from instance masks.",
+    "Compare a soft overlap loss with pixelwise cross-entropy.",
+    "Reconstruct average precision under a stated matching rule."
+  ],
+  "tagline": "A correct class can still come with the wrong outline.",
+  "summary": "Work from rectangular detections to object masks. Match predictions to annotations and measure the price of duplicates and missed regions."
+}

@@ -1,0 +1,80 @@
+{
+  "title": "数值精度与稳定性",
+  "full_title": "数值精度与稳定性",
+  "tagline": "追踪舍入、损失缩放与注意力中的微小更新",
+  "chapters": [
+    {
+      "title": "参数更新去哪了？",
+      "summary": "在二的整数次幂处找到相邻可表示数，对更新进行舍入。"
+    },
+    {
+      "title": "损失缩放与跳步",
+      "summary": "权衡小梯度下溢与最大梯度上溢。"
+    },
+    {
+      "title": "累加精度",
+      "summary": "按不同顺序累加微小增量，观察有限精度累加器。"
+    },
+    {
+      "title": "分块在线归一化",
+      "summary": "合并局部最大值和分母，无需存下整行注意力。"
+    },
+    {
+      "title": "排查损失尖峰",
+      "summary": "比较单批困难样本与持续变化，找出最先异常的信号。"
+    }
+  ],
+  "summary": "有限精度可能抹去小梯度，使权重保持不变，或让归约中的贡献丢失。",
+  "overview": [
+    "区分数值范围与分辨能力。观察相邻可表示数，缩放损失并检查仍可能发生的溢出。然后在完全相同的输入上比较不同求和次序。",
+    "在相邻注意力分块之间传递最大值和重新缩放的分母。用这个不变量调试记录，再为可疑损失尖峰设计受控重放。实验会说明省略了哪些真实硬件效应。"
+  ],
+  "outcomes": [
+    "计算浮点数局部间距。",
+    "求可行缩放区间。",
+    "比较归约顺序。",
+    "跨分块合并归一化统计量。",
+    "区分孤立尖峰与持续损伤。"
+  ],
+  "history": [
+    {
+      "title": "混合精度训练",
+      "detail": "米西克维丘斯等人介绍半精度运算、较高精度累加和损失缩放的组合。三者分别应对不同数值问题。"
+    },
+    {
+      "title": "研究 bfloat16",
+      "detail": "卡拉姆卡尔等人研究一种 16 位格式，其指数域比 binary16 更宽，小数域更短。更新相对权重很小时，这种取舍尤为明显。"
+    },
+    {
+      "title": "从数据读写看注意力",
+      "detail": "FlashAttention 重新组织精确注意力的计算顺序，减少不同层级存储之间的数据搬运。局部归一化统计量使这种重排成为可能。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[混合精度训练](https://arxiv.org/abs/1710.03740)",
+      "authors": "Paulius Micikevicius et al.",
+      "note": "辨别哪些运算需要更大范围，哪些需要更高精度。"
+    },
+    {
+      "title": "[深度学习训练中的 bfloat16](https://arxiv.org/abs/1905.12322)",
+      "authors": "Dhiraj Kalamkar et al.",
+      "note": "对照位数分配。"
+    },
+    {
+      "title": "[FlashAttention 高效注意力](https://arxiv.org/abs/2205.14135)",
+      "authors": "Tri Dao et al.",
+      "note": "核对运行最大值和重新缩放因子。"
+    },
+    {
+      "title": "[深度学习的 FP8 格式](https://arxiv.org/abs/2209.05433)",
+      "authors": "Paulius Micikevicius et al.",
+      "note": "关注权重和梯度对数值格式的不同要求。"
+    },
+    {
+      "title": "[使用混合精度训练](https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html)",
+      "authors": "NVIDIA",
+      "note": "核对半精度浮点取值范围、缩放次序与梯度有限性检查。"
+    }
+  ]
+}

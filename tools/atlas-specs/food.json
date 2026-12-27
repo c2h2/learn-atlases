@@ -1,0 +1,396 @@
+{
+  "slug": "food",
+  "lesson_labs": true,
+  "diagrams": true,
+  "name": "Food Science & Cooking Atlas",
+  "name_zh": "食品科学与烹饪图谱",
+  "desc": "An interactive guide to the science of cooking, from scaling recipes and heating pans to custard, dumplings, pastry, chocolate and tasting experiments.",
+  "desc_zh": "从换算配方、锅具传热到蛋奶糊、饺子、酥皮、巧克力与品评实验，动手探索烹饪背后的科学。",
+  "lede": "Why does a sauce split? How does a thin sheet of pastry turn into hundreds of layers? Start with a dish, change one thing in a kitchen experiment and follow the water, heat and ingredients. Each chapter includes worked examples and problems with full solutions.",
+  "lede_zh": "酱汁为什么会油水分离？一张面皮怎么变成几百层酥皮？从一道菜出发，在交互实验里改变一个条件，观察水、热量与食材的变化。每章均有例题和附完整解答的习题。",
+  "foot": "a bilingual guide to the science behind everyday cooking, with experiments you can change and compare.",
+  "foot_zh": "双语探究日常烹饪中的科学，动手改变实验条件，比较结果。",
+  "about_lede": "The Food Science & Cooking Atlas follows what happens to an ingredient as you weigh, mix, heat, cool and taste it. The diagrams use simplified models. For actual cooking follow tested recipes and local food safety guidance. A modelled time or temperature cannot establish that food is safe to eat.",
+  "about_lede_zh": "食品科学与烹饪图谱追踪食材从称量、混合、加热、冷却到品尝的变化。图示采用简化模型。实际烹饪请遵循经过验证的食谱和当地食品安全指引，不能凭模型给出的时间或温度判断食物能否安全食用。",
+  "timeline_desc": "Explore the history of measurement, heat, food chemistry and the craft of cooking.",
+  "timeline_desc_zh": "探索计量、传热、食品化学和烹饪技艺的发展。",
+  "timeline_title": "A history of cooking and food science",
+  "timeline_title_zh": "烹饪与食品科学史",
+  "timeline_lede": "Kitchen tools, cookbooks and scientific discoveries meet here. The dates mark publications, patents or recorded demonstrations. Follow the coloured course links to try the ideas in a dish.",
+  "timeline_lede_zh": "这里汇集厨具、食谱与科学发现。年份标示出版、专利或有记录的演示。点击带颜色的课程链接，看看这些原理如何用在菜肴里。",
+  "card_desc": "Try a new cake tin, fold pastry, thicken a sauce and track melting ice. Explore heat, water, starch, proteins, fats, sugar and flavour through interactive kitchen experiments in English and Chinese.",
+  "card_desc_zh": "换一个蛋糕模具，折叠酥皮，给汤汁勾芡，观察冰块融化。用中英文交互厨房实验探索热、水、淀粉、蛋白质、油脂、糖与风味。",
+  "sources": "The course pages link to food science texts, culinary teaching material and primary publications. The examples use illustrative measurements unless a source is given. For food safety, consult current guidance from your local authority.",
+  "sources_zh": "各课程列出食品科学教材、烹饪教学资料及原始文献。未注明出处的测量值为教学示例。食品安全问题请查阅当地主管部门的最新指引。",
+  "card_name": "Food Science & Cooking Atlas",
+  "card_name_zh": "食品科学与烹饪图谱",
+  "brand": "<path d=\"M2 6H36Q34 15 19 15T2 6\" style=\"fill:none;stroke:var(--rule-2);stroke-width:1.6\"/><circle cx=\"10\" cy=\"5\" r=\"3.5\" fill=\"var(--a-thermal)\"/><circle cx=\"19\" cy=\"8\" r=\"4\" fill=\"var(--a-protein)\"/><circle cx=\"28\" cy=\"4\" r=\"3\" fill=\"var(--a-sugar)\"/>",
+  "levels": {
+    "labels": [
+      "Start here",
+      "Explore",
+      "Apply",
+      "Investigate"
+    ],
+    "labels_zh": [
+      "入门",
+      "探索",
+      "应用",
+      "探究"
+    ],
+    "filter": "Stage",
+    "filter_zh": "学习阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    600,
+    625,
+    650,
+    675
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推导"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Search definitions and principles and return to the experiment that uses them.",
+      "检索定义与原理，回到应用它们的实验。"
+    ],
+    "page_lede": [
+      "Find a term or relationship across all courses. Open the chapter to see the model in action and check its assumptions.",
+      "跨课程查找术语和数量关系。打开相应章节即可操作模型，检验其前提条件。"
+    ],
+    "about_definition": [
+      "The meaning of a term, including the units of a measured quantity.",
+      "术语的含义以及测量所用的单位。"
+    ],
+    "about_theorem": [
+      "A relationship you can test, with the conditions under which it holds.",
+      "可以检验的关系及其成立的条件。"
+    ],
+    "about_example": [
+      "A question with the reasoning and calculations worked through.",
+      "结合具体问题，展示推理和计算过程。"
+    ],
+    "about_intuition": [
+      "A way to picture an idea before calculating.",
+      "先建立直观图像，再开始计算。"
+    ],
+    "report": [
+      "Please report mistakes on %s and include the chapter and the relevant example or exercise number.",
+      "如发现错误，请在 %s 上反馈，注明章节及相关例题或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "measure",
+      "palette": "foundations",
+      "label": "Kitchen maths",
+      "label_zh": "厨房计量",
+      "blurb": "Portions, ratios and the shape of a tin.",
+      "blurb_zh": "份量、配比和模具的形状。"
+    },
+    {
+      "key": "thermal",
+      "palette": "analysis",
+      "label": "Heat & water",
+      "label_zh": "热与水",
+      "blurb": "Follow energy through a pan, a boiling sauce and a melting cube of ice.",
+      "blurb_zh": "追踪锅具、沸腾的酱汁和融化的冰块中的能量。"
+    },
+    {
+      "key": "cereal",
+      "palette": "algebra",
+      "label": "Grains & doughs",
+      "label_zh": "谷物与面团",
+      "blurb": "How rice, noodles, bread and pastry get their texture.",
+      "blurb_zh": "米饭、面条、面包和酥皮的质地从何而来。"
+    },
+    {
+      "key": "protein",
+      "palette": "geometry",
+      "label": "Proteins & gels",
+      "label_zh": "蛋白质与凝胶",
+      "blurb": "From a flowing custard to a slice of tofu.",
+      "blurb_zh": "从流动的蛋奶糊到成形的豆腐。"
+    },
+    {
+      "key": "interface",
+      "palette": "discrete",
+      "label": "Sauces & foams",
+      "label_zh": "酱汁与泡沫",
+      "blurb": "The surfaces between water, oil and air.",
+      "blurb_zh": "水、油和空气之间的界面。"
+    },
+    {
+      "key": "sugar",
+      "palette": "probability",
+      "label": "Sugar & chocolate",
+      "label_zh": "糖与巧克力",
+      "blurb": "Control crystals and distinguish two kinds of browning.",
+      "blurb_zh": "控制结晶，辨别两种褐变。"
+    },
+    {
+      "key": "sensory",
+      "palette": "applied",
+      "label": "Flavour & testing",
+      "label_zh": "风味与品评",
+      "blurb": "Predict what reaches the nose, then design a fair comparison.",
+      "blurb_zh": "预测哪些香气能到达鼻腔，再设计公平的比较。"
+    }
+  ],
+  "widgets": [
+    "batch",
+    "dilute",
+    "tin",
+    "warm",
+    "pan",
+    "centre",
+    "reduce",
+    "boil",
+    "ice",
+    "rice",
+    "slurry",
+    "noodle",
+    "hydration",
+    "crumb",
+    "folds",
+    "custard",
+    "tofu",
+    "jelly",
+    "drops",
+    "cream",
+    "foam",
+    "syrup",
+    "chocolate",
+    "brown",
+    "blend",
+    "aroma",
+    "saltiness",
+    "roast",
+    "paired",
+    "triangle"
+  ],
+  "lab_groups": {
+    "measure": "Kitchen maths",
+    "thermal": "Heat & water",
+    "cereal": "Grains & doughs",
+    "protein": "Proteins & gels",
+    "interface": "Sauces & foams",
+    "sugar": "Sugar & chocolate",
+    "sensory": "Flavour & testing"
+  },
+  "lab_groups_zh": {
+    "measure": "厨房计量",
+    "thermal": "热与水",
+    "cereal": "谷物与面团",
+    "protein": "蛋白质与凝胶",
+    "interface": "酱汁与泡沫",
+    "sugar": "糖与巧克力",
+    "sensory": "风味与品评"
+  },
+  "paths": {
+    "pastry": [
+      "The baker’s path",
+      [
+        "scales",
+        "heat",
+        "water",
+        "dough",
+        "confectionery"
+      ]
+    ],
+    "supper": [
+      "From rice to tofu",
+      [
+        "scales",
+        "heat",
+        "water",
+        "starch",
+        "proteins"
+      ]
+    ],
+    "sauce": [
+      "A better sauce",
+      [
+        "scales",
+        "heat",
+        "water",
+        "starch",
+        "proteins",
+        "dispersions",
+        "flavour"
+      ]
+    ],
+    "compare": [
+      "Test a recipe",
+      [
+        "scales",
+        "heat",
+        "water",
+        "flavour",
+        "trials"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "pastry": "烘焙之路",
+    "supper": "从米饭到豆腐",
+    "sauce": "调好一碗酱汁",
+    "compare": "检验配方"
+  },
+  "courses": [
+    {
+      "slug": "scales",
+      "title": "Recipe maths",
+      "full_title": "Recipe maths",
+      "area": "measure",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "heat",
+        "dough"
+      ]
+    },
+    {
+      "slug": "heat",
+      "title": "Pans & heat",
+      "full_title": "Pans & heat",
+      "area": "thermal",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "scales"
+      ],
+      "next": [
+        "water",
+        "dough"
+      ]
+    },
+    {
+      "slug": "water",
+      "title": "Steam & ice",
+      "full_title": "Steam & ice",
+      "area": "thermal",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "heat"
+      ],
+      "next": [
+        "starch",
+        "proteins",
+        "confectionery",
+        "flavour"
+      ]
+    },
+    {
+      "slug": "starch",
+      "title": "Rice & starch",
+      "full_title": "Rice & starch",
+      "area": "cereal",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "water"
+      ],
+      "next": []
+    },
+    {
+      "slug": "dough",
+      "title": "Bread & pastry",
+      "full_title": "Bread & pastry",
+      "area": "cereal",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "scales",
+        "heat"
+      ],
+      "next": []
+    },
+    {
+      "slug": "proteins",
+      "title": "Custard, tofu & gels",
+      "full_title": "Custard, tofu & gels",
+      "area": "protein",
+      "level": 3,
+      "order": 60,
+      "prerequisites": [
+        "water"
+      ],
+      "next": [
+        "dispersions"
+      ]
+    },
+    {
+      "slug": "dispersions",
+      "title": "Dressings & foams",
+      "full_title": "Dressings & foams",
+      "area": "interface",
+      "level": 3,
+      "order": 70,
+      "prerequisites": [
+        "proteins"
+      ],
+      "next": []
+    },
+    {
+      "slug": "confectionery",
+      "title": "Sugar & chocolate",
+      "full_title": "Sugar & chocolate",
+      "area": "sugar",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "water"
+      ],
+      "next": []
+    },
+    {
+      "slug": "flavour",
+      "title": "Taste & aroma",
+      "full_title": "Taste & aroma",
+      "area": "sensory",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "water"
+      ],
+      "next": [
+        "trials"
+      ]
+    },
+    {
+      "slug": "trials",
+      "title": "Kitchen experiments",
+      "full_title": "Kitchen experiments",
+      "area": "sensory",
+      "level": 4,
+      "order": 100,
+      "prerequisites": [
+        "flavour"
+      ],
+      "next": []
+    }
+  ]
+}

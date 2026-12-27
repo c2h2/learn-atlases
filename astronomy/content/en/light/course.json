@@ -1,0 +1,96 @@
+{
+  "slug": "light",
+  "title": "Starlight",
+  "full_title": "Temperature, Spectra and Brightness",
+  "area": "radiation",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "telescopes"
+  ],
+  "next": [
+    "planets",
+    "distances"
+  ],
+  "chapters": [
+    {
+      "slug": "blackbody",
+      "title": "What colour is a hot star?",
+      "summary": "Find the peak of a thermal spectrum per unit wavelength and compare it with an observing band.",
+      "requires": [
+        "telescopes/exposure"
+      ]
+    },
+    {
+      "slug": "doppler",
+      "title": "Velocity from a spectral line",
+      "summary": "Measure a small radial velocity from a line shift and distinguish broadening from displacement.",
+      "requires": [
+        "light/blackbody"
+      ]
+    },
+    {
+      "slug": "magnitudes",
+      "title": "Why smaller magnitudes mean brighter stars",
+      "summary": "Compare fluxes in the same band, add unresolved light and convert back to magnitudes.",
+      "requires": [
+        "light/doppler"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1842,
+      "people": [
+        "Christian Doppler"
+      ],
+      "title": "Motion and frequency",
+      "detail": "Doppler proposed that relative motion changes the perceived frequency of waves. Spectroscopy eventually made small shifts measurable."
+    },
+    {
+      "year": 1856,
+      "people": [
+        "Norman Pogson"
+      ],
+      "title": "A numerical scale of magnitudes",
+      "detail": "Pogson proposed a brightness ratio of one hundred for a difference of five magnitudes."
+    },
+    {
+      "year": 1893,
+      "people": [
+        "Wilhelm Wien"
+      ],
+      "title": "The shift of a thermal spectrum",
+      "detail": "Wien derived a displacement law relating the spectrum of a thermal source to its temperature."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Radiation and Spectra](https://openstax.org/books/astronomy-2e/pages/5-summary)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "Thermal radiation, spectral lines and their origins."
+    },
+    {
+      "title": "[The Doppler Effect](https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "How to recognise the radial component of motion."
+    },
+    {
+      "title": "[The Brightness of Stars](https://openstax.org/books/astronomy-2e/pages/17-1-the-brightness-of-stars)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "Compare a physical flux with the historic magnitude convention."
+    }
+  ],
+  "overview": [
+    "A detector gives numbers in channels. A model lets you ask what set the broad maximum, what moved the absorption lines and how much energy arrived in a chosen band.",
+    "The three answers depend on different calibrations. Stretching the wavelength axis changes the inferred motion. Multiplying all fluxes by the same factor leaves a ratio intact. Comparing the two operations is a useful test of any data reduction."
+  ],
+  "outcomes": [
+    "Estimate temperature using a peak in a wavelength spectrum.",
+    "Explain why changing the spectral variable moves the peak.",
+    "Recover a low radial velocity with the correct sign.",
+    "Add light from unresolved stars using a common zero point."
+  ],
+  "tagline": "What survives the trip from a star to a detector?",
+  "summary": "Read three different features of the same beam of light. Its broad shape, fine structure and integrated brightness answer different physical questions."
+}

@@ -390,7 +390,7 @@ $$
 \frac{4}{\pi}\sum_{m=0}^{\infty}\cos(2m+1)x.
 $$
 
-The general term does not tend to $0$, so this series diverges at every $x$. On the open interval $(0, \pi)$, however, $f$ is the constant $1$, whose derivative is $0$. The differentiated series is not the derivative of the sum. Integration term by term is much safer: integrating [[#eq-square]] brings a factor $1/(2m+1)$ more, and the resulting series converges uniformly. If you need a derivative, differentiate $f$ on each smooth piece, and treat the jumps separately. Do not differentiate the series and hope.
+At $x=\pi/3$ the cosine factors repeat $\tfrac12,-1,\tfrac12$, so the terms fail to tend to zero. The differentiated series diverges there even though $f$ is constant on $(0,\pi)$. At $x=\pi/2$ every term vanishes. Convergence of the original series alone does not justify term-by-term differentiation. Integrating [[#eq-square]] instead introduces another factor $1/(2m+1)$, and the resulting series converges uniformly.
 :::
 
 ## Mean square: Parseval's theorem {#parseval}
@@ -536,9 +536,9 @@ In 1829 Peter Gustav Lejeune Dirichlet, writing in the *Journal für die reine u
 - On a period of $2\pi$ the series is $a_0/2 + \sum(a_n\cos nx + b_n\sin nx)$, with $a_n$ and $b_n$ given by [[#eq-an]] and [[#eq-bn]]. The constant term $a_0/2$ is the mean of $f$.
 - Orthogonality, [[#lem-orth]], is why those integrals pick out one coefficient at a time. A uniformly convergent trigonometric series has no other coefficients.
 - The square wave $f = \pm 1$ has series $(4/\pi)\sum_{m\ge 0}\sin((2m+1)x)/(2m+1)$. The sawtooth $f(x) = x$ has $2\sum (-1)^{n+1}\sin(nx)/n$. The absolute value has the cosine series [[#eq-abs]].
-- For a period $2L$, replace $n$ by $n\pi x/L$ and $\pi$ by $L$ in the coefficient integrals.
+- For a period $2L$, replace $nx$ by $n\pi x/L$ and $\pi$ by $L$ in the coefficient integrals.
 - At a jump the series converges to the average of the two one-sided limits. The partial sums overshoot by an amount that tends to about $8.95$ per cent of the jump and crowds the discontinuity. That is the Gibbs phenomenon.
-- Differentiating a Fourier series term by term can produce a series that diverges everywhere, even on a stretch where $f$ is constant.
+- Differentiating the square-wave series term by term gives a series that diverges except at $x=\pi/2+p\pi$ for integers $p$, where every term vanishes.
 - Parseval's identity [[#eq-parseval]] equates $(1/\pi)\int_{-\pi}^{\pi} f^2$ with $a_0^2/2 + \sum(a_n^2 + b_n^2)$. On the square wave both sides equal $2$.
 - The transform in this course is $\hat f(k) = \int f(x)e^{-ikx}\,\dd x$, with $1/(2\pi)$ on the inversion integral. The factor is $\Delta k/(2\pi) = 1/(2L)$ from the long-period limit.
 :::
@@ -651,37 +651,19 @@ This is the Leibniz series. The Fourier calculation did not assume the Leibniz s
 ::: hint
 Look at the general term of the differentiated series. A necessary condition for convergence of any series is that the general term tends to zero.
 :::
-Show that the series obtained by differentiating [[#eq-square]] term by term diverges at every real $x$. Explain why this does not contradict the fact that $f$ is differentiable, with derivative $0$, at every point of $(0, \pi)$.
+Show that the series obtained by differentiating [[#eq-square]] term by term converges exactly at $x=\pi/2+p\pi$, with $p$ an integer. Explain why this is consistent with $f'(x)=0$ throughout $(0,\pi)$.
 ::: solution
-Term-by-term differentiation of [[#eq-square]] produces $(4/\pi)\sum_{m=0}^{\infty}\cos((2m+1)x)$. Fix any real $x$. The terms of this series are $(4/\pi)\cos((2m+1)x)$. Suppose, for a contradiction at this particular $x$, that the terms tended to $0$. Cosine tends to $0$ along the odd multiples of $x$ only in special cases, but we do not need a special argument for each $x$: a series of real numbers converges only if its general term tends to $0$. Consider the subsequence of integers $m$ for which $(2m+1)x$ is close to a multiple of $2\pi$, if such a subsequence exists, and the complementary case.
-
-A uniform reason that covers every $x$ is slightly different, and it is the one to write down. The terms $(4/\pi)\cos((2m+1)x)$ fail to tend to $0$ because $\abs{\cos((2m+1)x)}$ does not tend to $0$. If it did, $\cos((2m+1)x) \to 0$. But then, using $\cos a - \cos b = -2\sin((a+b)/2)\sin((a-b)/2)$ is more work than necessary. Evaluate the candidate limit along the whole sequence. Note that
+The terms are $(4/\pi)\cos\theta_m$ with $\theta_m=(2m+1)x$. If the series converges, $\cos\theta_m\to0$, so $\abs{\sin\theta_m}\to1$. The angle addition formula gives
 
 $$
-\cos((2m+3)x) + \cos((2m+1)x) = 2\cos((2m+2)x)\cos x.
+\sin\theta_m\sin(2x)=\cos\theta_m\cos(2x)-\cos\theta_{m+1}.
 $$
 
-If both cosines on the left tended to $0$, the product $\cos((2m+2)x)\cos x$ would tend to $0$. This still leaves room when $\cos x = 0$. The clean necessary condition is easiest at a concrete point and then by a shift.
+The right side tends to zero. Taking absolute values shows that $\sin(2x)=0$. Hence $x$ must be an integer multiple of $\pi/2$.
 
-Take $x = 0$. The differentiated series is $(4/\pi)\sum 1$, whose terms equal $4/\pi$ and do not tend to $0$. So it diverges at $0$. Take a general $x$. If the terms tended to $0$ at $x$ and at $0$, that would not relate them. Instead observe that $\cos((2m+1)x)$ is the real part of $e^{i(2m+1)x} = e^{ix}(e^{2ix})^m$. This is a geometric sequence on the unit circle. A geometric sequence $r^m$ with $\abs{r} = 1$ tends to $0$ only if it is the zero sequence, which it is not. More elementarily: $\abs{e^{i(2m+1)x}} = 1$, but that controls the complex exponential, not the cosine.
+At $x=p\pi$ the cosines have absolute value one, so the series diverges. At $x=\pi/2+p\pi$ every cosine vanishes and the sum is zero. This proves the claim.
 
-The correct elementary statement is: the general term tends to $0$ only if $\cos((2m+1)x) \to 0$. Suppose $\cos\theta_m \to 0$ with $\theta_m = (2m+1)x$. Then $\sin^2\theta_m \to 1$. From the double-angle formula,
-
-$$
-\cos\theta_{m+1} = \cos(\theta_m + 2x) = \cos\theta_m\cos 2x - \sin\theta_m\sin 2x.
-$$
-
-If $\cos\theta_m \to 0$ and $\sin\theta_m$ stayed near $\pm 1$, the right-hand side would approach $\mp\sin 2x$, and the left-hand side would approach $0$, forcing $\sin 2x = 0$. So $x$ would be an integer multiple of $\pi/2$. Those special points can be checked by hand, and at a generic point the terms cannot tend to $0$.
-
-Checking the special points finishes the proof. If $x = p\pi$ with $p$ an integer, $\cos((2m+1)p\pi) = \cos((2m+1)p\pi) = (-1)^{(2m+1)p}$, whose absolute value is $1$, not tending to $0$. If $x = \pi/2 + p\pi$, then $(2m+1)x = (2m+1)\pi/2 + (2m+1)p\pi$, and $\cos((2m+1)\pi/2) = 0$. At $x = \pi/2$ the differentiated series has every term equal to $0$! So the differentiated series actually converges at $x = \pi/2$. The claim "diverges at every real $x$" is false.
-
-The honest theorem is narrower, and it is the one the calculation supports. At $x = 0$, and at every $x = p\pi$, the general term is $\pm 4/\pi$ and the differentiated series diverges. On $(0, \pi)$ the original square wave is differentiable with derivative $0$. In particular at $x = \pi/2$ the derivative is $0$, and the differentiated series happens to converge to $0$ there, while at a point such as $x = \pi/6$,
-
-$$
-\cos\frac{\pi}{6} = \frac{\sqrt{3}}{2},\qquad \cos\frac{3\pi}{6} = 0,\qquad \cos\frac{5\pi}{6} = -\frac{\sqrt{3}}{2},\qquad \cos\frac{7\pi}{6} = -\frac{\sqrt{3}}{2},\qquad \cos\frac{9\pi}{6} = 0,
-$$
-
-and the sequence of terms keeps returning to values of size $4/\pi \cdot \sqrt{3}/2$, so it does not tend to $0$. Hence the differentiated series diverges at $x = \pi/6$, a point at which $f'(x) = 0$. Divergence of the differentiated series at even one interior point is enough to forbid the habit of differentiating term by term. The derivative of the sum, on $(0, \pi)$, is the zero function, which has the Fourier series $0$, not the differentiated series. Term-by-term differentiation is not justified by convergence of the original series alone.
+On $(0,\pi)$ the original sum is the constant $1$, so its derivative is zero everywhere in that interval. The differentiated series diverges, for instance, at $x=\pi/3$. Convergence of the original series does not by itself allow us to interchange differentiation and summation.
 :::
 :::
 

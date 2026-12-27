@@ -1,0 +1,120 @@
+{
+  "slug": "features",
+  "title": "Image Features",
+  "full_title": "Edges, Corners and Scale",
+  "area": "structure",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "filters"
+  ],
+  "next": [
+    "matches",
+    "motion"
+  ],
+  "chapters": [
+    {
+      "slug": "gradient",
+      "title": "Measuring a local edge",
+      "summary": "Apply Sobel masks to a small intensity ramp and recover the edge normal from two signed responses.",
+      "requires": [
+        "filters/sharpen"
+      ]
+    },
+    {
+      "slug": "canny",
+      "title": "A thin connected edge",
+      "summary": "Suppress responses away from local peaks and connect weak edges to confident seeds with two thresholds.",
+      "requires": [
+        "features/gradient"
+      ]
+    },
+    {
+      "slug": "hough",
+      "title": "Voting for a line",
+      "summary": "Move a normal through a scatter of edge points and locate a peak in a discretised Hough accumulator.",
+      "requires": [
+        "features/canny"
+      ]
+    },
+    {
+      "slug": "corner",
+      "title": "Two directions of change",
+      "summary": "Accumulate gradient outer products and contrast a flat patch, a straight edge and a corner.",
+      "requires": [
+        "features/hough"
+      ]
+    },
+    {
+      "slug": "scale",
+      "title": "Finding the size of a blob",
+      "summary": "Sweep the width of a normalised Laplacian of Gaussian and locate the response maximum for a smooth blob.",
+      "requires": [
+        "features/corner"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1972,
+      "people": [
+        "Richard Duda",
+        "Peter Hart"
+      ],
+      "title": "Voting in normal coordinates",
+      "detail": "Duda and Hart described a form of the Hough transform in which a line is parameterised by normal angle and distance."
+    },
+    {
+      "year": 1986,
+      "people": [
+        "John Canny"
+      ],
+      "title": "Detection and localisation",
+      "detail": "Canny formulated criteria for finding edges, localising them accurately and avoiding multiple responses to the same edge."
+    },
+    {
+      "year": 1988,
+      "people": [
+        "Chris Harris",
+        "Mike Stephens"
+      ],
+      "title": "A corner and edge detector",
+      "detail": "Harris and Stephens used a matrix of local image derivatives to distinguish corner-like and edge-like regions."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Image Derivatives](https://visionbook.mit.edu/derivatives.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Discrete differences and the role of smoothing before differentiation."
+    },
+    {
+      "title": "[Straight line Hough transform](https://scikit-image.org/docs/stable/auto_examples/edges/plot_line_hough_transform.html)",
+      "authors": "scikit-image",
+      "note": "Inspect a parameter-space accumulator and the lines it predicts."
+    },
+    {
+      "title": "[A Combined Corner and Edge Detector](https://www.bmva.org/bmvc/1988/avc-88-023.html)",
+      "authors": "C. Harris & M. Stephens",
+      "note": "The original detector and its local shift model."
+    },
+    {
+      "title": "[Feature detection and description](https://scikit-image.org/docs/stable/api/skimage.feature.html)",
+      "authors": "scikit-image",
+      "note": "Compare edge, corner and scale-space blob detectors."
+    }
+  ],
+  "overview": [
+    "A gradient turns local brightness changes into a vector. Its direction tells us how to thin a thick band of responses. Its magnitude helps a two-threshold rule decide which weak responses deserve to survive.",
+    "A collection of gradients can describe geometry at several scales. Let points vote for a line, ask whether a patch varies in two independent directions and finally look for the blur scale that best matches a rounded feature."
+  ],
+  "outcomes": [
+    "Compute a Sobel gradient in image coordinates.",
+    "Thin an edge and trace weak responses linked to strong ones.",
+    "Interpret a peak in a Hough accumulator.",
+    "Use a structure tensor to predict local ambiguity.",
+    "Estimate blob size from a scale-normalised response."
+  ],
+  "tagline": "Edges tell us a direction. Corners give us a location.",
+  "summary": "From tiny intensity differences, construct indicators of edges, straight lines, corners and the sizes of smooth blobs."
+}

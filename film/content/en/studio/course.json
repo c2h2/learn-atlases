@@ -1,0 +1,119 @@
+{
+  "slug": "studio",
+  "title": "The Last Lamp",
+  "full_title": "The Last Lamp",
+  "area": "studio",
+  "level": 4,
+  "order": 150,
+  "prerequisites": [
+    "finish",
+    "staging",
+    "drawn",
+    "rig",
+    "composite"
+  ],
+  "next": [],
+  "tagline": "Build, test and deliver a 24-second film in six shots",
+  "chapters": [
+    {
+      "slug": "brief",
+      "title": "The pitch and its constraint",
+      "summary": "Check whether each necessary action is budgeted within a 576-frame brief.",
+      "requires": [
+        "finish/qc",
+        "staging/coverage",
+        "drawn/puppet",
+        "rig/curves",
+        "composite/render"
+      ]
+    },
+    {
+      "slug": "layouts",
+      "title": "Cut a route across the pier",
+      "summary": "Follow screen position across two views and predict where the eye lands.",
+      "requires": [
+        "studio/brief"
+      ]
+    },
+    {
+      "slug": "transfer",
+      "title": "The handover",
+      "summary": "Coordinate the cart, the travelling light and the beacon in the key shot.",
+      "requires": [
+        "studio/layouts"
+      ]
+    },
+    {
+      "slug": "review",
+      "title": "A screening with a question",
+      "summary": "Compare two cuts with a small audience and keep uncertainty visible.",
+      "requires": [
+        "studio/transfer"
+      ]
+    },
+    {
+      "slug": "master",
+      "title": "Deliver the six-shot film",
+      "summary": "Check a delivery report against the approved cut and protect the final hold.",
+      "requires": [
+        "studio/review"
+      ]
+    }
+  ],
+  "summary": "Complete a six-shot silent short about a cart, a ferry and a light that changes hands. Test a recut against a specific story question.",
+  "overview": [
+    "The approved cut runs exactly 576 frames. Start from the constraint, map the route across the pier and coordinate three events in the handover. Use the workshop to step through the actual drawings, save a competing cut and compare two timings.",
+    "Screen the versions with a question an audience can answer without knowing your intent. Finish with a report another person can verify against the downloaded film. Keep the artwork, shot lengths and rendered copy distinct so the project can be reopened."
+  ],
+  "outcomes": [
+    "Turn a pitch into a frame budget.",
+    "Preserve screen direction through a change of scale.",
+    "Coordinate launch, flight and arrival.",
+    "Interpret a small screening without overclaiming.",
+    "Reconcile an edit list and an exported file."
+  ],
+  "history": [
+    {
+      "year": 2008,
+      "title": "An open animated short",
+      "detail": "The Blender team released Big Buck Bunny. Comparing production materials with a finished short is a way to learn which work was shared across shots and which remained unique to one view."
+    },
+    {
+      "year": 2012,
+      "title": "Combining photography and animation",
+      "detail": "Tears of Steel used an open film project to explore visual effects on live-action footage. Camera, plate and digital object need a shared account of movement for such integration to survive a cut."
+    },
+    {
+      "year": 2021,
+      "title": "Publishing what an animation team learned",
+      "detail": "During production the Sprite Fright team shared notes on animation decisions. A useful wrap report explains the problem and the change an artist made so the next team can test the lesson."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Open film catalogue](https://studio.blender.org/films/)",
+      "authors": "Blender Studio",
+      "note": "Compare the scope and goals of different short productions."
+    },
+    {
+      "title": "[The visual effects project](https://mango.blender.org/about/)",
+      "authors": "Blender Foundation",
+      "note": "Identify what needs planning before a plate is photographed."
+    },
+    {
+      "title": "[Animation lessons from production](https://studio.blender.org/blog/sprite-fright-animation-tips-learned-hard-way/)",
+      "authors": "Blender Studio",
+      "note": "Find a production decision and the evidence that prompted it."
+    },
+    {
+      "title": "[Timeline structure](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "Map our small edit list to clips and ranges in a fuller editorial model."
+    },
+    {
+      "title": "[Confidence intervals for a proportion](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)",
+      "authors": "NIST / SEMATECH",
+      "note": "Follow the interval calculation and its sampling assumptions for a binary outcome."
+    }
+  ]
+}

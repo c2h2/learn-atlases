@@ -1,0 +1,83 @@
+{
+  "title": "模型评估",
+  "full_title": "在新场景中检验视觉系统",
+  "chapters": [
+    {
+      "title": "测试集可靠吗？",
+      "summary": "按图像或场景划分相关视图，统计同一场景同时出现在两边的频率。"
+    },
+    {
+      "title": "漏检的代价",
+      "summary": "在一批分类得分上调节阈值，比较精确率、召回率和决策代价。"
+    },
+    {
+      "title": "百分之八十意味着什么？",
+      "summary": "按预测概率分组，比较经验频率、校准误差与布里尔评分。"
+    },
+    {
+      "title": "场景比例发生变化",
+      "summary": "重新分配明暗场景的权重，观察组内表现没有改善时总体准确率如何变化。"
+    },
+    {
+      "title": "性能提升有多大不确定性？",
+      "summary": "按完整场景重采样配对结果，把观测提升与自助法区间比较。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Glenn Brier"
+      ],
+      "title": "给概率预报评分",
+      "detail": "布里尔提出利用预测概率与实际结果之间的平方差来检验概率预报。"
+    },
+    {
+      "people": [
+        "Bradley Efron"
+      ],
+      "title": "自助法",
+      "detail": "埃夫龙提出利用现有观测反复重采样，估计统计量的抽样分布。"
+    },
+    {
+      "people": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Weinberger"
+      ],
+      "title": "神经网络分类器的校准",
+      "detail": "郭等人研究了神经网络分类器的置信度与准确率之间的差异，并评估了温度缩放方法。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[按组随机划分](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html)",
+      "note": "按独立分组划分训练集与测试集。"
+    },
+    {
+      "title": "[现代神经网络的校准](https://proceedings.mlr.press/v70/guo17a.html)",
+      "note": "置信度估计与温度缩放。"
+    },
+    {
+      "title": "[数据偏差与分布偏移](https://visionbook.mit.edu/bias_and_shift.html)",
+      "note": "评估所针对的总体发生变化时会怎样。"
+    },
+    {
+      "title": "[自助法置信区间](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html)",
+      "note": "配对重采样与不同区间的构造方法。"
+    }
+  ],
+  "overview": [
+    "一百张照片可能只涉及五个不同场景。第一个实验用两种方法划分相关图像，统计测试集与训练集共享了多少场景。随后两个实验分别检验决策质量和预测概率的准确性。",
+    "即使各组上的表现完全不变，系统总分也可能改变。重新分配不同场景的权重，再按完整场景进行重采样，判断两个系统的实测差异有多稳定。"
+  ],
+  "outcomes": [
+    "确定划分数据和构造置信区间时的独立单位。",
+    "计算混淆矩阵并按给定代价选择阈值。",
+    "用分组频率与恰当评分规则检查概率校准。",
+    "区分场景构成变化与组内准确率变化。",
+    "构造配对百分位自助法区间，了解它的适用范围。"
+  ],
+  "tagline": "一个分数有多可信？",
+  "summary": "设计基于独立场景的测试，选择阈值，核查预测概率，并量化模型比较中的不确定性。"
+}

@@ -41,7 +41,7 @@ caption: Schematic coordinate for nucleophilic addition to a carbonyl (arbitrary
 ::: example The Grignard map {#ex-grignard-map}
 Give the carbonyl compound and the organometallic reagent for each target: (a) pentan-3-ol; (b) 2-phenylpropan-2-ol; (c) cyclohexylmethanol.
 ::: solution
-Disconnect the $\mathrm{C{-}C}$ bond next to the carbinol carbon and read backwards: alcohol ← alkoxide ← addition. (a) $\mathrm{CH_3CH_2CH(OH)CH_2CH_3}$ is a $2^\circ$ alcohol with two different ethyl-bearing halves: propanal + $\mathrm{CH_3CH_2MgBr}$ (or, symmetrically, ethanal + $\mathrm{CH_3CH_2CH_2MgBr}$ — two answers, pick the cheaper pair). (b) $\mathrm{PhC(OH)(CH_3)_2}$ is $3^\circ$: propanone + $\mathrm{PhMgBr}$, then aqueous workup (a $3^\circ$ alcohol with two identical methyls must come from a ketone plus the third group as Grignard). (c) A $1^\circ$ alcohol with one more carbon than its ring: formaldehyde + cyclohexylmagnesium bromide — the formaldehyde trick is the only way Grignard chemistry reaches $1^\circ$ alcohols.
+Disconnect the $\mathrm{C{-}C}$ bond next to the carbinol carbon and read backwards: alcohol ← alkoxide ← addition. (a) $\mathrm{CH_3CH_2CH(OH)CH_2CH_3}$ is a $2^\circ$ alcohol with two identical ethyl groups. Either disconnection gives propanal + $\mathrm{CH_3CH_2MgBr}$. Ethanal plus propylmagnesium bromide would give pentan-2-ol. (b) $\mathrm{PhC(OH)(CH_3)_2}$ is $3^\circ$: propanone + $\mathrm{PhMgBr}$, then aqueous workup (acetophenone plus methylmagnesium bromide gives the same alcohol). (c) A $1^\circ$ alcohol with one more carbon than its ring: formaldehyde + cyclohexylmagnesium bromide — among aldehydes and ketones only formaldehyde gives a $1^\circ$ alcohol by this addition.
 :::
 :::
 

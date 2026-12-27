@@ -1,0 +1,61 @@
+{
+  "title": "降雨与水流",
+  "full_title": "降雨、管流与调蓄",
+  "tagline": "沿场地与时间追踪水量",
+  "summary": "把雨深换成水量，将流量与管内流速联系起来，再逐步编制调蓄池的水量账。",
+  "overview": [
+    "一场短雨就可能让屋面汇集可观的水量。地表水量平衡告诉我们有多少水，管流计算则研究维持给定流量时，水流在较窄截面处要走多快。",
+    "调蓄池模型明确引入时间。逐立方米核对，可以看出平均雨量不大时为何也会溢流。实际排水研究还要用到降雨记录、水流演算、出口水力条件与现场核实。"
+  ],
+  "outcomes": [
+    "把汇水区上的毫米雨量换算成立方米水量。",
+    "按面积合并不同地表的径流比例。",
+    "用满管截面积和流量求平均流速。",
+    "核对累计入流、排水、蓄水和溢流。"
+  ],
+  "chapters": [
+    {
+      "title": "多少雨水进入排水口？",
+      "summary": "分别计算一场雨中绿地和屋面的径流量。"
+    },
+    {
+      "title": "管径收窄会怎样？",
+      "summary": "在流量一定时联系过水面积与平均流速。"
+    },
+    {
+      "title": "调蓄池为何会满？",
+      "summary": "逐时段更新蓄水量，核查整个过程的水量平衡。"
+    }
+  ],
+  "history": [
+    {
+      "title": "《流体动力学》",
+      "detail": "丹尼尔·伯努利发表关于流体运动的著作，探讨速度与压力等量之间的关系。"
+    },
+    {
+      "title": "城市暴雨模型",
+      "detail": "暴雨管理模型首次发布，把降雨、地表径流和排水网络联系起来。"
+    },
+    {
+      "title": "国家雨水计算器",
+      "detail": "美国环境保护署发布工具，用于比较不同场地处理方式产生的径流。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[流体动力学](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics)",
+      "authors": "OpenStax",
+      "note": "学习体积流量与连续性方程。"
+    },
+    {
+      "title": "[暴雨管理模型](https://www.epa.gov/water-research/storm-water-management-model-swmm)",
+      "authors": "US EPA",
+      "note": "对照实际排水模拟的过程与本课的简化水量账。"
+    },
+    {
+      "title": "[国家雨水计算器发布说明](https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/4dc74e69023f3ccf85257bb2005558e8.html)",
+      "authors": "US EPA",
+      "note": "了解计算器为何需要场地与降雨资料。"
+    }
+  ]
+}

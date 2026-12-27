@@ -1,0 +1,83 @@
+{
+  "slug": "water",
+  "title": "Water at home",
+  "full_title": "Water at home",
+  "area": "flow",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [],
+  "next": [
+    "climate"
+  ],
+  "tagline": "Mixing, pushing and lifting water without a motor",
+  "chapters": [
+    {
+      "slug": "tap",
+      "title": "How does a mixer tap work?",
+      "summary": "Follow two streams through a tap and use a heat balance to predict the outlet temperature.",
+      "requires": []
+    },
+    {
+      "slug": "jack",
+      "title": "How can a small piston lift a big load?",
+      "summary": "Compare pressure, force and movement in two cylinders connected by a liquid.",
+      "requires": [
+        "water/tap"
+      ]
+    },
+    {
+      "slug": "siphon",
+      "title": "Why can water flow over a rim?",
+      "summary": "Move the outlet of a filled tube and test which height drives a siphon.",
+      "requires": [
+        "water/jack"
+      ]
+    }
+  ],
+  "summary": "A mixer tap combines flows, a jack transmits pressure and a siphon trades a difference in height for motion.",
+  "overview": [
+    "Look at the outlet before looking inside. The temperature of the stream depends on how much water arrives from each branch. The distance a piston rises depends on the volume displaced at the other end.",
+    "In the siphon, compare the two ends and then visit the crest. The height at the top helps set the local pressure. The difference between the ends determines the available energy. Keep these roles separate when testing the model."
+  ],
+  "outcomes": [
+    "Find a mixed temperature from the flow rates.",
+    "Calculate a piston area ratio from diameters.",
+    "Balance displaced volumes.",
+    "Predict an ideal flow speed from height.",
+    "Explain the pressure drop at a siphon crest."
+  ],
+  "history": [
+    {
+      "year": 1663,
+      "title": "Liquids in equilibrium",
+      "detail": "Blaise Pascal’s work on the equilibrium of liquids appeared after his death. The transmission of applied pressure in a confined liquid is central to hydraulic machines."
+    },
+    {
+      "year": 1738,
+      "title": "Energy in a moving liquid",
+      "detail": "Daniel Bernoulli published Hydrodynamica. Its treatment of fluid motion helped connect pressure, height and speed along a flow."
+    },
+    {
+      "year": 1795,
+      "title": "The hydraulic press",
+      "detail": "Joseph Bramah patented a hydraulic press. Unequal piston areas allowed a modest input force to deliver a much larger pressing force over a shorter distance."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Pascal’s principle](https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle)",
+      "authors": "OpenStax",
+      "note": "See the role of area in a hydraulic lift."
+    },
+    {
+      "title": "[Bernoulli’s equation](https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation)",
+      "authors": "OpenStax",
+      "note": "Check the assumptions linking pressure, speed and elevation."
+    },
+    {
+      "title": "[Calorimetry](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry)",
+      "authors": "OpenStax",
+      "note": "Set up an energy balance for warm and cool water."
+    }
+  ]
+}

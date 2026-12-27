@@ -124,7 +124,7 @@ R &= \frac{m_{\mathrm{p}} v}{e B}
 \end{aligned}
 $$
 
-与数据位数相称，保留三位有效数字，$R = 1.57 \times 10^{-2}\,\mathrm{m}$，$\omega = 1.92 \times 10^{7}\,\mathrm{rad/s}$。周期为 $T = 2\pi/\omega = 3.27972 \times 10^{-7}\,\mathrm{s}$，保留三位有效数字即 $3.28 \times 10^{-7}\,\mathrm{s}$；普通频率为 $f = \omega/(2\pi) = 3.05 \times 10^{6}\,\mathrm{Hz}$。动能为 $\tfrac12 m_{\mathrm{p}} v^2 = 7.53 \times 10^{-17}\,\mathrm{J} = 470\,\mathrm{eV}$，其中 $1\,\mathrm{eV} = 1.602176634 \times 10^{-19}\,\mathrm{J}$。轨道直径只有一厘米半，而它每秒钟要走完约三百万圈。向心加速度为 $v^2/R = 5.75 \times 10^{12}\,\mathrm{m/s^2}$，比 $g$ 大的正是力比重力大的那个因子 $5.86 \times 10^{11}$。
+与数据位数相称，保留三位有效数字，$R = 1.57 \times 10^{-2}\,\mathrm{m}$，$\omega = 1.92 \times 10^{7}\,\mathrm{rad/s}$。周期为 $T = 2\pi/\omega = 3.27972 \times 10^{-7}\,\mathrm{s}$，保留三位有效数字即 $3.28 \times 10^{-7}\,\mathrm{s}$；普通频率为 $f = \omega/(2\pi) = 3.05 \times 10^{6}\,\mathrm{Hz}$。动能为 $\tfrac12 m_{\mathrm{p}} v^2 = 7.53 \times 10^{-17}\,\mathrm{J} = 470\,\mathrm{eV}$，其中 $1\,\mathrm{eV} = 1.602176634 \times 10^{-19}\,\mathrm{J}$。轨道半径约为一厘米半，而它每秒钟要走完约三百万圈。向心加速度为 $v^2/R = 5.75 \times 10^{12}\,\mathrm{m/s^2}$，比 $g$ 大的正是力比重力大的那个因子 $5.86 \times 10^{11}$。
 
 半径正比于 $v$，反比于 $B$。场不变而速率加倍，则 $R$ 加倍而 $\omega$ 不变。速率不变而磁场加倍，则 $R$ 减半而 $\omega$ 加倍。
 :::

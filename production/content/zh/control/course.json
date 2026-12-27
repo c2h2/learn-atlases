@@ -1,0 +1,70 @@
+{
+  "title": "动态处理",
+  "full_title": "控制电平和瞬态，保留演奏细节",
+  "chapters": [
+    {
+      "title": "读懂压缩曲线",
+      "summary": "让电平穿过硬拐点，从超过阈值的变化量核对压缩比。"
+    },
+    {
+      "title": "给瞬态留出空间",
+      "summary": "给短暂的电平跃升设置启动和释放时间，追踪实际增益衰减。"
+    },
+    {
+      "title": "让噪声门稳定开合",
+      "summary": "设置不同的开门和关门阈值及保持时间，统计起伏信号被截断的次数。"
+    },
+    {
+      "title": "用侧链腾出空间",
+      "summary": "用独立触发信号压低持续层，分开追踪检测通路与听到的信号。"
+    },
+    {
+      "title": "混合并行压缩通路",
+      "summary": "混合干声和压缩通路，检查补偿增益后的峰值与微弱细节。"
+    }
+  ],
+  "overview": [
+    "稳定测试电平能揭示静态曲线，短脉冲则暴露检测器和增益控制的响应时间。综合这两种观察，再判断压缩器是否漏过峰值或压平了起音。",
+    "区分触发判断的信号和实际受到增益改变的信号。噪声门可以保持状态，侧链可以让一个声部给另一个声部让位，并行返回则可以在保留干声的同时增加延续感。"
+  ],
+  "outcomes": [
+    "计算硬拐点压缩器超过阈值后的稳态增益衰减。",
+    "根据时间常数预测起音能保留多少。",
+    "为噪声门选择不同的开启和关闭阈值。",
+    "追踪控制信号，并检查并行混合的时间误差。"
+  ],
+  "history": [
+    {
+      "title": "Teletronix LA-2A",
+      "detail": "吉姆·劳伦斯在 LA-2 的基础上改制出光学电平控制放大器 LA-2A。"
+    },
+    {
+      "title": "1176 限幅器",
+      "detail": "初代 1176 在快速增益控制电路中使用场效应晶体管。"
+    },
+    {
+      "title": "1176LN 改版",
+      "detail": "1176 的 C 版开始使用表示低噪声的 LN 标记。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[压缩器](https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en/_shared/topics/plug_ref/compressor_r.html)",
+      "note": "对照传输曲线查看阈值、压缩比和时间控制。"
+    },
+    {
+      "title": "[Live 音频效果参考](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/)",
+      "note": "查看压缩器的侧链与噪声门的回差设置。"
+    },
+    {
+      "title": "[Teletronix LA-2A 的历史](https://help.uaudio.com/hc/en-us/articles/215779663-A-History-of-the-Teletronix-LA-2A-Leveling-Amplifier)",
+      "note": "了解光学器件为何会随输入内容改变响应。"
+    },
+    {
+      "title": "[2-1176 手册](https://media.uaudio.com/assetlibrary/2/-/2-1176_manual.pdf)",
+      "note": "查阅 1176 的工程发展史及时间控制。"
+    }
+  ],
+  "tagline": "决定动态处理器应改变哪些瞬间，放过哪些瞬间。",
+  "summary": "读懂压缩曲线，预测启动和释放的效果，让噪声门稳定工作，再搭建侧链与并行路径。"
+}

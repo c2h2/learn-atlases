@@ -1,0 +1,1257 @@
+{
+  "types": {
+    "batch": {
+      "file": "food",
+      "group": "measure",
+      "title": "From four bowls to seven",
+      "zh": "从四碗到七碗",
+      "desc": "Resize a sesame dressing and allow for the portion that stays in the bowl.",
+      "zh_desc": "换算芝麻酱汁的用量，给碗壁上的残留留出余量。",
+      "params": {
+        "bowls": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Portions",
+          "zh_label": "份数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Portions (1–12)",
+          "zh_desc": "份数（1–12）"
+        },
+        "loss": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "label": "Bowl residue",
+          "zh_label": "碗壁残留",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Bowl residue (0–50 g)",
+          "zh_desc": "碗壁残留（0–50 g）"
+        }
+      },
+      "example": "bowls: 7\nloss: 10"
+    },
+    "dilute": {
+      "file": "food",
+      "group": "measure",
+      "title": "Can you rescue a salty soup?",
+      "zh": "汤咸了怎样补救？",
+      "desc": "Add unsalted stock and compare the mass of salt with its share of the soup.",
+      "zh_desc": "加入无盐高汤，比较盐的质量和质量分数。",
+      "params": {
+        "salt": {
+          "type": "num",
+          "default": 6,
+          "min": 1,
+          "max": 12,
+          "step": 0.5,
+          "label": "Salt",
+          "zh_label": "盐",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Salt (1–12 g)",
+          "zh_desc": "盐（1–12 g）"
+        },
+        "extra": {
+          "type": "int",
+          "default": 200,
+          "min": 0,
+          "max": 600,
+          "step": 10,
+          "label": "Extra stock",
+          "zh_label": "加汤量",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Extra stock (0–600 g)",
+          "zh_desc": "加汤量（0–600 g）"
+        }
+      },
+      "example": "salt: 6\nextra: 200"
+    },
+    "tin": {
+      "file": "food",
+      "group": "measure",
+      "title": "A wider cake tin",
+      "zh": "换用更宽的蛋糕模",
+      "desc": "Compare two round tins and adjust batter volume to keep the depth steady.",
+      "zh_desc": "比较两个圆模，调节面糊体积使深度保持不变。",
+      "params": {
+        "diameter": {
+          "type": "int",
+          "default": 24,
+          "min": 12,
+          "max": 36,
+          "step": 1,
+          "label": "New diameter",
+          "zh_label": "新模直径",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "New diameter (12–36 cm)",
+          "zh_desc": "新模直径（12–36 cm）"
+        },
+        "volume": {
+          "type": "int",
+          "default": 1000,
+          "min": 300,
+          "max": 2400,
+          "step": 10,
+          "label": "Batter",
+          "zh_label": "面糊",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Batter (300–2400 mL)",
+          "zh_desc": "面糊（300–2400 mL）"
+        }
+      },
+      "example": "diameter: 24\nvolume: 1000"
+    },
+    "warm": {
+      "file": "food",
+      "group": "thermal",
+      "title": "Heating a pot of soup",
+      "zh": "加热一锅汤",
+      "desc": "Estimate the energy needed to warm a water-like soup and see why doubling a batch matters.",
+      "zh_desc": "估算给稀汤加热所需的能量，看看份量加倍有何影响。",
+      "params": {
+        "mass": {
+          "type": "num",
+          "default": 1,
+          "min": 0.25,
+          "max": 3,
+          "step": 0.25,
+          "label": "Soup",
+          "zh_label": "汤",
+          "unit": "kg",
+          "zh_unit": "kg",
+          "desc": "Soup (0.25–3 kg)",
+          "zh_desc": "汤（0.25–3 kg）"
+        },
+        "power": {
+          "type": "int",
+          "default": 1000,
+          "min": 200,
+          "max": 1800,
+          "step": 50,
+          "label": "Useful power",
+          "zh_label": "有效功率",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Useful power (200–1800 W)",
+          "zh_desc": "有效功率（200–1800 W）"
+        },
+        "rise": {
+          "type": "int",
+          "default": 40,
+          "min": 5,
+          "max": 65,
+          "step": 5,
+          "label": "Temperature rise",
+          "zh_label": "温升",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Temperature rise (5–65 °C)",
+          "zh_desc": "温升（5–65 °C）"
+        }
+      },
+      "example": "mass: 1\npower: 1000\nrise: 40"
+    },
+    "pan": {
+      "file": "food",
+      "group": "thermal",
+      "title": "Why a crowded pan cools",
+      "zh": "食材过多，锅为何降温",
+      "desc": "Balance the heat lost by a warm pan against the heat gained by a cold ingredient.",
+      "zh_desc": "比较锅放出的热和较凉食材吸收的热。",
+      "params": {
+        "metal": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.1,
+          "label": "Pan mass",
+          "zh_label": "锅重",
+          "unit": "kg",
+          "zh_unit": "kg",
+          "desc": "Pan mass (0.5–4 kg)",
+          "zh_desc": "锅重（0.5–4 kg）"
+        },
+        "food": {
+          "type": "int",
+          "default": 250,
+          "min": 50,
+          "max": 1000,
+          "step": 25,
+          "label": "Ingredient",
+          "zh_label": "食材",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Ingredient (50–1000 g)",
+          "zh_desc": "食材（50–1000 g）"
+        }
+      },
+      "example": "metal: 2\nfood: 250"
+    },
+    "centre": {
+      "file": "food",
+      "group": "thermal",
+      "title": "When the centre is still cool",
+      "zh": "当中心还是凉的",
+      "desc": "Compare temperature profiles across two slices with different thicknesses.",
+      "zh_desc": "比较两片厚度不同的食材内部温度分布。",
+      "params": {
+        "thick": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 40,
+          "step": 1,
+          "label": "Thickness",
+          "zh_label": "厚度",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Thickness (5–40 mm)",
+          "zh_desc": "厚度（5–40 mm）"
+        },
+        "time": {
+          "type": "int",
+          "default": 120,
+          "min": 0,
+          "max": 900,
+          "step": 10,
+          "label": "Elapsed time",
+          "zh_label": "经过时间",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Elapsed time (0–900 s)",
+          "zh_desc": "经过时间（0–900 s）"
+        }
+      },
+      "example": "thick: 20\ntime: 120"
+    },
+    "reduce": {
+      "file": "food",
+      "group": "thermal",
+      "title": "Reducing a tomato sauce",
+      "zh": "番茄酱收汁",
+      "desc": "Follow the solids as water leaves a simmering sauce and some vapour returns as droplets.",
+      "zh_desc": "追踪酱汁中的固形物，看蒸出的水分有多少凝结回锅。",
+      "params": {
+        "evap": {
+          "type": "int",
+          "default": 200,
+          "min": 0,
+          "max": 400,
+          "step": 10,
+          "label": "Water vaporised",
+          "zh_label": "汽化的水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Water vaporised (0–400 g)",
+          "zh_desc": "汽化的水（0–400 g）"
+        },
+        "back": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Condensed back",
+          "zh_label": "回流比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Condensed back (0–100 %)",
+          "zh_desc": "回流比例（0–100 %）"
+        }
+      },
+      "example": "evap: 200\nback: 25"
+    },
+    "boil": {
+      "file": "food",
+      "group": "thermal",
+      "title": "Boiling on a mountain",
+      "zh": "高山上的沸腾",
+      "desc": "Match water vapour pressure to the air above a pot and compare two boiling points.",
+      "zh_desc": "让水的饱和蒸气压与锅上方气压相等，比较两处的沸点。",
+      "params": {
+        "pressure": {
+          "type": "num",
+          "default": 80,
+          "min": 60,
+          "max": 105,
+          "step": 0.5,
+          "label": "Air pressure",
+          "zh_label": "气压",
+          "unit": "kPa",
+          "zh_unit": "kPa",
+          "desc": "Air pressure (60–105 kPa)",
+          "zh_desc": "气压（60–105 kPa）"
+        },
+        "temp": {
+          "type": "num",
+          "default": 90,
+          "min": 70,
+          "max": 102,
+          "step": 0.5,
+          "label": "Water temperature",
+          "zh_label": "水温",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Water temperature (70–102 °C)",
+          "zh_desc": "水温（70–102 °C）"
+        }
+      },
+      "example": "pressure: 80\ntemp: 90"
+    },
+    "ice": {
+      "file": "food",
+      "group": "thermal",
+      "title": "Why ice outlasts cold water",
+      "zh": "冰块为何比凉水更能降温",
+      "desc": "Balance warming and melting in a glass of unsweetened tea.",
+      "zh_desc": "计算无糖茶中冰的升温、融化与茶水的降温。",
+      "params": {
+        "tea": {
+          "type": "int",
+          "default": 25,
+          "min": 5,
+          "max": 65,
+          "step": 1,
+          "label": "Tea temperature",
+          "zh_label": "茶温",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Tea temperature (5–65 °C)",
+          "zh_desc": "茶温（5–65 °C）"
+        },
+        "ice": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 250,
+          "step": 5,
+          "label": "Ice at 0 °C",
+          "zh_label": "零度冰",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Ice at 0 °C (10–250 g)",
+          "zh_desc": "零度冰（10–250 g）"
+        }
+      },
+      "example": "tea: 25\nice: 60"
+    },
+    "rice": {
+      "file": "food",
+      "group": "cereal",
+      "title": "Where did the rice water go?",
+      "zh": "煮饭的水去哪儿了？",
+      "desc": "Separate water held by rice from water that escapes a pot or remains outside the grains.",
+      "zh_desc": "区分留在米饭中、散入空气中和米粒外的水。",
+      "params": {
+        "added": {
+          "type": "int",
+          "default": 260,
+          "min": 100,
+          "max": 380,
+          "step": 5,
+          "label": "Water added",
+          "zh_label": "加水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Water added (100–380 g)",
+          "zh_desc": "加水（100–380 g）"
+        },
+        "lost": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Steam loss",
+          "zh_label": "蒸发量",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Steam loss (0–100 g)",
+          "zh_desc": "蒸发量（0–100 g）"
+        }
+      },
+      "example": "added: 260\nlost: 30"
+    },
+    "slurry": {
+      "file": "food",
+      "group": "cereal",
+      "title": "A smooth cornflour sauce",
+      "zh": "如何勾出细滑的芡汁",
+      "desc": "Disperse starch in cool water, then track the swelling of granules in a sauce.",
+      "zh_desc": "先用凉水分散淀粉，再观察酱汁中颗粒的膨胀。",
+      "params": {
+        "starch": {
+          "type": "int",
+          "default": 10,
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "label": "Starch",
+          "zh_label": "淀粉",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Starch (2–20 g)",
+          "zh_desc": "淀粉（2–20 g）"
+        },
+        "water": {
+          "type": "int",
+          "default": 30,
+          "min": 10,
+          "max": 80,
+          "step": 5,
+          "label": "Slurry water",
+          "zh_label": "调浆用水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Slurry water (10–80 g)",
+          "zh_desc": "调浆用水（10–80 g）"
+        },
+        "swell": {
+          "type": "num",
+          "default": 1.7,
+          "min": 1,
+          "max": 2.5,
+          "step": 0.1,
+          "label": "Diameter ratio",
+          "zh_label": "粒径倍数",
+          "unit": "×",
+          "zh_unit": "×",
+          "desc": "Diameter ratio (1–2.5 ×)",
+          "zh_desc": "粒径倍数（1–2.5 ×）"
+        }
+      },
+      "example": "starch: 10\nwater: 30\nswell: 1.7"
+    },
+    "noodle": {
+      "file": "food",
+      "group": "cereal",
+      "title": "The weight of drained noodles",
+      "zh": "沥水后的面条有多重",
+      "desc": "Separate absorbed water, lost dry matter and the film of water clinging to noodles.",
+      "zh_desc": "把面条吸收的水、流失的干物质和表面水膜分别计算。",
+      "params": {
+        "uptake": {
+          "type": "int",
+          "default": 100,
+          "min": 20,
+          "max": 180,
+          "step": 5,
+          "label": "Water absorbed",
+          "zh_label": "吸入的水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Water absorbed (20–180 g)",
+          "zh_desc": "吸入的水（20–180 g）"
+        },
+        "loss": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Solids lost",
+          "zh_label": "流失固形物",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Solids lost (0–15 g)",
+          "zh_desc": "流失固形物（0–15 g）"
+        },
+        "film": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "label": "Surface water",
+          "zh_label": "表面水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Surface water (0–40 g)",
+          "zh_desc": "表面水（0–40 g）"
+        }
+      },
+      "example": "uptake: 100\nloss: 5\nfilm: 10"
+    },
+    "hydration": {
+      "file": "food",
+      "group": "cereal",
+      "title": "Water in a dumpling wrapper",
+      "zh": "饺子皮里的水",
+      "desc": "Read a flour-based formula and convert a target dough mass into flour and water.",
+      "zh_desc": "读懂以面粉为基准的配方，把面团总重换算成面粉和水。",
+      "params": {
+        "flour": {
+          "type": "int",
+          "default": 400,
+          "min": 100,
+          "max": 900,
+          "step": 10,
+          "label": "Flour",
+          "zh_label": "面粉",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Flour (100–900 g)",
+          "zh_desc": "面粉（100–900 g）"
+        },
+        "water": {
+          "type": "int",
+          "default": 50,
+          "min": 30,
+          "max": 90,
+          "step": 1,
+          "label": "Water",
+          "zh_label": "水",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Water (30–90 %)",
+          "zh_desc": "水（30–90 %）"
+        }
+      },
+      "example": "flour: 400\nwater: 50"
+    },
+    "crumb": {
+      "file": "food",
+      "group": "cereal",
+      "title": "How much of a loaf is air?",
+      "zh": "面包中有多少空气？",
+      "desc": "Cut a virtual loaf and relate its density to the fraction occupied by air cells.",
+      "zh_desc": "切开虚拟面包，观察密度与气孔所占体积分数的关系。",
+      "params": {
+        "volume": {
+          "type": "int",
+          "default": 1200,
+          "min": 500,
+          "max": 2200,
+          "step": 50,
+          "label": "Loaf volume",
+          "zh_label": "面包体积",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Loaf volume (500–2200 mL)",
+          "zh_desc": "面包体积（500–2200 mL）"
+        },
+        "mass": {
+          "type": "int",
+          "default": 360,
+          "min": 200,
+          "max": 500,
+          "step": 10,
+          "label": "Baked mass",
+          "zh_label": "烤后质量",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Baked mass (200–500 g)",
+          "zh_desc": "烤后质量（200–500 g）"
+        }
+      },
+      "example": "volume: 1200\nmass: 360"
+    },
+    "folds": {
+      "file": "food",
+      "group": "cereal",
+      "title": "Counting the layers in puff pastry",
+      "zh": "数一数酥皮的层次",
+      "desc": "Fold and roll one butter layer to see what changes and what stays constant.",
+      "zh_desc": "把一层黄油反复折叠、擀开，分清变化量和守恒量。",
+      "params": {
+        "folds": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Turns",
+          "zh_label": "折叠次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Turns (0–6)",
+          "zh_desc": "折叠次数（0–6）"
+        },
+        "parts": {
+          "type": "int",
+          "default": 3,
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "label": "Parts per turn",
+          "zh_label": "每次折成几层",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Parts per turn (2–4)",
+          "zh_desc": "每次折成几层（2–4）"
+        },
+        "butter": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 0.5,
+          "label": "Total butter depth",
+          "zh_label": "黄油总厚度",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Total butter depth (1–6 mm)",
+          "zh_desc": "黄油总厚度（1–6 mm）"
+        }
+      },
+      "example": "folds: 3\nparts: 3\nbutter: 3"
+    },
+    "custard": {
+      "file": "food",
+      "group": "protein",
+      "title": "A custard that coats a spoon",
+      "zh": "能挂勺的蛋奶糊",
+      "desc": "Track egg protein in a diluted custard and distinguish unfolding from network formation.",
+      "zh_desc": "追踪稀释后的蛋奶糊中来自鸡蛋的蛋白质，区分展开与成网。",
+      "params": {
+        "egg": {
+          "type": "int",
+          "default": 100,
+          "min": 30,
+          "max": 180,
+          "step": 10,
+          "label": "Egg mixture",
+          "zh_label": "蛋液",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Egg mixture (30–180 g)",
+          "zh_desc": "蛋液（30–180 g）"
+        },
+        "milk": {
+          "type": "int",
+          "default": 300,
+          "min": 100,
+          "max": 600,
+          "step": 10,
+          "label": "Added milk",
+          "zh_label": "牛奶",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Added milk (100–600 g)",
+          "zh_desc": "牛奶（100–600 g）"
+        },
+        "links": {
+          "type": "int",
+          "default": 55,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Connections",
+          "zh_label": "连接比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Connections (0–100 %)",
+          "zh_desc": "连接比例（0–100 %）"
+        }
+      },
+      "example": "egg: 100\nmilk: 300\nlinks: 55"
+    },
+    "tofu": {
+      "file": "food",
+      "group": "protein",
+      "title": "Why pressed tofu weighs less",
+      "zh": "豆腐压过后为何变轻",
+      "desc": "Follow solids and water from soy milk to curds, whey and pressed tofu.",
+      "zh_desc": "从豆浆到豆花、黄浆水和压制豆腐，逐步追踪固形物与水。",
+      "params": {
+        "capture": {
+          "type": "int",
+          "default": 80,
+          "min": 40,
+          "max": 100,
+          "step": 5,
+          "label": "Solids retained",
+          "zh_label": "固形物保留率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Solids retained (40–100 %)",
+          "zh_desc": "固形物保留率（40–100 %）"
+        },
+        "moist": {
+          "type": "int",
+          "default": 75,
+          "min": 55,
+          "max": 90,
+          "step": 1,
+          "label": "Water in tofu",
+          "zh_label": "豆腐含水率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Water in tofu (55–90 %)",
+          "zh_desc": "豆腐含水率（55–90 %）"
+        }
+      },
+      "example": "capture: 80\nmoist: 75"
+    },
+    "jelly": {
+      "file": "food",
+      "group": "protein",
+      "title": "A spoon test for jelly",
+      "zh": "果冻的压勺试验",
+      "desc": "Compare soft gels under the same load and separate a material property from sample geometry.",
+      "zh_desc": "在相同载荷下比较软凝胶，分清材料性质和样品形状的影响。",
+      "params": {
+        "force": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0,
+          "max": 1,
+          "step": 0.05,
+          "label": "Load",
+          "zh_label": "载荷",
+          "unit": "N",
+          "zh_unit": "N",
+          "desc": "Load (0–1 N)",
+          "zh_desc": "载荷（0–1 N）"
+        },
+        "area": {
+          "type": "int",
+          "default": 10,
+          "min": 4,
+          "max": 20,
+          "step": 1,
+          "label": "Contact area",
+          "zh_label": "接触面积",
+          "unit": "cm²",
+          "zh_unit": "cm²",
+          "desc": "Contact area (4–20 cm²)",
+          "zh_desc": "接触面积（4–20 cm²）"
+        },
+        "modulus": {
+          "type": "int",
+          "default": 20,
+          "min": 10,
+          "max": 60,
+          "step": 1,
+          "label": "Stiffness modulus",
+          "zh_label": "弹性模量",
+          "unit": "kPa",
+          "zh_unit": "kPa",
+          "desc": "Stiffness modulus (10–60 kPa)",
+          "zh_desc": "弹性模量（10–60 kPa）"
+        }
+      },
+      "example": "force: 0.5\narea: 10\nmodulus: 20"
+    },
+    "drops": {
+      "file": "food",
+      "group": "interface",
+      "title": "Why a dressing needs an emulsifier",
+      "zh": "沙拉汁为什么需要乳化剂",
+      "desc": "Break oil into smaller spheres and estimate the new surface an emulsifier must cover.",
+      "zh_desc": "把油分成更小的球滴，估算乳化剂需要覆盖的界面。",
+      "params": {
+        "oil": {
+          "type": "int",
+          "default": 30,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Oil",
+          "zh_label": "油",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Oil (5–100 mL)",
+          "zh_desc": "油（5–100 mL）"
+        },
+        "radius": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Drop radius",
+          "zh_label": "油滴半径",
+          "unit": "µm",
+          "zh_unit": "µm",
+          "desc": "Drop radius (5–100 µm)",
+          "zh_desc": "油滴半径（5–100 µm）"
+        }
+      },
+      "example": "oil: 30\nradius: 20"
+    },
+    "cream": {
+      "file": "food",
+      "group": "interface",
+      "title": "An oil layer rises",
+      "zh": "上浮的油滴",
+      "desc": "Compare the rise of isolated droplets in thin and thick liquids.",
+      "zh_desc": "比较单个小油滴在不同黏度液体中的上浮速度。",
+      "params": {
+        "radius": {
+          "type": "int",
+          "default": 10,
+          "min": 2,
+          "max": 40,
+          "step": 1,
+          "label": "Radius",
+          "zh_label": "半径",
+          "unit": "µm",
+          "zh_unit": "µm",
+          "desc": "Radius (2–40 µm)",
+          "zh_desc": "半径（2–40 µm）"
+        },
+        "visc": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "label": "Viscosity",
+          "zh_label": "黏度",
+          "unit": "mPa·s",
+          "zh_unit": "mPa·s",
+          "desc": "Viscosity (1–50 mPa·s)",
+          "zh_desc": "黏度（1–50 mPa·s）"
+        },
+        "time": {
+          "type": "int",
+          "default": 20,
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "label": "Elapsed time",
+          "zh_label": "经过时间",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Elapsed time (1–60 min)",
+          "zh_desc": "经过时间（1–60 min）"
+        }
+      },
+      "example": "radius: 10\nvisc: 5\ntime: 20"
+    },
+    "foam": {
+      "file": "food",
+      "group": "interface",
+      "title": "How airy is whipped cream?",
+      "zh": "奶油打进了多少空气？",
+      "desc": "Use the weight of a fixed volume to distinguish overrun from the air fraction.",
+      "zh_desc": "用等体积样品的质量区分膨胀率与空气体积分数。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 200,
+          "min": 100,
+          "max": 400,
+          "step": 10,
+          "label": "Initial cream",
+          "zh_label": "初始奶油",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Initial cream (100–400 mL)",
+          "zh_desc": "初始奶油（100–400 mL）"
+        },
+        "air": {
+          "type": "int",
+          "default": 300,
+          "min": 0,
+          "max": 600,
+          "step": 10,
+          "label": "Air added",
+          "zh_label": "充入空气",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Air added (0–600 mL)",
+          "zh_desc": "充入空气（0–600 mL）"
+        }
+      },
+      "example": "base: 200\nair: 300"
+    },
+    "syrup": {
+      "file": "food",
+      "group": "sugar",
+      "title": "When syrup starts to crystallise",
+      "zh": "糖浆何时开始结晶",
+      "desc": "Use a solubility limit to distinguish a clear supersaturated syrup from its equilibrium state.",
+      "zh_desc": "借助溶解度区分澄清的过饱和糖浆与平衡状态。",
+      "params": {
+        "sugar": {
+          "type": "int",
+          "default": 240,
+          "min": 80,
+          "max": 320,
+          "step": 5,
+          "label": "Sucrose",
+          "zh_label": "蔗糖",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Sucrose (80–320 g)",
+          "zh_desc": "蔗糖（80–320 g）"
+        },
+        "water": {
+          "type": "int",
+          "default": 100,
+          "min": 50,
+          "max": 150,
+          "step": 5,
+          "label": "Water",
+          "zh_label": "水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Water (50–150 g)",
+          "zh_desc": "水（50–150 g）"
+        },
+        "progress": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Excess crystallised",
+          "zh_label": "过量糖的结晶比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Excess crystallised (0–100 %)",
+          "zh_desc": "过量糖的结晶比例（0–100 %）"
+        }
+      },
+      "example": "sugar: 240\nwater: 100\nprogress: 50"
+    },
+    "chocolate": {
+      "file": "food",
+      "group": "sugar",
+      "title": "The snap of tempered chocolate",
+      "zh": "调温巧克力为何脆响",
+      "desc": "Study the crystal seeds in a chocolate blend and why a heat balance alone cannot predict gloss.",
+      "zh_desc": "观察巧克力混合物中的晶种，理解为何只靠热量平衡无法预测光泽。",
+      "params": {
+        "seeds": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 120,
+          "step": 5,
+          "label": "Seed chocolate",
+          "zh_label": "晶种巧克力",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Seed chocolate (0–120 g)",
+          "zh_desc": "晶种巧克力（0–120 g）"
+        },
+        "solid": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Surviving seed fat",
+          "zh_label": "保留的晶种脂肪",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Surviving seed fat (0–100 %)",
+          "zh_desc": "保留的晶种脂肪（0–100 %）"
+        }
+      },
+      "example": "seeds: 50\nsolid: 40"
+    },
+    "brown": {
+      "file": "food",
+      "group": "sugar",
+      "title": "A brown crust and a dark caramel",
+      "zh": "褐色外皮与深色焦糖",
+      "desc": "Separate the roles of amino groups, reducing sugars and a dry surface in browning.",
+      "zh_desc": "辨别氨基、还原糖和干燥表面在褐变中的作用。",
+      "params": {
+        "water": {
+          "type": "num",
+          "default": 4,
+          "min": 0,
+          "max": 15,
+          "step": 0.5,
+          "label": "Surface water",
+          "zh_label": "表面水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Surface water (0–15 g)",
+          "zh_desc": "表面水（0–15 g）"
+        },
+        "power": {
+          "type": "int",
+          "default": 300,
+          "min": 100,
+          "max": 800,
+          "step": 10,
+          "label": "Useful power",
+          "zh_label": "有效功率",
+          "unit": "W",
+          "zh_unit": "W",
+          "desc": "Useful power (100–800 W)",
+          "zh_desc": "有效功率（100–800 W）"
+        },
+        "time": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Time",
+          "zh_label": "时间",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Time (0–180 s)",
+          "zh_desc": "时间（0–180 s）"
+        }
+      },
+      "example": "water: 4\npower: 300\ntime: 60"
+    },
+    "blend": {
+      "file": "food",
+      "group": "sensory",
+      "title": "Balancing sweet and sour",
+      "zh": "如何调节酸甜平衡",
+      "desc": "Blend two juices and compare a sugar-to-acid ratio with the separate concentrations.",
+      "zh_desc": "混合两种果汁，比较糖酸比与糖、酸各自的浓度。",
+      "params": {
+        "fruit": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Juice A",
+          "zh_label": "果汁甲",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Juice A (0–100 %)",
+          "zh_desc": "果汁甲（0–100 %）"
+        },
+        "water": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 200,
+          "step": 10,
+          "label": "Added water",
+          "zh_label": "另加清水",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Added water (0–200 g)",
+          "zh_desc": "另加清水（0–200 g）"
+        }
+      },
+      "example": "fruit: 50\nwater: 0"
+    },
+    "aroma": {
+      "file": "food",
+      "group": "sensory",
+      "title": "Where does the aroma go?",
+      "zh": "香气去了哪里？",
+      "desc": "Follow a model aroma compound as it partitions between oil, water and the air in a jar.",
+      "zh_desc": "追踪一种假想香气物质在罐内油、水和空气之间的分配。",
+      "params": {
+        "oil": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "label": "Oil in liquid",
+          "zh_label": "油的体积分数",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Oil in liquid (0–80 %)",
+          "zh_desc": "油的体积分数（0–80 %）"
+        },
+        "affinity": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 30,
+          "step": 1,
+          "label": "Oil/water ratio",
+          "zh_label": "油水分配系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Oil/water ratio (1–30)",
+          "zh_desc": "油水分配系数（1–30）"
+        },
+        "air": {
+          "type": "int",
+          "default": 100,
+          "min": 20,
+          "max": 400,
+          "step": 10,
+          "label": "Air space",
+          "zh_label": "顶空体积",
+          "unit": "mL",
+          "zh_unit": "mL",
+          "desc": "Air space (20–400 mL)",
+          "zh_desc": "顶空体积（20–400 mL）"
+        }
+      },
+      "example": "oil: 20\naffinity: 10\nair: 100"
+    },
+    "saltiness": {
+      "file": "food",
+      "group": "sensory",
+      "title": "When a difference is noticeable",
+      "zh": "多大的差别能尝出来？",
+      "desc": "Use a model tasting panel to separate discrimination from a preference.",
+      "zh_desc": "利用模拟品评小组，区分能否辨别和个人偏好。",
+      "params": {
+        "base": {
+          "type": "num",
+          "default": 0.8,
+          "min": 0.2,
+          "max": 1.5,
+          "step": 0.1,
+          "label": "Reference salt",
+          "zh_label": "参照盐浓度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Reference salt (0.2–1.5 %)",
+          "zh_desc": "参照盐浓度（0.2–1.5 %）"
+        },
+        "change": {
+          "type": "num",
+          "default": 0.12,
+          "min": 0,
+          "max": 0.5,
+          "step": 0.01,
+          "label": "Increase",
+          "zh_label": "增加量",
+          "unit": "points",
+          "zh_unit": "百分点",
+          "desc": "Increase (0–0.5 points)",
+          "zh_desc": "增加量（0–0.5 百分点）"
+        }
+      },
+      "example": "base: 0.8\nchange: 0.12"
+    },
+    "roast": {
+      "file": "food",
+      "group": "sensory",
+      "title": "Should you cut the potatoes smaller?",
+      "zh": "土豆要切得更小吗？",
+      "desc": "Divide a fixed block into cubes and separate exposed surface from room on the tray.",
+      "zh_desc": "把固定大小的土豆块切成方丁，区分暴露面积与烤盘占地。",
+      "params": {
+        "cuts": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Divisions per edge",
+          "zh_label": "每边等分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Divisions per edge (1–6)",
+          "zh_desc": "每边等分数（1–6）"
+        },
+        "gap": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0,
+          "max": 1,
+          "step": 0.1,
+          "label": "Gap between cubes",
+          "zh_label": "方块间距",
+          "unit": "cm",
+          "zh_unit": "cm",
+          "desc": "Gap between cubes (0–1 cm)",
+          "zh_desc": "方块间距（0–1 cm）"
+        }
+      },
+      "example": "cuts: 3\ngap: 0.5"
+    },
+    "paired": {
+      "file": "food",
+      "group": "sensory",
+      "title": "Comparing two pancake batters",
+      "zh": "比较两份薄饼面糊",
+      "desc": "Pair samples by pan and see how a hot spot can masquerade as a recipe effect.",
+      "zh_desc": "按锅面位置配对，看看局部高温如何被误当作配方效果。",
+      "params": {
+        "effect": {
+          "type": "num",
+          "default": 1,
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "label": "Recipe change",
+          "zh_label": "配方效应",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Recipe change (-5–5 mm)",
+          "zh_desc": "配方效应（-5–5 mm）"
+        },
+        "hot": {
+          "type": "num",
+          "default": 3,
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "label": "Position effect",
+          "zh_label": "位置效应",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Position effect (-5–5 mm)",
+          "zh_desc": "位置效应（-5–5 mm）"
+        },
+        "share": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "B on warm side",
+          "zh_label": "乙在热侧次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "B on warm side (0–8)",
+          "zh_desc": "乙在热侧次数（0–8）"
+        }
+      },
+      "example": "effect: 1\nhot: 3\nshare: 6"
+    },
+    "triangle": {
+      "file": "food",
+      "group": "sensory",
+      "title": "Can anyone tell the samples apart?",
+      "zh": "真的尝得出差别吗？",
+      "desc": "Run a triangle test on paper and ask how often guessing would give at least this many correct picks.",
+      "zh_desc": "模拟三点检验，计算仅凭猜测答对至少这么多次的概率。",
+      "params": {
+        "panel": {
+          "type": "int",
+          "default": 12,
+          "min": 6,
+          "max": 30,
+          "step": 1,
+          "label": "Assessors",
+          "zh_label": "品评人数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Assessors (6–30)",
+          "zh_desc": "品评人数（6–30）"
+        },
+        "right": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "label": "Correct picks",
+          "zh_label": "答对人数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Correct picks (0–30)",
+          "zh_desc": "答对人数（0–30）"
+        }
+      },
+      "example": "panel: 12\nright: 8"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "optim",
+  "title": "Optimiser mechanics",
+  "full_title": "Optimiser mechanics",
+  "area": "learning",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "loss"
+  ],
+  "next": [
+    "precision",
+    "adapt"
+  ],
+  "tagline": "Reproduce the update one state variable at a time",
+  "chapters": [
+    {
+      "slug": "descent",
+      "title": "Gradient descent in two directions",
+      "summary": "Walk an anisotropic quadratic and separate slow progress from divergence.",
+      "requires": [
+        "loss/reduce"
+      ]
+    },
+    {
+      "slug": "moment",
+      "title": "Inside an Adam step",
+      "summary": "Follow first and second moments through a gradient sign change.",
+      "requires": [
+        "optim/descent"
+      ]
+    },
+    {
+      "slug": "decay",
+      "title": "Decoupled weight decay",
+      "summary": "Isolate the shrinkage term under a changing effective learning rate.",
+      "requires": [
+        "optim/moment"
+      ]
+    },
+    {
+      "slug": "warmup",
+      "title": "Warmup and cosine decay",
+      "summary": "Align a schedule to completed updates and read the value at a restart.",
+      "requires": [
+        "optim/decay"
+      ]
+    },
+    {
+      "slug": "clip",
+      "title": "Clipping after accumulation",
+      "summary": "Clip a vector by length and compare it with clipping each component independently.",
+      "requires": [
+        "optim/warmup"
+      ]
+    }
+  ],
+  "summary": "An optimiser has memory. Two identical gradients can produce different updates when their histories differ.",
+  "overview": [
+    "First choose a step on a curved surface where the answer is known. Introduce two moving moments and watch the effect of a reversal. Isolate the difference between an adaptive penalty gradient and a direct shrinkage of the parameter.",
+    "End with two pieces of code often placed outside the optimiser. A schedule determines the scale used for a particular update. A norm limit constrains a gradient before the optimiser transforms it. Log these events on the same clock."
+  ],
+  "outcomes": [
+    "Find the stable range on a quadratic.",
+    "Reconstruct the first Adam update.",
+    "Isolate decoupled decay.",
+    "Recover a schedule from a counter.",
+    "Test the direction of a clipped vector."
+  ],
+  "history": [
+    {
+      "year": 2012,
+      "title": "Bounding a gradient norm",
+      "detail": "Pascanu and colleagues analysed exploding gradients in recurrent networks and described a norm-based clipping rule. The input to the update changes when the norm exceeds a threshold."
+    },
+    {
+      "year": 2014,
+      "title": "Estimating two moments",
+      "detail": "Kingma and Ba introduced Adam in a preprint. It combines moving estimates of the gradient and squared gradient with a correction for starting those estimates at zero."
+    },
+    {
+      "year": 2016,
+      "title": "Cosine schedules and restarts",
+      "detail": "Loshchilov and Hutter described a stochastic gradient method with warm restarts. A single cosine segment is also useful for studying endpoint conventions."
+    },
+    {
+      "year": 2017,
+      "title": "Separating weight shrinkage",
+      "detail": "The work on decoupled weight decay showed why an L2 penalty and direct shrinkage can have different effects in adaptive optimisers."
+    }
+  ],
+  "references": [
+    {
+      "title": "[On the difficulty of training Recurrent Neural Networks](https://arxiv.org/abs/1211.5063)",
+      "authors": "Razvan Pascanu et al.",
+      "note": "Follow the argument for rescaling the whole gradient.",
+      "year": 2012
+    },
+    {
+      "title": "[Adam](https://arxiv.org/abs/1412.6980)",
+      "authors": "Diederik P. Kingma & Jimmy Ba",
+      "note": "Reproduce the moment updates including their initial bias correction.",
+      "year": 2014
+    },
+    {
+      "title": "[SGDR](https://arxiv.org/abs/1608.03983)",
+      "authors": "Ilya Loshchilov & Frank Hutter",
+      "note": "Draw one cosine segment with its endpoint values.",
+      "year": 2016
+    },
+    {
+      "title": "[Decoupled Weight Decay Regularization](https://arxiv.org/abs/1711.05101)",
+      "authors": "Ilya Loshchilov & Frank Hutter",
+      "note": "Compare the position of the decay term in the two algorithms.",
+      "year": 2017
+    },
+    {
+      "title": "[Accurate, Large Minibatch SGD](https://arxiv.org/abs/1706.02677)",
+      "authors": "Priya Goyal et al.",
+      "note": "Review gradual warmup in the original vision experiment.",
+      "year": 2017
+    }
+  ]
+}

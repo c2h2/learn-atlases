@@ -1,0 +1,71 @@
+{
+  "title": "室内声学",
+  "full_title": "直达声、反射声与混响",
+  "tagline": "移动座位，追踪反射，估算余音",
+  "summary": "追踪声音从声源到听者的直达路径和反射路径，估算声能在房间中停留的时间。",
+  "overview": [
+    "音乐厅里的一个座位会先后接收到直达波、几次较强的早期反射以及大量密集的后续反射。各部分适合采用不同的模型。我们从紧凑声源发出的直达波开始，追踪声能怎样散开。",
+    "把声源沿墙面作镜像，可以得到一条反射路径和相应的延迟。反射路径多得难以计数时，就要改用统计模型。利用房间的体积和吸声量可以估算混响时间，也要判断这一估算何时不再可靠。"
+  ],
+  "outcomes": [
+    "分别计算声压和声强随距离的变化。",
+    "用镜像声源法构造镜面反射路径。",
+    "把路程差换算成时延和各频率下的相位差。",
+    "按频带估计混响，说明赛宾公式所依赖的假设。"
+  ],
+  "chapters": [
+    {
+      "title": "离声源远一倍",
+      "summary": "追踪同样的声功率怎样穿过越来越大的球面，计算直达声级。"
+    },
+    {
+      "title": "绕路而来的声音",
+      "summary": "作出墙后的镜像声源，求额外的传播时间，预测第一次相消的频率。"
+    },
+    {
+      "title": "声源停止之后",
+      "summary": "考察声级衰减 60 dB 的过程，估算扩散声场中吸声量的影响。"
+    }
+  ],
+  "history": [
+    {
+      "title": "波士顿交响乐厅开幕",
+      "detail": "波士顿交响乐厅开幕。赛宾把自己对混响的研究成果用于这座音乐厅的设计。",
+      "people": [
+        "华莱士·赛宾"
+      ]
+    },
+    {
+      "title": "吸声较强的房间",
+      "detail": "艾林在研究强吸声房间混响的论文中，根据多次反射后保留的能量建立模型。",
+      "people": [
+        "卡尔·艾林"
+      ]
+    },
+    {
+      "title": "比较音乐厅",
+      "detail": "《音乐、声学与建筑》对照呈现音乐厅的建筑描述、声学测量与听觉评价。",
+      "people": [
+        "利奥·贝拉内克"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[室内声学基础](https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/Acoustics/01%3A_Fundamentals/1.02%3A_Fundamentals_of_Room_Acoustics)",
+      "note": "学习衰减时间的定义与吸声量估算。"
+    },
+    {
+      "title": "[交响乐厅的历史](https://www.bso.org/symphony-hall/about/history)",
+      "note": "了解混响研究怎样走进建筑设计。"
+    },
+    {
+      "title": "[音乐、声学与建筑](https://www.si.edu/object/music-acoustics-architecture%3Asiris_sil_25719)",
+      "note": "通过书目记录查找音乐厅的比较研究。"
+    },
+    {
+      "title": "[声音](https://openstax.org/books/university-physics-volume-1/pages/17-summary)",
+      "note": "复习功率、强度与声级的关系。"
+    }
+  ]
+}

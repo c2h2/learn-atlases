@@ -1,0 +1,103 @@
+{
+  "slug": "planning",
+  "title": "Production planning",
+  "full_title": "Production planning",
+  "area": "development",
+  "level": 1,
+  "order": 30,
+  "prerequisites": [
+    "boards"
+  ],
+  "next": [
+    "sound"
+  ],
+  "tagline": "Turn a storyboard into tasks, dependencies and approved material",
+  "chapters": [
+    {
+      "slug": "breakdown",
+      "title": "Break down a scene",
+      "summary": "Map cast, props and backgrounds to the shots that need them.",
+      "requires": [
+        "boards/animatic"
+      ]
+    },
+    {
+      "slug": "schedule",
+      "title": "Shoot by setup",
+      "summary": "Compare shooting in story order with batching by camera and light setup.",
+      "requires": [
+        "planning/breakdown"
+      ]
+    },
+    {
+      "slug": "budget",
+      "title": "Time, money and contingency",
+      "summary": "Build a cost estimate from crew days, rentals and a reserve.",
+      "requires": [
+        "planning/schedule"
+      ]
+    },
+    {
+      "slug": "assets",
+      "title": "Permissions and versions",
+      "summary": "Filter a shot list using independent approval and revision states.",
+      "requires": [
+        "planning/budget"
+      ]
+    },
+    {
+      "slug": "dailies",
+      "title": "Logs, slates and dailies",
+      "summary": "Read take identifiers, select a clean performance and preserve handles.",
+      "requires": [
+        "planning/assets"
+      ]
+    }
+  ],
+  "summary": "Estimate the work behind a locked board. Separate the things that must exist, the times they are used and the people who approve them.",
+  "overview": [
+    "The tower returns in several views but only one shot needs a working socket. Think through a miniature shoot and an animated alternative. Identify what can be shared and what must be reset when production order departs from story order.",
+    "Build a schedule, a cost estimate and a record of eligible takes. If the final decision changes, the notes should tell a new editor exactly which version of the cart appears in each shot and where the original frames live."
+  ],
+  "outcomes": [
+    "Break a board into dependencies.",
+    "Compare two shooting orders fairly.",
+    "Calculate a reserve from a named base.",
+    "Check approval and revision separately.",
+    "Return from a daily to the correct source interval."
+  ],
+  "history": [
+    {
+      "year": 2006,
+      "title": "Publishing a production",
+      "detail": "The release of Elephants Dream included production files as well as the finished film. Opening someone else’s scene makes paths, dependencies and naming conventions part of the learning material."
+    },
+    {
+      "year": 2016,
+      "title": "An interchange for scenes",
+      "detail": "Pixar released Universal Scene Description as open source. Its approach to assembling a scene from contributions helps separate the identity of an asset from the shots in which it appears."
+    },
+    {
+      "year": 2019,
+      "title": "A shared description of an edit",
+      "detail": "OpenTimelineIO joined the Academy Software Foundation. Exchanging timing and media references between tools makes the distinction between a decision list and the actual media especially important."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Elephants Dream production archive](https://orange.blender.org/download/)",
+      "authors": "Blender Foundation",
+      "note": "Distinguish the viewing copy from the files needed to rebuild a shot."
+    },
+    {
+      "title": "[Open source release of USD](https://openusd.org/dev/press_opensource_release.html)",
+      "authors": "Pixar",
+      "note": "Identify a collaboration problem that scene composition can solve."
+    },
+    {
+      "title": "[OpenTimelineIO joins the foundation](https://www.aswf.io/news/opentimelineio-joins-aswf/)",
+      "authors": "Academy Software Foundation",
+      "note": "List the information an editorial handoff must retain."
+    }
+  ]
+}

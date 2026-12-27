@@ -1,0 +1,108 @@
+{
+  "slug": "pulse",
+  "title": "Rhythm programming",
+  "full_title": "Programming a pulse and shaping the groove",
+  "area": "timing",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "studio"
+  ],
+  "next": [
+    "events",
+    "structure"
+  ],
+  "chapters": [
+    {
+      "slug": "grid",
+      "title": "Choose the step length",
+      "summary": "Map straight or triplet divisions onto a drum editor and calculate the space between attacks.",
+      "requires": [
+        "studio/ruler"
+      ]
+    },
+    {
+      "slug": "swing",
+      "title": "Swing a pair of steps",
+      "summary": "Move only the second attack in each pair. Compare long and short gaps at two tempos.",
+      "requires": [
+        "pulse/grid"
+      ]
+    },
+    {
+      "slug": "quantise",
+      "title": "Correct part of a timing error",
+      "summary": "Pull a late event towards a grid line, then decide whether another pass is justified.",
+      "requires": [
+        "pulse/grid"
+      ]
+    },
+    {
+      "slug": "offset",
+      "title": "Nudge a layer without flattening it",
+      "summary": "Separate a shared timing offset from the differences between three performed attacks.",
+      "requires": [
+        "pulse/quantise"
+      ]
+    },
+    {
+      "slug": "cycles",
+      "title": "Let two patterns turn at different lengths",
+      "summary": "Find the bar where two step lanes meet again and make the repeat fit a section.",
+      "requires": [
+        "pulse/grid"
+      ]
+    }
+  ],
+  "overview": [
+    "Use short marks in a drum editor, a track of your own taps or the silent strips in the diagrams. Separating the grid from what actually played lets you tell a deliberate shuffle from a recording offset.",
+    "Make copies before correcting timing. Move one layer, measure the gaps it keeps, and compare different loop lengths against the same bar lines. The final exercise is to name precisely when a changing relationship will begin again."
+  ],
+  "outcomes": [
+    "Calculate the time between neighbouring cells at a given tempo.",
+    "Keep each pair the same length while changing its swing ratio.",
+    "Choose between moving an entire layer and pulling individual hits towards a grid.",
+    "Predict a joint cycle and place a section break on it."
+  ],
+  "history": [
+    {
+      "year": 1978,
+      "title": "Programmable rhythms on the CR-78",
+      "detail": "Roland lets players store their own rhythms alongside preset patterns."
+    },
+    {
+      "year": 1980,
+      "title": "TR-808 step programming",
+      "detail": "Roland introduces a rhythm machine with a row of sixteen step keys."
+    },
+    {
+      "year": 1983,
+      "title": "Shuffle and MIDI on the TR-909",
+      "detail": "The TR-909 combines a sequencer with shuffle control and MIDI connections."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Ableton",
+      "title": "[Using grooves](https://www.ableton.com/en/live-manual/12/using-grooves/)",
+      "note": "See how base division, timing strength and velocity interact."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Editing MIDI](https://www.ableton.com/en/live-manual/12/editing-midi/)",
+      "note": "Compare grid settings with note quantisation and manual moves."
+    },
+    {
+      "authors": "Roland",
+      "title": "[CR-78, the whole story](https://articles.roland.com/cr-78-the-whole-story/)",
+      "note": "Follow the change from presets to user programming."
+    },
+    {
+      "authors": "Roland",
+      "title": "[The TR-909 story](https://www.roland.com/us/promos/roland_tr-909/)",
+      "note": "Explore the shuffle and flam features of a hardware sequencer."
+    }
+  ],
+  "tagline": "Give a groove both a stable pulse and a deliberate amount of movement.",
+  "summary": "Set a subdivision, delay alternating events, repair some of a timing error and plan a joint repeat for two loops."
+}

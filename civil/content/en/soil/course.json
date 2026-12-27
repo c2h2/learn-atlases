@@ -1,0 +1,91 @@
+{
+  "slug": "soil",
+  "title": "Soil and Footings",
+  "full_title": "Stress, Footings and Settlement",
+  "area": "ground",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "loads"
+  ],
+  "next": [
+    "reuse"
+  ],
+  "tagline": "What the ground carries and how much it moves",
+  "summary": "Compare a soil column, the contact beneath a footing and the compression of a layered deposit. The drawings show why a single pressure cannot answer all three questions.",
+  "overview": [
+    "Water can carry part of the stress at a point. A foundation can press harder at one edge. A soft layer may compress far more than a stiff one at the same increment of effective stress. The common task is to say what a stress refers to.",
+    "These simple models depend on a stated groundwater profile, idealised contact and assumed material parameters. Real investigations require observations of local ground and groundwater. None of the examples gives a permissible bearing pressure."
+  ],
+  "outcomes": [
+    "Divide total vertical stress into water pressure and effective stress.",
+    "Interpret a profile through a changing water table.",
+    "Compute edge pressures from an assumed linear distribution.",
+    "Sum the compression of layers while keeping stress units consistent."
+  ],
+  "chapters": [
+    {
+      "slug": "overburden",
+      "title": "Which part does the water carry?",
+      "summary": "Trace total stress, pore pressure and effective stress with depth.",
+      "requires": [
+        "loads/truss"
+      ]
+    },
+    {
+      "slug": "footing",
+      "title": "When one edge presses harder",
+      "summary": "Move a resultant and identify where a full-contact pressure model reaches its limit.",
+      "requires": [
+        "soil/overburden"
+      ]
+    },
+    {
+      "slug": "settlement",
+      "title": "A soft seam under the hall",
+      "summary": "Sum one-dimensional strains and separate settlement magnitude from its rate.",
+      "requires": [
+        "soil/footing"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1925,
+      "title": "Terzaghi publishes a soil mechanics text",
+      "detail": "Karl Terzaghi’s Erdbaumechanik auf bodenphysikalischer Grundlage brings soil physics into the study of foundations."
+    },
+    {
+      "year": 1936,
+      "title": "Foundation engineering meets at Harvard",
+      "detail": "The first International Conference on Soil Mechanics and Foundation Engineering gathers research and field experience."
+    },
+    {
+      "year": 1969,
+      "title": "An observational method",
+      "detail": "Ralph Peck’s Rankine Lecture discusses using observations and planned responses to manage geotechnical uncertainty."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Vertical stress in the ground](https://environment.uwe.ac.uk/geocal/SoilMech/stresses/stresses.htm)",
+      "authors": "University of the West of England",
+      "note": "Compare hydrostatic pore pressure with the stress from overburden."
+    },
+    {
+      "title": "[Base pressure and eccentricity](https://rosap.ntl.bts.gov/view/dot/41533/dot_41533_DS1.pdf#page=87)",
+      "authors": "Federal Highway Administration",
+      "note": "Study the assumptions behind a linear contact-pressure diagram."
+    },
+    {
+      "title": "[Consolidation](https://environment.uwe.ac.uk/geocal/SoilMech/consol/soilcons.htm)",
+      "authors": "University of the West of England",
+      "note": "Follow the drainage of a compressed layer through time."
+    },
+    {
+      "title": "[The observational method](https://www.issmge.org/committees/technical-committees/applications/observational-method)",
+      "authors": "ISSMGE",
+      "note": "See why measurement has to be paired with a response plan."
+    }
+  ]
+}

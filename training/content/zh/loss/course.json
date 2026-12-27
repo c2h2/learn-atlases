@@ -1,0 +1,80 @@
+{
+  "title": "损失与反向传播",
+  "full_title": "损失与反向传播",
+  "tagline": "先检验目标函数，再解读学习曲线",
+  "chapters": [
+    {
+      "title": "稳定计算交叉熵",
+      "summary": "将三个分数平移同一常数，比较概率与损失。"
+    },
+    {
+      "title": "损失掩码与归一化",
+      "summary": "排除指令前缀，计算受监督目标数，比较两种分母。"
+    },
+    {
+      "title": "从输出分数到梯度",
+      "summary": "观察硬标签和软化标签对应的带符号修正量及其总和。"
+    },
+    {
+      "title": "数值梯度核验",
+      "summary": "扫描中心差分步长，观察截断误差和相消误差。"
+    },
+    {
+      "title": "不等长微批次的损失",
+      "summary": "比较按目标汇总的真实损失与各批次均值的平均。"
+    }
+  ],
+  "summary": "开始长时间训练前，先检查优化器试图降低的标量及其依赖的导数。",
+  "overview": [
+    "即使直接求指数会溢出，也能计算对数概率。遮蔽前缀，决定分母包含哪些项。沿分类预测反向计算，用导数之和为零进行独立核验。",
+    "数值核验的步长既要够大以抵抗相减损失，又要够小以反映局部变化。检查单个导数后，再组合长度不同的批次。即便每个局部计算都对，汇总时仍可能优化错误的加权目标。"
+  ],
+  "outcomes": [
+    "稳定计算对数配分函数。",
+    "指定监督目标掩码。",
+    "推导分数梯度。",
+    "沿随机方向核验。",
+    "正确合并大小不同的分组。"
+  ],
+  "history": [
+    {
+      "title": "自动微分综述",
+      "detail": "贝丁等人发布自动微分综述，区分沿中间值传播导数与扰动输入后估计导数这两种做法。"
+    },
+    {
+      "title": "分配目标概率质量",
+      "detail": "塞格迪等人在 Inception 研究中介绍分类器的标签平滑。即使预测已经非常确定，软化目标仍会改变梯度。"
+    },
+    {
+      "title": "损失值之外的影响",
+      "detail": "米勒等人考察标签平滑对校准、表示和蒸馏的影响。一项指标改善，另一项未必同步改善。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[机器学习中的自动微分](https://arxiv.org/abs/1502.05767)",
+      "authors": "Atilim Gunes Baydin et al.",
+      "note": "比较反向累积与数值差分。"
+    },
+    {
+      "title": "[重新审视视觉模型 Inception](https://arxiv.org/abs/1512.00567)",
+      "authors": "Christian Szegedy et al.",
+      "note": "查找平滑目标分布的定义。"
+    },
+    {
+      "title": "[标签平滑何时有效？](https://arxiv.org/abs/1906.02629)",
+      "authors": "Rafael Müller et al.",
+      "note": "区分训练目标与评测指标。"
+    },
+    {
+      "title": "[交叉熵损失](https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html)",
+      "authors": "PyTorch",
+      "note": "核对类别索引、忽略标签与权重对分母的影响。"
+    },
+    {
+      "title": "[梯度核验原理](https://docs.pytorch.org/docs/stable/notes/gradcheck.html)",
+      "authors": "PyTorch",
+      "note": "回顾有限差分与双精度的作用。"
+    }
+  ]
+}

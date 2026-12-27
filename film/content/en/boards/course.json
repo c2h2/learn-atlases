@@ -1,0 +1,110 @@
+{
+  "slug": "boards",
+  "title": "Boards & animatics",
+  "full_title": "Boards & animatics",
+  "area": "development",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "story"
+  ],
+  "next": [
+    "planning",
+    "camera",
+    "timing"
+  ],
+  "tagline": "A drawing must survive the cut to the next one",
+  "chapters": [
+    {
+      "slug": "aspect",
+      "title": "Choosing the frame",
+      "summary": "Compare a square, widescreen and scope crop on the same pier.",
+      "requires": [
+        "story/motif"
+      ]
+    },
+    {
+      "slug": "scale",
+      "title": "Shot size and emphasis",
+      "summary": "Trade context for detail by changing the share of the frame occupied by the lamp.",
+      "requires": [
+        "boards/aspect"
+      ]
+    },
+    {
+      "slug": "direction",
+      "title": "Crossing the line",
+      "summary": "Move two camera positions across an action axis and track screen direction.",
+      "requires": [
+        "boards/scale"
+      ]
+    },
+    {
+      "slug": "gaze",
+      "title": "A match on an eyeline",
+      "summary": "Compare a look and its reverse angle using horizontal and vertical eye traces.",
+      "requires": [
+        "boards/direction"
+      ]
+    },
+    {
+      "slug": "animatic",
+      "title": "From panels to an animatic",
+      "summary": "Play three timed panels at 24 frames per second and adjust the pause before the cut.",
+      "requires": [
+        "boards/gaze"
+      ]
+    }
+  ],
+  "summary": "Turn words into connected views. A clear panel establishes a place, a direction and a reason to look at the next panel.",
+  "overview": [
+    "A close view of a clasp is useful only if viewers can connect it to the cart they saw in the wide shot. Sketch the action with blocks of tone. Change the frame shape, apparent size and eyeline one at a time, without adding detail to hide a problem.",
+    "Join the panels on a 24 fps timeline. Ask a partner to point to the ferry immediately after a cut. If the search takes too long, try a different composition before extending the shot."
+  ],
+  "outcomes": [
+    "Compare crops at fixed height.",
+    "Predict a silhouette crossing the frame edge.",
+    "Preserve or deliberately reverse screen direction.",
+    "Connect a gaze to a target.",
+    "Build and time an animatic."
+  ],
+  "history": [
+    {
+      "year": 2008,
+      "title": "Notes in the viewport",
+      "detail": "Joshua Leung implemented Grease Pencil annotations in Blender’s 3D viewport. Drawing over the planned view gives a director and layout artist a place to discuss the same screen position."
+    },
+    {
+      "year": 2018,
+      "title": "A short made with drawing tools",
+      "detail": "The Blender project presented Hero to demonstrate Grease Pencil in a short production. Sketches and moving views could be explored in the same working space."
+    },
+    {
+      "year": 2019,
+      "title": "Drawing as an object",
+      "detail": "Blender 2.8 gave Grease Pencil its own object type and animation workspace. A drawing could participate directly in the layout of a three-dimensional scene."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Story](https://disneyanimation.com/process/story/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "Study what a story artist contributes before final layout."
+    },
+    {
+      "title": "[Layout and final layout](https://www.disneyanimation.com/process/layout/)",
+      "authors": "Walt Disney Animation Studios",
+      "note": "Follow the move from a drawing to staged cameras and sets."
+    },
+    {
+      "title": "[Grease Pencil showcase](https://www.blender.org/press/hero-blender-grease-pencil-showcase/)",
+      "authors": "Blender Foundation",
+      "note": "Consider the difference between making a panel and testing its movement."
+    },
+    {
+      "title": "[The development of Grease Pencil](https://code.blender.org/2023/05/the-next-big-step-grease-pencil-3-0/)",
+      "authors": "Blender Developers",
+      "note": "Follow the progression from annotations to editable drawing objects."
+    }
+  ]
+}

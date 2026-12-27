@@ -1,0 +1,5352 @@
+{
+  "types": {
+    "target": {
+      "file": "training",
+      "group": "design",
+      "title": "Which token is the target?",
+      "zh": "预测目标是哪个词元？",
+      "desc": "Lay a short harbour report on a timeline and align each visible prefix with its next token.",
+      "zh_desc": "把一条港口简报排成序列，让每个可见前缀与下一词元对齐。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": 8,
+          "min": 3,
+          "max": 12,
+          "step": 1,
+          "label": "Sequence length",
+          "zh_label": "序列长度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sequence length (3–12)",
+          "zh_desc": "序列长度（3–12）"
+        },
+        "pos": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Prediction index",
+          "zh_label": "预测位置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Prediction index (0–10)",
+          "zh_desc": "预测位置（0–10）"
+        }
+      },
+      "example": "length: 8\npos: 3"
+    },
+    "baseline": {
+      "file": "training",
+      "group": "design",
+      "title": "Beat a frequency table",
+      "zh": "超越频数表基线",
+      "desc": "Count conditional outcomes and see why a baseline needs support for an unseen event.",
+      "zh_desc": "统计条件结果，观察为什么基线需要给未见事件留出概率。",
+      "params": {
+        "red": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 18,
+          "step": 1,
+          "label": "Red count",
+          "zh_label": "红色次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Red count (0–18)",
+          "zh_desc": "红色次数（0–18）"
+        },
+        "blue": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 18,
+          "step": 1,
+          "label": "Blue count",
+          "zh_label": "蓝色次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blue count (0–18)",
+          "zh_desc": "蓝色次数（0–18）"
+        },
+        "smooth": {
+          "type": "num",
+          "default": 1,
+          "min": 0.1,
+          "max": 3,
+          "step": 0.1,
+          "label": "Additive count",
+          "zh_label": "加性平滑量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Additive count (0.1–3)",
+          "zh_desc": "加性平滑量（0.1–3）"
+        }
+      },
+      "example": "red: 6\nblue: 3\nsmooth: 1"
+    },
+    "holdout": {
+      "file": "training",
+      "group": "design",
+      "title": "Hold out a different world",
+      "zh": "留出另一组场景",
+      "desc": "Contrast row-level and family-level splits when reports repeat a template.",
+      "zh_desc": "当简报反复使用模板时，比较按行和按家族划分的差异。",
+      "params": {
+        "copies": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Reports per family",
+          "zh_label": "每族简报数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reports per family (1–10)",
+          "zh_desc": "每族简报数（1–10）"
+        },
+        "share": {
+          "type": "int",
+          "default": 80,
+          "min": 10,
+          "max": 90,
+          "step": 5,
+          "label": "Training share",
+          "zh_label": "训练占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Training share (10–90 %)",
+          "zh_desc": "训练占比（10–90 %）"
+        }
+      },
+      "example": "copies: 4\nshare: 80"
+    },
+    "pilot": {
+      "file": "training",
+      "group": "design",
+      "title": "A pilot with a token budget",
+      "zh": "有限词元预算下的试验",
+      "desc": "Allocate a fixed pool of target tokens across model comparisons, seeds and a final fit.",
+      "zh_desc": "把有限的目标词元分给模型对比、不同种子和最终训练。",
+      "params": {
+        "budget": {
+          "type": "int",
+          "default": 100,
+          "min": 20,
+          "max": 200,
+          "step": 5,
+          "label": "Target tokens",
+          "zh_label": "目标词元",
+          "unit": "k",
+          "zh_unit": "k",
+          "desc": "Target tokens (20–200 k)",
+          "zh_desc": "目标词元（20–200 k）"
+        },
+        "arms": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Variants",
+          "zh_label": "方案数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Variants (1–5)",
+          "zh_desc": "方案数（1–5）"
+        },
+        "repeats": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Seeds",
+          "zh_label": "种子数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Seeds (1–6)",
+          "zh_desc": "种子数（1–6）"
+        }
+      },
+      "example": "budget: 100\narms: 2\nrepeats: 3"
+    },
+    "stop": {
+      "file": "training",
+      "group": "design",
+      "title": "When to stop training",
+      "zh": "何时停止训练",
+      "desc": "Apply a patience rule to a validation trace and recover the selected checkpoint.",
+      "zh_desc": "对验证曲线应用耐心规则，找回选中的检查点。",
+      "params": {
+        "patience": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Checks to wait",
+          "zh_label": "等待次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Checks to wait (1–6)",
+          "zh_desc": "等待次数（1–6）"
+        },
+        "delta": {
+          "type": "num",
+          "default": 0.01,
+          "min": 0,
+          "max": 0.08,
+          "step": 0.005,
+          "label": "Minimum gain",
+          "zh_label": "最小改善",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Minimum gain (0–0.08)",
+          "zh_desc": "最小改善（0–0.08）"
+        }
+      },
+      "example": "patience: 3\ndelta: 0.01"
+    },
+    "ledger": {
+      "file": "training",
+      "group": "data",
+      "title": "A source ledger that balances",
+      "zh": "核对来源台账",
+      "desc": "Track candidate, eligible and actually sampled records without counting exclusions twice.",
+      "zh_desc": "跟踪候选、合格和实际抽取的记录，避免重复扣除。",
+      "params": {
+        "review": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "label": "Under review",
+          "zh_label": "待核查",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Under review (0–40 %)",
+          "zh_desc": "待核查（0–40 %）"
+        },
+        "failed": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "label": "Rejected among cleared",
+          "zh_label": "已核准中未通过",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Rejected among cleared (0–50 %)",
+          "zh_desc": "已核准中未通过（0–50 %）"
+        },
+        "sample": {
+          "type": "int",
+          "default": 80,
+          "min": 10,
+          "max": 100,
+          "step": 5,
+          "label": "Retained sample",
+          "zh_label": "抽取比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Retained sample (10–100 %)",
+          "zh_desc": "抽取比例（10–100 %）"
+        }
+      },
+      "example": "review: 20\nfailed: 15\nsample: 80"
+    },
+    "extract": {
+      "file": "training",
+      "group": "data",
+      "title": "Main text or page furniture?",
+      "zh": "正文还是页面装饰？",
+      "desc": "Compare text extraction strategies using a labelled page and a loss for dropped content.",
+      "zh_desc": "在标注页面上比较正文提取策略，计算遗漏信息的代价。",
+      "params": {
+        "minimum": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 90,
+          "step": 2,
+          "label": "Minimum words",
+          "zh_label": "最少词数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Minimum words (0–90)",
+          "zh_desc": "最少词数（0–90）"
+        },
+        "links": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Maximum link share",
+          "zh_label": "链接占比上限",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Maximum link share (0–100 %)",
+          "zh_desc": "链接占比上限（0–100 %）"
+        }
+      },
+      "example": "minimum: 20\nlinks: 40"
+    },
+    "duplicate": {
+      "file": "training",
+      "group": "data",
+      "title": "Detect near copies with shingles",
+      "zh": "用连续片段识别近重复",
+      "desc": "Slide a word window over two short reports, then compare the resulting sets.",
+      "zh_desc": "在两条短简报上滑动词窗，比较得到的集合。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Words per shingle",
+          "zh_label": "每段词数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Words per shingle (1–5)",
+          "zh_desc": "每段词数（1–5）"
+        },
+        "edits": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Replaced words",
+          "zh_label": "替换词数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Replaced words (0–4)",
+          "zh_desc": "替换词数（0–4）"
+        },
+        "threshold": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Flag above or at",
+          "zh_label": "标记阈值",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Flag above or at (0–100 %)",
+          "zh_desc": "标记阈值（0–100 %）"
+        }
+      },
+      "example": "width: 2\nedits: 1\nthreshold: 60"
+    },
+    "filters": {
+      "file": "training",
+      "group": "data",
+      "title": "A filter with unequal costs",
+      "zh": "代价不对称的筛选器",
+      "desc": "Change a quality threshold and count useful rejections separately from retained noise.",
+      "zh_desc": "改变质量阈值，分别统计误删的有用材料和保留的噪声。",
+      "params": {
+        "limit": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Minimum score",
+          "zh_label": "最低分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Minimum score (0–100)",
+          "zh_desc": "最低分数（0–100）"
+        },
+        "weight": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "False rejection cost",
+          "zh_label": "误删代价",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "False rejection cost (1–8)",
+          "zh_desc": "误删代价（1–8）"
+        }
+      },
+      "example": "limit: 60\nweight: 3"
+    },
+    "overlap": {
+      "file": "training",
+      "group": "data",
+      "title": "Audit evaluation overlap",
+      "zh": "审查评测重叠",
+      "desc": "Compare exact and partial matches across datasets and inspect how the headline score changes.",
+      "zh_desc": "对照跨集合的完整与局部匹配，检查总分变化。",
+      "params": {
+        "shared": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "label": "Overlapping items",
+          "zh_label": "重叠题数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Overlapping items (0–50)",
+          "zh_desc": "重叠题数（0–50）"
+        },
+        "clean": {
+          "type": "int",
+          "default": 55,
+          "min": 20,
+          "max": 90,
+          "step": 5,
+          "label": "Clean accuracy",
+          "zh_label": "独立题准确率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Clean accuracy (20–90 %)",
+          "zh_desc": "独立题准确率（20–90 %）"
+        },
+        "seen": {
+          "type": "int",
+          "default": 90,
+          "min": 50,
+          "max": 100,
+          "step": 5,
+          "label": "Overlap accuracy",
+          "zh_label": "重叠题准确率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Overlap accuracy (50–100 %)",
+          "zh_desc": "重叠题准确率（50–100 %）"
+        }
+      },
+      "example": "shared: 20\nclean: 55\nseen: 90"
+    },
+    "bytes": {
+      "file": "training",
+      "group": "data",
+      "title": "Text, code points and bytes",
+      "zh": "文本、码点与字节",
+      "desc": "Walk through UTF-8 on an original bilingual report and count the units at each boundary.",
+      "zh_desc": "逐步读取一份原创双语简报的 UTF-8 编码，在各个边界计数。",
+      "params": {
+        "sample": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Sample number",
+          "zh_label": "样本编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sample number (1–4)",
+          "zh_desc": "样本编号（1–4）"
+        },
+        "budget": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 18,
+          "step": 1,
+          "label": "Byte budget",
+          "zh_label": "字节预算",
+          "unit": "B",
+          "zh_unit": "B",
+          "desc": "Byte budget (1–18 B)",
+          "zh_desc": "字节预算（1–18 B）"
+        }
+      },
+      "example": "sample: 1\nbudget: 7"
+    },
+    "merges": {
+      "file": "training",
+      "group": "data",
+      "title": "Learn byte-pair merges",
+      "zh": "学习字节对合并",
+      "desc": "Recount adjacent pairs after each non-overlapping merge in a tiny word list.",
+      "zh_desc": "在小型词表中执行互不重叠的合并，每次都重新统计相邻对。",
+      "params": {
+        "rounds": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Merge steps",
+          "zh_label": "合并轮数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Merge steps (0–8)",
+          "zh_desc": "合并轮数（0–8）"
+        },
+        "copies": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Extra copies of port",
+          "zh_label": "额外的 port 数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Extra copies of port (0–6)",
+          "zh_desc": "额外的 port 数（0–6）"
+        }
+      },
+      "example": "rounds: 3\ncopies: 2"
+    },
+    "segment": {
+      "file": "training",
+      "group": "data",
+      "title": "Best path through a unigram vocabulary",
+      "zh": "一元词表的最优切分路径",
+      "desc": "Use dynamic programming to find the lowest-cost segmentation of a short string.",
+      "zh_desc": "用动态规划求短字符串代价最低的切分方案。",
+      "params": {
+        "dock": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 8,
+          "step": 0.1,
+          "label": "Cost of dock",
+          "zh_label": "整词 dock 代价",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cost of dock (1–8)",
+          "zh_desc": "整词 dock 代价（1–8）"
+        },
+        "whole": {
+          "type": "num",
+          "default": 8,
+          "min": 2,
+          "max": 14,
+          "step": 0.1,
+          "label": "Cost of dockside",
+          "zh_label": "整词 dockside 代价",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cost of dockside (2–14)",
+          "zh_desc": "整词 dockside 代价（2–14）"
+        }
+      },
+      "example": "dock: 3\nwhole: 8"
+    },
+    "fertility": {
+      "file": "training",
+      "group": "data",
+      "title": "Different tokenizers, same bytes",
+      "zh": "分词不同，字节相同",
+      "desc": "Compare bits per byte and context coverage across two segmentations of the same file.",
+      "zh_desc": "比较同一文件两种切分的每字节比特数和上下文覆盖量。",
+      "params": {
+        "tokens": {
+          "type": "int",
+          "default": 60,
+          "min": 20,
+          "max": 120,
+          "step": 1,
+          "label": "Tokens in B",
+          "zh_label": "乙方案词元数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tokens in B (20–120)",
+          "zh_desc": "乙方案词元数（20–120）"
+        },
+        "nats": {
+          "type": "num",
+          "default": 2.5,
+          "min": 0.5,
+          "max": 5,
+          "step": 0.05,
+          "label": "Nats per token in B",
+          "zh_label": "乙方案每词元纳特数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Nats per token in B (0.5–5)",
+          "zh_desc": "乙方案每词元纳特数（0.5–5）"
+        }
+      },
+      "example": "tokens: 60\nnats: 2.5"
+    },
+    "vocab": {
+      "file": "training",
+      "group": "data",
+      "title": "How large should the vocabulary be?",
+      "zh": "词表多大合适？",
+      "desc": "Balance embedding parameters against shorter sequences under a stated compression curve.",
+      "zh_desc": "根据给定压缩曲线，权衡嵌入参数与序列缩短的收益。",
+      "params": {
+        "size": {
+          "type": "int",
+          "default": 32,
+          "min": 4,
+          "max": 128,
+          "step": 4,
+          "label": "Vocabulary",
+          "zh_label": "词表规模",
+          "unit": "Ki",
+          "zh_unit": "Ki",
+          "desc": "Vocabulary (4–128 Ki)",
+          "zh_desc": "词表规模（4–128 Ki）"
+        },
+        "dim": {
+          "type": "int",
+          "default": 768,
+          "min": 128,
+          "max": 2048,
+          "step": 128,
+          "label": "Model width",
+          "zh_label": "模型宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Model width (128–2048)",
+          "zh_desc": "模型宽度（128–2048）"
+        },
+        "tie": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Tie weights",
+          "zh_label": "权重共享",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tie weights (0–1)",
+          "zh_desc": "权重共享（0–1）"
+        }
+      },
+      "example": "size: 32\ndim: 768\ntie: 1"
+    },
+    "mixture": {
+      "file": "training",
+      "group": "data",
+      "title": "Temperature sampling across domains",
+      "zh": "跨领域温度采样",
+      "desc": "Raise two corpus sizes to an adjustable power and compare their expected exposures.",
+      "zh_desc": "给两份语料规模取可调幂次，比较预计使用轮数。",
+      "params": {
+        "alpha": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0,
+          "max": 1.5,
+          "step": 0.05,
+          "label": "Size exponent",
+          "zh_label": "规模指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Size exponent (0–1.5)",
+          "zh_desc": "规模指数（0–1.5）"
+        },
+        "budget": {
+          "type": "int",
+          "default": 100,
+          "min": 20,
+          "max": 300,
+          "step": 10,
+          "label": "Drawn tokens",
+          "zh_label": "抽取词元",
+          "unit": "M",
+          "zh_unit": "M",
+          "desc": "Drawn tokens (20–300 M)",
+          "zh_desc": "抽取词元（20–300 M）"
+        }
+      },
+      "example": "alpha: 0.5\nbudget: 100"
+    },
+    "shuffle": {
+      "file": "training",
+      "group": "data",
+      "title": "What can a shuffle buffer mix?",
+      "zh": "缓冲区能打散多少数据？",
+      "desc": "Shuffle a labelled stream with a finite buffer and measure adjacent same-source runs.",
+      "zh_desc": "用有限缓冲区打乱带标签的数据流，测量相邻同源现象。",
+      "params": {
+        "buffer": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 48,
+          "step": 1,
+          "label": "Buffer rows",
+          "zh_label": "缓冲区行数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Buffer rows (1–48)",
+          "zh_desc": "缓冲区行数（1–48）"
+        },
+        "seed": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "label": "Replay seed",
+          "zh_label": "重放种子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Replay seed (1–40)",
+          "zh_desc": "重放种子（1–40）"
+        }
+      },
+      "example": "buffer: 8\nseed: 7"
+    },
+    "packing": {
+      "file": "training",
+      "group": "data",
+      "title": "Pack documents without inventing targets",
+      "zh": "打包时避免虚构预测目标",
+      "desc": "Fit lengths into blocks, count padding and distinguish capacity from valid prediction pairs.",
+      "zh_desc": "把不同长度的文档装入块，计算填充量，区分容量与有效预测对。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 16,
+          "min": 10,
+          "max": 24,
+          "step": 1,
+          "label": "Block length",
+          "zh_label": "块长度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Block length (10–24)",
+          "zh_desc": "块长度（10–24）"
+        },
+        "sort": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Longest first",
+          "zh_label": "长文优先",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Longest first (0–1)",
+          "zh_desc": "长文优先（0–1）"
+        }
+      },
+      "example": "width: 16\nsort: 0"
+    },
+    "segments": {
+      "file": "training",
+      "group": "data",
+      "title": "Can one record see the next?",
+      "zh": "记录之间能互相看见吗？",
+      "desc": "Inspect a causal attention matrix with and without document isolation.",
+      "zh_desc": "逐格检查启用和关闭文档隔离时的因果注意力矩阵。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 5,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Second record starts",
+          "zh_label": "第二条起点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second record starts (2–10)",
+          "zh_desc": "第二条起点（2–10）"
+        },
+        "row": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 11,
+          "step": 1,
+          "label": "Query row",
+          "zh_label": "查询行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query row (0–11)",
+          "zh_desc": "查询行（0–11）"
+        },
+        "isolate": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Isolate records",
+          "zh_label": "隔离记录",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Isolate records (0–1)",
+          "zh_desc": "隔离记录（0–1）"
+        }
+      },
+      "example": "cut: 5\nrow: 8\nisolate: 1"
+    },
+    "accumulate": {
+      "file": "training",
+      "group": "data",
+      "title": "A batch is a sum of target counts",
+      "zh": "按有效目标统计批量",
+      "desc": "Reconcile a microbatch, a replica and an optimizer step when padding varies.",
+      "zh_desc": "填充量不同时，核对微批次、副本和一次优化更新的有效规模。",
+      "params": {
+        "micro": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Sequences per replica",
+          "zh_label": "每副本序列数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sequences per replica (1–16)",
+          "zh_desc": "每副本序列数（1–16）"
+        },
+        "replicas": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Replicas",
+          "zh_label": "副本数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Replicas (1–16)",
+          "zh_desc": "副本数（1–16）"
+        },
+        "steps": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Accumulations",
+          "zh_label": "累积次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Accumulations (1–16)",
+          "zh_desc": "累积次数（1–16）"
+        }
+      },
+      "example": "micro: 4\nreplicas: 4\nsteps: 8"
+    },
+    "lookup": {
+      "file": "training",
+      "group": "network",
+      "title": "Embeddings and shared output rows",
+      "zh": "嵌入与输出行共享",
+      "desc": "Trace a token from its row in the embedding matrix to logits using the same weights.",
+      "zh_desc": "追踪词元从嵌入行到共享权重下的输出分数。",
+      "params": {
+        "token": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Selected row",
+          "zh_label": "选择行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Selected row (0–4)",
+          "zh_desc": "选择行（0–4）"
+        },
+        "first": {
+          "type": "num",
+          "default": 1,
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "label": "Hidden X",
+          "zh_label": "隐状态横分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Hidden X (-2–2)",
+          "zh_desc": "隐状态横分量（-2–2）"
+        },
+        "second": {
+          "type": "num",
+          "default": 0.5,
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "label": "Hidden Y",
+          "zh_label": "隐状态纵分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Hidden Y (-2–2)",
+          "zh_desc": "隐状态纵分量（-2–2）"
+        }
+      },
+      "example": "token: 2\nfirst: 1\nsecond: 0.5"
+    },
+    "causal": {
+      "file": "training",
+      "group": "network",
+      "title": "Scaled dot products by hand",
+      "zh": "手算缩放点积",
+      "desc": "Compute a masked softmax row and mix four scalar values.",
+      "zh_desc": "计算一行掩码归一化指数权重，混合四个标量值。",
+      "params": {
+        "row": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Last visible key",
+          "zh_label": "末个可见键",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Last visible key (0–3)",
+          "zh_desc": "末个可见键（0–3）"
+        },
+        "q": {
+          "type": "num",
+          "default": 1,
+          "min": -4,
+          "max": 4,
+          "step": 0.1,
+          "label": "Query amplitude",
+          "zh_label": "查询幅值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query amplitude (-4–4)",
+          "zh_desc": "查询幅值（-4–4）"
+        },
+        "divisor": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.1,
+          "label": "Score divisor",
+          "zh_label": "分数除数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Score divisor (0.5–4)",
+          "zh_desc": "分数除数（0.5–4）"
+        }
+      },
+      "example": "row: 2\nq: 1\ndivisor: 2"
+    },
+    "rotate": {
+      "file": "training",
+      "group": "network",
+      "title": "Rotary position pairs",
+      "zh": "旋转位置编码的分量对",
+      "desc": "Rotate a query and a key and test invariance under a shared shift.",
+      "zh_desc": "旋转查询和键，检验共同平移下的不变性。",
+      "params": {
+        "start": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "label": "Key position",
+          "zh_label": "键位置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Key position (0–24)",
+          "zh_desc": "键位置（0–24）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 24,
+          "step": 1,
+          "label": "Relative offset",
+          "zh_label": "相对偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Relative offset (0–24)",
+          "zh_desc": "相对偏移（0–24）"
+        },
+        "step": {
+          "type": "int",
+          "default": 15,
+          "min": 5,
+          "max": 60,
+          "step": 5,
+          "label": "Degrees per token",
+          "zh_label": "每词元转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Degrees per token (5–60 °)",
+          "zh_desc": "每词元转角（5–60 °）"
+        }
+      },
+      "example": "start: 3\ngap: 4\nstep: 15"
+    },
+    "heads": {
+      "file": "training",
+      "group": "network",
+      "title": "Group query heads",
+      "zh": "查询头分组",
+      "desc": "Map eight query heads to shared key and value projections and count their weights.",
+      "zh_desc": "把八个查询头映射到共享的键值投影，统计权重数。",
+      "params": {
+        "exponent": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "KV heads as power of two",
+          "zh_label": "键值头数的二次幂指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "KV heads as power of two (0–3)",
+          "zh_desc": "键值头数的二次幂指数（0–3）"
+        },
+        "width": {
+          "type": "int",
+          "default": 64,
+          "min": 16,
+          "max": 128,
+          "step": 16,
+          "label": "Head width",
+          "zh_label": "每头宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Head width (16–128)",
+          "zh_desc": "每头宽度（16–128）"
+        }
+      },
+      "example": "exponent: 1\nwidth: 64"
+    },
+    "block": {
+      "file": "training",
+      "group": "network",
+      "title": "A pre-normalised residual block",
+      "zh": "前置归一化残差块",
+      "desc": "Normalise a small vector, add a residual update and budget a gated feed-forward layer.",
+      "zh_desc": "归一化小向量，加入残差更新，估算门控前馈层参数量。",
+      "params": {
+        "gain": {
+          "type": "num",
+          "default": 2,
+          "min": 0.1,
+          "max": 4,
+          "step": 0.1,
+          "label": "Input scale",
+          "zh_label": "输入缩放",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Input scale (0.1–4)",
+          "zh_desc": "输入缩放（0.1–4）"
+        },
+        "branch": {
+          "type": "num",
+          "default": 0.5,
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "label": "Branch gain",
+          "zh_label": "分支增益",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Branch gain (-2–2)",
+          "zh_desc": "分支增益（-2–2）"
+        },
+        "hidden": {
+          "type": "int",
+          "default": 512,
+          "min": 128,
+          "max": 1024,
+          "step": 64,
+          "label": "FFN width",
+          "zh_label": "前馈宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "FFN width (128–1024)",
+          "zh_desc": "前馈宽度（128–1024）"
+        }
+      },
+      "example": "gain: 2\nbranch: 0.5\nhidden: 512"
+    },
+    "logsum": {
+      "file": "training",
+      "group": "network",
+      "title": "Stable cross-entropy",
+      "zh": "稳定计算交叉熵",
+      "desc": "Shift three logits by a common constant and compare their probabilities and loss.",
+      "zh_desc": "将三个分数平移同一常数，比较概率与损失。",
+      "params": {
+        "score": {
+          "type": "num",
+          "default": 2,
+          "min": -6,
+          "max": 6,
+          "step": 0.25,
+          "label": "Target logit",
+          "zh_label": "目标分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target logit (-6–6)",
+          "zh_desc": "目标分数（-6–6）"
+        },
+        "other": {
+          "type": "num",
+          "default": 1,
+          "min": -6,
+          "max": 6,
+          "step": 0.25,
+          "label": "Rival logit",
+          "zh_label": "竞争分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Rival logit (-6–6)",
+          "zh_desc": "竞争分数（-6–6）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": -1000,
+          "max": 1000,
+          "step": 25,
+          "label": "Common shift",
+          "zh_label": "共同平移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Common shift (-1000–1000)",
+          "zh_desc": "共同平移（-1000–1000）"
+        }
+      },
+      "example": "score: 2\nother: 1\noffset: 0"
+    },
+    "maskloss": {
+      "file": "training",
+      "group": "network",
+      "title": "Loss masks and normalisation",
+      "zh": "损失掩码与归一化",
+      "desc": "Exclude an instruction prefix, count supervised targets and compare two denominators.",
+      "zh_desc": "排除指令前缀，计算受监督目标数，比较两种分母。",
+      "params": {
+        "prefix": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Ignored prefix",
+          "zh_label": "忽略前缀",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ignored prefix (0–10)",
+          "zh_desc": "忽略前缀（0–10）"
+        },
+        "pad": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Padding",
+          "zh_label": "填充数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Padding (0–4)",
+          "zh_desc": "填充数（0–4）"
+        }
+      },
+      "example": "prefix: 5\npad: 2"
+    },
+    "backward": {
+      "file": "training",
+      "group": "network",
+      "title": "From logits to gradients",
+      "zh": "从输出分数到梯度",
+      "desc": "Visualise the signed correction for a hard or softened label and inspect the sum.",
+      "zh_desc": "观察硬标签和软化标签对应的带符号修正量及其总和。",
+      "params": {
+        "score": {
+          "type": "num",
+          "default": 1,
+          "min": -4,
+          "max": 6,
+          "step": 0.1,
+          "label": "Target logit",
+          "zh_label": "目标分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Target logit (-4–6)",
+          "zh_desc": "目标分数（-4–6）"
+        },
+        "smoothing": {
+          "type": "num",
+          "default": 0.1,
+          "min": 0,
+          "max": 0.5,
+          "step": 0.01,
+          "label": "Uniform mixture",
+          "zh_label": "均匀混合",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Uniform mixture (0–0.5)",
+          "zh_desc": "均匀混合（0–0.5）"
+        }
+      },
+      "example": "score: 1\nsmoothing: 0.1"
+    },
+    "gradcheck": {
+      "file": "training",
+      "group": "network",
+      "title": "Numerical gradient audit",
+      "zh": "数值梯度核验",
+      "desc": "Sweep a central difference step to see truncation and cancellation in a small loss.",
+      "zh_desc": "扫描中心差分步长，观察截断误差和相消误差。",
+      "params": {
+        "weight": {
+          "type": "num",
+          "default": 1,
+          "min": -4,
+          "max": 4,
+          "step": 0.1,
+          "label": "Weight",
+          "zh_label": "权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Weight (-4–4)",
+          "zh_desc": "权重（-4–4）"
+        },
+        "power": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 16,
+          "step": 1,
+          "label": "Negative log10 step",
+          "zh_label": "步长负常用对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Negative log10 step (0–16)",
+          "zh_desc": "步长负常用对数（0–16）"
+        }
+      },
+      "example": "weight: 1\npower: 5"
+    },
+    "reduce": {
+      "file": "training",
+      "group": "network",
+      "title": "Unequal microbatch losses",
+      "zh": "不等长微批次的损失",
+      "desc": "Compare the true pooled loss with an average of per-batch means.",
+      "zh_desc": "比较按目标汇总的真实损失与各批次均值的平均。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 80,
+          "step": 1,
+          "label": "Targets in B",
+          "zh_label": "乙批目标数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Targets in B (1–80)",
+          "zh_desc": "乙批目标数（1–80）"
+        },
+        "loss": {
+          "type": "num",
+          "default": 3,
+          "min": 0.2,
+          "max": 5,
+          "step": 0.1,
+          "label": "Mean loss in B",
+          "zh_label": "乙批平均损失",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mean loss in B (0.2–5)",
+          "zh_desc": "乙批平均损失（0.2–5）"
+        }
+      },
+      "example": "count: 8\nloss: 3"
+    },
+    "descent": {
+      "file": "training",
+      "group": "learning",
+      "title": "Gradient descent in two directions",
+      "zh": "两个方向上的梯度下降",
+      "desc": "Walk an anisotropic quadratic and separate slow progress from divergence.",
+      "zh_desc": "在各向异性二次曲面上迭代，区分进展缓慢与发散。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": 0.14,
+          "min": 0.01,
+          "max": 0.3,
+          "step": 0.01,
+          "label": "Step size",
+          "zh_label": "步长",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Step size (0.01–0.3)",
+          "zh_desc": "步长（0.01–0.3）"
+        },
+        "curvature": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "label": "Steep curvature",
+          "zh_label": "陡峭方向曲率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Steep curvature (2–12)",
+          "zh_desc": "陡峭方向曲率（2–12）"
+        },
+        "steps": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Updates",
+          "zh_label": "更新次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Updates (1–16)",
+          "zh_desc": "更新次数（1–16）"
+        }
+      },
+      "example": "rate: 0.14\ncurvature: 8\nsteps: 10"
+    },
+    "moment": {
+      "file": "training",
+      "group": "learning",
+      "title": "Inside an Adam step",
+      "zh": "拆解一次 Adam 更新",
+      "desc": "Follow first and second moments through a gradient sign change.",
+      "zh_desc": "追踪梯度变号前后的一阶与二阶矩。",
+      "params": {
+        "beta": {
+          "type": "num",
+          "default": 0.9,
+          "min": 0,
+          "max": 0.95,
+          "step": 0.05,
+          "label": "First decay",
+          "zh_label": "一阶衰减率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First decay (0–0.95)",
+          "zh_desc": "一阶衰减率（0–0.95）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 7,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "label": "Sign change step",
+          "zh_label": "变号步",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sign change step (2–12)",
+          "zh_desc": "变号步（2–12）"
+        },
+        "amplitude": {
+          "type": "num",
+          "default": 2,
+          "min": 0.25,
+          "max": 4,
+          "step": 0.25,
+          "label": "New magnitude",
+          "zh_label": "新幅值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "New magnitude (0.25–4)",
+          "zh_desc": "新幅值（0.25–4）"
+        }
+      },
+      "example": "beta: 0.9\nturn: 7\namplitude: 2"
+    },
+    "decay": {
+      "file": "training",
+      "group": "learning",
+      "title": "Decoupled weight decay",
+      "zh": "解耦权重衰减",
+      "desc": "Isolate the shrinkage term under a changing effective learning rate.",
+      "zh_desc": "在有效学习率变化时单独考察收缩项。",
+      "params": {
+        "rate": {
+          "type": "num",
+          "default": 0.02,
+          "min": 0.001,
+          "max": 0.05,
+          "step": 0.001,
+          "label": "Learning rate",
+          "zh_label": "学习率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Learning rate (0.001–0.05)",
+          "zh_desc": "学习率（0.001–0.05）"
+        },
+        "lambda": {
+          "type": "num",
+          "default": 0.1,
+          "min": 0,
+          "max": 0.5,
+          "step": 0.01,
+          "label": "Decay coefficient",
+          "zh_label": "衰减系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Decay coefficient (0–0.5)",
+          "zh_desc": "衰减系数（0–0.5）"
+        },
+        "scale": {
+          "type": "num",
+          "default": 2,
+          "min": 0.25,
+          "max": 4,
+          "step": 0.25,
+          "label": "Adaptive divisor",
+          "zh_label": "自适应除数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Adaptive divisor (0.25–4)",
+          "zh_desc": "自适应除数（0.25–4）"
+        }
+      },
+      "example": "rate: 0.02\nlambda: 0.1\nscale: 2"
+    },
+    "warmup": {
+      "file": "training",
+      "group": "learning",
+      "title": "Warmup and cosine decay",
+      "zh": "预热与余弦衰减",
+      "desc": "Align a schedule to completed updates and read the value at a restart.",
+      "zh_desc": "根据已完成的更新对齐学习率计划，读取重启处的取值。",
+      "params": {
+        "warm": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "label": "Warmup updates",
+          "zh_label": "预热步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Warmup updates (1–40)",
+          "zh_desc": "预热步数（1–40）"
+        },
+        "floor": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 50,
+          "step": 5,
+          "label": "Final fraction",
+          "zh_label": "终值比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Final fraction (0–50 %)",
+          "zh_desc": "终值比例（0–50 %）"
+        },
+        "step": {
+          "type": "int",
+          "default": 35,
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "label": "Update number",
+          "zh_label": "当前步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Update number (0–100)",
+          "zh_desc": "当前步数（0–100）"
+        }
+      },
+      "example": "warm: 10\nfloor: 10\nstep: 35"
+    },
+    "clip": {
+      "file": "training",
+      "group": "learning",
+      "title": "Clipping after accumulation",
+      "zh": "累积之后做梯度裁剪",
+      "desc": "Clip a vector by length and compare it with clipping each component independently.",
+      "zh_desc": "比较按向量长度裁剪和逐分量裁剪的方向变化。",
+      "params": {
+        "x": {
+          "type": "num",
+          "default": 3,
+          "min": -8,
+          "max": 8,
+          "step": 0.5,
+          "label": "First gradient",
+          "zh_label": "第一分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First gradient (-8–8)",
+          "zh_desc": "第一分量（-8–8）"
+        },
+        "y": {
+          "type": "num",
+          "default": 4,
+          "min": -8,
+          "max": 8,
+          "step": 0.5,
+          "label": "Second gradient",
+          "zh_label": "第二分量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Second gradient (-8–8)",
+          "zh_desc": "第二分量（-8–8）"
+        },
+        "max": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 8,
+          "step": 0.5,
+          "label": "Norm limit",
+          "zh_label": "范数上限",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Norm limit (0.5–8)",
+          "zh_desc": "范数上限（0.5–8）"
+        }
+      },
+      "example": "x: 3\ny: 4\nmax: 2"
+    },
+    "spacing": {
+      "file": "training",
+      "group": "learning",
+      "title": "Where does the update go?",
+      "zh": "参数更新去哪了？",
+      "desc": "Locate adjacent representable numbers and round an update at a power of two.",
+      "zh_desc": "在二的整数次幂处找到相邻可表示数，对更新进行舍入。",
+      "params": {
+        "bits": {
+          "type": "int",
+          "default": 7,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "label": "Fraction bits",
+          "zh_label": "小数位数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fraction bits (2–12)",
+          "zh_desc": "小数位数（2–12）"
+        },
+        "power": {
+          "type": "int",
+          "default": 0,
+          "min": -4,
+          "max": 8,
+          "step": 1,
+          "label": "Exponent",
+          "zh_label": "指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Exponent (-4–8)",
+          "zh_desc": "指数（-4–8）"
+        },
+        "amount": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 20,
+          "step": 0.1,
+          "label": "Increment in thousandths",
+          "zh_label": "增量千分数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Increment in thousandths (0–20)",
+          "zh_desc": "增量千分数（0–20）"
+        }
+      },
+      "example": "bits: 7\npower: 0\namount: 2"
+    },
+    "lossscale": {
+      "file": "training",
+      "group": "learning",
+      "title": "Loss scaling and skipped steps",
+      "zh": "损失缩放与跳步",
+      "desc": "Balance underflow of small gradients against overflow of the largest gradient.",
+      "zh_desc": "权衡小梯度下溢与最大梯度上溢。",
+      "params": {
+        "power": {
+          "type": "int",
+          "default": 12,
+          "min": 0,
+          "max": 22,
+          "step": 1,
+          "label": "Scale power of two",
+          "zh_label": "缩放的二次幂指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Scale power of two (0–22)",
+          "zh_desc": "缩放的二次幂指数（0–22）"
+        },
+        "small": {
+          "type": "int",
+          "default": -26,
+          "min": -36,
+          "max": -14,
+          "step": 1,
+          "label": "Small gradient exponent",
+          "zh_label": "小梯度指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Small gradient exponent (-36–-14)",
+          "zh_desc": "小梯度指数（-36–-14）"
+        },
+        "large": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 64,
+          "step": 1,
+          "label": "Largest gradient",
+          "zh_label": "最大梯度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Largest gradient (1–64)",
+          "zh_desc": "最大梯度（1–64）"
+        }
+      },
+      "example": "power: 12\nsmall: -26\nlarge: 8"
+    },
+    "sum": {
+      "file": "training",
+      "group": "learning",
+      "title": "Accumulation precision",
+      "zh": "累加精度",
+      "desc": "Sum tiny increments in different orders and inspect a rounded accumulator.",
+      "zh_desc": "按不同顺序累加微小增量，观察有限精度累加器。",
+      "params": {
+        "power": {
+          "type": "int",
+          "default": -12,
+          "min": -16,
+          "max": -7,
+          "step": 1,
+          "label": "Increment exponent",
+          "zh_label": "增量指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Increment exponent (-16–-7)",
+          "zh_desc": "增量指数（-16–-7）"
+        },
+        "count": {
+          "type": "int",
+          "default": 256,
+          "min": 16,
+          "max": 512,
+          "step": 16,
+          "label": "Additions",
+          "zh_label": "累加次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Additions (16–512)",
+          "zh_desc": "累加次数（16–512）"
+        },
+        "bits": {
+          "type": "int",
+          "default": 10,
+          "min": 5,
+          "max": 14,
+          "step": 1,
+          "label": "Fraction bits",
+          "zh_label": "小数位数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fraction bits (5–14)",
+          "zh_desc": "小数位数（5–14）"
+        }
+      },
+      "example": "power: -12\ncount: 256\nbits: 10"
+    },
+    "online": {
+      "file": "training",
+      "group": "learning",
+      "title": "Online softmax in tiles",
+      "zh": "分块在线归一化",
+      "desc": "Combine local maxima and denominators without storing a full attention row.",
+      "zh_desc": "合并局部最大值和分母，无需存下整行注意力。",
+      "params": {
+        "cut": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "label": "First tile size",
+          "zh_label": "第一块大小",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "First tile size (1–7)",
+          "zh_desc": "第一块大小（1–7）"
+        },
+        "shift": {
+          "type": "num",
+          "default": 4,
+          "min": -8,
+          "max": 8,
+          "step": 0.5,
+          "label": "Later logit shift",
+          "zh_label": "后块分数偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Later logit shift (-8–8)",
+          "zh_desc": "后块分数偏移（-8–8）"
+        }
+      },
+      "example": "cut: 4\nshift: 4"
+    },
+    "spike": {
+      "file": "training",
+      "group": "learning",
+      "title": "Investigate a loss spike",
+      "zh": "排查损失尖峰",
+      "desc": "Compare a single difficult batch with a lasting change and trace the first failing signal.",
+      "zh_desc": "比较单批困难样本与持续变化，找出最先异常的信号。",
+      "params": {
+        "at": {
+          "type": "int",
+          "default": 13,
+          "min": 6,
+          "max": 26,
+          "step": 1,
+          "label": "Event step",
+          "zh_label": "事件步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Event step (6–26)",
+          "zh_desc": "事件步数（6–26）"
+        },
+        "size": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 4,
+          "step": 0.25,
+          "label": "Extra loss",
+          "zh_label": "额外损失",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Extra loss (0.5–4)",
+          "zh_desc": "额外损失（0.5–4）"
+        },
+        "mode": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Persistent change",
+          "zh_label": "持续变化",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Persistent change (0–1)",
+          "zh_desc": "持续变化（0–1）"
+        }
+      },
+      "example": "at: 13\nsize: 2\nmode: 0"
+    },
+    "parameters": {
+      "file": "training",
+      "group": "systems",
+      "title": "Count the parameters once",
+      "zh": "避免重复统计参数",
+      "desc": "Account for a tied embedding, attention projections, normalisation and gated layers.",
+      "zh_desc": "核算共享嵌入、注意力投影、归一化与门控层。",
+      "params": {
+        "dim": {
+          "type": "int",
+          "default": 512,
+          "min": 128,
+          "max": 2048,
+          "step": 128,
+          "label": "Width",
+          "zh_label": "模型宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Width (128–2048)",
+          "zh_desc": "模型宽度（128–2048）"
+        },
+        "layers": {
+          "type": "int",
+          "default": 12,
+          "min": 2,
+          "max": 32,
+          "step": 1,
+          "label": "Blocks",
+          "zh_label": "块数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blocks (2–32)",
+          "zh_desc": "块数（2–32）"
+        },
+        "vocab": {
+          "type": "int",
+          "default": 32,
+          "min": 4,
+          "max": 128,
+          "step": 4,
+          "label": "Vocabulary",
+          "zh_label": "词表规模",
+          "unit": "Ki",
+          "zh_unit": "Ki",
+          "desc": "Vocabulary (4–128 Ki)",
+          "zh_desc": "词表规模（4–128 Ki）"
+        }
+      },
+      "example": "dim: 512\nlayers: 12\nvocab: 32"
+    },
+    "memory": {
+      "file": "training",
+      "group": "systems",
+      "title": "A memory ledger by tensor",
+      "zh": "按张量列内存账",
+      "desc": "Compare persistent model state, transient buffers and activations with a device budget.",
+      "zh_desc": "把常驻模型状态、临时缓冲区与激活值对照设备容量。",
+      "params": {
+        "params": {
+          "type": "int",
+          "default": 350,
+          "min": 50,
+          "max": 2000,
+          "step": 50,
+          "label": "Parameters",
+          "zh_label": "参数",
+          "unit": "M",
+          "zh_unit": "M",
+          "desc": "Parameters (50–2000 M)",
+          "zh_desc": "参数（50–2000 M）"
+        },
+        "active": {
+          "type": "int",
+          "default": 6,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Activations",
+          "zh_label": "激活值",
+          "unit": "GiB",
+          "zh_unit": "GiB",
+          "desc": "Activations (1–24 GiB)",
+          "zh_desc": "激活值（1–24 GiB）"
+        },
+        "capacity": {
+          "type": "int",
+          "default": 24,
+          "min": 8,
+          "max": 80,
+          "step": 4,
+          "label": "Capacity",
+          "zh_label": "容量",
+          "unit": "GiB",
+          "zh_unit": "GiB",
+          "desc": "Capacity (8–80 GiB)",
+          "zh_desc": "容量（8–80 GiB）"
+        }
+      },
+      "example": "params: 350\nactive: 6\ncapacity: 24"
+    },
+    "flops": {
+      "file": "training",
+      "group": "systems",
+      "title": "Dense training FLOPs",
+      "zh": "稠密模型训练运算量",
+      "desc": "Estimate forward and backward arithmetic and quantify the extra term for long attention.",
+      "zh_desc": "估算前向与反向运算量，衡量长注意力带来的额外项。",
+      "params": {
+        "dim": {
+          "type": "int",
+          "default": 1024,
+          "min": 256,
+          "max": 4096,
+          "step": 256,
+          "label": "Width",
+          "zh_label": "宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Width (256–4096)",
+          "zh_desc": "宽度（256–4096）"
+        },
+        "length": {
+          "type": "int",
+          "default": 2048,
+          "min": 256,
+          "max": 16384,
+          "step": 256,
+          "label": "Context",
+          "zh_label": "上下文",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Context (256–16384)",
+          "zh_desc": "上下文（256–16384）"
+        },
+        "layers": {
+          "type": "int",
+          "default": 16,
+          "min": 4,
+          "max": 48,
+          "step": 2,
+          "label": "Blocks",
+          "zh_label": "块数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blocks (4–48)",
+          "zh_desc": "块数（4–48）"
+        }
+      },
+      "example": "dim: 1024\nlength: 2048\nlayers: 16"
+    },
+    "scaling": {
+      "file": "training",
+      "group": "systems",
+      "title": "A fixed-compute sweep",
+      "zh": "固定算力下的扫描",
+      "desc": "Optimise a stated two-term loss model and see how the optimum moves with budget.",
+      "zh_desc": "优化给定的二项损失模型，观察最优点如何随预算移动。",
+      "params": {
+        "budget": {
+          "type": "int",
+          "default": 16,
+          "min": 1,
+          "max": 64,
+          "step": 1,
+          "label": "Budget multiplier",
+          "zh_label": "预算倍数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Budget multiplier (1–64)",
+          "zh_desc": "预算倍数（1–64）"
+        },
+        "data": {
+          "type": "num",
+          "default": 1,
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "label": "Data coefficient",
+          "zh_label": "数据项系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Data coefficient (0.5–3)",
+          "zh_desc": "数据项系数（0.5–3）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": 4,
+          "min": 0.5,
+          "max": 16,
+          "step": 0.5,
+          "label": "Model size",
+          "zh_label": "模型规模",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Model size (0.5–16)",
+          "zh_desc": "模型规模（0.5–16）"
+        }
+      },
+      "example": "budget: 16\ndata: 1\nratio: 4"
+    },
+    "throughput": {
+      "file": "training",
+      "group": "systems",
+      "title": "From step traces to a finish date",
+      "zh": "由单步耗时估计工期",
+      "desc": "Turn uneven step times, spare capacity and validation pauses into a wall clock estimate.",
+      "zh_desc": "把不均匀步时、算力余量与验证暂停换算为预计用时。",
+      "params": {
+        "time": {
+          "type": "int",
+          "default": 500,
+          "min": 100,
+          "max": 2000,
+          "step": 50,
+          "label": "Train step",
+          "zh_label": "训练步时",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Train step (100–2000 ms)",
+          "zh_desc": "训练步时（100–2000 ms）"
+        },
+        "pause": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 60,
+          "step": 1,
+          "label": "Pause per 100 steps",
+          "zh_label": "每百步暂停",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Pause per 100 steps (0–60 s)",
+          "zh_desc": "每百步暂停（0–60 s）"
+        },
+        "workers": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Devices",
+          "zh_label": "设备数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Devices (1–16)",
+          "zh_desc": "设备数（1–16）"
+        }
+      },
+      "example": "time: 500\npause: 10\nworkers: 4"
+    },
+    "ring": {
+      "file": "training",
+      "group": "systems",
+      "title": "A ring all-reduce",
+      "zh": "环形全归约",
+      "desc": "Count chunks sent by each worker in reduce-scatter and all-gather.",
+      "zh_desc": "在归约分散和全收集中统计每个工作进程发送的分块。",
+      "params": {
+        "workers": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "label": "Workers",
+          "zh_label": "进程数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Workers (2–12)",
+          "zh_desc": "进程数（2–12）"
+        },
+        "size": {
+          "type": "int",
+          "default": 120,
+          "min": 12,
+          "max": 480,
+          "step": 12,
+          "label": "Gradient buffer",
+          "zh_label": "梯度缓冲区",
+          "unit": "MB",
+          "zh_unit": "MB",
+          "desc": "Gradient buffer (12–480 MB)",
+          "zh_desc": "梯度缓冲区（12–480 MB）"
+        },
+        "rate": {
+          "type": "int",
+          "default": 25,
+          "min": 5,
+          "max": 100,
+          "step": 5,
+          "label": "Link rate",
+          "zh_label": "链路速率",
+          "unit": "GB/s",
+          "zh_unit": "GB/s",
+          "desc": "Link rate (5–100 GB/s)",
+          "zh_desc": "链路速率（5–100 GB/s）"
+        }
+      },
+      "example": "workers: 4\nsize: 120\nrate: 25"
+    },
+    "shard": {
+      "file": "training",
+      "group": "systems",
+      "title": "Which states are sharded?",
+      "zh": "哪些状态做分片？",
+      "desc": "Distribute optimizer state, gradients and weights in stages and find the local footprint.",
+      "zh_desc": "逐级切分优化器状态、梯度与权重，求本地常驻占用。",
+      "params": {
+        "workers": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Workers",
+          "zh_label": "进程数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Workers (1–16)",
+          "zh_desc": "进程数（1–16）"
+        },
+        "stage": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Sharding stage",
+          "zh_label": "分片阶段",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sharding stage (0–3)",
+          "zh_desc": "分片阶段（0–3）"
+        },
+        "size": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Parameters",
+          "zh_label": "参数量",
+          "unit": "B",
+          "zh_unit": "B",
+          "desc": "Parameters (1–12 B)",
+          "zh_desc": "参数量（1–12 B）"
+        }
+      },
+      "example": "workers: 4\nstage: 2\nsize: 3"
+    },
+    "tensor": {
+      "file": "training",
+      "group": "systems",
+      "title": "Split a matrix multiplication",
+      "zh": "拆分矩阵乘法",
+      "desc": "Contrast output-column and input-row partitions with their communication requirements.",
+      "zh_desc": "对比按输出列与输入行划分的方式及通信需求。",
+      "params": {
+        "power": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Partitions log2",
+          "zh_label": "分区数二次幂指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Partitions log2 (0–3)",
+          "zh_desc": "分区数二次幂指数（0–3）"
+        },
+        "tokens": {
+          "type": "int",
+          "default": 32,
+          "min": 8,
+          "max": 128,
+          "step": 8,
+          "label": "Rows",
+          "zh_label": "行数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Rows (8–128)",
+          "zh_desc": "行数（8–128）"
+        },
+        "mode": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Split input",
+          "zh_label": "拆分输入",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Split input (0–1)",
+          "zh_desc": "拆分输入（0–1）"
+        }
+      },
+      "example": "power: 2\ntokens: 32\nmode: 0"
+    },
+    "pipeline": {
+      "file": "training",
+      "group": "systems",
+      "title": "Measure a pipeline bubble",
+      "zh": "测量流水线空泡",
+      "desc": "Schedule microbatches on equal stages and inspect idle slots during filling and draining.",
+      "zh_desc": "在等长阶段上调度微批次，检查填充与排空时的闲置槽位。",
+      "params": {
+        "stages": {
+          "type": "int",
+          "default": 4,
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "label": "Stages",
+          "zh_label": "阶段数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stages (2–8)",
+          "zh_desc": "阶段数（2–8）"
+        },
+        "batches": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Microbatches",
+          "zh_label": "微批次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Microbatches (1–24)",
+          "zh_desc": "微批次数（1–24）"
+        }
+      },
+      "example": "stages: 4\nbatches: 8"
+    },
+    "expert": {
+      "file": "training",
+      "group": "systems",
+      "title": "Routing and expert capacity",
+      "zh": "路由与专家容量",
+      "desc": "Route a toy batch through four experts and count overflow and unused slots.",
+      "zh_desc": "把示例批次路由到四个专家，统计溢出与空闲槽位。",
+      "params": {
+        "hot": {
+          "type": "int",
+          "default": 28,
+          "min": 4,
+          "max": 52,
+          "step": 1,
+          "label": "Tokens for first expert",
+          "zh_label": "首个专家词元数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tokens for first expert (4–52)",
+          "zh_desc": "首个专家词元数（4–52）"
+        },
+        "capacity": {
+          "type": "int",
+          "default": 20,
+          "min": 8,
+          "max": 32,
+          "step": 1,
+          "label": "Slots per expert",
+          "zh_label": "每专家容量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Slots per expert (8–32)",
+          "zh_desc": "每专家容量（8–32）"
+        }
+      },
+      "example": "hot: 28\ncapacity: 20"
+    },
+    "snapshot": {
+      "file": "training",
+      "group": "systems",
+      "title": "Checkpoint the whole step",
+      "zh": "保存完整训练步",
+      "desc": "Track model, optimiser, scheduler and sampler versions along a timeline.",
+      "zh_desc": "沿时间线核对模型、优化器、调度器与采样器版本。",
+      "params": {
+        "step": {
+          "type": "int",
+          "default": 12,
+          "min": 5,
+          "max": 20,
+          "step": 1,
+          "label": "Latest update",
+          "zh_label": "最新更新",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Latest update (5–20)",
+          "zh_desc": "最新更新（5–20）"
+        },
+        "lag": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "State lag",
+          "zh_label": "状态落后",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "State lag (0–4)",
+          "zh_desc": "状态落后（0–4）"
+        },
+        "data": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Prefetch lead",
+          "zh_label": "预取超前",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Prefetch lead (0–4)",
+          "zh_desc": "预取超前（0–4）"
+        }
+      },
+      "example": "step: 12\nlag: 1\ndata: 2"
+    },
+    "replay": {
+      "file": "training",
+      "group": "systems",
+      "title": "Resume the data stream",
+      "zh": "恢复数据流",
+      "desc": "Account for prefetched rows and change the worker count without losing the global cursor.",
+      "zh_desc": "考虑预取行，在改变进程数时维持全局位置。",
+      "params": {
+        "cursor": {
+          "type": "int",
+          "default": 14,
+          "min": 0,
+          "max": 32,
+          "step": 1,
+          "label": "Consumed rows",
+          "zh_label": "已用行数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Consumed rows (0–32)",
+          "zh_desc": "已用行数（0–32）"
+        },
+        "ahead": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Read ahead",
+          "zh_label": "预读量",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Read ahead (0–12)",
+          "zh_desc": "预读量（0–12）"
+        },
+        "workers": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Workers after restart",
+          "zh_label": "重启后进程数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Workers after restart (1–6)",
+          "zh_desc": "重启后进程数（1–6）"
+        }
+      },
+      "example": "cursor: 14\nahead: 6\nworkers: 3"
+    },
+    "interval": {
+      "file": "training",
+      "group": "systems",
+      "title": "How often to save?",
+      "zh": "应该多久保存一次？",
+      "desc": "Balance time spent saving with expected rework under a simple interruption model.",
+      "zh_desc": "在简单中断模型下平衡保存开销与预期返工量。",
+      "params": {
+        "cost": {
+          "type": "int",
+          "default": 12,
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "label": "Save cost",
+          "zh_label": "保存开销",
+          "unit": "s",
+          "zh_unit": "s",
+          "desc": "Save cost (1–60 s)",
+          "zh_desc": "保存开销（1–60 s）"
+        },
+        "hours": {
+          "type": "int",
+          "default": 6,
+          "min": 1,
+          "max": 48,
+          "step": 1,
+          "label": "Mean uptime",
+          "zh_label": "平均运行时间",
+          "unit": "h",
+          "zh_unit": "h",
+          "desc": "Mean uptime (1–48 h)",
+          "zh_desc": "平均运行时间（1–48 h）"
+        },
+        "minutes": {
+          "type": "int",
+          "default": 12,
+          "min": 2,
+          "max": 90,
+          "step": 1,
+          "label": "Save interval",
+          "zh_label": "保存间隔",
+          "unit": "min",
+          "zh_unit": "min",
+          "desc": "Save interval (2–90 min)",
+          "zh_desc": "保存间隔（2–90 min）"
+        }
+      },
+      "example": "cost: 12\nhours: 6\nminutes: 12"
+    },
+    "stalls": {
+      "file": "training",
+      "group": "systems",
+      "title": "Find the slow worker",
+      "zh": "找出慢进程",
+      "desc": "Decompose step traces into input wait, compute and exposed communication.",
+      "zh_desc": "把训练步轨迹拆成输入等待、计算和未被掩盖的通信。",
+      "params": {
+        "worker": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Worker ID",
+          "zh_label": "进程编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Worker ID (0–5)",
+          "zh_desc": "进程编号（0–5）"
+        },
+        "delay": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Extra wait",
+          "zh_label": "额外等待",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Extra wait (0–180 ms)",
+          "zh_desc": "额外等待（0–180 ms）"
+        },
+        "overlap": {
+          "type": "int",
+          "default": 35,
+          "min": 0,
+          "max": 60,
+          "step": 5,
+          "label": "Overlap budget",
+          "zh_label": "重叠预算",
+          "unit": "ms",
+          "zh_unit": "ms",
+          "desc": "Overlap budget (0–60 ms)",
+          "zh_desc": "重叠预算（0–60 ms）"
+        }
+      },
+      "example": "worker: 3\ndelay: 60\noverlap: 35"
+    },
+    "drift": {
+      "file": "training",
+      "group": "systems",
+      "title": "Compare two replays",
+      "zh": "比较两次重放",
+      "desc": "Locate the first disagreement in a trace and separate discrete changes from rounding.",
+      "zh_desc": "定位轨迹中的首次差异，区分离散变化和舍入偏差。",
+      "params": {
+        "step": {
+          "type": "int",
+          "default": 8,
+          "min": 2,
+          "max": 18,
+          "step": 1,
+          "label": "Divergence step",
+          "zh_label": "分歧步",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Divergence step (2–18)",
+          "zh_desc": "分歧步（2–18）"
+        },
+        "mode": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Data changed",
+          "zh_label": "数据变化",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Data changed (0–1)",
+          "zh_desc": "数据变化（0–1）"
+        },
+        "tolerance": {
+          "type": "int",
+          "default": -5,
+          "min": -8,
+          "max": -2,
+          "step": 1,
+          "label": "Tolerance exponent",
+          "zh_label": "容差指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tolerance exponent (-8–-2)",
+          "zh_desc": "容差指数（-8–-2）"
+        }
+      },
+      "example": "step: 8\nmode: 0\ntolerance: -5"
+    },
+    "sft": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Supervise the response",
+      "zh": "只监督回答部分",
+      "desc": "Compare training on a whole conversation with learning only from assistant turns.",
+      "zh_desc": "比较学习整段对话与只监督助手发言的差异。",
+      "params": {
+        "user": {
+          "type": "int",
+          "default": 10,
+          "min": 2,
+          "max": 16,
+          "step": 1,
+          "label": "User tokens",
+          "zh_label": "用户词元",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "User tokens (2–16)",
+          "zh_desc": "用户词元（2–16）"
+        },
+        "reply": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "Answer tokens",
+          "zh_label": "回答词元",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Answer tokens (1–12)",
+          "zh_desc": "回答词元（1–12）"
+        },
+        "whole": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Include prompt",
+          "zh_label": "计入提示",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Include prompt (0–1)",
+          "zh_desc": "计入提示（0–1）"
+        }
+      },
+      "example": "user: 10\nreply: 5\nwhole: 0"
+    },
+    "rehearsal": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Domain gains and forgetting",
+      "zh": "领域收益与遗忘",
+      "desc": "Compare two held-out losses while adjusting rehearsal of earlier data.",
+      "zh_desc": "改变旧数据回放比例，同时比较两组留出损失。",
+      "params": {
+        "share": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Old data share",
+          "zh_label": "旧数据比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Old data share (0–100 %)",
+          "zh_desc": "旧数据比例（0–100 %）"
+        },
+        "steps": {
+          "type": "int",
+          "default": 400,
+          "min": 50,
+          "max": 1000,
+          "step": 50,
+          "label": "Updates",
+          "zh_label": "更新数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Updates (50–1000)",
+          "zh_desc": "更新数（50–1000）"
+        }
+      },
+      "example": "share: 25\nsteps: 400"
+    },
+    "lora": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Low-rank updates",
+      "zh": "低秩更新",
+      "desc": "Factor a weight update and compare the trainable count to a dense matrix.",
+      "zh_desc": "分解权重更新，比较可训练参数量与稠密矩阵。",
+      "params": {
+        "input": {
+          "type": "int",
+          "default": 512,
+          "min": 128,
+          "max": 2048,
+          "step": 128,
+          "label": "Input width",
+          "zh_label": "输入宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Input width (128–2048)",
+          "zh_desc": "输入宽度（128–2048）"
+        },
+        "output": {
+          "type": "int",
+          "default": 1024,
+          "min": 128,
+          "max": 2048,
+          "step": 128,
+          "label": "Output width",
+          "zh_label": "输出宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Output width (128–2048)",
+          "zh_desc": "输出宽度（128–2048）"
+        },
+        "rank": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 128,
+          "step": 1,
+          "label": "Rank",
+          "zh_label": "秩",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Rank (1–128)",
+          "zh_desc": "秩（1–128）"
+        }
+      },
+      "example": "input: 512\noutput: 1024\nrank: 8"
+    },
+    "quant": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Quantised base, trainable adapter",
+      "zh": "量化底座与可训练适配器",
+      "desc": "Separate code storage, block metadata and trainable state in a memory estimate.",
+      "zh_desc": "把编码存储、分块元数据与训练状态分开估算。",
+      "params": {
+        "size": {
+          "type": "int",
+          "default": 7,
+          "min": 1,
+          "max": 16,
+          "step": 1,
+          "label": "Base parameters",
+          "zh_label": "底座参数",
+          "unit": "B",
+          "zh_unit": "B",
+          "desc": "Base parameters (1–16 B)",
+          "zh_desc": "底座参数（1–16 B）"
+        },
+        "power": {
+          "type": "int",
+          "default": 6,
+          "min": 4,
+          "max": 9,
+          "step": 1,
+          "label": "Block size log2",
+          "zh_label": "块大小二次幂指数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Block size log2 (4–9)",
+          "zh_desc": "块大小二次幂指数（4–9）"
+        },
+        "adapter": {
+          "type": "int",
+          "default": 16,
+          "min": 4,
+          "max": 128,
+          "step": 4,
+          "label": "Trainable parameters",
+          "zh_label": "可训练参数",
+          "unit": "M",
+          "zh_unit": "M",
+          "desc": "Trainable parameters (4–128 M)",
+          "zh_desc": "可训练参数（4–128 M）"
+        }
+      },
+      "example": "size: 7\npower: 6\nadapter: 16"
+    },
+    "distil": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Distil a distribution",
+      "zh": "蒸馏概率分布",
+      "desc": "Change temperature and compare how two small distributions teach different gradients.",
+      "zh_desc": "调整温度，比较两个小分布传递的梯度。",
+      "params": {
+        "temperature": {
+          "type": "num",
+          "default": 2,
+          "min": 0.5,
+          "max": 5,
+          "step": 0.25,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Temperature (0.5–5)",
+          "zh_desc": "温度（0.5–5）"
+        },
+        "margin": {
+          "type": "num",
+          "default": 4,
+          "min": 0,
+          "max": 8,
+          "step": 0.25,
+          "label": "Teacher margin",
+          "zh_label": "教师分差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Teacher margin (0–8)",
+          "zh_desc": "教师分差（0–8）"
+        },
+        "mix": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Soft loss weight",
+          "zh_label": "软损失权重",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Soft loss weight (0–100 %)",
+          "zh_desc": "软损失权重（0–100 %）"
+        }
+      },
+      "example": "temperature: 2\nmargin: 4\nmix: 75"
+    },
+    "pairs": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Build and audit comparison pairs",
+      "zh": "构建并核查比较对",
+      "desc": "Separate true ties, split votes and order effects using a balanced review design.",
+      "zh_desc": "用均衡评审设计区分真正平局、投票分歧和顺序效应。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "A wins when first",
+          "zh_label": "甲在前时胜数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "A wins when first (0–20)",
+          "zh_desc": "甲在前时胜数（0–20）"
+        },
+        "second": {
+          "type": "int",
+          "default": 9,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "A wins when second",
+          "zh_label": "甲在后时胜数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "A wins when second (0–20)",
+          "zh_desc": "甲在后时胜数（0–20）"
+        },
+        "ties": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 12,
+          "step": 1,
+          "label": "Extra ties",
+          "zh_label": "另有平局",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Extra ties (0–12)",
+          "zh_desc": "另有平局（0–12）"
+        }
+      },
+      "example": "first: 15\nsecond: 9\nties: 4"
+    },
+    "reward": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Fit a reward difference",
+      "zh": "拟合奖励差",
+      "desc": "Read a pairwise likelihood curve and check which offsets leave it unchanged.",
+      "zh_desc": "解读成对似然曲线，检验哪些平移对其没有影响。",
+      "params": {
+        "wins": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "A wins out of 20",
+          "zh_label": "二十次中甲胜",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "A wins out of 20 (0–20)",
+          "zh_desc": "二十次中甲胜（0–20）"
+        },
+        "difference": {
+          "type": "num",
+          "default": 1.1,
+          "min": -5,
+          "max": 5,
+          "step": 0.1,
+          "label": "Score gap",
+          "zh_label": "分差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Score gap (-5–5)",
+          "zh_desc": "分差（-5–5）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "label": "Common offset",
+          "zh_label": "共同偏移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Common offset (-5–5)",
+          "zh_desc": "共同偏移（-5–5）"
+        }
+      },
+      "example": "wins: 15\ndifference: 1.1\noffset: 0"
+    },
+    "kl": {
+      "file": "training",
+      "group": "tuning",
+      "title": "A reference policy as an anchor",
+      "zh": "用参照策略约束更新",
+      "desc": "Optimise reward minus a KL penalty for a policy with two possible actions.",
+      "zh_desc": "在两个可选动作上优化奖励减去相对熵惩罚。",
+      "params": {
+        "base": {
+          "type": "int",
+          "default": 30,
+          "min": 5,
+          "max": 95,
+          "step": 5,
+          "label": "Reference share",
+          "zh_label": "参照占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Reference share (5–95 %)",
+          "zh_desc": "参照占比（5–95 %）"
+        },
+        "reward": {
+          "type": "num",
+          "default": 1,
+          "min": -2,
+          "max": 2,
+          "step": 0.1,
+          "label": "Reward advantage",
+          "zh_label": "奖励差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reward advantage (-2–2)",
+          "zh_desc": "奖励差（-2–2）"
+        },
+        "beta": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.2,
+          "max": 3,
+          "step": 0.1,
+          "label": "Penalty weight",
+          "zh_label": "惩罚权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Penalty weight (0.2–3)",
+          "zh_desc": "惩罚权重（0.2–3）"
+        }
+      },
+      "example": "base: 30\nreward: 1\nbeta: 0.5"
+    },
+    "dpo": {
+      "file": "training",
+      "group": "tuning",
+      "title": "Direct preference optimisation",
+      "zh": "直接偏好优化",
+      "desc": "Subtract reference log odds and inspect a pair loss and its derivative.",
+      "zh_desc": "减去参照对数几率，观察单对损失及其导数。",
+      "params": {
+        "policy": {
+          "type": "num",
+          "default": 1,
+          "min": -6,
+          "max": 6,
+          "step": 0.25,
+          "label": "Policy log ratio",
+          "zh_label": "策略对数比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Policy log ratio (-6–6)",
+          "zh_desc": "策略对数比（-6–6）"
+        },
+        "base": {
+          "type": "num",
+          "default": -1,
+          "min": -6,
+          "max": 6,
+          "step": 0.25,
+          "label": "Reference log ratio",
+          "zh_label": "参照对数比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reference log ratio (-6–6)",
+          "zh_desc": "参照对数比（-6–6）"
+        },
+        "beta": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.05,
+          "max": 2,
+          "step": 0.05,
+          "label": "Beta",
+          "zh_label": "系数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Beta (0.05–2)",
+          "zh_desc": "系数（0.05–2）"
+        }
+      },
+      "example": "policy: 1\nbase: -1\nbeta: 0.5"
+    },
+    "proxy": {
+      "file": "training",
+      "group": "tuning",
+      "title": "When the reward keeps rising",
+      "zh": "当奖励持续上升",
+      "desc": "Compare proxy and independent ratings and identify a defensible stop.",
+      "zh_desc": "对比代理分数与独立评分，确定有依据的停止点。",
+      "params": {
+        "penalty": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0.5,
+          "max": 3,
+          "step": 0.1,
+          "label": "Proxy mismatch",
+          "zh_label": "代理偏差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Proxy mismatch (0.5–3)",
+          "zh_desc": "代理偏差（0.5–3）"
+        },
+        "step": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "Checkpoint",
+          "zh_label": "检查点",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Checkpoint (0–20)",
+          "zh_desc": "检查点（0–20）"
+        }
+      },
+      "example": "penalty: 1.5\nstep: 10"
+    },
+    "perplexity": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Pool perplexity correctly",
+      "zh": "正确汇总困惑度",
+      "desc": "Compare a token-weighted log loss with averaging already exponentiated numbers.",
+      "zh_desc": "比较按词元加权的对数损失与直接对指数结果取平均的差别。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": 90,
+          "min": 10,
+          "max": 500,
+          "step": 10,
+          "label": "Tokens in A",
+          "zh_label": "甲组词元数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tokens in A (10–500)",
+          "zh_desc": "甲组词元数（10–500）"
+        },
+        "second": {
+          "type": "int",
+          "default": 10,
+          "min": 10,
+          "max": 500,
+          "step": 10,
+          "label": "Tokens in B",
+          "zh_label": "乙组词元数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tokens in B (10–500)",
+          "zh_desc": "乙组词元数（10–500）"
+        },
+        "gap": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Loss gap",
+          "zh_label": "损失差",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Loss gap (0–4)",
+          "zh_desc": "损失差（0–4）"
+        }
+      },
+      "example": "first: 90\nsecond: 10\ngap: 2"
+    },
+    "slices": {
+      "file": "training",
+      "group": "evidence",
+      "title": "When the mixture changes",
+      "zh": "评测混合比例变化时",
+      "desc": "Reweight two fixed slices and distinguish a composition shift from a model gain.",
+      "zh_desc": "给固定的两个子集重新加权，区分构成变化与模型进步。",
+      "params": {
+        "old": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Easy fraction A",
+          "zh_label": "甲组简单题比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Easy fraction A (0–100 %)",
+          "zh_desc": "甲组简单题比例（0–100 %）"
+        },
+        "newer": {
+          "type": "int",
+          "default": 75,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Easy fraction B",
+          "zh_label": "乙组简单题比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Easy fraction B (0–100 %)",
+          "zh_desc": "乙组简单题比例（0–100 %）"
+        },
+        "gain": {
+          "type": "int",
+          "default": -5,
+          "min": -10,
+          "max": 10,
+          "step": 1,
+          "label": "Within-slice change",
+          "zh_label": "组内变化",
+          "unit": "points",
+          "zh_unit": "百分点",
+          "desc": "Within-slice change (-10–10 points)",
+          "zh_desc": "组内变化（-10–10 百分点）"
+        }
+      },
+      "example": "old: 40\nnewer: 75\ngain: -5"
+    },
+    "calibration": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Calibration and reliability",
+      "zh": "校准与可靠性",
+      "desc": "Compare confidence with accuracy for four bins and compute a weighted discrepancy.",
+      "zh_desc": "比较四个区间内的置信度与准确率，计算加权偏差。",
+      "params": {
+        "error": {
+          "type": "int",
+          "default": -15,
+          "min": -30,
+          "max": 5,
+          "step": 1,
+          "label": "High-bin gap",
+          "zh_label": "高分组差值",
+          "unit": "points",
+          "zh_unit": "百分点",
+          "desc": "High-bin gap (-30–5 points)",
+          "zh_desc": "高分组差值（-30–5 百分点）"
+        },
+        "size": {
+          "type": "int",
+          "default": 60,
+          "min": 20,
+          "max": 200,
+          "step": 20,
+          "label": "High-bin count",
+          "zh_label": "高分组题数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "High-bin count (20–200)",
+          "zh_desc": "高分组题数（20–200）"
+        }
+      },
+      "example": "error: -15\nsize: 60"
+    },
+    "paired": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Paired uncertainty",
+      "zh": "配对比较的不确定性",
+      "desc": "Resample fixed paired score differences and locate percentile endpoints.",
+      "zh_desc": "重采样固定的配对分差，求取百分位端点。",
+      "params": {
+        "shift": {
+          "type": "num",
+          "default": 1,
+          "min": -5,
+          "max": 5,
+          "step": 0.5,
+          "label": "Effect shift",
+          "zh_label": "效应平移",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Effect shift (-5–5)",
+          "zh_desc": "效应平移（-5–5）"
+        },
+        "seed": {
+          "type": "int",
+          "default": 17,
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "label": "Resampling seed",
+          "zh_label": "重采样种子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Resampling seed (1–50)",
+          "zh_desc": "重采样种子（1–50）"
+        }
+      },
+      "example": "shift: 1\nseed: 17"
+    },
+    "selection": {
+      "file": "training",
+      "group": "evidence",
+      "title": "The cost of choosing the winner",
+      "zh": "挑选最好结果的代价",
+      "desc": "Select among noisy estimates of equal models and compare with an independent check.",
+      "zh_desc": "在表现相同但估计带噪的模型中选择，和独立复测比较。",
+      "params": {
+        "arms": {
+          "type": "int",
+          "default": 8,
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "label": "Candidates",
+          "zh_label": "候选数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Candidates (1–24)",
+          "zh_desc": "候选数（1–24）"
+        },
+        "noise": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Noise scale",
+          "zh_label": "噪声尺度",
+          "unit": "points",
+          "zh_unit": "百分点",
+          "desc": "Noise scale (1–8 points)",
+          "zh_desc": "噪声尺度（1–8 百分点）"
+        },
+        "seed": {
+          "type": "int",
+          "default": 11,
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "label": "Trial seed",
+          "zh_label": "试验种子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Trial seed (1–60)",
+          "zh_desc": "试验种子（1–60）"
+        }
+      },
+      "example": "arms: 8\nnoise: 4\nseed: 11"
+    },
+    "reports": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Generate the reports",
+      "zh": "生成港口简报",
+      "desc": "Enumerate a compact grammar and prove which route pairs are held out.",
+      "zh_desc": "枚举紧凑语法，验证哪些航线组合被留出。",
+      "params": {
+        "port": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Port ID",
+          "zh_label": "港口编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Port ID (0–5)",
+          "zh_desc": "港口编号（0–5）"
+        },
+        "post": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Post ID",
+          "zh_label": "泊位编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Post ID (0–5)",
+          "zh_desc": "泊位编号（0–5）"
+        },
+        "colour": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Flag ID",
+          "zh_label": "旗色编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Flag ID (0–3)",
+          "zh_desc": "旗色编号（0–3）"
+        }
+      },
+      "example": "port: 2\npost: 3\ncolour: 1"
+    },
+    "forward": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Trace a real forward pass",
+      "zh": "实测一次前向传播",
+      "desc": "Inspect saved attention weights for a selected head of the trained classroom decoder.",
+      "zh_desc": "查看课堂解码器训练完成后指定注意力头的真实权重。",
+      "params": {
+        "head": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Head",
+          "zh_label": "注意力头",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Head (0–1)",
+          "zh_desc": "注意力头（0–1）"
+        },
+        "row": {
+          "type": "int",
+          "default": 9,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Query position",
+          "zh_label": "查询位置",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Query position (0–10)",
+          "zh_desc": "查询位置（0–10）"
+        },
+        "colour": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Flag ID",
+          "zh_label": "旗色编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Flag ID (0–3)",
+          "zh_desc": "旗色编号（0–3）"
+        }
+      },
+      "example": "head: 0\nrow: 9\ncolour: 1",
+      "results": {
+        "attention": [
+          [
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.025924928,
+                0.974075072,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.971946899,
+                0.008967149,
+                0.019085952,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.394496472,
+                0.038053368,
+                0.12880172,
+                0.438648441,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.005466802,
+                0.066111032,
+                0.014058763,
+                0.001491078,
+                0.912872325,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.086169807,
+                0.014624011,
+                0.106446687,
+                0.71912954,
+                0.003901769,
+                0.069728186,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.201149819,
+                0.14927917,
+                0.095647785,
+                0.052809554,
+                0.259961787,
+                0.175985776,
+                0.065166109,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.110890394,
+                0.053954002,
+                0.108770714,
+                0.194748051,
+                0.033062395,
+                0.136931887,
+                0.134040137,
+                0.227602419,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.122066093,
+                0.091107203,
+                0.087390966,
+                0.118463476,
+                0.097768195,
+                0.137501635,
+                0.096524141,
+                0.122595882,
+                0.126582408,
+                0.0,
+                0.0
+              ],
+              [
+                0.070349707,
+                0.106870962,
+                0.194566968,
+                0.03875007,
+                0.046934213,
+                0.122607243,
+                0.051737968,
+                0.140340621,
+                0.051311384,
+                0.176530864,
+                0.0
+              ],
+              [
+                0.159683752,
+                0.064542752,
+                0.036311175,
+                0.076009457,
+                0.12399035,
+                0.147947927,
+                0.051193922,
+                0.056766373,
+                0.165143706,
+                0.065636349,
+                0.052774236
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.845555164,
+                0.154444836,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.046937903,
+                0.929847289,
+                0.023214808,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.049695104,
+                0.059326173,
+                0.0027577,
+                0.888221023,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.373865631,
+                0.116090512,
+                0.259634343,
+                0.156063941,
+                0.094345572,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.081978008,
+                0.064249792,
+                0.212630314,
+                0.170733934,
+                0.026988855,
+                0.443419098,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.179012539,
+                0.144846382,
+                0.20188788,
+                0.086364595,
+                0.021807649,
+                0.261309557,
+                0.104771398,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.000723439,
+                0.000864001,
+                7.2096e-05,
+                0.003194224,
+                0.993213552,
+                0.0004178,
+                0.001108508,
+                0.00040638,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.239929491,
+                0.027466195,
+                0.05538981,
+                0.055116259,
+                0.061601672,
+                0.044947957,
+                0.107277574,
+                0.394602322,
+                0.01366872,
+                0.0,
+                0.0
+              ],
+              [
+                0.008523343,
+                0.003698929,
+                0.925810753,
+                0.001709059,
+                0.000299739,
+                0.010283664,
+                0.005666158,
+                0.00909691,
+                0.0023402,
+                0.032571245,
+                0.0
+              ],
+              [
+                0.0777569,
+                0.158205546,
+                0.023730539,
+                0.083157972,
+                0.086344985,
+                0.051862755,
+                0.055755684,
+                0.256716332,
+                0.102938378,
+                0.048177653,
+                0.055353256
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.025924928,
+                0.974075072,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.947051417,
+                0.014827635,
+                0.038120948,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.375520512,
+                0.036222935,
+                0.170707858,
+                0.417548695,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.005275622,
+                0.063799062,
+                0.048538132,
+                0.001438933,
+                0.88094825,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.08902239,
+                0.015108127,
+                0.076866315,
+                0.742935752,
+                0.004030934,
+                0.072036482,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.195696073,
+                0.145231785,
+                0.120167359,
+                0.051377736,
+                0.252913479,
+                0.171214298,
+                0.063399269,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.11306335,
+                0.055011259,
+                0.091306609,
+                0.198564241,
+                0.03371027,
+                0.139615139,
+                0.136666724,
+                0.232062408,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.122966832,
+                0.091779493,
+                0.080656721,
+                0.119337632,
+                0.098489638,
+                0.138516275,
+                0.097236404,
+                0.123500531,
+                0.127516474,
+                0.0,
+                0.0
+              ],
+              [
+                0.074974215,
+                0.113896231,
+                0.141621025,
+                0.041297344,
+                0.05001948,
+                0.130666952,
+                0.055139014,
+                0.149566052,
+                0.054684389,
+                0.188135297,
+                0.0
+              ],
+              [
+                0.102833407,
+                0.077238155,
+                0.059712113,
+                0.049137189,
+                0.187368199,
+                0.093116225,
+                0.050187613,
+                0.040302867,
+                0.156468829,
+                0.096410833,
+                0.08722457
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.845555164,
+                0.154444836,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.069623839,
+                0.788300848,
+                0.142075314,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.049742678,
+                0.059382968,
+                0.001803017,
+                0.889071337,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.427729069,
+                0.132815863,
+                0.152968643,
+                0.17854833,
+                0.107938094,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.082085575,
+                0.064334097,
+                0.21159717,
+                0.170957962,
+                0.027024268,
+                0.444000928,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.185564953,
+                0.150148209,
+                0.172674501,
+                0.089525807,
+                0.022605877,
+                0.270874298,
+                0.108606356,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.000723373,
+                0.000863922,
+                0.000163557,
+                0.003193931,
+                0.993122706,
+                0.000417762,
+                0.001108407,
+                0.000406343,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.247602472,
+                0.028344568,
+                0.025181034,
+                0.056878885,
+                0.063571703,
+                0.046385399,
+                0.110708326,
+                0.407221763,
+                0.014105848,
+                0.0,
+                0.0
+              ],
+              [
+                0.005082417,
+                0.002205648,
+                0.955761411,
+                0.001019102,
+                0.000178732,
+                0.006132085,
+                0.003378695,
+                0.005424431,
+                0.001395447,
+                0.019422032,
+                0.0
+              ],
+              [
+                0.118495145,
+                0.135794314,
+                0.065923601,
+                0.041144696,
+                0.031082676,
+                0.036278933,
+                0.069157284,
+                0.32110575,
+                0.033147339,
+                0.057916733,
+                0.089953528
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.025924928,
+                0.974075072,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.891137381,
+                0.018827843,
+                0.090034776,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.401318353,
+                0.038711411,
+                0.113736412,
+                0.446233825,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.005307807,
+                0.064188279,
+                0.042733584,
+                0.001447711,
+                0.886322618,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.092002267,
+                0.015613847,
+                0.045965949,
+                0.767804291,
+                0.004165863,
+                0.074447784,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.195181673,
+                0.144850034,
+                0.122480054,
+                0.051242687,
+                0.252248681,
+                0.170764251,
+                0.063232621,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.110709058,
+                0.053865773,
+                0.110228113,
+                0.194429586,
+                0.033008329,
+                0.136707967,
+                0.133820946,
+                0.227230228,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.123422134,
+                0.092119319,
+                0.077252727,
+                0.119779496,
+                0.098854309,
+                0.13902915,
+                0.097596435,
+                0.123957809,
+                0.127988621,
+                0.0,
+                0.0
+              ],
+              [
+                0.071254515,
+                0.10824549,
+                0.184207838,
+                0.039248456,
+                0.047537861,
+                0.124184164,
+                0.052403399,
+                0.142145622,
+                0.051971329,
+                0.178801328,
+                0.0
+              ],
+              [
+                0.081443222,
+                0.057734663,
+                0.080744653,
+                0.020556802,
+                0.171090313,
+                0.099506601,
+                0.033579256,
+                0.03648017,
+                0.095230575,
+                0.216861374,
+                0.106772372
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.845555164,
+                0.154444836,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.082513054,
+                0.711325045,
+                0.206161901,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.04746128,
+                0.056659428,
+                0.047584315,
+                0.848294977,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.441128212,
+                0.136976485,
+                0.126434336,
+                0.184141578,
+                0.111319389,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.087074416,
+                0.068244073,
+                0.16368112,
+                0.18134812,
+                0.028666698,
+                0.470985573,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.192213314,
+                0.15552767,
+                0.143033353,
+                0.092733308,
+                0.023415792,
+                0.280579093,
+                0.112497469,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.00072204,
+                0.000862331,
+                0.0020055,
+                0.003188047,
+                0.991293131,
+                0.000416992,
+                0.001106365,
+                0.000405594,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.24779064,
+                0.028366109,
+                0.024440211,
+                0.056922111,
+                0.063620014,
+                0.04642065,
+                0.11079246,
+                0.407531235,
+                0.014116568,
+                0.0,
+                0.0
+              ],
+              [
+                0.096616539,
+                0.041929285,
+                0.159026196,
+                0.019373079,
+                0.003397698,
+                0.116570692,
+                0.064228858,
+                0.10311822,
+                0.026527388,
+                0.369212045,
+                0.0
+              ],
+              [
+                0.068859314,
+                0.074754368,
+                0.042173496,
+                0.054562339,
+                0.033835722,
+                0.049146281,
+                0.04086825,
+                0.455052015,
+                0.066847452,
+                0.018942544,
+                0.094958219
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.025924928,
+                0.974075072,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.92680275,
+                0.024418101,
+                0.048779149,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.405809705,
+                0.039144649,
+                0.103817797,
+                0.451227849,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.00530606,
+                0.064167154,
+                0.043048625,
+                0.001447235,
+                0.886030926,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.091889945,
+                0.015594784,
+                0.04713069,
+                0.76686691,
+                0.004160777,
+                0.074356894,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.195007548,
+                0.144720811,
+                0.123262908,
+                0.051196972,
+                0.252023644,
+                0.170611908,
+                0.063176209,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.114788274,
+                0.055850526,
+                0.07744334,
+                0.20159359,
+                0.034224563,
+                0.141745145,
+                0.138751748,
+                0.235602814,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.122154113,
+                0.091172899,
+                0.086732895,
+                0.118548899,
+                0.097838695,
+                0.137600786,
+                0.096593744,
+                0.122684285,
+                0.126673685,
+                0.0,
+                0.0
+              ],
+              [
+                0.075387001,
+                0.114523311,
+                0.136895041,
+                0.041524715,
+                0.050294873,
+                0.131386366,
+                0.055442594,
+                0.150389519,
+                0.054985465,
+                0.189171115,
+                0.0
+              ],
+              [
+                0.09548911,
+                0.083231997,
+                0.084728199,
+                0.055126263,
+                0.12997951,
+                0.095969301,
+                0.051517119,
+                0.048750834,
+                0.119215342,
+                0.13177526,
+                0.104217065
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.845555164,
+                0.154444836,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.044394618,
+                0.692726895,
+                0.262878487,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.04962219,
+                0.059239128,
+                0.004220883,
+                0.886917799,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.471056177,
+                0.146269537,
+                0.067168023,
+                0.196634506,
+                0.118871758,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.075802706,
+                0.059409935,
+                0.271941898,
+                0.157872758,
+                0.024955818,
+                0.410016886,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.192943349,
+                0.156118372,
+                0.139778551,
+                0.093085514,
+                0.023504727,
+                0.281644747,
+                0.11292474,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.000723207,
+                0.000863724,
+                0.000392285,
+                0.003193201,
+                0.992895513,
+                0.000417666,
+                0.001108153,
+                0.00040625,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.251712699,
+                0.028815091,
+                0.008998939,
+                0.057823081,
+                0.064626999,
+                0.047155402,
+                0.112546096,
+                0.413981686,
+                0.014340007,
+                0.0,
+                0.0
+              ],
+              [
+                0.006921,
+                0.00300355,
+                0.939757938,
+                0.001387765,
+                0.00024339,
+                0.00835039,
+                0.004600951,
+                0.007386739,
+                0.001900255,
+                0.026448024,
+                0.0
+              ],
+              [
+                0.078530108,
+                0.144462304,
+                0.040934625,
+                0.08505758,
+                0.03348194,
+                0.053727305,
+                0.065896539,
+                0.313428334,
+                0.07995093,
+                0.054739127,
+                0.049791208
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "overfit": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Overfit, then generalise",
+      "zh": "先过拟合，再检验泛化",
+      "desc": "Compare recorded training and validation loss from a small subset and the full split.",
+      "zh_desc": "比较小子集与完整划分实测的训练、验证损失。",
+      "params": {
+        "small": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Small subset",
+          "zh_label": "小子集",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Small subset (0–1)",
+          "zh_desc": "小子集（0–1）"
+        },
+        "step": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 240,
+          "step": 10,
+          "label": "Recorded update",
+          "zh_label": "记录步数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Recorded update (0–240)",
+          "zh_desc": "记录步数（0–240）"
+        }
+      },
+      "example": "small: 0\nstep: 80",
+      "results": {
+        "full": [
+          {
+            "step": 0,
+            "train": {
+              "loss": 3.530295726610581,
+              "copy": 0.0,
+              "flag_loss": 3.2650166911299343
+            },
+            "valid": {
+              "loss": 3.533399712439155,
+              "copy": 0.0,
+              "flag_loss": 3.265854343015199
+            }
+          },
+          {
+            "step": 10,
+            "train": {
+              "loss": 1.6556501644093333,
+              "copy": 0.2630208333333333,
+              "flag_loss": 1.783615366990788
+            },
+            "valid": {
+              "loss": 1.656923263702618,
+              "copy": 0.2708333333333333,
+              "flag_loss": 1.7841587228543012
+            }
+          },
+          {
+            "step": 20,
+            "train": {
+              "loss": 1.0347780311575598,
+              "copy": 0.4791666666666667,
+              "flag_loss": 1.5327816396771496
+            },
+            "valid": {
+              "loss": 1.0346457054769822,
+              "copy": 0.4583333333333333,
+              "flag_loss": 1.5336409425177877
+            }
+          },
+          {
+            "step": 30,
+            "train": {
+              "loss": 0.7943123406121095,
+              "copy": 0.7083333333333334,
+              "flag_loss": 1.1613576483638715
+            },
+            "valid": {
+              "loss": 0.7946328068141305,
+              "copy": 0.7083333333333334,
+              "flag_loss": 1.161419531590737
+            }
+          },
+          {
+            "step": 40,
+            "train": {
+              "loss": 0.6845869225653667,
+              "copy": 1.0,
+              "flag_loss": 0.5689218861986789
+            },
+            "valid": {
+              "loss": 0.6855957963135281,
+              "copy": 1.0,
+              "flag_loss": 0.5693356036709573
+            }
+          },
+          {
+            "step": 50,
+            "train": {
+              "loss": 0.6397818740830524,
+              "copy": 1.0,
+              "flag_loss": 0.2268350541280777
+            },
+            "valid": {
+              "loss": 0.6409837873937617,
+              "copy": 1.0,
+              "flag_loss": 0.22648077490464455
+            }
+          },
+          {
+            "step": 60,
+            "train": {
+              "loss": 0.6130147966642425,
+              "copy": 1.0,
+              "flag_loss": 0.08384014232241517
+            },
+            "valid": {
+              "loss": 0.6150197829801146,
+              "copy": 1.0,
+              "flag_loss": 0.08366721667081838
+            }
+          },
+          {
+            "step": 70,
+            "train": {
+              "loss": 0.6121227521909336,
+              "copy": 1.0,
+              "flag_loss": 0.04591849622196492
+            },
+            "valid": {
+              "loss": 0.615137389382092,
+              "copy": 1.0,
+              "flag_loss": 0.045854030367216796
+            }
+          },
+          {
+            "step": 80,
+            "train": {
+              "loss": 0.5984897530708813,
+              "copy": 1.0,
+              "flag_loss": 0.03516154548294744
+            },
+            "valid": {
+              "loss": 0.6033453659947425,
+              "copy": 1.0,
+              "flag_loss": 0.035099553407016724
+            }
+          },
+          {
+            "step": 90,
+            "train": {
+              "loss": 0.5946240717407846,
+              "copy": 1.0,
+              "flag_loss": 0.02856484055299609
+            },
+            "valid": {
+              "loss": 0.6053183809565915,
+              "copy": 1.0,
+              "flag_loss": 0.02853346379295722
+            }
+          },
+          {
+            "step": 100,
+            "train": {
+              "loss": 0.589127625254525,
+              "copy": 1.0,
+              "flag_loss": 0.02409003507958805
+            },
+            "valid": {
+              "loss": 0.6146283327587555,
+              "copy": 1.0,
+              "flag_loss": 0.024035045007340338
+            }
+          },
+          {
+            "step": 110,
+            "train": {
+              "loss": 0.5785038419305985,
+              "copy": 1.0,
+              "flag_loss": 0.021162771724816953
+            },
+            "valid": {
+              "loss": 0.6270453598902351,
+              "copy": 1.0,
+              "flag_loss": 0.021150217264913906
+            }
+          },
+          {
+            "step": 120,
+            "train": {
+              "loss": 0.5780264619075076,
+              "copy": 1.0,
+              "flag_loss": 0.022038671796774503
+            },
+            "valid": {
+              "loss": 0.6548105394372983,
+              "copy": 1.0,
+              "flag_loss": 0.02207527719892302
+            }
+          },
+          {
+            "step": 130,
+            "train": {
+              "loss": 0.5845209890404469,
+              "copy": 1.0,
+              "flag_loss": 0.022511250968192734
+            },
+            "valid": {
+              "loss": 0.6829542577666173,
+              "copy": 1.0,
+              "flag_loss": 0.022582687217993298
+            }
+          },
+          {
+            "step": 140,
+            "train": {
+              "loss": 0.5738191140219749,
+              "copy": 1.0,
+              "flag_loss": 0.023218401267364092
+            },
+            "valid": {
+              "loss": 0.7009230421308216,
+              "copy": 1.0,
+              "flag_loss": 0.023290336822187115
+            }
+          },
+          {
+            "step": 150,
+            "train": {
+              "loss": 0.5751358760714737,
+              "copy": 1.0,
+              "flag_loss": 0.018372398727207324
+            },
+            "valid": {
+              "loss": 0.7235962912096056,
+              "copy": 1.0,
+              "flag_loss": 0.018429848851309053
+            }
+          },
+          {
+            "step": 160,
+            "train": {
+              "loss": 0.5788952700593138,
+              "copy": 1.0,
+              "flag_loss": 0.016668255913938165
+            },
+            "valid": {
+              "loss": 0.7287145683884636,
+              "copy": 1.0,
+              "flag_loss": 0.016741330437614204
+            }
+          },
+          {
+            "step": 170,
+            "train": {
+              "loss": 0.5700414712901294,
+              "copy": 1.0,
+              "flag_loss": 0.016366816070875735
+            },
+            "valid": {
+              "loss": 0.7237672952910952,
+              "copy": 1.0,
+              "flag_loss": 0.016423436373497132
+            }
+          },
+          {
+            "step": 180,
+            "train": {
+              "loss": 0.5762534651166847,
+              "copy": 1.0,
+              "flag_loss": 0.016131465931764014
+            },
+            "valid": {
+              "loss": 0.7297090459036855,
+              "copy": 1.0,
+              "flag_loss": 0.016207588386297343
+            }
+          },
+          {
+            "step": 190,
+            "train": {
+              "loss": 0.5651054005391172,
+              "copy": 1.0,
+              "flag_loss": 0.014315956902574853
+            },
+            "valid": {
+              "loss": 0.7282238675479366,
+              "copy": 1.0,
+              "flag_loss": 0.014391015557776735
+            }
+          },
+          {
+            "step": 200,
+            "train": {
+              "loss": 0.5636332423018183,
+              "copy": 1.0,
+              "flag_loss": 0.013146233253312092
+            },
+            "valid": {
+              "loss": 0.7477649558854268,
+              "copy": 1.0,
+              "flag_loss": 0.013167033192327768
+            }
+          },
+          {
+            "step": 210,
+            "train": {
+              "loss": 0.5625385791130489,
+              "copy": 1.0,
+              "flag_loss": 0.013379866279529183
+            },
+            "valid": {
+              "loss": 0.7607008083000659,
+              "copy": 1.0,
+              "flag_loss": 0.013414003823859572
+            }
+          },
+          {
+            "step": 220,
+            "train": {
+              "loss": 0.5658519639525945,
+              "copy": 1.0,
+              "flag_loss": 0.010913175993326129
+            },
+            "valid": {
+              "loss": 0.7466006776436902,
+              "copy": 1.0,
+              "flag_loss": 0.010966666106113321
+            }
+          },
+          {
+            "step": 230,
+            "train": {
+              "loss": 0.5607789573324705,
+              "copy": 1.0,
+              "flag_loss": 0.010129124198099122
+            },
+            "valid": {
+              "loss": 0.7490285122916998,
+              "copy": 1.0,
+              "flag_loss": 0.01016372146193459
+            }
+          },
+          {
+            "step": 240,
+            "train": {
+              "loss": 0.562473375758892,
+              "copy": 1.0,
+              "flag_loss": 0.009236853260235727
+            },
+            "valid": {
+              "loss": 0.7878032852108412,
+              "copy": 1.0,
+              "flag_loss": 0.009272658279976505
+            }
+          }
+        ],
+        "small": [
+          {
+            "step": 0,
+            "train": {
+              "loss": 3.566489304586828,
+              "copy": 0.0,
+              "flag_loss": 3.344079301204004
+            },
+            "valid": {
+              "loss": 3.533399712439155,
+              "copy": 0.0,
+              "flag_loss": 3.265854343015199
+            }
+          },
+          {
+            "step": 10,
+            "train": {
+              "loss": 1.5429089812339618,
+              "copy": 0.3333333333333333,
+              "flag_loss": 1.722375119032468
+            },
+            "valid": {
+              "loss": 1.659809956618837,
+              "copy": 0.25,
+              "flag_loss": 1.821502612721833
+            }
+          },
+          {
+            "step": 20,
+            "train": {
+              "loss": 0.9310423716360152,
+              "copy": 0.5833333333333334,
+              "flag_loss": 1.439584328375516
+            },
+            "valid": {
+              "loss": 1.098043354803186,
+              "copy": 0.5104166666666666,
+              "flag_loss": 1.4796840160686802
+            }
+          },
+          {
+            "step": 30,
+            "train": {
+              "loss": 0.6630524240129939,
+              "copy": 0.5833333333333334,
+              "flag_loss": 1.0396980628031007
+            },
+            "valid": {
+              "loss": 0.8983461787897983,
+              "copy": 0.5,
+              "flag_loss": 1.1511287252870728
+            }
+          },
+          {
+            "step": 40,
+            "train": {
+              "loss": 0.5198173304858296,
+              "copy": 1.0,
+              "flag_loss": 0.5494481499284125
+            },
+            "valid": {
+              "loss": 0.8956977867459598,
+              "copy": 0.71875,
+              "flag_loss": 0.8159128369254901
+            }
+          },
+          {
+            "step": 50,
+            "train": {
+              "loss": 0.44786417784190546,
+              "copy": 1.0,
+              "flag_loss": 0.2487773071115289
+            },
+            "valid": {
+              "loss": 0.8918012539321675,
+              "copy": 0.84375,
+              "flag_loss": 0.4636406955752159
+            }
+          },
+          {
+            "step": 60,
+            "train": {
+              "loss": 0.3684535437677111,
+              "copy": 1.0,
+              "flag_loss": 0.12059795666347099
+            },
+            "valid": {
+              "loss": 0.9676832706271987,
+              "copy": 0.96875,
+              "flag_loss": 0.24950661920128406
+            }
+          },
+          {
+            "step": 70,
+            "train": {
+              "loss": 0.3231732351688086,
+              "copy": 1.0,
+              "flag_loss": 0.07520261084448497
+            },
+            "valid": {
+              "loss": 1.0629932167862883,
+              "copy": 0.9791666666666666,
+              "flag_loss": 0.18359803604772865
+            }
+          },
+          {
+            "step": 80,
+            "train": {
+              "loss": 0.28926614780541093,
+              "copy": 1.0,
+              "flag_loss": 0.0510903970463256
+            },
+            "valid": {
+              "loss": 1.1404766117631835,
+              "copy": 0.9791666666666666,
+              "flag_loss": 0.14676239387938964
+            }
+          },
+          {
+            "step": 90,
+            "train": {
+              "loss": 0.2748478328189447,
+              "copy": 1.0,
+              "flag_loss": 0.04539368577705303
+            },
+            "valid": {
+              "loss": 1.2144867385549536,
+              "copy": 0.9791666666666666,
+              "flag_loss": 0.12754373653254764
+            }
+          },
+          {
+            "step": 100,
+            "train": {
+              "loss": 0.26534261235585904,
+              "copy": 1.0,
+              "flag_loss": 0.03439159633385222
+            },
+            "valid": {
+              "loss": 1.2697213133672756,
+              "copy": 0.9479166666666666,
+              "flag_loss": 0.1430315245720212
+            }
+          },
+          {
+            "step": 110,
+            "train": {
+              "loss": 0.2547532708692797,
+              "copy": 1.0,
+              "flag_loss": 0.030384442887136143
+            },
+            "valid": {
+              "loss": 1.3363948662874159,
+              "copy": 1.0,
+              "flag_loss": 0.10890855845761827
+            }
+          },
+          {
+            "step": 120,
+            "train": {
+              "loss": 0.2598342919930267,
+              "copy": 1.0,
+              "flag_loss": 0.028279407113113487
+            },
+            "valid": {
+              "loss": 1.3906417637791617,
+              "copy": 0.90625,
+              "flag_loss": 0.22811815197289423
+            }
+          },
+          {
+            "step": 130,
+            "train": {
+              "loss": 0.2619051122270327,
+              "copy": 1.0,
+              "flag_loss": 0.026015638077232683
+            },
+            "valid": {
+              "loss": 1.416610251537343,
+              "copy": 1.0,
+              "flag_loss": 0.12125667601612915
+            }
+          },
+          {
+            "step": 140,
+            "train": {
+              "loss": 0.2484141949687042,
+              "copy": 1.0,
+              "flag_loss": 0.018846128441151046
+            },
+            "valid": {
+              "loss": 1.4379851511960793,
+              "copy": 0.9375,
+              "flag_loss": 0.14798501419584179
+            }
+          },
+          {
+            "step": 150,
+            "train": {
+              "loss": 0.252316558731285,
+              "copy": 1.0,
+              "flag_loss": 0.016434323181185876
+            },
+            "valid": {
+              "loss": 1.4353779351806124,
+              "copy": 1.0,
+              "flag_loss": 0.07752738500758781
+            }
+          },
+          {
+            "step": 160,
+            "train": {
+              "loss": 0.2493409232044472,
+              "copy": 1.0,
+              "flag_loss": 0.014996895303128635
+            },
+            "valid": {
+              "loss": 1.4982986088464234,
+              "copy": 0.9375,
+              "flag_loss": 0.12306044523046132
+            }
+          },
+          {
+            "step": 170,
+            "train": {
+              "loss": 0.2473198335112438,
+              "copy": 1.0,
+              "flag_loss": 0.01365277801880163
+            },
+            "valid": {
+              "loss": 1.4701936941299854,
+              "copy": 1.0,
+              "flag_loss": 0.0731541156697994
+            }
+          },
+          {
+            "step": 180,
+            "train": {
+              "loss": 0.2523892690806486,
+              "copy": 1.0,
+              "flag_loss": 0.013498471293047966
+            },
+            "valid": {
+              "loss": 1.5124955319997433,
+              "copy": 0.9895833333333334,
+              "flag_loss": 0.12422758548721545
+            }
+          },
+          {
+            "step": 190,
+            "train": {
+              "loss": 0.24888931665881595,
+              "copy": 1.0,
+              "flag_loss": 0.012377620254333482
+            },
+            "valid": {
+              "loss": 1.5377991334169212,
+              "copy": 1.0,
+              "flag_loss": 0.08254668106203968
+            }
+          },
+          {
+            "step": 200,
+            "train": {
+              "loss": 0.25801257555722984,
+              "copy": 1.0,
+              "flag_loss": 0.013012151718560941
+            },
+            "valid": {
+              "loss": 1.5763565371714394,
+              "copy": 0.9895833333333334,
+              "flag_loss": 0.08323842746002681
+            }
+          },
+          {
+            "step": 210,
+            "train": {
+              "loss": 0.25207513116756186,
+              "copy": 1.0,
+              "flag_loss": 0.013683776428655411
+            },
+            "valid": {
+              "loss": 1.5381089238629964,
+              "copy": 1.0,
+              "flag_loss": 0.07399818310722601
+            }
+          },
+          {
+            "step": 220,
+            "train": {
+              "loss": 0.2524182352936351,
+              "copy": 1.0,
+              "flag_loss": 0.013647542630306146
+            },
+            "valid": {
+              "loss": 1.5629698085883683,
+              "copy": 0.9895833333333334,
+              "flag_loss": 0.10369150112915844
+            }
+          },
+          {
+            "step": 230,
+            "train": {
+              "loss": 0.24031991169831715,
+              "copy": 1.0,
+              "flag_loss": 0.013801166206215777
+            },
+            "valid": {
+              "loss": 1.5570914437799543,
+              "copy": 0.9270833333333334,
+              "flag_loss": 0.13880703071098854
+            }
+          },
+          {
+            "step": 240,
+            "train": {
+              "loss": 0.23958159617761868,
+              "copy": 1.0,
+              "flag_loss": 0.012686871482917986
+            },
+            "valid": {
+              "loss": 1.5899375495793946,
+              "copy": 1.0,
+              "flag_loss": 0.07302608201794018
+            }
+          }
+        ]
+      }
+    },
+    "ablate": {
+      "file": "training",
+      "group": "evidence",
+      "title": "What tells the model the flag?",
+      "zh": "模型凭什么判断旗色？",
+      "desc": "Intervene on the first colour token and compare four predicted probabilities before and after.",
+      "zh_desc": "改变首个颜色词元，比较干预前后四种预测概率。",
+      "params": {
+        "before": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Original colour",
+          "zh_label": "原旗色",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Original colour (0–3)",
+          "zh_desc": "原旗色（0–3）"
+        },
+        "after": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "New colour",
+          "zh_label": "新旗色",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "New colour (0–3)",
+          "zh_desc": "新旗色（0–3）"
+        },
+        "stage": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Trained weights",
+          "zh_label": "训练后权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Trained weights (0–1)",
+          "zh_desc": "训练后权重（0–1）"
+        }
+      },
+      "example": "before: 1\nafter: 3\nstage: 1",
+      "results": {
+        "probabilities": [
+          [
+            [
+              0.0348874261,
+              0.0126502525,
+              0.045543257,
+              0.0975224033
+            ],
+            [
+              0.0347337308,
+              0.0124884047,
+              0.0475943485,
+              0.1169179307
+            ],
+            [
+              0.0396667201,
+              0.0114924904,
+              0.0347140463,
+              0.0793000751
+            ],
+            [
+              0.0370834047,
+              0.0121945328,
+              0.0449158886,
+              0.1080633403
+            ]
+          ],
+          [
+            [
+              0.9942347075,
+              0.0017819246,
+              0.000523293,
+              0.0013755038
+            ],
+            [
+              0.0016220244,
+              0.9914231523,
+              0.0023554116,
+              0.0008438763
+            ],
+            [
+              0.0024975173,
+              0.0025766882,
+              0.9886301079,
+              0.0026817992
+            ],
+            [
+              0.0018522754,
+              0.0010360725,
+              0.0014399341,
+              0.9898119655
+            ]
+          ]
+        ]
+      }
+    },
+    "report": {
+      "file": "training",
+      "group": "evidence",
+      "title": "Publish a run record",
+      "zh": "编写训练报告",
+      "desc": "Inspect held-out outcomes by route and compare the trained copy predictor with a frequency baseline.",
+      "zh_desc": "分航线查看留出结果，比较训练出的复制预测与频数基线。",
+      "params": {
+        "route": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Test port ID",
+          "zh_label": "测试港口编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Test port ID (0–5)",
+          "zh_desc": "测试港口编号（0–5）"
+        },
+        "baseline": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Use bigram baseline",
+          "zh_label": "使用二元基线",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Use bigram baseline (0–1)",
+          "zh_desc": "使用二元基线（0–1）"
+        }
+      },
+      "example": "route: 2\nbaseline: 1",
+      "results": {
+        "test": [
+          {
+            "port": 0,
+            "post": 5,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          },
+          {
+            "port": 1,
+            "post": 4,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          },
+          {
+            "port": 2,
+            "post": 3,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          },
+          {
+            "port": 3,
+            "post": 2,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          },
+          {
+            "port": 4,
+            "post": 1,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          },
+          {
+            "port": 5,
+            "post": 0,
+            "n": 16,
+            "model": 16,
+            "bigram": 4,
+            "unigram": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "建筑光热",
+  "full_title": "立面上的阳光、天空与热流",
+  "tagline": "从竖向剖面理解室内环境",
+  "summary": "画出挑檐投影，量取对面屋顶上方可见天空的夹角，追踪穿过墙体时的温度变化。",
+  "overview": [
+    "只要分清假设，同一剖面就能回答几个问题。某一太阳方向的光线给出直射阳光的边界，一个方向范围则描述能看到的部分天空。两者都不能直接给出桌面照度。",
+    "研究稳态传热时，把剖面中的几何距离换成热阻。很薄的一层也可能承担很大的温降。可以把这种一维模型与真实立面的边缘和节点相对照。"
+  ],
+  "outcomes": [
+    "在给定剖面角下求挑檐投影。",
+    "把阴影范围截取到实际窗洞内。",
+    "求两条边界光线之间的可见天空夹角。",
+    "合并表面热阻与材料层热阻，求稳态热流。"
+  ],
+  "chapters": [
+    {
+      "title": "窗户有多少处在阴影里？",
+      "summary": "投射挑檐外缘，计入窗顶上方的间隙。"
+    },
+    {
+      "title": "坐在桌前能看到天空吗？",
+      "summary": "从同一观察点比较窗顶和对面屋顶的仰角。"
+    },
+    {
+      "title": "温度主要在哪一层下降？",
+      "summary": "解读外保温墙体中的温度变化。"
+    }
+  ],
+  "history": [
+    {
+      "title": "傅里叶的热学理论",
+      "detail": "约瑟夫·傅里叶出版《热的解析理论》，温度梯度成为描述导热的重要数学量。"
+    },
+    {
+      "title": "马赛公寓的深凹立面",
+      "detail": "勒·柯布西耶的马赛公寓把凹廊和遮阳构件用于住宅立面。"
+    },
+    {
+      "title": "金贝尔美术馆的反射光",
+      "detail": "路易斯·康设计的金贝尔美术馆在沃思堡开放，屋顶窄缝下的反光板把日光引向拱顶。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[建筑设计](https://www.energy.gov/sites/default/files/2013/12/f5/sustainable_guide_ch4.pdf)",
+      "authors": "Los Alamos National Laboratory",
+      "note": "对照设计指南中的日照几何和采光策略。"
+    },
+    {
+      "title": "[马赛公寓](https://www.fondationlecorbusier.fr/en/work-architecture/achievements-unite-dhabitation-marseille-france-1945-1952/)",
+      "authors": "Fondation Le Corbusier",
+      "note": "观察居住空间、凹廊和遮阳构件的关系。"
+    },
+    {
+      "title": "[路易斯·康设计的馆舍](https://50.kimbellart.org/architecture/the-louis-i-kahn-building/)",
+      "authors": "Kimbell Art Museum",
+      "note": "追踪简单直射光线以外的反射光路。"
+    },
+    {
+      "title": "[传热机理](https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer)",
+      "authors": "OpenStax",
+      "note": "核对导热系数、热流密度与传热率的单位。"
+    }
+  ]
+}

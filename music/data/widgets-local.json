@@ -1,0 +1,826 @@
+{
+  "_doc": "Music-specific figures in assets/js/widgets/music.js. The atlas generator merges this file into widgets.json.",
+  "types": {
+    "cycles": {
+      "file": "music",
+      "group": "listen",
+      "title": "Cycles in a second",
+      "zh": "一秒钟的振动",
+      "desc": "Measure the time between two matching points as you change a pure tone.",
+      "zh_desc": "调整纯音的频率，测量两个同相位点之间的时间。",
+      "params": {
+        "hz": {
+          "type": "int",
+          "default": "440",
+          "desc": "Frequency in Hz (100–880)",
+          "zh_desc": "频率，单位为 Hz（100–880）"
+        },
+        "phase": {
+          "type": "int",
+          "default": "0",
+          "desc": "Initial phase in degrees (0–360)",
+          "zh_desc": "初相位，单位为度（0–360）"
+        }
+      },
+      "example": "hz: 440\nphase: 0"
+    },
+    "levels": {
+      "file": "music",
+      "group": "listen",
+      "title": "Level and amplitude",
+      "zh": "声级与振幅",
+      "desc": "Compare two sine waves at the same frequency. Read the pressure and intensity ratios.",
+      "zh_desc": "比较两列同频正弦波，读取声压比和声强比。",
+      "params": {
+        "db": {
+          "type": "num",
+          "default": "-6.0",
+          "desc": "Level change in dB (−36–0)",
+          "zh_desc": "声级差，单位为 dB（−36–0）"
+        }
+      },
+      "example": "db: -6.0"
+    },
+    "beats": {
+      "file": "music",
+      "group": "listen",
+      "title": "Two close frequencies",
+      "zh": "两个相近的频率",
+      "desc": "See the slow envelope of a pair of tones, then count its peaks by ear.",
+      "zh_desc": "观察双音叠加后缓慢起伏的包络，再听一听，数一数峰值。",
+      "params": {
+        "hz": {
+          "type": "int",
+          "default": "440",
+          "desc": "Frequency in Hz (100–880)",
+          "zh_desc": "频率，单位为 Hz（100–880）"
+        },
+        "gap": {
+          "type": "num",
+          "default": "2.0",
+          "desc": "Frequency difference in Hz (0–12)",
+          "zh_desc": "频率差，单位为 Hz（0–12）"
+        }
+      },
+      "example": "hz: 440\ngap: 2.0"
+    },
+    "staff": {
+      "file": "music",
+      "group": "read",
+      "title": "Name a staff position",
+      "zh": "辨认线与间",
+      "desc": "Switch clefs and count from a marked reference line to the note.",
+      "zh_desc": "切换谱号，从标出的基准线数到音符所在的位置。",
+      "params": {
+        "clef": {
+          "type": "enum",
+          "default": "treble",
+          "desc": "Clef",
+          "zh_desc": "谱号",
+          "values": [
+            "treble",
+            "bass"
+          ]
+        },
+        "position": {
+          "type": "int",
+          "default": "-2",
+          "desc": "Staff steps from the bottom line (−4–12)",
+          "zh_desc": "从第一线算起的级数，向上为正（−4–12）"
+        }
+      },
+      "example": "clef: treble\nposition: -2"
+    },
+    "keyboard": {
+      "file": "music",
+      "group": "read",
+      "title": "One key, two names",
+      "zh": "一键两名",
+      "desc": "Track a keyboard key through sharp and flat spellings. Count semitone steps from middle C.",
+      "zh_desc": "切换升号和降号的写法，从中央 C 数半音。",
+      "params": {
+        "step": {
+          "type": "int",
+          "default": "1",
+          "desc": "Semitones above C4 (0–12)",
+          "zh_desc": "高于 C4 的半音数（0–12）"
+        },
+        "names": {
+          "type": "enum",
+          "default": "sharp",
+          "desc": "Spelling preference",
+          "zh_desc": "记谱方式",
+          "values": [
+            "sharp",
+            "flat"
+          ]
+        }
+      },
+      "example": "step: 1\nnames: sharp"
+    },
+    "interval": {
+      "file": "music",
+      "group": "read",
+      "title": "Interval spelling",
+      "zh": "音程的写法",
+      "desc": "Hold the lower note at C and change the upper letter and accidental independently.",
+      "zh_desc": "固定下方的 C，分别改变上方音的音名与变音记号。",
+      "params": {
+        "letter": {
+          "type": "enum",
+          "default": "E",
+          "desc": "Upper letter, up to the octave",
+          "zh_desc": "上方音的字母，最高到高八度 C",
+          "values": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "alter": {
+          "type": "int",
+          "default": "0",
+          "desc": "Flat, natural or sharp (−1–1)",
+          "zh_desc": "降、还原或升（−1–1）"
+        }
+      },
+      "example": "letter: E\nalter: 0"
+    },
+    "duration": {
+      "file": "music",
+      "group": "count",
+      "title": "A note on the clock",
+      "zh": "音符与时钟",
+      "desc": "Change the note value, dot and tempo. Compare its length with a row of quarters.",
+      "zh_desc": "改变音符时值、附点和速度，与下方的四分音符比较时长。",
+      "params": {
+        "value": {
+          "type": "enum",
+          "default": "4",
+          "desc": "Note denominator",
+          "zh_desc": "全音符的几分之一",
+          "values": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "16"
+          ]
+        },
+        "dots": {
+          "type": "int",
+          "default": "1",
+          "desc": "Augmentation dots (0–2)",
+          "zh_desc": "附点数（0–2）"
+        },
+        "bpm": {
+          "type": "int",
+          "default": "90",
+          "desc": "Quarter notes per minute (40–180)",
+          "zh_desc": "每分钟的四分音符数（40–180）"
+        }
+      },
+      "example": "value: 4\ndots: 1\nbpm: 90"
+    },
+    "metre": {
+      "file": "music",
+      "group": "count",
+      "title": "Grouping a bar",
+      "zh": "小节内的组合",
+      "desc": "Keep the eighth note fixed and compare simple and compound beats.",
+      "zh_desc": "保持八分音符等长，比较单拍子和以三等分为主的拍子。",
+      "params": {
+        "metre": {
+          "type": "enum",
+          "default": "6/8",
+          "desc": "Time signature",
+          "zh_desc": "拍号",
+          "values": [
+            "2/4",
+            "3/4",
+            "4/4",
+            "6/8",
+            "9/8",
+            "12/8"
+          ]
+        },
+        "eighths": {
+          "type": "int",
+          "default": "240",
+          "desc": "Eighth notes per minute (90–360)",
+          "zh_desc": "每分钟的八分音符数（90–360）"
+        }
+      },
+      "example": "metre: 6/8\neighths: 240"
+    },
+    "cross-rhythm": {
+      "file": "music",
+      "group": "count",
+      "title": "Two pulses, one span",
+      "zh": "同一时段，两组脉动",
+      "desc": "Lay two equally spaced pulse streams over the same cycle. Move a cursor to test coincidences.",
+      "zh_desc": "用两种等距的脉动填满同一周期，移动游标寻找重合点。",
+      "params": {
+        "top": {
+          "type": "int",
+          "default": "3",
+          "desc": "Upper pulse count (2–6)",
+          "zh_desc": "上排脉动次数（2–6）"
+        },
+        "bottom": {
+          "type": "int",
+          "default": "2",
+          "desc": "Lower pulse count (2–6)",
+          "zh_desc": "下排脉动次数（2–6）"
+        },
+        "cursor": {
+          "type": "int",
+          "default": "0",
+          "desc": "Grid cell, limited by the current count (0–29)",
+          "zh_desc": "格号，随当前等分格数限制上限（0–29）"
+        }
+      },
+      "example": "top: 3\nbottom: 2\ncursor: 0"
+    },
+    "major": {
+      "file": "music",
+      "group": "scale",
+      "title": "Build a major scale",
+      "zh": "构建大调音阶",
+      "desc": "Transpose a pattern of whole and half steps and check the required accidentals.",
+      "zh_desc": "移调时保持全音与半音的排列，核对所需的变音记号。",
+      "params": {
+        "key": {
+          "type": "enum",
+          "default": "G",
+          "desc": "Tonic, b means flat",
+          "zh_desc": "主音，b 表示降号",
+          "values": [
+            "C",
+            "G",
+            "D",
+            "A",
+            "E",
+            "F",
+            "Bb",
+            "Eb",
+            "Ab"
+          ]
+        }
+      },
+      "example": "key: G"
+    },
+    "minor": {
+      "file": "music",
+      "group": "scale",
+      "title": "Three forms of minor",
+      "zh": "小调的三种形式",
+      "desc": "Watch the sixth and seventh degrees change above the same tonic.",
+      "zh_desc": "保持主音不变，观察第六级和第七级的升降。",
+      "params": {
+        "key": {
+          "type": "enum",
+          "default": "A",
+          "desc": "Tonic",
+          "zh_desc": "主音",
+          "values": [
+            "A",
+            "E",
+            "D",
+            "G",
+            "C"
+          ]
+        },
+        "form": {
+          "type": "enum",
+          "default": "natural",
+          "desc": "Melodic means the usual classical ascending form",
+          "zh_desc": "melodic 指古典旋律小调的常见上行形式",
+          "values": [
+            "natural",
+            "harmonic",
+            "melodic"
+          ]
+        }
+      },
+      "example": "key: A\nform: natural"
+    },
+    "pentatonic": {
+      "file": "music",
+      "group": "scale",
+      "title": "Five notes, five centres",
+      "zh": "五声调式的五个中心",
+      "desc": "Use the same five pitches with different final notes. Compare the circular gaps.",
+      "zh_desc": "在同一组五声音列里改变主音，比较各音之间循环出现的间隔。",
+      "params": {
+        "centre": {
+          "type": "enum",
+          "default": "gong",
+          "desc": "Mode with C as gong",
+          "zh_desc": "以 C 为宫音的调式",
+          "values": [
+            "gong",
+            "shang",
+            "jue",
+            "zhi",
+            "yu"
+          ]
+        }
+      },
+      "example": "centre: gong"
+    },
+    "triad": {
+      "file": "music",
+      "group": "chords",
+      "title": "Stack two thirds",
+      "zh": "叠置两个三度",
+      "desc": "Alter each third of a triad and inspect the resulting fifth.",
+      "zh_desc": "改变三和弦中的两个三度，观察外侧的五度如何变化。",
+      "params": {
+        "root": {
+          "type": "enum",
+          "default": "C",
+          "desc": "Root",
+          "zh_desc": "根音",
+          "values": [
+            "C",
+            "F",
+            "G",
+            "A"
+          ]
+        },
+        "quality": {
+          "type": "enum",
+          "default": "major",
+          "desc": "Triad quality",
+          "zh_desc": "三和弦性质",
+          "values": [
+            "major",
+            "minor",
+            "diminished",
+            "augmented"
+          ]
+        }
+      },
+      "example": "root: C\nquality: major"
+    },
+    "inversion": {
+      "file": "music",
+      "group": "chords",
+      "title": "Root or bass?",
+      "zh": "根音还是低音？",
+      "desc": "Move chord members by octaves. Find the bass and identify the inversion.",
+      "zh_desc": "把和弦音移动八度，从最低音判断转位。",
+      "params": {
+        "root": {
+          "type": "enum",
+          "default": "C",
+          "desc": "Root",
+          "zh_desc": "根音",
+          "values": [
+            "C",
+            "F",
+            "G",
+            "A"
+          ]
+        },
+        "quality": {
+          "type": "enum",
+          "default": "major",
+          "desc": "Triad quality",
+          "zh_desc": "三和弦性质",
+          "values": [
+            "major",
+            "minor",
+            "diminished",
+            "augmented"
+          ]
+        },
+        "turn": {
+          "type": "int",
+          "default": "1",
+          "desc": "Number of notes moved up from the bottom (0–2)",
+          "zh_desc": "从下方移高八度的音数（0–2）"
+        }
+      },
+      "example": "root: C\nquality: major\nturn: 1"
+    },
+    "cadence": {
+      "file": "music",
+      "group": "chords",
+      "title": "At a phrase ending",
+      "zh": "乐句末尾",
+      "desc": "Trace four parts through a two-chord sketch in C major and inspect either chord on its own.",
+      "zh_desc": "追踪 C 大调中两个和弦间的四个声部，单独查看其中一个和弦。",
+      "params": {
+        "ending": {
+          "type": "enum",
+          "default": "perfect",
+          "desc": "Cadential pattern",
+          "zh_desc": "终止类型",
+          "values": [
+            "perfect",
+            "imperfect",
+            "half",
+            "deceptive"
+          ]
+        }
+      },
+      "example": "ending: perfect"
+    },
+    "ratio": {
+      "file": "music",
+      "group": "tune",
+      "title": "Ratios that meet",
+      "zh": "重合的周期",
+      "desc": "Compare two periods on a common clock and locate the first joint return.",
+      "zh_desc": "在共同的时间轴上比较两个周期，寻找第一次共同回到起点的时刻。",
+      "params": {
+        "ratio": {
+          "type": "enum",
+          "default": "3:2",
+          "desc": "Upper to lower frequency",
+          "zh_desc": "上方音与下方音的频率比",
+          "values": [
+            "2:1",
+            "3:2",
+            "4:3",
+            "5:4",
+            "6:5",
+            "9:8"
+          ]
+        }
+      },
+      "example": "ratio: 3:2"
+    },
+    "cents": {
+      "file": "music",
+      "group": "tune",
+      "title": "A ruler in cents",
+      "zh": "音分尺",
+      "desc": "Nudge an equal-tempered interval and compare it with a nearby simple ratio.",
+      "zh_desc": "在平均律音程的基础上微调，与近旁的简单频率比比较。",
+      "params": {
+        "steps": {
+          "type": "enum",
+          "default": "7",
+          "desc": "Semitones above A3",
+          "zh_desc": "高于 A3 的半音数",
+          "values": [
+            "3",
+            "4",
+            "5",
+            "7",
+            "12"
+          ]
+        },
+        "offset": {
+          "type": "num",
+          "default": "0.0",
+          "desc": "Adjustment in cents (−30–30)",
+          "zh_desc": "微调量，单位为音分（−30–30）"
+        }
+      },
+      "example": "steps: 7\noffset: 0.0"
+    },
+    "fifths": {
+      "file": "music",
+      "group": "tune",
+      "title": "Twelve fifths",
+      "zh": "十二个五度",
+      "desc": "Compare a stack of pure fifths with a tempered circle, one fifth at a time.",
+      "zh_desc": "逐个叠加纯五度，与十二平均律的五度循环比较。",
+      "params": {
+        "count": {
+          "type": "int",
+          "default": "12",
+          "desc": "Number of fifths (0–12)",
+          "zh_desc": "五度个数（0–12）"
+        }
+      },
+      "example": "count: 12"
+    },
+    "partials": {
+      "file": "music",
+      "group": "tone",
+      "title": "A tone from partials",
+      "zh": "分音合成",
+      "desc": "Mix the first four harmonics and watch the waveform and spectral bars change together.",
+      "zh_desc": "混合前四个谐波，同时观察波形与频谱线的变化。",
+      "params": {
+        "two": {
+          "type": "int",
+          "default": "50",
+          "desc": "Second harmonic as a percentage of the first (0–100)",
+          "zh_desc": "第二谐波的振幅相对于第一谐波的百分比（0–100）"
+        },
+        "three": {
+          "type": "int",
+          "default": "25",
+          "desc": "Third harmonic percentage (0–100)",
+          "zh_desc": "第三谐波的振幅百分比（0–100）"
+        },
+        "four": {
+          "type": "int",
+          "default": "0",
+          "desc": "Fourth harmonic percentage (0–100)",
+          "zh_desc": "第四谐波的振幅百分比（0–100）"
+        }
+      },
+      "example": "two: 50\nthree: 25\nfour: 0"
+    },
+    "pitch-cue": {
+      "file": "music",
+      "group": "tone",
+      "title": "A missing fundamental",
+      "zh": "缺失的基频",
+      "desc": "Remove a spectral component. Does the shortest repeat time change?",
+      "zh_desc": "去掉一个频率分量，最短重复时间会改变吗？",
+      "params": {
+        "set": {
+          "type": "enum",
+          "default": "missing",
+          "desc": "Harmonics present",
+          "zh_desc": "保留的谐波",
+          "values": [
+            "all",
+            "missing",
+            "even"
+          ]
+        },
+        "base": {
+          "type": "int",
+          "default": "150",
+          "desc": "Harmonic grid in Hz (100–300)",
+          "zh_desc": "谐波间隔基准，单位为 Hz（100–300）"
+        }
+      },
+      "example": "set: missing\nbase: 150"
+    },
+    "envelope": {
+      "file": "music",
+      "group": "tone",
+      "title": "Attack and release",
+      "zh": "起音与释音",
+      "desc": "Shape a sustained tone before and after a fixed key release.",
+      "zh_desc": "固定松键时刻，改变声音起始和消退的过程。",
+      "params": {
+        "attack": {
+          "type": "int",
+          "default": "50",
+          "desc": "Rise time in ms (10–600)",
+          "zh_desc": "起音时间，单位为毫秒（10–600）"
+        },
+        "release": {
+          "type": "int",
+          "default": "350",
+          "desc": "Release time in ms (20–1000)",
+          "zh_desc": "释音时间，单位为毫秒（20–1000）"
+        }
+      },
+      "example": "attack: 50\nrelease: 350"
+    },
+    "string": {
+      "file": "music",
+      "group": "play",
+      "title": "String modes",
+      "zh": "弦的振动模式",
+      "desc": "Change the vibrating length, tension and mode of an ideal string. Find its nodes.",
+      "zh_desc": "改变理想弦的振动长度、张力和振动模式，找出波节。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": "65",
+          "desc": "Vibrating length in cm (20–100)",
+          "zh_desc": "振动长度，单位为厘米（20–100）"
+        },
+        "tension": {
+          "type": "int",
+          "default": "64",
+          "desc": "Tension in newtons at 1 g/m mass density (16–144)",
+          "zh_desc": "弦张力，单位为牛，线密度取每米 1 克（16–144）"
+        },
+        "mode": {
+          "type": "int",
+          "default": "1",
+          "desc": "Mode number, lowest is 1 (1–5)",
+          "zh_desc": "振动模式序号，从 1 开始（1–5）"
+        }
+      },
+      "example": "length: 65\ntension: 64\nmode: 1"
+    },
+    "pipe": {
+      "file": "music",
+      "group": "play",
+      "title": "A pipe with two ends",
+      "zh": "管的两端",
+      "desc": "Compare pressure and displacement in ideal pipes with two open ends or one closed end.",
+      "zh_desc": "比较理想开管和一端封闭的管中声压与位移的分布。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": "65",
+          "desc": "Vibrating length in cm (20–100)",
+          "zh_desc": "振动长度，单位为厘米（20–100）"
+        },
+        "ends": {
+          "type": "enum",
+          "default": "closed",
+          "desc": "Left end, right always open",
+          "zh_desc": "左端条件，右端始终开放",
+          "values": [
+            "open",
+            "closed"
+          ]
+        },
+        "mode": {
+          "type": "int",
+          "default": "1",
+          "desc": "Mode number, lowest is 1 (1–5)",
+          "zh_desc": "振动模式序号，从 1 开始（1–5）"
+        }
+      },
+      "example": "length: 65\nends: closed\nmode: 1"
+    },
+    "resonance": {
+      "file": "music",
+      "group": "play",
+      "title": "A resonance peak",
+      "zh": "共振峰",
+      "desc": "Drive a model band-pass resonator across its peak and locate the half-power frequencies.",
+      "zh_desc": "改变带通谐振器的驱动频率，找出峰值两侧的半功率点。",
+      "params": {
+        "q": {
+          "type": "int",
+          "default": "5",
+          "desc": "Quality factor (1–20)",
+          "zh_desc": "品质因数（1–20）"
+        },
+        "hz": {
+          "type": "int",
+          "default": "400",
+          "desc": "Drive frequency in Hz (100–800)",
+          "zh_desc": "驱动频率，单位为 Hz（100–800）"
+        }
+      },
+      "example": "q: 5\nhz: 400"
+    },
+    "distance": {
+      "file": "music",
+      "group": "space",
+      "title": "Spreading sound",
+      "zh": "声波的几何扩散",
+      "desc": "Move away from a point source. Compare pressure, intensity and level against the one-metre position.",
+      "zh_desc": "远离点声源，把声压、声强和声级与一米处的数值作比较。",
+      "params": {
+        "metres": {
+          "type": "num",
+          "default": "2.0",
+          "desc": "Source distance in metres (1–10)",
+          "zh_desc": "与声源的距离，单位为米（1–10）"
+        }
+      },
+      "example": "metres: 2.0"
+    },
+    "reflection": {
+      "file": "music",
+      "group": "space",
+      "title": "One wall reflection",
+      "zh": "一次墙面反射",
+      "desc": "Trace a direct path and a reflected one. Compare their lengths and arrival times.",
+      "zh_desc": "追踪直达声与反射声的路径，比较路程与到达时间。",
+      "params": {
+        "gap": {
+          "type": "num",
+          "default": "4.0",
+          "desc": "Distance parallel to the wall in metres (1–12)",
+          "zh_desc": "沿平行于墙面的方向相隔多少米（1–12）"
+        },
+        "wall": {
+          "type": "num",
+          "default": "3.0",
+          "desc": "Common distance to the wall in metres (0.5–8)",
+          "zh_desc": "两者到墙的距离，单位为米（0.5–8）"
+        }
+      },
+      "example": "gap: 4.0\nwall: 3.0"
+    },
+    "decay": {
+      "file": "music",
+      "group": "space",
+      "title": "Decay in a room",
+      "zh": "房间中的衰减",
+      "desc": "Estimate decay from volume, surface and absorption in a diffuse field.",
+      "zh_desc": "根据体积、表面积和吸声系数估算扩散声场的衰减时间。",
+      "params": {
+        "size": {
+          "type": "enum",
+          "default": "studio",
+          "desc": "Room model",
+          "zh_desc": "房间模型",
+          "values": [
+            "studio",
+            "hall",
+            "theatre"
+          ]
+        },
+        "absorption": {
+          "type": "num",
+          "default": "0.15",
+          "desc": "Average absorption coefficient in one band (0.05–0.35)",
+          "zh_desc": "某频带内的平均吸声系数（0.05–0.35）"
+        }
+      },
+      "example": "size: studio\nabsorption: 0.15"
+    },
+    "sampling": {
+      "file": "music",
+      "group": "signal",
+      "title": "Which wave fits?",
+      "zh": "哪条波形符合采样点？",
+      "desc": "Compare a cosine with its samples and a lower-frequency alias.",
+      "zh_desc": "对照余弦波、采样点与较低频率的混叠波形。",
+      "params": {
+        "hz": {
+          "type": "int",
+          "default": "700",
+          "desc": "Input frequency in Hz (0–1500)",
+          "zh_desc": "输入频率，单位为 Hz（0–1500）"
+        },
+        "rate": {
+          "type": "int",
+          "default": "1000",
+          "desc": "Samples per second (500–3000)",
+          "zh_desc": "每秒采样点数（500–3000）"
+        }
+      },
+      "example": "hz: 700\nrate: 1000"
+    },
+    "bits": {
+      "file": "music",
+      "group": "signal",
+      "title": "Rounding a signal",
+      "zh": "信号量化",
+      "desc": "Move the input across equal-width quantisation cells and read the code and error.",
+      "zh_desc": "让输入穿过等宽的量化区间，读出编码与误差。",
+      "params": {
+        "bits": {
+          "type": "int",
+          "default": "3",
+          "desc": "Bits per sample (1–8)",
+          "zh_desc": "每个样本的位数（1–8）"
+        },
+        "value": {
+          "type": "num",
+          "default": "0.3",
+          "desc": "Normalised input (−1–1)",
+          "zh_desc": "归一化输入（−1–1）"
+        }
+      },
+      "example": "bits: 3\nvalue: 0.3"
+    },
+    "spectrum": {
+      "file": "music",
+      "group": "signal",
+      "title": "Window on a spectrum",
+      "zh": "频谱上的窗",
+      "desc": "Change the record length and window of a sampled cosine. Inspect leakage into neighbouring bins.",
+      "zh_desc": "调整余弦波的取样时长和窗函数，观察频谱向相邻频点的泄漏。",
+      "params": {
+        "hz": {
+          "type": "num",
+          "default": "100.0",
+          "desc": "Input in Hz, sampled at 1024 Hz (80–144)",
+          "zh_desc": "输入频率，单位为 Hz，采样率为 1024 Hz（80–144）"
+        },
+        "samples": {
+          "type": "enum",
+          "default": "128",
+          "desc": "Number of samples",
+          "zh_desc": "样本数",
+          "values": [
+            "64",
+            "128",
+            "256",
+            "512"
+          ]
+        },
+        "window": {
+          "type": "enum",
+          "default": "rect",
+          "desc": "Rectangular or periodic Hann",
+          "zh_desc": "矩形窗或周期型汉恩窗",
+          "values": [
+            "rect",
+            "hann"
+          ]
+        }
+      },
+      "example": "hz: 100.0\nsamples: 128\nwindow: rect"
+    }
+  }
+}

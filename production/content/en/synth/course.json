@@ -1,0 +1,109 @@
+{
+  "slug": "synth",
+  "title": "Synthesis",
+  "full_title": "Build a patch from a blank synthesizer",
+  "area": "making",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "events"
+  ],
+  "next": [
+    "design"
+  ],
+  "chapters": [
+    {
+      "slug": "oscillator",
+      "title": "Build an oscillator one partial at a time",
+      "summary": "Compare a sine, a truncated saw and an odd-harmonic wave in the time and frequency domains.",
+      "requires": [
+        "events/notes"
+      ]
+    },
+    {
+      "slug": "detune",
+      "title": "Tune a second oscillator",
+      "summary": "Set a pitch difference in cents and measure the rate of the combined envelope across octaves.",
+      "requires": [
+        "synth/oscillator"
+      ]
+    },
+    {
+      "slug": "lowpass",
+      "title": "Shape brightness with a filter",
+      "summary": "Pass a harmonic stack through one or more simple low-pass stages and track a chosen partial.",
+      "requires": [
+        "synth/oscillator"
+      ]
+    },
+    {
+      "slug": "contour",
+      "title": "Set an envelope for a short key press",
+      "summary": "Release a key before the peak or during decay. Follow the level from which release begins.",
+      "requires": [
+        "synth/lowpass",
+        "events/notes"
+      ]
+    },
+    {
+      "slug": "lfo",
+      "title": "Separate vibrato speed from depth",
+      "summary": "Set the rate, depth and onset of pitch modulation without moving the reference pitch.",
+      "requires": [
+        "synth/contour",
+        "events/bend"
+      ]
+    }
+  ],
+  "overview": [
+    "Start with a single sine wave. Add only the components you can identify on the display. A second oscillator introduces slow changes in amplitude, while a low-pass filter moves the energy balance between low and high components.",
+    "Now audition two versions of a note, one held and one cut short. Decide how much of the attack, decay and modulation the player will actually hear. Save the intermediate patches so you can reconstruct the final sound by ear."
+  ],
+  "outcomes": [
+    "Build a harmonic source without exceeding a frequency limit.",
+    "Relate cents of detuning to the rate of audible beating.",
+    "Read a cascaded low-pass response at and beyond its corner.",
+    "Distinguish key duration, envelope stage, modulation speed and depth."
+  ],
+  "history": [
+    {
+      "year": 1964,
+      "title": "Moog modular prototype",
+      "detail": "Robert Moog demonstrates electronic modules that can be connected to form a signal path."
+    },
+    {
+      "year": 1970,
+      "title": "Minimoog Model D",
+      "detail": "A keyboard and a compact set of oscillator, filter and contour controls share a portable instrument."
+    },
+    {
+      "year": 2021,
+      "title": "Web Audio becomes a W3C Recommendation",
+      "detail": "The specification includes oscillators, programmable waveforms and gain automation in a browser audio graph."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Moog Music",
+      "title": "[Minimoog Model D manual](https://cdn.inmusicbrands.com/Moog/Model%20D/Minimoog_Model_D_Manual.pdf)",
+      "note": "Trace the path from oscillator bank to mixer, filter and amplifier."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live instrument reference](https://www.ableton.com/en/live-manual/12/live-instrument-reference/)",
+      "note": "Compare the oscillator, filter and modulation sections of several instruments."
+    },
+    {
+      "authors": "W3C",
+      "title": "[Web Audio API](https://www.w3.org/TR/2021/REC-webaudio-20210617/)",
+      "note": "Read the definitions of oscillators, periodic waves and scheduled gain changes."
+    },
+    {
+      "authors": "Moogseum",
+      "title": "[A timeline of synthesis](https://artsandculture.google.com/story/agUh-zsKII1HOQ)",
+      "note": "Inspect early instruments and the controls available to a player."
+    }
+  ],
+  "tagline": "Choose the source, shape its spectrum and give it a life in time.",
+  "summary": "Build partials, detune an oscillator, set a low-pass response and design an envelope and vibrato for a single key."
+}

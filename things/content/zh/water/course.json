@@ -1,0 +1,62 @@
+{
+  "title": "家里的水",
+  "full_title": "家里的水",
+  "tagline": "混水、传力与无电机输水",
+  "chapters": [
+    {
+      "title": "混水龙头如何工作？",
+      "summary": "观察冷热两股水汇合，用热量平衡预测出水温度。"
+    },
+    {
+      "title": "小活塞怎么顶起大载荷？",
+      "summary": "比较液体连通的两个缸内的压强、作用力和位移。"
+    },
+    {
+      "title": "水怎么能越过容器边缘？",
+      "summary": "移动充满水的管子的出口，判断哪一个高度差驱动虹吸。"
+    }
+  ],
+  "summary": "混水龙头合并水流，千斤顶传递压强，虹吸管把高度差转化为水的运动。",
+  "overview": [
+    "先观察出口，再看内部。出水温度取决于各支路供水量。活塞上升的距离取决于另一端排开的液体体积。",
+    "研究虹吸时先比较两端，再看管顶。管顶高度影响当地压强，两端的高度差则决定可用能量。检验模型时要分清二者的作用。"
+  ],
+  "outcomes": [
+    "根据流量求混合温度。",
+    "由直径计算活塞面积比。",
+    "核对排液体积。",
+    "从高度差预测理想流速。",
+    "解释虹吸管顶部的压强下降。"
+  ],
+  "history": [
+    {
+      "title": "液体的平衡",
+      "detail": "布莱兹·帕斯卡关于液体平衡的著作在他去世后出版。密闭液体传递外加压强是液压机械的核心原理。"
+    },
+    {
+      "title": "流动液体中的能量",
+      "detail": "丹尼尔·伯努利出版《流体动力学》，对流体运动的讨论促进了人们理解压强、高度与流速的联系。"
+    },
+    {
+      "title": "液压机",
+      "detail": "约瑟夫·布拉默取得液压机专利。利用面积不同的活塞，可以把较小的输入力换成行程较短、数值大得多的压力。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[帕斯卡原理](https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle)",
+      "authors": "OpenStax",
+      "note": "理解液压举升装置中面积的作用。"
+    },
+    {
+      "title": "[伯努利方程](https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation)",
+      "authors": "OpenStax",
+      "note": "核对把压强、速度和高度联系起来的条件。"
+    },
+    {
+      "title": "[量热法](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry)",
+      "authors": "OpenStax",
+      "note": "为温水和凉水列出能量平衡。"
+    }
+  ]
+}

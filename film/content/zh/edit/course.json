@@ -1,0 +1,75 @@
+{
+  "title": "声画剪辑",
+  "full_title": "声画剪辑",
+  "tagline": "让观众把两个时刻联系起来",
+  "chapters": [
+    {
+      "title": "波纹修剪与滚动修剪",
+      "summary": "比较两种修剪对后续镜头和总时长的影响。"
+    },
+    {
+      "title": "动作匹配剪辑",
+      "summary": "让两个条次中的车轮位置和转动方向连贯。"
+    },
+    {
+      "title": "声音先入与延后",
+      "summary": "让声音剪点越过画面剪点，设想听觉视点如何改变。"
+    },
+    {
+      "title": "平均值之外的剪辑节奏",
+      "summary": "保持总时长不变，改变镜头组的节奏。"
+    },
+    {
+      "title": "素材变速",
+      "summary": "把输出帧映射到源素材，找出重复帧和跳过的帧。"
+    }
+  ],
+  "summary": "在车轮转到一半时切镜，让观众先闻渡船之声再见其形，给同样长的两个段落安排不同节奏。",
+  "overview": [
+    "一次剪辑至少涉及两个位置，一个是原始条次中的画面位置，另一个是新时间线中的位置。一次修剪可能改变其中一个、两个，或之后的一整组位置。先跟踪再决定怎样修补跳变。",
+    "独立安排画面与声音的变化。先看跨剪点的动作，再绘制整段镜头长度分布。最后在变速时追溯每一输出帧来自哪一源帧。"
+  ],
+  "outcomes": [
+    "区分滚动剪辑和波纹剪辑。",
+    "计算跨剪点的预期角度。",
+    "标出声音先入与拖尾。",
+    "比较均值相等的时长模式。",
+    "识别跳过和重复的源帧。"
+  ],
+  "history": [
+    {
+      "title": "连接分离的视图",
+      "detail": "《火车大劫案》结合棚拍和外景素材，观众需要跨视图联系动作。画面几乎全部改变时，剪辑仍可保持行动意图的连贯。"
+    },
+    {
+      "title": "并置的节奏",
+      "detail": "爱森斯坦的《战舰波将金号》是蒙太奇讨论中的代表作品。可以分别画出景别、方向与时长的变化，分析三者的配合。"
+    },
+    {
+      "title": "工作站上的非线性剪辑",
+      "detail": "艾维德推出 Media Composer。反复修改剪辑决定表使保留两个版本并比较细微变化更方便，同时可以保留摄影原件。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[《火车大劫案》](https://www.loc.gov/item/00694220/)",
+      "authors": "Library of Congress",
+      "note": "研究地点变化如何服务于一个连续动作。"
+    },
+    {
+      "title": "[《战舰波将金号》](https://www.bfi.org.uk/film/9c02c20b-1487-52c8-bbfc-0849e204fe59/battleship-potemkin)",
+      "authors": "British Film Institute",
+      "note": "利用影片档案定位蒙太奇分析的经典实例。"
+    },
+    {
+      "title": "[非线性剪辑工具的发展](https://www.avid.com/resource-center/media-composer-vs-adobe-premiere)",
+      "authors": "Avid",
+      "note": "查找推出年份，把剪辑任务与产品偏好分开。"
+    },
+    {
+      "title": "[OpenTimelineIO 时间线结构](https://opentimelineio.readthedocs.io/en/v0.15/tutorials/otio-timeline-structure.html)",
+      "authors": "Academy Software Foundation",
+      "note": "比较源区间与上级轨道中的位置。"
+    }
+  ]
+}

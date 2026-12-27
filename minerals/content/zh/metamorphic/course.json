@@ -1,0 +1,85 @@
+{
+  "title": "变质岩",
+  "full_title": "变质岩的矿物与组构",
+  "tagline": "解读定向、反应界线和残留组构",
+  "summary": "测量矿物定向，定位指示矿物首次出现的位置，判读压力温度图。比较包裹体迹线与变化的基质，模拟侵入体旁的加热。",
+  "overview": [
+    "片岩同时记录矿物的变化与组构的变形。周围云母已有新方向，石榴子石却仍能保留早期包裹体的排列。先分辨这些记录，再建立事件顺序。",
+    "从薄片跨到山区测线，每项实验都要分清哪些观察能约束过程，哪些解释取决于成分、平衡或传热假设。"
+  ],
+  "outcomes": [
+    "量化轴向定向并解释平均值较弱时的多义性。",
+    "仅用可比原岩限定矿物界线。",
+    "在三种铝硅酸盐稳定区之间追踪路径。",
+    "区分早期组构的保存与相对转动。",
+    "估算接触变质晕的热扩散尺度。"
+  ],
+  "chapters": [
+    {
+      "title": "量度面状组构",
+      "summary": "旋转并分散一组云母迹线，用二倍角量度定向的强度与方向。"
+    },
+    {
+      "title": "石榴子石首次出现在哪里",
+      "summary": "对模拟巴罗型测线取样。改变间距，加入石英岩层，检验界线能限定到多窄。"
+    },
+    {
+      "title": "三种矿物，同一成分",
+      "summary": "在红柱石、蓝晶石和矽线石的示意稳定区中移动点，检验界线两侧各有利于哪种结构。"
+    },
+    {
+      "title": "生长中的石榴子石内部",
+      "summary": "沿生长环带追踪弯曲的包裹体列，比较晶体内外与现今面理的关系。"
+    },
+    {
+      "title": "侵入体旁的热量",
+      "summary": "研究持续高温接触面的热传导剖面，比较加热到400摄氏度的距离与经过的时间。"
+    }
+  ],
+  "history": [
+    {
+      "title": "填绘变质带",
+      "detail": "乔治·巴罗发表苏格兰高地变质矿物分带分布的观察结果。"
+    },
+    {
+      "title": "扩展调查",
+      "detail": "巴罗扩展对高地的调查范围，增加描述的指示矿物带。"
+    },
+    {
+      "title": "从野外证据约束三相点",
+      "detail": "戴维·帕蒂森利用苏格兰巴拉胡利什接触变质晕约束铝硅酸盐三相点。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[变质岩分类](https://opentextbc.ca/physicalgeology2ed/chapter/7-2-classification-of-metamorphic-rocks/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "比较板岩、片岩、片麻岩和无面理实例。"
+    },
+    {
+      "title": "[地质数据分析，第六节](https://www.soest.hawaii.edu/pwessel/courses/gg313-97/GG313-Section-6.pdf)",
+      "authors": "University of Hawai‘i",
+      "note": "了解二倍角如何消除方向歧义。"
+    },
+    {
+      "title": "[巴拉特地区](https://webapps.bgs.ac.uk/Memoirs/docs/B06148.html)",
+      "authors": "British Geological Survey",
+      "note": "阅读区域矿物带的研究史与局限。"
+    },
+    {
+      "title": "[红柱石与矽线石的稳定性](https://www.ucalgary.ca/sites/default/files/teams/373/92AndSilJGeol.pdf)",
+      "authors": "D. R. M. Pattison, Journal of Geology",
+      "note": "将野外约束与不确定性同理想图解比较。"
+    },
+    {
+      "title": "[组构](https://psgt.earth.lsa.umich.edu/chapter/9/fabrics.html)",
+      "authors": "University of Michigan, Practical Structural Geology",
+      "note": "考察生长时序和内外面理。"
+    },
+    {
+      "title": "[接触变质作用](https://www2.tulane.edu/~sanelson/eens212/contactmeta.htm)",
+      "authors": "Stephen A. Nelson, Tulane University",
+      "note": "联系变质晕、角岩、几何形态与传热。"
+    }
+  ]
+}

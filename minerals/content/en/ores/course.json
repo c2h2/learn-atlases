@@ -1,0 +1,118 @@
+{
+  "slug": "ores",
+  "title": "Metals and ores",
+  "full_title": "Native Elements, Sulphides and Oxides",
+  "area": "mineral",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "bench"
+  ],
+  "next": [
+    "museum"
+  ],
+  "tagline": "Follow a metal from a bright grain to a weathered outcrop",
+  "summary": "Read gold and silver alloy analyses, separate three yellow minerals, estimate the metal inventory of mixed sulphides and interpret an iron-rich weathering profile.",
+  "overview": [
+    "A glint of brass, a heavy grey cube and a rusty cellular crust are clues at very different scales. The first question is which phase contains the element of interest. A second is how representative a particular grain is of all the material around it.",
+    "Use fictional laboratory records, phase maps and geological sections. All composition calculations are material balances. They leave extraction, commercial value and decisions about real sites outside the model. No actual mineral tests or field visits are needed."
+  ],
+  "outcomes": [
+    "Move between atom counts and mass fractions in a gold–silver alloy.",
+    "Separate gold, pyrite and chalcopyrite using recorded hardness and streak.",
+    "Account separately for mineral and metal masses in a mixed sample.",
+    "Use formal oxidation states to distinguish iron oxide formulae.",
+    "Trace weathering across an idealised sulphide-bearing section."
+  ],
+  "chapters": [
+    {
+      "slug": "alloy",
+      "title": "Gold and silver by atoms and by mass",
+      "summary": "Change the atomic composition of an ideal gold–silver alloy and compare two ways of reporting its gold content.",
+      "requires": [
+        "bench/density"
+      ]
+    },
+    {
+      "slug": "pyrite",
+      "title": "Three brass-yellow candidates",
+      "summary": "Filter three specimen records with virtual streak, hardness and deformation observations.",
+      "requires": [
+        "ores/alloy"
+      ]
+    },
+    {
+      "slug": "sulphides",
+      "title": "Galena, sphalerite and gangue",
+      "summary": "Allocate mineral masses in a mixed record and recover the contributions of lead, zinc and sulphur.",
+      "requires": [
+        "ores/pyrite"
+      ]
+    },
+    {
+      "slug": "oxides",
+      "title": "Magnetite and hematite",
+      "summary": "Keep twelve iron atoms fixed while varying the oxygen count and tracking formal iron valence.",
+      "requires": [
+        "ores/sulphides"
+      ]
+    },
+    {
+      "slug": "gossan",
+      "title": "Read an iron cap in section",
+      "summary": "Move a weathering boundary through a sulphide lens and inspect a depth record against an eroded surface.",
+      "requires": [
+        "ores/oxides"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1848,
+      "title": "The California gold discovery",
+      "detail": "News of gold at a mill near Coloma draws attention to placer deposits in California."
+    },
+    {
+      "year": 1914,
+      "title": "Paired sulphur in pyrite",
+      "detail": "Early X-ray studies reveal the close pairing of sulphur atoms in pyrite."
+    },
+    {
+      "year": 2012,
+      "title": "A synthesis of massive sulphide deposits",
+      "detail": "The US Geological Survey publishes an occurrence model for volcanogenic massive sulphides, including a chapter on near-surface changes."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Gold](https://www.handbookofmineralogy.org/pdfs/gold.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Check the reported properties of gold and natural alloys."
+    },
+    {
+      "title": "[Pyrite](https://commonminerals.esci.umn.edu/minerals-o-s/pyrite)",
+      "authors": "University of Minnesota",
+      "note": "Compare the appearance of pyrite, gold and chalcopyrite."
+    },
+    {
+      "title": "[Galena](https://www.handbookofmineralogy.org/pdfs/galena.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "Read the lead sulphide formula and its typical associated minerals."
+    },
+    {
+      "title": "[Sphalerite](https://handbookofmineralogy.org/pdfs/sphalerite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "See why natural zinc sulphide commonly needs a composition correction."
+    },
+    {
+      "title": "[Magnetite](https://commonminerals.esci.umn.edu/minerals-g-m/magnetite)",
+      "authors": "University of Minnesota",
+      "note": "Compare magnetism and streak with those of hematite."
+    },
+    {
+      "title": "[Supergene ore and gangue characteristics](https://pubs.usgs.gov/sir/2010/5070/c/Chapter12SIR10-5070-C-3.pdf)",
+      "authors": "US Geological Survey",
+      "note": "Study mineral changes above and below oxidation fronts in massive sulphide deposits."
+    }
+  ]
+}

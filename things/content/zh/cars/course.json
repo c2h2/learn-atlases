@@ -1,0 +1,62 @@
+{
+  "title": "汽车与制动",
+  "full_title": "汽车与制动",
+  "tagline": "反应延迟、滚动的车轮与回收的能量",
+  "chapters": [
+    {
+      "title": "停车距离为什么增长得这么快？",
+      "summary": "分别计算反应期间和匀减速期间行驶的距离。"
+    },
+    {
+      "title": "防抱死系统为什么要减小制动压力？",
+      "summary": "比较车轮周速与车速，观察示意附着曲线随滑移率的变化。"
+    },
+    {
+      "title": "制动能量能全部收回吗？",
+      "summary": "追踪动能经电机传给电池的过程，观察充电功率限制的影响。"
+    }
+  ],
+  "summary": "从三个角度考察同一次速度变化。汽车前进了多远，轮胎处发生了什么，能量最终去了哪里？",
+  "overview": [
+    "先用匀减速模型分开反应距离与制动距离，再允许车速和轮缘线速度出现差异。反馈控制器可以利用这种差异。",
+    "电机发电时既要满足能量平衡，又受功率上限约束。图中的数值供课堂探究，不能用来决定实际行车间距、判断道路状况或调节制动系统。"
+  ],
+  "outcomes": [
+    "求反应期间通过的距离。",
+    "解释制动距离与速度平方的关系。",
+    "比较滚动速度和滑动速度。",
+    "说明防抱死系统中反馈的用途。",
+    "核算能量与充电限制。"
+  ],
+  "history": [
+    {
+      "title": "汽车专利",
+      "detail": "卡尔·本茨为内燃机驱动的车辆申请专利。车辆把动力、转向和制动纳入同一项设计。"
+    },
+    {
+      "title": "电子防抱死制动",
+      "detail": "博世与梅赛德斯-奔驰展示用于量产汽车的电子防抱死制动系统。车轮转速信号成为快速反馈回路的一部分。"
+    },
+    {
+      "title": "量产混合动力汽车",
+      "detail": "丰田在日本推出普锐斯。再生制动让车轮与储电装置间的能量交换进入日常驾驶。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[防抱死制动系统](https://www.bosch-mobility.com/en/solutions/braking-systems/antilock-braking-system/)",
+      "authors": "Bosch Mobility",
+      "note": "辨认传感器、控制器与液压调节装置。"
+    },
+    {
+      "title": "[电动汽车技术概述](https://www.energy.gov/cmei/femp/articles/electric-vehicle-technology-overview-federal-fleet-training)",
+      "authors": "US Department of Energy",
+      "note": "追踪减速时电机与储电装置的作用。"
+    },
+    {
+      "title": "[普锐斯上市资料](https://global.toyota/en/detail/7905316)",
+      "authors": "Toyota",
+      "note": "阅读早期量产混合动力汽车的一手资料。"
+    }
+  ]
+}

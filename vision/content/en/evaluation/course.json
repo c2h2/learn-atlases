@@ -1,0 +1,118 @@
+{
+  "slug": "evaluation",
+  "title": "Model Evaluation",
+  "full_title": "Testing Vision Systems on New Scenes",
+  "area": "quality",
+  "level": 4,
+  "order": 150,
+  "prerequisites": [
+    "learning"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "splits",
+      "title": "Can the test set be trusted?",
+      "summary": "Split related views by image or by scene and quantify how often the same scene appears on both sides.",
+      "requires": [
+        "learning/augment"
+      ]
+    },
+    {
+      "slug": "confusion",
+      "title": "The cost of a missed detection",
+      "summary": "Move a classification threshold through a scored batch and compare precision, recall and decision cost.",
+      "requires": [
+        "evaluation/splits"
+      ]
+    },
+    {
+      "slug": "reliability",
+      "title": "What does 80 percent mean?",
+      "summary": "Group predictions by reported probability. Compare empirical frequencies, calibration error and the Brier score.",
+      "requires": [
+        "evaluation/confusion"
+      ]
+    },
+    {
+      "slug": "shift",
+      "title": "A new mix of scenes",
+      "summary": "Reweight bright and dim scenes to see how aggregate accuracy can change without any within-group improvement.",
+      "requires": [
+        "evaluation/reliability"
+      ]
+    },
+    {
+      "slug": "bootstrap",
+      "title": "How uncertain is an improvement?",
+      "summary": "Resample paired results from whole scenes and compare the observed gain with a bootstrap interval.",
+      "requires": [
+        "evaluation/shift"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1950,
+      "people": [
+        "Glenn Brier"
+      ],
+      "title": "Scoring probabilistic forecasts",
+      "detail": "Brier described checking probability forecasts using squared differences between reported probabilities and observed outcomes."
+    },
+    {
+      "year": 1979,
+      "people": [
+        "Bradley Efron"
+      ],
+      "title": "The bootstrap",
+      "detail": "Efron introduced a resampling framework for estimating sampling distributions from the observed data."
+    },
+    {
+      "year": 2017,
+      "people": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Weinberger"
+      ],
+      "title": "Calibration of neural classifiers",
+      "detail": "Guo and colleagues studied the gap between confidence and accuracy in neural classifiers and evaluated temperature scaling."
+    }
+  ],
+  "references": [
+    {
+      "title": "[GroupShuffleSplit](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html)",
+      "authors": "scikit-learn",
+      "note": "Separating independent groups in training and test data."
+    },
+    {
+      "title": "[On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html)",
+      "authors": "C. Guo et al.",
+      "note": "Confidence estimates and temperature scaling."
+    },
+    {
+      "title": "[Data Bias and Shift](https://visionbook.mit.edu/bias_and_shift.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "When the evaluation population changes."
+    },
+    {
+      "title": "[Bootstrap confidence intervals](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html)",
+      "authors": "SciPy",
+      "note": "Paired resampling and alternative interval constructions."
+    }
+  ],
+  "overview": [
+    "A hundred pictures may show only five distinct scenes. The first experiment lets you split related images in two ways and count what the test set shares with training. The next two separate decision quality from the accuracy of reported probabilities.",
+    "A system can change its aggregate score while behaving identically on each group. Reweight a scene mixture, then resample whole scenes to decide how stable a measured difference between two systems really is."
+  ],
+  "outcomes": [
+    "Identify the independent unit for a split and a confidence interval.",
+    "Compute a confusion matrix and choose a threshold for stated costs.",
+    "Check probability calibration with grouped frequencies and a proper score.",
+    "Separate shifts in scene mixture from changes in group accuracy.",
+    "Construct a paired percentile bootstrap interval and recognise its limits."
+  ],
+  "tagline": "How much confidence should you put in a score?",
+  "summary": "Design a test on independent scenes, choose a threshold, check reported probabilities and quantify uncertainty in a comparison."
+}

@@ -13,6 +13,8 @@ All JavaScript libraries and fonts are self-hosted in `assets/`.
 | Page | What it shows |
 |---|---|
 | `index.php` | The register: every peptide drawn as its residue chain, with filters, plus overview charts |
+| `glp1.php` | GLP-1 special with a clickable organ map, an illustration gallery, 20 chapters and a searchable medicine index |
+| `glp1.php?chapter=heart` | A chapter, selected by slug or number from 1 to 20, with section, figure and source links |
 | `peptide.php?p=<slug>` | Full profile: chain, 3D viewer, facts, history, uses, popularity maps, research, chemistry, safety, regulation, sources |
 | `timeline.php` | Discovery-to-approval lifelines and every dated event |
 | `world.php` | World map (readers or trial sites), attention ranking, momentum, interest by language |
@@ -30,6 +32,44 @@ All JavaScript libraries and fonts are self-hosted in `assets/`.
 - `data/families.json`, `data/milestones.json`: alignments and field-wide events.
 - `data/cache/`: everything fetched automatically (safe to delete and refetch).
 - `data/structures/`: PDB coordinates, ESMFold models and computed conformers.
+
+## GLP-1 special
+
+The [special edition](https://f.g77k.com/a/peptides/glp1.php?lang=en) is a
+separate editorial collection. Its medicine directory groups formulations by
+ingredient and gives fixed combinations their own entries. It covers documented
+US and EU approvals, including historical products, and additional medicines
+approved in China and South Korea. Other local brand names and human research
+programmes are examples. Each study note links to the relevant chapters and
+sources. Check the current local product information for individual indications.
+
+- `data/glp1/chapters.tsv` sets the order, URL slugs, titles and introductions.
+  English and Simplified Chinese manuscripts live in `data/glp1/en/` and
+  `data/glp1/zh/`. Keep numbered sections and figures in the same order in both
+  editions. The public links use `#s3`, `#plate-2` and `#sources`.
+- `data/glp1/medicines.tsv` holds groups, optional peptide profile slugs,
+  names, aliases, descriptions and source keys. `studies.tsv` associates each
+  directory ID with a note, references and chapter.section pairs.
+  `sources.tsv` stores each reference key, short title and direct URL.
+  Review the clinical sources before updating `GLP_DATE` in
+  `inc/glp1/guide.php`. The usual Atlas cache refresh leaves these files alone.
+- The reader recognises one paragraph per line, `##` sections, `###`
+  subheadings, `> ` callouts, `? question | answer`, pipe-delimited tables,
+  `**emphasis**`, `[[8]]` chapter links and `[@key otherkey]` references.
+  Give each table column a distinct heading. When two to five columns would
+  be too wide for the screen, each row displays its values beside those labels.
+  Figures use `!art`, `!bars`, `!chain`, `!path` and `!model` lines.
+  Numbered drawings in `assets/glp1/` share translated keys in the manuscripts.
+- Reading estimates use 180 words per minute in English and 300 units per
+  minute in Chinese, counting Han characters and word tokens. They include
+  review questions and exclude headings, tables, figures and references.
+  The bookmark saves one chapter and section locally. The visit worksheet
+  keeps choices in the current page and supports copying and printing.
+- Run `php tools/check_glp1.php` from this directory after editing. The check
+  covers both editions, length, references, related sections, charts, review
+  questions and SVG labels. Supply chapter slugs for a focused check, such as
+  `php tools/check_glp1.php heart kidneys`. External links and clinical
+  interpretations need separate editorial review.
 
 ## Languages (English / 简体中文)
 

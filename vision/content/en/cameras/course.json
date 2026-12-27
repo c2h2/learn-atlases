@@ -1,0 +1,118 @@
+{
+  "slug": "cameras",
+  "title": "Camera Geometry",
+  "full_title": "Projection, Calibration and Image Warps",
+  "area": "space",
+  "level": 2,
+  "order": 80,
+  "prerequisites": [
+    "pixels"
+  ],
+  "next": [
+    "stereo"
+  ],
+  "chapters": [
+    {
+      "slug": "pinhole",
+      "title": "From a ray to a pixel",
+      "summary": "Project a point with known focal length and principal point. Separate a change in size from a change in depth.",
+      "requires": [
+        "pixels/linear"
+      ]
+    },
+    {
+      "slug": "extrinsics",
+      "title": "Where is the camera?",
+      "summary": "Translate and rotate a camera in a plan view. Transform a fixed point into camera coordinates and check its visibility.",
+      "requires": [
+        "cameras/pinhole"
+      ]
+    },
+    {
+      "slug": "calibration",
+      "title": "Straight lines and curved images",
+      "summary": "Apply radial distortion to a grid and estimate a correction by minimising reprojection error at known points.",
+      "requires": [
+        "cameras/extrinsics"
+      ]
+    },
+    {
+      "slug": "homography",
+      "title": "One plane, two views",
+      "summary": "Map a square grid with homogeneous coordinates and locate the vanishing point shared by parallel lines.",
+      "requires": [
+        "cameras/calibration"
+      ]
+    },
+    {
+      "slug": "resample",
+      "title": "Resampling a transformed image",
+      "summary": "Map output pixels back to a source grid and compare nearest-neighbour and bilinear interpolation at subpixel positions.",
+      "requires": [
+        "cameras/homography"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1971,
+      "people": [
+        "Y. I. Abdel-Aziz",
+        "H. M. Karara"
+      ],
+      "title": "A direct transformation",
+      "detail": "Abdel-Aziz and Karara presented a direct linear transformation for connecting photographic measurements with object coordinates in close-range photogrammetry."
+    },
+    {
+      "year": 1987,
+      "people": [
+        "Roger Tsai"
+      ],
+      "title": "Calibration for machine vision",
+      "detail": "Tsai published a camera calibration method for three-dimensional measurement with ordinary video cameras and lenses."
+    },
+    {
+      "year": 2000,
+      "people": [
+        "Zhengyou Zhang"
+      ],
+      "title": "A planar calibration target",
+      "detail": "Zhang described estimating camera parameters from several views of a plane bearing a known pattern, without requiring its precise motion between views."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Camera Modeling and Calibration](https://visionbook.mit.edu/imaging_geometry.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "The pinhole model, coordinate frames and projection matrices."
+    },
+    {
+      "title": "[A Flexible New Technique for Camera Calibration](https://www.microsoft.com/en-us/research/publication/a-flexible-new-technique-for-camera-calibration/)",
+      "authors": "Z. Zhang",
+      "note": "The geometry of calibration from a planar pattern."
+    },
+    {
+      "title": "[Homographies](https://visionbook.mit.edu/homography.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "When one projective map relates two views."
+    },
+    {
+      "title": "[Downsampling and Upsampling Images](https://visionbook.mit.edu/upsamplig_downsampling_2.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Interpolation, sampling density and reconstruction."
+    }
+  ],
+  "overview": [
+    "A point in a picture tells you a direction once the camera is calibrated. Work from a simple projection to a moving camera. Converting between world and camera frames separates where the instrument sits from how it turns a direction into a pixel.",
+    "A printed grid makes several mistakes visible. Curved lines suggest lens distortion. Parallel lines that meet in the image can arise from perspective alone. Correcting either effect requires choosing where each output pixel should sample the original picture."
+  ],
+  "outcomes": [
+    "Project a 3D point in pixel units.",
+    "Convert a world position to a camera frame.",
+    "Estimate a distortion parameter using reprojection error.",
+    "Apply a planar homography and dehomogenise the result.",
+    "Compute bilinear interpolation for a subpixel sample."
+  ],
+  "tagline": "One ray can contain a whole range of depths.",
+  "summary": "Build a camera model from coordinates and rays, check calibration on a known grid and map one image into another."
+}

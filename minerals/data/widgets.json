@@ -1,0 +1,3495 @@
+{
+  "_doc": "Catalogue of interactive figure types. Authors write ':::widget <type>' blocks with 'key: value' lines; tools/build.js validates them against this file. Param types: expr (expression in 'vars', plus slider names), exprs (';'-separated exprs), cexpr (complex expression in z), num (number or constant expression like pi/2), int, bool, range ('min, max'), enum (one of 'values'), str, list (';'-separated strings), points ('x,y; x,y'), sliders ('a=1:-3:3:0.1; b=…' = value:min:max[:step]), matrix ('a,b; c,d' rows separated by ';'). Every type also accepts 'title' (str) and 'caption' (inline markup, shown under the figure).",
+  "types": {
+    "grain": {
+      "file": "minerals",
+      "group": "bench",
+      "title": "What does a grain belong to?",
+      "zh": "这一粒属于什么？",
+      "desc": "Read a calibrated image of an interlocking rock and separate a mineral, a grain and a specimen.",
+      "zh_desc": "在有标尺的岩石图像上辨别矿物、矿粒与标本。",
+      "params": {
+        "field": {
+          "type": "int",
+          "default": 12,
+          "min": 6,
+          "max": 30,
+          "step": 2,
+          "label": "Field width",
+          "zh_label": "视域宽度",
+          "unit": "mm",
+          "zh_unit": "mm",
+          "desc": "Field width (6–30 mm)",
+          "zh_desc": "视域宽度（6～30 mm）"
+        },
+        "span": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 150,
+          "step": 5,
+          "label": "Marked span",
+          "zh_label": "标记长度",
+          "unit": "px",
+          "zh_unit": "px",
+          "desc": "Marked span (10–150 px)",
+          "zh_desc": "标记长度（10～150 px）"
+        }
+      },
+      "example": "field: 12\nspan: 60"
+    },
+    "streak": {
+      "file": "minerals",
+      "group": "bench",
+      "title": "Two faces of hematite",
+      "zh": "赤铁矿的两副面孔",
+      "desc": "Compare a surface, a recorded powder streak and a reference name on four virtual cards.",
+      "zh_desc": "在四张虚拟标本卡上比较外观、条痕记录与参考名称。",
+      "params": {
+        "card": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Specimen card",
+          "zh_label": "标本卡",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Specimen card (1–4)",
+          "zh_desc": "标本卡（1～4）"
+        },
+        "reveal": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Evidence stage",
+          "zh_label": "证据层次",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Evidence stage (0–2)",
+          "zh_desc": "证据层次（0～2）"
+        }
+      },
+      "example": "card: 1\nreveal: 1"
+    },
+    "hardness": {
+      "file": "minerals",
+      "group": "bench",
+      "title": "Between two hardness standards",
+      "zh": "两个硬度标准之间",
+      "desc": "Filter ten reference minerals using two independent scratch comparisons and detect a conflicting record.",
+      "zh_desc": "用两项独立的刻划比较筛选十种标准矿物，识别矛盾记录。",
+      "params": {
+        "lower": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "label": "Softer standard",
+          "zh_label": "较软标准",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Softer standard (1–9)",
+          "zh_desc": "较软标准（1～9）"
+        },
+        "upper": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "label": "Harder standard",
+          "zh_label": "较硬标准",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Harder standard (2–10)",
+          "zh_desc": "较硬标准（2～10）"
+        }
+      },
+      "example": "lower: 3\nupper: 6"
+    },
+    "cleavage": {
+      "file": "minerals",
+      "group": "bench",
+      "title": "Counting directions of breakage",
+      "zh": "数清解理方向",
+      "desc": "Rotate an ideal fragment to distinguish parallel surfaces, right angles, inclined edges and sheets.",
+      "zh_desc": "转动理想碎块，分辨平行面、直角、斜交棱与片状解理。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Fragment",
+          "zh_label": "碎块",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fragment (1–4)",
+          "zh_desc": "碎块（1～4）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–360 °)",
+          "zh_desc": "旋转角（0～360 °）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 85,
+          "step": 5,
+          "label": "View from above",
+          "zh_label": "俯视角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "View from above (0–85 °)",
+          "zh_desc": "俯视角（0～85 °）"
+        }
+      },
+      "example": "kind: 1\nturn: 30\ntilt: 25"
+    },
+    "density": {
+      "file": "minerals",
+      "group": "bench",
+      "title": "Weigh a stone twice",
+      "zh": "两次称量一块石头",
+      "desc": "Use paired balance records to infer displaced water and relative density, including an impossible reading.",
+      "zh_desc": "从成对的天平记录推算排水量和相对密度，并辨认不可能的示值。",
+      "params": {
+        "air": {
+          "type": "num",
+          "default": 26.5,
+          "min": 10,
+          "max": 60,
+          "step": 0.5,
+          "label": "Reading in air",
+          "zh_label": "空气中示值",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Reading in air (10–60 g)",
+          "zh_desc": "空气中示值（10～60 g）"
+        },
+        "wet": {
+          "type": "num",
+          "default": 16.5,
+          "min": 1,
+          "max": 45,
+          "step": 0.5,
+          "label": "Apparent immersed",
+          "zh_label": "浸入后示值",
+          "unit": "g",
+          "zh_unit": "g",
+          "desc": "Apparent immersed (1–45 g)",
+          "zh_desc": "浸入后示值（1～45 g）"
+        }
+      },
+      "example": "air: 26.5\nwet: 16.5"
+    },
+    "habit": {
+      "file": "minerals",
+      "group": "forms",
+      "title": "Long prisms, short prisms",
+      "zh": "长柱与短柱",
+      "desc": "Rotate a prism, alter its proportions and compare a true face angle with an apparent width.",
+      "zh_desc": "转动棱柱，改变比例，对比真实面角与表观宽度。",
+      "params": {
+        "sides": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Prism type",
+          "zh_label": "棱柱类型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Prism type (1–2)",
+          "zh_desc": "棱柱类型（1～2）"
+        },
+        "aspect": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0.5,
+          "max": 3,
+          "step": 0.25,
+          "label": "Height / diameter",
+          "zh_label": "高径比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Height / diameter (0.5–3)",
+          "zh_desc": "高径比（0.5～3）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–90 °)",
+          "zh_desc": "旋转角（0～90 °）"
+        }
+      },
+      "example": "sides: 2\naspect: 1.5\nturn: 15"
+    },
+    "symmetry": {
+      "file": "minerals",
+      "group": "forms",
+      "title": "When does a pattern repeat?",
+      "zh": "图案何时复原？",
+      "desc": "Test rotations against a fixed pattern, including a six-sided outline with alternating marks.",
+      "zh_desc": "以固定图案为准检验旋转对称性，其中有一幅六边形图案带着交替标记。",
+      "params": {
+        "pattern": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Pattern",
+          "zh_label": "图案",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Pattern (1–4)",
+          "zh_desc": "图案（1～4）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "label": "Trial rotation",
+          "zh_label": "试转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Trial rotation (0–360 °)",
+          "zh_desc": "试转角（0～360 °）"
+        }
+      },
+      "example": "pattern: 3\nturn: 60"
+    },
+    "cell": {
+      "file": "minerals",
+      "group": "forms",
+      "title": "Who owns a lattice point?",
+      "zh": "格点归哪个晶胞？",
+      "desc": "Turn three cubic cells and separate the contributions of corner, face and interior points.",
+      "zh_desc": "转动三种立方晶胞，分别核算顶角、面心和内部格点的贡献。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Cell type",
+          "zh_label": "晶胞类型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Cell type (1–3)",
+          "zh_desc": "晶胞类型（1～3）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–90 °)",
+          "zh_desc": "旋转角（0～90 °）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "View from above",
+          "zh_label": "俯视角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "View from above (0–90 °)",
+          "zh_desc": "俯视角（0～90 °）"
+        }
+      },
+      "example": "kind: 3\nturn: 25\ntilt: 25"
+    },
+    "planes": {
+      "file": "minerals",
+      "group": "forms",
+      "title": "Intercepts and Miller indices",
+      "zh": "截距与米勒指数",
+      "desc": "Change three coefficients and watch a plane cut a unit cube, including the cases parallel to an axis.",
+      "zh_desc": "改变三个系数，观察平面如何切过单位立方体，包括与坐标轴平行的情形。",
+      "params": {
+        "h": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "x coefficient h",
+          "zh_label": "x 系数 h",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "x coefficient h (1–3)",
+          "zh_desc": "x 系数 h（1～3）"
+        },
+        "k": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "y coefficient k",
+          "zh_label": "y 系数 k",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "y coefficient k (0–3)",
+          "zh_desc": "y 系数 k（0～3）"
+        },
+        "l": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "z coefficient l",
+          "zh_label": "z 系数 l",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "z coefficient l (0–3)",
+          "zh_desc": "z 系数 l（0～3）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 65,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–90 °)",
+          "zh_desc": "旋转角（0～90 °）"
+        }
+      },
+      "example": "h: 1\nk: 1\nl: 1\nturn: 65"
+    },
+    "twins": {
+      "file": "minerals",
+      "group": "forms",
+      "title": "One grain, alternating orientations",
+      "zh": "同一矿粒，交替取向",
+      "desc": "Compare a mirrored trace in neighbouring domains and count boundaries as a twin repeats.",
+      "zh_desc": "比较相邻单体中互为镜像的迹线，数出反复双晶的界面。",
+      "params": {
+        "domains": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "label": "Domains",
+          "zh_label": "单体数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Domains (1–9)",
+          "zh_desc": "单体数（1～9）"
+        },
+        "incline": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Trace to normal",
+          "zh_label": "迹线与法线夹角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Trace to normal (0–90 °)",
+          "zh_desc": "迹线与法线夹角（0～90 °）"
+        }
+      },
+      "example": "domains: 4\nincline: 25"
+    },
+    "coordination": {
+      "file": "minerals",
+      "group": "chemistry",
+      "title": "The space between neighbours",
+      "zh": "近邻之间的空隙",
+      "desc": "Rotate three ideal coordination polyhedra and compare a central sphere with a fixed cavity.",
+      "zh_desc": "转动三种理想配位多面体，把中心球与大小固定的空隙相比较。",
+      "params": {
+        "shape": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Polyhedron",
+          "zh_label": "多面体",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Polyhedron (1–3)",
+          "zh_desc": "多面体（1～3）"
+        },
+        "ratio": {
+          "type": "num",
+          "default": 0.4,
+          "min": 0.1,
+          "max": 0.95,
+          "step": 0.01,
+          "label": "Radius ratio",
+          "zh_label": "半径比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Radius ratio (0.1–0.95)",
+          "zh_desc": "半径比（0.1～0.95）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–180 °)",
+          "zh_desc": "旋转角（0～180 °）"
+        }
+      },
+      "example": "shape: 2\nratio: 0.4\nturn: 25"
+    },
+    "charge": {
+      "file": "minerals",
+      "group": "chemistry",
+      "title": "Balancing an oxide formula",
+      "zh": "配平氧化物的电荷",
+      "desc": "Count magnesium, aluminium and oxygen charges and detect proportional copies of three ideal formulae.",
+      "zh_desc": "计算镁、铝和氧的电荷，辨认三种理想化学式的等比例组合。",
+      "params": {
+        "mg": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Mg ions",
+          "zh_label": "镁离子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mg ions (0–4)",
+          "zh_desc": "镁离子（0～4）"
+        },
+        "al": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 6,
+          "step": 1,
+          "label": "Al ions",
+          "zh_label": "铝离子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Al ions (0–6)",
+          "zh_desc": "铝离子（0～6）"
+        },
+        "oxygen": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 12,
+          "step": 1,
+          "label": "O ions",
+          "zh_label": "氧离子",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "O ions (1–12)",
+          "zh_desc": "氧离子（1～12）"
+        }
+      },
+      "example": "mg: 1\nal: 2\noxygen: 4"
+    },
+    "solution": {
+      "file": "minerals",
+      "group": "chemistry",
+      "title": "The forsterite–fayalite join",
+      "zh": "镁橄榄石与铁橄榄石之间",
+      "desc": "Arrange twenty Mg and Fe sites and compare a molar end-member fraction with iron by mass.",
+      "zh_desc": "排列二十个镁铁位点，比较端元摩尔分数与铁的质量分数。",
+      "params": {
+        "fo": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Forsterite",
+          "zh_label": "镁橄榄石端元",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Forsterite (0–100 %)",
+          "zh_desc": "镁橄榄石端元（0～100 %）"
+        },
+        "order": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Site arrangement",
+          "zh_label": "位点排列",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Site arrangement (1–3)",
+          "zh_desc": "位点排列（1～3）"
+        }
+      },
+      "example": "fo: 70\norder: 1"
+    },
+    "coupled": {
+      "file": "minerals",
+      "group": "chemistry",
+      "title": "Two substitutions in plagioclase",
+      "zh": "斜长石的两项替换",
+      "desc": "Exchange sodium for calcium and silicon for aluminium across ten feldspar formula units.",
+      "zh_desc": "在十个长石化学式单位内用钙替换钠，用铝替换硅。",
+      "params": {
+        "calcium": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Ca for Na",
+          "zh_label": "钙替钠",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ca for Na (0–10)",
+          "zh_desc": "钙替钠（0～10）"
+        },
+        "aluminium": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Al for Si",
+          "zh_label": "铝替硅",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Al for Si (0–10)",
+          "zh_desc": "铝替硅（0～10）"
+        }
+      },
+      "example": "calcium: 4\naluminium: 4"
+    },
+    "polymorph": {
+      "file": "minerals",
+      "group": "chemistry",
+      "title": "Graphite and diamond",
+      "zh": "石墨与金刚石",
+      "desc": "Turn two local carbon arrangements and compare the volumes occupied by equal masses.",
+      "zh_desc": "转动两种碳的局部排列，比较等质量样品的体积。",
+      "params": {
+        "mass": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "label": "Equal masses",
+          "zh_label": "样品质量",
+          "unit": "g",
+          "zh_unit": "克",
+          "desc": "Equal masses (1–50 g)",
+          "zh_desc": "样品质量（1～50 克）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–180 °)",
+          "zh_desc": "旋转角（0～180 °）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 70,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "View from above",
+          "zh_label": "俯视角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "View from above (0–90 °)",
+          "zh_desc": "俯视角（0～90 °）"
+        }
+      },
+      "example": "mass: 10\nturn: 5\ntilt: 70"
+    },
+    "tetra": {
+      "file": "minerals",
+      "group": "silicates",
+      "title": "A shared oxygen at the corner",
+      "zh": "角顶上的共用氧",
+      "desc": "Turn a silicon tetrahedron and count the contributions of bridging and terminal oxygens.",
+      "zh_desc": "转动硅氧四面体，核算桥氧与非桥氧的贡献。",
+      "params": {
+        "bridges": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Bridging corners",
+          "zh_label": "共用角顶",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Bridging corners (0–4)",
+          "zh_desc": "共用角顶（0～4）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 10,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–180 °)",
+          "zh_desc": "旋转角（0～180 °）"
+        }
+      },
+      "example": "bridges: 2\nturn: 10"
+    },
+    "chains": {
+      "file": "minerals",
+      "group": "silicates",
+      "title": "Pyroxene or amphibole?",
+      "zh": "辉石还是角闪石？",
+      "desc": "Compare two sets of cleavage traces and discover how a tilted view changes a measured angle.",
+      "zh_desc": "比较两组解理迹线，观察倾斜视角怎样改变测得的夹角。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Mineral group",
+          "zh_label": "矿物族",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mineral group (1–2)",
+          "zh_desc": "矿物族（1～2）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Bisector rotation",
+          "zh_label": "角平分线转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Bisector rotation (0–90 °)",
+          "zh_desc": "角平分线转角（0～90 °）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 70,
+          "step": 5,
+          "label": "Tilt from face-on",
+          "zh_label": "偏离正视角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Tilt from face-on (0–70 °)",
+          "zh_desc": "偏离正视角度（0～70 °）"
+        }
+      },
+      "example": "kind: 1\nturn: 45\ntilt: 0"
+    },
+    "sheets": {
+      "file": "minerals",
+      "group": "silicates",
+      "title": "Mica and swelling clay",
+      "zh": "云母与膨胀性黏土矿物",
+      "desc": "Read structural layers and basal repeats in virtual kaolinite, mica and smectite stacks.",
+      "zh_desc": "在高岭石、云母与蒙皂石的虚拟叠层中辨认结构层和底面间距。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Stack",
+          "zh_label": "叠层类型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stack (1–3)",
+          "zh_desc": "叠层类型（1～3）"
+        },
+        "hydration": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Hydration state",
+          "zh_label": "水合状态",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Hydration state (0–2)",
+          "zh_desc": "水合状态（0～2）"
+        },
+        "count": {
+          "type": "int",
+          "default": 3,
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "label": "Repeat count",
+          "zh_label": "重复次数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Repeat count (2–4)",
+          "zh_desc": "重复次数（2～4）"
+        }
+      },
+      "example": "kind: 3\nhydration: 1\ncount: 3"
+    },
+    "framework": {
+      "file": "minerals",
+      "group": "silicates",
+      "title": "Pale grains in a granite",
+      "zh": "花岗岩中的浅色矿粒",
+      "desc": "Use a calibrated surface sketch and staged observations to distinguish quartz and two feldspars.",
+      "zh_desc": "用带标尺的表面图和逐步出示的观察记录区分石英与两类长石。",
+      "params": {
+        "card": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Grain",
+          "zh_label": "矿粒",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Grain (1–4)",
+          "zh_desc": "矿粒（1～4）"
+        },
+        "stage": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Evidence stage",
+          "zh_label": "证据层次",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Evidence stage (0–3)",
+          "zh_desc": "证据层次（0～3）"
+        }
+      },
+      "example": "card: 2\nstage: 1"
+    },
+    "garnets": {
+      "file": "minerals",
+      "group": "silicates",
+      "title": "Three corners of the garnet group",
+      "zh": "石榴子石族的三个端元",
+      "desc": "Plot pyrope, almandine and spessartine components and recover the divalent-site formula.",
+      "zh_desc": "绘制镁铝、铁铝和锰铝榴石的端元成分点，还原二价位点化学式。",
+      "params": {
+        "mg": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Pyrope",
+          "zh_label": "镁铝榴石",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Pyrope (0–100 %)",
+          "zh_desc": "镁铝榴石（0～100 %）"
+        },
+        "iron": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Fe share of remainder",
+          "zh_label": "剩余部分中铁占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Fe share of remainder (0–100 %)",
+          "zh_desc": "剩余部分中铁占比（0～100 %）"
+        }
+      },
+      "example": "mg: 30\niron: 80"
+    },
+    "carbonate": {
+      "file": "minerals",
+      "group": "salts",
+      "title": "Calcite and dolomite in one sample",
+      "zh": "同一样品中的方解石与白云石",
+      "desc": "Combine two carbonate formulae and compare the proportion of dolomite with bulk magnesium ratios.",
+      "zh_desc": "合并两种碳酸盐化学式，比较白云石比例与整体镁含量比值。",
+      "params": {
+        "calcite": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Calcite units",
+          "zh_label": "方解石单位数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Calcite units (0–10)",
+          "zh_desc": "方解石单位数（0～10）"
+        },
+        "dolomite": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Dolomite units",
+          "zh_label": "白云石单位数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Dolomite units (0–10)",
+          "zh_desc": "白云石单位数（0～10）"
+        }
+      },
+      "example": "calcite: 6\ndolomite: 4"
+    },
+    "sulphate": {
+      "file": "minerals",
+      "group": "salts",
+      "title": "The water in gypsum",
+      "zh": "石膏里的水",
+      "desc": "Compare four sulphate formulae and estimate the water mass in a virtual sample.",
+      "zh_desc": "比较四种硫酸盐的化学式，估算虚拟样品中的水质量。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Sulphate",
+          "zh_label": "硫酸盐",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Sulphate (1–4)",
+          "zh_desc": "硫酸盐（1～4）"
+        },
+        "mass": {
+          "type": "int",
+          "default": 25,
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "label": "Sample mass",
+          "zh_label": "样品质量",
+          "unit": "g",
+          "zh_unit": "克",
+          "desc": "Sample mass (1–100 g)",
+          "zh_desc": "样品质量（1～100 克）"
+        }
+      },
+      "example": "kind: 1\nmass: 25"
+    },
+    "halides": {
+      "file": "minerals",
+      "group": "salts",
+      "title": "Cubes, octahedra and halides",
+      "zh": "立方体、八面体与卤化物",
+      "desc": "Turn the nearest-neighbour groups around both ionic species in halite and fluorite.",
+      "zh_desc": "分别围绕石盐和萤石的两类离子转动近邻模型。",
+      "params": {
+        "kind": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Mineral",
+          "zh_label": "矿物",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Mineral (1–2)",
+          "zh_desc": "矿物（1～2）"
+        },
+        "turn": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Rotation",
+          "zh_label": "旋转角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Rotation (0–180 °)",
+          "zh_desc": "旋转角（0～180 °）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "View from above",
+          "zh_label": "俯视角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "View from above (0–90 °)",
+          "zh_desc": "俯视角（0～90 °）"
+        }
+      },
+      "example": "kind: 2\nturn: 15\ntilt: 25"
+    },
+    "phosphate": {
+      "file": "minerals",
+      "group": "salts",
+      "title": "Apatite and its channels",
+      "zh": "磷灰石与结构通道",
+      "desc": "Fill ten channel positions with fluoride, chloride and hydroxyl and compare their contributions.",
+      "zh_desc": "把氟、氯和氢氧根离子填入十个通道位置，比较它们的贡献。",
+      "params": {
+        "fluorine": {
+          "type": "int",
+          "default": 6,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Fluoride count",
+          "zh_label": "氟离子数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fluoride count (0–10)",
+          "zh_desc": "氟离子数（0～10）"
+        },
+        "chlorine": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Chloride count",
+          "zh_label": "氯离子数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Chloride count (0–10)",
+          "zh_desc": "氯离子数（0～10）"
+        }
+      },
+      "example": "fluorine: 6\nchlorine: 1"
+    },
+    "copper": {
+      "file": "minerals",
+      "group": "salts",
+      "title": "When malachite follows azurite",
+      "zh": "孔雀石交代蓝铜矿",
+      "desc": "Trace copper and carbon through a balanced conversion and compare groups of blue and green formula units.",
+      "zh_desc": "在配平的转化过程中追踪铜和碳，比较成组的蓝、绿色化学式单位。",
+      "params": {
+        "batches": {
+          "type": "int",
+          "default": 5,
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Initial pairs",
+          "zh_label": "起始对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Initial pairs (1–10)",
+          "zh_desc": "起始对数（1～10）"
+        },
+        "step": {
+          "type": "int",
+          "default": 3,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Pairs replaced",
+          "zh_label": "已交代对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Pairs replaced (0–10)",
+          "zh_desc": "已交代对数（0～10）"
+        }
+      },
+      "example": "batches: 5\nstep: 3"
+    },
+    "alloy": {
+      "file": "minerals",
+      "group": "ores",
+      "title": "Gold and silver by atoms and by mass",
+      "zh": "金与银的原子比和质量比",
+      "desc": "Change the atomic composition of an ideal gold–silver alloy and compare two ways of reporting its gold content.",
+      "zh_desc": "改变理想金银合金的原子组成，对照两种记录金含量的方法。",
+      "params": {
+        "gold": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Au by atoms",
+          "zh_label": "金原子分数",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Au by atoms (0–100 %)",
+          "zh_desc": "金原子分数（0～100 %）"
+        },
+        "mass": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "label": "Alloy mass",
+          "zh_label": "合金质量",
+          "unit": "g",
+          "zh_unit": "克",
+          "desc": "Alloy mass (1–50 g)",
+          "zh_desc": "合金质量（1～50 克）"
+        }
+      },
+      "example": "gold: 50\nmass: 10"
+    },
+    "pyrite": {
+      "file": "minerals",
+      "group": "ores",
+      "title": "Three brass-yellow candidates",
+      "zh": "三个黄铜色候选",
+      "desc": "Filter three specimen records with virtual streak, hardness and deformation observations.",
+      "zh_desc": "用虚拟条痕、硬度和变形观察筛选三份标本记录。",
+      "params": {
+        "streak": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Streak code",
+          "zh_label": "条痕编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Streak code (0–2)",
+          "zh_desc": "条痕编号（0～2）"
+        },
+        "hardness": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "label": "Hardness code",
+          "zh_label": "硬度编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Hardness code (0–3)",
+          "zh_desc": "硬度编号（0～3）"
+        },
+        "shape": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Deformation code",
+          "zh_label": "变形编号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Deformation code (0–2)",
+          "zh_desc": "变形编号（0～2）"
+        }
+      },
+      "example": "streak: 2\nhardness: 0\nshape: 0"
+    },
+    "sulphides": {
+      "file": "minerals",
+      "group": "ores",
+      "title": "Galena, sphalerite and gangue",
+      "zh": "方铅矿、闪锌矿与脉石",
+      "desc": "Allocate mineral masses in a mixed record and recover the contributions of lead, zinc and sulphur.",
+      "zh_desc": "分配混合记录中的矿物质量，核算铅、锌和硫的贡献。",
+      "params": {
+        "lead": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Galena by mass",
+          "zh_label": "方铅矿质量分数",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Galena by mass (0–100 %)",
+          "zh_desc": "方铅矿质量分数（0～100 %）"
+        },
+        "zinc": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Sphalerite by mass",
+          "zh_label": "闪锌矿质量分数",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Sphalerite by mass (0–100 %)",
+          "zh_desc": "闪锌矿质量分数（0～100 %）"
+        },
+        "mass": {
+          "type": "int",
+          "default": 100,
+          "min": 10,
+          "max": 200,
+          "step": 10,
+          "label": "Sample mass",
+          "zh_label": "样品质量",
+          "unit": "g",
+          "zh_unit": "克",
+          "desc": "Sample mass (10–200 g)",
+          "zh_desc": "样品质量（10～200 克）"
+        }
+      },
+      "example": "lead: 30\nzinc: 20\nmass: 100"
+    },
+    "oxides": {
+      "file": "minerals",
+      "group": "ores",
+      "title": "Magnetite and hematite",
+      "zh": "磁铁矿与赤铁矿",
+      "desc": "Keep twelve iron atoms fixed while varying the oxygen count and tracking formal iron valence.",
+      "zh_desc": "固定十二个铁原子，改变氧的数量，追踪铁的形式价态。",
+      "params": {
+        "magnetite": {
+          "type": "int",
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "step": 1,
+          "label": "Magnetite groups",
+          "zh_label": "磁铁矿组数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Magnetite groups (0–2)",
+          "zh_desc": "磁铁矿组数（0～2）"
+        },
+        "scale": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Repeat multiplier",
+          "zh_label": "重复倍数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Repeat multiplier (1–5)",
+          "zh_desc": "重复倍数（1～5）"
+        }
+      },
+      "example": "magnetite: 1\nscale: 1"
+    },
+    "gossan": {
+      "file": "minerals",
+      "group": "ores",
+      "title": "Read an iron cap in section",
+      "zh": "在剖面上读铁帽",
+      "desc": "Move a weathering boundary through a sulphide lens and inspect a depth record against an eroded surface.",
+      "zh_desc": "让风化界面穿过硫化物透镜体，对照侵蚀面检查不同深度的记录。",
+      "params": {
+        "front": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Oxidation depth",
+          "zh_label": "氧化深度",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Oxidation depth (0–90 m)",
+          "zh_desc": "氧化深度（0～90 米）"
+        },
+        "erosion": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 60,
+          "step": 5,
+          "label": "Material removed",
+          "zh_label": "剥蚀厚度",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Material removed (0–60 m)",
+          "zh_desc": "剥蚀厚度（0～60 米）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 35,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Record depth",
+          "zh_label": "记录深度",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Record depth (0–100 m)",
+          "zh_desc": "记录深度（0～100 米）"
+        }
+      },
+      "example": "front: 45\nerosion: 15\ndepth: 35"
+    },
+    "relief": {
+      "file": "minerals",
+      "group": "microscope",
+      "title": "A moving line at the grain boundary",
+      "zh": "沿矿粒边界移动的亮线",
+      "desc": "Change two refractive indices and a virtual focus offset to read a Becke line.",
+      "zh_desc": "改变两个折射率与虚拟离焦量，判读贝克线。",
+      "params": {
+        "grain": {
+          "type": "num",
+          "default": 1.56,
+          "min": 1.45,
+          "max": 1.8,
+          "step": 0.005,
+          "label": "Grain index",
+          "zh_label": "矿粒折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Grain index (1.45–1.8)",
+          "zh_desc": "矿粒折射率（1.45～1.8）"
+        },
+        "medium": {
+          "type": "num",
+          "default": 1.54,
+          "min": 1.45,
+          "max": 1.8,
+          "step": 0.005,
+          "label": "Medium index",
+          "zh_label": "介质折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Medium index (1.45–1.8)",
+          "zh_desc": "介质折射率（1.45～1.8）"
+        },
+        "focus": {
+          "type": "int",
+          "default": 2,
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "label": "Distance change",
+          "zh_label": "物镜间距变化",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Distance change (-3–3)",
+          "zh_desc": "物镜间距变化（-3～3）"
+        }
+      },
+      "example": "grain: 1.56\nmedium: 1.54\nfocus: 2"
+    },
+    "extinction": {
+      "file": "minerals",
+      "group": "microscope",
+      "title": "Extinction on a rotating stage",
+      "zh": "旋转载物台上的消光",
+      "desc": "Follow a marked grain between crossed polarisers and recover an angular offset from four dark positions.",
+      "zh_desc": "在正交偏光下追踪带标记的矿粒，由四个消光位置求取角度偏差。",
+      "params": {
+        "stage": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 360,
+          "step": 5,
+          "label": "Stage angle",
+          "zh_label": "载物台角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Stage angle (0–360 °)",
+          "zh_desc": "载物台角度（0～360 °）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 15,
+          "min": 0,
+          "max": 45,
+          "step": 5,
+          "label": "Reference offset",
+          "zh_label": "参照夹角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Reference offset (0–45 °)",
+          "zh_desc": "参照夹角（0～45 °）"
+        },
+        "mode": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Grain type",
+          "zh_label": "矿粒类型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Grain type (1–2)",
+          "zh_desc": "矿粒类型（1～2）"
+        }
+      },
+      "example": "stage: 40\noffset: 15\nmode: 1"
+    },
+    "retardation": {
+      "file": "minerals",
+      "group": "microscope",
+      "title": "From section thickness to optical delay",
+      "zh": "从薄片厚度到光程差",
+      "desc": "Trace monochromatic transmission across a visible wavelength range at a fixed 45° stage setting.",
+      "zh_desc": "固定载物台为45°，追踪可见波段内不同单色光的透射率。",
+      "params": {
+        "thickness": {
+          "type": "int",
+          "default": 30,
+          "min": 10,
+          "max": 60,
+          "step": 1,
+          "label": "Section thickness",
+          "zh_label": "薄片厚度",
+          "unit": "μm",
+          "zh_unit": "微米",
+          "desc": "Section thickness (10–60 μm)",
+          "zh_desc": "薄片厚度（10～60 微米）"
+        },
+        "biref": {
+          "type": "num",
+          "default": 0.009,
+          "min": 0,
+          "max": 0.04,
+          "step": 0.001,
+          "label": "Effective birefringence",
+          "zh_label": "有效双折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Effective birefringence (0–0.04)",
+          "zh_desc": "有效双折射率（0～0.04）"
+        },
+        "wave": {
+          "type": "int",
+          "default": 540,
+          "min": 400,
+          "max": 700,
+          "step": 5,
+          "label": "Wavelength",
+          "zh_label": "波长",
+          "unit": "nm",
+          "zh_unit": "纳米",
+          "desc": "Wavelength (400–700 nm)",
+          "zh_desc": "波长（400～700 纳米）"
+        }
+      },
+      "example": "thickness: 30\nbiref: 0.009\nwave: 540"
+    },
+    "pleochroism": {
+      "file": "minerals",
+      "group": "microscope",
+      "title": "Directional colour in a thin section",
+      "zh": "薄片颜色的方向性",
+      "desc": "Rotate a virtual absorbing grain under one polariser and compare red, green and blue transmission.",
+      "zh_desc": "在单偏光下旋转一个模拟吸收矿粒，比较红、绿、蓝三个波段的透射率。",
+      "params": {
+        "stage": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Stage angle",
+          "zh_label": "载物台角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Stage angle (0–180 °)",
+          "zh_desc": "载物台角度（0～180 °）"
+        },
+        "thickness": {
+          "type": "int",
+          "default": 30,
+          "min": 15,
+          "max": 60,
+          "step": 5,
+          "label": "Thickness",
+          "zh_label": "厚度",
+          "unit": "μm",
+          "zh_unit": "微米",
+          "desc": "Thickness (15–60 μm)",
+          "zh_desc": "厚度（15～60 微米）"
+        },
+        "kind": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Absorption model",
+          "zh_label": "吸收模型",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Absorption model (1–3)",
+          "zh_desc": "吸收模型（1～3）"
+        }
+      },
+      "example": "stage: 30\nthickness: 30\nkind: 1"
+    },
+    "diffraction": {
+      "file": "minerals",
+      "group": "microscope",
+      "title": "Which peaks belong together?",
+      "zh": "哪些衍射峰属于同一种矿物？",
+      "desc": "Move an angle cursor across a synthetic powder pattern built from selected quartz and calcite spacings.",
+      "zh_desc": "在用石英与方解石若干晶面间距构建的模拟粉末图谱中移动角度游标。",
+      "params": {
+        "angle2": {
+          "type": "num",
+          "default": 26.7,
+          "min": 17,
+          "max": 41,
+          "step": 0.1,
+          "label": "Cursor 2θ",
+          "zh_label": "游标 2θ",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Cursor 2θ (17–41 °)",
+          "zh_desc": "游标 2θ（17～41 °）"
+        },
+        "quartz": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Quartz signal weight",
+          "zh_label": "石英信号权重",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Quartz signal weight (0–100 %)",
+          "zh_desc": "石英信号权重（0～100 %）"
+        },
+        "width": {
+          "type": "num",
+          "default": 0.4,
+          "min": 0.2,
+          "max": 1.6,
+          "step": 0.1,
+          "label": "Peak width FWHM",
+          "zh_label": "峰半高宽",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Peak width FWHM (0.2–1.6 °)",
+          "zh_desc": "峰半高宽（0.2～1.6 °）"
+        }
+      },
+      "example": "angle2: 26.7\nquartz: 60\nwidth: 0.4"
+    },
+    "texture": {
+      "file": "minerals",
+      "group": "igneous",
+      "title": "Two generations of crystals",
+      "zh": "两期晶体",
+      "desc": "Compare the size of early crystals and a later population as their start times and growth speeds change.",
+      "zh_desc": "改变起始时刻与生长速度，比较早期和晚期晶体的大小。",
+      "params": {
+        "late": {
+          "type": "int",
+          "default": 8,
+          "min": 0,
+          "max": 9,
+          "step": 1,
+          "label": "Later start",
+          "zh_label": "晚期起始时刻",
+          "unit": "h",
+          "zh_unit": "小时",
+          "desc": "Later start (0–9 h)",
+          "zh_desc": "晚期起始时刻（0～9 小时）"
+        },
+        "earlyrate": {
+          "type": "int",
+          "default": 25,
+          "min": 10,
+          "max": 40,
+          "step": 5,
+          "label": "Early radial rate",
+          "zh_label": "早期径向速率",
+          "unit": "μm/h",
+          "zh_unit": "微米/小时",
+          "desc": "Early radial rate (10–40 μm/h)",
+          "zh_desc": "早期径向速率（10～40 微米/小时）"
+        },
+        "laterate": {
+          "type": "int",
+          "default": 15,
+          "min": 5,
+          "max": 25,
+          "step": 5,
+          "label": "Later radial rate",
+          "zh_label": "晚期径向速率",
+          "unit": "μm/h",
+          "zh_unit": "微米/小时",
+          "desc": "Later radial rate (5–25 μm/h)",
+          "zh_desc": "晚期径向速率（5～25 微米/小时）"
+        }
+      },
+      "example": "late: 8\nearlyrate: 25\nlaterate: 15"
+    },
+    "modes": {
+      "file": "minerals",
+      "group": "igneous",
+      "title": "Count points on a rock section",
+      "zh": "岩石切面上的点计数",
+      "desc": "Shift a point grid over a fixed mineral mosaic and compare the estimate with the exact area of each phase.",
+      "zh_desc": "在固定矿物镶嵌图上移动点网格，将估计值与各相精确面积比较。",
+      "params": {
+        "grid": {
+          "type": "int",
+          "default": 6,
+          "min": 3,
+          "max": 12,
+          "step": 1,
+          "label": "Points per side",
+          "zh_label": "每边点数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Points per side (3–12)",
+          "zh_desc": "每边点数（3～12）"
+        },
+        "xshift": {
+          "type": "int",
+          "default": 50,
+          "min": 10,
+          "max": 90,
+          "step": 10,
+          "label": "Horizontal offset",
+          "zh_label": "水平偏移",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Horizontal offset (10–90 %)",
+          "zh_desc": "水平偏移（10～90 %）"
+        },
+        "yshift": {
+          "type": "int",
+          "default": 50,
+          "min": 10,
+          "max": 90,
+          "step": 10,
+          "label": "Vertical offset",
+          "zh_label": "竖直偏移",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Vertical offset (10–90 %)",
+          "zh_desc": "竖直偏移（10～90 %）"
+        }
+      },
+      "example": "grid: 6\nxshift: 50\nyshift: 50"
+    },
+    "qap": {
+      "file": "minerals",
+      "group": "igneous",
+      "title": "From a mineral count to a granite name",
+      "zh": "从矿物计数到花岗岩名称",
+      "desc": "Normalise Q, A and P counts and read the quartz-rich band of a simplified plutonic rock diagram.",
+      "zh_desc": "将Q、A、P计数归一，判读简化深成岩分类图中的富石英条带。",
+      "params": {
+        "quartz": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Quartz Q",
+          "zh_label": "石英 Q",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Quartz Q (0–100)",
+          "zh_desc": "石英 Q（0～100）"
+        },
+        "alkali": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Alkali feldspar A",
+          "zh_label": "碱性长石 A",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Alkali feldspar A (0–100)",
+          "zh_desc": "碱性长石 A（0～100）"
+        },
+        "plag": {
+          "type": "int",
+          "default": 35,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Plagioclase P",
+          "zh_label": "斜长石 P",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Plagioclase P (0–100)",
+          "zh_desc": "斜长石 P（0～100）"
+        }
+      },
+      "example": "quartz: 30\nalkali: 25\nplag: 35"
+    },
+    "vesicles": {
+      "file": "minerals",
+      "group": "igneous",
+      "title": "A section through a bubble",
+      "zh": "气泡的切面",
+      "desc": "Move a cutting plane across a spherical vesicle and compare its changing area with the fixed pore volume.",
+      "zh_desc": "让切面穿过球形气孔，比较变化的面积与固定的孔隙体积。",
+      "params": {
+        "radius": {
+          "type": "num",
+          "default": 4,
+          "min": 0.5,
+          "max": 4.5,
+          "step": 0.25,
+          "label": "Bubble radius",
+          "zh_label": "气泡半径",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Bubble radius (0.5–4.5 mm)",
+          "zh_desc": "气泡半径（0.5～4.5 毫米）"
+        },
+        "offset": {
+          "type": "num",
+          "default": 2,
+          "min": -5,
+          "max": 5,
+          "step": 0.25,
+          "label": "Section offset",
+          "zh_label": "切面偏移",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Section offset (-5–5 mm)",
+          "zh_desc": "切面偏移（-5～5 毫米）"
+        }
+      },
+      "example": "radius: 4\noffset: 2"
+    },
+    "fractionation": {
+      "file": "minerals",
+      "group": "igneous",
+      "title": "The composition left behind",
+      "zh": "剩余熔体的成分",
+      "desc": "Remove a crystal fraction from a virtual melt and account for a component in the solid and residual liquid.",
+      "zh_desc": "从虚拟熔体中移去一定比例的晶体，核算固体与残液中的组分。",
+      "params": {
+        "initial": {
+          "type": "int",
+          "default": 10,
+          "min": 1,
+          "max": 25,
+          "step": 1,
+          "label": "Initial MgO",
+          "zh_label": "初始 MgO",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Initial MgO (1–25 %)",
+          "zh_desc": "初始 MgO（1～25 %）"
+        },
+        "solid": {
+          "type": "int",
+          "default": 16,
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "label": "MgO in solids",
+          "zh_label": "固体中 MgO",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "MgO in solids (0–40 %)",
+          "zh_desc": "固体中 MgO（0～40 %）"
+        },
+        "removed": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Crystals removed",
+          "zh_label": "移去的晶体比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Crystals removed (0–90 %)",
+          "zh_desc": "移去的晶体比例（0～90 %）"
+        }
+      },
+      "example": "initial: 10\nsolid: 16\nremoved: 25"
+    },
+    "sorting": {
+      "file": "minerals",
+      "group": "sediments",
+      "title": "A size distribution on the phi scale",
+      "zh": "φ标度上的粒度分布",
+      "desc": "Shift three grain-size classes and redistribute their masses. Separate the centre of a deposit from its spread.",
+      "zh_desc": "移动三个粒级并重新分配质量，区分沉积物的中心粒度和离散程度。",
+      "params": {
+        "centre": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 4,
+          "step": 1,
+          "label": "Centre",
+          "zh_label": "中心",
+          "unit": "φ",
+          "zh_unit": "φ",
+          "desc": "Centre (0–4 φ)",
+          "zh_desc": "中心（0～4 φ）"
+        },
+        "space": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Class spacing",
+          "zh_label": "粒级间距",
+          "unit": "φ",
+          "zh_unit": "φ",
+          "desc": "Class spacing (1–3 φ)",
+          "zh_desc": "粒级间距（1～3 φ）"
+        },
+        "middle": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 100,
+          "step": 10,
+          "label": "Middle mass",
+          "zh_label": "中间级质量占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Middle mass (10–100 %)",
+          "zh_desc": "中间级质量占比（10～100 %）"
+        }
+      },
+      "example": "centre: 2\nspace: 2\nmiddle: 60"
+    },
+    "roundness": {
+      "file": "minerals",
+      "group": "sediments",
+      "title": "Corners and grain proportions",
+      "zh": "棱角与颗粒比例",
+      "desc": "Change a grain outline from blocky to rounded. Compare local corner radius, aspect ratio and circularity.",
+      "zh_desc": "把颗粒轮廓从棱角分明变到圆滑。比较局部圆角半径、长宽比与圆形度。",
+      "params": {
+        "elongation": {
+          "type": "num",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 0.1,
+          "label": "Length / width",
+          "zh_label": "长宽比",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Length / width (1–3)",
+          "zh_desc": "长宽比（1～3）"
+        },
+        "corners": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Corner rounding",
+          "zh_label": "棱角磨圆程度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Corner rounding (0–100 %)",
+          "zh_desc": "棱角磨圆程度（0～100 %）"
+        }
+      },
+      "example": "elongation: 2\ncorners: 60"
+    },
+    "qfl": {
+      "file": "minerals",
+      "group": "sediments",
+      "title": "Which grain gets the point?",
+      "zh": "这个点算哪种颗粒？",
+      "desc": "Recount sandstone framework points under two rules. Follow the shift in quartz, feldspar and rock fragments.",
+      "zh_desc": "用两种规则重计砂岩骨架颗粒，追踪石英、长石和岩屑比例的变化。",
+      "params": {
+        "cluster": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 40,
+          "step": 5,
+          "label": "Composite hits",
+          "zh_label": "复合岩屑点数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Composite hits (0–40)",
+          "zh_desc": "复合岩屑点数（0～40）"
+        },
+        "qshare": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 100,
+          "step": 20,
+          "label": "Quartz in composites",
+          "zh_label": "复合岩屑中石英比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Quartz in composites (0–100 %)",
+          "zh_desc": "复合岩屑中石英比例（0～100 %）"
+        },
+        "rule": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Counting rule",
+          "zh_label": "计数规则",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Counting rule (1–2)",
+          "zh_desc": "计数规则（1～2）"
+        }
+      },
+      "example": "cluster: 20\nqshare: 60\nrule: 2"
+    },
+    "limestone": {
+      "file": "minerals",
+      "group": "sediments",
+      "title": "How a limestone held together",
+      "zh": "石灰岩怎样构成骨架",
+      "desc": "Read five carbonate fabrics from grain contacts, original mud and binding, then inspect how later mineral fill changes the view.",
+      "zh_desc": "从颗粒接触、原生灰泥和黏结判读五种碳酸盐组构，再观察后期矿物充填怎样改变外观。",
+      "params": {
+        "fabric": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Depositional case",
+          "zh_label": "沉积情形",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Depositional case (1–5)",
+          "zh_desc": "沉积情形（1～5）"
+        },
+        "fill": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 100,
+          "step": 10,
+          "label": "Pores cemented",
+          "zh_label": "孔隙胶结比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Pores cemented (0–100 %)",
+          "zh_desc": "孔隙胶结比例（0～100 %）"
+        }
+      },
+      "example": "fabric: 3\nfill: 30"
+    },
+    "cement": {
+      "file": "minerals",
+      "group": "sediments",
+      "title": "How pore volume disappears",
+      "zh": "孔隙体积如何减少",
+      "desc": "Compact a virtual sediment and add cement. Track the changing bulk volume and recompute porosity at each stage.",
+      "zh_desc": "压实虚拟沉积物并加入胶结物。追踪总体积变化，重算各阶段孔隙度。",
+      "params": {
+        "original": {
+          "type": "int",
+          "default": 40,
+          "min": 25,
+          "max": 55,
+          "step": 5,
+          "label": "Starting porosity",
+          "zh_label": "初始孔隙度",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Starting porosity (25–55 %)",
+          "zh_desc": "初始孔隙度（25～55 %）"
+        },
+        "collapse": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "label": "Initial pores lost",
+          "zh_label": "初始孔隙损失比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Initial pores lost (0–80 %)",
+          "zh_desc": "初始孔隙损失比（0～80 %）"
+        },
+        "fill": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Remaining pores filled",
+          "zh_label": "剩余孔隙充填比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Remaining pores filled (0–100 %)",
+          "zh_desc": "剩余孔隙充填比（0～100 %）"
+        }
+      },
+      "example": "original: 40\ncollapse: 25\nfill: 50"
+    },
+    "foliation": {
+      "file": "minerals",
+      "group": "metamorphic",
+      "title": "Measuring a planar fabric",
+      "zh": "量度面状组构",
+      "desc": "Rotate and disperse a set of mica traces. Use doubled angles to measure the strength and direction of alignment.",
+      "zh_desc": "旋转并分散一组云母迹线，用二倍角量度定向的强度与方向。",
+      "params": {
+        "trend": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "Central angle",
+          "zh_label": "中心角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Central angle (0–180 °)",
+          "zh_desc": "中心角（0～180 °）"
+        },
+        "spread": {
+          "type": "int",
+          "default": 25,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Half spread",
+          "zh_label": "分布半宽",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Half spread (0–90 °)",
+          "zh_desc": "分布半宽（0～90 °）"
+        },
+        "second": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Perpendicular pairs",
+          "zh_label": "垂直旋转的对数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Perpendicular pairs (0–8)",
+          "zh_desc": "垂直旋转的对数（0～8）"
+        }
+      },
+      "example": "trend: 25\nspread: 25\nsecond: 0"
+    },
+    "zones": {
+      "file": "minerals",
+      "group": "metamorphic",
+      "title": "Where garnet first appears",
+      "zh": "石榴子石首次出现在哪里",
+      "desc": "Sample a synthetic Barrovian traverse. Change the spacing and introduce a quartzite unit to test how tightly a boundary can be placed.",
+      "zh_desc": "对模拟巴罗型测线取样。改变间距，加入石英岩层，检验界线能限定到多窄。",
+      "params": {
+        "step": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "label": "Station spacing",
+          "zh_label": "测站间距",
+          "unit": "km",
+          "zh_unit": "千米",
+          "desc": "Station spacing (1–8 km)",
+          "zh_desc": "测站间距（1～8 千米）"
+        },
+        "start": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Starting position",
+          "zh_label": "起点位置",
+          "unit": "km",
+          "zh_unit": "千米",
+          "desc": "Starting position (0–5 km)",
+          "zh_desc": "起点位置（0～5 千米）"
+        },
+        "gap": {
+          "type": "int",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 2,
+          "label": "Quartzite width",
+          "zh_label": "石英岩宽度",
+          "unit": "km",
+          "zh_unit": "千米",
+          "desc": "Quartzite width (0–10 km)",
+          "zh_desc": "石英岩宽度（0～10 千米）"
+        }
+      },
+      "example": "step: 4\nstart: 0\ngap: 4"
+    },
+    "alumina": {
+      "file": "minerals",
+      "group": "metamorphic",
+      "title": "Three minerals, one composition",
+      "zh": "三种矿物，同一成分",
+      "desc": "Move a point through schematic stability fields of andalusite, kyanite and sillimanite. Test which side of a boundary favours each structure.",
+      "zh_desc": "在红柱石、蓝晶石和矽线石的示意稳定区中移动点，检验界线两侧各有利于哪种结构。",
+      "params": {
+        "heat": {
+          "type": "int",
+          "default": 600,
+          "min": 300,
+          "max": 800,
+          "step": 10,
+          "label": "Temperature",
+          "zh_label": "温度",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Temperature (300–800 °C)",
+          "zh_desc": "温度（300～800 °C）"
+        },
+        "load": {
+          "type": "num",
+          "default": 4,
+          "min": 0,
+          "max": 10,
+          "step": 0.25,
+          "label": "Pressure",
+          "zh_label": "压力",
+          "unit": "kbar",
+          "zh_unit": "千巴",
+          "desc": "Pressure (0–10 kbar)",
+          "zh_desc": "压力（0～10 千巴）"
+        }
+      },
+      "example": "heat: 600\nload: 4"
+    },
+    "trails": {
+      "file": "minerals",
+      "group": "metamorphic",
+      "title": "Inside a growing garnet",
+      "zh": "生长中的石榴子石内部",
+      "desc": "Follow a curved train of inclusions across growth zones and compare the inside with the present foliation outside.",
+      "zh_desc": "沿生长环带追踪弯曲的包裹体列，比较晶体内外与现今面理的关系。",
+      "params": {
+        "turn": {
+          "type": "int",
+          "default": 65,
+          "min": -120,
+          "max": 120,
+          "step": 5,
+          "label": "Change during growth",
+          "zh_label": "生长期间的变化",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Change during growth (-120–120 °)",
+          "zh_desc": "生长期间的变化（-120～120 °）"
+        },
+        "spin": {
+          "type": "int",
+          "default": 0,
+          "min": -60,
+          "max": 60,
+          "step": 5,
+          "label": "Later grain rotation",
+          "zh_label": "后期晶粒旋转",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Later grain rotation (-60–60 °)",
+          "zh_desc": "后期晶粒旋转（-60～60 °）"
+        },
+        "matrix": {
+          "type": "int",
+          "default": 40,
+          "min": -90,
+          "max": 90,
+          "step": 5,
+          "label": "Matrix angle",
+          "zh_label": "基质角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Matrix angle (-90–90 °)",
+          "zh_desc": "基质角度（-90～90 °）"
+        }
+      },
+      "example": "turn: 65\nspin: 0\nmatrix: 40"
+    },
+    "aureole": {
+      "file": "minerals",
+      "group": "metamorphic",
+      "title": "Heat beside an intrusion",
+      "zh": "侵入体旁的热量",
+      "desc": "Explore a conduction profile for a maintained hot contact. Compare the distance heated to 400 °C with elapsed time.",
+      "zh_desc": "研究持续高温接触面的热传导剖面，比较加热到400摄氏度的距离与经过的时间。",
+      "params": {
+        "contact": {
+          "type": "int",
+          "default": 800,
+          "min": 500,
+          "max": 900,
+          "step": 25,
+          "label": "Contact temperature",
+          "zh_label": "接触温度",
+          "unit": "°C",
+          "zh_unit": "°C",
+          "desc": "Contact temperature (500–900 °C)",
+          "zh_desc": "接触温度（500～900 °C）"
+        },
+        "duration": {
+          "type": "int",
+          "default": 25,
+          "min": 1,
+          "max": 100,
+          "step": 1,
+          "label": "Heating time",
+          "zh_label": "加热时间",
+          "unit": "kyr",
+          "zh_unit": "千年",
+          "desc": "Heating time (1–100 kyr)",
+          "zh_desc": "加热时间（1～100 千年）"
+        },
+        "distance": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 4,
+          "step": 0.1,
+          "label": "Distance from contact",
+          "zh_label": "离接触面距离",
+          "unit": "km",
+          "zh_unit": "千米",
+          "desc": "Distance from contact (0–4 km)",
+          "zh_desc": "离接触面距离（0～4 千米）"
+        }
+      },
+      "example": "contact: 800\nduration: 25\ndistance: 1"
+    },
+    "depth": {
+      "file": "minerals",
+      "group": "light",
+      "title": "Why an inclusion looks shallow",
+      "zh": "包裹体为什么看起来较浅",
+      "desc": "Extend a refracted ray backwards through a flat table and compare the virtual image with the actual inclusion.",
+      "zh_desc": "把穿过平坦台面的折射光线向后延长，比较虚像与真实包裹体。",
+      "params": {
+        "index": {
+          "type": "num",
+          "default": 1.6,
+          "min": 1.3,
+          "max": 2.6,
+          "step": 0.05,
+          "label": "Gem index",
+          "zh_label": "宝石折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Gem index (1.3–2.6)",
+          "zh_desc": "宝石折射率（1.3～2.6）"
+        },
+        "outside": {
+          "type": "int",
+          "default": 50,
+          "min": 0,
+          "max": 75,
+          "step": 5,
+          "label": "Angle in air",
+          "zh_label": "空气中角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Angle in air (0–75 °)",
+          "zh_desc": "空气中角度（0～75 °）"
+        },
+        "depth": {
+          "type": "num",
+          "default": 8,
+          "min": 1,
+          "max": 10,
+          "step": 0.5,
+          "label": "Real depth",
+          "zh_label": "真实深度",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Real depth (1–10 mm)",
+          "zh_desc": "真实深度（1～10 毫米）"
+        }
+      },
+      "example": "index: 1.6\noutside: 50\ndepth: 8"
+    },
+    "pavilion": {
+      "file": "minerals",
+      "group": "light",
+      "title": "A ray strikes the pavilion",
+      "zh": "光线照到亭面",
+      "desc": "Turn a facet under a vertical ray. Vary both refractive indices to find the onset of total internal reflection.",
+      "zh_desc": "在竖直光线下转动刻面，改变两侧折射率，寻找全内反射的起点。",
+      "params": {
+        "slope": {
+          "type": "int",
+          "default": 40,
+          "min": 0,
+          "max": 75,
+          "step": 1,
+          "label": "Facet slope",
+          "zh_label": "刻面坡角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Facet slope (0–75 °)",
+          "zh_desc": "刻面坡角（0～75 °）"
+        },
+        "gem": {
+          "type": "num",
+          "default": 1.76,
+          "min": 1.3,
+          "max": 2.6,
+          "step": 0.01,
+          "label": "Inside index",
+          "zh_label": "内部折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Inside index (1.3–2.6)",
+          "zh_desc": "内部折射率（1.3～2.6）"
+        },
+        "medium": {
+          "type": "num",
+          "default": 1,
+          "min": 1,
+          "max": 1.6,
+          "step": 0.01,
+          "label": "Outside index",
+          "zh_label": "外部折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Outside index (1–1.6)",
+          "zh_desc": "外部折射率（1～1.6）"
+        }
+      },
+      "example": "slope: 40\ngem: 1.76\nmedium: 1"
+    },
+    "dispersion": {
+      "file": "minerals",
+      "group": "light",
+      "title": "Two colours at an exit face",
+      "zh": "出射面上的两种色光",
+      "desc": "Send red and blue rays through the same wedge. Compare the exit angles and see when only one colour escapes.",
+      "zh_desc": "让红蓝两束光穿过同一棱楔。比较出射角，观察何时仅一种色光能出射。",
+      "params": {
+        "apex": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 45,
+          "step": 1,
+          "label": "Wedge angle",
+          "zh_label": "棱楔角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Wedge angle (0–45 °)",
+          "zh_desc": "棱楔角（0～45 °）"
+        },
+        "red": {
+          "type": "num",
+          "default": 1.6,
+          "min": 1.3,
+          "max": 2.5,
+          "step": 0.01,
+          "label": "Red index",
+          "zh_label": "红光折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Red index (1.3–2.5)",
+          "zh_desc": "红光折射率（1.3～2.5）"
+        },
+        "difference": {
+          "type": "num",
+          "default": 0.04,
+          "min": 0,
+          "max": 0.1,
+          "step": 0.005,
+          "label": "Blue minus red",
+          "zh_label": "蓝光减红光",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Blue minus red (0–0.1)",
+          "zh_desc": "蓝光减红光（0～0.1）"
+        }
+      },
+      "example": "apex: 30\nred: 1.6\ndifference: 0.04"
+    },
+    "carat": {
+      "file": "minerals",
+      "group": "light",
+      "title": "Depth, diameter and carat mass",
+      "zh": "深度、直径与克拉质量",
+      "desc": "Build a solid of revolution with a flat table and pointed pavilion. Compare how proportions and density change mass.",
+      "zh_desc": "用平坦台面与尖底亭部构建旋转体，比较比例和密度怎样改变质量。",
+      "params": {
+        "width": {
+          "type": "num",
+          "default": 6.5,
+          "min": 4,
+          "max": 10,
+          "step": 0.1,
+          "label": "Diameter",
+          "zh_label": "直径",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Diameter (4–10 mm)",
+          "zh_desc": "直径（4～10 毫米）"
+        },
+        "depth": {
+          "type": "int",
+          "default": 60,
+          "min": 45,
+          "max": 85,
+          "step": 1,
+          "label": "Total depth / diameter",
+          "zh_label": "全深与直径比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Total depth / diameter (45–85 %)",
+          "zh_desc": "全深与直径比（45～85 %）"
+        },
+        "density": {
+          "type": "num",
+          "default": 3.52,
+          "min": 2.5,
+          "max": 4.5,
+          "step": 0.01,
+          "label": "Density",
+          "zh_label": "密度",
+          "unit": "g/cm³",
+          "zh_unit": "克/立方厘米",
+          "desc": "Density (2.5–4.5 g/cm³)",
+          "zh_desc": "密度（2.5～4.5 克/立方厘米）"
+        }
+      },
+      "example": "width: 6.5\ndepth: 60\ndensity: 3.52"
+    },
+    "cabochon": {
+      "file": "minerals",
+      "group": "light",
+      "title": "Cat's eyes and stars",
+      "zh": "猫眼与星光",
+      "desc": "Rotate one or more sets of needle inclusions and move a light across a model dome. Track each perpendicular band.",
+      "zh_desc": "转动一组或多组针状包裹体，移动模型弧面上方的光源，追踪各条垂直光带。",
+      "params": {
+        "families": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Needle families",
+          "zh_label": "针状体组数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Needle families (1–3)",
+          "zh_desc": "针状体组数（1～3）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 180,
+          "step": 5,
+          "label": "First direction",
+          "zh_label": "第一组方向",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "First direction (0–180 °)",
+          "zh_desc": "第一组方向（0～180 °）"
+        },
+        "lamp": {
+          "type": "int",
+          "default": 20,
+          "min": -70,
+          "max": 70,
+          "step": 5,
+          "label": "Light angle",
+          "zh_label": "光源角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Light angle (-70–70 °)",
+          "zh_desc": "光源角度（-70～70 °）"
+        }
+      },
+      "example": "families: 3\ntilt: 30\nlamp: 20"
+    },
+    "diamond": {
+      "file": "minerals",
+      "group": "stones",
+      "title": "Defects and diamond types",
+      "zh": "晶格缺陷与钻石类型",
+      "desc": "Read three infrared marker strengths and distinguish simple, mixed and uncertain defect records.",
+      "zh_desc": "读三个红外标志的强度，区分简单、混合与不确定的缺陷记录。",
+      "params": {
+        "paired": {
+          "type": "int",
+          "default": 7,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Aggregated N signal",
+          "zh_label": "聚集氮信号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Aggregated N signal (0–10)",
+          "zh_desc": "聚集氮信号（0～10）"
+        },
+        "single": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Isolated N signal",
+          "zh_label": "孤立氮信号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Isolated N signal (0–10)",
+          "zh_desc": "孤立氮信号（0～10）"
+        },
+        "boron": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "label": "Boron signal",
+          "zh_label": "硼信号",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Boron signal (0–10)",
+          "zh_desc": "硼信号（0～10）"
+        }
+      },
+      "example": "paired: 7\nsingle: 0\nboron: 0"
+    },
+    "corundum": {
+      "file": "minerals",
+      "group": "stones",
+      "title": "Colour windows in ruby and sapphire",
+      "zh": "红宝石与蓝宝石的透光窗口",
+      "desc": "Combine two synthetic absorption profiles and compare transmitted red, green and blue samples along different paths.",
+      "zh_desc": "组合两种模拟吸收曲线，比较不同路径下红绿蓝三处的透射光。",
+      "params": {
+        "chrome": {
+          "type": "num",
+          "default": 1,
+          "min": 0,
+          "max": 1.5,
+          "step": 0.1,
+          "label": "Chromium weight",
+          "zh_label": "铬权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Chromium weight (0–1.5)",
+          "zh_desc": "铬权重（0～1.5）"
+        },
+        "pairing": {
+          "type": "num",
+          "default": 0,
+          "min": 0,
+          "max": 1.5,
+          "step": 0.1,
+          "label": "Fe–Ti weight",
+          "zh_label": "铁钛对权重",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fe–Ti weight (0–1.5)",
+          "zh_desc": "铁钛对权重（0～1.5）"
+        },
+        "path": {
+          "type": "num",
+          "default": 3,
+          "min": 0.5,
+          "max": 6,
+          "step": 0.5,
+          "label": "Light path length",
+          "zh_label": "光在材料中经过的距离",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Light path length (0.5–6 mm)",
+          "zh_desc": "光在材料中经过的距离（0.5～6 毫米）"
+        }
+      },
+      "example": "chrome: 1\npairing: 0\npath: 3"
+    },
+    "beryl": {
+      "file": "minerals",
+      "group": "stones",
+      "title": "Looking along and across beryl",
+      "zh": "沿绿柱石光轴与横向观察",
+      "desc": "Change the angle to the optic axis of a negative uniaxial crystal and compare its two phase indices.",
+      "zh_desc": "改变负单轴晶体内与光轴的夹角，比较两种相折射率。",
+      "params": {
+        "tilt": {
+          "type": "int",
+          "default": 45,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Angle to optic axis",
+          "zh_label": "与光轴夹角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Angle to optic axis (0–90 °)",
+          "zh_desc": "与光轴夹角（0～90 °）"
+        },
+        "ordinary": {
+          "type": "num",
+          "default": 1.585,
+          "min": 1.57,
+          "max": 1.6,
+          "step": 0.001,
+          "label": "Ordinary index",
+          "zh_label": "寻常光折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Ordinary index (1.57–1.6)",
+          "zh_desc": "寻常光折射率（1.57～1.6）"
+        },
+        "split": {
+          "type": "num",
+          "default": 0.006,
+          "min": 0.004,
+          "max": 0.01,
+          "step": 0.001,
+          "label": "Maximum difference",
+          "zh_label": "最大差值",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Maximum difference (0.004–0.01)",
+          "zh_desc": "最大差值（0.004～0.01）"
+        }
+      },
+      "example": "tilt: 45\nordinary: 1.585\nsplit: 0.006"
+    },
+    "jade": {
+      "file": "minerals",
+      "group": "stones",
+      "title": "Two fabrics called jade",
+      "zh": "两种玉石组构",
+      "desc": "Compare granular and fibrous intergrowths and see why an apparent density alone may leave the material uncertain.",
+      "zh_desc": "比较粒状与纤维交织的集合体，探究为何仅凭表观密度仍难确定材料。",
+      "params": {
+        "material": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Fabric card",
+          "zh_label": "组构卡",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fabric card (1–2)",
+          "zh_desc": "组构卡（1～2）"
+        },
+        "volume": {
+          "type": "num",
+          "default": 5,
+          "min": 1,
+          "max": 10,
+          "step": 0.5,
+          "label": "Bulk volume",
+          "zh_label": "总体积",
+          "unit": "cm³",
+          "zh_unit": "立方厘米",
+          "desc": "Bulk volume (1–10 cm³)",
+          "zh_desc": "总体积（1～10 立方厘米）"
+        },
+        "voids": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 15,
+          "step": 1,
+          "label": "Model voids",
+          "zh_label": "模型孔隙比例",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Model voids (0–15 %)",
+          "zh_desc": "模型孔隙比例（0～15 %）"
+        }
+      },
+      "example": "material: 1\nvolume: 5\nvoids: 0"
+    },
+    "opal": {
+      "file": "minerals",
+      "group": "stones",
+      "title": "Colour from ordered spheres",
+      "zh": "有序球体产生的变彩",
+      "desc": "Change the diameter of silica spheres and the viewing geometry to predict the reflected band in an ideal opal domain.",
+      "zh_desc": "改变硅质球的直径和观察几何关系，预测理想欧泊有序畴中的反射波段。",
+      "params": {
+        "diameter": {
+          "type": "int",
+          "default": 260,
+          "min": 150,
+          "max": 380,
+          "step": 5,
+          "label": "Sphere diameter",
+          "zh_label": "球直径",
+          "unit": "nm",
+          "zh_unit": "纳米",
+          "desc": "Sphere diameter (150–380 nm)",
+          "zh_desc": "球直径（150～380 纳米）"
+        },
+        "tilt": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 75,
+          "step": 5,
+          "label": "External angle",
+          "zh_label": "外部角度",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "External angle (0–75 °)",
+          "zh_desc": "外部角度（0～75 °）"
+        },
+        "effective": {
+          "type": "num",
+          "default": 1.4,
+          "min": 1.3,
+          "max": 1.5,
+          "step": 0.01,
+          "label": "Effective index",
+          "zh_label": "有效折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Effective index (1.3–1.5)",
+          "zh_desc": "有效折射率（1.3～1.5）"
+        }
+      },
+      "example": "diameter: 260\ntilt: 30\neffective: 1.4"
+    },
+    "simulants": {
+      "file": "minerals",
+      "group": "reports",
+      "title": "When a facet edge looks double",
+      "zh": "刻面棱何时出现重影",
+      "desc": "Vary orientation and image blur in three synthetic records. Test whether two images of a facet junction can be resolved.",
+      "zh_desc": "改变三份模拟记录中的方位与模糊程度，检验能否分辨刻面棱的两个像。",
+      "params": {
+        "card": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Material card",
+          "zh_label": "材料卡",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Material card (1–3)",
+          "zh_desc": "材料卡（1～3）"
+        },
+        "view": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Viewing parameter",
+          "zh_label": "观察角参数",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Viewing parameter (0–90 °)",
+          "zh_desc": "观察角参数（0～90 °）"
+        },
+        "blur": {
+          "type": "num",
+          "default": 3,
+          "min": 1,
+          "max": 6,
+          "step": 0.5,
+          "label": "Blur width σ",
+          "zh_label": "模糊宽度 σ",
+          "unit": "px",
+          "zh_unit": "像素",
+          "desc": "Blur width σ (1–6 px)",
+          "zh_desc": "模糊宽度 σ（1～6 像素）"
+        }
+      },
+      "example": "card: 2\nview: 60\nblur: 3"
+    },
+    "growth": {
+      "file": "minerals",
+      "group": "reports",
+      "title": "Mapping growth sectors and layers",
+      "zh": "填绘生长分区与层带",
+      "desc": "Move a traverse across three ideal growth maps. Count boundaries in a restricted view and compare with the whole map.",
+      "zh_desc": "在三幅理想生长图上移动测线，数出限定视域中的边界，与全图比较。",
+      "params": {
+        "pattern": {
+          "type": "int",
+          "default": 2,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Pattern card",
+          "zh_label": "图案卡",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Pattern card (1–3)",
+          "zh_desc": "图案卡（1～3）"
+        },
+        "height": {
+          "type": "int",
+          "default": 20,
+          "min": -45,
+          "max": 45,
+          "step": 5,
+          "label": "Traverse height",
+          "zh_label": "测线高度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Traverse height (-45–45)",
+          "zh_desc": "测线高度（-45～45）"
+        },
+        "window": {
+          "type": "int",
+          "default": 60,
+          "min": 20,
+          "max": 120,
+          "step": 10,
+          "label": "Window width",
+          "zh_label": "窗口宽度",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Window width (20–120)",
+          "zh_desc": "窗口宽度（20～120）"
+        }
+      },
+      "example": "pattern: 2\nheight: 20\nwindow: 60"
+    },
+    "filling": {
+      "file": "minerals",
+      "group": "reports",
+      "title": "Why a fissure can fade",
+      "zh": "裂隙为何会变淡",
+      "desc": "Compare the reflection from empty and filled sections of a fracture. Vary index contrast and the fraction of area filled.",
+      "zh_desc": "比较裂隙空置与充填部分的反射，改变折射率差和充填面积比例。",
+      "params": {
+        "host": {
+          "type": "num",
+          "default": 1.58,
+          "min": 1.5,
+          "max": 1.8,
+          "step": 0.01,
+          "label": "Host index",
+          "zh_label": "主体折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Host index (1.5–1.8)",
+          "zh_desc": "主体折射率（1.5～1.8）"
+        },
+        "filler": {
+          "type": "num",
+          "default": 1.55,
+          "min": 1,
+          "max": 1.8,
+          "step": 0.01,
+          "label": "Filler index",
+          "zh_label": "充填物折射率",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Filler index (1–1.8)",
+          "zh_desc": "充填物折射率（1～1.8）"
+        },
+        "portion": {
+          "type": "int",
+          "default": 80,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Area filled",
+          "zh_label": "充填面积比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Area filled (0–100 %)",
+          "zh_desc": "充填面积比（0～100 %）"
+        }
+      },
+      "example": "host: 1.58\nfiller: 1.55\nportion: 80"
+    },
+    "layers": {
+      "file": "minerals",
+      "group": "reports",
+      "title": "Read an assembled opal",
+      "zh": "判读拼合欧泊",
+      "desc": "Add a transparent cap and dark backing to an opal layer. Compare true thickness with apparent interface depths.",
+      "zh_desc": "给欧泊层加透明顶层与深色底衬，比较真实厚度和界面视深度。",
+      "params": {
+        "cap": {
+          "type": "num",
+          "default": 2,
+          "min": 0,
+          "max": 3,
+          "step": 0.1,
+          "label": "Clear cap",
+          "zh_label": "透明顶层",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Clear cap (0–3 mm)",
+          "zh_desc": "透明顶层（0～3 毫米）"
+        },
+        "opal": {
+          "type": "num",
+          "default": 0.5,
+          "min": 0.1,
+          "max": 3,
+          "step": 0.1,
+          "label": "Opal",
+          "zh_label": "欧泊",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Opal (0.1–3 mm)",
+          "zh_desc": "欧泊（0.1～3 毫米）"
+        },
+        "back": {
+          "type": "num",
+          "default": 1.5,
+          "min": 0,
+          "max": 3,
+          "step": 0.1,
+          "label": "Dark backing",
+          "zh_label": "深色底衬",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Dark backing (0–3 mm)",
+          "zh_desc": "深色底衬（0～3 毫米）"
+        }
+      },
+      "example": "cap: 2\nopal: 0.5\nback: 1.5"
+    },
+    "pearl": {
+      "file": "minerals",
+      "group": "reports",
+      "title": "A pearl in projection",
+      "zh": "珍珠的投影",
+      "desc": "Trace a chord through a model pearl and compare a thin inner boundary in section with its projected attenuation profile.",
+      "zh_desc": "沿弦穿过模型珍珠，比较薄内界面在切面上的形态及其投影衰减曲线。",
+      "params": {
+        "radius": {
+          "type": "num",
+          "default": 3.5,
+          "min": 0.5,
+          "max": 4.5,
+          "step": 0.25,
+          "label": "Interface radius",
+          "zh_label": "界面半径",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Interface radius (0.5–4.5 mm)",
+          "zh_desc": "界面半径（0.5～4.5 毫米）"
+        },
+        "band": {
+          "type": "num",
+          "default": 0.2,
+          "min": 0,
+          "max": 0.4,
+          "step": 0.05,
+          "label": "Inner band thickness",
+          "zh_label": "内层厚度",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Inner band thickness (0–0.4 mm)",
+          "zh_desc": "内层厚度（0～0.4 毫米）"
+        },
+        "offset": {
+          "type": "num",
+          "default": 3.3,
+          "min": 0,
+          "max": 5,
+          "step": 0.1,
+          "label": "Ray offset",
+          "zh_label": "射线偏移",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Ray offset (0–5 mm)",
+          "zh_desc": "射线偏移（0～5 毫米）"
+        }
+      },
+      "example": "radius: 3.5\nband: 0.2\noffset: 3.3"
+    },
+    "contacts": {
+      "file": "minerals",
+      "group": "field",
+      "title": "Which feature cuts which?",
+      "zh": "谁切过谁？",
+      "desc": "Replay two outcrop histories and test how a dyke, fault and younger cover record their relative ages.",
+      "zh_desc": "重放两种露头演化史，检验岩脉、断层与年轻盖层怎样记录相对时代。",
+      "params": {
+        "history": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "History card",
+          "zh_label": "历史卡",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "History card (1–2)",
+          "zh_desc": "历史卡（1～2）"
+        },
+        "stage": {
+          "type": "int",
+          "default": 4,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Stage",
+          "zh_label": "阶段",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Stage (1–4)",
+          "zh_desc": "阶段（1～4）"
+        },
+        "throwm": {
+          "type": "int",
+          "default": 20,
+          "min": 5,
+          "max": 30,
+          "step": 5,
+          "label": "Vertical displacement",
+          "zh_label": "竖向位移",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Vertical displacement (5–30 m)",
+          "zh_desc": "竖向位移（5～30 米）"
+        }
+      },
+      "example": "history: 1\nstage: 4\nthrowm: 20"
+    },
+    "strike": {
+      "file": "minerals",
+      "group": "field",
+      "title": "Strike and dip on a map",
+      "zh": "地图上的走向与倾斜",
+      "desc": "Turn a planar contact under a map grid and predict its elevation at a point on a circle around the reference station.",
+      "zh_desc": "在地图网格下转动平面接触带，预测参考站周围圆周上某点的高程。",
+      "params": {
+        "bearing": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 355,
+          "step": 5,
+          "label": "Strike azimuth",
+          "zh_label": "走向方位角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Strike azimuth (0–355 °)",
+          "zh_desc": "走向方位角（0～355 °）"
+        },
+        "dip": {
+          "type": "int",
+          "default": 30,
+          "min": 10,
+          "max": 75,
+          "step": 5,
+          "label": "True dip",
+          "zh_label": "真倾角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "True dip (10–75 °)",
+          "zh_desc": "真倾角（10～75 °）"
+        },
+        "target": {
+          "type": "int",
+          "default": 120,
+          "min": 0,
+          "max": 355,
+          "step": 5,
+          "label": "Bearing to target",
+          "zh_label": "目标方位角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Bearing to target (0–355 °)",
+          "zh_desc": "目标方位角（0～355 °）"
+        }
+      },
+      "example": "bearing: 30\ndip: 30\ntarget: 120"
+    },
+    "width": {
+      "file": "minerals",
+      "group": "field",
+      "title": "From traverse length to true thickness",
+      "zh": "从测线长度到真厚度",
+      "desc": "Resolve a level traverse first across strike and then normal to bedding. Identify the limiting cases where no crossing occurs.",
+      "zh_desc": "将水平测线先投影到垂直走向，再投影到垂直层面，识别无法穿过岩层的极限情形。",
+      "params": {
+        "length": {
+          "type": "int",
+          "default": 100,
+          "min": 20,
+          "max": 160,
+          "step": 5,
+          "label": "Level traverse",
+          "zh_label": "水平测线",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Level traverse (20–160 m)",
+          "zh_desc": "水平测线（20～160 米）"
+        },
+        "oblique": {
+          "type": "int",
+          "default": 60,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Angle from strike",
+          "zh_label": "与走向夹角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Angle from strike (0–90 °)",
+          "zh_desc": "与走向夹角（0～90 °）"
+        },
+        "dip": {
+          "type": "int",
+          "default": 30,
+          "min": 0,
+          "max": 90,
+          "step": 5,
+          "label": "Dip",
+          "zh_label": "倾角",
+          "unit": "°",
+          "zh_unit": "°",
+          "desc": "Dip (0–90 °)",
+          "zh_desc": "倾角（0～90 °）"
+        }
+      },
+      "example": "length: 100\noblique: 60\ndip: 30"
+    },
+    "confluence": {
+      "file": "minerals",
+      "group": "field",
+      "title": "Mixing at a river junction",
+      "zh": "河流汇合处的混合",
+      "desc": "Combine two sediment loads, then retain a fraction of the quartz upstream of the final station. Compare apparent and actual source shares.",
+      "zh_desc": "合并两股输沙量，再在终点站上游截留部分石英。比较表观与真实来源比例。",
+      "params": {
+        "first": {
+          "type": "int",
+          "default": 60,
+          "min": 10,
+          "max": 100,
+          "step": 5,
+          "label": "Sediment A",
+          "zh_label": "沉积物 A",
+          "unit": "kg",
+          "zh_unit": "千克",
+          "desc": "Sediment A (10–100 kg)",
+          "zh_desc": "沉积物 A（10～100 千克）"
+        },
+        "second": {
+          "type": "int",
+          "default": 40,
+          "min": 10,
+          "max": 100,
+          "step": 5,
+          "label": "Sediment B",
+          "zh_label": "沉积物 B",
+          "unit": "kg",
+          "zh_unit": "千克",
+          "desc": "Sediment B (10–100 kg)",
+          "zh_desc": "沉积物 B（10～100 千克）"
+        },
+        "trap": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "label": "Quartz retained",
+          "zh_label": "石英截留比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Quartz retained (0–80 %)",
+          "zh_desc": "石英截留比（0～80 %）"
+        }
+      },
+      "example": "first: 60\nsecond: 40\ntrap: 0"
+    },
+    "locality": {
+      "file": "minerals",
+      "group": "field",
+      "title": "How large is a locality?",
+      "zh": "产地范围有多大？",
+      "desc": "Convert a rectangular map footprint to ground dimensions and enclose plausible specimen positions in a circle.",
+      "zh_desc": "把地图上的矩形范围换成地面尺寸，用圆包住可能的标本位置。",
+      "params": {
+        "denom": {
+          "type": "int",
+          "default": 25000,
+          "min": 5000,
+          "max": 50000,
+          "step": 5000,
+          "label": "Scale denominator",
+          "zh_label": "比例尺分母",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Scale denominator (5000–50000)",
+          "zh_desc": "比例尺分母（5000～50000）"
+        },
+        "width": {
+          "type": "num",
+          "default": 4,
+          "min": 1,
+          "max": 8,
+          "step": 0.5,
+          "label": "Map width",
+          "zh_label": "图上宽度",
+          "unit": "mm",
+          "zh_unit": "毫米",
+          "desc": "Map width (1–8 mm)",
+          "zh_desc": "图上宽度（1～8 毫米）"
+        },
+        "error": {
+          "type": "int",
+          "default": 20,
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "label": "Centre uncertainty",
+          "zh_label": "中心位置误差",
+          "unit": "m",
+          "zh_unit": "米",
+          "desc": "Centre uncertainty (0–100 m)",
+          "zh_desc": "中心位置误差（0～100 米）"
+        }
+      },
+      "example": "denom: 25000\nwidth: 4\nerror: 20"
+    },
+    "catalogue": {
+      "file": "minerals",
+      "group": "museum",
+      "title": "Whose catalogue number?",
+      "zh": "谁的编目号？",
+      "desc": "Match an analytical slip to six records. Add fields one by one and see whether an inverted digit pair can survive the checks.",
+      "zh_desc": "把分析单与六份记录匹配。逐项增加字段，看看两位数字颠倒能否逃过核查。",
+      "params": {
+        "record": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "label": "Source row",
+          "zh_label": "来源行",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Source row (1–6)",
+          "zh_desc": "来源行（1～6）"
+        },
+        "fields": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "label": "Fields used",
+          "zh_label": "使用字段数",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Fields used (1–4)",
+          "zh_desc": "使用字段数（1～4）"
+        },
+        "inverted": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "step": 1,
+          "label": "Reverse digits",
+          "zh_label": "数字倒序",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Reverse digits (0–1)",
+          "zh_desc": "数字倒序（0～1）"
+        }
+      },
+      "example": "record: 1\nfields: 3\ninverted: 0"
+    },
+    "storage": {
+      "file": "minerals",
+      "group": "museum",
+      "title": "A gap in the humidity log",
+      "zh": "湿度日志里的空白",
+      "desc": "Compare two days with the same mean relative humidity. Hide part of the record and bound the hours above a chosen reference.",
+      "zh_desc": "比较平均相对湿度相同的两天。遮住部分记录，限定高于所选参考值的小时数范围。",
+      "params": {
+        "profile": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "label": "Day",
+          "zh_label": "日别",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Day (1–2)",
+          "zh_desc": "日别（1～2）"
+        },
+        "limit": {
+          "type": "int",
+          "default": 50,
+          "min": 40,
+          "max": 70,
+          "step": 2,
+          "label": "Comparison line",
+          "zh_label": "比较线",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Comparison line (40–70 %)",
+          "zh_desc": "比较线（40～70 %）"
+        },
+        "missing": {
+          "type": "int",
+          "default": 2,
+          "min": 0,
+          "max": 8,
+          "step": 1,
+          "label": "Hours missing",
+          "zh_label": "缺测小时数",
+          "unit": "h",
+          "zh_unit": "小时",
+          "desc": "Hours missing (0–8 h)",
+          "zh_desc": "缺测小时数（0～8 小时）"
+        }
+      },
+      "example": "profile: 1\nlimit: 50\nmissing: 2"
+    },
+    "imaging": {
+      "file": "minerals",
+      "group": "museum",
+      "title": "A vein between voxels",
+      "zh": "体素之间的细脉",
+      "desc": "Move a thin vein across a computed tomography grid. Compare its width with the peak contrast and the sum of the voxel signals.",
+      "zh_desc": "让细脉穿过计算机断层成像网格。将真实宽度与对比度峰值、体素信号之和相比较。",
+      "params": {
+        "width": {
+          "type": "int",
+          "default": 6,
+          "min": 1,
+          "max": 18,
+          "step": 1,
+          "label": "Vein width",
+          "zh_label": "脉宽",
+          "unit": "μm",
+          "zh_unit": "微米",
+          "desc": "Vein width (1–18 μm)",
+          "zh_desc": "脉宽（1～18 微米）"
+        },
+        "pitch": {
+          "type": "int",
+          "default": 8,
+          "min": 4,
+          "max": 20,
+          "step": 2,
+          "label": "Voxel pitch",
+          "zh_label": "体素间距",
+          "unit": "μm",
+          "zh_unit": "微米",
+          "desc": "Voxel pitch (4–20 μm)",
+          "zh_desc": "体素间距（4～20 微米）"
+        },
+        "offset": {
+          "type": "int",
+          "default": 0,
+          "min": 0,
+          "max": 50,
+          "step": 5,
+          "label": "Shift in pitches",
+          "zh_label": "偏移占间距",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Shift in pitches (0–50 %)",
+          "zh_desc": "偏移占间距（0～50 %）"
+        }
+      },
+      "example": "width: 6\npitch: 8\noffset: 0"
+    },
+    "meteorites": {
+      "file": "minerals",
+      "group": "museum",
+      "title": "A meteorite enquiry",
+      "zh": "一份陨石鉴定咨询",
+      "desc": "Track real and false referrals through an invented screen of ten thousand submitted records. Change the fraction of true meteorites.",
+      "zh_desc": "让一万份模拟送检记录接受初筛，追踪真阳性和误报。改变真实陨石的比例。",
+      "params": {
+        "prior": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Meteorite share",
+          "zh_label": "陨石占比",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "Meteorite share (1–10 %)",
+          "zh_desc": "陨石占比（1～10 %）"
+        },
+        "recall": {
+          "type": "int",
+          "default": 90,
+          "min": 50,
+          "max": 100,
+          "step": 5,
+          "label": "True referral rate",
+          "zh_label": "真阳性率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "True referral rate (50–100 %)",
+          "zh_desc": "真阳性率（50～100 %）"
+        },
+        "falsepos": {
+          "type": "int",
+          "default": 5,
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "label": "False referral rate",
+          "zh_label": "假阳性率",
+          "unit": "%",
+          "zh_unit": "%",
+          "desc": "False referral rate (0–20 %)",
+          "zh_desc": "假阳性率（0～20 %）"
+        }
+      },
+      "example": "prior: 1\nrecall: 90\nfalsepos: 5"
+    },
+    "curator": {
+      "file": "minerals",
+      "group": "museum",
+      "title": "A new label for an iron sulphide",
+      "zh": "给铁硫化物换一张新标签",
+      "desc": "Compare three specimen records with selected pyrite and marcasite diffraction spacings. Expand the window and revise a proposed label.",
+      "zh_desc": "将三份标本记录与黄铁矿、白铁矿的部分衍射晶面间距比较。扩大窗口并修订拟定标签。",
+      "params": {
+        "card": {
+          "type": "int",
+          "default": 1,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Analysis slip",
+          "zh_label": "分析单",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Analysis slip (1–3)",
+          "zh_desc": "分析单（1～3）"
+        },
+        "span": {
+          "type": "int",
+          "default": 3,
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "label": "Spacing window",
+          "zh_label": "间距窗口",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Spacing window (1–3)",
+          "zh_desc": "间距窗口（1～3）"
+        },
+        "tolerance": {
+          "type": "int",
+          "default": 6,
+          "min": 2,
+          "max": 30,
+          "step": 2,
+          "label": "Tolerance in 0.001 Å",
+          "zh_label": "允差（千分之一埃）",
+          "unit": "",
+          "zh_unit": "",
+          "desc": "Tolerance in 0.001 Å (2–30)",
+          "zh_desc": "允差（千分之一埃）（2～30）"
+        }
+      },
+      "example": "card: 1\nspan: 3\ntolerance: 6"
+    }
+  }
+}

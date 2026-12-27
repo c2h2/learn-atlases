@@ -1,0 +1,87 @@
+{
+  "slug": "rooms",
+  "title": "Rooms and Routes",
+  "full_title": "Planning Rooms, Routes and Views",
+  "area": "space",
+  "level": 2,
+  "order": 30,
+  "prerequisites": [
+    "precedents"
+  ],
+  "next": [
+    "facade",
+    "reuse"
+  ],
+  "tagline": "Test the brief before fixing the walls",
+  "summary": "Plan a small public interior from three points of view. Account for the floor, count the trips to a service desk and find what a visitor sees from the entrance.",
+  "overview": [
+    "A list of rooms says little about their shape. An area diagram can reveal a shortfall before any detailed work starts, yet two diagrams with the same totals can feel very different when you enter the building.",
+    "Work between scales. Fit the programme into the shell, place one busy destination and then stand at an opening. The sequence connects a numerical brief to the experience of a single visitor."
+  ],
+  "outcomes": [
+    "Build an area budget and identify excluded uses.",
+    "Compare a total-distance objective with the longest individual trip.",
+    "Project the jambs of a door onto a finite wall.",
+    "Find a layout that passes a numerical check but fails in use."
+  ],
+  "chapters": [
+    {
+      "slug": "schedule",
+      "title": "Does the brief fit?",
+      "summary": "Allocate a shared strip and services before testing the room schedule.",
+      "requires": [
+        "precedents/bays"
+      ]
+    },
+    {
+      "slug": "route",
+      "title": "Two ends of a corridor",
+      "summary": "Use trip counts to compare locations for a service desk.",
+      "requires": [
+        "rooms/schedule"
+      ]
+    },
+    {
+      "slug": "sight",
+      "title": "A framed view",
+      "summary": "Trace two rays through a doorway and clip their projection to the display wall.",
+      "requires": [
+        "rooms/route"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1965,
+      "title": "Salk Institute laboratories",
+      "detail": "Louis Kahn’s laboratory buildings open in La Jolla. The brief asks how spaces might adjust to changes in scientific work."
+    },
+    {
+      "year": 1968,
+      "title": "A glass hall in Berlin",
+      "detail": "The Neue Nationalgalerie opens. Its upper hall tests the possibilities of a large continuous exhibition space."
+    },
+    {
+      "year": 2004,
+      "title": "A spiral of books",
+      "detail": "Seattle’s new Central Library opens. Its Books Spiral arranges part of the collection along a route spanning several floors."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Virtual architecture tour](https://www.salk.edu/about/visiting-salk/virtual-architecture-tour/)",
+      "authors": "Salk Institute",
+      "note": "Study the relationship between laboratory space and changing needs."
+    },
+    {
+      "title": "[Neue Nationalgalerie](https://www.smb.museum/en/museums-institutions/neue-nationalgalerie/about-us/profile/)",
+      "authors": "Staatliche Museen zu Berlin",
+      "note": "Use the glass hall to think about sightlines and display."
+    },
+    {
+      "title": "[Central Library history](https://www.spl.org/hours-and-locations/central-library/central-library-highlights/central-library-history)",
+      "authors": "Seattle Public Library",
+      "note": "Look at the relation of circulation to the arrangement of books."
+    }
+  ]
+}

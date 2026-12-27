@@ -1,0 +1,118 @@
+{
+  "slug": "bench",
+  "title": "Specimen identification",
+  "full_title": "Identifying Minerals in Hand Specimens",
+  "area": "specimen",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "forms",
+    "salts",
+    "ores",
+    "sediments",
+    "light"
+  ],
+  "tagline": "A label, five observations and a defensible name",
+  "summary": "Distinguish a grain from its host rock, read the colour of a powder, bound a hardness and relate the shapes of fragments to their internal structure. A final weighing record tests the proposed identification.",
+  "overview": [
+    "In a museum tray the same mineral may look different in two specimens, while two different minerals can look almost identical. Begin by recording exactly which part of a specimen each observation describes. The image scale and the surface in view matter as much as a name.",
+    "Use supplied drawings, photographs described in words and fictional laboratory records. All the physical tests in this course are virtual. A comparison can rule out a candidate, narrow a list or leave an interesting question open. Keep track of which of these happened."
+  ],
+  "outcomes": [
+    "Calibrate an image and report a projected grain dimension.",
+    "Separate body colour, lustre and the colour of a streak.",
+    "Use a pair of comparisons to delimit a Mohs hardness.",
+    "Count independent sets of parallel cleavage surfaces.",
+    "Derive relative density from two apparent mass readings and look for bias."
+  ],
+  "chapters": [
+    {
+      "slug": "grain",
+      "title": "What does a grain belong to?",
+      "summary": "Read a calibrated image of an interlocking rock and separate a mineral, a grain and a specimen.",
+      "requires": []
+    },
+    {
+      "slug": "streak",
+      "title": "Two faces of hematite",
+      "summary": "Compare a surface, a recorded powder streak and a reference name on four virtual cards.",
+      "requires": [
+        "bench/grain"
+      ]
+    },
+    {
+      "slug": "hardness",
+      "title": "Between two hardness standards",
+      "summary": "Filter ten reference minerals using two independent scratch comparisons and detect a conflicting record.",
+      "requires": [
+        "bench/streak"
+      ]
+    },
+    {
+      "slug": "cleavage",
+      "title": "Counting directions of breakage",
+      "summary": "Rotate an ideal fragment to distinguish parallel surfaces, right angles, inclined edges and sheets.",
+      "requires": [
+        "bench/hardness"
+      ]
+    },
+    {
+      "slug": "density",
+      "title": "Weigh a stone twice",
+      "summary": "Use paired balance records to infer displaced water and relative density, including an impossible reading.",
+      "requires": [
+        "bench/cleavage"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1586,
+      "title": "Galileo writes The Little Balance",
+      "detail": "Galileo describes a sensitive balance in a short manuscript on weighing in air and water."
+    },
+    {
+      "year": 1812,
+      "title": "A method of mineral comparison",
+      "detail": "Friedrich Mohs publishes a method of classifying mineral specimens in Graz. Hardness becomes one of his best-known characters."
+    },
+    {
+      "year": 1997,
+      "title": "A new hall at the Smithsonian",
+      "detail": "The National Museum of Natural History opens the Janet Annenberg Hooker Hall of Geology, Gems and Minerals, bringing specimens into a new exhibition setting."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Mineral properties](https://opentextbc.ca/geology/chapter/2-6-mineral-properties/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Compare streak, lustre, cleavage, fracture and density across several specimens."
+    },
+    {
+      "title": "[Hematite](https://commonminerals.esci.umn.edu/minerals-g-m/hematite)",
+      "authors": "University of Minnesota",
+      "note": "Study photographs of different forms of one iron oxide and their shared streak."
+    },
+    {
+      "title": "[Mohs hardness scale](https://www.nps.gov/articles/mohs-hardness-scale.htm)",
+      "authors": "US National Park Service",
+      "note": "Check the order of all ten reference minerals."
+    },
+    {
+      "title": "[Friedrich Mohs](https://www.sciencehistory.org/education/scientific-biographies/friedrich-mohs/)",
+      "authors": "Science History Institute",
+      "note": "Read how comparison by physical properties fitted into a larger classification project."
+    },
+    {
+      "title": "[Weighing instruments](https://catalogue.museogalileo.it/indepth/WeighingInstruments.html)",
+      "authors": "Museo Galileo",
+      "note": "Follow the history of the hydrostatic balance."
+    },
+    {
+      "title": "[Caring for and handling heritage objects](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/handling-heritage-objects.html)",
+      "authors": "Canadian Conservation Institute",
+      "note": "See why unknown collection materials require a hazard assessment."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "batches",
+  "title": "Sampling & packing",
+  "full_title": "Sampling & packing",
+  "area": "data",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "tokens"
+  ],
+  "next": [
+    "decoder"
+  ],
+  "tagline": "Make each target count exactly once",
+  "chapters": [
+    {
+      "slug": "mixture",
+      "title": "Temperature sampling across domains",
+      "summary": "Raise two corpus sizes to an adjustable power and compare their expected exposures.",
+      "requires": [
+        "tokens/vocab"
+      ]
+    },
+    {
+      "slug": "shuffle",
+      "title": "What can a shuffle buffer mix?",
+      "summary": "Shuffle a labelled stream with a finite buffer and measure adjacent same-source runs.",
+      "requires": [
+        "batches/mixture"
+      ]
+    },
+    {
+      "slug": "packing",
+      "title": "Pack documents without inventing targets",
+      "summary": "Fit lengths into blocks, count padding and distinguish capacity from valid prediction pairs.",
+      "requires": [
+        "batches/shuffle"
+      ]
+    },
+    {
+      "slug": "segments",
+      "title": "Can one record see the next?",
+      "summary": "Inspect a causal attention matrix with and without document isolation.",
+      "requires": [
+        "batches/packing"
+      ]
+    },
+    {
+      "slug": "accumulate",
+      "title": "A batch is a sum of target counts",
+      "summary": "Reconcile a microbatch, a replica and an optimizer step when padding varies.",
+      "requires": [
+        "batches/segments"
+      ]
+    }
+  ],
+  "summary": "The data loader decides both what a model sees and how often each target contributes to its gradient.",
+  "overview": [
+    "Move from expected domain counts to one actual stream. Limited shuffling leaves local structure. Concatenating examples can create transitions that no author wrote. A packing gain is useful only when its masks and position conventions match the intended objective.",
+    "Trace one optimizer update through a grid of workers and accumulation rounds. Keep separate counts for allocated positions, visible input tokens and supervised targets. Use the last count when comparing losses."
+  ],
+  "outcomes": [
+    "Derive a sampling share from a corpus size.",
+    "Replay a finite shuffle.",
+    "Calculate padding and boundary losses.",
+    "Read a block-causal mask.",
+    "Reconcile global target counts."
+  ],
+  "history": [
+    {
+      "year": 2018,
+      "title": "Batch size as an experimental variable",
+      "detail": "McCandlish and collaborators studied the trade-off between the number of updates and the number of examples used to reach a target. Measuring both matters when combining microbatches."
+    },
+    {
+      "year": 2021,
+      "title": "Packing without cross-contamination",
+      "detail": "Krell and colleagues described packing short sequences into shared storage with attention constrained to the original examples. The authors measured how much padding this removed."
+    },
+    {
+      "year": 2023,
+      "title": "Estimating a training mixture",
+      "detail": "DoReMi used a small proxy model to choose domain weights for a larger training run. It made the mix itself an object of experimentation."
+    }
+  ],
+  "references": [
+    {
+      "title": "[An Empirical Model of Large-Batch Training](https://arxiv.org/abs/1812.06162)",
+      "authors": "Sam McCandlish et al.",
+      "note": "Separate step efficiency from example efficiency.",
+      "year": 2018
+    },
+    {
+      "title": "[Efficient Sequence Packing without Cross-contamination](https://arxiv.org/abs/2107.02027)",
+      "authors": "Mario Michael Krell et al.",
+      "note": "Identify what the attention mask must prevent.",
+      "year": 2021
+    },
+    {
+      "title": "[DoReMi](https://arxiv.org/abs/2305.10429)",
+      "authors": "Sang Michael Xie et al.",
+      "note": "Contrast a learned mixture with a simple power rule.",
+      "year": 2023
+    },
+    {
+      "title": "[Exploring the Limits of Transfer Learning](https://arxiv.org/abs/1910.10683)",
+      "authors": "Colin Raffel et al.",
+      "note": "Compare mixing proportions across tasks in a text-to-text setup.",
+      "year": 2019
+    }
+  ]
+}

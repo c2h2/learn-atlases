@@ -1,0 +1,67 @@
+{
+  "title": "糖与巧克力",
+  "full_title": "糖与巧克力",
+  "tagline": "澄清糖浆、细腻巧克力与褐色表皮",
+  "chapters": [
+    {
+      "title": "糖浆何时开始结晶",
+      "summary": "借助溶解度区分澄清的过饱和糖浆与平衡状态。"
+    },
+    {
+      "title": "调温巧克力为何脆响",
+      "summary": "观察巧克力混合物中的晶种，理解为何只靠热量平衡无法预测光泽。"
+    },
+    {
+      "title": "褐色外皮与深色焦糖",
+      "summary": "辨别氨基、还原糖和干燥表面在褐变中的作用。"
+    }
+  ],
+  "summary": "糖的晶体可能让糖浆出现砂粒感，而特定晶型却能让巧克力断得干脆。",
+  "overview": [
+    "先算有多少物质具备结晶条件，再看实际结晶了多少。澄清糖浆中的溶糖量可能暂时超过平衡值。巧克力还要考虑晶体的形态和质量。",
+    "最后对比两种褐色食物。要解释面包外皮和焦糖的色泽，先辨认发生反应的物质，再问表面水分怎样改变热量收支。"
+  ],
+  "outcomes": [
+    "区分溶解度以内和过量的糖。",
+    "区分成核与晶体生长。",
+    "估算巧克力混合物中的晶种比例。",
+    "指出美拉德反应的反应物。",
+    "估算蒸干表面所需的能量。"
+  ],
+  "history": [
+    {
+      "title": "氨基化合物与糖",
+      "detail": "路易-卡米耶·美拉德描述了氨基酸与糖之间的反应。今天一系列影响熟食风味和色泽的反应以他的名字命名。"
+    },
+    {
+      "title": "可可脂的多种晶型",
+      "detail": "威利和勒顿发表可可脂六种晶型的分类。巧克力制作者借助这些晶型编号描述调温的效果。"
+    },
+    {
+      "title": "厨房科学参考书",
+      "detail": "哈罗德·麦基出版《食物与厨艺》第一版，把常见食材中的化学带进家庭厨房。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[糖是什么？](https://www.exploratorium.edu/explore/cooking/sugar)",
+      "authors": "Exploratorium",
+      "note": "了解糖的溶解与结晶。"
+    },
+    {
+      "title": "[巧克力调温](https://www.acs.org/content/dam/acsorg/events/culinary-chemistry/Slides/2017-02-09-tempering-chocolate-slides.pdf)",
+      "authors": "American Chemical Society",
+      "note": "关注晶型与起霜现象之间的关系。"
+    },
+    {
+      "title": "[美拉德反应一百年](https://cen.acs.org/articles/90/i40/Maillard-Reaction-Turns-100.html)",
+      "authors": "Chemical & Engineering News",
+      "note": "了解最初的观察怎样发展成食品化学的研究方向。"
+    },
+    {
+      "title": "[焦糖化与焦糖](https://annex.exploratorium.edu/cooking/candy/caramels-story.html)",
+      "authors": "Exploratorium",
+      "note": "比较热在不同糖果中的作用。"
+    }
+  ]
+}

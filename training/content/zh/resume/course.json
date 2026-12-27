@@ -1,0 +1,90 @@
+{
+  "title": "恢复与可复现性",
+  "full_title": "恢复与可复现性",
+  "tagline": "避免重启悄悄改变实验",
+  "chapters": [
+    {
+      "title": "保存完整训练步",
+      "summary": "沿时间线核对模型、优化器、调度器与采样器版本。"
+    },
+    {
+      "title": "恢复数据流",
+      "summary": "考虑预取行，在改变进程数时维持全局位置。"
+    },
+    {
+      "title": "应该多久保存一次？",
+      "summary": "在简单中断模型下平衡保存开销与预期返工量。"
+    },
+    {
+      "title": "找出慢进程",
+      "summary": "把训练步轨迹拆成输入等待、计算和未被掩盖的通信。"
+    },
+    {
+      "title": "比较两次重放",
+      "summary": "定位轨迹中的首次差异，区分离散变化和舍入偏差。"
+    }
+  ],
+  "summary": "只有恢复后能执行原定的下一次更新，检查点才算有用。",
+  "overview": [
+    "比较模型实际用过的数据与加载器已读入的数据。表面完备的检查点可能包含来自不同步数的状态。先写恢复约定，再用变化的进程数和缓冲输入流检验。",
+    "依据明确的故障模型设定保存间隔。利用进程轨迹诊断停顿，按执行顺序比较两次重放。判断哪些字段必须完全相同，浮点值可接受多大误差。"
+  ],
+  "outcomes": [
+    "定义更新边界。",
+    "正确恢复已消费与预取数据。",
+    "最小化检查点成本模型。",
+    "定位关键进程。",
+    "结合精确和近似比较核验重放。"
+  ],
+  "history": [
+    {
+      "title": "更细的恢复点",
+      "detail": "CheckFreq 研究如何在深度网络训练中频繁保存检查点，包括记录一轮数据内部的进度。恢复既涉及数据也涉及模型。"
+    },
+    {
+      "title": "从内存恢复",
+      "detail": "Gemini 系统研究把训练检查点存放在多机内存中。其设计说明恢复规范需要列出要应对的故障类型。"
+    },
+    {
+      "title": "开放训练记录",
+      "detail": "OLMo 项目在发布权重的同时提供训练代码、数据细节和中间检查点，让研究者能更细致地重建训练过程。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[CheckFreq 高频检查点](https://www.usenix.org/conference/fast21/presentation/mohan)",
+      "authors": "Jayashree Mohan et al.",
+      "note": "查看迭代级恢复的实现。"
+    },
+    {
+      "title": "[借助内存检查点快速恢复](https://www.cs.rice.edu/~eugeneng/papers/SOSP23.pdf)",
+      "authors": "Gemini authors",
+      "note": "识别论文假设的故障域。"
+    },
+    {
+      "title": "[OLMo 开放语言模型](https://arxiv.org/abs/2402.00838)",
+      "authors": "Dirk Groeneveld et al.",
+      "note": "列出有助于重复实验的材料。"
+    },
+    {
+      "title": "[保存和加载模型](https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html)",
+      "authors": "PyTorch",
+      "note": "找出通用训练检查点的组成部分。"
+    },
+    {
+      "title": "[可复现性](https://docs.pytorch.org/docs/stable/notes/randomness.html)",
+      "authors": "PyTorch",
+      "note": "比较完全相同与有意改变的环境。"
+    },
+    {
+      "title": "[估算最优检查点间隔](https://graal.ens-lyon.fr/~lmarchal/scheduling/articles/daly_checkpoint.pdf)",
+      "authors": "J. T. Daly (2006)",
+      "note": "将一阶论证与更详细的模型对照。"
+    },
+    {
+      "title": "[重新审视分布式同步随机梯度下降](https://arxiv.org/abs/1604.00981)",
+      "authors": "Jianmin Chen et al. (2016)",
+      "note": "了解慢进程如何影响同步更新。"
+    }
+  ]
+}

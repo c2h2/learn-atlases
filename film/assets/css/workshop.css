@@ -1,0 +1,84 @@
+/* The Last Lamp · shot editor */
+.lamp { padding-bottom: 42px; }
+.lamp-heading, .lamp-actions, .lamp-line, .lamp-opts, .lamp-length {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px;
+}
+.lamp-heading { justify-content: space-between; padding: 16px 0 22px; gap: 16px; }
+.lamp-heading .eyebrow { color: var(--accent-ink); margin: 0 0 8px; }
+.lamp .w-btn { font-weight: 600; font-size: .92rem; padding: 8px 15px; min-height: 40px; }
+.lamp .w-btn:disabled { cursor: default; opacity: .5; }
+.lamp .w-btn:hover { text-decoration: none; }
+.lamp .w-btn.primary:hover { box-shadow: 0 0 0 3px var(--rule-2); }
+.lamp h2 { font-size: clamp(1.1rem,1.7vw,1.4rem); font-stretch: 104%; letter-spacing: -.017em; line-height: 1.25; }
+.lamp-work { display: grid; grid-template-columns: minmax(0,2.2fr) minmax(304px,1fr); gap: 18px; }
+.lamp-view,.lamp-card,.lamp-track { background: var(--sheet); border-radius: 14px; border: 1px solid var(--rule); min-width: 0; }
+.lamp-view { align-self: start; }
+.lamp-img { position: relative; background: #0c1125; border-radius: 13px 13px 0 0; }
+.lamp #picture { display: block; width: 100%; height: auto; aspect-ratio: 16/9; border-radius: inherit; cursor: pointer; }
+.lamp #thirds { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.lamp [hidden] { display: none !important; }
+.lamp-controls { padding: 8px clamp(12px,1.7vw,22px) 15px; }
+.lamp input[type=range] { margin: 0; width: 100%; height: 30px; display: block; }
+.lamp input { accent-color: var(--accent); }
+.lamp #seek { margin-bottom: 6px; }
+.lamp-opts { margin-top: 12px; gap: 6px 17px; color: var(--ink-2); font-size: .9rem; }
+.lamp-opts label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; min-height: 26px; }
+.lamp-opts input { width: 17px; height: 17px; margin: 0; }
+.lamp #play { justify-content: center; min-width: 5em; }
+.lamp-tc,.lamp .lamp-frame,.lamp-facts dd,.lamp-shot span { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.lamp-tc { font-weight: 600; letter-spacing: -.026em; }
+.lamp #tc { margin-left: 5px; }
+.lamp-frame { margin-left: auto; font-size: .9rem; color: var(--ink-2); }
+.lamp-card,.lamp-track { padding: clamp(16px,2vw,26px); }
+.lamp-code { display: inline-grid; place-items: center; font: 700 1.1rem var(--mono); color: white; border-radius: 8px; width: 34px; height: 34px; }
+.lamp-card p { line-height: 1.55; color: var(--ink-2); margin: 14px 0 18px; }
+.lamp-length, .lamp-facts > div { justify-content: space-between; border-top: 1px solid var(--rule); }
+.lamp-length { padding: 13px 0 5px; font-size: .95rem; font-weight: 600; }
+.lamp-length input { background: var(--paper); width: 5.2em; padding: 6px 7px; border: 1px solid var(--rule-2); border-radius: 8px; font: 1rem var(--mono); }
+.lamp-facts { display: grid; margin: 10px 0 18px; }
+.lamp-facts > div { display: flex; padding: 8px 0; gap: 10px; }
+.lamp-facts dt { color: var(--ink-2); font-size: .94rem; }
+.lamp-facts dd { margin: 0; font-size: .95rem; }
+.lamp .lamp-small { color: var(--ink-2); font-size: .87rem; margin-bottom: 0; }
+.lamp-track { margin-top: 18px; }
+.lamp-track #total { margin-left: 7px; font-size: .95rem; }
+.lamp #reset { margin-left: auto; }
+.lamp-strip { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 10px; margin: 17px 0; }
+.lamp-shot { cursor: pointer; background: var(--paper); border: 2px solid transparent; border-radius: 8px; padding: 0; overflow: hidden; color: var(--ink-2); }
+.lamp-shot canvas { display: block; width: 100%; height: auto; }
+.lamp-shot div { display: flex; justify-content: space-between; align-items: center; padding: 5px 9px; font-size: .85rem; }
+.lamp-shot:hover { border-color: var(--rule-2); }
+.lamp-shot[aria-pressed=true] { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-wash); }
+.lamp-ruler { position: relative; margin: 24px 0 20px; }
+.lamp #blocks { display: flex; height: 15px; border-radius: 5px; overflow: hidden; }
+.lamp #needle { position: absolute; background: var(--ink); width: 2px; margin-left: -1px; top: -6px; bottom: -6px; box-shadow: 0 0 0 1px var(--sheet); }
+.lamp #needle::before { content: ''; position: absolute; width: 10px; height: 6px; left: -4px; top: -4px; background: var(--ink); border-radius: 3px 3px 0 0; }
+.lamp-file #notice { font-size: .88rem; }
+.lamp-instructions { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px,6vw,88px); margin: 30px 0; }
+.lamp-instructions p { color: var(--ink-2); }
+@media(max-width:900px) {
+  .lamp-work { grid-template-columns: minmax(0,1fr); }
+  .lamp-facts { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
+  .lamp-facts > div { display: block; }
+  .lamp-card p { margin: 10px 0; }
+}
+@media(max-width:680px) {
+  .lamp-instructions { grid-template-columns: minmax(0,1fr); }
+  .lamp-strip { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
+  .lamp .w-btn { padding: 8px 11px; font-size: .86rem; }
+  .lamp-actions,.lamp-line { gap: 8px; }
+  .lamp-shot div { padding: 4px 7px; font-size: .8rem; }
+  .lamp #tc { margin-left: auto; }
+  .lamp-frame { margin-left: 0; }
+  .lamp .lamp-tc { font-size: .89rem; }
+  .lamp-facts dt { font-size: .82rem; }
+  .lamp-facts dd { font-size: .87rem; }
+}
+@media(max-width:425px) {
+  .lamp-facts { display: block; }
+  .lamp-facts > div { display: flex; }
+  .lamp-track #total { margin-left: 0; font-size: .82rem; }
+  .lamp #prev,.lamp #next { padding: 8px 10px; }
+  .lamp #play { min-width: 4.5em; }
+  .lamp-shot div { font-size: .74rem; }
+}

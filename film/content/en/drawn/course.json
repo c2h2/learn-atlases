@@ -1,0 +1,108 @@
+{
+  "slug": "drawn",
+  "title": "Drawn & stop-motion animation",
+  "full_title": "Drawn & stop-motion animation",
+  "area": "motion",
+  "level": 3,
+  "order": 100,
+  "prerequisites": [
+    "timing"
+  ],
+  "next": [
+    "studio"
+  ],
+  "tagline": "Build the performance one pose at a time",
+  "chapters": [
+    {
+      "slug": "poses",
+      "title": "Keys, extremes and breakdowns",
+      "summary": "Move an intermediate pose and compare two paths between the same extremes.",
+      "requires": [
+        "timing/overlap"
+      ]
+    },
+    {
+      "slug": "squash",
+      "title": "Squash without a shrinking volume",
+      "summary": "Compare a two-dimensional area rule with an axially symmetric volume rule.",
+      "requires": [
+        "drawn/poses"
+      ]
+    },
+    {
+      "slug": "loop",
+      "title": "Close a wheel cycle",
+      "summary": "Choose a drawing count and travel distance that keep contact with the floor.",
+      "requires": [
+        "drawn/squash"
+      ]
+    },
+    {
+      "slug": "layers",
+      "title": "Separate cels and backgrounds",
+      "summary": "Offset three painted layers and inspect the extra width each needs.",
+      "requires": [
+        "drawn/loop"
+      ]
+    },
+    {
+      "slug": "puppet",
+      "title": "Measure a puppet move",
+      "summary": "Turn a real tabletop move into increments and estimate the effect of a placement error.",
+      "requires": [
+        "drawn/layers"
+      ]
+    }
+  ],
+  "summary": "Give an object a convincing performance with marks on paper or small changes to a physical puppet. Build the sequence so it can loop cleanly.",
+  "overview": [
+    "Place the important drawings first. A single breakdown can make an arm lift before reaching out or drag behind a moving body. Decide which dimensions a shape should preserve as it flattens, then test the change in silhouette.",
+    "Close a wheel cycle against the background, prepare separate layers for a pan and measure a puppet increment on a tabletop. Registration and repeatable positions matter as much as the quality of individual drawings."
+  ],
+  "outcomes": [
+    "Place a breakdown in space and time.",
+    "Distinguish area from volume preservation.",
+    "Close a cycle without a duplicate endpoint.",
+    "Budget overscan for a layered move.",
+    "Convert puppet increments to screen travel."
+  ],
+  "history": [
+    {
+      "year": 1906,
+      "title": "Movement in a chalk drawing",
+      "detail": "J. Stuart Blackton used changing chalk drawings in Humorous Phases of Funny Faces. Watching a drawn mark appear and change invites a frame-by-frame inventory of what was altered and what remained still."
+    },
+    {
+      "year": 1914,
+      "title": "Separating figures from backgrounds",
+      "detail": "Earl Hurd filed a patent application for his cel technique in December 1914. A transparent sheet carrying a moving figure allowed the background to be reused, shifting part of the labour from redrawing to accurate registration."
+    },
+    {
+      "year": 1937,
+      "title": "Moving several planes",
+      "detail": "The multiplane camera used for The Old Mill placed artwork at different depths. Layers could move relative to one another, producing a stronger sense of travel through space."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Notes on the origins of American animation](https://www.loc.gov/collections/origins-of-american-animation/articles-and-essays/notes-on-the-origins-of-american-animation-1900-1921/)",
+      "authors": "Library of Congress",
+      "note": "Compare techniques that minimise redrawing and those that permit complete changes of outline."
+    },
+    {
+      "title": "[Process of and apparatus for producing moving pictures](https://patents.google.com/patent/US1143542A/en)",
+      "authors": "Earl Hurd",
+      "note": "Relate the use of transparent sheets to the cost of backgrounds."
+    },
+    {
+      "title": "[Multiplane classroom kit](https://www.waltdisney.org/multiplane-classroom-kit)",
+      "authors": "Walt Disney Family Museum",
+      "note": "Check how the distances between layers affect a moving view."
+    },
+    {
+      "title": "[The early days of stop motion](https://blogs.loc.gov/families/2021/08/exploring-the-early-days-of-animation-lets-start-with-stop-motion/?loclr=eafam)",
+      "authors": "Library of Congress",
+      "note": "Distinguish moving a physical model from replacing an image."
+    }
+  ]
+}

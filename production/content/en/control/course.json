@@ -1,0 +1,109 @@
+{
+  "slug": "control",
+  "title": "Dynamics",
+  "full_title": "Control levels and transients without losing the performance",
+  "area": "mix",
+  "level": 3,
+  "order": 120,
+  "prerequisites": [
+    "console"
+  ],
+  "next": [
+    "finish"
+  ],
+  "chapters": [
+    {
+      "slug": "threshold",
+      "title": "Read a compressor curve",
+      "summary": "Move a level through a hard knee and verify the ratio from the change above threshold.",
+      "requires": [
+        "console/gain"
+      ]
+    },
+    {
+      "slug": "attack",
+      "title": "Give a transient room to pass",
+      "summary": "Set attack and release times for a short level step and follow actual gain reduction.",
+      "requires": [
+        "control/threshold"
+      ]
+    },
+    {
+      "slug": "gate",
+      "title": "Open and close a noise gate",
+      "summary": "Set separate thresholds and a hold time. Count interruptions in a fluctuating performance.",
+      "requires": [
+        "control/attack"
+      ]
+    },
+    {
+      "slug": "duck",
+      "title": "Let a sidechain clear space",
+      "summary": "Use a separate key signal to reduce a sustained layer. Follow detector and audible paths independently.",
+      "requires": [
+        "control/attack",
+        "console/sends"
+      ]
+    },
+    {
+      "slug": "parallel",
+      "title": "Blend parallel compression",
+      "summary": "Blend dry and compressed paths. Check the peak and the quiet detail after make-up gain.",
+      "requires": [
+        "control/threshold",
+        "console/subgroup"
+      ]
+    }
+  ],
+  "overview": [
+    "A held test level reveals a static curve. A burst exposes how long the detector and gain control take to respond. Put those two observations together before deciding a compressor has missed a peak or flattened an attack.",
+    "Separate the signal that drives a decision from the signal that receives the gain change. A gate can hold a state, a sidechain can make one part yield to another, and a parallel return can add sustain while preserving a dry path."
+  ],
+  "outcomes": [
+    "Compute steady gain reduction above a hard threshold.",
+    "Use a time constant to predict how much of an attack survives.",
+    "Choose separate gate opening and closing thresholds.",
+    "Trace a control signal and check a parallel blend for timing errors."
+  ],
+  "history": [
+    {
+      "year": 1962,
+      "title": "Teletronix LA-2A",
+      "detail": "Jim Lawrence revises the LA-2 design into the optical LA-2A levelling amplifier."
+    },
+    {
+      "year": 1967,
+      "title": "The 1176",
+      "detail": "The original 1176 uses a field-effect transistor in a fast gain-control circuit."
+    },
+    {
+      "year": 1970,
+      "title": "1176LN revision",
+      "detail": "Revision C of the 1176 carries the low-noise designation LN."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Steinberg",
+      "title": "[Compressor](https://www.steinberg.help/r/cubase-pro/cubaseplugref/15.0/en/_shared/topics/plug_ref/compressor_r.html)",
+      "note": "Match the transfer curve to threshold, ratio and timing controls."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live audio effect reference](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/)",
+      "note": "Inspect compressor sidechains and the gate’s return setting."
+    },
+    {
+      "authors": "Universal Audio",
+      "title": "[A history of the Teletronix LA-2A](https://help.uaudio.com/hc/en-us/articles/215779663-A-History-of-the-Teletronix-LA-2A-Leveling-Amplifier)",
+      "note": "Connect the optical hardware to programme-dependent behaviour."
+    },
+    {
+      "authors": "Universal Audio",
+      "title": "[2-1176 manual](https://media.uaudio.com/assetlibrary/2/-/2-1176_manual.pdf)",
+      "note": "Read the engineering history of the 1176 and inspect its timing controls."
+    }
+  ],
+  "tagline": "Decide which moments a dynamics processor should change and which should pass through.",
+  "summary": "Read a compressor curve, predict the effect of attack and release, stabilise a gate and build sidechain and parallel routes."
+}

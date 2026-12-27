@@ -1,0 +1,67 @@
+{
+  "title": "照相机",
+  "full_title": "照相机",
+  "tagline": "光线、移动的焦点与弯曲的扇叶",
+  "chapters": [
+    {
+      "title": "相机怎样对焦？",
+      "summary": "追踪穿过薄透镜的两条光线，移动物体，找出感光面的位置。"
+    },
+    {
+      "title": "为什么光圈数越小进光越多？",
+      "summary": "调节光圈和曝光时间，使进光量与参照照片相同。"
+    },
+    {
+      "title": "为何照片中的扇叶是弯的？",
+      "summary": "比较瞬间曝光和逐行曝光时扇叶的形状。"
+    }
+  ],
+  "summary": "相机先成像、收集光，再决定何时记录画面的各个部分。",
+  "overview": [
+    "从物体的一点出发画两条光线。物体移动时，光线相交的位置会改变。光圈决定有多少邻近光线也能通过，快门限制每一点接收光的时长。",
+    "旋转的风扇能把时间差显现出来。对比同时记录和逐行扫描得到的画面，每一行都可能很清晰，几千行拼成的扇叶却弯了。"
+  ],
+  "outcomes": [
+    "定位会聚透镜形成的实像。",
+    "理解带符号的放大率。",
+    "由光圈数计算孔径。",
+    "协调光圈与曝光时间。",
+    "预测卷帘快门畸变。"
+  ],
+  "history": [
+    {
+      "title": "摄影技术公之于世",
+      "detail": "银版摄影法在法国公开。镀银板在有限的曝光时间内记录透镜形成的图像。"
+    },
+    {
+      "title": "便携式卷片相机",
+      "detail": "初代柯达相机预装一卷感光材料。使用者可以连续拍摄多张，再把相机寄去冲洗。"
+    },
+    {
+      "title": "在芯片上传递电荷",
+      "detail": "威拉德·博伊尔与乔治·史密斯发明电荷耦合器件。电子成像使电荷转移与读出时序成为相机设计的一部分。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[薄透镜](https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses)",
+      "authors": "OpenStax",
+      "note": "用薄透镜公式核对光路图。"
+    },
+    {
+      "title": "[理解最大光圈](https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-maximum-aperture)",
+      "authors": "Nikon",
+      "note": "解读摄影镜头上的标记。"
+    },
+    {
+      "title": "[电子快门的种类](https://docs.baslerweb.com/electronic-shutter-types)",
+      "authors": "Basler",
+      "note": "比较感光器各行的曝光时序。"
+    },
+    {
+      "title": "[诺贝尔奖演讲](https://www.nobelprize.org/uploads/2018/06/smith_lecture.pdf)",
+      "authors": "George E. Smith",
+      "note": "了解电荷耦合器件的早期发展。"
+    }
+  ]
+}

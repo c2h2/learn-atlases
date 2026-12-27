@@ -1,0 +1,116 @@
+{
+  "slug": "matches",
+  "title": "Correspondence",
+  "full_title": "Matching Features Across Images",
+  "area": "structure",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "features"
+  ],
+  "next": [
+    "stereo"
+  ],
+  "chapters": [
+    {
+      "slug": "patch",
+      "title": "Comparing two image patches",
+      "summary": "Move a small template through an image and contrast squared error with normalised correlation after lighting changes.",
+      "requires": [
+        "features/scale"
+      ]
+    },
+    {
+      "slug": "orientations",
+      "title": "Histograms of local directions",
+      "summary": "Split a gradient vote between orientation bins and inspect a normalised descriptor under contrast changes.",
+      "requires": [
+        "matches/patch"
+      ]
+    },
+    {
+      "slug": "comparisons",
+      "title": "A descriptor made of comparisons",
+      "summary": "Compare pairs of intensities, pack the decisions into a short binary string and count disagreements after noise.",
+      "requires": [
+        "matches/orientations"
+      ]
+    },
+    {
+      "slug": "ratio",
+      "title": "When a nearest neighbour is ambiguous",
+      "summary": "Compare the first and second nearest descriptors and see how repetition changes a match decision.",
+      "requires": [
+        "matches/comparisons"
+      ]
+    },
+    {
+      "slug": "consensus",
+      "title": "Fitting through outliers",
+      "summary": "Draw pairs of points, score their line hypotheses and relate consensus size to the required RANSAC trials.",
+      "requires": [
+        "matches/ratio"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1981,
+      "people": [
+        "Martin Fischler",
+        "Robert Bolles"
+      ],
+      "title": "Random sample consensus",
+      "detail": "Fischler and Bolles described estimating models from small random subsets and testing agreement among the remaining observations."
+    },
+    {
+      "year": 2004,
+      "people": [
+        "David Lowe"
+      ],
+      "title": "Distinctive keypoints",
+      "detail": "Lowe’s article on scale-invariant keypoints connected local orientation histograms with a comparison of nearest and second-nearest matches."
+    },
+    {
+      "year": 2010,
+      "people": [
+        "Michael Calonder",
+        "Vincent Lepetit",
+        "Christoph Strecha",
+        "Pascal Fua"
+      ],
+      "title": "A binary patch descriptor",
+      "detail": "The BRIEF authors showed how a set of simple intensity comparisons could encode a patch compactly."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Distinctive Image Features from Scale-Invariant Keypoints](https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf)",
+      "authors": "D. G. Lowe",
+      "note": "Descriptor construction, matching and the ratio test."
+    },
+    {
+      "title": "[BRIEF](https://infoscience.epfl.ch/entities/publication/6206c1ef-8c33-43ef-ab5a-3221892fd43f)",
+      "authors": "M. Calonder et al.",
+      "note": "A descriptor built from pairwise tests."
+    },
+    {
+      "title": "[Random Sample Consensus](https://www.sri.com/wp-content/uploads/2021/12/ransac-publication.pdf)",
+      "authors": "M. A. Fischler & R. C. Bolles",
+      "note": "The original robust estimation strategy."
+    }
+  ],
+  "overview": [
+    "A miniature window pattern repeats across a toy facade. A small patch may match several positions. Compare three ways of describing what is inside the patch, from raw intensities to local directions and binary comparisons.",
+    "Now separate a pairwise decision from a geometric one. The gap between a best and a second-best candidate says something about uniqueness. Agreement among several proposed matches gives a different kind of evidence."
+  ],
+  "outcomes": [
+    "Compare squared differences and normalised cross-correlation.",
+    "Assign gradient contributions to adjacent orientation bins.",
+    "Calculate Hamming distances between short binary descriptors.",
+    "Use nearest-neighbour ratios to assess ambiguity.",
+    "Estimate the number of random trials needed for a consensus fit."
+  ],
+  "tagline": "A similar patch is only the start of a match.",
+  "summary": "Measure appearance, reject ambiguous candidates and test whether the remaining correspondences support a common geometric model."
+}

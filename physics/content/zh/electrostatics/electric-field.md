@@ -40,7 +40,7 @@ $$
 其中 $\hat{\mathbf{r}}$ 由源指向试探电荷，也就是指向场点。除以 $q_0$。只要 $q_0 \neq 0$，试探电荷就约掉，所得的商就是 [[#eq-point]]。$\mathbf{E}$ 与 $\hat{\mathbf{r}}$ 同向还是反向，只由 $q$ 的符号决定。常量 $k$ 与 [[electrostatics/coulomb#eq-k]] 中的是同一个常量，同样的话也适用：$k$ 与 $\varepsilon_0 = 8.854187817\times 10^{-12}\,\mathrm{C^{2}/(N\cdot m^{2})}$ 所给的数字在 $10^{10}$ 分之一量级的几倍内一致，数值计算使用 $k$。
 :::
 
-::: example 纳库仑电荷外半厘米处的电场 {#ex-nanoc}
+::: example 距负电荷五厘米处的电场 {#ex-nanoc}
 求点电荷 $-3.00\,\mathrm{nC}$ 外 $5.00\,\mathrm{cm}$ 处的电场。
 ::: solution
 大小为

@@ -1,0 +1,97 @@
+{
+  "slug": "stars",
+  "title": "Stellar Evolution",
+  "full_title": "The Sizes, Masses and Lives of Stars",
+  "area": "stellar",
+  "level": 3,
+  "order": 60,
+  "prerequisites": [
+    "planets",
+    "distances"
+  ],
+  "next": [
+    "remnants"
+  ],
+  "chapters": [
+    {
+      "slug": "hr",
+      "title": "Where does a star sit on the H–R diagram?",
+      "summary": "Change radius and effective temperature, then locate the star among lines of constant radius.",
+      "requires": [
+        "planets/wobble",
+        "distances/cepheids"
+      ]
+    },
+    {
+      "slug": "binaries",
+      "title": "Weighing two suns",
+      "summary": "Use a pair of stellar orbits about a common centre to recover both masses from a measured separation and period.",
+      "requires": [
+        "stars/hr"
+      ]
+    },
+    {
+      "slug": "lifetimes",
+      "title": "A cluster as a clock",
+      "summary": "Age a model star cluster and read the main-sequence turnoff using an approximate mass–luminosity law.",
+      "requires": [
+        "stars/binaries"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1862,
+      "people": [
+        "Alvan Graham Clark"
+      ],
+      "title": "The companion of Sirius",
+      "detail": "Clark saw the faint companion Sirius B, whose existence had been inferred from the motion of the brighter star."
+    },
+    {
+      "year": 1913,
+      "people": [
+        "Henry Norris Russell"
+      ],
+      "title": "A diagram of stellar populations",
+      "detail": "Russell compared luminosity and spectral class in a diagram closely related to Hertzsprung’s earlier work."
+    },
+    {
+      "year": 1939,
+      "people": [
+        "Hans Bethe"
+      ],
+      "title": "Energy production in stars",
+      "detail": "Bethe published an analysis of nuclear reactions powering stars, including a cycle involving carbon and nitrogen."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The H–R Diagram](https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "How stellar populations occupy different regions of a diagram."
+    },
+    {
+      "title": "[Measuring Stellar Masses](https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "What visual and spectroscopic binaries reveal."
+    },
+    {
+      "title": "[Stars from adolescence to old age](https://openstax.org/books/astronomy-2e/pages/22-summary)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "How clusters change as the most massive stars leave the main sequence."
+    }
+  ],
+  "overview": [
+    "A point of light occupies a definite place on a temperature–luminosity diagram once its distance is known and the effects of dust are removed. The same diagram lets you estimate the size of a star too distant for a direct image of its disc.",
+    "Mass calls for different evidence. An orbit yields a dynamical measurement that can be checked against a luminosity estimate. The unequal rates at which stars consume fuel then make an entire cluster a useful clock."
+  ],
+  "outcomes": [
+    "Locate a star on a temperature–luminosity diagram.",
+    "Find a radius from an effective temperature and a luminosity.",
+    "Recover the individual masses in an idealised binary system.",
+    "Estimate a cluster age from the main-sequence turnoff."
+  ],
+  "tagline": "How can a small star outshine a large one?",
+  "summary": "Combine the light of a star, the motion of a companion and the ages of its neighbours to reconstruct its history."
+}

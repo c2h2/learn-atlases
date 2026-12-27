@@ -1,0 +1,62 @@
+{
+  "title": "蒸汽与冰",
+  "full_title": "蒸汽与冰",
+  "tagline": "酱汁收浓，清水沸腾，饮料降温",
+  "chapters": [
+    {
+      "title": "番茄酱收汁",
+      "summary": "追踪酱汁中的固形物，看蒸出的水分有多少凝结回锅。"
+    },
+    {
+      "title": "高山上的沸腾",
+      "summary": "让水的饱和蒸气压与锅上方气压相等，比较两处的沸点。"
+    },
+    {
+      "title": "冰块为何比凉水更能降温",
+      "summary": "计算无糖茶中冰的升温、融化与茶水的降温。"
+    }
+  ],
+  "summary": "同样是水，既能变成蒸汽带走热量，又能在锅盖下凝结回流，还能在冰融化时吸收能量。",
+  "overview": [
+    "把锅盖也看成配方的一部分。酱汁放出的一部分蒸汽会在盖上冷凝，滴回锅里。秤上测出的减重可能远小于变过蒸汽的水量。",
+    "再改变周围环境。气压决定沸点，杯里的冰量决定冰能否全部融化。每个问题都有分界条件，跨过分界就要改用另一种算法。"
+  ],
+  "outcomes": [
+    "由蒸发和回流计算净损失。",
+    "追踪收汁时的浓度变化。",
+    "估算给定气压下的沸点。",
+    "区分融化与升温。",
+    "判断杯中是否还有冰。"
+  ],
+  "history": [
+    {
+      "title": "两个温度基准点",
+      "detail": "安德斯·摄尔修斯提出把水的沸点和冰点之间分为一百度的温标，原来的编号方向与今天相反。"
+    },
+    {
+      "title": "摄氏度的名称",
+      "detail": "国际计量大会采用“摄氏度”这一名称，取代先前的百分度叫法。"
+    },
+    {
+      "title": "以水的三相点为基准",
+      "detail": "国际计量大会把水三相点的热力学温度定为 273.16 开尔文。今天的开尔文已改由玻尔兹曼常量定义。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[相变](https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes)",
+      "authors": "OpenStax",
+      "note": "查阅潜热与加热曲线的分段。"
+    },
+    {
+      "title": "[黄石公园的沸水有多热？](https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others)",
+      "authors": "USGS",
+      "note": "从实际地形理解大气压与沸腾的关系。"
+    },
+    {
+      "title": "[国际计量大会决议](https://www.nist.gov/pml/special-publication-330/sp-330-appendix-1)",
+      "authors": "NIST",
+      "note": "查阅温标及其名称的变迁。"
+    }
+  ]
+}

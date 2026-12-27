@@ -41,17 +41,17 @@ Find the wind stress and the Charnock roughness length for a **10-m** wind of **
 ::: solution
 $$
 \tau(10) = 1.2\times1.5\times10^{-3}\times10^{2} = 0.18\ \mathrm{N\,m^{-2}}, \qquad
-\tau(20) = 1.2\times2.0\times10^{-3}\times20^{2} = 0.48\ \mathrm{N\,m^{-2}},
+\tau(20) = 1.2\times2.0\times10^{-3}\times20^{2} = 0.96\ \mathrm{N\,m^{-2}},
 $$
-with friction velocities $u_* = \sqrt{\tau/\rho_a} = 0.39$ and $0.63\ \mathrm{m\,s^{-1}}$, and roughness lengths
+with friction velocities $u_* = \sqrt{\tau/\rho_a} = 0.39$ and $0.89\ \mathrm{m\,s^{-1}}$, and roughness lengths
 $$
-z_0 = 0.018\,\frac{u_*^{2}}{g} = 0.28\ \mathrm{mm} \quad\text{and}\quad 0.73\ \mathrm{mm}.
+z_0 = 0.018\,\frac{u_*^{2}}{g} = 0.28\ \mathrm{mm} \quad\text{and}\quad 1.47\ \mathrm{mm}.
 $$
-Doubling the wind quadruples the stress and multiplies the roughness length by 2.6, and it is the roughness itself that makes the drag super-linear.
+At fixed drag coefficient, doubling the wind speed would quadruple the stress. Here the drag coefficient also increases by a factor of $4/3$, so both the stress and the Charnock roughness increase by a factor of $16/3$, about 5.33.
 
 The 0.18 N m⁻² is a small number — the weight of 18 grams on a square metre — and it is the only horizontal force the atmosphere applies to the whole ocean. Over the Pacific basin, an area of $1.6\times10^{14}\ \mathrm{m^{2}}$, a zonal-mean stress of 0.1 N m⁻² is a total force of $1.6\times10^{13}\ \mathrm{N}$, and the whole of the North Equatorial Current, the Kuroshio and the California Current are the ocean's response to it, balanced at last by bottom friction and by form drag on the mid-ocean ridge — the form drag on seamounts and ridges being 10–20 per cent of the total and almost entirely unresolved in kilometres-scale general circulation models.
 
-The 0.73 mm roughness at 20 m s⁻¹ is the transition to the whitecap regime, above which the Charnock relation breaks down: the drag coefficient levels off or even decreases between 25 and 40 m s⁻¹ in the most careful measurements, because flow separation over the air cavity above a breaking crest shields the surface. That saturation is the single largest uncertainty in tropical-cyclone intensity forecasting, because the intensity of a hurricane is set by the enthalpy flux, which is set by $C_E$ at 50–70 m s⁻¹, and the published values of $C_E$ at that wind differ by a factor of two.
+The 1.47 mm roughness at 20 m s⁻¹ is an estimate for the specified drag coefficient. Extrapolating the relation to stronger winds is uncertain. The drag coefficient levels off or even decreases between 25 and 40 m s⁻¹ in the most careful measurements, because flow separation over the air cavity above a breaking crest shields the surface. That saturation is the single largest uncertainty in tropical-cyclone intensity forecasting, because the intensity of a hurricane is set by the enthalpy flux, which is set by $C_E$ at 50–70 m s⁻¹, and the published values of $C_E$ at that wind differ by a factor of two.
 :::
 :::
 
@@ -107,7 +107,7 @@ $$
 Q_{\mathrm{out}} = \frac{R\,S_A}{S_M - S_A} = \frac{6.3\times10^{4}\times36.2}{2.4} = 9.5\times10^{5}\ \mathrm{m^{3}\,s^{-1}}, \qquad
 Q_{\mathrm{in}} = 1.0\times10^{6}\ \mathrm{m^{3}\,s^{-1}} .
 $$
-The observed Gibraltar transport is $0.9$–$1.1\times10^{6}\ \mathrm{m^{3}\,s^{-1}}$ — the salt balance predicts it from meteorology alone.
+The observed Gibraltar transport is $0.9$–$1.1\times10^{6}\ \mathrm{m^{3}\,s^{-1}}$ — comparable to the estimate from the freshwater budget and the two salinities.
 
 The mechanism is a distillation engine: evaporation removes pure water, concentrates the remainder, and the resulting dense water must export the excess salt — which it does as a salty, warm, oxygen-poor outflow at 200–600 m that spreads through the eastern and then the whole basin on a 50-to-100-year timescale. The same arithmetic runs the Red Sea (40 PSU), the Persian Gulf (40–60 PSU), the Dead Sea (300 PSU) and, in reverse, the Baltic and the Black Sea, where net freshwater input makes the surface buoyant and the deep water stagnant.
 

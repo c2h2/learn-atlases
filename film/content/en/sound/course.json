@@ -1,0 +1,108 @@
+{
+  "slug": "sound",
+  "title": "Production sound",
+  "full_title": "Production sound",
+  "area": "editorial",
+  "level": 2,
+  "order": 70,
+  "prerequisites": [
+    "planning"
+  ],
+  "next": [
+    "edit"
+  ],
+  "tagline": "Place, align and layer dialogue, effects and room tone",
+  "chapters": [
+    {
+      "slug": "mic",
+      "title": "Place a microphone",
+      "summary": "Compare direct sound with a steady room floor as the microphone moves.",
+      "requires": [
+        "planning/dailies"
+      ]
+    },
+    {
+      "slug": "slate",
+      "title": "Synchronise a slate",
+      "summary": "Align the frame where the sticks close with a transient in a separate recording.",
+      "requires": [
+        "sound/mic"
+      ]
+    },
+    {
+      "slug": "drift",
+      "title": "When two clocks drift",
+      "summary": "Separate a constant sync offset from clock error that grows throughout a take.",
+      "requires": [
+        "sound/slate"
+      ]
+    },
+    {
+      "slug": "roomtone",
+      "title": "Cutting a bed of room tone",
+      "summary": "Bridge a dialogue edit with continuous ambience and compare two crossfade curves.",
+      "requires": [
+        "sound/drift"
+      ]
+    },
+    {
+      "slug": "foley",
+      "title": "Foley, perspective and cues",
+      "summary": "Place a wheel click, a distant horn and a latch relative to their picture events.",
+      "requires": [
+        "sound/roomtone"
+      ]
+    }
+  ],
+  "summary": "Design a recording and a set of effects for the silent pier. Measure what changes when the microphone, clock or sound edit moves.",
+  "overview": [
+    "A close latch click, the rhythm of wheels and a distant ferry can tell us how big the harbour is. Choose a listening position, compare direct and reflected sound and decide what the recording must preserve for the editor.",
+    "Use a slate to compare clocks, inspect a second event late in the take and try joining two stretches of room tone. The proposed sound design is a classroom exercise. The supplied film stays silent."
+  ],
+  "outcomes": [
+    "Estimate a direct sound level.",
+    "Convert a sync offset between units.",
+    "Separate clock drift from a fixed delay.",
+    "Predict a crossfade level for correlated sources.",
+    "Write a cue sheet from a chosen perspective."
+  ],
+  "history": [
+    {
+      "year": 1895,
+      "title": "An early sync experiment",
+      "detail": "The Library of Congress catalogues Dickson’s experimental sound film under an approximate 1895 date. Picture and cylinder recording were separate physical objects, making their association essential to later synchronisation."
+    },
+    {
+      "year": 1926,
+      "title": "A feature with a disc accompaniment",
+      "detail": "Warner Bros. released Don Juan with a Vitaphone accompaniment. A playback system had to preserve a timing relationship through a screening that lasted much longer than a test take."
+    },
+    {
+      "year": 1927,
+      "title": "Spoken passages in a feature",
+      "detail": "The Jazz Singer included synchronised spoken passages alongside other presentation techniques. Mouth movement gives a viewer a precise visible event against which to judge a sound."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Dickson experimental sound film](https://www.loc.gov/item/00694117)",
+      "authors": "Library of Congress",
+      "note": "Notice the range of possible recording dates in the notes."
+    },
+    {
+      "title": "[Early experiments with sight and sound](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/)",
+      "authors": "Library of Congress",
+      "note": "Trace how the two physical recordings were associated."
+    },
+    {
+      "title": "[The transition to synchronised features](https://www.loc.gov/static/programs/national-film-preservation-board/documents/jazz_singer.pdf)",
+      "authors": "Ron Hutchinson",
+      "note": "Identify what was recorded and what still depended on the screening arrangement."
+    },
+    {
+      "title": "[Microphone techniques for recording](https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf)",
+      "authors": "Shure",
+      "note": "Relate the distinction between direct and ambient sound to placement."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "camera",
+  "title": "Camera & lens",
+  "full_title": "Camera & lens",
+  "area": "picture",
+  "level": 1,
+  "order": 40,
+  "prerequisites": [
+    "boards"
+  ],
+  "next": [
+    "lighting",
+    "staging",
+    "edit"
+  ],
+  "tagline": "Relate focal length, viewpoint, focus and exposure",
+  "chapters": [
+    {
+      "slug": "view",
+      "title": "Focal length and field of view",
+      "summary": "Compare horizontal coverage at different sensor widths and focal lengths.",
+      "requires": [
+        "boards/animatic"
+      ]
+    },
+    {
+      "slug": "perspective",
+      "title": "The dolly zoom",
+      "summary": "Track a subject while changing focal length to hold its size against a shifting background.",
+      "requires": [
+        "camera/view"
+      ]
+    },
+    {
+      "slug": "focus",
+      "title": "Matching a focus pull",
+      "summary": "Place a focus plane between a cart and a tower and measure defocus blur.",
+      "requires": [
+        "camera/perspective"
+      ]
+    },
+    {
+      "slug": "shutter",
+      "title": "Exposure time and motion blur",
+      "summary": "Convert shutter angle to time and a moving edge to a streak in pixels.",
+      "requires": [
+        "camera/focus"
+      ]
+    },
+    {
+      "slug": "exposure",
+      "title": "Balancing stop changes",
+      "summary": "Follow relative light through the aperture, exposure time and neutral density filter.",
+      "requires": [
+        "camera/shutter"
+      ]
+    }
+  ],
+  "summary": "Fit the pier into a frame, keep the cart legible and decide how much of a spinning wheel should register during one exposure.",
+  "overview": [
+    "Match the view from two formats and then move the camera. A lighthouse that barely changes height on the horizon helps expose the difference between cropping and moving. Sketch the geometry before reaching for a focal length.",
+    "Translate those choices into a focus mark, an exposure time and a light budget. Test them with a moving subject, since a still chart can show sharp focus and conceal an unreadable action."
+  ],
+  "outcomes": [
+    "Calculate a horizontal field of view.",
+    "Separate viewpoint from magnification.",
+    "Estimate defocus on two planes.",
+    "Convert shutter angle to exposure time.",
+    "Balance changes in stops."
+  ],
+  "history": [
+    {
+      "year": 1895,
+      "title": "Photograph, then project",
+      "detail": "In June the Lumière brothers demonstrated the Cinématographe in Lyon to delegates who could see themselves on film shortly after being photographed. Capturing and presenting the view belonged to one process."
+    },
+    {
+      "year": 1937,
+      "title": "A mirror in the shutter",
+      "detail": "The ARRIFLEX 35 brought a rotating mirror shutter into a production camera. Seeing through the taking lens helped an operator judge framing and focus from the position recorded on film."
+    },
+    {
+      "year": 2010,
+      "title": "An electronic image chain",
+      "detail": "ARRI presented production ALEXA cameras. In a digital workflow the recorded sensor signal, a processed on-set view and the eventual display can give three different accounts of the same exposure."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The Lumière brothers](https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography/)",
+      "authors": "National Science and Media Museum",
+      "note": "Compare early demonstrations and what their audiences actually saw."
+    },
+    {
+      "title": "[ARRIFLEX 35 series](https://www.arri.com/en/learn/legacy-analog-cameras/older-arriflex-cameras/arriflex-35-series)",
+      "authors": "ARRI",
+      "note": "Trace the light path through the reflex shutter."
+    },
+    {
+      "title": "[ALEXA, the short story](https://www.arri.com/resource/blob/212162/99e14a680bd1169f68e7ae204eabca05/alexa-10-years-fdt-special-edition-data.pdf)",
+      "authors": "Jon Fauer",
+      "note": "Find the links between on-set viewing and recording choices."
+    },
+    {
+      "title": "[Essential reference guide for filmmakers](https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf)",
+      "authors": "Kodak",
+      "note": "Use the lens and exposure sections to check units and assumptions."
+    }
+  ]
+}

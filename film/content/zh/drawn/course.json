@@ -1,0 +1,75 @@
+{
+  "title": "手绘与定格动画",
+  "full_title": "手绘与定格动画",
+  "tagline": "逐个姿势塑造表演",
+  "chapters": [
+    {
+      "title": "关键姿势、极值与过渡姿势",
+      "summary": "移动过渡姿势，比较两个相同极值之间的不同路径。"
+    },
+    {
+      "title": "挤压变形与体积保持",
+      "summary": "比较二维面积守恒与轴对称体积守恒。"
+    },
+    {
+      "title": "闭合车轮循环",
+      "summary": "选择画稿数与行进距离，避免车轮离地打滑。"
+    },
+    {
+      "title": "分离动画层与背景",
+      "summary": "错动三层绘景，检查每层需要的额外宽度。"
+    },
+    {
+      "title": "测量偶动画的步幅",
+      "summary": "把桌面实拍位移分成小步，估计摆放误差对画面的影响。"
+    }
+  ],
+  "summary": "用纸上笔迹或实体偶的细微变化赋予物体可信的表演，并使序列可以顺畅循环。",
+  "overview": [
+    "先放好关键画稿。一个过渡姿势就能让手臂先抬再伸，或让它落在运动的身体后面。决定形体压扁时要保持哪些量，再检验剪影变化。",
+    "让车轮相对背景闭合循环，准备摇摄所需的分层，测量桌面定格偶的步幅。定位精度与位置的可重复性和单张画稿质量同样重要。"
+  ],
+  "outcomes": [
+    "在时空中安排过渡姿势。",
+    "区分保面积与保体积。",
+    "让循环闭合而不重复终点。",
+    "为分层移动计算画外余量。",
+    "将定格偶步幅换算成银幕移动量。"
+  ],
+  "history": [
+    {
+      "title": "粉笔画动起来",
+      "detail": "布莱克顿在《滑稽脸的幽默相》中使用变化的粉笔画。观察笔迹出现和改变的过程，可以逐帧清点哪些部分变了、哪些部分保持不动。"
+    },
+    {
+      "title": "分开角色和背景",
+      "detail": "厄尔·赫德在 1914 年 12 月为赛璐珞片技法提交专利申请。这种技法把移动形体画在透明片上，让背景得以复用，部分工作量从重画转移到精确定位。"
+    },
+    {
+      "title": "移动多个景层",
+      "detail": "《老磨坊》制作中使用的多平面摄影机把画稿放在不同深度。景层之间可以相对移动，从而加强穿越空间的感觉。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[美国动画起源笔记](https://www.loc.gov/collections/origins-of-american-animation/articles-and-essays/notes-on-the-origins-of-american-animation-1900-1921/)",
+      "authors": "Library of Congress",
+      "note": "比较减少重画与允许轮廓彻底改变的两类技法。"
+    },
+    {
+      "title": "[制作活动影像的工艺和装置](https://patents.google.com/patent/US1143542A/en)",
+      "authors": "Earl Hurd",
+      "note": "把透明片的使用与背景绘制成本联系起来。"
+    },
+    {
+      "title": "[多平面摄影课堂材料](https://www.waltdisney.org/multiplane-classroom-kit)",
+      "authors": "Walt Disney Family Museum",
+      "note": "检验景层间距怎样影响运动视图。"
+    },
+    {
+      "title": "[定格动画的早期实践](https://blogs.loc.gov/families/2021/08/exploring-the-early-days-of-animation-lets-start-with-stop-motion/?loclr=eafam)",
+      "authors": "Library of Congress",
+      "note": "区分移动实物模型与替换图像。"
+    }
+  ]
+}

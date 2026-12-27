@@ -1,0 +1,87 @@
+{
+  "slug": "sound",
+  "title": "Sound & recording",
+  "full_title": "Sound & recording",
+  "area": "waves",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "power"
+  ],
+  "next": [
+    "navigation"
+  ],
+  "tagline": "A moving cone, sampled waves and a patch of quiet",
+  "chapters": [
+    {
+      "slug": "speaker",
+      "title": "How does a loudspeaker move air?",
+      "summary": "Compare cone motion with sound travelling through the air. See why individual particles stay nearby.",
+      "requires": [
+        "power/motor"
+      ]
+    },
+    {
+      "slug": "sampling",
+      "title": "How does a microphone store a wave?",
+      "summary": "Sample a pure tone at regular intervals and look for a second tone that fits the same points.",
+      "requires": [
+        "sound/speaker"
+      ]
+    },
+    {
+      "slug": "quiet",
+      "title": "Where does the noise go in noise-cancelling headphones?",
+      "summary": "Add a second sound at one ear and measure the residual when amplitude or timing is wrong.",
+      "requires": [
+        "sound/sampling"
+      ]
+    }
+  ],
+  "summary": "A loudspeaker moves air, a recording system measures pressure changes and a second speaker can reduce the pressure variation at your ear.",
+  "overview": [
+    "First watch a single air particle while the wave moves past. Now imagine putting a microphone at that point. A digital recording stores a succession of measurements, which leaves open the question of what happened between them.",
+    "The last chapter puts a microphone and loudspeaker together. Compare the two pressures at one point. A small timing error that hardly matters at a low frequency can turn cancellation into reinforcement higher up."
+  ],
+  "outcomes": [
+    "Distinguish particle motion from wave motion.",
+    "Calculate a wavelength and a period.",
+    "Find the alias of a sampled tone.",
+    "Relate time delay to phase.",
+    "Calculate residual sound amplitude at one point."
+  ],
+  "history": [
+    {
+      "year": 1877,
+      "title": "Recording a vibration",
+      "detail": "Thomas Edison demonstrated a phonograph that used a vibrating diaphragm and a stylus to record and replay sound on foil."
+    },
+    {
+      "year": 1887,
+      "title": "The gramophone patent",
+      "detail": "Emile Berliner received a US patent for the gramophone. A groove on a disc could carry the motion of the recording stylus."
+    },
+    {
+      "year": 1982,
+      "title": "Digital sound on a disc",
+      "detail": "The compact disc entered the consumer market in Japan. A player reconstructs an electrical waveform from a series of stored numbers."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Timeline of recorded sound](https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/)",
+      "authors": "Library of Congress",
+      "note": "Trace the move from mechanical recording to electrical signals."
+    },
+    {
+      "title": "[Band-limited sampling and aliasing](https://www.analog.com/en/resources/technical-articles/basics-of-bandlimited-sampling-and-aliasing.html)",
+      "authors": "Analog Devices",
+      "note": "Compare sampling frequencies and the role of a filter before conversion."
+    },
+    {
+      "title": "[Interference and beats](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Sound-Waves/Interference-and-Beats/Lecture-Notes/LessonNotes.pdf)",
+      "authors": "The Physics Classroom",
+      "note": "Review how two waves reinforce or cancel."
+    }
+  ]
+}

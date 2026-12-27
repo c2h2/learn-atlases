@@ -1,0 +1,118 @@
+{
+  "slug": "stones",
+  "title": "Gem families",
+  "full_title": "Diamond, Corundum, Beryl, Jade and Opal",
+  "area": "gems",
+  "level": 3,
+  "order": 120,
+  "prerequisites": [
+    "light"
+  ],
+  "next": [
+    "reports"
+  ],
+  "tagline": "Five sources of identity and appearance",
+  "summary": "Read defect markers in diamond and colour absorption in corundum. Compare views through beryl, the interlocking fabrics of jade and the shifting colour of silica spheres in opal.",
+  "overview": [
+    "A gem name can describe a mineral species, a coloured variety or an aggregate of many crystals. Similar colours can have very different physical causes. A coloured spot on an opal and the body colour of a ruby call for different explanations.",
+    "Use deliberately limited records. Three markers illustrate how diamond types are distinguished, while two broad absorption profiles show why light path matters. The final cases move from optical anisotropy to rock texture and the arrangement of structures smaller than a micrometre."
+  ],
+  "outcomes": [
+    "Read simplified nitrogen and boron signatures without inferring growth origin.",
+    "Use absorption and path length to explain changes in corundum colour.",
+    "Relate beryl varieties to a shared crystal structure and directional optical properties.",
+    "Compare two major jade materials as mineral aggregates.",
+    "Compute the colour shift of an ideal ordered opal domain."
+  ],
+  "chapters": [
+    {
+      "slug": "diamond",
+      "title": "Defects and diamond types",
+      "summary": "Read three infrared marker strengths and distinguish simple, mixed and uncertain defect records.",
+      "requires": [
+        "light/cabochon"
+      ]
+    },
+    {
+      "slug": "corundum",
+      "title": "Colour windows in ruby and sapphire",
+      "summary": "Combine two synthetic absorption profiles and compare transmitted red, green and blue samples along different paths.",
+      "requires": [
+        "stones/diamond"
+      ]
+    },
+    {
+      "slug": "beryl",
+      "title": "Looking along and across beryl",
+      "summary": "Change the angle to the optic axis of a negative uniaxial crystal and compare its two phase indices.",
+      "requires": [
+        "stones/corundum"
+      ]
+    },
+    {
+      "slug": "jade",
+      "title": "Two fabrics called jade",
+      "summary": "Compare granular and fibrous intergrowths and see why an apparent density alone may leave the material uncertain.",
+      "requires": [
+        "stones/beryl"
+      ]
+    },
+    {
+      "slug": "opal",
+      "title": "Colour from ordered spheres",
+      "summary": "Change the diameter of silica spheres and the viewing geometry to predict the reflected band in an ideal opal domain.",
+      "requires": [
+        "stones/jade"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1863,
+      "title": "Separating two jade materials",
+      "detail": "Alexis Damour reports jadeite as a mineral distinct from the material known as nephrite."
+    },
+    {
+      "year": 1934,
+      "title": "Two broad diamond types",
+      "detail": "Robertson, Fox and Martin distinguish two groups of diamonds using differences in their physical properties."
+    },
+    {
+      "year": 1964,
+      "title": "Ordered structures in gem opal",
+      "detail": "J. V. Sanders reports the structure responsible for colour in precious opal, linking the effect to arrays of small spheres."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The type classification system of diamonds](https://www.gia.edu/doc/type-classification-system-of-diamonds-SU09.pdf)",
+      "authors": "C. M. Breeding and J. E. Shigley, Gems & Gemology",
+      "note": "Compare nitrogen and boron absorption features in real records."
+    },
+    {
+      "title": "[A quantitative description of the causes of color in corundum](https://www.gia.edu/gems-gemology/spring-2020-corundum-chromophores)",
+      "authors": "Gems & Gemology",
+      "note": "Explore the range of colour-producing defects beyond the two teaching curves."
+    },
+    {
+      "title": "[The Gübelin Gem Project, beryl](https://www.gia.edu/gia-gem-project-beryl)",
+      "authors": "Gemological Institute of America",
+      "note": "Compare records of different gem varieties within beryl."
+    },
+    {
+      "title": "[Aquamarine](https://csd.unl.edu/geology/gems/birthstones/aquamarine)",
+      "authors": "University of Nebraska–Lincoln",
+      "note": "Read the mineralogical and optical description of a blue beryl."
+    },
+    {
+      "title": "[The Jade Enigma](https://www.gia.edu/doc/The-Jade-Enigma.pdf)",
+      "authors": "Gems & Gemology",
+      "note": "Compare textures and optical properties across jade and other green materials."
+    },
+    {
+      "title": "[On the origin of digit patterns in gem opal](https://www.gia.edu/gems-gemology/FA13-opal-digit-patterns-rondeau)",
+      "authors": "Gems & Gemology",
+      "note": "Look for a distinction between small ordered domains and larger colour patterns."
+    }
+  ]
+}

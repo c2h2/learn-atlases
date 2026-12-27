@@ -1,0 +1,121 @@
+{
+  "slug": "colour",
+  "title": "Tone and Colour",
+  "full_title": "Mapping Intensities and Combining Colours",
+  "area": "imaging",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "pixels"
+  ],
+  "next": [
+    "shapes"
+  ],
+  "chapters": [
+    {
+      "slug": "histogram",
+      "title": "A histogram loses location",
+      "summary": "Rearrange the same intensity samples into different pictures while monitoring the mean, variance and histogram.",
+      "requires": [
+        "pixels/linear"
+      ]
+    },
+    {
+      "slug": "stretch",
+      "title": "Choosing black and white points",
+      "summary": "Expand a narrow tone range and inspect which details disappear at each clipping limit.",
+      "requires": [
+        "colour/histogram"
+      ]
+    },
+    {
+      "slug": "equalise",
+      "title": "Moving mass between bins",
+      "summary": "Build a cumulative histogram, apply a discrete equalisation map and inspect empty output bins.",
+      "requires": [
+        "colour/stretch"
+      ]
+    },
+    {
+      "slug": "balance",
+      "title": "White balance needs a reference",
+      "summary": "Compare neutral-patch gains with a grey-world estimate under coloured light and an uneven scene mix.",
+      "requires": [
+        "colour/equalise"
+      ]
+    },
+    {
+      "slug": "alpha",
+      "title": "Edges in a composite",
+      "summary": "Layer translucent colours, distinguish straight and premultiplied alpha, and trace a dark fringe to its source.",
+      "requires": [
+        "colour/balance"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1980,
+      "people": [
+        "Gershon Buchsbaum"
+      ],
+      "title": "A model of colour constancy",
+      "detail": "Buchsbaum described how assumptions about the average reflectance of a scene could help separate illumination from surface colour."
+    },
+    {
+      "year": 1984,
+      "people": [
+        "Thomas Porter",
+        "Tom Duff"
+      ],
+      "title": "Compositing digital images",
+      "detail": "Porter and Duff described a family of operations for combining image layers with partial coverage."
+    },
+    {
+      "year": 1996,
+      "people": [
+        "Michael Stokes",
+        "Matthew Anderson",
+        "Srinivasan Chandrasekar",
+        "Ricardo Motta"
+      ],
+      "title": "A default colour space",
+      "detail": "A proposal for sRGB specified a common interpretation for colour values exchanged between imaging systems."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Color](https://visionbook.mit.edu/color.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Connect spectra and perception to three-channel images."
+    },
+    {
+      "title": "[Histogram Equalization](https://scikit-image.org/docs/stable/auto_examples/color_exposure/plot_equalize.html)",
+      "authors": "scikit-image",
+      "note": "Compare stretching and global and local equalisation."
+    },
+    {
+      "title": "[Compositing and Blending Level 1](https://www.w3.org/TR/compositing-1/)",
+      "authors": "W3C",
+      "note": "Find the coverage rules behind source-over compositing."
+    },
+    {
+      "title": "[A spatial processor model for object colour perception](https://cir.nii.ac.jp/crid/1361137043851496960)",
+      "authors": "G. Buchsbaum",
+      "note": "The role of the scene average in estimating illumination."
+    }
+  ],
+  "overview": [
+    "A histogram describes the bright and dark values in a picture while discarding their locations. Start with two visibly different arrangements of the same samples. Use that ambiguity to understand which decisions a histogram can support.",
+    "Next make the decisions a processing pipeline faces. Choose clipping points, redistribute tones and estimate a colour cast. Finish by examining the boundary between a coloured layer and its background one pixel at a time."
+  ],
+  "outcomes": [
+    "Compute a histogram and its first two moments.",
+    "Predict the output and lost detail of a clipped tone curve.",
+    "Construct a discrete equalisation map from cumulative counts.",
+    "Explain the assumptions behind two white-balance estimates.",
+    "Composite layers with premultiplied colour and recover straight colour."
+  ],
+  "tagline": "Keep detail when remapping light and layering colours.",
+  "summary": "Use distributions and reference patches to decide what a colour correction changes. Then put translucent edges on a new background."
+}

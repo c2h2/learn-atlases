@@ -1,0 +1,86 @@
+{
+  "slug": "trials",
+  "title": "Kitchen experiments",
+  "full_title": "Kitchen experiments",
+  "area": "sensory",
+  "level": 4,
+  "order": 100,
+  "prerequisites": [
+    "flavour"
+  ],
+  "next": [],
+  "tagline": "Turn a promising result into a test someone else can repeat",
+  "chapters": [
+    {
+      "slug": "roast",
+      "title": "Should you cut the potatoes smaller?",
+      "summary": "Divide a fixed block into cubes and separate exposed surface from room on the tray.",
+      "requires": [
+        "flavour/saltiness"
+      ]
+    },
+    {
+      "slug": "paired",
+      "title": "Comparing two pancake batters",
+      "summary": "Pair samples by pan and see how a hot spot can masquerade as a recipe effect.",
+      "requires": [
+        "trials/roast"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "title": "Can anyone tell the samples apart?",
+      "summary": "Run a triangle test on paper and ask how often guessing would give at least this many correct picks.",
+      "requires": [
+        "trials/paired"
+      ]
+    }
+  ],
+  "summary": "A cook can often see a difference between two batches. The hard part is deciding what caused it.",
+  "overview": [
+    "A potato cut into smaller pieces exposes more surface but may fill a tray. Two pancake batters may occupy different parts of a pan. These experiments let you introduce a second effect, measure its size and then change the design to separate it from the first.",
+    "Finally, plan a blind tasting with an odd sample among three. Make the decision rule before counting correct answers. The lesson ends by distinguishing evidence for a difference from evidence about which version people prefer."
+  ],
+  "outcomes": [
+    "Compute surface area at fixed volume.",
+    "Lay out samples on a tray.",
+    "Balance two treatments across positions.",
+    "Construct a blind triangle test.",
+    "Interpret an exact chance probability and its limits."
+  ],
+  "history": [
+    {
+      "year": 1925,
+      "title": "A handbook for researchers",
+      "detail": "Ronald Fisher published Statistical Methods for Research Workers, giving experimenters practical ways to reason about variation."
+    },
+    {
+      "year": 1935,
+      "title": "A cup of tea as an experiment",
+      "detail": "In The Design of Experiments, Fisher described a test of whether a taster could distinguish the order in which milk and tea were poured. The allocation of cups determines the possible guesses."
+    },
+    {
+      "year": 2021,
+      "title": "A standard for triangle testing",
+      "detail": "The third edition of ISO 4120 described a standard procedure for the triangle test in sensory analysis. A precise protocol helps different panels ask the same question."
+    }
+  ],
+  "references": [
+    {
+      "title": "The Design of Experiments",
+      "authors": "R. A. Fisher",
+      "note": "Read the opening discussion of tea tasting and randomisation.",
+      "year": 1935
+    },
+    {
+      "title": "[ISO 4120:2021](https://www.iso.org/standard/76666.html)",
+      "authors": "ISO",
+      "note": "Consult the scope of the sensory discrimination standard."
+    },
+    {
+      "title": "[Sensory analysis methods](https://www.cdr.wisc.edu/assets/pipeline-pdfs/pipeline_2016_vol28_02.pdf)",
+      "authors": "University of Wisconsin–Madison",
+      "note": "Compare difference testing and preference testing in food development."
+    }
+  ]
+}

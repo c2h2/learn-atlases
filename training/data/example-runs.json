@@ -1,0 +1,377 @@
+{
+  "start/target": {
+    "file": "01-1-start-target.py",
+    "source": "words = \"<bos> ferry blue via south at dawn post three flag blue <eos>\".split()\ninputs, targets = words[:-1], words[1:]\nassert len(inputs) == len(targets) == 11\nassert inputs[9] == \"flag\" and targets[9] == words[2]\nfor row in (0, 1, 9, 10):\n    print(row, inputs[:row+1], \"->\", targets[row])\n",
+    "output": "0 ['<bos>'] -> ferry\n1 ['<bos>', 'ferry'] -> blue\n9 ['<bos>', 'ferry', 'blue', 'via', 'south', 'at', 'dawn', 'post', 'three', 'flag'] -> blue\n10 ['<bos>', 'ferry', 'blue', 'via', 'south', 'at', 'dawn', 'post', 'three', 'flag', 'blue'] -> <eos>"
+  },
+  "start/baseline": {
+    "file": "01-2-start-baseline.py",
+    "source": "from math import log, isclose\ndef evaluate(alpha):\n    counts = [6, 3, 0]\n    z = sum(counts) + len(counts) * alpha\n    p = [(n + alpha) / z for n in counts]\n    labels = [0, 0, 1, 2]\n    assert isclose(sum(p), 1) and min(p) > 0\n    return p, -sum(log(p[i]) for i in labels) / len(labels)\nfor a in (0.1, 1, 3):\n    print(a, evaluate(a))\n",
+    "output": "0.1 ([0.6559139784946235, 0.3333333333333333, 0.01075268817204301], 1.618665759945314)\n1 ([0.5833333333333334, 0.3333333333333333, 0.08333333333333333], 1.165377984980371)\n3 ([0.5, 0.3333333333333333, 0.16666666666666666], 1.0691665297540138)"
+  },
+  "start/holdout": {
+    "file": "01-3-start-holdout.py",
+    "source": "from itertools import product\nfrom math import prod, isclose\na, m = 0.8, 4\nmass = {r: prod(a if b else 1-a for b in r)\n        for r in product([0, 1], repeat=m)}\nboth = sum(w for r, w in mass.items() if 0 < sum(r) < m)\njoint = sum(w for r, w in mass.items() if not r[0] and any(r))\nrisk = joint / (1-a)\nassert isclose(risk, 1-(1-a)**(m-1))\nprint(round(both, 4), round(risk, 4))\n",
+    "output": "0.5888 0.992"
+  },
+  "start/pilot": {
+    "file": "01-4-start-pilot.py",
+    "source": "total, variants, seeds = 100_000, 2, 3\nfinal = total // 4\nruns = variants * seeds\ntrial, spare = divmod(total-final, runs)\nsteps, tail = divmod(trial, 24*11)\nused = runs * steps * 24 * 11\nunused = spare + runs * tail\nassert total == final + used + unused\nprint(steps, used, unused, final)\n",
+    "output": "47 74448 552 25000"
+  },
+  "start/stop": {
+    "file": "01-5-start-stop.py",
+    "source": "scores = [2400,2080,1950,1960,1900,1880,1890,1860,\n          1865,1840,1850,1860,1870,1860,1890,1910]\ndef select(patience, threshold):\n    best = 0\n    for i, loss in enumerate(scores):\n        if scores[best] - loss > threshold:\n            best = i\n        if i-best >= patience:\n            break\n    return best+1, i+1\nassert select(3, 10) == (10, 13)\nfor settings in [(3, 10), (3, 20), (1, 10)]:\n    print(settings, select(*settings))\n",
+    "output": "(3, 10) (10, 13)\n(3, 20) (8, 11)\n(1, 10) (3, 4)"
+  },
+  "corpus/ledger": {
+    "file": "02-1-corpus-ledger.py",
+    "source": "intake = set(range(1000))\npending = set(range(200))\nfailed = set(range(200, 320))\npassed = intake - pending - failed\nchosen = set(sorted(passed)[:544])\nbins = [pending, failed, passed-chosen, chosen]\nassert sum(map(len, bins)) == len(intake)\nassert set().union(*bins) == intake\nprint([len(b) for b in bins], len(chosen)/len(intake))\n",
+    "output": "[200, 120, 136, 544] 0.544"
+  },
+  "corpus/extract": {
+    "file": "02-2-corpus-extract.py",
+    "source": "blocks = [(18,95,0),(9,0,1),(34,6,1),(90,10,1),\n          (24,0,1),(45,85,0),(16,40,0)]\ndef audit(minimum, ceiling):\n    t = f = m = 0\n    for words, links, useful in blocks:\n        keep = words >= minimum and links <= ceiling\n        t += words * (keep and useful)\n        f += words * (keep and not useful)\n        m += words * (not keep and useful)\n    assert t+m == 157\n    return t, f, m, f+2*m\nfor pair in [(20,40), (8,40), (8,10), (8,5)]:\n    print(pair, audit(*pair))\n",
+    "output": "(20, 40) (148, 0, 9, 18)\n(8, 40) (157, 16, 0, 16)\n(8, 10) (157, 0, 0, 0)\n(8, 5) (33, 0, 124, 248)"
+  },
+  "corpus/duplicate": {
+    "file": "02-3-corpus-duplicate.py",
+    "source": "def shingles(text, k):\n    words = text.split()\n    return {tuple(words[i:i+k]) for i in range(len(words)-k+1)}\na = \"the red boat waits at pier two in fog\"\nb = a.replace(\"red\", \"tan\")\nfor k in range(1, 6):\n    x, y = shingles(a, k), shingles(b, k)\n    common, union = len(x & y), len(x | y)\n    print(k, common, union, round(common/union, 4))\n    if k == 2:\n        assert (common, union) == (6, 10)\n        print(sorted(x-y))\n",
+    "output": "1 8 10 0.8\n2 6 10 0.6\n[('red', 'boat'), ('the', 'red')]\n3 5 9 0.5556\n4 4 8 0.5\n5 3 7 0.4286"
+  },
+  "corpus/filters": {
+    "file": "02-4-corpus-filters.py",
+    "source": "good = [96,90,85,80,75,70,60,60,55,50,40,35]\nnoise = [85,65,55,40,35,30,25,10]\ndef costs(c):\n    rows = []\n    for t in range(0, 101, 5):\n        m = sum(x < t for x in good)\n        f = sum(x >= t for x in noise)\n        rows.append((c*m+f, t, m, f))\n    low = min(row[0] for row in rows)\n    return [r for r in rows if r[0] == low]\nassert costs(3) == [(5, 35, 0, 5)]\nprint(costs(1), costs(3))\n",
+    "output": "[(5, 35, 0, 5), (5, 40, 1, 4), (5, 45, 2, 3), (5, 50, 2, 3)] [(5, 35, 0, 5)]"
+  },
+  "corpus/overlap": {
+    "file": "02-5-corpus-overlap.py",
+    "source": "from fractions import Fraction\nitems = [(0,1)]*44 + [(0,0)]*36 + [(1,1)]*18 + [(1,0)]*2\ndef accuracy(rows):\n    return Fraction(sum(y for _, y in rows), len(rows))\nmatched = [r for r in items if r[0]]\nother = [r for r in items if not r[0]]\nq = Fraction(len(matched), len(items))\na, b = accuracy(other), accuracy(matched)\nassert accuracy(items) - a == q*(b-a)\nprint(float(a), float(b), float(accuracy(items)), float(q*(b-a)))\n",
+    "output": "0.55 0.9 0.62 0.07"
+  },
+  "tokens/bytes": {
+    "file": "03-1-tokens-bytes.py",
+    "source": "import codecs, unicodedata\ntext = \"bay 港\"\nraw = text.encode(\"utf-8\")\nfor cut in range(len(raw)+1):\n    dec = codecs.getincrementaldecoder(\"utf-8\")()\n    left = dec.decode(raw[:cut], final=False)\n    right = dec.decode(raw[cut:], final=True)\n    assert left+right == text\n    print(cut, repr(left), repr(right))\nu, v = \"cafe\\u0301\", \"caf\\u00e9\"\nassert u != v and unicodedata.normalize(\"NFC\", u) == v\n",
+    "output": "0 '' 'bay 港'\n1 'b' 'ay 港'\n2 'ba' 'y 港'\n3 'bay' ' 港'\n4 'bay ' '港'\n5 'bay ' '港'\n6 'bay ' '港'\n7 'bay 港' ''"
+  },
+  "tokens/merges": {
+    "file": "03-2-tokens-merges.py",
+    "source": "from collections import Counter\nfreq = {\"port\":4, \"ports\":3, \"fort\":2, \"sort\":1}\npieces = {w:list(w) for w in freq}\nfor step in range(8):\n    counts = Counter()\n    for w, xs in pieces.items():\n        for pair in zip(xs, xs[1:]):\n            counts[pair] += freq[w]\n    if not counts:\n        break\n    pick = min(counts, key=lambda k: (-counts[k], k))\n    for w, xs in pieces.items():\n        out, i = [], 0\n        while i < len(xs):\n            size = 2 if tuple(xs[i:i+2]) == pick else 1\n            out.append(\"\".join(xs[i:i+size]))\n            i += size\n        assert \"\".join(out) == w\n        pieces[w] = out\n    print(pick, sum(freq[w]*len(pieces[w]) for w in freq))\n",
+    "output": "('o', 'r') 33\n('or', 't') 23\n('p', 'ort') 16\n('port', 's') 13\n('f', 'ort') 11\n('s', 'ort') 10"
+  },
+  "tokens/segment": {
+    "file": "03-3-tokens-segment.py",
+    "source": "text = \"dockside\"\ncost = {\"do\":2,\"ck\":2,\"dock\":3,\"si\":2,\"de\":2,\"side\":3,\"dockside\":8}\nd = [0] + [float(\"inf\")]*len(text)\nprev = {}\nfor j in range(1, len(d)):\n    for piece, price in cost.items():\n        i = j-len(piece)\n        if i >= 0 and text[i:j] == piece and d[i]+price < d[j]:\n            d[j], prev[j] = d[i]+price, (i, piece)\nj, path = len(text), []\nassert j in prev\nwhile j:\n    j, piece = prev[j]\n    path.append(piece)\npath.reverse()\nassert \"\".join(path) == text and sum(cost[p] for p in path) == d[-1]\nprint(d[-1], path)\n",
+    "output": "6 ['dock', 'side']"
+  },
+  "tokens/fertility": {
+    "file": "03-4-tokens-fertility.py",
+    "source": "from math import log, isclose\ndef measure(tokens, nats, size=240):\n    return tokens*nats/(size*log(2)), 256*size/tokens\na, _ = measure(80, 2)\nassert isclose(measure(64, 2.5)[0], a)\nfor length, loss in [(80,2), (60,2.5), (64,2.5), (40,4)]:\n    rate, span = measure(length, loss)\n    print(length, round(rate, 4), round(span))\n",
+    "output": "80 0.9618 768\n60 0.9017 1024\n64 0.9618 960\n40 0.9618 1536"
+  },
+  "tokens/vocab": {
+    "file": "03-5-tokens-vocab.py",
+    "source": "from math import log2\ndef plan(k, tied, width=768):\n    v = 1024*k\n    weights = v*width*(1 if tied else 2)\n    tokens = 1e6/(2+0.4*log2(k/4))\n    return weights, tokens, tokens*v\na = plan(32, False)\nb = plan(64, True)\nassert a[0] == b[0] and b[1] < a[1] and b[2] > a[2]\nfor w, t, z in (a, b):\n    print(w, round(t), round(z/1e9, 3))\n",
+    "output": "50331648 312500 10.24\n50331648 277778 18.204"
+  },
+  "batches/mixture": {
+    "file": "04-1-batches-mixture.py",
+    "source": "from math import log, isclose\ndef schedule(a, b, budget, target_b):\n    exponent = log((1-target_b)/target_b) / log(a/b)\n    p = b**exponent / (a**exponent + b**exponent)\n    assert isclose(p, target_b)\n    return exponent, budget*(1-p)/a, budget*p/b\nfor share in (0.10, 0.20, 0.25, 0.50):\n    print(share, tuple(round(x, 4) for x in schedule(90, 10, 100, share)))\n",
+    "output": "0.1 (1.0, 1.0, 1.0)\n0.2 (0.6309, 0.8889, 2.0)\n0.25 (0.5, 0.8333, 2.5)\n0.5 (0.0, 0.5556, 5.0)"
+  },
+  "batches/shuffle": {
+    "file": "04-2-batches-shuffle.py",
+    "source": "from itertools import groupby\ndef stream(b, seed):\n    pool, next_id, order = list(range(b)), b, []\n    while pool:\n        seed = (1664525*seed + 1013904223) % 2**32\n        j = seed*len(pool)//2**32\n        order.append(pool[j])\n        if next_id < 48:\n            pool[j] = next_id\n            next_id += 1\n        else:\n            pool.pop(j)\n    assert sorted(order) == list(range(48))\n    s = \"\".join(\"ABCD\"[i//12] for i in order)\n    return s[:6], sum(x == y for x,y in zip(s,s[1:])), max(len(list(g)) for _,g in groupby(s))\nfor b in (1, 8, 12, 48):\n    print(b, stream(b, 7))\n",
+    "output": "1 ('AAAAAA', 44, 12)\n8 ('AAAAAA', 23, 7)\n12 ('AAAAAB', 24, 5)\n48 ('ADCDAD', 11, 4)"
+  },
+  "batches/packing": {
+    "file": "04-3-batches-packing.py",
+    "source": "def pack(width, longest):\n    sizes = [8,5,7,4,6,3,2,9]\n    items = list(enumerate(sizes))\n    if longest:\n        items.sort(key=lambda r: -r[1])\n    rows = []\n    for doc, n in items:\n        assert 0 < n <= width\n        for row in rows:\n            if len(row)+n <= width:\n                row.extend([doc]*n)\n                break\n        else:\n            rows.append([doc]*n)\n    padded = [r+[-1]*(width-len(r)) for r in rows]\n    valid = sum(x == y and x >= 0 for r in padded for x,y in zip(r,r[1:]))\n    assert valid == sum(sizes)-len(sizes)\n    return len(rows), len(rows)*width-sum(sizes), valid\nfor w in (11, 16):\n    print(w, pack(w, False), pack(w, True))\n",
+    "output": "11 (5, 11, 36) (4, 0, 36)\n16 (3, 4, 36) (3, 4, 36)"
+  },
+  "batches/segments": {
+    "file": "04-4-batches-segments.py",
+    "source": "def head(values, row, cut, isolated):\n    ids = [j for j in range(row+1)\n           if not isolated or (j < cut) == (row < cut)]\n    return sum(values[j] for j in ids)/len(ids)\na = list(range(12))\nb = [x+90 if j < 5 else x for j,x in enumerate(a)]\nfor isolated in (False, True):\n    old, new = [head(v, 8, 5, isolated) for v in (a,b)]\n    assert (old == new) == isolated\n    print(isolated, old, new)\n",
+    "output": "False 4.0 54.0\nTrue 6.5 6.5"
+  },
+  "batches/accumulate": {
+    "file": "04-5-batches-accumulate.py",
+    "source": "from statistics import mean\ncells = [[4.0]*20, [], [1.0]*50, [1.0]*30]\nn = sum(map(len, cells))\nassert n > 0\nloss = sum(sum(xs) for xs in cells)/n\nshortcut = mean(mean(xs) for xs in cells if xs)\nassert loss == mean(x for xs in cells for x in xs)\nprint(n, loss, shortcut)\n",
+    "output": "100 1.6 2.0"
+  },
+  "decoder/lookup": {
+    "file": "05-1-decoder-lookup.py",
+    "source": "import numpy as np\nE = np.array([[1,0],[0,1],[1,1],[-1,0],[0.5,-1]])\nx = E[[2,0,2]]\nh = np.array([1., 0.5])\nz = E @ h\np = np.exp(z-z.max())\np /= p.sum()\nassert np.array_equal(x[0], x[2])\nassert np.isclose(np.log(p[2]/p[0]), (E[2]-E[0]) @ h)\nprint(x.tolist(), z.tolist(), p.round(4).tolist())\n",
+    "output": "[[1.0, 1.0], [1.0, 0.0], [1.0, 1.0]] [1.0, 0.5, 1.5, -1.0, 0.0] [0.2661, 0.1614, 0.4387, 0.036, 0.0979]"
+  },
+  "decoder/causal": {
+    "file": "05-2-decoder-causal.py",
+    "source": "import numpy as np\ndef attend(q, last, values, scale=2):\n    keys = np.array([1.,0.,-1.,2.])[:last+1]\n    score = q*keys/scale\n    weights = np.exp(score-score.max())\n    weights /= weights.sum()\n    return float(weights @ values[:last+1])\nv = np.array([2.,5.,8.,1.])\nassert attend(1,2,v) == attend(1,2,[2,5,8,999])\nassert np.isclose(attend(1,2,v)+attend(-1,2,v), 10)\nprint([round(attend(q,r,v), 5) for q,r in [(1,2),(0,2),(-1,2),(1,3)]])\n",
+    "output": "[4.03953, 5.0, 5.96047, 2.65638]"
+  },
+  "decoder/rotate": {
+    "file": "05-3-decoder-rotate.py",
+    "source": "from math import cos, sin, radians, isclose\ndef turn(v, angle):\n    x, y = v\n    c, s = cos(angle), sin(angle)\n    return c*x-s*y, s*x+c*y\ndef dot(u, v):\n    return sum(x*y for x,y in zip(u,v))\nq, k = (2.,1.), (0.,1.)\ntheta = radians(15)\nfor n in (3, 13, 23):\n    m = n+4\n    direct = dot(turn(q,m*theta), turn(k,n*theta))\n    reduced = dot(q, turn(k, (n-m)*theta))\n    assert isclose(direct, reduced, abs_tol=1e-12)\n    print(n, m, round(direct, 6))\n",
+    "output": "3 7 2.232051\n13 17 2.232051\n23 27 2.232051"
+  },
+  "decoder/heads": {
+    "file": "05-4-decoder-heads.py",
+    "source": "H, k = 8, 64\nd = H*k\nfor G in (1, 2, 4, 8):\n    group = [h//(H//G) for h in range(H)]\n    assert all(group.count(g) == H//G for g in range(G))\n    kv = 2*d*G*k\n    total = 2*d*d + kv\n    print(group, kv, total, 1-total/(4*d*d))\n",
+    "output": "[0, 0, 0, 0, 0, 0, 0, 0] 65536 589824 0.4375\n[0, 0, 0, 0, 1, 1, 1, 1] 131072 655360 0.375\n[0, 0, 1, 1, 2, 2, 3, 3] 262144 786432 0.25\n[0, 1, 2, 3, 4, 5, 6, 7] 524288 1048576 0.0"
+  },
+  "decoder/block": {
+    "file": "05-5-decoder-block.py",
+    "source": "import numpy as np\ndef norm(x):\n    return x/np.sqrt(np.mean(x*x, axis=-1, keepdims=True)+1e-5)\nx = np.array([-2.,-1.,1.,2.])\nassert np.allclose(norm(x), norm(2*x), atol=3e-6, rtol=0)\nassert np.all(norm(np.ones(4)) > 0.99)\nfor gain in (1, 2):\n    z = gain*x\n    print(norm(z).round(4).tolist(), (z+0.5*norm(z)).round(4).tolist())\n",
+    "output": "[-1.2649, -0.6325, 0.6325, 1.2649] [-2.6325, -1.3162, 1.3162, 2.6325]\n[-1.2649, -0.6325, 0.6325, 1.2649] [-4.6325, -2.3162, 2.3162, 4.6325]"
+  },
+  "loss/logsum": {
+    "file": "06-1-loss-logsum.py",
+    "source": "from math import exp, log, fsum, isclose\ndef loss(scores, target=0):\n    m = max(scores)\n    z = fsum(exp(x-m) for x in scores)\n    return (m-scores[target])+log(z)\nfor shift in (0, 1000, -1000):\n    scores = [2+shift, 1+shift, shift]\n    assert isclose(loss(scores), loss([2,1,0]))\n    print(shift, round(loss(scores), 6))\nassert loss([-1000, 0]) == 1000.0\nprint(loss([-1000, 0]))\n",
+    "output": "0 0.407606\n1000 0.407606\n-1000 0.407606\n1000.0"
+  },
+  "loss/maskloss": {
+    "file": "06-2-loss-maskloss.py",
+    "source": "def masked(costs, prefix, padding):\n    stop = len(costs)-padding\n    if not 0 <= prefix < stop <= len(costs):\n        raise ValueError((prefix, padding))\n    selected = costs[prefix:stop]\n    return sum(selected)/len(selected), sum(selected)/len(costs)\nx = [2,1,1,2,3,1,2,1,2,4,1,1,3,2,1,2]\na = masked(x, 5, 2)\nb = masked(x+[0,0,0], 5, 5)\nassert a[0] == b[0] == 17/9 and b[1] < a[1]\nprint(a, b, masked(x,6,2))\n",
+    "output": "(1.8888888888888888, 1.0625) (1.8888888888888888, 0.8947368421052632) (2.0, 1.0)"
+  },
+  "loss/backward": {
+    "file": "06-3-loss-backward.py",
+    "source": "import numpy as np\ndef cross(z, alpha):\n    y = (1-alpha)*np.array([1.,0.,0.])+alpha/3\n    shifted = z-z.max()\n    logp = shifted-np.log(np.exp(shifted).sum())\n    return -float(y @ logp), np.exp(logp)-y\nz = np.array([6.,1.,0.])\nfor alpha in (0., 0.1):\n    old, grad = cross(z, alpha)\n    new, _ = cross(z-0.1*grad, alpha)\n    assert abs(grad.sum()) < 1e-12 and new < old\n    print(alpha, grad.round(5).tolist(), round(old-new, 7))\n",
+    "output": "0.0 [-0.00913, 0.00668, 0.00246] 1.34e-05\n0.1 [0.05753, -0.02666, -0.03088] 0.0004971"
+  },
+  "loss/gradcheck": {
+    "file": "06-4-loss-gradcheck.py",
+    "source": "import numpy as np\nw, x = np.array([1., 0.5]), np.array([2., -2.])\ndef objective(u):\n    return np.logaddexp(0., -(u @ x))\nv = np.random.default_rng(17).normal(size=w.shape)\nv /= np.linalg.norm(v)\nexpected = (-x/(1+np.exp(w @ x))) @ v\nfor h in (1., 1e-2, 1e-5, 1e-10, 1e-16):\n    estimate = (objective(w+h*v)-objective(w-h*v))/(2*h)\n    if h == 1e-5:\n        assert np.isclose(estimate, expected, rtol=1e-7, atol=1e-9)\n    print(h, round(float(estimate), 9), \"%.2e\" % abs(estimate-expected))\n",
+    "output": "1.0 -0.387500195 3.14e-02\n0.01 -0.356150418 3.52e-06\n1e-05 -0.356146902 5.36e-12\n1e-10 -0.356147334 4.32e-07\n1e-16 -0.277555756 7.86e-02"
+  },
+  "loss/reduce": {
+    "file": "06-5-loss-reduce.py",
+    "source": "from statistics import mean\ndef summary(rows):\n    total = sum(s for s,n in rows)\n    count = sum(n for s,n in rows)\n    return total/count, mean(s/n for s,n in rows if n)\nfirst = [(32,32), (24,8)]\nsecond = [(8,8)]*4 + [(24,8)]\np1, m1 = summary(first)\np2, m2 = summary(second)\nassert p1 == p2 and m1 != m2\nprint((p1, m1), (p2, m2))\n",
+    "output": "(1.4, 2.0) (1.4, 1.4)"
+  },
+  "optim/descent": {
+    "file": "07-1-optim-descent.py",
+    "source": "from math import isclose\ndef descend(rate, k=8, steps=10):\n    x, y = 1., 1.\n    for _ in range(steps):\n        x, y = x-rate*x, y-rate*k*y\n    assert isclose(x, (1-rate)**steps, abs_tol=1e-12)\n    assert isclose(y, (1-k*rate)**steps, abs_tol=1e-12)\n    return round(x, 7), round(y, 7), round((x*x+k*y*y)/2, 7)\nfor r in (0.125, 0.14, 0.20, 0.25, 0.26):\n    print(r, descend(r))\n",
+    "output": "0.125 (0.2630756, 0.0, 0.0346044)\n0.14 (0.2213016, 0.0, 0.0244872)\n0.2 (0.1073742, 0.0060466, 0.0059109)\n0.25 (0.0563135, 1.0, 4.0015856)\n0.26 (0.0492399, 2.158925, 18.6450409)"
+  },
+  "optim/moment": {
+    "file": "07-2-optim-moment.py",
+    "source": "from math import sqrt, isclose\nm = v = 0.\nfor t in range(1, 17):\n    g = 1. if t < 7 else -2.\n    m = 0.9*m+0.1*g\n    v = 0.99*v+0.01*g*g\n    u, z = m/(1-0.9**t), v/(1-0.99**t)\n    if t < 7:\n        assert isclose(u, 1) and isclose(z, 1)\n    if 6 <= t <= 9:\n        print(t, g, round(u, 6), round(z, 6), round(u/sqrt(z), 6))\n",
+    "output": "6 1.0 1.0 1.0 1.0\n7 -2.0 0.42496 1.441601 0.353937\n8 -2.0 -0.00082 1.772762 -0.000616\n9 -2.0 -0.327175 2.030298 -0.229615"
+  },
+  "optim/decay": {
+    "file": "07-3-optim-decay.py",
+    "source": "from math import prod, isclose\ndef retained(rates, decay, divisor=1):\n    return prod(1-r*decay/divisor for r in rates)\nflat = [0.02]*100\nsplit = [0.03]*50 + [0.01]*50\nassert isclose(sum(flat), sum(split))\nassert isclose(retained(flat, 0.1), 0.998**100)\nfor rates in (flat, split):\n    print([round(retained(rates, 0.1, s), 8) for s in (1, 2, 0.25)])\n",
+    "output": "[0.8185668, 0.90479215, 0.44788572]\n[0.81852571, 0.90478081, 0.44752175]"
+  },
+  "optim/warmup": {
+    "file": "07-4-optim-warmup.py",
+    "source": "from math import cos, pi, isclose\ndef fraction(t, warm=10, floor=0.1, end=100):\n    assert 0 <= t <= end and 0 < warm < end\n    if t <= warm:\n        return t/warm\n    return floor+(1-floor)*(1+cos(pi*(t-warm)/(end-warm)))/2\ndef run(done, stop):\n    return [fraction(i) for i in range(done+1, stop+1)]\nassert run(0,35)+run(35,100) == run(0,100)\nassert isclose(fraction(55), 0.55)\nfor i in (1,10,35,36,55,100):\n    print(i, round(fraction(i), 6), round(0.002*fraction(i), 8))\n",
+    "output": "1 0.1 0.0002\n10 1.0 0.002\n35 0.839254 0.00167851\n36 0.827048 0.0016541\n55 0.55 0.0011\n100 0.1 0.0002"
+  },
+  "optim/clip": {
+    "file": "07-5-optim-clip.py",
+    "source": "import numpy as np\ndef clip(g, limit=2.):\n    size = np.linalg.norm(g)\n    return g if size <= limit else g*(limit/size)\nu, v = np.array([10.,0.]), np.array([-2.,2.])\nlate = clip((u+v)/2)\nearly = (clip(u)+clip(v))/2\nassert np.isclose(np.linalg.norm(late), 2)\nassert not np.allclose(early, late)\nprint(late.round(5).tolist(), early.round(5).tolist())\n",
+    "output": "[1.94029, 0.48507] [0.29289, 0.70711]"
+  },
+  "precision/spacing": {
+    "file": "08-1-precision-spacing.py",
+    "source": "from math import floor, log2\ndef store(x, bits):\n    step = 2.0**(floor(log2(x))-bits)\n    return round(x/step)*step\ndirect = master = 1.\nfor t in range(1, 6):\n    direct = store(direct+0.002, 7)\n    master += 0.002\n    print(t, direct, store(master, 7))\nassert direct == 1. and store(master, 7) > 1.\nassert store(1+2**-8, 7) == 1.\n",
+    "output": "1 1.0 1.0\n2 1.0 1.0078125\n3 1.0 1.0078125\n4 1.0 1.0078125\n5 1.0 1.0078125"
+  },
+  "precision/lossscale": {
+    "file": "08-2-precision-lossscale.py",
+    "source": "import numpy as np\ng = np.array([2.**-26, 8.])\nfor p in (1, 2, 11, 12, 13):\n    with np.errstate(over=\"ignore\", under=\"ignore\"):\n        half = (g*(2**p)).astype(np.float16)\n    finite = bool(np.isfinite(half).all())\n    recovered = half.astype(np.float64)/(2**p) if finite else None\n    if p == 12:\n        assert np.array_equal(recovered, g)\n    print(p, half.astype(float).tolist(), finite)\n",
+    "output": "1 [0.0, 16.0] True\n2 [5.960464477539063e-08, 32.0] True\n11 [3.0517578125e-05, 16384.0] True\n12 [6.103515625e-05, 32768.0] True\n13 [0.0001220703125, inf] False"
+  },
+  "precision/sum": {
+    "file": "08-3-precision-sum.py",
+    "source": "from math import floor, log2\ndef rounded(x,b):\n    step = 2.**(floor(log2(x))-b)\n    return round(x/step)*step\ndef compare(b, n=256, u=2.**-12):\n    a, small = 1., 0.\n    for _ in range(n):\n        a = rounded(a+u, b)\n        small = rounded(small+u, b)\n    return a, rounded(1+small,b), 1+n*u, small\nassert compare(10)[:3] == (1., 1.0625, 1.0625)\nfor b in (5, 7, 10, 11, 12):\n    print(b, compare(b))\n",
+    "output": "5 (1.0, 1.0, 1.0625, 0.015625)\n7 (1.0, 1.0625, 1.0625, 0.0625)\n10 (1.0, 1.0625, 1.0625, 0.0625)\n11 (1.0, 1.0625, 1.0625, 0.0625)\n12 (1.0625, 1.0625, 1.0625, 0.0625)"
+  },
+  "precision/online": {
+    "file": "08-4-precision-online.py",
+    "source": "import numpy as np\nz = np.array([1.,2.,0.,-1.,7.,2.,5.,4.])\nv = np.arange(8, dtype=float)\ndef tile(x, values):\n    m = x.max()\n    w = np.exp(x-m)\n    return m, w.sum(), w @ values\nm, s, u = tile(z,v)\nfor cut in range(1,len(z)):\n    a, sa, ua = tile(z[:cut],v[:cut])\n    b, sb, ub = tile(z[cut:],v[cut:])\n    ra, rb = np.exp([a-max(a,b), b-max(a,b)])\n    result = (ra*ua+rb*ub)/(ra*sa+rb*sb)\n    assert np.isclose(result, u/s)\n    print(cut, round(float(result), 6))\n",
+    "output": "1 4.328099\n2 4.328099\n3 4.328099\n4 4.328099\n5 4.328099\n6 4.328099\n7 4.328099"
+  },
+  "precision/spike": {
+    "file": "08-5-precision-spike.py",
+    "source": "from math import sin, isclose\nfrom statistics import mean\nevent, size = 13, 2.\ni = event-1\nbase = [2-0.02*j+0.04*sin(2*j) for j in range(32)]\none = [x+size*(j == i) for j,x in enumerate(base)]\nmany = [x+size*(j >= i) for j,x in enumerate(base)]\ndef windows(trace):\n    return mean(trace[i-5:i]), trace[i], mean(trace[i+1:i+6])\nassert one[:i+1] == many[:i+1]\nassert isclose(windows(many)[2]-windows(one)[2], size)\nfor trace in (one, many):\n    print([round(v, 3) for v in windows(trace)])\n",
+    "output": "[1.827, 3.724, 1.709]\n[1.827, 3.724, 3.709]"
+  },
+  "compute/parameters": {
+    "file": "09-1-compute-parameters.py",
+    "source": "from math import prod\nd, L, V = 512, 12, 32768\nuses = {\"input\": \"table\", \"output\": \"table\"}\nshapes = {key: (V,d) for key in uses.values()}\nfor i in range(L):\n    for name in (\"q\",\"k\",\"v\",\"o\"):\n        shapes[i,name] = (d,d)\n    shapes[i,\"gate\"] = shapes[i,\"up\"] = (d,3*d)\n    shapes[i,\"down\"] = (3*d,d)\n    shapes[i,\"gain1\"] = shapes[i,\"gain2\"] = (d,)\nshapes[\"final\"] = (d,)\ncount = sum(prod(s) for s in shapes.values())\nassert count == V*d + 13*L*d*d + (2*L+1)*d\nprint(len(shapes), count)\n",
+    "output": "110 57684480"
+  },
+  "compute/memory": {
+    "file": "09-2-compute-memory.py",
+    "source": "G = 2**30\ndef trace(start):\n    objects = [(0,8,350_000_000*16),(1,5,6*G),(start,7,2*G)]\n    return [sum(b for s,e,b in objects if s <= t < e) for t in range(8)]\napart, together = trace(5), trace(4)\nassert max(together) - max(apart) == 2*G\nfor row in (apart, together):\n    print([round(v/G, 3) for v in row])\n",
+    "output": "[5.215, 11.215, 11.215, 11.215, 11.215, 7.215, 7.215, 5.215]\n[5.215, 11.215, 11.215, 11.215, 13.215, 7.215, 7.215, 5.215]"
+  },
+  "compute/flops": {
+    "file": "09-3-compute-flops.py",
+    "source": "def sequence_flops(n, d=1024, layers=16):\n    dense = 72*layers*n*d*d\n    pairs = 12*layers*n*n*d\n    return dense+pairs\ncosts = []\nfor n in (2048,4096,8192):\n    count, remainder = divmod(32768,n)\n    assert remainder == 0\n    work = count*sequence_flops(n)\n    costs.append(work)\n    print(n, count, round(work/1e12, 4))\nassert 4*costs[-1] == 7*costs[0]\n",
+    "output": "2048 16 52.7766\n4096 8 65.9707\n8192 4 92.359"
+  },
+  "compute/scaling": {
+    "file": "09-4-compute-scaling.py",
+    "source": "from math import sqrt\nB, a = 16, 1.3\ndef risk(x):\n    return 1/sqrt(x) + a*sqrt(x/B)\nbest = sqrt(B)/a\ngrid = [2,3,4,6]\nchoice = min(grid, key=risk)\nassert choice == 3 and risk(choice) >= risk(best)\nfor x in grid:\n    print(x, round(B/x,4), round(risk(x)-risk(best),6))\n",
+    "output": "2 8.0 0.026551\n3 5.3333 9.1e-05\n4 4.0 0.009825\n6 2.6667 0.064157"
+  },
+  "compute/throughput": {
+    "file": "09-5-compute-throughput.py",
+    "source": "from statistics import median\ntimes = [500]*90 + [750]*8 + [2000]*2\nper_step = 4*2048\nsteps = (10_000_000+per_step-1)//per_step\nfull, tail = divmod(steps,len(times))\nactive = (full*sum(times) + sum(times[:tail]))/1000\nduration = active + full*10\nassert median(times) == 500 and sum(times) == 55000\nassert steps == 1221 and duration == 790.5\nprint(steps, active, duration)\n",
+    "output": "1221 670.5 790.5"
+  },
+  "parallel/ring": {
+    "file": "10-1-parallel-ring.py",
+    "source": "p = 4\nrows = [[10**r + j for j in range(p)] for r in range(p)]\ngoal = [sum(col) for col in zip(*rows)]\nfor phase in (\"reduce\", \"gather\"):\n    for s in range(p-1):\n        mail = []\n        for r in range(p):\n            j = (r-s-int(phase == \"reduce\")) % p\n            mail.append(((r+1)%p, j, rows[r][j]))\n        for dest,j,v in mail:\n            rows[dest][j] = v + rows[dest][j] if phase == \"reduce\" else v\n    assert [rows[r][r] for r in range(p)] == goal\n    print(phase, rows[0])\nassert all(row == goal for row in rows)\n",
+    "output": "reduce [1111, 1104, 1005, 4]\ngather [1111, 1115, 1119, 1123]"
+  },
+  "parallel/shard": {
+    "file": "10-2-parallel-shard.py",
+    "source": "P, p = 17, 4\nq, rem = divmod(P, p)\nowned = [q + int(i < rem) for i in range(p)]\nassert sum(owned) == P\nfor stage in range(4):\n    local = [sum(b*(k if stage > j else P)\n                 for j,b in enumerate([12,2,2])) for k in owned]\n    print(stage, local, sum(local))\n    if stage == 2:\n        assert max(local) == 104 and sum(local) == 374\nassert sum(local) == 16*P\n",
+    "output": "0 [272, 272, 272, 272] 1088\n1 [128, 116, 116, 116] 476\n2 [104, 90, 90, 90] 374\n3 [80, 64, 64, 64] 272"
+  },
+  "parallel/tensor": {
+    "file": "10-3-parallel-tensor.py",
+    "source": "import numpy as np\nX = np.arange(12).reshape(3,4)-5\nW = np.arange(24).reshape(4,6)%7-3\nblocks = [X @ b for b in np.split(W,2,axis=1)]\npartials = [u @ v for u,v in zip(np.split(X,2,axis=1),\n                                    np.split(W,2,axis=0))]\ncol = np.concatenate(blocks, axis=1)\nrow = np.sum(partials, axis=0)\nassert np.array_equal(col, X@W) and np.array_equal(row, X@W)\nprint(blocks[0].shape, partials[0].shape, row[0].tolist())\n",
+    "output": "(3, 3) (3, 6) [-5, 9, 16, 16, 2, -12]"
+  },
+  "parallel/pipeline": {
+    "file": "10-4-parallel-pipeline.py",
+    "source": "def forward_times(durations, batches):\n    free = [0]*len(durations)\n    finishes = []\n    for _ in range(batches):\n        arrival = 0\n        for i,work in enumerate(durations):\n            free[i] = max(free[i],arrival) + work\n            arrival = free[i]\n        finishes.append(arrival)\n    return finishes\nequal = forward_times([1,1,1,1],8)\nslow = forward_times([2,2,5,1],8)\nassert equal == list(range(4,12)) and slow == list(range(10,46,5))\nprint(equal, slow)\n",
+    "output": "[4, 5, 6, 7, 8, 9, 10, 11] [10, 15, 20, 25, 30, 35, 40, 45]"
+  },
+  "parallel/expert": {
+    "file": "10-5-parallel-expert.py",
+    "source": "def route(hot, capacity):\n    q, r = divmod(64-hot,3)\n    counts = [hot] + [q+int(i < r) for i in range(3)]\n    used = sum(min(n,capacity) for n in counts)\n    unused = sum(max(0,capacity-n) for n in counts)\n    overflow = sum(max(0,n-capacity) for n in counts)\n    assert unused-overflow == 4*capacity-64\n    assert used+overflow == 64\n    return used, unused, overflow\nfor c in range(8,33):\n    feasible = [h for h in range(4,53) if route(h,c)[2] == 0]\n    if c == 20:\n        print(feasible, route(28,c))\n",
+    "output": "[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] (56, 24, 8)"
+  },
+  "resume/snapshot": {
+    "file": "11-1-resume-snapshot.py",
+    "source": "import json\ndef advance(state, g):\n    k = state[\"completed\"] + 1\n    eta = 0.1 if k <= 12 else 0.01\n    v = 0.9*state[\"v\"] + g\n    return dict(completed=k, w=state[\"w\"]-eta*v, v=v)\ns0 = dict(completed=12, w=2., v=0.7)\nrestored = json.loads(json.dumps(s0))\ntarget = advance(s0, 0.4)\nassert target == advance(restored, 0.4)\nrestored[\"v\"] = 0.\nwrong = advance(restored, 0.4)\nassert wrong[\"w\"] != target[\"w\"]\nprint(target, wrong)\n",
+    "output": "{'completed': 13, 'w': 1.9897, 'v': 1.03} {'completed': 13, 'w': 1.996, 'v': 0.4}"
+  },
+  "resume/replay": {
+    "file": "11-2-resume-replay.py",
+    "source": "from itertools import zip_longest\nc, stop = 14, 48\nfor p in range(1,7):\n    queues = [list(range(c+j,stop,p)) for j in range(p)]\n    restored = [i for group in zip_longest(*queues)\n                for i in group if i is not None]\n    assert restored == list(range(c,stop))\n    print(p, [len(q) for q in queues], restored[-3:])\n",
+    "output": "1 [34] [45, 46, 47]\n2 [17, 17] [45, 46, 47]\n3 [12, 11, 11] [45, 46, 47]\n4 [9, 9, 8, 8] [45, 46, 47]\n5 [7, 7, 7, 7, 6] [45, 46, 47]\n6 [6, 6, 6, 6, 5, 5] [45, 46, 47]"
+  },
+  "resume/interval": {
+    "file": "11-3-resume-interval.py",
+    "source": "from math import sqrt, floor, ceil\nC, M, step = 12, 6*3600, 7\ndef overhead(k):\n    interval = k*step\n    return C/interval + interval/(2*M)\nk0 = sqrt(2*C*M)/step\nbest = min([floor(k0), ceil(k0)], key=overhead)\nassert best == min(range(1,501), key=overhead) == 103\nprint(best, best*step, round(100*overhead(best), 5))\n",
+    "output": "103 721 3.33334"
+  },
+  "resume/stalls": {
+    "file": "11-4-resume-stalls.py",
+    "source": "from statistics import mean\ntrace = [[135+60*int(i == k) for i in range(6)] for k in range(6)]\nby_rank = [mean(col) for col in zip(*trace)]\nby_step = [max(row) for row in trace]\nidle = [sum(max(row)-t for t in row) for row in trace]\nassert max(by_rank) == 145 and mean(by_step) == 195\nassert sum(idle) == 1800\nprint(by_rank, sum(by_step), sum(idle))\n",
+    "output": "[145, 145, 145, 145, 145, 145] 1170 1800"
+  },
+  "resume/drift": {
+    "file": "11-5-resume-drift.py",
+    "source": "def inspect_trace(k, changed, tol):\n    start = 0.01 if changed else 1e-8\n    gaps = {i: 0. if i<k else start*2**(i-k) for i in range(1,21)}\n    first = lambda t: next((i for i,v in gaps.items() if v>t),None)\n    return (k if changed else None, first(0), first(tol))\na = inspect_trace(8,False,1e-5)\nb = inspect_trace(8,True,0.01)\nassert a == (None,8,18) and b == (8,8,9)\nprint(a,b,inspect_trace(18,False,1e-5))\n",
+    "output": "(None, 8, 18) (8, 8, 9) (None, 18, None)"
+  },
+  "adapt/sft": {
+    "file": "12-1-adapt-sft.py",
+    "source": "question = \"ferry blue via south at dawn post three which flag\".split()\nanswer = \"the flag colour is blue\".split()\ntokens = [\"<user>\"] + question + [\"<assistant>\"] + answer\nmask = [0] * (len(question) + 2) + [1] * len(answer)\nscored = [(i, tokens[i], tokens[i+1]) for i in range(len(tokens)-1) if mask[i+1]]\nassert scored[0] == (11, \"<assistant>\", \"the\")\nassert [target for _, _, target in scored] == answer\nprint(len(tokens), len(scored), len(scored) / (len(tokens)-1))\nfor event in scored:\n    print(event)\n",
+    "output": "17 5 0.3125\n(11, '<assistant>', 'the')\n(12, 'the', 'flag')\n(13, 'flag', 'colour')\n(14, 'colour', 'is')\n(15, 'is', 'blue')"
+  },
+  "adapt/rehearsal": {
+    "file": "12-2-adapt-rehearsal.py",
+    "source": "import math\ndef losses(t, s):\n    new = 1.1 + 0.9 * math.exp(-t * (1 - s) / 250)\n    rise = 0.6 * (1 - s)**2 * t / 1000\n    return new, rise\nrows = [(s, *losses(400, s)) for s in (0.0, 0.25, 0.5)]\nfor row in rows:\n    print(tuple(round(x, 4) for x in row))\nfeasible = [row for row in rows if row[2] <= 0.15]\nchoice = min(feasible, key=lambda row: row[1])\nassert choice[0] == 0.25\nassert math.isclose(choice[1], losses(600, 0.5)[0])\n",
+    "output": "(0.0, 1.2817, 0.24)\n(0.25, 1.3711, 0.135)\n(0.5, 1.5044, 0.06)"
+  },
+  "adapt/lora": {
+    "file": "12-3-adapt-lora.py",
+    "source": "def dot(u, v):\n    assert len(u) == len(v)\n    return sum(a*b for a, b in zip(u, v))\nbase = [[1, 0, 2], [0, 1, -1]]\na, b = [2, -1, 1], [2, -1]\nx = [1, 2, 3]\nz = dot(a, x)\nbranch = [dot(row, x) + weight*z for row, weight in zip(base, b)]\nmerged = [[w + scale*v for w, v in zip(row, a)] for row, scale in zip(base, b)]\ncombined = [dot(row, x) for row in merged]\nprint(z, merged, branch, combined)\nassert branch == combined == [13, -4]\n",
+    "output": "3 [[5, -2, 4], [-2, 2, -2]] [13, -4] [13, -4]"
+  },
+  "adapt/quant": {
+    "file": "12-4-adapt-quant.py",
+    "source": "def ledger(n, group, trained):\n    codes = (n + 1) // 2\n    scales = 4 * ((n + group - 1) // group)\n    state = 16 * trained\n    return codes, scales, state\nassert ledger(129, 64, 0) == (65, 12, 0)\nfor group in (64, 128):\n    parts = ledger(7_000_000_000, group, 16_000_000)\n    print(group, parts, sum(parts) / 10**9)\n    if group == 64:\n        assert sum(parts) == 4_193_500_000\n",
+    "output": "64 (3500000000, 437500000, 256000000) 4.1935\n128 (3500000000, 218750000, 256000000) 3.97475"
+  },
+  "adapt/distil": {
+    "file": "12-5-adapt-distil.py",
+    "source": "import math\ndef soft(z, t):\n    values = [math.exp((v - max(z))/t) for v in z]\n    return [v / sum(values) for v in values]\nt, a = 2.0, 0.75\nq = soft([4, 0, -1], t)\ndef loss(x):\n    z = [x, 1, -1]\n    soft_ce = -sum(w*math.log(p) for w, p in zip(q, soft(z, t)))\n    return a*t*t*soft_ce - (1-a)*math.log(soft(z, 1)[0])\nz = [0, 1, -1]\ng = a*t*(soft(z, t)[0] - q[0]) + (1-a)*(soft(z, 1)[0] - 1)\neps = 1e-5\nfinite = (loss(eps) - loss(-eps)) / (2*eps)\nprint(q, g, finite)\nassert math.isclose(g, finite, abs_tol=1e-8)\n",
+    "output": "[0.8214090194651259, 0.11116562230242114, 0.06742535823245292] -0.960137582856242 -0.9601375828838242"
+  },
+  "prefer/pairs": {
+    "file": "13-1-prefer-pairs.py",
+    "source": "orders = [(\"A\", \"B\"), (\"B\", \"A\")]\nvotes = [[0]*15 + [1]*5, [0]*11 + [1]*9]\nwins = [sum(order[pos] == \"A\" for pos in row) for order, row in zip(orders, votes)]\ndef report(f, s, ties):\n    return (f+s)/40, 5*(f-s), (f+s+ties/2)/(40+ties)\nd, gap, half = report(*wins, 4)\nprint(wins, d, gap, half)\nassert wins == [15, 9] and gap == 30\nassert report(9, 15, 4) == (d, -gap, half)\n",
+    "output": "[15, 9] 0.6 30 0.5909090909090909"
+  },
+  "prefer/reward": {
+    "file": "13-2-prefer-reward.py",
+    "source": "import math\ndef pair_loss(d, q):\n    return max(d, 0) + math.log1p(math.exp(-abs(d))) - q*d\nq = 15/20\nbest = math.log(q/(1-q))\ngrid = [i/100 for i in range(-500, 501)]\nnear = min(grid, key=lambda x: pair_loss(x, q))\nprint(best, near, pair_loss(best, q), pair_loss(0, q))\nassert abs(near - best) < 0.01\nassert math.isclose(pair_loss(best, q), pair_loss(-best, 1-q))\nassert pair_loss(6, 1) < pair_loss(5, 1)\n",
+    "output": "1.0986122886681098 1.1 0.5623351446188085 0.6931471805599453"
+  },
+  "prefer/kl": {
+    "file": "13-3-prefer-kl.py",
+    "source": "import math\nq, advantage, beta = 0.3, 1.0, 0.5\ndef divergence(p):\n    return sum(a*math.log(a/b) for a, b in [(p,q), (1-p,1-q)] if a > 0)\ndef objective(p):\n    return advantage*p - beta*divergence(p)\nshifted = math.log(q/(1-q)) + advantage/beta\nopt = 1/(1 + math.exp(-shifted))\ngrid = max((i/1000 for i in range(1001)), key=objective)\nprint(opt, grid, divergence(opt), objective(opt))\nassert abs(grid-opt) <= 0.001\nassert objective(opt) > max(objective(q), objective(0), objective(1))\n",
+    "output": "0.7600041276283267 0.76 0.4495496449559842 0.5352293051503346"
+  },
+  "prefer/dpo": {
+    "file": "13-4-prefer-dpo.py",
+    "source": "import math\npolicy = [[-1.0, -2.0], [-1.0, -1.0, -2.0]]\nreference = [[-2.0, -3.0], [-1.0, -1.0, -2.0]]\nu, v = [sum(w) - sum(l) for w, l in (policy, reference)]\nbeta = 0.5\ndef loss(ratio):\n    a = -beta*(ratio-v)\n    return max(a, 0.0) + math.log1p(math.exp(-abs(a)))\nm = beta*(u-v)\ngrad = -beta/(1 + math.exp(m))\neps = 1e-5\ncheck = (loss(u+eps) - loss(u-eps))/(2*eps)\nprint(u, v, m, loss(u), grad, check)\nassert math.isclose(grad, check, abs_tol=1e-8)\nassert math.isclose(loss(v), math.log(2))\n",
+    "output": "1.0 -1.0 1.0 0.31326168751822286 -0.13447071068499755 -0.13447071068595218"
+  },
+  "prefer/proxy": {
+    "file": "13-5-prefer-proxy.py",
+    "source": "mismatch = 1.5\nproxy = [50 + 2*t for t in range(21)]\nratings = [p - mismatch*t*t/10 for t, p in enumerate(proxy)]\nbest = max(range(len(ratings)), key=ratings.__getitem__)\nkept = 0\nfor t in range(1, len(ratings)):\n    if ratings[t] > ratings[kept]:\n        kept = t\n    if t >= 2 and ratings[t] < ratings[t-1] < ratings[t-2]:\n        break\nprint(best, t, kept, ratings[kept], proxy[t])\nassert (best, t, kept) == (7, 9, 7)\nassert ratings[20] < ratings[0] and proxy[20] > proxy[0]\n",
+    "output": "7 9 7 56.65 68"
+  },
+  "evaluate/perplexity": {
+    "file": "14-1-evaluate-perplexity.py",
+    "source": "import math\ndef pooled_ppl(groups):\n    count = sum(n for n, total in groups)\n    if count == 0:\n        raise ValueError(\"no scored tokens\")\n    return math.exp(math.fsum(total for n, total in groups) / count)\ngroups = [(90, 90.0), (10, 30.0)]\nscore = pooled_ppl(groups)\nalternative = sum(n * math.exp(total / n) for n, total in groups) / 100\nprint(round(score, 4), round(alternative, 4))\nassert math.isclose(score, pooled_ppl([(20, 20.0), (70, 70.0), (10, 30.0)]))\nassert score < alternative\n",
+    "output": "3.3201 4.455"
+  },
+  "evaluate/slices": {
+    "file": "14-2-evaluate-slices.py",
+    "source": "from math import isclose\ndef slice_rates(rows):\n    return [100 * correct / n for correct, n in rows]\ndef mixture(rates, easy_share):\n    return rates[0] * easy_share + rates[1] * (1 - easy_share)\nold_rates = slice_rates([(144, 160), (96, 240)])\nnew_rates = slice_rates([(255, 300), (35, 100)])\nbase = mixture(old_rates, 0.4)\nobserved = mixture(new_rates, 0.75)\nfixed = mixture(new_rates, 0.4)\nprint(base, observed, fixed)\nassert all(new < old for new, old in zip(new_rates, old_rates))\nassert observed > base and isclose(fixed - base, -5)\n",
+    "output": "60.0 72.5 55.0"
+  },
+  "evaluate/calibration": {
+    "file": "14-3-evaluate-calibration.py",
+    "source": "from math import isclose\nbins = [(40, .20, 10), (60, .45, 24), (40, .70, 28), (60, .95, 48)]\ndifferences = [correct - n * conf for n, conf, correct in bins]\nobservations = sum(row[0] for row in bins)\nece = sum(abs(d) for d in differences) / observations\nsigned_gap = sum(differences) / observations\nprint(differences, round(ece, 3), round(signed_gap, 3))\nassert isclose(ece, .07) and isclose(signed_gap, -.05)\nassert ece >= abs(signed_gap)\n",
+    "output": "[2.0, -3.0, 0.0, -9.0] 0.07 -0.05"
+  },
+  "evaluate/paired": {
+    "file": "14-4-evaluate-paired.py",
+    "source": "def paired_interval(shift, seed):\n    gains = [v + shift for v in (-4, -2, -1, 0, 0, 1, 1, 2, 3, 5)]\n    means = []\n    for _ in range(1000):\n        total = 0\n        for _ in gains:\n            seed = (1664525 * seed + 1013904223) % (2**32)\n            total += gains[(seed * len(gains)) // (2**32)]\n        means.append(total / len(gains))\n    means.sort()\n    return sum(gains) / len(gains), means[24], means[974]\ninitial = paired_interval(1, 17)\nprint(initial, paired_interval(1, 18))\nassert initial == (1.5, 0.0, 2.9)\nassert paired_interval(2, 17) == (2.5, 1.0, 3.9)\n",
+    "output": "(1.5, 0.0, 2.9) (1.5, 0.0, 3.0)"
+  },
+  "evaluate/selection": {
+    "file": "14-5-evaluate-selection.py",
+    "source": "def select_trial(count, scale, seed):\n    def score():\n        nonlocal seed\n        seed = (1664525 * seed + 1013904223) % (2**32)\n        return 70 + scale * (2 * seed / (2**32) - 1)\n    pairs = [(score(), score()) for _ in range(count)]\n    best = max(range(count), key=lambda i: pairs[i][0])\n    return best + 1, *pairs[best]\ntrials = [select_trial(n, 4, 11) for n in (4, 8, 24)]\nfor index, valid, check in trials:\n    print(index, round(valid, 3), round(check, 3))\nassert [t[0] for t in trials] == [3, 6, 17]\nassert trials[0][1] <= trials[1][1] <= trials[2][1]\n",
+    "output": "3 71.722 72.773\n6 72.302 68.164\n17 73.738 66.377"
+  },
+  "project/reports": {
+    "file": "15-1-project-reports.py",
+    "source": "import harbour as hb\nfrom collections import Counter\nparts = hb.datasets()\nseen_routes = set()\nfor name, rows in parts.items():\n    routes = Counter(map(tuple, rows[:, [4,8]]))\n    assert seen_routes.isdisjoint(routes)\n    seen_routes.update(routes)\n    assert set(routes.values()) == {16}\n    assert (rows[:,2] == rows[:,10]).all()\n    print(name, rows.shape, len(routes), rows[:,1:].size)\nassert len(seen_routes) == 36\nprint(\" \".join(hb.WORDS[j] for j in hb.report(2,2,0,1)))\n",
+    "output": "train (384, 12) 24 4224\nvalid (96, 12) 6 1056\ntest (96, 12) 6 1056\n<bos> ferry blue via south at dawn post three flag blue <eos>"
+  },
+  "project/forward": {
+    "file": "15-2-project-forward.py",
+    "source": "from pathlib import Path\nimport json, numpy as np\nimport harbour as hb\nrows = np.array([hb.report(2,2,0,1)]*2)\nrows[1,10] = hb.ID[\"red\"]\nout = hb.run(hb.initialise(),rows)\nnp.testing.assert_allclose(out[\"prob\"][0,:10], out[\"prob\"][1,:10], atol=1e-13)\nassert not np.allclose(out[\"prob\"][0,10],out[\"prob\"][1,10])\nrecord = json.loads(Path(\"measurements.json\").read_text())\nheads = np.array(record[\"attention\"])[1,:,9,:]\nassert (heads[:,10] == 0).all() and np.allclose(heads.sum(1),1)\nprint(heads.argmax(1).tolist(), heads[:,2].round(6).tolist())\n",
+    "output": "[9, 2] [0.141621, 0.955761]"
+  },
+  "project/overfit": {
+    "file": "15-3-project-overfit.py",
+    "source": "import json, numpy as np\nfrom pathlib import Path\nrecord = json.loads(Path(\"measurements.json\").read_text())\nfor key in (\"full\",\"small\"):\n    best = min(record[key], key=lambda r:r[\"valid\"][\"loss\"])\n    print(key,best[\"step\"],round(best[\"valid\"][\"copy\"],5))\nruns = {r[\"step\"]:r[\"valid\"] for r in record[\"full\"]}\nstart, end = runs[80], runs[240]\ndelta = np.array(end[\"position\"])-np.array(start[\"position\"])\nassert np.isclose(delta.mean(), end[\"loss\"]-start[\"loss\"])\nassert delta.argmax() == 7 and delta[9] < 0\nprint(delta.round(5).tolist())\n",
+    "output": "full 80 1.0\nsmall 50 0.84375\n[-0.00717, -0.01519, -0.00538, -0.0157, -0.00563, 0.0139, -0.00781, 2.10875, -0.00459, -0.02583, -0.00633]"
+  },
+  "project/ablate": {
+    "file": "15-4-project-ablate.py",
+    "source": "from pathlib import Path\nimport json, numpy as np\nimport harbour as hb\nsaved = json.loads(Path(\"measurements.json\").read_text())\ndist = np.array(saved[\"head_probes\"])\ntruth = np.array([hb.ID[c] for c in hb.COLOURS])\nhits = (dist.argmax(axis=2) == truth).sum(axis=1)\nassert dist.shape == (4,4,27) and hits.tolist() == [4,4,1,1]\nassert np.allclose(dist[3], dist[3,0], atol=1e-12, rtol=0)\nprint(hits.tolist(), dist[:,1,hb.ID[\"blue\"]].round(6).tolist())\n",
+    "output": "[4, 4, 1, 1] [0.991423, 0.989119, 0.031424, 0.022789]"
+  },
+  "project/report": {
+    "file": "15-5-project-report.py",
+    "source": "import json\nfrom pathlib import Path\nimport harbour as hb\ndata = hb.datasets()\nmodel, history = hb.train(data[\"train\"],data[\"valid\"])\nroutes = hb.test_by_route(model,data[\"train\"],data[\"test\"])\npublished = json.loads(Path(\"measurements.json\").read_text())\ntotals = {k: sum(row[k] for row in routes)\n          for k in (\"model\",\"bigram\",\"unigram\",\"n\")}\nassert history[-1][\"step\"] == 240 and totals[\"n\"] == 96\nassert totals[\"bigram\"] == 24 and totals[\"unigram\"] == 0\ngap = totals[\"model\"]-sum(row[\"model\"] for row in published[\"test\"])\nprint(totals, \"difference\", gap)\nprint(\"Test loss\", round(hb.metrics(model,data[\"test\"])[\"loss\"],6))\n",
+    "output": "{'model': 96, 'bigram': 24, 'unigram': 0, 'n': 96} difference 0\nTest loss 0.781416"
+  }
+}

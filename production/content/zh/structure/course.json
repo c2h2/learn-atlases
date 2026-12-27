@@ -1,0 +1,70 @@
+{
+  "title": "编曲",
+  "full_title": "从循环片段发展成完整编曲",
+  "chapters": [
+    {
+      "title": "把循环发展成段落图",
+      "summary": "重复自己的草稿，定位对比段落，估算全曲时长。"
+    },
+    {
+      "title": "给每一层分配角色",
+      "summary": "在八个小节中安排节奏、持续音与重音层，找出重叠最密集处。"
+    },
+    {
+      "title": "用减法制造对比",
+      "summary": "让某层暂时退出，比较它回归时的能量变化与结构作用。"
+    },
+    {
+      "title": "让过渡准确落在标记点",
+      "summary": "从下一段强拍倒推渐强素材的起点，检查前一乐句留出的空间。"
+    },
+    {
+      "title": "绘制便于修改的自动化",
+      "summary": "用四个节点保留稳定电平，并移动过渡的位置。"
+    }
+  ],
+  "overview": [
+    "用自己的草稿开始，哪怕只有录下的敲击和持续的背景声。先画段落图，再复制片段。给每个声部安排任务，这样主意变化时就知道哪些线索应当延续。",
+    "留意段落分界前的最后一刻。一个弱起、一次短暂抽空或精心放置的自动化节点，都会改变下一段出现时的冲击。导出粗略版本，从头听过接缝，避免一直循环局部。"
+  ],
+  "outcomes": [
+    "为段落图分配小节数和秒数。",
+    "识别重复职责，在保留脉搏的同时降低密度。",
+    "根据目标标记反推弱起位置。",
+    "绘制两端保持稳定值的自动化动作。"
+  ],
+  "history": [
+    {
+      "title": "编曲时间线上的轨道组",
+      "detail": "Live 8 引入轨道组和编曲视图交叉淡化。"
+    },
+    {
+      "title": "场景片段内部的自动化",
+      "detail": "Live 9 可在 Session 视图片段中实时录制自动化。"
+    },
+    {
+      "title": "在多遍轨上保存变体",
+      "detail": "Live 11 增加多遍轨，可保存不同演奏或供编曲替换的素材。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[编曲视图](https://www.ableton.com/en/manual/arrangement-view/)",
+      "note": "了解定位标记、时间选区和同时影响多条轨道的操作。"
+    },
+    {
+      "title": "[自动化与包络编辑](https://www.ableton.com/en/live-manual/12/automation-and-editing-envelopes/)",
+      "note": "区分手绘节点、录制动作和手动接管。"
+    },
+    {
+      "title": "[Live 9 与 Push](https://www.ableton.com/en/press/press-archive/press-archive-release-9-push/)",
+      "note": "了解片段自动化如何改变即兴演奏与固定编曲的关系。"
+    },
+    {
+      "title": "[片段淡化与交叉淡化](https://manual.ardour.org/editing-and-arranging/create-region-fades-and-crossfades/)",
+      "note": "对照片段边缘的局部淡化与较长的混音自动化动作。"
+    }
+  ],
+  "tagline": "把有潜力的短循环发展成有开头、有转折、有结尾的作品。",
+  "summary": "规划段落长度，分配声部职责，以删减制造对比，定位弱起并绘制过渡自动化。"
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "pixels",
+  "title": "Pixels and Sampling",
+  "full_title": "From Light to a Pixel Array",
+  "area": "imaging",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "next": [
+    "colour",
+    "filters",
+    "cameras",
+    "learning"
+  ],
+  "chapters": [
+    {
+      "slug": "raster",
+      "title": "Where is the pixel?",
+      "summary": "Move a cursor over a small colour array. Reconcile row and column indices with memory offsets and pixel centres.",
+      "requires": []
+    },
+    {
+      "slug": "quantise",
+      "title": "How many shades survive?",
+      "summary": "Quantise a smooth ramp and connect the number of bits to visible bands and reconstruction error.",
+      "requires": [
+        "pixels/raster"
+      ]
+    },
+    {
+      "slug": "aliasing",
+      "title": "When stripes change direction",
+      "summary": "Sample a grating and find a second spatial frequency that fits exactly the same samples.",
+      "requires": [
+        "pixels/quantise"
+      ]
+    },
+    {
+      "slug": "sensor",
+      "title": "How noisy is a dim patch?",
+      "summary": "Separate photon-counting noise from read noise, then average independent exposures of a static scene.",
+      "requires": [
+        "pixels/aliasing"
+      ]
+    },
+    {
+      "slug": "linear",
+      "title": "What does a grey code mean?",
+      "summary": "Decode sRGB values, average in linear light and compare two ways of shrinking a black and white pattern.",
+      "requires": [
+        "pixels/sensor"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1949,
+      "people": [
+        "Claude Shannon"
+      ],
+      "title": "Samples of a continuous signal",
+      "detail": "Shannon’s paper on communication in the presence of noise described reconstructing a band-limited signal from regularly spaced samples."
+    },
+    {
+      "year": 1957,
+      "people": [
+        "Russell Kirsch"
+      ],
+      "title": "A picture in a computer",
+      "detail": "Kirsch and colleagues at the US National Bureau of Standards scanned a photograph into a 176 by 176 array."
+    },
+    {
+      "year": 1969,
+      "people": [
+        "Willard Boyle",
+        "George Smith"
+      ],
+      "title": "Moving charge on a chip",
+      "detail": "Boyle and Smith devised the charge-coupled device. In an imaging CCD, packets of photocharge move towards a readout circuit."
+    }
+  ],
+  "references": [
+    {
+      "title": "[A crash course on NumPy for images](https://scikit-image.org/docs/stable/user_guide/numpy_images.html)",
+      "authors": "scikit-image",
+      "note": "Coordinates, indexing and array slices."
+    },
+    {
+      "title": "[Image data types and what they mean](https://scikit-image.org/docs/stable/user_guide/data_types.html)",
+      "authors": "scikit-image",
+      "note": "Compare the ranges of integer and floating-point images."
+    },
+    {
+      "title": "[Image Sampling and Aliasing](https://visionbook.mit.edu/sampling_and_aliasing.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Sampling theory illustrated with spatial patterns."
+    },
+    {
+      "title": "[Relative luminance](https://www.w3.org/TR/WCAG22/#dfn-relative-luminance)",
+      "authors": "W3C",
+      "note": "The piecewise decoding of sRGB channels."
+    }
+  ],
+  "overview": [
+    "A row of evenly spaced cloth stripes can turn into broad bands when a camera moves back. A patch of middle grey may contain barely a fifth of the light of white. Both puzzles start with knowing what each number in an image represents.",
+    "Follow one pixel from its memory address to its intensity code. Change the sample spacing, repeat a dim exposure and finally average two greys. Keep a distinction between the position sampled, the brightness measured and the number written to a file."
+  ],
+  "outcomes": [
+    "Convert a row, column and channel index into a byte offset.",
+    "Estimate the error in a uniformly quantised intensity.",
+    "Predict when spatial sampling folds one pattern onto another.",
+    "Estimate the signal-to-noise ratio of a repeated exposure.",
+    "Combine grey values in linear light and re-encode the result."
+  ],
+  "tagline": "What does one pixel actually measure?",
+  "summary": "Read the numbers in an image file and work backwards to a sampled, noisy measurement of light."
+}

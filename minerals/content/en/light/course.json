@@ -1,0 +1,118 @@
+{
+  "slug": "light",
+  "title": "Light and cutting",
+  "full_title": "The Paths of Light in Cut Gems",
+  "area": "gems",
+  "level": 2,
+  "order": 110,
+  "prerequisites": [
+    "bench"
+  ],
+  "next": [
+    "stones"
+  ],
+  "tagline": "Follow a ray through a gemstone",
+  "summary": "Reconstruct the apparent depth of an inclusion, follow light at a pavilion facet and separate colours through a wedge. Explore mass in a cut stone and the bands that move across a cabochon.",
+  "overview": [
+    "A visible point in a transparent stone may appear closer to the surface than it is. Some rays leave the stone, others reflect internally and different colours may take slightly different paths. Work through the geometry one surface at a time.",
+    "After the ray experiments, compare two ways a gem can be described. A geometric model connects millimetres to carats through volume and density. A moving band or star connects a domed shape to the orientation of fine inclusions."
+  ],
+  "outcomes": [
+    "Use refraction to locate a virtual image in a transparent material.",
+    "Distinguish leakage, grazing emergence and total internal reflection.",
+    "Predict colour separation and selective reflection at a wedge.",
+    "Convert an idealised volume into mass in carats.",
+    "Link cat's eyes and stars to inclusion orientations."
+  ],
+  "chapters": [
+    {
+      "slug": "depth",
+      "title": "Why an inclusion looks shallow",
+      "summary": "Extend a refracted ray backwards through a flat table and compare the virtual image with the actual inclusion.",
+      "requires": [
+        "bench/density"
+      ]
+    },
+    {
+      "slug": "pavilion",
+      "title": "A ray strikes the pavilion",
+      "summary": "Turn a facet under a vertical ray. Vary both refractive indices to find the onset of total internal reflection.",
+      "requires": [
+        "light/depth"
+      ]
+    },
+    {
+      "slug": "dispersion",
+      "title": "Two colours at an exit face",
+      "summary": "Send red and blue rays through the same wedge. Compare the exit angles and see when only one colour escapes.",
+      "requires": [
+        "light/pavilion"
+      ]
+    },
+    {
+      "slug": "carat",
+      "title": "Depth, diameter and carat mass",
+      "summary": "Build a solid of revolution with a flat table and pointed pavilion. Compare how proportions and density change mass.",
+      "requires": [
+        "light/dispersion"
+      ]
+    },
+    {
+      "slug": "cabochon",
+      "title": "Cat's eyes and stars",
+      "summary": "Rotate one or more sets of needle inclusions and move a light across a model dome. Track each perpendicular band.",
+      "requires": [
+        "light/carat"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1621,
+      "title": "The sine relation",
+      "detail": "Willebrord Snell obtains the relation between the angles of incidence and refraction that now bears his name."
+    },
+    {
+      "year": 1672,
+      "title": "Prism experiments in print",
+      "detail": "Isaac Newton publishes experiments on the different refraction of colours in sunlight."
+    },
+    {
+      "year": 1907,
+      "title": "The metric carat",
+      "detail": "An international conference adopts a metric carat of 200 milligrams. Individual countries adopt it over subsequent years."
+    },
+    {
+      "year": 1919,
+      "title": "Proportions in Diamond Design",
+      "detail": "Marcel Tolkowsky publishes a geometrical analysis of light in a round brilliant cut."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Rays, reflection, refraction and dispersion](https://boxsand.physics.oregonstate.edu/optics/ray-optics/lecture-1-rays-reflection-refraction-tir-dispersion)",
+      "authors": "Oregon State University, BoxSand",
+      "note": "Review the ray and normal conventions used in the first three labs."
+    },
+    {
+      "title": "[Virtual facet patterns and diamond design](https://www.gia.edu/gia-news-research/virtual-facet-patterns-and-diamond-design)",
+      "authors": "Gemological Institute of America",
+      "note": "Compare single-facet models with paths through a complete stone."
+    },
+    {
+      "title": "[Diamond anatomy, explained](https://4cs.gia.edu/en-us/blog/diamond-anatomy-explained/)",
+      "authors": "Gemological Institute of America",
+      "note": "Learn how crown, table, girdle and pavilion measurements are defined."
+    },
+    {
+      "title": "[Historical reading list, the Cullinan diamond](https://www.gia.edu/cullinan-diamond-reading-list)",
+      "authors": "Gemological Institute of America",
+      "note": "Check the history of the metric carat and the older units in reports."
+    },
+    {
+      "title": "[Optical effects of phenomenal cabochons](https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons)",
+      "authors": "Gemological Institute of America",
+      "note": "Compare photographs of cat's eyes and stars with the orientation model."
+    }
+  ]
+}

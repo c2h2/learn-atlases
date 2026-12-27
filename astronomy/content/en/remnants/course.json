@@ -1,0 +1,89 @@
+{
+  "slug": "remnants",
+  "title": "Stellar Remnants",
+  "full_title": "Compact Objects and Gravitational Waves",
+  "area": "stellar",
+  "level": 3,
+  "order": 70,
+  "prerequisites": [
+    "stars"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "compactness",
+      "title": "How small can a remnant be?",
+      "summary": "Compare a physical radius with the Schwarzschild radius and track the changing gravitational redshift.",
+      "requires": [
+        "stars/lifetimes"
+      ]
+    },
+    {
+      "slug": "pulsars",
+      "title": "A lighthouse that runs slow",
+      "summary": "Plot cumulative pulse delays and distinguish an error in the initial period from steady spin-down.",
+      "requires": [
+        "remnants/compactness"
+      ]
+    },
+    {
+      "slug": "chirp",
+      "title": "The accelerating beat of a binary",
+      "summary": "Compare the frequency histories of two inspirals and infer a chirp mass from the sweep rate.",
+      "requires": [
+        "remnants/pulsars"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1967,
+      "people": [
+        "Jocelyn Bell Burnell"
+      ],
+      "title": "Radio pulses from the sky",
+      "detail": "Bell Burnell identified a highly regular radio signal while examining survey records. Pulsars provided evidence for rotating neutron stars."
+    },
+    {
+      "year": 2015,
+      "people": [],
+      "title": "GW150914",
+      "detail": "The two Advanced LIGO observatories recorded a signal from a merging pair of black holes on 14 September."
+    },
+    {
+      "year": 2019,
+      "people": [],
+      "title": "A shadow in M87",
+      "detail": "The Event Horizon Telescope collaboration released an image of bright emission surrounding the shadow of the central black hole in M87."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The first black hole image](https://science.nasa.gov/resource/first-image-of-a-black-hole/)",
+      "authors": "NASA",
+      "note": "Compare a projected shadow with a coordinate radius."
+    },
+    {
+      "title": "[Pulsars](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/)",
+      "authors": "NASA",
+      "note": "The origin of repetitive flashes from a spinning remnant."
+    },
+    {
+      "title": "[GW150914](https://ligo.org/detections/gw150914/)",
+      "authors": "LIGO Scientific Collaboration",
+      "note": "The actual detection and the inference of binary parameters."
+    }
+  ],
+  "overview": [
+    "A dense star can shift the frequency of light before the light ever crosses interstellar space. The surface redshift encodes a ratio of mass to radius. We use the exterior solution for a static spherical source and check where it stops applying.",
+    "A pulsar’s slowly changing spin leaves a cumulative pattern in pulse arrival times. A compact binary, in contrast, speeds up as it radiates gravitational waves. Learn to read the curvature of one timing record and the frequency sweep of the other."
+  ],
+  "outcomes": [
+    "Calculate a Schwarzschild radius and the compactness ratio used here.",
+    "Relate a stationary emitter’s gravitational redshift to compactness.",
+    "Separate a period error from an accumulating spin-down signal.",
+    "Use a leading-order frequency sweep to constrain the chirp mass of a binary."
+  ],
+  "tagline": "When stellar clocks and gravity become extreme.",
+  "summary": "Compare a remnant’s physical size to its gravitational radius scale, then interpret two very different kinds of timing signal."
+}

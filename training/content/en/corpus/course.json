@@ -1,0 +1,112 @@
+{
+  "slug": "corpus",
+  "title": "Build a usable corpus",
+  "full_title": "Build a usable corpus",
+  "area": "data",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "start"
+  ],
+  "next": [
+    "tokens"
+  ],
+  "tagline": "Track what entered the dataset and what every filter removed",
+  "chapters": [
+    {
+      "slug": "ledger",
+      "title": "A source ledger that balances",
+      "summary": "Track candidate, eligible and actually sampled records without counting exclusions twice.",
+      "requires": [
+        "start/stop"
+      ]
+    },
+    {
+      "slug": "extract",
+      "title": "Main text or page furniture?",
+      "summary": "Compare text extraction strategies using a labelled page and a loss for dropped content.",
+      "requires": [
+        "corpus/ledger"
+      ]
+    },
+    {
+      "slug": "duplicate",
+      "title": "Detect near copies with shingles",
+      "summary": "Slide a word window over two short reports, then compare the resulting sets.",
+      "requires": [
+        "corpus/extract"
+      ]
+    },
+    {
+      "slug": "filters",
+      "title": "A filter with unequal costs",
+      "summary": "Change a quality threshold and count useful rejections separately from retained noise.",
+      "requires": [
+        "corpus/duplicate"
+      ]
+    },
+    {
+      "slug": "overlap",
+      "title": "Audit evaluation overlap",
+      "summary": "Compare exact and partial matches across datasets and inspect how the headline score changes.",
+      "requires": [
+        "corpus/filters"
+      ]
+    }
+  ],
+  "summary": "A source ledger explains how a collection of candidate pages became the data behind a run.",
+  "overview": [
+    "A counting error in the first filter can propagate all the way to a cost estimate. Give each exclusion a reason, inspect rejected examples and measure quality on labelled samples. Document which material is permitted for the project before extracting content.",
+    "A page can look new while most of its text is old. Compare word windows, follow near copies across split boundaries and recalculate a benchmark after investigating overlap. The examples use invented reports and pages."
+  ],
+  "outcomes": [
+    "Reconcile retained and excluded counts.",
+    "Evaluate text extraction on a labelled page.",
+    "Compute a set similarity by hand.",
+    "Measure two kinds of filter error.",
+    "Report the effect of data overlap."
+  ],
+  "history": [
+    {
+      "year": 2018,
+      "title": "Datasheets for datasets",
+      "detail": "Gebru and collaborators proposed structured questions about why a dataset was collected, what it contains and how it should be maintained. The answers make later exclusions easier to investigate."
+    },
+    {
+      "year": 2021,
+      "title": "Inspecting the contents of a web corpus",
+      "detail": "Dodge and collaborators examined a cleaned web corpus and documented unexpected sources and effects of filtering. A corpus name alone says little about individual documents."
+    },
+    {
+      "year": 2021,
+      "title": "Long repeated passages",
+      "detail": "Lee and colleagues investigated duplication at both document and substring scales. Their experiments connected repetition with memorisation and contamination of evaluation material."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Datasheets for Datasets](https://arxiv.org/abs/1803.09010)",
+      "authors": "Timnit Gebru et al.",
+      "note": "Use collection and maintenance questions to design a source ledger.",
+      "year": 2018
+    },
+    {
+      "title": "[Documenting Large Webtext Corpora](https://arxiv.org/abs/2104.08758)",
+      "authors": "Jesse Dodge et al.",
+      "note": "Inspect examples that survive or disappear during cleaning.",
+      "year": 2021
+    },
+    {
+      "title": "[Deduplicating Training Data Makes Language Models Better](https://arxiv.org/abs/2107.06499)",
+      "authors": "Katherine Lee et al.",
+      "note": "Compare substring duplication with document-level similarity.",
+      "year": 2021
+    },
+    {
+      "title": "[The FineWeb datasets](https://arxiv.org/abs/2406.17557)",
+      "authors": "Guilherme Penedo et al.",
+      "note": "Review how data decisions were tested with smaller training runs.",
+      "year": 2024
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "视觉学习",
+  "full_title": "学习小图像分类",
+  "chapters": [
+    {
+      "title": "画得出的分类器",
+      "summary": "给两个简单图像特征加权，观察调整权重会让哪些图像改变分类。"
+    },
+    {
+      "title": "把分数变为概率",
+      "summary": "归一化三个类别分数，调整温度，读出真实类别的对数损失。"
+    },
+    {
+      "title": "用梯度下降学习权重",
+      "summary": "在小训练集上计算梯度，观察收敛、振荡和发散。"
+    },
+    {
+      "title": "特征彼此重复时",
+      "summary": "对相关视觉特征进行拟合，观察二次惩罚如何在训练误差与较小权重间取得平衡。"
+    },
+    {
+      "title": "变换应保留什么？",
+      "summary": "翻转与裁剪标注过的几何物体，检验目标是否仍可见、标注是否仍然匹配。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Frank Rosenblatt"
+      ],
+      "title": "感知学习模型",
+      "detail": "罗森布拉特提出感知机模型，通过调整连接学习区分输入模式。"
+    },
+    {
+      "people": [
+        "Arthur Hoerl",
+        "Robert Kennard"
+      ],
+      "title": "岭回归",
+      "detail": "霍尔和肯纳德分析了预测变量相关时回归问题的有偏估计。"
+    },
+    {
+      "people": [
+        "David Rumelhart",
+        "Geoffrey Hinton",
+        "Ronald Williams"
+      ],
+      "title": "学习内部表征",
+      "detail": "鲁梅尔哈特、辛顿和威廉斯演示了如何反向传播误差导数，以训练带有隐藏单元的网络。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[学习导论](https://visionbook.mit.edu/intro_to_learning.html)",
+      "note": "特征、预测与损失。"
+    },
+    {
+      "title": "[基于梯度的学习算法](https://visionbook.mit.edu/gradient_descent.html)",
+      "note": "损失曲面上的优化。"
+    },
+    {
+      "title": "[泛化问题](https://visionbook.mit.edu/problem_of_generalization.html)",
+      "note": "为何拟合训练集仍不能确定在其他数据上的表现。"
+    },
+    {
+      "title": "[岭回归](https://homepages.math.uic.edu/~lreyzin/papers/ridge.pdf)",
+      "note": "特征高度相关时正则化的作用。"
+    }
+  ],
+  "overview": [
+    "从能在纸上画出的特征开始。线性分类器为每个点给出一个分数。比较多个类别的分数并归一化，就能精确讨论预测如何出错。",
+    "后半部分研究学习过程。追踪参数沿损失曲线的更新，拟合两个携带近似信息的特征，再判断经过变换的训练图像是否仍然符合原有标签。"
+  ],
+  "outcomes": [
+    "画出线性决策边界。",
+    "由得分计算softmax概率与对数损失。",
+    "预测学习率对梯度下降的影响。",
+    "用相关特征解释二次权重惩罚。",
+    "裁剪和翻转图像时同步变换标签。"
+  ],
+  "tagline": "用少量图片学习决策规则。",
+  "summary": "将两个测量特征转换为分类分数，追踪损失函数、优化器与训练样本选择各自的影响。"
+}

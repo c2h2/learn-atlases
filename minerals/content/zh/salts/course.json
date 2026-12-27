@@ -1,0 +1,85 @@
+{
+  "title": "碳酸盐与其他盐类",
+  "full_title": "碳酸盐、硫酸盐、卤化物与磷酸盐",
+  "tagline": "化学式的哪一部分提供线索？",
+  "summary": "比较碳酸盐碎块，核算结晶水，旋转卤化物配位模型，判读磷灰石的阴离子位点。最后用多种证据研究一件蓝绿相间的含铜标本。",
+  "overview": [
+    "无色菱面体、白色板状晶体与浅色立方体可能分别属于含不同阴离子的矿物。认出阴离子基团就能缩小问题范围。再借助阳离子、水含量与位点排列来区分同组成员。",
+    "全程使用模型化学式与存档观察。一项整体分析数值可以同时来自多种矿物。先算清最简单的情况下某个比值预示什么，再主动寻找第二种解释。"
+  ],
+  "outcomes": [
+    "把方解石与白云石的比例同两种分析比值联系起来。",
+    "计算硫酸钙矿物中的水质量，并与硫酸钡比较。",
+    "用卤化物配位数解释化学式比例。",
+    "用通道位点的组分描述磷灰石成分。",
+    "核算理想交代模型里的铜、碳和水。"
+  ],
+  "chapters": [
+    {
+      "title": "同一样品中的方解石与白云石",
+      "summary": "合并两种碳酸盐化学式，比较白云石比例与整体镁含量比值。"
+    },
+    {
+      "title": "石膏里的水",
+      "summary": "比较四种硫酸盐的化学式，估算虚拟样品中的水质量。"
+    },
+    {
+      "title": "立方体、八面体与卤化物",
+      "summary": "分别围绕石盐和萤石的两类离子转动近邻模型。"
+    },
+    {
+      "title": "磷灰石与结构通道",
+      "summary": "把氟、氯和氢氧根离子填入十个通道位置，比较它们的贡献。"
+    },
+    {
+      "title": "孔雀石交代蓝铜矿",
+      "summary": "在配平的转化过程中追踪铜和碳，比较成组的蓝、绿色化学式单位。"
+    }
+  ],
+  "history": [
+    {
+      "title": "白云质岩石得名",
+      "detail": "尼古拉·泰奥多尔·德·索绪尔使用“dolomie”一名，纪念德奥达·德·多洛米厄。"
+    },
+    {
+      "title": "早期的萤石结构测定",
+      "detail": "在X射线晶体学发展初期，威廉·劳伦斯·布拉格测定了氟化钙的晶体结构。"
+    },
+    {
+      "title": "两项氟磷灰石研究",
+      "detail": "纳赖·萨博与梅梅尔分别报道了氟磷灰石的结构测定结果。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[白云石](https://commonminerals.esci.umn.edu/minerals-f/dolomite)",
+      "authors": "University of Minnesota",
+      "note": "比较白云石与方解石的记录，特别是解理形态的相似之处。"
+    },
+    {
+      "title": "[石膏](https://handbookofmineralogy.org/pdfs/gypsum.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "阅读含水硫酸钙的矿物资料表。"
+    },
+    {
+      "title": "[重晶石](https://handbookofmineralogy.org/pdfs/baryte.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "比较含钡硫酸盐与含钙矿物的密度。"
+    },
+    {
+      "title": "[萤石结构](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_%28Housecroft%29/06%3A_Structures_and_Energetics_of_Metallic_and_Ionic_solids/6.11%3A_Ionic_Lattices/6.11C%3A_Structure_-_Fluorite_%28CaF%29)",
+      "authors": "Chemistry LibreTexts",
+      "note": "观察钙离子与氟离子配位的不同。"
+    },
+    {
+      "title": "[氟磷灰石](https://handbookofmineralogy.org/pdfs/fluorapatite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "把磷酸盐化学式与结构和光学记录联系起来。"
+    },
+    {
+      "title": "[蓝铜矿](https://handbookofmineralogy.org/pdfs/azurite.pdf)",
+      "authors": "Handbook of Mineralogy",
+      "note": "核对含铜碳酸盐的化学式及共生矿物。"
+    }
+  ]
+}

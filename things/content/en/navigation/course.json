@@ -1,0 +1,90 @@
+{
+  "slug": "navigation",
+  "title": "Clocks & location",
+  "full_title": "Clocks & location",
+  "area": "sensing",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "sound"
+  ],
+  "next": [],
+  "tagline": "When a few millionths of a second turn into metres",
+  "chapters": [
+    {
+      "slug": "echo",
+      "title": "How does a parking sensor measure a gap?",
+      "summary": "Send out a sound pulse and time its round trip to a wall.",
+      "requires": [
+        "sound/quiet"
+      ]
+    },
+    {
+      "slug": "quartz",
+      "title": "Why do two clocks drift apart?",
+      "summary": "Count oscillations in a quartz watch and accumulate the effect of a small frequency error.",
+      "requires": [
+        "navigation/echo"
+      ]
+    },
+    {
+      "slug": "gps",
+      "title": "How does GPS use a fourth satellite?",
+      "summary": "Correct a common clock offset in a flat map of ranges, then add the missing dimension.",
+      "requires": [
+        "navigation/quartz"
+      ]
+    }
+  ],
+  "summary": "Measuring a travel time gives a distance only when we know which clock was running and which route the signal took.",
+  "overview": [
+    "An echo returns to the same instrument that sent the signal. This makes a single clock sufficient. A satellite transmission starts on a different clock from the one that registers its arrival.",
+    "Between these two examples, watch an oscillator drift away from a reference. Its small relative error accumulates. A receiver can use an extra range measurement to estimate a common offset along with its own location."
+  ],
+  "outcomes": [
+    "Time a reflected pulse.",
+    "Identify a one-way measurement.",
+    "Convert parts per million into seconds of drift.",
+    "Interpret a pseudorange.",
+    "Count the independent unknowns in satellite positioning."
+  ],
+  "history": [
+    {
+      "year": 1927,
+      "title": "A quartz clock",
+      "detail": "Warren Marrison and Joseph Horton built a quartz-controlled clock at Bell Laboratories. Counting oscillations offered a new way to keep time."
+    },
+    {
+      "year": 1978,
+      "title": "An experimental GPS satellite",
+      "detail": "The first GPS Block I satellite was launched. Timing measurements from orbit could be used to test a new navigation system."
+    },
+    {
+      "year": 1995,
+      "title": "Full operational capability",
+      "detail": "GPS reached full operational capability. The system combines a satellite constellation, ground control and receivers that estimate position and time."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Timekeeping and clocks](https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs)",
+      "authors": "NIST",
+      "note": "Review what it means to compare clocks."
+    },
+    {
+      "title": "[Trilateration](https://www.gps.gov/trilateration)",
+      "authors": "GPS.gov",
+      "note": "Read range intersections as geometric constraints."
+    },
+    {
+      "title": "[GPS and telling time](https://www.gps.gov/gps-and-telling-time)",
+      "authors": "GPS.gov",
+      "note": "Explore why the receiver clock is part of the position calculation."
+    },
+    {
+      "title": "[Global Positioning System](https://www.gps.gov/gps)",
+      "authors": "GPS.gov",
+      "note": "Identify the parts of the system and their roles."
+    }
+  ]
+}

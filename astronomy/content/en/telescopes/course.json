@@ -1,0 +1,92 @@
+{
+  "slug": "telescopes",
+  "title": "Telescope Images",
+  "full_title": "Telescopes, Images and Noise",
+  "area": "optics",
+  "level": 1,
+  "order": 20,
+  "prerequisites": [
+    "sky"
+  ],
+  "next": [
+    "light"
+  ],
+  "chapters": [
+    {
+      "slug": "plate-scale",
+      "title": "How much sky fits on a chip?",
+      "summary": "Change the pixel pitch and focal length to frame a target and check its sampling.",
+      "requires": [
+        "sky/daylight"
+      ]
+    },
+    {
+      "slug": "diffraction",
+      "title": "Can two stars be separated?",
+      "summary": "Inspect the overlapping diffraction profiles of two equally bright points at different apertures.",
+      "requires": [
+        "telescopes/plate-scale"
+      ]
+    },
+    {
+      "slug": "exposure",
+      "title": "Counting a faint source",
+      "summary": "Build a noise budget from source, sky and readout and decide how to split an exposure.",
+      "requires": [
+        "telescopes/diffraction"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1969,
+      "people": [
+        "Willard Boyle",
+        "George Smith"
+      ],
+      "title": "Moving charge across a chip",
+      "detail": "Boyle and Smith invented the charge-coupled device. Counts in individual pixels became central to astronomical measurement."
+    },
+    {
+      "year": 1990,
+      "people": [],
+      "title": "Hubble enters orbit",
+      "detail": "The Hubble Space Telescope was launched. Early images revealed that the primary mirror had a figure error."
+    },
+    {
+      "year": 1993,
+      "people": [],
+      "title": "A repair in orbit",
+      "detail": "During the first servicing mission, astronauts installed corrective optics and a new camera that compensated for the mirror error."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Telescopes](https://openstax.org/books/astronomy-2e/pages/6-1-telescopes)",
+      "authors": "OpenStax, Astronomy 2e",
+      "note": "Light gathering, image formation and the role of aperture."
+    },
+    {
+      "title": "[Servicing Mission 1](https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1/)",
+      "authors": "NASA",
+      "note": "The optical correction in the context of a real telescope."
+    },
+    {
+      "title": "[Photometry](https://www.stsci.edu/~dlaw/Ay122_Lec4.pdf)",
+      "authors": "STScI",
+      "note": "A fuller noise budget, including detector effects omitted here."
+    }
+  ],
+  "overview": [
+    "A wider field can lose a close double star in a single pixel. Enlarging the image spreads the same light across more pixels. Even unlimited enlargement cannot restore detail erased by the aperture.",
+    "The last experiment adds the statistics of the detector. Splitting a night into short frames helps when individual frames can be spoiled, but every read has a cost. Compare the two strategies at fixed total time."
+  ],
+  "outcomes": [
+    "Convert focal length and pixel pitch to angular sampling.",
+    "Estimate the detector width needed to frame a target.",
+    "Compare a pair’s separation with a diffraction scale.",
+    "Predict the signal-to-noise ratio after stacking multiple frames."
+  ],
+  "tagline": "Plan an image before collecting the light.",
+  "summary": "Build an observing plan in three steps. Frame the object, check whether its details survive the optics, then decide how long to expose."
+}

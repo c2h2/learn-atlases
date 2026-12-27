@@ -1,0 +1,89 @@
+{
+  "title": "沉积岩",
+  "full_title": "从松散颗粒到沉积岩",
+  "tagline": "从单颗碎屑到沉积体及其孔隙",
+  "summary": "在对数标尺上量化分选，区分棱角形态与伸长度。看计数规则怎样移动砂岩的图上点位，解读石灰岩结构并重建孔隙收支。",
+  "overview": [
+    "砂岩记录多个事件。原始物质提供矿物和岩屑，搬运过程筛选并改造颗粒，埋藏改变粒间空间。不同问题需要不同的测量。",
+    "比较两项分类决定。花岗岩岩屑中的一点可计入岩石类或矿物类。石灰岩颗粒之间的物质可能是原生灰泥，也可能是后期胶结物。命名前应先辨清这些差别。"
+  ],
+  "outcomes": [
+    "计算φ标度上的离散程度，识别粒度混合。",
+    "将棱角磨圆程度与颗粒整体比例分别描述。",
+    "在石英、长石、岩屑三角图上注明计数规则。",
+    "判别碳酸盐岩的颗粒支撑、灰泥和黏结特征。",
+    "核算埋藏时骨架、胶结物和孔隙的体积。"
+  ],
+  "chapters": [
+    {
+      "title": "φ标度上的粒度分布",
+      "summary": "移动三个粒级并重新分配质量，区分沉积物的中心粒度和离散程度。"
+    },
+    {
+      "title": "棱角与颗粒比例",
+      "summary": "把颗粒轮廓从棱角分明变到圆滑。比较局部圆角半径、长宽比与圆形度。"
+    },
+    {
+      "title": "这个点算哪种颗粒？",
+      "summary": "用两种规则重计砂岩骨架颗粒，追踪石英、长石和岩屑比例的变化。"
+    },
+    {
+      "title": "石灰岩怎样构成骨架",
+      "summary": "从颗粒接触、原生灰泥和黏结判读五种碳酸盐组构，再观察后期矿物充填怎样改变外观。"
+    },
+    {
+      "title": "孔隙体积如何减少",
+      "summary": "压实虚拟沉积物并加入胶结物。追踪总体积变化，重算各阶段孔隙度。"
+    }
+  ],
+  "history": [
+    {
+      "title": "沉积物粒级标度",
+      "detail": "切斯特·温特沃斯发表沉积物粒级术语标度，主要相邻界值按二的幂次排列。"
+    },
+    {
+      "title": "用对数表示粒度",
+      "detail": "威廉·克伦宾引入φ变换，将粒径比转为坐标轴上的距离差。"
+    },
+    {
+      "title": "碳酸盐岩沉积结构",
+      "detail": "罗伯特·邓纳姆发表以沉积结构为依据的分类，包括颗粒支撑和黏结特征。"
+    },
+    {
+      "title": "重审砂岩计数",
+      "detail": "英格索尔等人评估点计数方法如何影响砂岩组成随粒度的变化。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[碎屑沉积岩](https://opentextbc.ca/physicalgeology2ed/chapter/6-1-clastic-sedimentary-rocks/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "将分选、粒度与磨圆同碎屑岩描述联系起来。"
+    },
+    {
+      "title": "[粒度术语和φ值](https://pubs.usgs.gov/bul/1161c/report.pdf)",
+      "authors": "US Geological Survey, Bulletin 1161-C",
+      "note": "查阅温特沃斯粒级与φ值的对照表。"
+    },
+    {
+      "title": "[颗粒形状分析](https://cdn.serc.carleton.edu/files/NAGTWorkshops/sedimentary/activities/particle_shape.pdf)",
+      "authors": "Patricia Manley, Middlebury College",
+      "note": "比较多种颗粒形状量度。"
+    },
+    {
+      "title": "[全球砂岩碎屑组成数据集](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.212)",
+      "authors": "Geoscience Data Journal",
+      "note": "查阅采用加齐–迪金森法的数据集中的分类实例。"
+    },
+    {
+      "title": "[按沉积结构分类碳酸盐岩](https://www.kgs.ku.edu/Publications/Bulletins/Sub13/06_app.html)",
+      "authors": "Kansas Geological Survey",
+      "note": "阅读附录A中的邓纳姆分类。"
+    },
+    {
+      "title": "[成岩作用](https://ocw.mit.edu/courses/12-110-sedimentary-geology-spring-2007/3533ecd971cc08f0571d66d2a8edd477_ch7.pdf)",
+      "authors": "MIT OpenCourseWare, Sedimentary Geology",
+      "note": "比较压实、胶结与沉积后其他变化。"
+    }
+  ]
+}

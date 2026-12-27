@@ -1,0 +1,82 @@
+{
+  "title": "空间滤波",
+  "full_title": "局部滤波与图像细节",
+  "chapters": [
+    {
+      "title": "滑动一个小核",
+      "summary": "手算滤波响应，观察翻转非对称核如何改变结果的符号。"
+    },
+    {
+      "title": "用两遍运算完成模糊",
+      "summary": "构造归一化高斯核，对比可分离滤波与完整二维窗口。"
+    },
+    {
+      "title": "去除孤立脉冲",
+      "summary": "加入椒盐噪声，在细线与孤立斑点处比较均值和中值滤波。"
+    },
+    {
+      "title": "在边界附近平滑",
+      "summary": "同时按距离与灰度相似程度分配邻域权重，观察阶跃两侧的贡献。"
+    },
+    {
+      "title": "光晕从何而来？",
+      "summary": "从模糊副本中提取高频细节，估算锐化造成的上下过冲。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Andrew Witkin"
+      ],
+      "title": "尺度空间滤波",
+      "detail": "维特金提出在逐渐平滑的信号中追踪特征的变化。"
+    },
+    {
+      "people": [
+        "Pietro Perona",
+        "Jitendra Malik"
+      ],
+      "title": "随图像变化的扩散",
+      "detail": "佩罗纳与马利克提出由图像决定扩散强度的方法，目的是在平滑区域内部的同时保留重要边界。"
+    },
+    {
+      "people": [
+        "Carlo Tomasi",
+        "Roberto Manduchi"
+      ],
+      "title": "双边滤波",
+      "detail": "托马西与曼杜奇将空间上的邻近程度与数值上的相似程度结合，用于平滑灰度图像和彩色图像。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[线性图像滤波](https://visionbook.mit.edu/linear_image_filtering.html)",
+      "note": "由线性与平移不变性推导局部滤波。"
+    },
+    {
+      "title": "[模糊滤波器](https://visionbook.mit.edu/blurring_2.html)",
+      "note": "在多个尺度上比较方框核与高斯核。"
+    },
+    {
+      "title": "[高斯滤波](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_filter.html)",
+      "note": "边界延拓、坐标轴与核的支撑范围。"
+    },
+    {
+      "title": "[图像复原](https://scikit-image.org/docs/stable/api/skimage.restoration.html)",
+      "note": "查阅双边滤波的两种不同宽度。"
+    }
+  ],
+  "overview": [
+    "局部滤波器利用一个小邻域改变像素。在移动窗口之前，先手算一个输出。权重的排列、对缺失邻居的处理和归一化方式都会改变结果。",
+    "平均操作有助于抑制微小的随机变化，却可能被一个极端值干扰。即使没有噪声，边缘也可能因平均而失去对比度。比较中值滤波、按相似度加权的平均，以及主动补回部分高频变化的锐化方法。"
+  ],
+  "outcomes": [
+    "用非对称模板区分卷积和相关。",
+    "将高斯滤波分解为横向和纵向两遍操作。",
+    "测量中值滤波对脉冲噪声的响应。",
+    "选择双边滤波器的空间尺度和灰度尺度。",
+    "预测反锐化掩膜中的光晕和截断。"
+  ],
+  "tagline": "哪些邻近像素应该影响当前像素？",
+  "summary": "在图像块上滑动滤波核，平滑不同类型的噪声，在物体边界处检查结果。"
+}

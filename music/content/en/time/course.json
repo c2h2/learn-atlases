@@ -1,0 +1,92 @@
+{
+  "slug": "time",
+  "title": "Rhythm and Metre",
+  "full_title": "Duration, Metre and Cross-rhythm",
+  "area": "rhythm",
+  "level": 1,
+  "order": 30,
+  "prerequisites": [],
+  "tagline": "Keep the pulse steady while the grouping changes",
+  "summary": "Convert written values to seconds, hear how six equal parts can group in two ways and build a common grid for unequal pulses.",
+  "overview": [
+    "A quarter note has a fixed relationship to a half note. Its duration in seconds depends on a tempo marking that also names a beat unit. You will calculate both quantities and learn how to preserve the pulse through a rest or a tie.",
+    "A bar groups events on more than one level. A listener can follow two slow beats while a hand taps six even subdivisions. The last chapter asks what the hands have to do when one divides the whole span in three and the other in two."
+  ],
+  "outcomes": [
+    "Read a tempo marking together with its beat unit.",
+    "Convert dots and ties to fractions of a whole note.",
+    "Distinguish three simple beats from two compound beats.",
+    "Find the smallest grid and shared onsets for two simultaneous pulse counts."
+  ],
+  "chapters": [
+    {
+      "slug": "duration",
+      "title": "How many seconds is a note?",
+      "summary": "Trace a note through dotting, tying and a change of tempo unit.",
+      "requires": []
+    },
+    {
+      "slug": "metre",
+      "title": "Six eighth notes, two metres",
+      "summary": "Test how the same clock can carry a bar of 3/4 or 6/8.",
+      "requires": [
+        "time/duration"
+      ]
+    },
+    {
+      "slug": "cross-rhythm",
+      "title": "Three against two",
+      "summary": "Place two pulse streams on the smallest shared grid and locate their coincidences.",
+      "requires": [
+        "time/metre"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1280,
+      "title": "Writing measured time",
+      "detail": "Around 1280 the Ars cantus mensurabilis describes a system in which note shapes convey duration. Context can still affect the reading.",
+      "people": [
+        "Franco of Cologne"
+      ]
+    },
+    {
+      "year": 1815,
+      "title": "A metronome patent",
+      "detail": "Maelzel receives a French patent for a metronome. Dietrich Winkel had demonstrated a mechanical device in Amsterdam the previous year.",
+      "people": [
+        "Johann Nepomuk Maelzel"
+      ]
+    },
+    {
+      "year": 1983,
+      "title": "Grouping and metre",
+      "detail": "A Generative Theory of Tonal Music treats grouping into units and the hierarchy of beats as distinct structures that can interact.",
+      "people": [
+        "Fred Lerdahl",
+        "Ray Jackendoff"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Basics of Rhythm](https://musictheory.pugetsound.edu/mt21c/BasicsOfRhythm.html)",
+      "authors": "Robert Hutchinson",
+      "note": "Read the sections on duration, metre and syncopation."
+    },
+    {
+      "title": "[Maelzel’s Metronome](https://www.cambridge.org/core/books/abs/measure/maelzels-metronome/720B9ED61CD844C8619AD0C8EEC2AB72)",
+      "authors": "Cambridge University Press",
+      "note": "A history of the device and its patents."
+    },
+    {
+      "title": "[A Generative Theory of Tonal Music](https://mitpress.mit.edu/9780262620499/a-generative-theory-of-tonal-music/)",
+      "authors": "Fred Lerdahl and Ray Jackendoff",
+      "note": "Go further into the distinction between grouping and metre."
+    }
+  ],
+  "next": [
+    "harmony"
+  ]
+}

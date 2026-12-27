@@ -1,0 +1,121 @@
+{
+  "slug": "shapes",
+  "title": "Binary Shapes",
+  "full_title": "Separating and Measuring Regions",
+  "area": "structure",
+  "level": 2,
+  "order": 50,
+  "prerequisites": [
+    "colour",
+    "filters"
+  ],
+  "next": [
+    "detection"
+  ],
+  "chapters": [
+    {
+      "slug": "threshold",
+      "title": "A threshold from the data",
+      "summary": "Split an intensity histogram using Otsu’s criterion and compare the result with a manually selected threshold.",
+      "requires": [
+        "colour/alpha",
+        "filters/sharpen"
+      ]
+    },
+    {
+      "slug": "morphology",
+      "title": "Shape from a structuring element",
+      "summary": "Erode, dilate, open and close a binary mask. Inspect bridges, holes and isolated pixels.",
+      "requires": [
+        "shapes/threshold"
+      ]
+    },
+    {
+      "slug": "components",
+      "title": "Which pixels belong together?",
+      "summary": "Label connected components and examine the effect of diagonal contact on object counts and centroids.",
+      "requires": [
+        "shapes/morphology"
+      ]
+    },
+    {
+      "slug": "distance",
+      "title": "Distances inside a mask",
+      "summary": "Calculate distances to background pixels and compare Euclidean, city-block and chessboard metrics.",
+      "requires": [
+        "shapes/components"
+      ]
+    },
+    {
+      "slug": "watershed",
+      "title": "Separating objects that touch",
+      "summary": "Flood an inverted distance map from selected markers and explore the boundary between two touching discs.",
+      "requires": [
+        "shapes/distance"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1966,
+      "people": [
+        "Azriel Rosenfeld",
+        "John Pfaltz"
+      ],
+      "title": "A sequence of pixel operations",
+      "detail": "Rosenfeld and Pfaltz described sequential algorithms for operations on digital pictures, including computing distances and labelling connected sets."
+    },
+    {
+      "year": 1979,
+      "people": [
+        "Nobuyuki Otsu"
+      ],
+      "title": "Selecting a threshold",
+      "detail": "Otsu published a histogram criterion that selects a threshold by separating the means of two weighted classes."
+    },
+    {
+      "year": 1991,
+      "people": [
+        "Luc Vincent",
+        "Pierre Soille"
+      ],
+      "title": "Flooding a digital landscape",
+      "detail": "Vincent and Soille described a digital watershed algorithm based on simulating immersion."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Thresholding](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_thresholding.html)",
+      "authors": "scikit-image",
+      "note": "Compare an intensity histogram with its foreground mask."
+    },
+    {
+      "title": "[Morphological Filtering](https://scikit-image.org/docs/stable/auto_examples/applications/plot_morphology.html)",
+      "authors": "scikit-image",
+      "note": "Inspect opening, closing and related operations."
+    },
+    {
+      "title": "[Exact Euclidean distance transform](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_edt.html)",
+      "authors": "SciPy",
+      "note": "Distances, nearest points and anisotropic sample spacing."
+    },
+    {
+      "title": "[Watershed segmentation](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_watershed.html)",
+      "authors": "scikit-image",
+      "note": "Separating touching objects with a negative distance map."
+    }
+  ],
+  "overview": [
+    "Think of a tray of coloured counters against a uniform background. A threshold separates light from dark, although an isolated speck and a narrow bridge may still change the count. Inspect each operation on a small grid before trusting its effect on a larger image.",
+    "Then assume several counters touch. Distance to the nearest background point reveals the thick parts of the mask. Turn these into seeds for a flooding process and see which choice moves a boundary."
+  ],
+  "outcomes": [
+    "Choose a threshold by maximising between-class variance.",
+    "Use a structuring element to remove a speck or fill a gap.",
+    "Label components under explicit connectivity assumptions.",
+    "Compute a distance transform under several grid metrics.",
+    "Explain the effect of marker placement on a watershed split."
+  ],
+  "tagline": "How many objects are in a patch of foreground?",
+  "summary": "Build a mask from a grey image and turn it into connected, measurable regions. Investigate the decisions that make two objects appear as one."
+}

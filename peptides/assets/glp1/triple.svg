@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <g id="peptide" stroke="#68422a" stroke-width="1">
+      <path d="M-44-6q8-25 28-5t18 5 19-3 23 6" stroke="#934d2f" stroke-width="5"/>
+      <circle cx="-45" cy="-6" r="6.7" fill="#f3be5b"/><circle cx="-36" cy="-15" r="6.7" fill="#e9905e"/><circle cx="-27" cy="-16" r="6.7" fill="#f8d48b"/><circle cx="-18" cy="-9" r="6.7" fill="#ef9a68"/><circle cx="-9" cy="1" r="6.7" fill="#fff5cb"/><circle cx="0" cy="5" r="6.7" fill="#f3be5b"/><circle cx="9" cy="0" r="6.7" fill="#e9905e"/><circle cx="18" cy="-10" r="6.7" fill="#f8d48b"/><circle cx="27" cy="-17" r="6.7" fill="#ef9a68"/><circle cx="36" cy="-14" r="6.7" fill="#fff5cb"/><circle cx="45" cy="-5" r="6.7" fill="#f3be5b"/>
+    </g>
+    <g id="cell">
+      <path d="M-94 251v-97q0-35 37-35H58q36 1 36 35v97Q0 270-94 251Z" fill="#d2e5dc"/>
+      <path d="M-94 250v-92q0-31 29-31H65q29 0 29 31v92" stroke="#92bdaf" stroke-width="17"/>
+      <path d="M-94 250v-92q0-31 29-31H65q29 0 29 31v92" stroke="#d6ede2" stroke-width="6" stroke-dasharray="1 8"/>
+      <path d="M0 164v29" stroke="#196860" stroke-width="3" marker-end="url(#arrow)"/>
+      <path d="M-40 248q1-42 39-43t42 43" fill="url(#hatch)" stroke="#71b5a3" stroke-width="2"/>
+      <g fill="#196860"><circle cx="-12" cy="221" r="5"/><circle cx="6" cy="237" r="4"/><circle cx="19" cy="219" r="4"/></g>
+    </g>
+  </defs>
+  <g transform="translate(112,0)">
+    <use href="#cell"/>
+    <g stroke="#177c77" stroke-width="3.5">
+      <path d="M-35 119q-9-35 6-36C-18 85-20 101-3 101Q16 102 25 82Q43 84 36 123" fill="#a4d8cd"/>
+      <path d="M-31 118q8-24 15 1t16 1 16 1 15 1M-31 144q8 26 15-1t16-1 16-1 15 0"/>
+      <rect transform="translate(-29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#177c77"/><rect transform="translate(-19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(-9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#177c77"/><rect transform="translate(0,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#177c77"/><rect transform="translate(19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#177c77"/>
+    </g>
+    <use href="#peptide" transform="translate(0 77) rotate(-8)"/>
+  </g>
+  <g transform="translate(320,0)">
+    <use href="#cell"/>
+    <g stroke="#596cac" stroke-width="3.5">
+      <path d="M-35 119q-9-35 6-36C-18 85-20 101-3 101Q16 102 25 82Q43 84 36 123" fill="#c9ceea"/>
+      <path d="M-31 118q8-24 15 1t16 1 16 1 15 1M-31 144q8 26 15-1t16-1 16-1 15 0"/>
+      <rect transform="translate(-29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#596cac"/><rect transform="translate(-19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(-9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#596cac"/><rect transform="translate(0,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#596cac"/><rect transform="translate(19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#596cac"/>
+    </g>
+    <use href="#peptide" transform="translate(0 77) rotate(-8)"/>
+  </g>
+  <g transform="translate(528,0)">
+    <use href="#cell"/>
+    <g stroke="#b6534c" stroke-width="3.5">
+      <path d="M-35 119q-9-35 6-36C-18 85-20 101-3 101Q16 102 25 82Q43 84 36 123" fill="#fbc9bc"/>
+      <path d="M-31 118q8-24 15 1t16 1 16 1 15 1M-31 144q8 26 15-1t16-1 16-1 15 0"/>
+      <rect transform="translate(-29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#b6534c"/><rect transform="translate(-19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(-9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#b6534c"/><rect transform="translate(0,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(9.7,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#b6534c"/><rect transform="translate(19.4,130) rotate(7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#faf3db"/><rect transform="translate(29.099999999999998,130) rotate(-7)" x="-4" y="-23" width="8" height="47" rx="4" stroke-width="1.7" fill="#b6534c"/>
+    </g>
+    <use href="#peptide" transform="translate(0 77) rotate(-8)"/>
+  </g>
+  <path d="M216 60v197M424 60v197" stroke="#196860" stroke-dasharray="2 6" opacity=".55"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M320 26L320 62" stroke="#12635f" stroke-width="1.6"/><circle cx="320" cy="26" r="15"/><text x="320" y="32" stroke="none" fill="white">1</text>
+    <path d="M56 190L92 152" stroke="#12635f" stroke-width="1.6"/><circle cx="56" cy="190" r="15"/><text x="56" y="196" stroke="none" fill="white">2</text>
+    <path d="M265 190L303 152" stroke="#12635f" stroke-width="1.6"/><circle cx="265" cy="190" r="15"/><text x="265" y="196" stroke="none" fill="white">3</text>
+    <path d="M477 190L512 152" stroke="#12635f" stroke-width="1.6"/><circle cx="477" cy="190" r="15"/><text x="477" y="196" stroke="none" fill="white">4</text>
+  </g>
+</svg>

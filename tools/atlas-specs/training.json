@@ -1,0 +1,568 @@
+{
+  "slug": "training",
+  "diagrams": true,
+  "lesson_labs": true,
+  "exact_checks": true,
+  "python_examples": "harbour/examples.zip",
+  "name": "LLM Training Atlas",
+  "name_zh": "大语言模型训练图谱",
+  "desc": "Plan, build, test and repair a language model training run. Trace the path from a collection of documents through a decoder, distributed updates, post-training and evaluation.",
+  "desc_zh": "从规划、实现和检验到排查故障，逐步完成语言模型训练。追踪一批文档如何经过解码器、分布式更新、后训练与评测。",
+  "lede": "What did the model actually learn? Follow one prediction back through the loss, batch, tokenizer and data split. Then run a small Transformer on your own CPU, compare it with a baseline and decide whether the evidence justifies a larger run.",
+  "lede_zh": "模型究竟学到了什么？从一次预测出发，反查损失、批次、分词器与数据划分。用自己的 CPU 训练一个小型 Transformer，与基线比较，再判断现有证据是否支持扩大训练。",
+  "foot": "a practical course in building, measuring and troubleshooting language model training runs.",
+  "foot_zh": "动手构建语言模型训练流程，测量效果并排查故障。",
+  "about_lede": "This atlas takes an engineering view of language model training. The browser labs isolate one mechanism at a time. The companion project trains a genuinely small decoder on original synthetic harbour reports using NumPy. Its measurements concern that task and hardware, and cannot predict the performance of a large model.",
+  "about_lede_zh": "本图谱从工程角度研究语言模型训练。浏览器实验逐一拆解关键机制，配套项目用 NumPy 在原创的模拟港口简报上训练小型解码器。实测结果仅适用于这项任务与对应硬件，不能据此推断大型模型的表现。",
+  "timeline_desc": "From probabilistic language models to distributed training and evaluation, follow the ideas that changed how a run is built.",
+  "timeline_desc_zh": "从概率语言模型到分布式训练和评测，了解训练实践背后的关键思想。",
+  "timeline_title": "A history of training language models",
+  "timeline_title_zh": "语言模型训练发展史",
+  "timeline_lede": "The dates identify publications and releases. They connect the questions in the courses to specific experiments, methods and systems. Read a result alongside its data and compute assumptions.",
+  "timeline_lede_zh": "日期标示论文发表或系统发布的时间，把课程问题与具体实验、方法和系统相连。阅读结果时请同时核对数据和算力假设。",
+  "card_desc": "Train a small Transformer on a CPU. Trace the data, check gradients, budget memory, recover a run and measure whether an improvement survives a new split.",
+  "card_desc_zh": "在 CPU 上训练小型 Transformer。追踪数据，检查梯度，估算显存，恢复训练，并验证改进能否在新划分上重现。",
+  "sources": "The readings point to research papers and technical documentation. Numerical examples are teaching cases unless a measured run is identified. The small training project includes its data generator and tests. The larger cluster studies use stated assumptions and estimates.",
+  "sources_zh": "课程书目链接至研究论文和技术文档。除注明实测的运行外，数值均为教学示例。小型训练项目附有数据生成器与测试，大型集群案例使用明确列出的假设与估算。",
+  "card_name": "LLM Training Atlas",
+  "card_name_zh": "大语言模型训练图谱",
+  "brand": "<path d=\"M1 3L7 4L10 2L13 10L19 8L23 12L29 11L35 14\" style=\"fill:none;stroke:var(--a-network);stroke-width:1.7\"/><circle cx=\"10\" cy=\"2.5\" r=\"2.4\" fill=\"var(--a-learning)\"/><circle cx=\"23\" cy=\"12\" r=\"2.5\" fill=\"var(--a-systems)\"/><circle cx=\"35\" cy=\"13.5\" r=\"2.5\" fill=\"var(--a-tuning)\"/>",
+  "workshop": [
+    "project",
+    "Run the harbour experiment",
+    "动手训练港口简报模型"
+  ],
+  "levels": {
+    "labels": [
+      "Start here",
+      "Explore",
+      "Apply",
+      "Investigate"
+    ],
+    "labels_zh": [
+      "入门",
+      "探索",
+      "应用",
+      "探究"
+    ],
+    "filter": "Stage",
+    "filter_zh": "学习阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    850,
+    875,
+    900,
+    925
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推导"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Search definitions and principles and return to the experiment that uses them.",
+      "检索定义与原理，回到应用它们的实验。"
+    ],
+    "page_lede": [
+      "Find a term or relationship across all courses. Open the chapter to see the model in action and check its assumptions.",
+      "跨课程查找术语和数量关系。打开相应章节即可操作模型，检验其前提条件。"
+    ],
+    "about_definition": [
+      "The meaning of a term, including the units of a measured quantity.",
+      "术语的含义以及测量所用的单位。"
+    ],
+    "about_theorem": [
+      "A relationship you can test, with the conditions under which it holds.",
+      "可以检验的关系及其成立的条件。"
+    ],
+    "about_example": [
+      "A question with the reasoning and calculations worked through.",
+      "结合具体问题，展示推理和计算过程。"
+    ],
+    "about_intuition": [
+      "A way to picture an idea before calculating.",
+      "先建立直观图像，再开始计算。"
+    ],
+    "report": [
+      "Please report mistakes on %s and include the chapter and the relevant example or exercise number.",
+      "如发现错误，请在 %s 上反馈，注明章节及相关例题或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "design",
+      "palette": "foundations",
+      "label": "Experiment design",
+      "label_zh": "实验设计",
+      "blurb": "Define a prediction task, a comparison and a stopping rule.",
+      "blurb_zh": "定义预测任务、对照实验和停止规则。"
+    },
+    {
+      "key": "data",
+      "palette": "analysis",
+      "label": "Data & batches",
+      "label_zh": "数据与批次",
+      "blurb": "Follow a document from source to its exact position in a batch.",
+      "blurb_zh": "从来源追踪一份文档，直到它在批次中的确切位置。"
+    },
+    {
+      "key": "network",
+      "palette": "algebra",
+      "label": "Decoder & loss",
+      "label_zh": "解码器与损失",
+      "blurb": "Trace tensors, masks and gradients through a causal model.",
+      "blurb_zh": "追踪张量、掩码和梯度在因果模型中的流动。"
+    },
+    {
+      "key": "learning",
+      "palette": "geometry",
+      "label": "Optimisation",
+      "label_zh": "优化",
+      "blurb": "Inspect the update and its numerical limits.",
+      "blurb_zh": "检查一次更新及其数值边界。"
+    },
+    {
+      "key": "systems",
+      "palette": "discrete",
+      "label": "Training systems",
+      "label_zh": "训练系统",
+      "blurb": "Fit a budget, distribute work and survive a restart.",
+      "blurb_zh": "在预算内分配工作，在中断后恢复训练。"
+    },
+    {
+      "key": "tuning",
+      "palette": "probability",
+      "label": "Post-training",
+      "label_zh": "后训练",
+      "blurb": "Adapt an existing model to instructions and preference pairs.",
+      "blurb_zh": "用指令和偏好对调整已有模型。"
+    },
+    {
+      "key": "evidence",
+      "palette": "applied",
+      "label": "Evaluation & project",
+      "label_zh": "评测与项目",
+      "blurb": "Distinguish a useful gain from luck, leakage or a broken comparison.",
+      "blurb_zh": "辨别收益来自真正的改进、运气、泄漏还是失效的对照。"
+    }
+  ],
+  "widgets": [
+    "target",
+    "baseline",
+    "holdout",
+    "pilot",
+    "stop",
+    "ledger",
+    "extract",
+    "duplicate",
+    "filters",
+    "overlap",
+    "bytes",
+    "merges",
+    "segment",
+    "fertility",
+    "vocab",
+    "mixture",
+    "shuffle",
+    "packing",
+    "segments",
+    "accumulate",
+    "lookup",
+    "causal",
+    "rotate",
+    "heads",
+    "block",
+    "logsum",
+    "maskloss",
+    "backward",
+    "gradcheck",
+    "reduce",
+    "descent",
+    "moment",
+    "decay",
+    "warmup",
+    "clip",
+    "spacing",
+    "lossscale",
+    "sum",
+    "online",
+    "spike",
+    "parameters",
+    "memory",
+    "flops",
+    "scaling",
+    "throughput",
+    "ring",
+    "shard",
+    "tensor",
+    "pipeline",
+    "expert",
+    "snapshot",
+    "replay",
+    "interval",
+    "stalls",
+    "drift",
+    "sft",
+    "rehearsal",
+    "lora",
+    "quant",
+    "distil",
+    "pairs",
+    "reward",
+    "kl",
+    "dpo",
+    "proxy",
+    "perplexity",
+    "slices",
+    "calibration",
+    "paired",
+    "selection",
+    "reports",
+    "forward",
+    "overfit",
+    "ablate",
+    "report"
+  ],
+  "lab_groups": {
+    "design": "Experiment design",
+    "data": "Data & batches",
+    "network": "Decoder & loss",
+    "learning": "Optimisation",
+    "systems": "Training systems",
+    "tuning": "Post-training",
+    "evidence": "Evaluation & project"
+  },
+  "lab_groups_zh": {
+    "design": "实验设计",
+    "data": "数据与批次",
+    "network": "解码器与损失",
+    "learning": "优化",
+    "systems": "训练系统",
+    "tuning": "后训练",
+    "evidence": "评测与项目"
+  },
+  "paths": {
+    "data": [
+      "Data engineer",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches"
+      ]
+    ],
+    "builder": [
+      "Build a decoder",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches",
+        "decoder",
+        "loss",
+        "optim",
+        "precision"
+      ]
+    ],
+    "scale": [
+      "Plan a distributed run",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches",
+        "decoder",
+        "loss",
+        "optim",
+        "precision",
+        "compute",
+        "parallel",
+        "resume"
+      ]
+    ],
+    "tune": [
+      "Adapt an existing model",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches",
+        "decoder",
+        "loss",
+        "optim",
+        "adapt",
+        "prefer",
+        "evaluate"
+      ]
+    ],
+    "cpu": [
+      "Train on a laptop",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches",
+        "decoder",
+        "loss",
+        "optim",
+        "precision",
+        "evaluate",
+        "project"
+      ]
+    ],
+    "full": [
+      "Full training cycle",
+      [
+        "start",
+        "corpus",
+        "tokens",
+        "batches",
+        "decoder",
+        "loss",
+        "optim",
+        "precision",
+        "compute",
+        "parallel",
+        "resume",
+        "adapt",
+        "prefer",
+        "evaluate",
+        "project"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "data": "数据工程师",
+    "builder": "实现解码器",
+    "scale": "规划分布式训练",
+    "tune": "调整已有模型",
+    "cpu": "在笔记本电脑上训练",
+    "full": "完整训练周期"
+  },
+  "courses": [
+    {
+      "slug": "start",
+      "title": "Design a training run",
+      "full_title": "Design a training run",
+      "area": "design",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "corpus"
+      ]
+    },
+    {
+      "slug": "corpus",
+      "title": "Build a usable corpus",
+      "full_title": "Build a usable corpus",
+      "area": "data",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "start"
+      ],
+      "next": [
+        "tokens"
+      ]
+    },
+    {
+      "slug": "tokens",
+      "title": "Tokenizer engineering",
+      "full_title": "Tokenizer engineering",
+      "area": "data",
+      "level": 1,
+      "order": 30,
+      "prerequisites": [
+        "corpus"
+      ],
+      "next": [
+        "batches"
+      ]
+    },
+    {
+      "slug": "batches",
+      "title": "Sampling & packing",
+      "full_title": "Sampling & packing",
+      "area": "data",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "tokens"
+      ],
+      "next": [
+        "decoder"
+      ]
+    },
+    {
+      "slug": "decoder",
+      "title": "Build the decoder",
+      "full_title": "Build the decoder",
+      "area": "network",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "batches"
+      ],
+      "next": [
+        "loss"
+      ]
+    },
+    {
+      "slug": "loss",
+      "title": "Loss & backpropagation",
+      "full_title": "Loss & backpropagation",
+      "area": "network",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "decoder"
+      ],
+      "next": [
+        "optim",
+        "evaluate"
+      ]
+    },
+    {
+      "slug": "optim",
+      "title": "Optimiser mechanics",
+      "full_title": "Optimiser mechanics",
+      "area": "learning",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "loss"
+      ],
+      "next": [
+        "precision",
+        "adapt"
+      ]
+    },
+    {
+      "slug": "precision",
+      "title": "Precision & stability",
+      "full_title": "Precision & stability",
+      "area": "learning",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "optim"
+      ],
+      "next": [
+        "compute",
+        "project"
+      ]
+    },
+    {
+      "slug": "compute",
+      "title": "Compute & memory budgets",
+      "full_title": "Compute & memory budgets",
+      "area": "systems",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "precision"
+      ],
+      "next": [
+        "parallel"
+      ]
+    },
+    {
+      "slug": "parallel",
+      "title": "Distributed training",
+      "full_title": "Distributed training",
+      "area": "systems",
+      "level": 3,
+      "order": 100,
+      "prerequisites": [
+        "compute"
+      ],
+      "next": [
+        "resume"
+      ]
+    },
+    {
+      "slug": "resume",
+      "title": "Recovery & reproducibility",
+      "full_title": "Recovery & reproducibility",
+      "area": "systems",
+      "level": 3,
+      "order": 110,
+      "prerequisites": [
+        "parallel"
+      ],
+      "next": []
+    },
+    {
+      "slug": "adapt",
+      "title": "Instruction tuning & adapters",
+      "full_title": "Instruction tuning & adapters",
+      "area": "tuning",
+      "level": 3,
+      "order": 120,
+      "prerequisites": [
+        "optim"
+      ],
+      "next": [
+        "prefer"
+      ]
+    },
+    {
+      "slug": "prefer",
+      "title": "Preference learning",
+      "full_title": "Preference learning",
+      "area": "tuning",
+      "level": 4,
+      "order": 130,
+      "prerequisites": [
+        "adapt"
+      ],
+      "next": []
+    },
+    {
+      "slug": "evaluate",
+      "title": "Evaluation & decisions",
+      "full_title": "Evaluation & decisions",
+      "area": "evidence",
+      "level": 4,
+      "order": 140,
+      "prerequisites": [
+        "loss"
+      ],
+      "next": [
+        "project"
+      ]
+    },
+    {
+      "slug": "project",
+      "title": "Harbour reports on a CPU",
+      "full_title": "Harbour reports on a CPU",
+      "area": "evidence",
+      "level": 4,
+      "order": 150,
+      "prerequisites": [
+        "evaluate",
+        "precision"
+      ],
+      "next": []
+    }
+  ]
+}

@@ -1,21 +1,21 @@
 {
   "slug": "cagrilintide",
   "name": "Cagrilintide",
-  "aliases": ["NNC0174-0833", "NN9838", "NN9833", "AM833"],
+  "aliases": ["NNC0174-0833", "NN9838", "NN9833", "AM833", "CagriSema (combination)"],
   "category": "metabolic",
   "drug_class": "Amylin and calcitonin receptor agonist",
   "subclass": "Long-acting, fatty-acid acylated amylin analogue",
-  "status": "clinical",
-  "status_note": "Not approved anywhere. CagriSema (cagrilintide plus semaglutide) was submitted to the FDA in December 2025 with a decision expected in the fourth quarter of 2026; cagrilintide alone has been in phase 3 (RENEW) since November 2025.",
-  "evidence": 4,
-  "evidence_note": "Large phase 3 programme for the CagriSema combination (REDEFINE 1 and 2 alone enrolled 4,623 people) plus phase 2 and phase 3 data for cagrilintide alone; cardiovascular outcome results (REDEFINE 3) are pending.",
-  "tagline": "Novo Nordisk's once-weekly amylin analogue, partnered with semaglutide in CagriSema",
-  "summary": "Cagrilintide is a long-acting, fatty-acid-modified version of the pancreatic hormone amylin, developed by Novo Nordisk for obesity. Injected once a week, it reduces appetite through amylin and calcitonin receptors. Combined with semaglutide as CagriSema it produced about 20% average weight loss in phase 3, and the combination is under FDA review with a decision expected in late 2026.",
+  "status": "approved",
+  "status_note": "The FDA approved cagrilintide with semaglutide in Glemway on 17 December 2026. Cagrilintide alone remains investigational.",
+  "evidence": 5,
+  "evidence_note": "The US weight management approval rests on the combination. REDEFINE 1 and 2 enrolled 4,623 adults between them. A reduction in major cardiovascular events with Glemway has yet to be established.",
+  "tagline": "Long-acting amylin analogue paired with semaglutide in Glemway (CagriSema)",
+  "summary": "Cagrilintide is a long-acting analogue of amylin, a hormone released by the pancreas. It acts on amylin and calcitonin receptors. Glemway combines it with the GLP-1 receptor agonist semaglutide in a weekly injection for weight management in eligible adults.",
   "overview": [
     "Cagrilintide is Novo Nordisk's long-acting version of amylin, the 37-amino-acid hormone that pancreatic beta cells release with insulin and that slows stomach emptying, restrains glucagon and signals fullness. The only earlier amylin drug, pramlintide (Symlin), lasts less than an hour and had to be injected before every main meal; cagrilintide was designed for once-weekly injection, with obesity as the main target.",
     "It is built on the pramlintide sequence, keeping its prolines at positions 25, 28 and 29, with three further changes and a fatty-acid tail. Asn14→Glu and Val17→Arg form a helix-stabilising pair that counters amylin's tendency to form amyloid fibrils, the C-terminal tyrosine-amide is replaced by proline-amide, and the N-terminal amine carries a C20 fatty diacid attached through γ-glutamate. The diacid binds albumin in the blood, giving a half-life of about a week. Cagrilintide activates both the amylin receptors and the calcitonin receptor.",
     "Given alone, cagrilintide reduced body weight by up to 10.8% in a 26-week phase 2 trial and by 11.8% over 68 weeks in the REDEFINE 1 phase 3 trial (assuming adherence). Its main use is in CagriSema, a once-weekly fixed-dose combination with semaglutide: in REDEFINE 1 the combination gave 20.4% mean weight loss versus 3.0% with placebo, and in people with type 2 diabetes (REDEFINE 2) 13.7% versus 3.4%. In an open-label head-to-head trial it did not match tirzepatide 15 mg (REDEFINE 4, 2026).",
-    "Novo Nordisk filed CagriSema with the FDA in December 2025; a decision is expected in the fourth quarter of 2026, and approval would make it the first combined GLP-1 and amylin analogue treatment. A separate phase 3 programme for cagrilintide alone (RENEW) started in November 2025, alongside CagriSema trials in type 2 diabetes (REIMAGINE), cardiovascular outcomes (REDEFINE 3) and children and adolescents."
+    "The FDA approved the fixed combination on 17 December 2026 under the name Glemway. It is indicated alongside a reduced-calorie diet and increased physical activity for adults with obesity or adults with overweight and at least one weight-related condition. The separate RENEW trials study cagrilintide alone. Results from the combination cannot tell us the effects of a stand-alone preparation."
   ],
   "mechanism": [
     "Cagrilintide is a non-selective agonist of the calcitonin receptor family: it activates the three amylin receptors (AMY1–3, the calcitonin receptor paired with RAMP1, RAMP2 or RAMP3) and the calcitonin receptor itself. Cryo-EM structures show that it binds these receptors in an amylin-like pose. Amylin-receptor agonism, acting largely through the hindbrain, increases fullness and reduces food intake, slows gastric emptying and lowers glucagon after meals.",
@@ -24,9 +24,11 @@
   "origin": "Synthetic analogue of human amylin derived from pramlintide, carrying an N-terminal C20 fatty diacid for albumin binding",
   "discovery": {"year": 2011, "by": "Lauge Schäffer, Thomas Kruse, Henning Thøgersen and colleagues, Novo Nordisk", "where": "Måløv, Denmark", "note": "Disclosed in a Novo Nordisk patent application with a June 2011 priority date (WO2012168430) as N-α-[(S)-4-carboxy-4-(19-carboxynonadecanoylamino)butyryl]-[Glu14,Arg17,Pro37]-pramlintide. The medicinal-chemistry work was published in J Med Chem in 2021."},
   "first_human_year": 2014,
-  "first_approval": null,
+  "first_approval": {"date": "2026-12-17", "agency": "FDA", "region": "US", "brand": "Glemway", "indication": "Adult weight management in a fixed combination with semaglutide"},
   "developer": "Novo Nordisk",
-  "brands": [],
+  "brands": [
+    {"name": "Glemway", "company": "Novo Nordisk", "route": "Subcutaneous injection, once weekly", "use": "Weight management in eligible adults with the semaglutide and cagrilintide combination", "approved": "2026-12-17", "agency": "FDA"}
+  ],
   "targets": [
     {"name": "Amylin receptors AMY1–3 (calcitonin receptor with RAMP1, RAMP2 or RAMP3)", "gene": "CALCR + RAMP1/RAMP2/RAMP3", "uniprot": "P30988", "action": "Agonist"},
     {"name": "Calcitonin receptor", "gene": "CALCR", "uniprot": "P30988", "action": "Agonist"}
@@ -53,7 +55,7 @@
   "mw": 4409.07,
   "half_life": "≈ 7–8 days (159–195 h)",
   "half_life_hours": 177,
-  "routes": ["Subcutaneous injection, once weekly (investigational)"],
+  "routes": ["Subcutaneous injection, once weekly in Glemway"],
   "structure": {
     "pdb": [
       {"id": "9BP3", "title": "Cagrilintide bound to the human amylin 1 receptor (calcitonin receptor–RAMP1) in complex with Gs", "method": "Cryo-EM", "resolution": 2.2, "year": 2025, "peptide_chain": "P", "note": "Active receptor complex; the γGlu linker and the C20 diacid (ligand A1B90) are included in the model"},
@@ -68,10 +70,10 @@
   "wiki": "Cagrilintide",
   "queries": {"pubmed": "(cagrilintide[tiab] OR CagriSema[tiab] OR \"NNC0174-0833\"[tiab])", "ctgov": "cagrilintide OR CagriSema OR NNC0174-0833"},
   "uses": {
-    "approved": [],
+    "approved": [
+      {"use": "Weight management with semaglutide (Glemway)", "detail": "Weight reduction and long-term maintenance in adults with obesity or with overweight and at least one weight-related condition. Used with a reduced-calorie diet and increased physical activity. REDEFINE 1 and 2 included adults without and with type 2 diabetes respectively.", "since": 2026, "where": "US"}
+    ],
     "investigational": [
-      {"use": "Obesity and overweight (CagriSema)", "stage": "Phase 3 — FDA decision expected Q4 2026", "detail": "In REDEFINE 1 (3,417 adults without diabetes), weekly cagrilintide 2.4 mg plus semaglutide 2.4 mg gave 20.4% mean weight loss at 68 weeks versus 3.0% with placebo; a new drug application was filed in December 2025."},
-      {"use": "Obesity with type 2 diabetes (CagriSema)", "stage": "Phase 3 — positive", "detail": "REDEFINE 2 (1,206 adults) showed 13.7% weight loss with CagriSema versus 3.4% with placebo at 68 weeks."},
       {"use": "Obesity versus tirzepatide (CagriSema)", "stage": "Phase 3 — non-inferiority not met (2026)", "detail": "In the open-label 84-week REDEFINE 4 trial (809 participants), weight loss was 23.0% with CagriSema versus 25.5% with tirzepatide 15 mg."},
       {"use": "Type 2 diabetes (CagriSema)", "stage": "Phase 3 — positive", "detail": "In the REIMAGINE programme CagriSema lowered HbA1c and weight more than its components (REIMAGINE 2) and than placebo on top of basal insulin (REIMAGINE 3); a 1.0 mg/1.0 mg dose gave more weight loss than tirzepatide 5 mg (REIMAGINE 5)."},
       {"use": "Obesity (cagrilintide alone)", "stage": "Phase 3 (RENEW, started November 2025)", "detail": "The cagrilintide-only arm of REDEFINE 1 lost 11.8% of body weight versus 2.3% with placebo (assuming adherence), leading to the dedicated RENEW 1 and RENEW 2 trials in people with obesity with or without type 2 diabetes."},
@@ -89,24 +91,25 @@
     {"year": 2024, "date": "2024-12-20", "title": "REDEFINE 1 headline results", "detail": "CagriSema gave 22.7% weight loss at 68 weeks in people who adhered to treatment, versus 16.1% with semaglutide and 11.8% with cagrilintide alone.", "kind": "trial"},
     {"year": 2025, "date": "2025-03-10", "title": "REDEFINE 2 in type 2 diabetes", "detail": "CagriSema gave 13.7% weight loss versus 3.4% with placebo (15.7% versus 3.1% in people who adhered to treatment).", "kind": "trial"},
     {"year": 2025, "date": "2025-09-16", "title": "Stand-alone cagrilintide programme", "detail": "Novo Nordisk presented monotherapy data at the EASD congress and moved cagrilintide into its own phase 3 programme (RENEW), which began in November 2025.", "kind": "trial"},
-    {"year": 2025, "date": "2025-12-18", "title": "CagriSema filed with the FDA", "detail": "Novo Nordisk submitted a new drug application for once-weekly CagriSema for weight management, based on REDEFINE 1 and 2.", "kind": "regulatory"},
+    {"year": 2025, "date": "2025-12-17", "title": "CagriSema filed with the FDA", "detail": "Novo Nordisk submitted a new drug application for once-weekly CagriSema for weight management, based on REDEFINE 1 and 2.", "kind": "regulatory"},
     {"year": 2026, "date": "2026-02-02", "title": "REIMAGINE 2 in type 2 diabetes", "detail": "CagriSema lowered HbA1c by 1.91 percentage points and body weight by 14.2%, both superior to its individual components.", "kind": "trial"},
     {"year": 2026, "date": "2026-02-23", "title": "REDEFINE 4 misses non-inferiority", "detail": "In an open-label 84-week comparison, CagriSema gave 23.0% weight loss versus 25.5% with tirzepatide 15 mg, failing to show non-inferiority.", "kind": "trial"},
-    {"year": 2026, "date": "2026-09-21", "title": "Low dose beats tirzepatide 5 mg", "detail": "In REIMAGINE 5, CagriSema 1.0 mg/1.0 mg gave 12.4% weight loss versus 9.1% with tirzepatide 5 mg in type 2 diabetes, with non-inferior HbA1c lowering.", "kind": "trial"}
+    {"year": 2026, "date": "2026-09-21", "title": "Low dose beats tirzepatide 5 mg", "detail": "In REIMAGINE 5, CagriSema 1.0 mg/1.0 mg gave 12.4% weight loss versus 9.1% with tirzepatide 5 mg in type 2 diabetes, with non-inferior HbA1c lowering.", "kind": "trial"},
+    {"year": 2026, "date": "2026-12-17", "title": "FDA approves Glemway", "detail": "The US approval covers the fixed combination of semaglutide and cagrilintide for weight reduction and long-term maintenance in eligible adults.", "kind": "approval"}
   ],
   "regulatory": [
-    {"region": "US", "status": "investigational", "detail": "New drug application for CagriSema (cagrilintide 2.4 mg plus semaglutide 2.4 mg) for weight management submitted 18 December 2025; FDA decision expected in the fourth quarter of 2026. Cagrilintide alone is in phase 3."}
+    {"region": "US", "status": "approved", "detail": "Glemway is approved for weight management in eligible adults. The authorisation applies to the manufactured fixed combination. The FDA has not approved a cagrilintide-only product."}
   ],
   "pk": {
     "half_life": "159–195 hours (about a week) in the phase 1b trial",
     "tmax": "Median 24–72 hours after subcutaneous injection"
   },
   "dosing": null,
-  "dosing_note": "No approved dose. Phase 3 trials tested once-weekly subcutaneous doses of up to 2.4 mg, alone or combined with semaglutide.",
+  "dosing_note": "Glemway uses a product-specific weekly regimen. The two components are supplied together. No stand-alone cagrilintide regimen has FDA approval.",
   "safety": {
     "common": ["Nausea", "Vomiting", "Diarrhoea", "Constipation", "Injection-site reactions"],
-    "serious": [],
-    "warnings": ["Investigational: no approved label; long-term safety, including cardiovascular outcomes (REDEFINE 3), is still being studied", "In phase 3 the safety profile of CagriSema was consistent with the GLP-1 receptor agonist class"],
+    "serious": ["Glemway warnings include severe digestive symptoms, kidney injury from fluid loss, gallbladder disease, pancreatitis and severe allergic reactions", "Low blood glucose risk can increase with insulin or medicines that increase insulin release", "The label also addresses diabetic retinopathy, sudden vision loss and aspiration during anaesthesia or deep sedation"],
+    "warnings": ["The semaglutide component carries a US boxed warning about thyroid C-cell tumours in rodents. Human relevance is uncertain. Glemway is contraindicated with a personal or family history of medullary thyroid carcinoma, MEN 2 or prior serious allergy to its ingredients.", "The FDA label advises against combining Glemway with any other GLP-1 receptor agonist or another product containing semaglutide. Pregnancy or plans for pregnancy require prompt review with the prescriber."],
     "notes": "Gastrointestinal effects dominate: in the phase 2 monotherapy trial 41–63% of participants on cagrilintide reported gastrointestinal events versus 32% on placebo, mostly nausea. In REDEFINE 1, 5.9% of people stopped CagriSema because of adverse events versus 3.5% on placebo."
   },
   "market": null,
@@ -118,7 +121,7 @@
     "According to Novo Nordisk, the 11.8% weight loss with cagrilintide alone in REDEFINE 1 was the first phase 3 result for a long-acting amylin analogue given on its own."
   ],
   "community": {
-    "summary": "Not approved; bought as research powder, mainly by people already on retatrutide, tirzepatide or semaglutide who add it to strengthen fullness or break a plateau, or who combine it with semaglutide as a 'DIY CagriSema'. Standalone use is uncommon and reports are far fewer than for the GLP-1 drugs.",
+    "summary": "These reports predate the US approval of Glemway and describe unapproved research powders and self-mixed combinations. Their identity, purity and strength are uncertain. They cannot establish the safety or effects of the approved product.",
     "protocols": [
       {
         "label": "Add-on to a GLP-1 drug",
@@ -157,6 +160,8 @@
     {"title": "Structural and dynamic features of cagrilintide binding to calcitonin and amylin receptors", "authors": "Cao J, Belousoff MJ, Johnson RM, et al.", "journal": "Nat Commun", "year": 2025, "url": "https://pubmed.ncbi.nlm.nih.gov/40204768/"},
     {"title": "Coadministered cagrilintide and semaglutide in adults with overweight or obesity (REDEFINE 1)", "authors": "Garvey WT, Blüher M, Osorto Contreras CK, et al.", "journal": "N Engl J Med", "year": 2025, "url": "https://pubmed.ncbi.nlm.nih.gov/40544433/"},
     {"title": "Cagrilintide–semaglutide in adults with overweight or obesity and type 2 diabetes (REDEFINE 2)", "authors": "Davies MJ, Bajaj HS, Broholm C, et al.", "journal": "N Engl J Med", "year": 2025, "url": "https://pubmed.ncbi.nlm.nih.gov/40544432/"},
-    {"title": "Cagrilintide-semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study", "authors": "Rosenstock J, Billings LK, Gajria R, et al.", "journal": "Lancet", "year": 2026, "url": "https://pubmed.ncbi.nlm.nih.gov/42251856/"}
+    {"title": "Cagrilintide-semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study", "authors": "Rosenstock J, Billings LK, Gajria R, et al.", "journal": "Lancet", "year": 2026, "url": "https://pubmed.ncbi.nlm.nih.gov/42251856/"},
+    {"title": "Glemway prescribing information, including the indication, contraindications and clinical trials", "authors": "US Food and Drug Administration", "journal": "FDA", "year": 2026, "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573s000lbl.pdf"},
+    {"title": "Novel drug approvals for 2026, entry 60", "authors": "US Food and Drug Administration", "journal": "FDA", "year": 2026, "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"}
   ]
 }

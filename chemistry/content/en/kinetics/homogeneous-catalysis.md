@@ -184,7 +184,7 @@ A reaction is **autocatalytic** if one of its own products is its catalyst: $\ma
 :::
 
 ::: proposition The logistic equation {#prop-logistic}
-For $\mathrm{A + C \rightarrow 2\,C}$ with $v = k[\mathrm{C}][\mathrm{A}]$, $[\mathrm{A}]_0 = a$ and $[\mathrm{C}]_0 = c_0 > 0$, the stoichiometric conservation $[\mathrm{A}] + [\mathrm{C}] = a$ reduces the kinetics to one variable,
+For $\mathrm{A + C \rightarrow 2\,C}$ with $v = k[\mathrm{C}][\mathrm{A}]$, $[\mathrm{A}]_0 = a-c_0$ and $[\mathrm{C}]_0 = c_0 > 0$, the stoichiometric conservation $[\mathrm{A}] + [\mathrm{C}] = a$ reduces the kinetics to one variable,
 $$
 \frac{\mathrm{d}[\mathrm{C}]}{\mathrm{d}t} = k\,[\mathrm{C}]\,(a - [\mathrm{C}]),
 $$
@@ -192,7 +192,7 @@ whose solution is the **logistic function**
 $$
 [\mathrm{C}](t) = \frac{a}{1 + \left(\dfrac{a - c_0}{c_0}\right) e^{-kat}}.
 $$
-The curve is sigmoidal: an **induction period** while $\mathrm{C}$ is scarce, then near-exponential growth, then saturation at $a$. The rate is maximal at $[\mathrm{C}] = a/2$ — half the reactant converted — at time $t_\text{inf} = \ln\!\big((a-c_0)/c_0\big)/(ka)$, and the time to reach any conversion $f$ (the fraction of $\mathrm{A}$ converted, $[\mathrm{C}] = fa$) is read off the integrated form
+For a small seed ($0<c_0<a/2$), the curve is sigmoidal: an **induction period** while $\mathrm{C}$ is scarce, then near-exponential growth, then saturation at $a$. The rate is maximal at $[\mathrm{C}] = a/2$ — equal concentrations of reactant and product — at time $t_\text{inf} = \ln\!\big((a-c_0)/c_0\big)/(ka)$, and the time to reach a product fraction $f$ ($[\mathrm{C}] = fa$) is read off the integrated form
 $$
 \frac{a - [\mathrm{C}]}{[\mathrm{C}]} = \frac{a - c_0}{c_0}\,e^{-kat}.
 $$
@@ -218,17 +218,17 @@ caption: The logistic autocatalytic curve $y' = k\,y\,(a-y)$ with $k = 0.50$, $a
 :::
 
 ::: example Timing an autocatalytic reaction {#ex-logistic-timing}
-In an autocatalytic reaction with $a = 0.100\ \mathrm{mol\,dm^{-3}}$, $c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$ and $k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$, find the time of maximum rate and the time to $90\,\%$ conversion.
+In an autocatalytic reaction with $a = 0.100\ \mathrm{mol\,dm^{-3}}$, $c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$ and $k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$, find the time of maximum rate and the time to $[\mathrm{C}]=0.90a$.
 ::: solution
 Here $ka = 0.050\ \mathrm{s^{-1}}$ and $(a-c_0)/c_0 = 0.098/0.0020 = 49$. The maximum rate comes at $[\mathrm{C}] = a/2$:
 $$
 t_\text{inf} = \frac{\ln 49}{0.050} = \frac{3.892}{0.050} = 78\ \mathrm{s}.
 $$
-At $90\,\%$ conversion $[\mathrm{C}] = 0.0900\ \mathrm{mol\,dm^{-3}}$, so $(a-[\mathrm{C}])/[\mathrm{C}] = 0.010/0.090 = 1/9$, and from the integrated law $e^{-kat} = (1/9)/49 = 1/441$:
+At $[\mathrm{C}]=0.90a$ $[\mathrm{C}] = 0.0900\ \mathrm{mol\,dm^{-3}}$, so $(a-[\mathrm{C}])/[\mathrm{C}] = 0.010/0.090 = 1/9$, and from the integrated law $e^{-kat} = (1/9)/49 = 1/441$:
 $$
 t_{90} = \frac{\ln 441}{0.050} = \frac{6.089}{0.050} = 122\ \mathrm{s}.
 $$
-The last $10\,\%$ of the reactant is consumed in $122 - 78 = 44\ \mathrm{s}$, while the first $90\,\%$ took $122\ \mathrm{s}$: once the catalyst is abundant the reaction is over in a flash. Numerically integrating $\mathrm{d}[\mathrm{C}]/\mathrm{d}t = 0.50[\mathrm{C}](0.100-[\mathrm{C}])$ reproduces $[\mathrm{C}](122\ \mathrm{s}) = 0.0900\ \mathrm{mol\,dm^{-3}}$.
+It takes $122-78=44\ \mathrm{s}$ to go from $50\,\%$ to $90\,\%$ product. The approach to complete conversion slows as the reactant runs out.
 :::
 :::
 
@@ -248,7 +248,7 @@ A beaker of BZ solution cycling between colours looks like a perpetual-motion ma
 A **chemical oscillator** is a reacting system whose composition varies periodically in time in a well-stirred, isothermal, homogeneous vessel. Three ingredients are necessary: **(i) far-from-equilibrium conditions** — a continuous flow of free energy through the system (in a batch reactor, until the reagents are spent; in a continuous-flow stirred tank reactor, indefinitely); **(ii) nonlinearity** — the kinetics must contain feedback, and autocatalysis is the canonical source, because it makes the rate depend on a power of the concentration greater than one; and **(iii) an intermediate held in reserve** — a species (a catalyst, an inhibitor) whose concentration builds up slowly and then switches the fast reaction on or off, providing the delay that turns feedback into rhythm rather than runaway. A **dissipative structure** is any ordered, time- or space-varying state (an oscillation, a travelling wave, a convection pattern) that exists only while free energy is dissipated through it.
 :::
 
-The minimal mathematics is the **Lotka–Volterra** scheme, a toy model of two competing intermediates $\mathrm{X}$ and $\mathrm{Y}$ fed by reactants and drained to products: $\mathrm{A \xrightarrow{\;k_1\;} X}$ (rate $ax$), $\mathrm{X + Y \xrightarrow{\;k_2\;} 2X}$ (rate $bxy$, autocatalysis in $\mathrm{X}$), $\mathrm{Y \xrightarrow{\;k_3\;} P}$ (rate $dy$).
+The **Lotka–Volterra** model describes two intermediates with concentrations $x$ and $y$. With a constant feed, $\mathrm{A+X\to 2X}$ supplies $\mathrm X$ at rate $ax$. An interaction $\mathrm{X+Y\to 2Y}$ removes $\mathrm X$ and produces $\mathrm Y$ at equal rates in this elementary example. The general model below allows different effective loss and gain coefficients $b,c$. A final step $\mathrm{Y\to P}$ removes $\mathrm Y$ at rate $dy$.
 
 ::: theorem Lotka–Volterra: a centre and closed orbits {#thm-lv}
 The kinetics
@@ -325,7 +325,7 @@ The saturation law of [[#algo-cycle]] is the same algebra that governs adsorptio
 - Specific acid–base catalysis depends on pH alone; general catalysis involves every acid or base present and is detected by a buffer-concentration dependence at constant pH. The Brønsted law $\log k_\mathrm{HA} \propto \alpha \log K_\mathrm{a}$ ($\alpha \approx 0.3$–$0.8$) measures proton transfer in the transition state.
 - Michaelis–Menten kinetics, $v = v_\text{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])$, is the steady-state rate law of a two-step catalytic cycle with the catalyst conservation law; saturation makes the reaction zero order in substrate.
 - The Lineweaver–Burk plot is for seeing, not for measuring: reciprocal transforms corrupt the error structure. Inhibition types are diagnosed by how $v_\text{max}$ and $K_\mathrm{M}$ move.
-- Autocatalysis, $v = k[\mathrm{C}][\mathrm{A}]$, integrates to the logistic S-curve with an induction period, maximum rate at $[\mathrm{C}] = [\mathrm{A}]_0/2$, and a final burst — the $\mathrm{Mn^{2+}}$-catalysed permanganate–oxalate titration is the laboratory portrait.
+- Autocatalysis, $v = k[\mathrm{C}][\mathrm{A}]$, integrates to the logistic S-curve with an induction period, maximum rate at $[\mathrm{C}] = ([\mathrm{A}]_0+[\mathrm{C}]_0)/2$, then gradual saturation — the $\mathrm{Mn^{2+}}$-catalysed permanganate–oxalate titration is the laboratory portrait.
 - Oscillations need nonlinearity (autocatalysis), a held-back intermediate, and continuous free-energy dissipation far from equilibrium; they stop at equilibrium and never violate the second law.
 - Lotka–Volterra has a centre at $(d/c, a/b)$ with closed orbits (conserved $V$) and small-oscillation period $2\pi/\sqrt{ad}$; real oscillators like the BZ reaction are relaxation oscillators with stable limit cycles, skeletonised by the three-step Oregonator with $\mathrm{HBrO_2}$ as autocatalyst and bromide as the brake.
 :::
@@ -347,7 +347,7 @@ $v = v_\text{max}[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}]) = 4.0\times10^{-4} \
 :::
 
 ::: exercise The autocatalytic maximum {level=1 check="0.1"}
-For the autocatalytic reaction $\mathrm{A + C \rightarrow 2\,C}$ with $[\mathrm{A}]_0 = 0.20\ \mathrm{mol\,dm^{-3}}$ and $[\mathrm{C}]_0 = 0.004\ \mathrm{mol\,dm^{-3}}$, at what catalyst concentration is the rate greatest? (Enter it in $\mathrm{mol\,dm^{-3}}$.)
+For the autocatalytic reaction $\mathrm{A + C \rightarrow 2\,C}$ with $[\mathrm{A}]_0 = 0.196\ \mathrm{mol\,dm^{-3}}$ and $[\mathrm{C}]_0 = 0.004\ \mathrm{mol\,dm^{-3}}$, at what catalyst concentration is the rate greatest? (Enter it in $\mathrm{mol\,dm^{-3}}$.)
 ::: solution
 The rate $k[\mathrm{C}](a-[\mathrm{C}])$ is maximal at $[\mathrm{C}] = a/2 = 0.10\ \mathrm{mol\,dm^{-3}}$, independent of $k$ and of the seed — the inflection of the logistic curve.
 :::
@@ -360,10 +360,10 @@ $\alpha = \dfrac{\log_{10}(8.0\times10^{-3}/2.0\times10^{-4})}{6.0 - 4.0} = \dfr
 :::
 :::
 
-::: exercise Time to 90 % of an autocatalysis {level=2 check="122"}
-For $v = k[\mathrm{C}][\mathrm{A}]$ with $a = 0.100\ \mathrm{mol\,dm^{-3}}$, $c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$ and $k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$, how long until $90\,\%$ of $\mathrm{A}$ is converted? (Enter the time in seconds.)
+::: exercise Time to 90 % product in autocatalysis {level=2 check="122"}
+For $v = k[\mathrm{C}][\mathrm{A}]$ with $a = 0.100\ \mathrm{mol\,dm^{-3}}$, $c_0 = 0.0020\ \mathrm{mol\,dm^{-3}}$ and $k = 0.50\ \mathrm{dm^{3}\,mol^{-1}\,s^{-1}}$, how long until $[\mathrm{C}]$ reaches $0.90a$? (Enter the time in seconds.)
 ::: solution
-From $\dfrac{a - [\mathrm{C}]}{[\mathrm{C}]} = \dfrac{a-c_0}{c_0}e^{-kat}$ with $[\mathrm{C}] = 0.090$: $e^{-kat} = (1/9)/49 = 1/441$, so $t = \ln(441)/(0.050) = 6.089/0.050 = 122\ \mathrm{s}$. Note the asymmetry: the inflection is at $78\ \mathrm{s}$, so most of the reaction happens after the halfway mark.
+From $\dfrac{a - [\mathrm{C}]}{[\mathrm{C}]} = \dfrac{a-c_0}{c_0}e^{-kat}$ with $[\mathrm{C}] = 0.090$: $e^{-kat} = (1/9)/49 = 1/441$, so $t = \ln(441)/(0.050) = 6.089/0.050 = 122\ \mathrm{s}$.
 :::
 :::
 

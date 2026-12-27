@@ -244,7 +244,7 @@ $$
 \abs{\mathbf{F}} = \sqrt{0.21570^{2} + 0.62463^{2}} = 0.66083\,\mathrm{N}, \qquad \theta = \tan^{-1}\frac{0.62463}{0.21570} = 70.95^{\circ}.
 $$
 
-The two forces are $53.13^{\circ}$ apart, so the sum of the magnitudes is not the magnitude of the sum.
+The first force points $53.13^{\circ}$ above the horizontal. The second points straight up, so the angle between them is $36.87^{\circ}$. Adding their magnitudes would overestimate the magnitude of the net force.
 :::
 :::
 

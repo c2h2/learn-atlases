@@ -1,0 +1,90 @@
+{
+  "slug": "starch",
+  "title": "Rice & starch",
+  "full_title": "Rice & starch",
+  "area": "cereal",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "water"
+  ],
+  "next": [],
+  "tagline": "Water inside a grain, a strained noodle and a glossy sauce",
+  "chapters": [
+    {
+      "slug": "rice",
+      "title": "Where did the rice water go?",
+      "summary": "Separate water held by rice from water that escapes a pot or remains outside the grains.",
+      "requires": [
+        "water/ice"
+      ]
+    },
+    {
+      "slug": "slurry",
+      "title": "A smooth cornflour sauce",
+      "summary": "Disperse starch in cool water, then track the swelling of granules in a sauce.",
+      "requires": [
+        "starch/rice"
+      ]
+    },
+    {
+      "slug": "noodle",
+      "title": "The weight of drained noodles",
+      "summary": "Separate absorbed water, lost dry matter and the film of water clinging to noodles.",
+      "requires": [
+        "starch/slurry"
+      ]
+    }
+  ],
+  "summary": "Rice, noodles and a glossy sauce tell three different stories about where water sits among starch granules.",
+  "overview": [
+    "Each dish needs a precise definition of its final weight. Does the measurement include cooking liquid, a surface film, or only the part that stays with the grain after draining? Design the weighing step before interpreting the ratio.",
+    "Starch can also change texture while the scale hardly moves. Compare the cool suspension with the heated sauce. The swollen granules and material released from them change the resistance to flow."
+  ],
+  "outcomes": [
+    "Separate evaporation and uptake.",
+    "Account for free cooking liquid.",
+    "Explain how a slurry prevents dry pockets.",
+    "Relate particle size to occupied volume.",
+    "Correct a noodle yield for clinging water."
+  ],
+  "history": [
+    {
+      "year": 1814,
+      "title": "A blue colour from starch",
+      "detail": "Jean-Jacques Colin and Henri-François Gaultier de Claubry reported the colour produced by iodine in the presence of starch. A change in colour became a useful analytical sign."
+    },
+    {
+      "year": 1833,
+      "title": "Starch becomes sugar",
+      "detail": "Anselme Payen and Jean-François Persoz described diastase from malt. Their work connected starch breakdown with the formation of sugars."
+    },
+    {
+      "year": 1942,
+      "title": "Separating starch fractions",
+      "detail": "Thomas Schoch published an influential fractionation of starch. Studying its components separately helped researchers connect molecular structure with texture."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Gelatinization](https://opentextbc.ca/modernpastryandplateddesserts/chapter/gelatinization/)",
+      "authors": "BCcampus",
+      "note": "Follow the changes in granules during heating."
+    },
+    {
+      "title": "[Types of thickening agents](https://opentextbc.ca/ingredients/chapter/types-of-thickening-agents/)",
+      "authors": "BCcampus",
+      "note": "Compare different starches and other thickeners."
+    },
+    {
+      "title": "[Rice gels and viscosity measurement](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367638/)",
+      "authors": "NARO",
+      "note": "Read an experimental approach to rice texture."
+    },
+    {
+      "title": "[The iodine, iodide and starch complex](https://pmc.ncbi.nlm.nih.gov/articles/PMC10856212/)",
+      "authors": "Molecules",
+      "note": "Explore the origin of the blue colour."
+    }
+  ]
+}

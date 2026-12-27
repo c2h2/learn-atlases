@@ -1,0 +1,93 @@
+{
+  "slug": "proteins",
+  "title": "Custard, tofu & gels",
+  "full_title": "Custard, tofu & gels",
+  "area": "protein",
+  "level": 3,
+  "order": 60,
+  "prerequisites": [
+    "water"
+  ],
+  "next": [
+    "dispersions"
+  ],
+  "tagline": "Networks that trap liquid, release it or bend under a spoon",
+  "chapters": [
+    {
+      "slug": "custard",
+      "title": "A custard that coats a spoon",
+      "summary": "Track egg protein in a diluted custard and distinguish unfolding from network formation.",
+      "requires": [
+        "water/ice"
+      ]
+    },
+    {
+      "slug": "tofu",
+      "title": "Why pressed tofu weighs less",
+      "summary": "Follow solids and water from soy milk to curds, whey and pressed tofu.",
+      "requires": [
+        "proteins/custard"
+      ]
+    },
+    {
+      "slug": "jelly",
+      "title": "A spoon test for jelly",
+      "summary": "Compare soft gels under the same load and separate a material property from sample geometry.",
+      "requires": [
+        "proteins/tofu"
+      ]
+    }
+  ],
+  "summary": "A custard flows, a curd holds water and a jelly yields to pressure. How much can a cook learn by weighing and pressing?",
+  "overview": [
+    "The important step is to keep three questions separate. How much protein is present? How much of it belongs to a network? How much water does that network hold? You can change one of these without changing the others in proportion.",
+    "The final comparison uses flat probes to measure deformation. A block that moves further may simply be taller, or the same force may have been applied over a smaller area. Normalising the readings gives a fairer test."
+  ],
+  "outcomes": [
+    "Calculate protein dilution.",
+    "Relate denaturation to aggregation.",
+    "Balance solids during pressing.",
+    "Convert force into pressure.",
+    "Compare deformation at a fixed stress."
+  ],
+  "history": [
+    {
+      "year": 1926,
+      "title": "Crystalline protein",
+      "detail": "James Sumner reported crystals of the enzyme urease. Work on purified proteins made it possible to distinguish the properties of a particular protein from those of a mixture."
+    },
+    {
+      "year": 1958,
+      "title": "A chain with a sequence",
+      "detail": "Frederick Sanger received the Chemistry Nobel Prize for work on protein structure, particularly insulin. Even proteins with similar overall composition can have different amino acid sequences."
+    },
+    {
+      "year": 1962,
+      "title": "A protein in three dimensions",
+      "detail": "Max Perutz and John Kendrew received the Chemistry Nobel Prize for studies of globular protein structures. A chain folds into a shape, and a change of shape can change its interactions."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Coagulation](https://opentextbc.ca/modernpastryandplateddesserts/chapter/coagulation/)",
+      "authors": "BCcampus",
+      "note": "Compare the ways proteins set in different foods."
+    },
+    {
+      "title": "[The multi-tasking egg](https://annex.exploratorium.edu/cooking/icooks/article_5-03.html)",
+      "authors": "Exploratorium",
+      "note": "Distinguish the roles of proteins and emulsifiers in eggs."
+    },
+    {
+      "title": "On Food and Cooking",
+      "authors": "Harold McGee",
+      "note": "Look up the sections on eggs, soy foods and gelatin.",
+      "year": 2004
+    },
+    {
+      "title": "[Four steps to food safety](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)",
+      "authors": "FoodSafety.gov",
+      "note": "Use official cooking guidance for actual food preparation."
+    }
+  ]
+}

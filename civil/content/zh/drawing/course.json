@@ -1,0 +1,66 @@
+{
+  "title": "读懂图纸",
+  "full_title": "读懂图纸与场地标高",
+  "tagline": "从缩印的平面图、倾斜的场地到错落的屋顶",
+  "summary": "从图示比例尺还原尺寸，求出小路的坡度，再画出剖切面揭示的轮廓。",
+  "overview": [
+    "测绘记录建筑在某一时刻的状态，图纸则选取其中一部分。即使绘图严谨，缩放图纸、更换高程基准或漏掉屋顶高差，都会使读图者产生误解。",
+    "拿一支铅笔，调节滑块前先画下预测的结果，标出必须假定的尺寸。以后分析窗景和比较平面布局时，也可沿用这一方法。"
+  ],
+  "outcomes": [
+    "用图示比例尺校正缩印图纸。",
+    "区分长度比例和面积比例。",
+    "从两个标高求出有方向的坡度。",
+    "定位剖切面，辨认它穿过的门窗洞口。"
+  ],
+  "chapters": [
+    {
+      "title": "缩印的平面图可信吗？",
+      "summary": "还原图纸缩放前的长度，检验副本有没有变形。"
+    },
+    {
+      "title": "小路有多陡？",
+      "summary": "用标高点和等高线绘制纵断面，辨认基准改变带来的影响。"
+    },
+    {
+      "title": "剖切面穿过哪里？",
+      "summary": "在平面图上移动剖切线，读出屋顶高差和墙上的洞口。"
+    }
+  ],
+  "history": [
+    {
+      "title": "帕拉第奥在威尼斯出版著作",
+      "detail": "《建筑四书》把平面图和立面图纳入对建筑的论述。"
+    },
+    {
+      "title": "建筑实测档案",
+      "detail": "美国历史建筑调查启动，通过图纸、照片和文字记录建筑。"
+    },
+    {
+      "title": "系统地形测图计划",
+      "detail": "美国地质调查局启动美国本土相连地区的1∶24000地形测图计划。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[《建筑四书》](https://www.metmuseum.org/art/collection/search/591828)",
+      "authors": "The Metropolitan Museum of Art",
+      "note": "查阅1570年威尼斯版的馆藏记录。"
+    },
+    {
+      "title": "[历史建筑测绘制图指南](https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf)",
+      "authors": "National Park Service",
+      "note": "对照实测平面图、立面图和剖面图。"
+    },
+    {
+      "title": "[什么是地形图？](https://www.usgs.gov/faqs/what-a-topographic-map)",
+      "authors": "US Geological Survey",
+      "note": "了解等高线怎样表达高程和陡缓。"
+    },
+    {
+      "title": "[1∶24000地形测图计划](https://www.usgs.gov/faqs/when-was-124000-scale-topographic-map-series-united-states-and-its-territories-completed)",
+      "authors": "US Geological Survey",
+      "note": "查阅该系列地图的编制历程。"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "色彩管理与调色",
+  "full_title": "色彩管理与调色",
+  "tagline": "从曝光值到连续统一的镜头组",
+  "chapters": [
+    {
+      "title": "先平均光量再编码",
+      "summary": "比较线性光混合与幂函数编码后的混合。"
+    },
+    {
+      "title": "场景参照的曝光阶梯",
+      "summary": "按档位移动灰卡曝光，观察高光余量。"
+    },
+    {
+      "title": "读懂波形图",
+      "summary": "把画面水平位置与亮度对应到示波器上的轨迹。"
+    },
+    {
+      "title": "匹配相邻镜头",
+      "summary": "平衡中性块，检查残余偏色，再进行风格调色。"
+    },
+    {
+      "title": "风格调色中保护灯光",
+      "summary": "弯曲高光曲线，保持暗部层次。"
+    }
+  ],
+  "summary": "把发光体从场景数值一路追到显示端。利用测试色块和示波器区分技术失配与创作选择。",
+  "overview": [
+    "光量可以在图像编码前相加，信号中等间隔的亮度级未必代表等量的光增幅。混合测试色块，建立曝光阶梯，标明每次测量所在的数值域。",
+    "先匹配灯塔在两个角度下的外观，再塑造高光。示波器能显示大量数值的分布，小车交出灯芯后是否仍应显得温暖，则要连起来看才能判断。"
+  ],
+  "outcomes": [
+    "比较编码平均与线性平均。",
+    "计算高光余量。",
+    "在波形图上定位色块。",
+    "校正测得的偏色。",
+    "塑造高光响应并检查截断。"
+  ],
+  "history": [
+    {
+      "title": "共同图像格式",
+      "detail": "国际电信联盟在五月批准 BT.709 第四版。共同的 1920 × 1080 图像格式提醒我们，讨论显示时要统一采样几何与色彩定义。"
+    },
+    {
+      "title": "共享色彩流程",
+      "detail": "美国电影艺术与科学学院发布用于制作和归档的 ACES 1.0。跨部门保持场景数值的含义，与为特定显示设备选择风格，是两项不同工作。"
+    },
+    {
+      "title": "高动态范围电视",
+      "detail": "国际电联公布用于高动态范围电视的 BT.2100。要让观众按创作意图评价高光，就需指明调色画面的显示路径。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[高清电视和通用图像格式](https://www.itu.int/itunews/issue/2001/02/hdtv.html)",
+      "authors": "International Telecommunication Union",
+      "note": "查找 BT.709 第四版的批准时间与图像尺寸。"
+    },
+    {
+      "title": "[学院色彩编码系统的发布](https://www.oscars.org/news/academy-launches-aces-global-digital-production-and-archiving-standard)",
+      "authors": "Academy of Motion Picture Arts and Sciences",
+      "note": "找出统一色彩系统旨在解决的制作问题。"
+    },
+    {
+      "title": "[输出变换](https://docs.acescentral.com/system-components/output-transforms/)",
+      "authors": "ACES Documentation",
+      "note": "追踪从场景描述到指定显示设备的流程。"
+    },
+    {
+      "title": "[高动态范围电视](https://www.itu.int/en/mediacentre/Pages/2016-PR27.aspx)",
+      "authors": "International Telecommunication Union",
+      "note": "辨认观看目标描述中发生的变化。"
+    }
+  ]
+}

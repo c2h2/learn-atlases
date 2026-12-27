@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <defs>
+    <pattern id="spongy" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 0L6 6L12 1L17 11L8 17L6 6L0 8" stroke="#ba8963" stroke-width="1.5" opacity=".36"/>
+    </pattern>
+    <g id="femur">
+      <path id="f" d="M111 21L108 54C105 82 76 79 72 119Q69 150 104 151Q124 153 137 134Q149 111 165 132Q182 156 209 148Q240 140 230 107Q226 92 211 79Q192 62 191 21Z" fill="#ffe6b9" stroke="#986b51" stroke-width="3"/>
+      <path d="M125 22L119 66C108 94 86 94 84 115Q80 140 105 139Q126 137 131 121Q146 90 171 122Q192 147 214 125Q230 107 197 85Q177 67 178 20Z" fill="url(#spongy)"/>
+    </g>
+    <g id="tibia">
+      <path d="M107 277Q119 240 89 212Q69 196 77 175L124 172L150 162L169 172L226 169Q238 194 211 211Q187 237 193 277Z" stroke="#986b51" stroke-width="3" fill="#ffe6b9"/>
+      <path d="M123 272Q134 227 96 205L88 187L146 175L217 184Q216 199 190 215Q173 247 181 271Z" fill="url(#spongy)"/>
+      <path d="M237 275Q220 226 237 212Q252 201 245 191Q242 179 230 183Q210 195 217 220L218 275Z" fill="#ffe6b9" stroke="#986b51" stroke-width="3"/>
+    </g>
+  </defs>
+  <g transform="translate(17 0)">
+    <path d="M89 66Q52 120 61 179L98 238L200 226L241 174Q255 127 211 66Z" stroke="#bc706d" stroke-width="8" fill="#c2e5e3"/>
+    <use href="#femur"/><use href="#tibia" transform=""/>
+    <path d="M72 127Q77 164 113 155Q126 153 138 133M79 173L122 169L140 161" stroke="#42948c" stroke-width="10"/>
+    <path d="M65 147L99 165L63 170Z" fill="#9877a2" stroke="#665979" stroke-width="2"/>
+    <path d="M164 130Q187 165 219 148Q235 141 234 116M165 166L225 165" stroke="#42948c" stroke-width="10"/><path d="M239 144L204 160L240 168Z" fill="#9877a2" stroke="#665979" stroke-width="2"/>
+    <path d="M135 96L168 167M165 99L137 166" stroke="#7a877f" stroke-width="9" opacity=".85"/>
+  </g>
+  <g transform="translate(323 0)">
+    <path d="M89 66Q52 120 61 179L98 238L200 226L241 174Q255 127 211 66Z" stroke="#bc706d" stroke-width="8" fill="#c2e5e3"/>
+    <use href="#femur"/><use href="#tibia" transform="translate(-6 -5) rotate(-6 150 167)"/>
+    <path d="M72 127Q77 164 113 155Q126 153 138 133M79 173L122 169L140 161" stroke="#42948c" stroke-width="10"/>
+    <path d="M65 147L99 165L63 170Z" fill="#9877a2" stroke="#665979" stroke-width="2"/>
+    <path d="M175 140L183 145L188 143L199 149L205 147L211 149L219 143L223 147L232 130" stroke="#578f87" stroke-width="4"/><path d="M232 126L249 150L223 142M217 157L247 149L221 178" stroke="#986b51" stroke-width="2.4" fill="#e8b36f"/><path d="M169 166L190 164L200 157L210 161" stroke="#578f87" stroke-width="4"/><path d="M245 103Q268 132 249 182" stroke="#d77a68" stroke-width="12"/>
+    <path d="M135 96L168 167M165 99L137 166" stroke="#7a877f" stroke-width="9" opacity=".85"/>
+  </g>
+  <path d="M317 29V265" stroke="#196860" stroke-dasharray="4 6" opacity=".4"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M46 83L114 156" stroke="#12635f" stroke-width="1.6"/><circle cx="46" cy="83" r="15"/><text x="46" y="89" stroke="none" fill="white">1</text>
+    <path d="M293 227L248 158" stroke="#12635f" stroke-width="1.6"/><circle cx="293" cy="227" r="15"/><text x="293" y="233" stroke="none" fill="white">2</text>
+    <path d="M599 65L521 155" stroke="#12635f" stroke-width="1.6"/><circle cx="599" cy="65" r="15"/><text x="599" y="71" stroke="none" fill="white">3</text>
+    <path d="M598 235L558 151" stroke="#12635f" stroke-width="1.6"/><circle cx="598" cy="235" r="15"/><text x="598" y="241" stroke="none" fill="white">4</text>
+  </g>
+</svg>

@@ -1,0 +1,412 @@
+{
+  "slug": "civil",
+  "lesson_labs": true,
+  "name": "Civil Engineering & Architecture Atlas",
+  "name_zh": "土木工程与建筑学图谱",
+  "card_name": "Civil Engineering & Architecture Atlas",
+  "card_name_zh": "土木工程与建筑学图谱",
+  "desc": "Read a drawing, trace a load and test a design. Interactive studies in architecture, structures, soil, water, daylight and transport, with a studio on adapting an old market hall.",
+  "desc_zh": "从读图、追踪传力路径到检验设计方案，以交互模型学习建筑、结构、土体、水、采光和交通，最后完成旧市场大厅的改造设计课。",
+  "card_desc": "Explore buildings and cities through plans, courtyards, trusses, soil, drainage, daylight and transport. Bring the ideas together in a studio on converting a market hall.",
+  "card_desc_zh": "从平面图、庭院和桁架入手，探索土体、排水、采光与交通如何影响建筑和城市，最后在旧市场大厅的改造设计课中综合运用所学。",
+  "lede": "Where should the entrance go? How does a roof load reach the ground? What happens to the rain that lands on it? Start with a measured drawing and work up to a proposal for an old market hall. Each chapter pairs a drawing you can change with worked examples and practice.",
+  "lede_zh": "入口设在哪里？屋面的荷载怎样传到地基？落在屋顶的雨水流向何处？从测绘图出发，一步步为一座旧市场大厅提出改造方案。每章都有可动手调节的图、例题和练习。",
+  "foot": "a hands-on introduction to the design of buildings and civil infrastructure. The models are for study only.",
+  "foot_zh": "通过交互图学习建筑和基础设施设计。模型仅供教学使用。",
+  "about_lede": "Follow a project from the first site sketch to the choice between extending a building and reusing its shell. Read a plan beside its section, make a prediction, then change one dimension in the Lab. The examples are idealised teaching studies. Real projects require site evidence, local requirements and qualified professional review.",
+  "about_lede_zh": "从第一张场地草图到扩建与利用既有建筑之间的取舍，跟随项目推进。对照平面图和剖面图，先作预测，再到实验室调节一个尺寸。例题采用理想化的教学模型，实际工程须依据现场资料、当地规定和专业审查。",
+  "timeline_desc": "Selected buildings, drawings, publications and public works from the courses.",
+  "timeline_desc_zh": "课程涉及的建筑、图纸、著作和公共工程选录。",
+  "timeline_title": "A history of buildings and infrastructure",
+  "timeline_title_zh": "建筑与基础设施简史",
+  "timeline_lede": "Read across disciplines. A survey can change what gets recorded, a new material can change a room, and a new transport link can change a district. Each date links to the relevant course.",
+  "timeline_lede_zh": "跨学科阅读这些节点。一次测绘会改变留存的资料，一种材料会改变房间的形态，一条交通线则可能改变一个片区。每个年代都链接到相关课程。",
+  "sources": "Course pages link to archive records, museums, open textbooks and technical references. Historical cases are identified by name. Dimensions, demands, rates and emission factors in the design exercises are invented for comparison unless a source is given. They carry no design or compliance authority.",
+  "sources_zh": "课程页列出档案、博物馆、开放教材与技术资料的链接，历史案例均注明名称。除另有出处外，设计练习中的尺寸、需求量、速率和排放因子均为便于比较而设的假定值，不能用作工程设计或合规判定的依据。",
+  "brand": "<path d=\"M1 12H37M4 12Q19 -7 34 12\" fill=\"none\" stroke=\"var(--a-frame)\" stroke-width=\"1.7\"/><path d=\"M10 6V12M19 3V12M28 6V12\" stroke=\"var(--rule-2)\" stroke-width=\"1.4\"/><circle cx=\"4\" cy=\"12\" r=\"2.7\" fill=\"var(--a-climate)\"/><circle cx=\"19\" cy=\"3\" r=\"2.7\" fill=\"var(--a-space)\"/><circle cx=\"34\" cy=\"12\" r=\"2.7\" fill=\"var(--a-movement)\"/>",
+  "levels": {
+    "labels": [
+      "Observation",
+      "Analysis",
+      "Systems",
+      "Design studio"
+    ],
+    "labels_zh": [
+      "观察",
+      "分析",
+      "系统",
+      "设计课"
+    ],
+    "filter": "Study stage",
+    "filter_zh": "学习阶段",
+    "any": "All stages",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    600,
+    650,
+    700,
+    750
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推导"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Definitions and design principles from the atlas, linked to the lessons.",
+      "图谱中的定义和设计原理，附课文链接。"
+    ],
+    "page_lede": [
+      "Find the exact statement of a principle, then follow its link for the assumptions, worked cases and drawings.",
+      "查阅原理的完整表述，点击链接阅读适用条件、例题和图解。"
+    ],
+    "about_definition": [
+      "Terms and quantities used on drawings and in calculations.",
+      "图纸与计算中的术语和物理量。"
+    ],
+    "about_theorem": [
+      "A relationship between quantities or a test of a design idea, with the assumptions made explicit.",
+      "说明变量之间的关系或设计构思的检验方法，并列明假设条件。"
+    ],
+    "about_example": [
+      "A short design problem with the reasoning shown step by step.",
+      "用小型设计问题逐步展示推理过程。"
+    ],
+    "about_intuition": [
+      "A way to picture what a change in the drawing will do.",
+      "通过直观图景预测改动图纸的效果。"
+    ],
+    "report": [
+      "If you find an error, please report it on %s with the chapter and the name of the principle, example or exercise.",
+      "如发现错误，请在 %s 上反馈，注明章节和原理、例题或习题的名称。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "drawing",
+      "palette": "foundations",
+      "label": "Survey and drawing",
+      "blurb": "Recover lengths, levels and hidden shapes from a drawing.",
+      "label_zh": "测绘与制图",
+      "blurb_zh": "从图纸中读出长度、标高和看不见的形体。"
+    },
+    {
+      "key": "space",
+      "palette": "algebra",
+      "label": "Architecture and use",
+      "blurb": "Compare built precedents and follow the people who use a room.",
+      "label_zh": "建筑与使用",
+      "blurb_zh": "比较建筑实例，追踪人们在房间中的活动。"
+    },
+    {
+      "key": "frame",
+      "palette": "analysis",
+      "label": "Structural mechanics",
+      "blurb": "Follow forces through a frame and explain how members deform.",
+      "label_zh": "结构力学",
+      "blurb_zh": "追踪框架中的力，解释构件为何变形。"
+    },
+    {
+      "key": "ground",
+      "palette": "probability",
+      "label": "Ground and foundations",
+      "blurb": "Distinguish water pressure, soil stress and settlement.",
+      "label_zh": "岩土与基础",
+      "blurb_zh": "区分水压力、土中应力与沉降。"
+    },
+    {
+      "key": "water",
+      "palette": "geometry",
+      "label": "Urban water",
+      "blurb": "Track a storm from a roof to a pipe and a storage tank.",
+      "label_zh": "城市水系统",
+      "blurb_zh": "从屋顶、管道到调蓄池，追踪一场雨。"
+    },
+    {
+      "key": "climate",
+      "palette": "applied",
+      "label": "Light and heat",
+      "blurb": "Use a section to study shade, visible sky and heat loss.",
+      "label_zh": "光与热",
+      "blurb_zh": "用剖面图研究遮阳、可见天空与热损失。"
+    },
+    {
+      "key": "movement",
+      "palette": "discrete",
+      "label": "Transport and urban design",
+      "blurb": "Connect street space and public transport to the reuse of a city block.",
+      "label_zh": "交通与城市设计",
+      "blurb_zh": "把街道空间和公共交通与街区改造联系起来。"
+    }
+  ],
+  "widgets": [
+    "scale",
+    "grade",
+    "section",
+    "court",
+    "arcade",
+    "bays",
+    "schedule",
+    "route",
+    "sight",
+    "strip",
+    "reaction",
+    "truss",
+    "tension",
+    "bending",
+    "sag",
+    "overburden",
+    "footing",
+    "settlement",
+    "runoff",
+    "continuity",
+    "storage",
+    "shade",
+    "sky",
+    "wall",
+    "street",
+    "headway",
+    "walk",
+    "mass",
+    "carbon",
+    "phasing"
+  ],
+  "lab_groups": {
+    "draft": "Reading drawings",
+    "heritage": "Historical forms",
+    "rooms": "Designing rooms",
+    "equilibrium": "Forces and equilibrium",
+    "stiffness": "Members and stiffness",
+    "subsoil": "Soil and settlement",
+    "water": "Rain and storage",
+    "envelope": "Daylight and walls",
+    "city": "Streets and transit",
+    "studio": "Market hall studio"
+  },
+  "lab_groups_zh": {
+    "draft": "读图",
+    "heritage": "历史建筑形态",
+    "rooms": "房间设计",
+    "equilibrium": "力与平衡",
+    "stiffness": "构件与刚度",
+    "subsoil": "土体与沉降",
+    "water": "雨水与调蓄",
+    "envelope": "采光与墙体",
+    "city": "街道与公共交通",
+    "studio": "市场大厅设计课"
+  },
+  "paths": {
+    "whole": [
+      "From sketch to studio",
+      [
+        "drawing",
+        "precedents",
+        "rooms",
+        "loads",
+        "members",
+        "soil",
+        "rain",
+        "facade",
+        "streets",
+        "reuse"
+      ]
+    ],
+    "building": [
+      "Architecture and light",
+      [
+        "drawing",
+        "precedents",
+        "rooms",
+        "facade"
+      ]
+    ],
+    "structure": [
+      "From roof to ground",
+      [
+        "drawing",
+        "loads",
+        "members",
+        "soil"
+      ]
+    ],
+    "district": [
+      "A walk in the rain",
+      [
+        "drawing",
+        "rain",
+        "streets"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "whole": "从草图到设计课",
+    "building": "建筑与光",
+    "structure": "从屋顶到地基",
+    "district": "雨中漫步"
+  },
+  "courses": [
+    {
+      "slug": "drawing",
+      "title": "Reading Drawings",
+      "full_title": "Reading Drawings and Ground Levels",
+      "area": "drawing",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "precedents",
+        "loads",
+        "rain",
+        "streets"
+      ]
+    },
+    {
+      "slug": "precedents",
+      "title": "Built Precedents",
+      "full_title": "Courts, Arches and Exhibition Halls",
+      "area": "space",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "drawing"
+      ],
+      "next": [
+        "rooms"
+      ]
+    },
+    {
+      "slug": "rooms",
+      "title": "Rooms and Routes",
+      "full_title": "Planning Rooms, Routes and Views",
+      "area": "space",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "precedents"
+      ],
+      "next": [
+        "facade",
+        "reuse"
+      ]
+    },
+    {
+      "slug": "loads",
+      "title": "Load Paths",
+      "full_title": "Load Paths from Floors to Trusses",
+      "area": "frame",
+      "level": 1,
+      "order": 40,
+      "prerequisites": [
+        "drawing"
+      ],
+      "next": [
+        "members",
+        "soil"
+      ]
+    },
+    {
+      "slug": "members",
+      "title": "Structural Members",
+      "full_title": "Stretching, Bending and Deflection",
+      "area": "frame",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "loads"
+      ],
+      "next": [
+        "reuse"
+      ]
+    },
+    {
+      "slug": "soil",
+      "title": "Soil and Footings",
+      "full_title": "Stress, Footings and Settlement",
+      "area": "ground",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "loads"
+      ],
+      "next": [
+        "reuse"
+      ]
+    },
+    {
+      "slug": "rain",
+      "title": "Rain and Flow",
+      "full_title": "Rainfall, Pipe Flow and Storage",
+      "area": "water",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "drawing"
+      ],
+      "next": [
+        "reuse"
+      ]
+    },
+    {
+      "slug": "facade",
+      "title": "Light and Heat",
+      "full_title": "Sun, Sky and Heat at the Façade",
+      "area": "climate",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "rooms"
+      ],
+      "next": [
+        "reuse"
+      ]
+    },
+    {
+      "slug": "streets",
+      "title": "Streets and Transit",
+      "full_title": "Street Space, Transit and Access",
+      "area": "movement",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "drawing"
+      ],
+      "next": [
+        "reuse"
+      ]
+    },
+    {
+      "slug": "reuse",
+      "title": "Reuse Studio",
+      "full_title": "Design Studio for an Old Market Hall",
+      "area": "movement",
+      "level": 4,
+      "order": 100,
+      "prerequisites": [
+        "rooms",
+        "members",
+        "soil",
+        "rain",
+        "facade",
+        "streets"
+      ],
+      "next": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "confectionery",
+  "title": "Sugar & chocolate",
+  "full_title": "Sugar & chocolate",
+  "area": "sugar",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "water"
+  ],
+  "next": [],
+  "tagline": "Clear syrup, smooth chocolate and a browned crust",
+  "chapters": [
+    {
+      "slug": "syrup",
+      "title": "When syrup starts to crystallise",
+      "summary": "Use a solubility limit to distinguish a clear supersaturated syrup from its equilibrium state.",
+      "requires": [
+        "water/ice"
+      ]
+    },
+    {
+      "slug": "chocolate",
+      "title": "The snap of tempered chocolate",
+      "summary": "Study the crystal seeds in a chocolate blend and why a heat balance alone cannot predict gloss.",
+      "requires": [
+        "confectionery/syrup"
+      ]
+    },
+    {
+      "slug": "brown",
+      "title": "A brown crust and a dark caramel",
+      "summary": "Separate the roles of amino groups, reducing sugars and a dry surface in browning.",
+      "requires": [
+        "confectionery/chocolate"
+      ]
+    }
+  ],
+  "summary": "Sugar crystals can make a syrup gritty, while a selected crystal form gives chocolate its clean snap.",
+  "overview": [
+    "Follow what is available to crystallise and what actually does so. A clear syrup can temporarily contain more dissolved sugar than an equilibrium calculation allows. In chocolate the form of the crystal matters as well as its mass.",
+    "The course ends with a contrast between two brown foods. To explain the crust on bread and the colour of caramel, first identify the reactants and then ask what surface moisture does to the energy budget."
+  ],
+  "outcomes": [
+    "Find the saturated and excess portions of sugar.",
+    "Distinguish nucleation from growth.",
+    "Estimate the seed fraction in a chocolate blend.",
+    "Name the reactants in Maillard browning.",
+    "Estimate the energy needed to dry a surface."
+  ],
+  "history": [
+    {
+      "year": 1912,
+      "title": "Amino compounds and sugars",
+      "detail": "Louis-Camille Maillard described reactions between amino acids and sugars. His name is now attached to a family of reactions important to cooked flavours and colour."
+    },
+    {
+      "year": 1966,
+      "title": "Cocoa butter crystal forms",
+      "detail": "R. L. Wille and E. S. Lutton published a six-form classification of cocoa butter. The form numbers used by chocolate makers help them describe the effect of tempering."
+    },
+    {
+      "year": 1984,
+      "title": "A kitchen science reference",
+      "detail": "Harold McGee published the first edition of On Food and Cooking. The book brought the chemistry of familiar ingredients into the home kitchen."
+    }
+  ],
+  "references": [
+    {
+      "title": "[What is sugar?](https://www.exploratorium.edu/explore/cooking/sugar)",
+      "authors": "Exploratorium",
+      "note": "Read about dissolved sugar and crystal formation."
+    },
+    {
+      "title": "[Chocolate tempering](https://www.acs.org/content/dam/acsorg/events/culinary-chemistry/Slides/2017-02-09-tempering-chocolate-slides.pdf)",
+      "authors": "American Chemical Society",
+      "note": "Look for the contrast between crystal forms and bloom."
+    },
+    {
+      "title": "[The Maillard reaction turns 100](https://cen.acs.org/articles/90/i40/Maillard-Reaction-Turns-100.html)",
+      "authors": "Chemical & Engineering News",
+      "note": "See how the original observation grew into a field of food chemistry."
+    },
+    {
+      "title": "[Caramelisation and caramels](https://annex.exploratorium.edu/cooking/candy/caramels-story.html)",
+      "authors": "Exploratorium",
+      "note": "Compare the role of heat in different sweets."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require __DIR__ . '/inc/bootstrap.php';
+require __DIR__ . '/inc/glp1/guide.php';
 
 $slug = preg_replace('/[^a-z0-9-]/', '', strtolower((string)($_GET['p'] ?? '')));
 $p = $slug !== '' ? atlas_get($slug) : null;
@@ -179,6 +180,9 @@ if (!empty($seq['cyclic'])) $chainBits[] = t('cyclic');
       <h1 class="page-title"><?= h($p['name']) ?></h1>
       <?php if ($alt): ?><span class="alt-name" lang="en"><?= h($alt) ?></span><?php endif; ?>
       <p class="tagline"><?= h($p['tagline'] ?? '') ?></p>
+      <?php if (in_array($slug, array_column(glp_rows('medicines'), 1), true)): ?>
+        <p><a href="<?= h(url('glp1.php') . '#drug-' . $slug) ?>"><?= h(t('Find this medicine in the GLP-1 special')) ?> ↗</a></p>
+      <?php endif; ?>
       <?php if ($brandNames || !empty($p['aliases'])): ?>
         <p class="aka">
           <?php if ($brandNames): ?><?= h(t('Sold as %s.', implode(list_sep(), $brandNames))) ?><?php endif; ?>

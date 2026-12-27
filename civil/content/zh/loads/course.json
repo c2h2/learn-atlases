@@ -1,0 +1,66 @@
+{
+  "title": "传力路径",
+  "full_title": "从楼面到桁架的传力路径",
+  "tagline": "把楼面荷载换算成反力和杆件内力",
+  "summary": "在纸上逐层拆解一座屋盖，从分布在表面上的重量推算到三角框架中传递的力。",
+  "overview": [
+    "每个模型都需要边界。取楼板为研究对象，梁提供支承。取梁为研究对象，楼板向它施加荷载。某个力在整体图中消失，隔离节点时又会出现。",
+    "每章都改变一次边界并检查平衡。例题有意略去分项系数、连接构造和稳定性验算，用来解释传力路径，不能据此判定真实结构的承载力。"
+  ],
+  "outcomes": [
+    "把均布面荷载换算为线荷载。",
+    "画出简支梁上的外力。",
+    "用力矩平衡求支座反力。",
+    "求出三角桁架各杆的轴力。"
+  ],
+  "chapters": [
+    {
+      "title": "这块楼面由哪根梁分担？",
+      "summary": "用单向板跨中线划分分担带，把面荷载换算为线荷载。"
+    },
+    {
+      "title": "小车过梁",
+      "summary": "移动作用力，列出力矩平衡式，寻找最大弯矩所在的位置。"
+    },
+    {
+      "title": "屋顶越平，拉力为何越大？",
+      "summary": "分解铰节点的力，比较跨度相同的三角桁架。"
+    }
+  ],
+  "history": [
+    {
+      "title": "塞文河上的铁拱",
+      "detail": "英国什罗普郡架起铁桥，拱肋清楚地展示从桥面到桥台的传力路线。"
+    },
+    {
+      "title": "惠普尔的桥梁专著",
+      "detail": "惠普尔出版桥梁建造专著，把力学计算与铁桥、木桥构造放在一起讨论。"
+    },
+    {
+      "title": "福斯桥通车",
+      "detail": "苏格兰这座铁路桥用悬臂和三角形钢构架跨越福斯湾。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[结构荷载与加载体系](https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_%28Udoeyo%29/01%253A_Chapters/1.02%253A_Structural_Loads_and_Loading_System)",
+      "authors": "Felix Udoeyo",
+      "note": "查阅单向楼板的荷载分担面积图解。"
+    },
+    {
+      "title": "[工程静力学](https://engineeringstatics.org/pdf/statics.pdf)",
+      "authors": "Dan Baker & William Haynes",
+      "note": "分析更大构架前先学习平衡与桁架章节。"
+    },
+    {
+      "title": "[铁桥的保护](https://www.english-heritage.org.uk/about/search-news/iron-bridge-conservation-announced/)",
+      "authors": "English Heritage",
+      "note": "观察拱肋和桥面的关系。"
+    },
+    {
+      "title": "[福斯桥资料](https://www.theforthbridges.org/about-the-forth-bridges/forth-bridge/forth-bridge-facts-figures/)",
+      "authors": "The Forth Bridges",
+      "note": "比较大型铁路结构与三杆简化模型。"
+    }
+  ]
+}

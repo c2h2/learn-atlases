@@ -1,0 +1,102 @@
+{
+  "slug": "rooms",
+  "title": "Room Acoustics",
+  "full_title": "Direct Sound, Reflections and Reverberation",
+  "area": "acoustics",
+  "level": 4,
+  "order": 90,
+  "prerequisites": [
+    "instruments"
+  ],
+  "tagline": "Move a seat, trace a reflection and estimate the tail of a sound",
+  "summary": "Trace sound from a source to a listener through free space and along reflected paths. Estimate how long the total energy lingers.",
+  "overview": [
+    "A seat in a concert hall receives a direct wave, a few strong early reflections and a dense succession of later arrivals. A different model helps with each part. We start with the direct wave from a compact source and follow the energy as it spreads.",
+    "A mirror image across a wall gives a reflected path and a delay. Once individual paths become too numerous to count, a statistical model takes over. You will use the volume and absorption of a room to estimate its decay time and see when that estimate becomes doubtful."
+  ],
+  "outcomes": [
+    "Compute the separate distance laws for pressure and intensity.",
+    "Construct a specular reflection by the image-source method.",
+    "Convert path difference to time delay and frequency-dependent phase.",
+    "Estimate reverberation by frequency band and explain the assumptions behind Sabine’s formula."
+  ],
+  "chapters": [
+    {
+      "slug": "distance",
+      "title": "Twice as far from the source",
+      "summary": "Follow the same acoustic power through successively larger spheres and calculate the direct level.",
+      "requires": [
+        "sound/levels",
+        "instruments/resonance"
+      ]
+    },
+    {
+      "slug": "reflection",
+      "title": "The sound that takes a detour",
+      "summary": "Reflect the source in a wall, find the extra travel time and predict the first cancellation.",
+      "requires": [
+        "rooms/distance",
+        "sound/cycles"
+      ]
+    },
+    {
+      "slug": "decay",
+      "title": "When the source falls silent",
+      "summary": "Follow a 60 dB decay and estimate how absorption changes it in a diffuse room.",
+      "requires": [
+        "rooms/reflection"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1900,
+      "title": "Symphony Hall opens in Boston",
+      "detail": "Boston’s Symphony Hall opens after Sabine applies his investigations of reverberation to its design.",
+      "people": [
+        "Wallace C. Sabine"
+      ]
+    },
+    {
+      "year": 1930,
+      "title": "Rooms with more absorption",
+      "detail": "Eyring’s paper on reverberation in highly absorbing rooms gives a model based on the energy retained at successive reflections.",
+      "people": [
+        "Carl F. Eyring"
+      ]
+    },
+    {
+      "year": 1962,
+      "title": "Comparing concert halls",
+      "detail": "Music, Acoustics and Architecture puts descriptions of concert halls, measurements and listening judgements side by side.",
+      "people": [
+        "Leo Beranek"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Fundamentals of Room Acoustics](https://phys.libretexts.org/Bookshelves/Waves_and_Acoustics/Acoustics/01%3A_Fundamentals/1.02%3A_Fundamentals_of_Room_Acoustics)",
+      "authors": "Physics LibreTexts",
+      "note": "Study the definition of decay time and the absorption estimate."
+    },
+    {
+      "title": "[The History of Symphony Hall](https://www.bso.org/symphony-hall/about/history)",
+      "authors": "Boston Symphony Orchestra",
+      "note": "Read how research into reverberation met architectural design."
+    },
+    {
+      "title": "[Music, Acoustics and Architecture](https://www.si.edu/object/music-acoustics-architecture%3Asiris_sil_25719)",
+      "authors": "Leo Beranek",
+      "note": "Use the catalogue entry to locate a comparative study of halls."
+    },
+    {
+      "title": "[Sound](https://openstax.org/books/university-physics-volume-1/pages/17-summary)",
+      "authors": "OpenStax",
+      "note": "Review the relations between power, intensity and level."
+    }
+  ],
+  "next": [
+    "digital"
+  ]
+}

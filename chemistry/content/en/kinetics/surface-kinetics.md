@@ -115,7 +115,7 @@ Invert the isotherm for the pressure: $p = \theta/[K(1 - \theta)]$, so
 $$
 p(\theta = 0.99) = \frac{0.99}{0.25 \times 0.01} = 3.96\times10^{2}\ \mathrm{kPa}.
 $$
-Ninety-nine per cent coverage costs a thousand times the pressure of fifty per cent — saturation is jealous of its last percent. For the temperature change, integrate the van 't Hoff equation between $300$ and $350\ \mathrm{K}$:
+Ninety-nine per cent coverage requires 99 times the pressure for half coverage. For the temperature change, integrate the van 't Hoff equation between $300$ and $350\ \mathrm{K}$:
 $$
 \ln\frac{K(350)}{K(300)} = -\frac{\Delta_\mathrm{ads} H}{R}\left(\frac{1}{350} - \frac{1}{300}\right)
 = \frac{60\,000}{8.314}\times\left(-4.762\times10^{-4}\right) = -3.44,

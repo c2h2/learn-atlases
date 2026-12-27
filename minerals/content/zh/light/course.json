@@ -1,0 +1,84 @@
+{
+  "title": "光与琢型",
+  "full_title": "琢磨宝石中的光路",
+  "tagline": "追踪光线穿过宝石",
+  "summary": "重建包裹体的视深度，追踪亭部刻面处的光线，用棱楔分开色光。研究刻面宝石的质量与弧面宝石上移动的光带。",
+  "overview": [
+    "透明宝石里可见的小点看似比实际更接近表面。有些光线离开宝石，有些在内部反射，不同颜色的光路也略有差别。每次研究一个表面，逐步理清几何关系。",
+    "做完光线实验，再比较两种描述宝石的方法。几何模型用体积和密度把毫米与克拉联系起来。移动的光带或星光则把弧面形状和细小包裹体的方向联系起来。"
+  ],
+  "outcomes": [
+    "用折射定位透明材料中的虚像。",
+    "区分漏光、掠射出射和全内反射。",
+    "预测棱楔的色散与选择性反射。",
+    "把理想化体积换算成以克拉计的质量。",
+    "将猫眼和星光联系到包裹体方向。"
+  ],
+  "chapters": [
+    {
+      "title": "包裹体为什么看起来较浅",
+      "summary": "把穿过平坦台面的折射光线向后延长，比较虚像与真实包裹体。"
+    },
+    {
+      "title": "光线照到亭面",
+      "summary": "在竖直光线下转动刻面，改变两侧折射率，寻找全内反射的起点。"
+    },
+    {
+      "title": "出射面上的两种色光",
+      "summary": "让红蓝两束光穿过同一棱楔。比较出射角，观察何时仅一种色光能出射。"
+    },
+    {
+      "title": "深度、直径与克拉质量",
+      "summary": "用平坦台面与尖底亭部构建旋转体，比较比例和密度怎样改变质量。"
+    },
+    {
+      "title": "猫眼与星光",
+      "summary": "转动一组或多组针状包裹体，移动模型弧面上方的光源，追踪各条垂直光带。"
+    }
+  ],
+  "history": [
+    {
+      "title": "正弦关系",
+      "detail": "威理博·斯涅尔得出如今以他命名的入射角和折射角关系。"
+    },
+    {
+      "title": "棱镜实验发表",
+      "detail": "艾萨克·牛顿发表阳光中不同色光折射差异的实验。"
+    },
+    {
+      "title": "公制克拉",
+      "detail": "国际会议采用每克拉200毫克的公制标准，此后各国陆续采用。"
+    },
+    {
+      "title": "《钻石设计》中的比例",
+      "detail": "马塞尔·托尔科夫斯基发表圆明亮式琢型光路的几何分析。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[光线、反射、折射和色散](https://boxsand.physics.oregonstate.edu/optics/ray-optics/lecture-1-rays-reflection-refraction-tir-dispersion)",
+      "authors": "Oregon State University, BoxSand",
+      "note": "复习前三个实验的光线与法线约定。"
+    },
+    {
+      "title": "[虚拟刻面图案与钻石设计](https://www.gia.edu/gia-news-research/virtual-facet-patterns-and-diamond-design)",
+      "authors": "Gemological Institute of America",
+      "note": "把单个刻面模型与整颗宝石中的光路比较。"
+    },
+    {
+      "title": "[钻石各部位详解](https://4cs.gia.edu/en-us/blog/diamond-anatomy-explained/)",
+      "authors": "Gemological Institute of America",
+      "note": "了解冠部、台面、腰部和亭部尺寸的定义。"
+    },
+    {
+      "title": "[库里南钻石历史读物](https://www.gia.edu/cullinan-diamond-reading-list)",
+      "authors": "Gemological Institute of America",
+      "note": "查阅公制克拉的历史和早期报告中的单位。"
+    },
+    {
+      "title": "[具特殊光学效应的弧面宝石](https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons)",
+      "authors": "Gemological Institute of America",
+      "note": "对照猫眼与星光照片和方向模型。"
+    }
+  ]
+}

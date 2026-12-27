@@ -1,0 +1,381 @@
+{
+  "slug": "things",
+  "lesson_labs": true,
+  "diagrams": true,
+  "name": "How Things Work Atlas",
+  "name_zh": "万物原理图谱",
+  "desc": "An interactive look inside the machines, electronics and services we use every day. Explore bicycles, refrigerators, cameras, headphones, touchscreens and urban transport.",
+  "desc_zh": "用交互图解拆解日常机器、电子设备与公共服务，探索自行车、冰箱、相机、耳机、触屏和城市交通。",
+  "lede": "Why do fan blades look bent in a photo? Why do buses arrive together? Follow a chain, a light ray or a signal through a familiar object. Change the design in a working diagram, compare the readings and work out what the model leaves out.",
+  "lede_zh": "照片里的扇叶为何弯了？公交车为何总是扎堆到站？跟着链条、光线或信号走进熟悉的事物。在交互图里调整设计，对比读数，推敲模型忽略的因素。",
+  "foot": "an illustrated, bilingual guide to the machines and systems of everyday life.",
+  "foot_zh": "用中英文交互图解探究日常机器与系统的运作原理。",
+  "about_lede": "How Things Work starts with an everyday puzzle. Each chapter takes apart one mechanism, works through an estimate and tests a limit of the explanation. These classroom models are for exploration. Real machinery, electrical installations and transport require their own engineering and safety procedures.",
+  "about_lede_zh": "万物原理图谱从日常疑问出发，逐章拆解运行机制，动手估算，检验解释的适用范围。课堂模型供探索学习。实际机械、电气设施与交通系统各有相应的工程和安全规范。",
+  "timeline_desc": "Milestones in the development of the machines, instruments and services in this atlas.",
+  "timeline_desc_zh": "图谱中机器、仪器和公共服务的发展历程。",
+  "timeline_title": "From machines to connected cities",
+  "timeline_title_zh": "从机械到互联城市",
+  "timeline_lede": "The dates below mark publications, prototypes and changes in public use. Select a course to see the mechanism behind an event.",
+  "timeline_lede_zh": "下列年份记录文献发表、原型问世和实际应用的变化。点击课程，了解事件背后的工作原理。",
+  "card_desc": "Look inside a bicycle, a fridge, a phone camera and a pair of noise-cancelling headphones. Move the controls and see how the same ideas explain lifts, navigation and bus bunching. In English and Chinese.",
+  "card_desc_zh": "拆解自行车、冰箱、手机相机和降噪耳机的工作原理。动手调节参数，看看这些原理怎样解释电梯运行、卫星定位和公交车扎堆。中英双语。",
+  "sources": "The diagrams are original idealisations. Course reading lists point to physics textbooks, engineering notes and public technical resources. Numbers in the experiments are illustrative unless the chapter names a source.",
+  "sources_zh": "图解为原创简化模型。各门课程列出物理教材、工程资料和公开的技术文献。实验数值为教学示例，另有说明的除外。",
+  "card_name": "How Things Work Atlas",
+  "card_name_zh": "万物原理图谱",
+  "brand": "<path d=\"M5 8H33\" stroke=\"var(--rule-2)\" stroke-width=\"2\"/><circle cx=\"8\" cy=\"8\" r=\"6\" stroke=\"var(--a-motion)\" fill=\"none\" stroke-width=\"3\"/><circle cx=\"21\" cy=\"8\" r=\"4\" fill=\"var(--a-flow)\"/><circle cx=\"32\" cy=\"8\" r=\"5\" fill=\"var(--a-electric)\"/>",
+  "levels": {
+    "labels": [
+      "Start here",
+      "Explore",
+      "Apply",
+      "Investigate"
+    ],
+    "labels_zh": [
+      "入门",
+      "探索",
+      "应用",
+      "探究"
+    ],
+    "filter": "Stage",
+    "filter_zh": "学习阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    600,
+    625,
+    650,
+    675
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推导"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Search definitions and principles and return to the experiment that uses them.",
+      "检索定义与原理，回到应用它们的实验。"
+    ],
+    "page_lede": [
+      "Find a term or relationship across all courses. Open the chapter to see the model in action and check its assumptions.",
+      "跨课程查找术语和数量关系。打开相应章节即可操作模型，检验其前提条件。"
+    ],
+    "about_definition": [
+      "The meaning of a term, including the units of a measured quantity.",
+      "术语的含义以及测量所用的单位。"
+    ],
+    "about_theorem": [
+      "A relationship you can test, with the conditions under which it holds.",
+      "可以检验的关系及其成立的条件。"
+    ],
+    "about_example": [
+      "A question with the reasoning and calculations worked through.",
+      "结合具体问题，展示推理和计算过程。"
+    ],
+    "about_intuition": [
+      "A way to picture an idea before calculating.",
+      "先建立直观图像，再开始计算。"
+    ],
+    "report": [
+      "Please report mistakes on %s and include the chapter and the relevant example or exercise number.",
+      "如发现错误，请在 %s 上反馈，注明章节及相关例题或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "motion",
+      "palette": "foundations",
+      "label": "Machines",
+      "label_zh": "机械传动",
+      "blurb": "Trade force for distance with chains, ropes and weights.",
+      "blurb_zh": "用链条、绳索与配重在力和距离之间取舍。"
+    },
+    {
+      "key": "flow",
+      "palette": "analysis",
+      "label": "Water & pressure",
+      "label_zh": "水与压力",
+      "blurb": "Follow a flow through a tap, a piston and a siphon.",
+      "blurb_zh": "追踪水龙头、活塞与虹吸管内的流动。"
+    },
+    {
+      "key": "temperature",
+      "palette": "algebra",
+      "label": "Heating & cooling",
+      "label_zh": "加热与制冷",
+      "blurb": "Find the energy behind a cup of tea and a cold shelf.",
+      "blurb_zh": "追踪热茶和冰箱背后的能量。"
+    },
+    {
+      "key": "electric",
+      "palette": "geometry",
+      "label": "Electric power",
+      "label_zh": "电能利用",
+      "blurb": "How a battery, a dimmer and a motor deliver power.",
+      "blurb_zh": "电池、调光器和电动机如何传递功率。"
+    },
+    {
+      "key": "waves",
+      "palette": "discrete",
+      "label": "Light & sound",
+      "label_zh": "光与声",
+      "blurb": "Trace an image, record a wave and cancel a noise.",
+      "blurb_zh": "追踪成像，记录声波，抵消噪声。"
+    },
+    {
+      "key": "sensing",
+      "palette": "probability",
+      "label": "Phones & navigation",
+      "label_zh": "手机与定位",
+      "blurb": "Read a gesture, time an echo and locate a receiver.",
+      "blurb_zh": "识别手势，测量回声，确定接收器的位置。"
+    },
+    {
+      "key": "mobility",
+      "palette": "applied",
+      "label": "Transport & queues",
+      "label_zh": "交通与排队",
+      "blurb": "From one wheel on the road to an entire bus route.",
+      "blurb_zh": "从车轮与路面的接触到一整条公交线路。"
+    }
+  ],
+  "widgets": [
+    "bicycle",
+    "pulley",
+    "lift",
+    "tap",
+    "jack",
+    "siphon",
+    "kettle",
+    "fridge",
+    "thermostat",
+    "battery",
+    "dimmer",
+    "motor",
+    "lens",
+    "aperture",
+    "shutter",
+    "speaker",
+    "sampling",
+    "quiet",
+    "touch",
+    "pixel",
+    "tilt",
+    "echo",
+    "quartz",
+    "gps",
+    "stopping",
+    "abs",
+    "regen",
+    "queue",
+    "buses",
+    "signals"
+  ],
+  "lab_groups": {
+    "motion": "Machines",
+    "flow": "Water & pressure",
+    "temperature": "Heating & cooling",
+    "electric": "Electric power",
+    "waves": "Light & sound",
+    "sensing": "Phones & navigation",
+    "mobility": "Transport & queues"
+  },
+  "lab_groups_zh": {
+    "motion": "机械传动",
+    "flow": "水与压力",
+    "temperature": "加热与制冷",
+    "electric": "电能利用",
+    "waves": "光与声",
+    "sensing": "手机与定位",
+    "mobility": "交通与排队"
+  },
+  "paths": {
+    "home": [
+      "Walk through a home",
+      [
+        "machines",
+        "water",
+        "climate",
+        "power"
+      ]
+    ],
+    "phone": [
+      "Inside a phone",
+      [
+        "power",
+        "cameras",
+        "sound",
+        "phones",
+        "navigation"
+      ]
+    ],
+    "commute": [
+      "The daily commute",
+      [
+        "machines",
+        "power",
+        "cars",
+        "streets"
+      ]
+    ],
+    "waves": [
+      "Light, sound and time",
+      [
+        "cameras",
+        "sound",
+        "navigation"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "home": "居家巡游",
+    "phone": "拆解手机",
+    "commute": "通勤路上",
+    "waves": "光、声音与时间"
+  },
+  "courses": [
+    {
+      "slug": "machines",
+      "title": "Simple machines",
+      "full_title": "Simple machines",
+      "area": "motion",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "cars"
+      ]
+    },
+    {
+      "slug": "water",
+      "title": "Water at home",
+      "full_title": "Water at home",
+      "area": "flow",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [],
+      "next": [
+        "climate"
+      ]
+    },
+    {
+      "slug": "climate",
+      "title": "Heat at home",
+      "full_title": "Heat at home",
+      "area": "temperature",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "water"
+      ],
+      "next": []
+    },
+    {
+      "slug": "power",
+      "title": "Everyday electricity",
+      "full_title": "Everyday electricity",
+      "area": "electric",
+      "level": 1,
+      "order": 40,
+      "prerequisites": [],
+      "next": [
+        "sound",
+        "phones",
+        "cars"
+      ]
+    },
+    {
+      "slug": "cameras",
+      "title": "Cameras",
+      "full_title": "Cameras",
+      "area": "waves",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [],
+      "next": []
+    },
+    {
+      "slug": "sound",
+      "title": "Sound & recording",
+      "full_title": "Sound & recording",
+      "area": "waves",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "power"
+      ],
+      "next": [
+        "navigation"
+      ]
+    },
+    {
+      "slug": "phones",
+      "title": "Inside a phone",
+      "full_title": "Inside a phone",
+      "area": "sensing",
+      "level": 3,
+      "order": 70,
+      "prerequisites": [
+        "power"
+      ],
+      "next": []
+    },
+    {
+      "slug": "navigation",
+      "title": "Clocks & location",
+      "full_title": "Clocks & location",
+      "area": "sensing",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "sound"
+      ],
+      "next": []
+    },
+    {
+      "slug": "cars",
+      "title": "Cars & braking",
+      "full_title": "Cars & braking",
+      "area": "mobility",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "machines",
+        "power"
+      ],
+      "next": [
+        "streets"
+      ]
+    },
+    {
+      "slug": "streets",
+      "title": "Queues & traffic",
+      "full_title": "Queues & traffic",
+      "area": "mobility",
+      "level": 4,
+      "order": 100,
+      "prerequisites": [
+        "cars"
+      ],
+      "next": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "日常用电",
+  "full_title": "日常用电",
+  "tagline": "电量指示、灯光调节和电机旋转",
+  "chapters": [
+    {
+      "title": "电池百分比表示什么？",
+      "summary": "用电荷量和标称电压估算能量，观察负载变化如何影响续航。"
+    },
+    {
+      "title": "一闪一灭的灯怎么实现调光？",
+      "summary": "分别调节脉宽和频率，测量灯的点亮时间。"
+    },
+    {
+      "title": "电动机为什么不会越转越快？",
+      "summary": "比较电源电压与转子转动产生的电压，预测转矩。"
+    }
+  ],
+  "summary": "从储能装置出发，追踪电荷经过开关，进入能转动的机器。",
+  "overview": [
+    "先读手机电池的标签，找出需要合起来看的两个量。再研究灯光调暗时的驱动器。按秒取平均的功率表可能看不出产生该平均值的快速开关过程。",
+    "旋转的电机产生电压，反过来改变自身电流。在图中把转速作为输入，再判断转轴是在向外传递能量还是接收能量。"
+  ],
+  "outcomes": [
+    "联系安时与瓦时。",
+    "按给定功率估算续航。",
+    "从脉冲序列读出占空比。",
+    "根据反电动势求电机电流。",
+    "判断机械功率的传递方向。"
+  ],
+  "history": [
+    {
+      "title": "持续电流的来源",
+      "detail": "亚历山德罗·伏打公布伏打电堆。串联电池提供的电流能让实验持续更久，超出静电放电的短暂时刻。"
+    },
+    {
+      "title": "磁生电",
+      "detail": "迈克尔·法拉第演示了电磁感应。电机产生的电压正是这种电磁关系的表现之一。"
+    },
+    {
+      "title": "半导体发出可见光",
+      "detail": "小尼克·霍洛尼亚克展示了实用的红色可见光发光二极管。发光能由电路快速控制，为脉冲调光提供了条件。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[法拉第的发电机](https://www.rigb.org/explore-science/explore/collection/michael-faradays-generator)",
+      "authors": "Royal Institution",
+      "note": "观察早期产生电流的机器。"
+    },
+    {
+      "title": "[发光二极管](https://ece.illinois.edu/about/history/hall-of-fame/leds)",
+      "authors": "University of Illinois",
+      "note": "了解可见光发光二极管的发展。"
+    },
+    {
+      "title": "[发光二极管调光](https://www.ti.com/document-viewer/lit/html/SSZTAG3/GUID-57F217CE-69A5-4616-BB22-B4735A4E4F19)",
+      "authors": "Texas Instruments",
+      "note": "对比改变电流和改变驱动器导通时间占比。"
+    },
+    {
+      "title": "[机械与零件设计](https://pergatory.mit.edu/resources/FUNdaMENTALs%20Book%20pdf/FUNdaMENTALs%20Topic%207.PDF)",
+      "authors": "MIT",
+      "note": "查阅有刷电机的转矩与转速关系。"
+    }
+  ]
+}

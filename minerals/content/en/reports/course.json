@@ -1,0 +1,123 @@
+{
+  "slug": "reports",
+  "title": "Gem reports",
+  "full_title": "Imitations, Growth, Treatments and Pearls",
+  "area": "gems",
+  "level": 4,
+  "order": 130,
+  "prerequisites": [
+    "stones"
+  ],
+  "next": [
+    "museum"
+  ],
+  "tagline": "What can a gem report establish?",
+  "summary": "Compare a diamond simulant with diamond, map growth patterns, test the visibility of a filled fissure and read an assembled opal. Finish with the internal evidence of a pearl radiograph.",
+  "overview": [
+    "Identity, growth history, later treatment and assembly are different questions. A laboratory-grown diamond and a colourless imitation require different descriptions. A natural stone may also have been treated, or used as one layer of a composite.",
+    "Use simulated records and simplified optics to examine the limits of evidence. A blurred image can hide doubling, a small view can miss a growth junction and an almost invisible fracture can still be present. The last lesson distinguishes a projection from a cross-section."
+  ],
+  "outcomes": [
+    "Distinguish a simulant from a laboratory-grown example of the same species.",
+    "Relate visible growth geometry to field of view and sampling.",
+    "Explain why reduced fracture contrast may accompany a treatment.",
+    "Record the construction of a multi-layer stone.",
+    "Interpret a synthetic pearl radiograph without overclaiming origin."
+  ],
+  "chapters": [
+    {
+      "slug": "simulants",
+      "title": "When a facet edge looks double",
+      "summary": "Vary orientation and image blur in three synthetic records. Test whether two images of a facet junction can be resolved.",
+      "requires": [
+        "stones/opal"
+      ]
+    },
+    {
+      "slug": "growth",
+      "title": "Mapping growth sectors and layers",
+      "summary": "Move a traverse across three ideal growth maps. Count boundaries in a restricted view and compare with the whole map.",
+      "requires": [
+        "reports/simulants"
+      ]
+    },
+    {
+      "slug": "filling",
+      "title": "Why a fissure can fade",
+      "summary": "Compare the reflection from empty and filled sections of a fracture. Vary index contrast and the fraction of area filled.",
+      "requires": [
+        "reports/growth"
+      ]
+    },
+    {
+      "slug": "layers",
+      "title": "Read an assembled opal",
+      "summary": "Add a transparent cap and dark backing to an opal layer. Compare true thickness with apparent interface depths.",
+      "requires": [
+        "reports/filling"
+      ]
+    },
+    {
+      "slug": "pearl",
+      "title": "A pearl in projection",
+      "summary": "Trace a chord through a model pearl and compare a thin inner boundary in section with its projected attenuation profile.",
+      "requires": [
+        "reports/layers"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1997,
+      "title": "A new diamond simulant studied",
+      "detail": "A Gems & Gemology report documents synthetic moissanite and its distinguishing optical properties."
+    },
+    {
+      "year": 1999,
+      "title": "Emerald fracture fillers compared",
+      "detail": "Researchers compare the identification features of several filling substances found in emeralds."
+    },
+    {
+      "year": 2006,
+      "title": "Glass-filled rubies",
+      "detail": "A study describes the identification and durability of rubies with lead glass in fractures."
+    },
+    {
+      "year": 2024,
+      "title": "Projection and tomography",
+      "detail": "A gemmological review compares radiography and microtomography, with applications to pearl identification."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Synthetic moissanite, a new diamond substitute](https://www.gia.edu/gems-gemology/winter-1997-synthetic-moissanite-nassau)",
+      "authors": "Gems & Gemology",
+      "note": "Compare thermal and optical evidence for a diamond simulant."
+    },
+    {
+      "title": "[HPHT and CVD diamond growth processes](https://www.gia.edu/hpht-and-cvd-diamond-growth-processes)",
+      "authors": "Gemological Institute of America",
+      "note": "Compare images and growth features across diamond origins."
+    },
+    {
+      "title": "[On the identification of various emerald filling substances](https://www.gia.edu/gems-gemology/summer-1999-identification-emerald-filling-johnson)",
+      "authors": "Gems & Gemology",
+      "note": "Read how multiple observations help characterise fracture fillers."
+    },
+    {
+      "title": "[Identification and durability of lead glass-filled rubies](https://www.gia.edu/gems-gemology/spring-2006-identification-lead-glass-filled-rubies-mcclure)",
+      "authors": "Gems & Gemology",
+      "note": "Compare optical effects and the limits of a visual interpretation."
+    },
+    {
+      "title": "[Opal quality factors](https://www.gia.edu/opal-quality-factor)",
+      "authors": "Gemological Institute of America",
+      "note": "Find cross-sections and descriptions of assembled opal."
+    },
+    {
+      "title": "[Applications of X-ray radiography and X-ray computed microtomography in gemology](https://www.gia.edu/gems-gemology/winter-2024-x-ray-imaging)",
+      "authors": "Gems & Gemology",
+      "note": "Compare internal images of several pearl categories."
+    }
+  ]
+}

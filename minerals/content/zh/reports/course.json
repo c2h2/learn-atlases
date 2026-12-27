@@ -1,0 +1,89 @@
+{
+  "title": "宝石报告",
+  "full_title": "仿制品、生长、处理与珍珠",
+  "tagline": "宝石报告能确定什么？",
+  "summary": "比较钻石与仿制品，填绘生长图案，检验充填裂隙的可见性，判读拼合欧泊。最后考察珍珠射线影像的内部证据。",
+  "overview": [
+    "身份、生长历史、后期处理与拼合是不同问题。实验室培育钻石和无色仿制品需要不同描述。天然宝石也可能经过处理，或被用作拼合材料的一层。",
+    "利用模拟记录与简化光学模型考察证据的局限。模糊影像可能掩盖重影，小视域可能漏掉生长区交界，几乎看不见的裂隙仍可能存在。最后一课区分投影与截面。"
+  ],
+  "outcomes": [
+    "区分仿制品与同一物种的实验室培育品。",
+    "将可见生长几何与视域和取样联系起来。",
+    "解释处理为何可能降低裂隙对比度。",
+    "记录多层宝石的拼合方式。",
+    "解读模拟珍珠射线影像，对成因推断保持审慎。"
+  ],
+  "chapters": [
+    {
+      "title": "刻面棱何时出现重影",
+      "summary": "改变三份模拟记录中的方位与模糊程度，检验能否分辨刻面棱的两个像。"
+    },
+    {
+      "title": "填绘生长分区与层带",
+      "summary": "在三幅理想生长图上移动测线，数出限定视域中的边界，与全图比较。"
+    },
+    {
+      "title": "裂隙为何会变淡",
+      "summary": "比较裂隙空置与充填部分的反射，改变折射率差和充填面积比例。"
+    },
+    {
+      "title": "判读拼合欧泊",
+      "summary": "给欧泊层加透明顶层与深色底衬，比较真实厚度和界面视深度。"
+    },
+    {
+      "title": "珍珠的投影",
+      "summary": "沿弦穿过模型珍珠，比较薄内界面在切面上的形态及其投影衰减曲线。"
+    }
+  ],
+  "history": [
+    {
+      "title": "一种新型钻石仿制品的研究",
+      "detail": "《宝石与宝石学》报道合成碳硅石及其鉴别光学性质。"
+    },
+    {
+      "title": "比较祖母绿裂隙充填物",
+      "detail": "研究人员比较祖母绿中多种充填物的鉴定特征。"
+    },
+    {
+      "title": "玻璃充填红宝石",
+      "detail": "一项研究描述裂隙中含铅玻璃的红宝石的鉴定和耐久性。"
+    },
+    {
+      "title": "投影与层析",
+      "detail": "一篇宝石学综述比较射线照相与显微层析，并介绍它们在珍珠鉴定中的用途。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[合成碳硅石，一种新的钻石替代品](https://www.gia.edu/gems-gemology/winter-1997-synthetic-moissanite-nassau)",
+      "authors": "Gems & Gemology",
+      "note": "比较钻石仿制品的热学和光学证据。"
+    },
+    {
+      "title": "[高温高压法与化学气相沉积法钻石生长过程](https://www.gia.edu/hpht-and-cvd-diamond-growth-processes)",
+      "authors": "Gemological Institute of America",
+      "note": "对照不同来源钻石的影像与生长特征。"
+    },
+    {
+      "title": "[祖母绿多种充填物的鉴定](https://www.gia.edu/gems-gemology/summer-1999-identification-emerald-filling-johnson)",
+      "authors": "Gems & Gemology",
+      "note": "了解多项观察如何帮助描述裂隙充填物。"
+    },
+    {
+      "title": "[铅玻璃充填红宝石的鉴定与耐久性](https://www.gia.edu/gems-gemology/spring-2006-identification-lead-glass-filled-rubies-mcclure)",
+      "authors": "Gems & Gemology",
+      "note": "比较光学效应和目视解释的局限。"
+    },
+    {
+      "title": "[欧泊品质因素](https://www.gia.edu/opal-quality-factor)",
+      "authors": "Gemological Institute of America",
+      "note": "查阅拼合欧泊的截面与描述。"
+    },
+    {
+      "title": "[射线照相与X射线显微计算机层析在宝石学中的应用](https://www.gia.edu/gems-gemology/winter-2024-x-ray-imaging)",
+      "authors": "Gems & Gemology",
+      "note": "比较多类珍珠的内部影像。"
+    }
+  ]
+}

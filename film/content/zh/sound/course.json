@@ -1,0 +1,75 @@
+{
+  "title": "同期声与声音设计",
+  "full_title": "同期声与声音设计",
+  "tagline": "安排、同步并叠加对白、音效与环境底声",
+  "chapters": [
+    {
+      "title": "摆放麦克风",
+      "summary": "移动麦克风，比较直达声与稳定的室内底噪。"
+    },
+    {
+      "title": "用场记板同步",
+      "summary": "把场记板闭合帧与单独录音中的瞬态对齐。"
+    },
+    {
+      "title": "时钟漂移",
+      "summary": "区分固定同步偏移与随拍摄时长累积的时钟误差。"
+    },
+    {
+      "title": "剪接环境底声",
+      "summary": "用连续环境声衔接对白，比较两种交叉淡化曲线。"
+    },
+    {
+      "title": "拟音、声距与提示点",
+      "summary": "依据画面安排车轮声、远处汽笛和搭扣声。"
+    }
+  ],
+  "summary": "为无声栈桥设计录音与音效方案。测量话筒、时钟或声音剪点发生变化时的结果。",
+  "overview": [
+    "近处的搭扣声、车轮节奏和远方渡船的声音能交代港口的尺度。选择听音位置，比较直达声与反射声，决定录音要给剪辑师留下什么。",
+    "用场记板对时，在素材后段检查另一事件，再试接两段环境底声。声音方案是课堂练习，提供的短片保持无声。"
+  ],
+  "outcomes": [
+    "估算直达声级。",
+    "在不同单位间换算同步偏移。",
+    "区分时钟漂移与固定延迟。",
+    "预测相关声源的交叉淡化电平。",
+    "按指定听觉视角编写提示表。"
+  ],
+  "history": [
+    {
+      "title": "早期同步实验",
+      "detail": "美国国会图书馆把迪克森的实验有声片约定年为 1895 年。影像与蜡筒录音是分开的实物，保存两者的对应关系对日后同步至关重要。"
+    },
+    {
+      "title": "配有唱片伴音的长片",
+      "detail": "华纳兄弟发行了使用维他风系统伴音的《唐璜》。放映时间远长于一次测试拍摄，播放系统必须始终维持声画时间关系。"
+    },
+    {
+      "title": "长片中的说话段落",
+      "detail": "《爵士歌手》在其他叙事手段之外加入了同步对白片段。口型提供了明确的可见事件，让观众可以判断声音的时机。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[迪克森实验有声片](https://www.loc.gov/item/00694117)",
+      "authors": "Library of Congress",
+      "note": "留意说明中可能的录制日期范围。"
+    },
+    {
+      "title": "[早期声画实验](https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/)",
+      "authors": "Library of Congress",
+      "note": "追踪两份实物记录如何建立联系。"
+    },
+    {
+      "title": "[走向同步有声长片](https://www.loc.gov/static/programs/national-film-preservation-board/documents/jazz_singer.pdf)",
+      "authors": "Ron Hutchinson",
+      "note": "区分已录制的内容和仍依赖放映条件的部分。"
+    },
+    {
+      "title": "[话筒录音技术](https://www.shure.com/damfiles/default/global/documents/publications/en/performance-production/microphone_techniques_for_recording_english.pdf-bb0469316afdb6118691d2f3f5e3ff01.pdf)",
+      "authors": "Shure",
+      "note": "将直达声与环境声的区别联系到话筒摆位。"
+    }
+  ]
+}

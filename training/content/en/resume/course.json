@@ -1,0 +1,122 @@
+{
+  "slug": "resume",
+  "title": "Recovery & reproducibility",
+  "full_title": "Recovery & reproducibility",
+  "area": "systems",
+  "level": 3,
+  "order": 110,
+  "prerequisites": [
+    "parallel"
+  ],
+  "next": [],
+  "tagline": "Keep a restart from silently changing the experiment",
+  "chapters": [
+    {
+      "slug": "snapshot",
+      "title": "Checkpoint the whole step",
+      "summary": "Track model, optimiser, scheduler and sampler versions along a timeline.",
+      "requires": [
+        "parallel/expert"
+      ]
+    },
+    {
+      "slug": "replay",
+      "title": "Resume the data stream",
+      "summary": "Account for prefetched rows and change the worker count without losing the global cursor.",
+      "requires": [
+        "resume/snapshot"
+      ]
+    },
+    {
+      "slug": "interval",
+      "title": "How often to save?",
+      "summary": "Balance time spent saving with expected rework under a simple interruption model.",
+      "requires": [
+        "resume/replay"
+      ]
+    },
+    {
+      "slug": "stalls",
+      "title": "Find the slow worker",
+      "summary": "Decompose step traces into input wait, compute and exposed communication.",
+      "requires": [
+        "resume/interval"
+      ]
+    },
+    {
+      "slug": "drift",
+      "title": "Compare two replays",
+      "summary": "Locate the first disagreement in a trace and separate discrete changes from rounding.",
+      "requires": [
+        "resume/stalls"
+      ]
+    }
+  ],
+  "summary": "A checkpoint is useful only if it restores the next update you intended to run.",
+  "overview": [
+    "Compare what the model has consumed with what the loader has already read. An apparently complete checkpoint may contain states from different update counters. Write a recovery contract, then check it against a changed worker count and a buffered input stream.",
+    "Set a save interval using an explicit failure model. Diagnose a stall from per-worker traces and compare a pair of replays in execution order. Decide which fields must match exactly and what tolerance is defensible for floating-point values."
+  ],
+  "outcomes": [
+    "Define an update boundary.",
+    "Restore consumed and prefetched data correctly.",
+    "Minimise a checkpoint cost model.",
+    "Identify the critical worker.",
+    "Test replay with exact and approximate comparisons."
+  ],
+  "history": [
+    {
+      "year": 2021,
+      "title": "Finer recovery points",
+      "detail": "CheckFreq examined how to take frequent checkpoints during deep network training, including tracking progress within an epoch. The paper treats recovery as a data and model problem."
+    },
+    {
+      "year": 2023,
+      "title": "Recovering from memory",
+      "detail": "The Gemini system investigated storing training checkpoints in memory across machines. Its design illustrates why the kind of failure belongs in the recovery specification."
+    },
+    {
+      "year": 2024,
+      "title": "An open training record",
+      "detail": "The OLMo project released training code, data details and intermediate checkpoints alongside weights. This combination allows a more detailed reconstruction of a run than weights alone."
+    }
+  ],
+  "references": [
+    {
+      "title": "[CheckFreq](https://www.usenix.org/conference/fast21/presentation/mohan)",
+      "authors": "Jayashree Mohan et al.",
+      "note": "Inspect the implementation of iteration-level recovery."
+    },
+    {
+      "title": "[Fast failure recovery with in-memory checkpoints](https://www.cs.rice.edu/~eugeneng/papers/SOSP23.pdf)",
+      "authors": "Gemini authors",
+      "note": "Identify the assumed failure domains."
+    },
+    {
+      "title": "[OLMo](https://arxiv.org/abs/2402.00838)",
+      "authors": "Dirk Groeneveld et al.",
+      "note": "List which artefacts make an experiment easier to repeat.",
+      "year": 2024
+    },
+    {
+      "title": "[Saving and Loading Models](https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html)",
+      "authors": "PyTorch",
+      "note": "Find the components of a general training checkpoint."
+    },
+    {
+      "title": "[Reproducibility](https://docs.pytorch.org/docs/stable/notes/randomness.html)",
+      "authors": "PyTorch",
+      "note": "Compare an identical environment with an intentionally changed one."
+    },
+    {
+      "title": "[A higher order estimate of the optimum checkpoint interval for restart dumps](https://graal.ens-lyon.fr/~lmarchal/scheduling/articles/daly_checkpoint.pdf)",
+      "authors": "J. T. Daly (2006)",
+      "note": "Compare the first-order argument with a more detailed model."
+    },
+    {
+      "title": "[Revisiting distributed synchronous SGD](https://arxiv.org/abs/1604.00981)",
+      "authors": "Jianmin Chen et al. (2016)",
+      "note": "Read how slow workers can affect a synchronous update."
+    }
+  ]
+}

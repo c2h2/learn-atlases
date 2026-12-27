@@ -1,0 +1,128 @@
+{
+  "slug": "networks",
+  "title": "Convolutional Networks",
+  "full_title": "From Local Filters to Deep Features",
+  "area": "learning",
+  "level": 3,
+  "order": 120,
+  "prerequisites": [
+    "filters",
+    "learning"
+  ],
+  "next": [
+    "detection",
+    "attention"
+  ],
+  "chapters": [
+    {
+      "slug": "conv-layer",
+      "title": "A convolutional layer by hand",
+      "summary": "Slide a trainable kernel over a small feature map and predict output dimensions, parameter count and local scores.",
+      "requires": [
+        "filters/sharpen",
+        "learning/augment"
+      ]
+    },
+    {
+      "slug": "pool",
+      "title": "Which activations survive?",
+      "summary": "Rectify signed responses and compare max pooling and average pooling after a one-pixel shift.",
+      "requires": [
+        "networks/conv-layer"
+      ]
+    },
+    {
+      "slug": "receptive",
+      "title": "How far can a feature see?",
+      "summary": "Trace one output back through strided and dilated layers. Compare receptive-field extent with actual sampled positions.",
+      "requires": [
+        "networks/pool"
+      ]
+    },
+    {
+      "slug": "residual",
+      "title": "A shortcut through the network",
+      "summary": "Compare a plain stack with additive residual blocks and trace the derivative through a scalar model.",
+      "requires": [
+        "networks/receptive"
+      ]
+    },
+    {
+      "slug": "upsample",
+      "title": "From features back to pixels",
+      "summary": "Reconstruct a coarse activation map and examine uneven overlap in a transposed convolution.",
+      "requires": [
+        "networks/residual"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1998,
+      "people": [
+        "Yann LeCun",
+        "Léon Bottou",
+        "Yoshua Bengio",
+        "Patrick Haffner"
+      ],
+      "title": "Learning filters for documents",
+      "detail": "LeCun and colleagues described convolutional networks for reading handwritten digits and integrating learned components into document recognition."
+    },
+    {
+      "year": 2012,
+      "people": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey Hinton"
+      ],
+      "title": "Large-scale image classification",
+      "detail": "Krizhevsky, Sutskever and Hinton reported a deep convolutional network trained to classify images in the ImageNet challenge."
+    },
+    {
+      "year": 2015,
+      "people": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "title": "Residual learning",
+      "detail": "He and colleagues released a preprint describing residual blocks with shortcut connections for training deep image classifiers."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Convolutional Neural Nets](https://visionbook.mit.edu/convolutional_neural_nets.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Spatial structure and weight sharing."
+    },
+    {
+      "title": "[Computing Receptive Fields of Convolutional Neural Networks](https://distill.pub/2019/computing-receptive-fields/)",
+      "authors": "A. Araujo, W. Norris & J. Sim",
+      "note": "Trace a feature back to its inputs."
+    },
+    {
+      "title": "[Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)",
+      "authors": "K. He et al.",
+      "note": "Shortcut connections and network depth."
+    },
+    {
+      "title": "[Deconvolution and Checkerboard Artifacts](https://distill.pub/2016/deconv-checkerboard/)",
+      "authors": "A. Odena, V. Dumoulin & C. Olah",
+      "note": "Uneven coverage in learned upsampling."
+    }
+  ],
+  "overview": [
+    "A trained convolution shares its weights between many locations. Work out one activation, then examine how stride, padding, rectification and pooling determine which information remains available to the next layer.",
+    "A deep stack changes both the part of the image visible to an output and the route by which a learning signal can travel back. Trace those routes separately. An upsampling experiment closes the loop by mapping the small feature array back onto a fine grid."
+  ],
+  "outcomes": [
+    "Count the outputs and trainable parameters of a convolution.",
+    "Predict how a one-pixel shift changes pooled activations.",
+    "Distinguish receptive-field width from the set of sampled input points.",
+    "Differentiate a chain of residual blocks.",
+    "Identify uneven overlap in a transposed convolution."
+  ],
+  "tagline": "Following a feature through a network.",
+  "summary": "Trace the input samples, learned weights and derivatives that influence an output. Then reconstruct an image-sized prediction."
+}

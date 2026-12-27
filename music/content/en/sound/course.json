@@ -1,0 +1,93 @@
+{
+  "slug": "sound",
+  "title": "First Sounds",
+  "full_title": "Listening to Waves, Levels and Beats",
+  "area": "listening",
+  "level": 1,
+  "order": 10,
+  "prerequisites": [],
+  "tagline": "A steady note, a quieter copy and two almost matching tones",
+  "summary": "Measure a cycle, compare the levels of two signals and predict how often a pair of nearby tones swells and fades.",
+  "overview": [
+    "A microphone in a quiet room still sits in air under pressure. Its signal follows tiny departures from that background. A plot of those changes lets us ask separate questions about the spacing of cycles and the size of each swing.",
+    "The last experiment superposes two steady tones. A slow pulse appears even though neither source changes its level. For each experiment, make a prediction from the axes before using the listening button. The displays also work in silence."
+  ],
+  "outcomes": [
+    "Convert a period in milliseconds to a frequency in hertz.",
+    "Distinguish the height of a pressure trace from the pitch of a note.",
+    "Relate a decibel difference to a ratio of root-mean-square pressures.",
+    "Predict the beat rate and explain why it cannot identify which source is sharp."
+  ],
+  "chapters": [
+    {
+      "slug": "cycles",
+      "title": "How long is one vibration?",
+      "summary": "Turn a repeating pressure trace into a pitch measurement and test what a shift in phase changes.",
+      "requires": []
+    },
+    {
+      "slug": "levels",
+      "title": "Quieter by six decibels",
+      "summary": "Compare peak and effective pressure, intensity and the impression of loudness.",
+      "requires": [
+        "sound/cycles"
+      ]
+    },
+    {
+      "slug": "beats",
+      "title": "The pulse between two tones",
+      "summary": "Two steady frequencies can make one slow fluctuation. Use its rate to compare pitches.",
+      "requires": [
+        "sound/cycles",
+        "sound/levels"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1636,
+      "title": "Strings and numbers",
+      "detail": "Mersenne’s Harmonie universelle relates the behaviour of strings to their length, weight and tension.",
+      "people": [
+        "Marin Mersenne"
+      ]
+    },
+    {
+      "year": 1863,
+      "title": "The ear enters the account",
+      "detail": "On the Sensations of Tone connects the physical analysis of sound with hearing and musical consonance.",
+      "people": [
+        "Hermann von Helmholtz"
+      ]
+    },
+    {
+      "year": 1975,
+      "title": "A pitch reference",
+      "detail": "ISO 16 specifies 440 Hz for the A on the treble staff. An orchestra can agree on a different reference for a performance.",
+      "people": [
+        "ISO"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "title": "[Musical sounds, musical instruments and musical signals](https://www.phys.unsw.edu.au/jw/musical-sounds-musical-instruments.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Compare its treatments of pitch, pressure level and harmonics."
+    },
+    {
+      "title": "[Acoustics FAQ](https://www.phys.unsw.edu.au/jw/musFAQ.html)",
+      "authors": "UNSW Music Acoustics",
+      "note": "Look at what happens when two loudspeakers play together."
+    },
+    {
+      "title": "[ISO 16:1975](https://www.iso.org/standard/3601.html)",
+      "authors": "ISO",
+      "note": "The published scope states the reference frequency used here."
+    }
+  ],
+  "next": [
+    "timbre",
+    "tuning"
+  ]
+}

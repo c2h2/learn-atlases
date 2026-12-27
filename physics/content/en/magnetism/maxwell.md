@@ -51,21 +51,21 @@ The two terms cancel, and the divergence of the new equation is identically cons
 The physical content of the term is immediate, and it is not a fiction. A changing electric field sources a magnetic field, just as a conduction current does, and the two are indistinguishable in the curl of $\mathbf{B}$: the field "does not know" which of the two produced it. In the capacitor at the moment of charging, the current in the wire is the conduction part of the right side of [[#eq-ampere-maxwell]], and the displacement current between the plates is the $\varepsilon_0 \partial \mathbf{E}/\partial t$ part; the two match at the plate (the conduction current arriving at the plate equals the displacement current leaving it into the gap), and the magnetic field around the wire continues, with the same amplitude, into the gap. The "gap" in the field is closed by the term, and the closed form of Ampère's law is the one that is consistent with the charge conservation that the conduction-only form already satisfied in the wire.
 
 ::: example The field between the plates of a charging capacitor {#ex-charging}
-A circular parallel-plate capacitor of plate radius $a$ is wired up so that the conduction current in the feed wire is $I(t) = I_0 \cos \\omega t$. Find the magnetic field at radius $r < a$ between the plates, as a function of $t$.
+A circular parallel-plate capacitor of plate radius $a$ is wired up so that the conduction current in the feed wire is $I(t) = I_0 \cos \omega t$. Find the magnetic field at radius $r < a$ between the plates, as a function of $t$.
 ::: solution
-Between the plates, $\rho = 0$ (charge is on the plates, not in the gap), and the displacement current density is $\varepsilon_0 \partial \mathbf{E}/\partial t$, with $\mathbf{E} = \sigma(t)/\varepsilon_0 \, \hat{\mathbf{z}}$ the uniform field of the plates, $\sigma = Q(t)/(\pi a^2) = I(t)/(\omega \pi a^2) \cdot \omega/\omega$… directly, $Q(t) = I_0 \sin \\omega t / \omega$, so $\sigma(t) = I_0 \sin \\omega t/(\omega \pi a^2)$, and $\partial \mathbf{E}/\partial t = \\partial \sigma / \\partial t / \varepsilon_0 = I_0 \cos \\omega t/(\pi a^2 \varepsilon_0)\, \hat{\mathbf{z}}$. Apply [[#eq-ampere-maxwell]] to a circular loop of radius $r$ in the plane between the plates, centred on the axis. The loop encloses no conduction current (none flows in the gap), only the displacement current through the disk it bounds:
+Neglect fringing and assume the changes are slow enough to treat the plate field as uniform. With $Q(0)=0$, integrate the feed current to get $Q(t)=I_0\sin(\omega t)/\omega$. The field in the gap is $E=Q/(\varepsilon_0\pi a^2)$, so $\partial E/\partial t=I(t)/(\varepsilon_0\pi a^2)$. A circle of radius $r<a$ centred on the axis encloses only displacement current. Applying [[#eq-ampere-maxwell]] gives
 
 $$
 \oint \mathbf{B} \cdot d\mathbf{l} = B (2\pi r) = \mu_0 \varepsilon_0 \frac{\partial}{\partial t} \int_{\text{disk of radius } r} \mathbf{E} \cdot d\mathbf{S} = \mu_0 \varepsilon_0 \frac{\partial}{\partial t}\left(E(t) \pi r^2\right) = \mu_0 \varepsilon_0 \pi r^2 \frac{\partial E}{\partial t}.
 $$
 
-With $\partial E/\partial t = I_0 \cos \\omega t/(\pi a^2 \varepsilon_0)$:
+With $\partial E/\partial t = I_0 \cos \omega t/(\pi a^2 \varepsilon_0)$:
 
 $$
-B(r,t) = \frac{\mu_0 \varepsilon_0 \pi r^2}{2\pi r} \cdot \frac{I_0 \cos \\omega t}{\pi a^2 \varepsilon_0} = \frac{\mu_0 r}{2\pi a^2} I_0 \cos \\omega t.
+B(r,t) = \frac{\mu_0 \varepsilon_0 \pi r^2}{2\pi r} \cdot \frac{I_0 \cos \omega t}{\pi a^2 \varepsilon_0} = \frac{\mu_0 r}{2\pi a^2} I_0 \cos \omega t.
 $$
 
-The magnetic field in the gap is the same $r$-dependent, time-oscillating field that a conduction current $I(t)$ in the wire would give at radius $r$ *if* the current were flowing through the disk: the displacement current in the gap is playing exactly the role the conduction current plays in the wire, and the field in the gap is continuous with the field around the wire. For $r > a$, the surface bounded by the loop encloses the full displacement current $\varepsilon_0 \partial E/\partial t \cdot \pi a^2 = \partial Q/\partial t = I(t)$, and the field is $B = \\mu_0 I(t)/(2\pi r)$, the same as around the wire itself. The gap is closed.
+The disk encloses the fraction $r^2/a^2$ of the total displacement current. For $r\ge a$, the full current $I(t)$ contributes and $B=\mu_0 I(t)/(2\pi r)$. At $r=a$ both expressions give the same field.
 :::
 :::
 
@@ -163,13 +163,13 @@ To four significant figures, $c = 2.998\times 10^{8}\,\mathrm{m/s}$, matching th
 ::: example A plane wave in vacuum, its $\mathbf{E}$ and $\mathbf{B}$ {#ex-plane}
 A plane electromagnetic wave in vacuum, propagating in the $+x$ direction, has $\mathbf{E} = E_0 \cos(kx - \omega t)\, \hat{\mathbf{y}}$. Find the magnetic field $\mathbf{B}$.
 ::: solution
-A plane wave in vacuum satisfies $\nabla \times \mathbf{E} = -\partial \mathbf{B}/\partial t$ and $\nabla \times \mathbf{B} = \mu_0\varepsilon_0\, \partial \mathbf{E}/\partial t$, and the propagation direction, polarisation and the ratio $E_0/B_0$ are fixed by these. Take $\mathbf{E} = E_0 \cos(kx - \omega t)\, \hat{\mathbf{y}}$. Computing the curl component by component: $(\nabla \times \mathbf{E})_z = \partial_x E_y - \partial_y E_x = \partial_x (E_0 \cos(kx - \omega t)) = -k E_0 \sin(kx - \omega t)$, and the other components vanish (no $x$ or $z$ dependence of $E_y$ beyond that, $E_x = E_z = 0$). So $\nabla \times \mathbf{E} = -k E_0 \sin(kx - \omega t)\, \hat{\mathbf{z}}$. Faraday's law gives $\partial \mathbf{B}/\partial t = k E_0 \sin(kx - \omega t)\, \hat{\mathbf{z}}$, and integrating in time (a $\sin(kx - \omega t)$ integrates to $-\cos(kx - \omega t)/\omega$),
+Only the $z$ component of the electric curl survives, $(\nabla\times\mathbf E)_z=\partial_x E_y=-kE_0\sin(kx-\omega t)$. Faraday’s law then gives $\partial_t B_z=kE_0\sin(kx-\omega t)$. Since $\partial_t\cos(kx-\omega t)=\omega\sin(kx-\omega t)$, integration gives the wave field in the absence of a static background.
 
 $$
 \mathbf{B}(x,t) = \frac{k E_0}{\omega} \cos(kx - \omega t)\, \hat{\mathbf{z}}.
 $$
 
-The Ampère–Maxwell law, on the same ansatz, $\nabla \times \mathbf{B}$, $(\nabla \times \mathbf{B})_y = \partial_z B_x - \partial_x B_z = -\partial_x (B_0 \cos(kx - \omega t)) = k B_0 \sin(kx - \omega t)$, and $\mu_0\varepsilon_0\, \partial \mathbf{E}/\partial t = \mu_0\varepsilon_0 (\\omega E_0 \sin(kx - \omega t))\, \hat{\mathbf{y}}$, so $k B_0 = \mu_0\varepsilon_0 \omega E_0$, $B_0 = (\omega/(k)) \mu_0\varepsilon_0 E_0 = (1/c) E_0 \cdot \mu_0\varepsilon_0 c \cdot ... $ directly, $k/\omega = 1/v = 1/c$ for a wave of speed $c$, so $B_0 = (k/\omega) E_0 \cdot (1/(\mu_0\varepsilon_0 c)) \cdot \mu_0\varepsilon_0$… the clean computation is $B_0 = \mu_0\varepsilon_0 \omega E_0/k = \mu_0\varepsilon_0 (\\omega/k) E_0 = \mu_0\varepsilon_0 c E_0 = E_0/c$, since $\omega/k = c$ and $\mu_0\varepsilon_0 c = 1/c$… directly, $\mu_0\varepsilon_0 c = \mu_0\varepsilon_0 \cdot 1/\sqrt{\mu_0\varepsilon_0} = \sqrt{\mu_0\varepsilon_0} = 1/c$. So $B_0 = E_0/c$, and
+The $y$ component of the Ampère–Maxwell equation gives $-\partial_x B_z=\mu_0\varepsilon_0\,\partial_t E_y$, so $k B_0=\mu_0\varepsilon_0\omega E_0$. With $\omega/k=c$ and $\mu_0\varepsilon_0=1/c^2$ we obtain $B_0=E_0/c$. Thus the magnetic field is
 
 $$
 \mathbf{B}(x,t) = \frac{E_0}{c} \cos(kx - \omega t)\, \hat{\mathbf{z}}.
@@ -185,10 +185,10 @@ A laser beam in vacuum has intensity $I = 1.0\,\mathrm{W/m^2}$, plane-polarised.
 The time-averaged Poynting flux of the plane wave is $I = \langle S \rangle = \tfrac12 \varepsilon_0 c E_0^2$ (the average of $\cos^2$ is $\tfrac12$), so
 
 $$
-E_0 = \sqrt{\frac{2I}{\varepsilon_0 c}} = \sqrt{\frac{2}{(8.854\times 10^{-12})(2.998\times 10^{8})}} \approx \sqrt{7.52\times 10^{3}} \approx 86.7\,\mathrm{V/m}.
+E_0 = \sqrt{\frac{2I}{\varepsilon_0 c}}\approx \sqrt{\frac{2}{(8.854\times 10^{-12})(2.998\times 10^8)}}\,\mathrm{V/m}\approx27.45\,\mathrm{V/m}.
 $$
 
-The magnetic field amplitude is $B_0 = E_0/c \approx 86.7/2.998\times 10^{8} \approx 2.89\times 10^{-7}\,\mathrm{T} = 0.289\,\mathrm{\mu T}$, comparable to the Earth's field. The two amplitudes are tied by the $E_0/B_0 = c$ of the plane wave, and the intensity fixes one of them, with the other following from the ratio. A beam of $1\,\mathrm{W/m^2}$ is a modest intensity — the sun at the top of the atmosphere is of the same order, roughly $1.3\,\mathrm{kW/m^2}$ times a factor of the cosine of the incidence angle — and the $86.7\,\mathrm{V/m}$ is the amplitude of the field a photocell sees: well within the range that a vacuum tube or a semiconductor junction can respond to, and of the same order as the fields that drive the photoelectric effect in the quantum treatment of [[quantum-1/origins]].
+The magnetic field amplitude is $B_0=E_0/c\approx9.16\times10^{-8}\,\mathrm T=91.6\,\mathrm{nT}$. Both field amplitudes scale with the square root of the intensity.
 :::
 :::
 
@@ -240,17 +240,16 @@ At $t = 0$ the emf is $0$. At $t = 0.01\,\mathrm{s}$, $\sin(2.0) \approx 0.909$,
 :::
 :::
 
-::: exercise level=1
-A coil of $N = 500$ turns, area $A = 20\,\mathrm{cm^2}$, is in a uniform field that drops from $0.15\,\mathrm{T}$ to zero in $0.020\,\mathrm{s}$. Find the average emf.
-check="7.5"
+::: exercise {level=1 check="7.5"}
+A $500$-turn coil with area $20\,\mathrm{cm^2}$ per turn has its normal along a uniform magnetic field. The field falls from $0.15\,\mathrm T$ to zero in $0.020\,\mathrm s$. Find the magnitude of the average induced emf in volts.
 ::: solution
-$A = 20\,\mathrm{cm}^2 = 2.0\times 10^{-3}\,\mathrm{m}^2$, and the change of flux linkage is $\Delta\Lambda = N A \, \Delta B = 500 \times 2.0\times 10^{-3} \times 0.15 = 0.15\,\mathrm{Wb}$ (turns included). The average emf is
+Convert $A=20\,\mathrm{cm^2}=2.0\times10^{-3}\,\mathrm{m^2}$. The flux linkage changes by $\Delta\Lambda=NA\Delta B=-0.15\,\mathrm{Wb}$. Faraday’s law gives
 
 $$
-\mathcal{E}_{\mathrm{avg}} = \frac{\Delta\Lambda}{\Delta t} = \frac{0.15}{0.020} = 7.5\,\mathrm{V},
+\mathcal{E}_{\mathrm{avg}}=-\frac{\Delta\Lambda}{\Delta t}=\frac{0.15}{0.020}=7.5\,\mathrm V.
 $$
 
-as the check value confirms. A uniform drop gives the same average as any drop with the same endpoints; a sudden drop would give the same $\Delta\Lambda/\Delta t$ over the interval used. The sign, by Lenz's law, is such that the induced current opposes the decrease in flux, but the question asks for the magnitude.
+The positive sign means the induced current in a closed resistive coil would support the weakening field.
 :::
 :::
 

@@ -1,0 +1,559 @@
+{
+  "slug": "film",
+  "diagrams": true,
+  "lesson_labs": true,
+  "exact_checks": true,
+  "name": "Film & Animation Production Atlas",
+  "name_zh": "影视与动画制作图谱",
+  "desc": "Produce a short film from first beat to final master. Learn storyboarding, cameras, lighting, editing, animation, compositing, colour and delivery.",
+  "desc_zh": "从第一个情节节拍到交付母版，学习分镜、摄影、布光、剪辑、动画、合成、调色和交付，完成一部短片。",
+  "lede": "A little lamp rolls down a pier. A ferry approaches in the dark. Which shot tells us what the lamp will give up? Explore the craft of film and animation through the making of a 24-second short. Try a lens, shift a cut and see what changes.",
+  "lede_zh": "一盏小灯沿着栈桥驶去，渡船在夜色中靠近。哪个镜头能让人看懂小灯即将作出的取舍？跟随一部 24 秒短片的制作过程，试镜头、改剪点，探索影视与动画创作。",
+  "foot": "a working guide to planning, shooting, animating and finishing original moving images.",
+  "foot_zh": "从筹备、拍摄、动画制作到后期交付的影视创作手册。",
+  "about_lede": "These courses follow a small production through writing, previsualisation, capture, animation and post. The recurring short, The Last Lamp, and the exercises are original. The animated diagrams are teaching models. Each choice has a cost in attention, time or resources, and a good production records the reasons for it.",
+  "about_lede_zh": "本系列课程跟踪一部小型作品的写作、预演、拍摄、动画制作和后期流程。贯穿全书的短片《最后一盏灯》及练习均为原创。动态图示用于教学。每个选择都会耗用观众的注意力、制作时间或其他资源，制作团队要记下选择的依据。",
+  "timeline_desc": "Trace the development of cinema, sound, drawn animation, computer graphics and colour workflows.",
+  "timeline_desc_zh": "了解电影、声音、手绘动画、计算机图形和色彩流程的发展。",
+  "timeline_title": "From projected pictures to digital masters",
+  "timeline_title_zh": "从银幕影像到数字母版",
+  "timeline_lede": "Follow a technique through inventions, public demonstrations, papers and production practice. Dates point to specific records. Many crafts developed in several places at once.",
+  "timeline_lede_zh": "从发明、公开演示、论文和制作实践追踪一门技艺。日期指向具体记录，许多技艺曾在多地同时发展。",
+  "card_desc": "Take a short from storyboard to screen. Frame a shot, shape light, animate a character, trim a cut and finish a colour grade. Explore a six-shot film in the browser.",
+  "card_desc_zh": "把分镜变成银幕上的短片。练习构图、布光、角色动画、剪辑和调色，在浏览器里拆解一部由六个镜头组成的作品。",
+  "sources": "Course reading lists link to film archives, teaching collections, technical papers, standards and production manuals. The short and the numerical examples are original classroom material. Check the delivery requirements for your own production before making a master.",
+  "sources_zh": "课程书目链接至电影档案、教学资料、技术论文、标准和制作手册。短片与数值案例均为原创教学材料。制作母版前请核对自己项目的交付要求。",
+  "card_name": "Film & Animation Production Atlas",
+  "card_name_zh": "影视与动画制作图谱",
+  "brand": "<path d=\"M2 2H36V14H2ZM7 2V14M31 2V14\" style=\"fill:none;stroke:var(--rule-2);stroke-width:1.6\"/><path d=\"M16 4L24 8L16 12Z\" fill=\"var(--a-picture)\"/><circle cx=\"5\" cy=\"5\" r=\"1.5\" fill=\"var(--a-motion)\"/><circle cx=\"33.5\" cy=\"11\" r=\"1.5\" fill=\"var(--a-post)\"/>",
+  "workshop": [
+    "studio",
+    "Watch and edit The Last Lamp",
+    "观看和剪辑《最后一盏灯》"
+  ],
+  "levels": {
+    "labels": [
+      "Start here",
+      "Explore",
+      "Apply",
+      "Investigate"
+    ],
+    "labels_zh": [
+      "入门",
+      "探索",
+      "应用",
+      "探究"
+    ],
+    "filter": "Stage",
+    "filter_zh": "学习阶段",
+    "any": "Any stage",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    850,
+    875,
+    900,
+    925
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推导"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Search definitions and principles and return to the experiment that uses them.",
+      "检索定义与原理，回到应用它们的实验。"
+    ],
+    "page_lede": [
+      "Find a term or relationship across all courses. Open the chapter to see the model in action and check its assumptions.",
+      "跨课程查找术语和数量关系。打开相应章节即可操作模型，检验其前提条件。"
+    ],
+    "about_definition": [
+      "The meaning of a term, including the units of a measured quantity.",
+      "术语的含义以及测量所用的单位。"
+    ],
+    "about_theorem": [
+      "A relationship you can test, with the conditions under which it holds.",
+      "可以检验的关系及其成立的条件。"
+    ],
+    "about_example": [
+      "A question with the reasoning and calculations worked through.",
+      "结合具体问题，展示推理和计算过程。"
+    ],
+    "about_intuition": [
+      "A way to picture an idea before calculating.",
+      "先建立直观图像，再开始计算。"
+    ],
+    "report": [
+      "Please report mistakes on %s and include the chapter and the relevant example or exercise number.",
+      "如发现错误，请在 %s 上反馈，注明章节及相关例题或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "development",
+      "palette": "foundations",
+      "label": "Story & preparation",
+      "label_zh": "故事与筹备",
+      "blurb": "Move from an idea to a timed board and a feasible shoot.",
+      "blurb_zh": "从构思到动态分镜，再到可执行的拍摄计划。"
+    },
+    {
+      "key": "picture",
+      "palette": "analysis",
+      "label": "Camera & light",
+      "label_zh": "摄影与布光",
+      "blurb": "Choose what the audience sees and how it moves through the frame.",
+      "blurb_zh": "决定观众看见什么，以及它怎样在画面中运动。"
+    },
+    {
+      "key": "editorial",
+      "palette": "algebra",
+      "label": "Sound & editing",
+      "label_zh": "声音与剪辑",
+      "blurb": "Join shots, match actions and guide attention with sound.",
+      "blurb_zh": "衔接镜头、匹配动作，借声音引导注意力。"
+    },
+    {
+      "key": "motion",
+      "palette": "geometry",
+      "label": "Animation",
+      "label_zh": "动画制作",
+      "blurb": "Give poses timing, weight and personality in two and three dimensions.",
+      "blurb_zh": "赋予二维和三维姿态节奏、重量感与性格。"
+    },
+    {
+      "key": "post",
+      "palette": "discrete",
+      "label": "Effects & colour",
+      "label_zh": "特效与色彩",
+      "blurb": "Match layers, manage light and shape a final look.",
+      "blurb_zh": "匹配图层，管理光线，塑造最终影调。"
+    },
+    {
+      "key": "delivery",
+      "palette": "probability",
+      "label": "Delivery",
+      "label_zh": "母版与交付",
+      "blurb": "Prepare, inspect and archive a complete programme.",
+      "blurb_zh": "制作、检查并归档完整节目。"
+    },
+    {
+      "key": "studio",
+      "palette": "applied",
+      "label": "Short film studio",
+      "label_zh": "短片工作室",
+      "blurb": "Make and review an original six-shot production.",
+      "blurb_zh": "创作并评审一部六镜头原创短片。"
+    }
+  ],
+  "widgets": [
+    "premise",
+    "beats",
+    "reveal",
+    "script",
+    "motif",
+    "aspect",
+    "scale",
+    "direction",
+    "gaze",
+    "animatic",
+    "breakdown",
+    "schedule",
+    "budget",
+    "assets",
+    "dailies",
+    "view",
+    "perspective",
+    "focus",
+    "shutter",
+    "exposure",
+    "falloff",
+    "soft",
+    "contrast",
+    "balance",
+    "practical",
+    "blocking",
+    "track",
+    "pan",
+    "parallax",
+    "coverage",
+    "mic",
+    "slate",
+    "drift",
+    "roomtone",
+    "foley",
+    "trim",
+    "match",
+    "jcut",
+    "pace",
+    "retime",
+    "spacing",
+    "holds",
+    "arcs",
+    "anticipation",
+    "overlap",
+    "poses",
+    "squash",
+    "loop",
+    "layers",
+    "puppet",
+    "pivot",
+    "fk",
+    "ik",
+    "skin",
+    "curves",
+    "alpha",
+    "matte",
+    "key",
+    "trackfit",
+    "render",
+    "linear",
+    "stops",
+    "scopes",
+    "matching",
+    "look",
+    "conform",
+    "codec",
+    "captions",
+    "mix",
+    "qc",
+    "brief",
+    "layouts",
+    "transfer",
+    "review",
+    "master"
+  ],
+  "lab_groups": {
+    "development": "Story & preparation",
+    "picture": "Camera & light",
+    "editorial": "Sound & editing",
+    "motion": "Animation",
+    "post": "Effects & colour",
+    "delivery": "Delivery",
+    "studio": "Short film studio"
+  },
+  "lab_groups_zh": {
+    "development": "故事与筹备",
+    "picture": "摄影与布光",
+    "editorial": "声音与剪辑",
+    "motion": "动画制作",
+    "post": "特效与色彩",
+    "delivery": "母版与交付",
+    "studio": "短片工作室"
+  },
+  "paths": {
+    "director": [
+      "Director’s route",
+      [
+        "story",
+        "boards",
+        "planning",
+        "camera",
+        "staging",
+        "sound",
+        "edit"
+      ]
+    ],
+    "dp": [
+      "On the camera team",
+      [
+        "story",
+        "boards",
+        "camera",
+        "lighting",
+        "staging",
+        "composite",
+        "colour"
+      ]
+    ],
+    "animator": [
+      "Character animator",
+      [
+        "story",
+        "boards",
+        "timing",
+        "drawn",
+        "rig"
+      ]
+    ],
+    "editor": [
+      "Picture and sound editor",
+      [
+        "story",
+        "boards",
+        "planning",
+        "camera",
+        "sound",
+        "edit",
+        "colour",
+        "finish"
+      ]
+    ],
+    "producer": [
+      "Produce the short",
+      [
+        "story",
+        "boards",
+        "planning",
+        "camera",
+        "lighting",
+        "staging",
+        "sound",
+        "edit",
+        "timing",
+        "drawn",
+        "rig",
+        "composite",
+        "colour",
+        "finish",
+        "studio"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "director": "导演之路",
+    "dp": "摄制组实践",
+    "animator": "角色动画师",
+    "editor": "声画剪辑师",
+    "producer": "制作短片"
+  },
+  "courses": [
+    {
+      "slug": "story",
+      "title": "Writing for the screen",
+      "full_title": "Writing for the screen",
+      "area": "development",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "boards"
+      ]
+    },
+    {
+      "slug": "boards",
+      "title": "Boards & animatics",
+      "full_title": "Boards & animatics",
+      "area": "development",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "story"
+      ],
+      "next": [
+        "planning",
+        "camera",
+        "timing"
+      ]
+    },
+    {
+      "slug": "planning",
+      "title": "Production planning",
+      "full_title": "Production planning",
+      "area": "development",
+      "level": 1,
+      "order": 30,
+      "prerequisites": [
+        "boards"
+      ],
+      "next": [
+        "sound"
+      ]
+    },
+    {
+      "slug": "camera",
+      "title": "Camera & lens",
+      "full_title": "Camera & lens",
+      "area": "picture",
+      "level": 1,
+      "order": 40,
+      "prerequisites": [
+        "boards"
+      ],
+      "next": [
+        "lighting",
+        "staging",
+        "edit"
+      ]
+    },
+    {
+      "slug": "lighting",
+      "title": "Lighting a scene",
+      "full_title": "Lighting a scene",
+      "area": "picture",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "camera"
+      ],
+      "next": [
+        "composite",
+        "colour"
+      ]
+    },
+    {
+      "slug": "staging",
+      "title": "Blocking & camera movement",
+      "full_title": "Blocking & camera movement",
+      "area": "picture",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "camera"
+      ],
+      "next": [
+        "studio"
+      ]
+    },
+    {
+      "slug": "sound",
+      "title": "Production sound",
+      "full_title": "Production sound",
+      "area": "editorial",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "planning"
+      ],
+      "next": [
+        "edit"
+      ]
+    },
+    {
+      "slug": "edit",
+      "title": "Editing picture and sound",
+      "full_title": "Editing picture and sound",
+      "area": "editorial",
+      "level": 2,
+      "order": 80,
+      "prerequisites": [
+        "sound",
+        "camera"
+      ],
+      "next": [
+        "colour",
+        "finish"
+      ]
+    },
+    {
+      "slug": "timing",
+      "title": "Animation timing",
+      "full_title": "Animation timing",
+      "area": "motion",
+      "level": 2,
+      "order": 90,
+      "prerequisites": [
+        "boards"
+      ],
+      "next": [
+        "drawn",
+        "rig"
+      ]
+    },
+    {
+      "slug": "drawn",
+      "title": "Drawn & stop-motion animation",
+      "full_title": "Drawn & stop-motion animation",
+      "area": "motion",
+      "level": 3,
+      "order": 100,
+      "prerequisites": [
+        "timing"
+      ],
+      "next": [
+        "studio"
+      ]
+    },
+    {
+      "slug": "rig",
+      "title": "3D animation & rigs",
+      "full_title": "3D animation & rigs",
+      "area": "motion",
+      "level": 3,
+      "order": 110,
+      "prerequisites": [
+        "timing"
+      ],
+      "next": [
+        "studio"
+      ]
+    },
+    {
+      "slug": "composite",
+      "title": "Compositing & effects",
+      "full_title": "Compositing & effects",
+      "area": "post",
+      "level": 3,
+      "order": 120,
+      "prerequisites": [
+        "lighting"
+      ],
+      "next": [
+        "studio"
+      ]
+    },
+    {
+      "slug": "colour",
+      "title": "Colour management & grading",
+      "full_title": "Colour management & grading",
+      "area": "post",
+      "level": 3,
+      "order": 130,
+      "prerequisites": [
+        "lighting",
+        "edit"
+      ],
+      "next": [
+        "finish"
+      ]
+    },
+    {
+      "slug": "finish",
+      "title": "Finishing & delivery",
+      "full_title": "Finishing & delivery",
+      "area": "delivery",
+      "level": 4,
+      "order": 140,
+      "prerequisites": [
+        "edit",
+        "colour"
+      ],
+      "next": [
+        "studio"
+      ]
+    },
+    {
+      "slug": "studio",
+      "title": "The Last Lamp",
+      "full_title": "The Last Lamp",
+      "area": "studio",
+      "level": 4,
+      "order": 150,
+      "prerequisites": [
+        "finish",
+        "staging",
+        "drawn",
+        "rig",
+        "composite"
+      ],
+      "next": []
+    }
+  ]
+}

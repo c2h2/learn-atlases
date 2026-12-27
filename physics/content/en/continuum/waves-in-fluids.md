@@ -65,7 +65,7 @@ $$
 in agreement with the measured $1482\,\mathrm{m/s}$. Seawater, slightly stiffer and denser, carries sound at about $1500\,\mathrm{m/s}$. Water's adiabatic bulk modulus is about $15\,000$ times that of air at atmospheric pressure ($\gamma p_0 = 1.42\times10^5\,\mathrm{Pa}$), and its density is $830$ times larger, so the speed ratio is $\sqrt{15\,000/830} = 4.3$, as measured.
 
 ::: example How big is a sound wave? {#ex-loud}
-A pure tone of frequency $1.00\,\mathrm{kHz}$ in air has pressure amplitude $1.00\,\mathrm{Pa}$ (a sound level of $94\,\mathrm{dB}$, as loud as a lawnmower close by). Find the velocity and displacement amplitudes of the air, and check that the linear theory applies.
+A pure tone of frequency $1.00\,\mathrm{kHz}$ in air has peak pressure amplitude $1.00\,\mathrm{Pa}$ (an rms pressure of $0.707\,\mathrm{Pa}$ and a sound pressure level of $91\,\mathrm{dB}$ relative to $20\,\mu\mathrm{Pa}$). Find the velocity and displacement amplitudes of the air, and check that the linear theory applies.
 ::: solution
 By [[#thm-acoustic]], $v = p'/\rho_0c = 1.00/(1.20\times343) = 2.43\times10^{-3}\,\mathrm{m/s}$. For simple harmonic motion the displacement amplitude is $v/\omega = 2.43\times10^{-3}/(2\pi\times1000) = 3.9\times10^{-7}\,\mathrm m$, a third of a micrometre. The terms neglected in the linearisation are smaller than those kept by the factor $v/c = 7\times10^{-6}$, and $p'/p_0 = 10^{-5}$. Even very loud sound is a tiny disturbance. Nonlinear effects — steepening of the wave into a shock — become important only at pressure amplitudes of order a kilopascal, as near a jet engine or an explosion.
 :::

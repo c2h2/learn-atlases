@@ -1,0 +1,90 @@
+{
+  "slug": "cosmos",
+  "title": "The Early Universe",
+  "full_title": "Light from the Early Universe",
+  "area": "cosmic",
+  "level": 4,
+  "order": 100,
+  "prerequisites": [
+    "expansion"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "thermal",
+      "title": "A cooling background",
+      "summary": "Trace a thermal photon bath backwards in time and distinguish its wavelength peak from its frequency peak.",
+      "requires": [
+        "expansion/lookback"
+      ]
+    },
+    {
+      "slug": "equality",
+      "title": "When matter overtook radiation",
+      "summary": "Follow the competing dilution laws of radiation and matter and locate their equality epoch.",
+      "requires": [
+        "cosmos/thermal"
+      ]
+    },
+    {
+      "slug": "acoustic",
+      "title": "A ruler drawn in sound",
+      "summary": "Project a comoving sound horizon onto the microwave sky and test which combinations of length and distance look alike.",
+      "requires": [
+        "cosmos/equality"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1965,
+      "people": [
+        "Arno Penzias",
+        "Robert Wilson"
+      ],
+      "title": "A persistent microwave signal",
+      "detail": "Penzias and Wilson reported an excess antenna temperature. A companion paper interpreted it as relic radiation from the early universe."
+    },
+    {
+      "year": 1992,
+      "people": [],
+      "title": "Ripples in the microwave sky",
+      "detail": "The COBE team announced the detection of primordial temperature anisotropies on large angular scales."
+    },
+    {
+      "year": 2013,
+      "people": [],
+      "title": "Planck maps the sky",
+      "detail": "ESA released Planck’s first all-sky map of the cosmic microwave background, resolving detail across many angular scales."
+    }
+  ],
+  "references": [
+    {
+      "title": "[The FIRAS experiment](https://lambda.gsfc.nasa.gov/product/cobe/about_firas.html)",
+      "authors": "NASA LAMBDA",
+      "note": "Measuring the mean microwave spectrum."
+    },
+    {
+      "title": "[History of cosmic structure formation](https://www.esa.int/articles/about-us/directorates/science/planck/history-of-cosmic-structure-formation)",
+      "authors": "ESA",
+      "note": "From a nearly uniform hot universe to structure."
+    },
+    {
+      "title": "[Planck 2018 results VI. Cosmological parameters](https://arxiv.org/abs/1807.06209)",
+      "authors": "Planck Collaboration",
+      "note": "An example of the acoustic scale in a full parameter analysis."
+    }
+  ],
+  "overview": [
+    "Begin with the mean intensity at each frequency. Redshifting a whole thermal distribution changes its temperature while preserving its shape. The same accounting explains the different rates at which matter and radiation densities fall as the universe expands.",
+    "Next consider the angles between temperature features. A sound wave had only a finite time to travel before photons last scattered. Its characteristic distance provides a standard ruler, once the early universe has been modelled."
+  ],
+  "outcomes": [
+    "Rescale a thermal spectrum with cosmological redshift.",
+    "Locate the transition from radiation to matter domination.",
+    "Distinguish a comoving sound horizon from its physical length at emission.",
+    "Calculate an acoustic angular scale and identify its geometric degeneracy."
+  ],
+  "tagline": "Read the temperature, contents and geometry of the young universe.",
+  "summary": "The microwave sky preserves a nearly thermal spectrum and a pattern of small temperature variations. Read the two kinds of information separately."
+}

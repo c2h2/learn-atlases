@@ -36,7 +36,7 @@ caption: The potential energy of $\mathrm{H_2}$ against internuclear distance, d
 ::: example The carbonate ion, $\mathrm{CO_3^{2-}}$ {#ex-carbonate}
 Draw the Lewis structure of $\mathrm{CO_3^{2-}}$.
 ::: solution
-**Count:** C contributes $4$, each O contributes $6$, and the $2-$ charge adds $2$: $4 + 3\times 6 + 2 = 24$ valence electrons. **Skeleton:** carbon central (least electronegative, and H never central), three C–O single bonds: $24 - 6 = 18$ left. **Outer octets:** three lone pairs on each O uses all $18$. **Central atom:** carbon now has only $6$ electrons — two bonds short of an octet. **Convert:** take one lone pair from one oxygen and make it a second bond to carbon, giving one $\mathrm{C=O}$ and two $\mathrm{C–O}$: carbon has $8$, every oxygen has $8$, and $24$ electrons are drawn. **Formal charges:** carbon $4 - 0 - 4 = 0$; double-bonded O $6 - 4 - 2 = 0$; each single-bonded O $6 - 6 - 1 = -1$. Total $-2$ ✓.
+**Count:** C contributes $4$, each O contributes $6$, and the $2-$ charge adds $2$: $4 + 3\times 6 + 2 = 24$ valence electrons. **Skeleton:** carbon central (least electronegative, and H never central), three C–O single bonds: $24 - 6 = 18$ left. **Outer octets:** three lone pairs on each O uses all $18$. **Central atom:** carbon now has only $6$ electrons — two electrons short of an octet. **Convert:** take one lone pair from one oxygen and make it a second bond to carbon, giving one $\mathrm{C=O}$ and two $\mathrm{C–O}$: carbon has $8$, every oxygen has $8$, and $24$ electrons are drawn. **Formal charges:** carbon $4 - 0 - 4 = 0$; double-bonded O $6 - 4 - 2 = 0$; each single-bonded O $6 - 6 - 1 = -1$. Total $-2$ ✓.
 
 Which oxygen carries the double bond? Nothing in the counting prefers one, and experiment decides: all three C–O bonds in carbonates are *identical*, $129\ \mathrm{pm}$ long. The answer is resonance — three equivalent contributors whose average is the real ion — taken up in [[#prop-resonance]].
 :::
@@ -182,7 +182,7 @@ How many valence electrons are drawn in the Lewis structures of (a) $\mathrm{SO_
 ::: exercise Carbon monoxide {level=1}
 Draw the Lewis structure of carbon monoxide, $\mathrm{CO}$ (ten valence electrons), assign formal charges, and explain why the structure is uncomfortable.
 ::: solution
-With a lone pair on each atom and a triple bond, $\mathrm{:C{\equiv}O:}$, both atoms have octets: C $4 - 2 - 3 = -1$, O $6 - 2 - 3 = +1$. The molecule is neutral but the formal charges are $-1$ on carbon and $+1$ on oxygen — the *wrong way round* by electronegativity. This is the octet bookkeeping working perfectly and predicting badly: the true dipole is small, with the negative end on oxygen, and CO's chemistry (bonding to metals through its carbon lone pair) follows the formal-charge picture more than the electronegativity picture. A useful first lesson in why one drawing is not the molecule.
+With a lone pair on each atom and a triple bond, $\mathrm{:C{\equiv}O:}$, both atoms have octets: C $4 - 2 - 3 = -1$, O $6 - 2 - 3 = +1$. The molecule is neutral but the formal charges are $-1$ on carbon and $+1$ on oxygen — the *wrong way round* by electronegativity. The measured dipole is small, with its negative end on carbon. The formal charges give its direction here, but they do not measure the actual charge separation. Carbon monoxide often binds to a metal through the lone pair on carbon.
 :::
 :::
 

@@ -1,0 +1,114 @@
+{
+  "slug": "silicates",
+  "title": "Silicates",
+  "full_title": "Silicate Structures and Common Rock Minerals",
+  "area": "mineral",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "chemistry"
+  ],
+  "next": [
+    "igneous",
+    "metamorphic"
+  ],
+  "tagline": "How four corners build much of a rock",
+  "summary": "Follow oxygen sharing from isolated tetrahedra to frameworks. Compare pyroxene with amphibole, read a stack of sheets, separate quartz from feldspars and plot a garnet composition.",
+  "overview": [
+    "An oxygen at the corner of a silicon tetrahedron can link two centres. The number of such links changes the oxygen count, the charge left for other ions and the directions in which the structure continues.",
+    "Move between two scales. First use a structural diagram to predict a ratio or a direction. Then look at a specimen record and decide whether the predicted distinction would actually be visible in that view. The course ends with a mineral group whose many colours overlap."
+  ],
+  "outcomes": [
+    "Derive the oxygen count associated with each tetrahedral centre.",
+    "Distinguish single-chain and double-chain minerals using calibrated cross-sections.",
+    "Interpret basal repeats in ideal clay and mica stacks.",
+    "Rank the evidence from cleavage, striations and grain colour.",
+    "Plot a garnet analysis using three end-member proportions."
+  ],
+  "chapters": [
+    {
+      "slug": "tetra",
+      "title": "A shared oxygen at the corner",
+      "summary": "Turn a silicon tetrahedron and count the contributions of bridging and terminal oxygens.",
+      "requires": [
+        "chemistry/polymorph"
+      ]
+    },
+    {
+      "slug": "chains",
+      "title": "Pyroxene or amphibole?",
+      "summary": "Compare two sets of cleavage traces and discover how a tilted view changes a measured angle.",
+      "requires": [
+        "silicates/tetra"
+      ]
+    },
+    {
+      "slug": "sheets",
+      "title": "Mica and swelling clay",
+      "summary": "Read structural layers and basal repeats in virtual kaolinite, mica and smectite stacks.",
+      "requires": [
+        "silicates/chains"
+      ]
+    },
+    {
+      "slug": "framework",
+      "title": "Pale grains in a granite",
+      "summary": "Use a calibrated surface sketch and staged observations to distinguish quartz and two feldspars.",
+      "requires": [
+        "silicates/sheets"
+      ]
+    },
+    {
+      "slug": "garnets",
+      "title": "Three corners of the garnet group",
+      "summary": "Plot pyrope, almandine and spessartine components and recover the divalent-site formula.",
+      "requires": [
+        "silicates/framework"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1924,
+      "title": "A garnet structure",
+      "detail": "Georg Menzer determines a crystal structure for garnet, an early milestone in silicate crystallography."
+    },
+    {
+      "year": 1930,
+      "title": "Patterns in silicate structures",
+      "detail": "By 1930 structural studies relate the silicon-to-oxygen ratio to the arrangement of tetrahedra in chains, sheets and frameworks."
+    },
+    {
+      "year": 1955,
+      "title": "Why clays swell differently",
+      "detail": "Margaret D. Foster compares the role of composition and exchangeable ions in clay swelling in a US Geological Survey report."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Silicate minerals](https://opentextbc.ca/physicalgeology2ed/chapter/2-4-silicate-minerals/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Trace how corner sharing changes silicate compositions and structures."
+    },
+    {
+      "title": "[Pyroxene](https://commonminerals.esci.umn.edu/minerals-o-s/pyroxene)",
+      "authors": "University of Minnesota",
+      "note": "Compare two sets of cleavage angles in pyroxene and amphibole."
+    },
+    {
+      "title": "[The relation between composition and swelling in clays](https://pubs.usgs.gov/publication/ofr5491)",
+      "authors": "Margaret D. Foster, US Geological Survey",
+      "note": "Consider how interlayer ions influence the hydration response."
+    },
+    {
+      "title": "[Plagioclase feldspar](https://commonminerals.esci.umn.edu/minerals-o-s/plagioclase-feldspar)",
+      "authors": "University of Minnesota",
+      "note": "See the value and limits of striations on a cleavage surface."
+    },
+    {
+      "title": "[Garnet](https://www.gia.edu/garnet)",
+      "authors": "Gemological Institute of America",
+      "note": "Compare garnet species, colours and chemical formulae."
+    }
+  ]
+}

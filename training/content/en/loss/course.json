@@ -1,0 +1,117 @@
+{
+  "slug": "loss",
+  "title": "Loss & backpropagation",
+  "full_title": "Loss & backpropagation",
+  "area": "network",
+  "level": 2,
+  "order": 60,
+  "prerequisites": [
+    "decoder"
+  ],
+  "next": [
+    "optim",
+    "evaluate"
+  ],
+  "tagline": "Check an objective before trusting a learning curve",
+  "chapters": [
+    {
+      "slug": "logsum",
+      "title": "Stable cross-entropy",
+      "summary": "Shift three logits by a common constant and compare their probabilities and loss.",
+      "requires": [
+        "decoder/block"
+      ]
+    },
+    {
+      "slug": "maskloss",
+      "title": "Loss masks and normalisation",
+      "summary": "Exclude an instruction prefix, count supervised targets and compare two denominators.",
+      "requires": [
+        "loss/logsum"
+      ]
+    },
+    {
+      "slug": "backward",
+      "title": "From logits to gradients",
+      "summary": "Visualise the signed correction for a hard or softened label and inspect the sum.",
+      "requires": [
+        "loss/maskloss"
+      ]
+    },
+    {
+      "slug": "gradcheck",
+      "title": "Numerical gradient audit",
+      "summary": "Sweep a central difference step to see truncation and cancellation in a small loss.",
+      "requires": [
+        "loss/backward"
+      ]
+    },
+    {
+      "slug": "reduce",
+      "title": "Unequal microbatch losses",
+      "summary": "Compare the true pooled loss with an average of per-batch means.",
+      "requires": [
+        "loss/gradcheck"
+      ]
+    }
+  ],
+  "summary": "Before a long run, check the scalar that the optimiser will try to reduce and the derivative that tells it how.",
+  "overview": [
+    "Compute a log probability even when the raw exponential would overflow. Mask a prefix and decide what belongs in the denominator. Work backwards through a categorical prediction, using the zero sum of the derivatives as an independent check.",
+    "A numerical test needs a step large enough to survive subtraction and small enough to be local. After testing one derivative, assemble a batch of uneven lengths. It is possible to get every local computation right and still optimise the wrong weighted objective."
+  ],
+  "outcomes": [
+    "Stabilise a log partition function.",
+    "Specify a supervised target mask.",
+    "Derive the score gradient.",
+    "Check it in a random direction.",
+    "Pool uneven groups correctly."
+  ],
+  "history": [
+    {
+      "year": 2015,
+      "title": "An automatic differentiation survey",
+      "detail": "Baydin and colleagues circulated a survey of how programs can be differentiated. It distinguishes derivatives propagated through intermediate values from estimates based on perturbing inputs."
+    },
+    {
+      "year": 2015,
+      "title": "Distributing the target mass",
+      "detail": "The Inception study by Szegedy and collaborators described label smoothing for a classifier. A softened target changes the gradient even on a nearly certain prediction."
+    },
+    {
+      "year": 2019,
+      "title": "Looking beyond the loss value",
+      "detail": "Müller and colleagues examined the effects of smoothing on calibration, representations and distillation. Improving one measure did not guarantee the same outcome for another."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Automatic Differentiation in Machine Learning](https://arxiv.org/abs/1502.05767)",
+      "authors": "Atilim Gunes Baydin et al.",
+      "note": "Compare reverse accumulation with numerical differences.",
+      "year": 2015
+    },
+    {
+      "title": "[Rethinking the Inception Architecture for Computer Vision](https://arxiv.org/abs/1512.00567)",
+      "authors": "Christian Szegedy et al.",
+      "note": "Find the definition of the smoothed target distribution.",
+      "year": 2015
+    },
+    {
+      "title": "[When Does Label Smoothing Help?](https://arxiv.org/abs/1906.02629)",
+      "authors": "Rafael Müller et al.",
+      "note": "Distinguish a training objective from an evaluation metric.",
+      "year": 2019
+    },
+    {
+      "title": "[CrossEntropyLoss](https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html)",
+      "authors": "PyTorch",
+      "note": "Check the denominator for class indices, ignored labels and weights."
+    },
+    {
+      "title": "[Gradcheck mechanics](https://docs.pytorch.org/docs/stable/notes/gradcheck.html)",
+      "authors": "PyTorch",
+      "note": "Review the role of finite differences and double precision."
+    }
+  ]
+}

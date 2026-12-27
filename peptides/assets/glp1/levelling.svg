@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0V7" stroke="#196860" opacity=".25"/></pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#196860"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#edf4f0"/>
+  <rect x="350" y="47" width="231" height="196" fill="url(#hatch)" rx="8"/>
+  <path d="M56 47H586M56 112H586M56 178H586M56 242H586" stroke="#a1bfba" stroke-dasharray="5 7" stroke-width="1.5"/>
+  <path d="M56 242V29L49 38M56 29L63 38M56 242H602L594 235M602 242L594 249" stroke="#527c74" stroke-width="3"/>
+  <path d="M59 62Q102 98 163 134T310 185Q403 204 579 207" stroke="#458a82" stroke-width="12" opacity=".21"/>
+  <path d="M59 62Q102 98 163 134T310 185Q403 204 579 207" stroke="#106760" stroke-width="3.5"/>
+  <path d="M350 46V242" stroke="#257671" stroke-width="2" stroke-dasharray="3 5"/>
+  <path d="M350 191C436 184 489 136 583 78" stroke="#b66250" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M350 191C436 202 489 225 583 228" stroke="#716692" stroke-width="3" stroke-dasharray="8 6"/>
+  <g fill="#d3904d" stroke="#804d36" stroke-width="1.6">
+    <circle cx="59" cy="65" r="3.6"/><circle cx="73.4" cy="90" r="3.6"/><circle cx="87.8" cy="88" r="3.6"/><circle cx="102.2" cy="116" r="3.6"/><circle cx="116.6" cy="104" r="3.6"/><circle cx="131" cy="135" r="3.6"/><circle cx="145.4" cy="122" r="3.6"/><circle cx="159.8" cy="140" r="3.6"/><circle cx="174.2" cy="150" r="3.6"/><circle cx="188.6" cy="166" r="3.6"/><circle cx="203" cy="153" r="3.6"/><circle cx="217.4" cy="163" r="3.6"/><circle cx="231.8" cy="171" r="3.6"/><circle cx="246.20000000000002" cy="166" r="3.6"/><circle cx="260.6" cy="173" r="3.6"/><circle cx="275" cy="192" r="3.6"/><circle cx="289.4" cy="180" r="3.6"/><circle cx="303.8" cy="183" r="3.6"/><circle cx="318.2" cy="198" r="3.6"/><circle cx="332.6" cy="188" r="3.6"/><circle cx="347" cy="202" r="3.6"/><circle cx="361.40000000000003" cy="209" r="3.6"/><circle cx="375.8" cy="196" r="3.6"/><circle cx="390.2" cy="212" r="3.6"/><circle cx="404.6" cy="189" r="3.6"/><circle cx="419" cy="217" r="3.6"/><circle cx="433.40000000000003" cy="199" r="3.6"/><circle cx="447.8" cy="202" r="3.6"/><circle cx="462.2" cy="196" r="3.6"/><circle cx="476.6" cy="211" r="3.6"/><circle cx="491" cy="210" r="3.6"/><circle cx="505.40000000000003" cy="208" r="3.6"/><circle cx="519.8" cy="194" r="3.6"/><circle cx="534.2" cy="218" r="3.6"/><circle cx="548.6" cy="201" r="3.6"/><circle cx="563" cy="206" r="3.6"/><circle cx="577.4" cy="212" r="3.6"/>
+  </g>
+  <path d="M168 82L189 102L176 100M189 102L188 89" stroke="#12635f" stroke-width="3"/>
+  <g fill="#12635f" stroke="#fff" stroke-width="2" font-family="Arial,sans-serif" font-weight="bold" font-size="18" text-anchor="middle">
+    <path d="M105 31L121 107" stroke="#12635f" stroke-width="1.6"/><circle cx="105" cy="31" r="15"/><text x="105" y="37" stroke="none" fill="white">1</text>
+    <path d="M200 219L209 154" stroke="#12635f" stroke-width="1.6"/><circle cx="200" cy="219" r="15"/><text x="200" y="225" stroke="none" fill="white">2</text>
+    <path d="M419 270L461 207" stroke="#12635f" stroke-width="1.6"/><circle cx="419" cy="270" r="15"/><text x="419" y="276" stroke="none" fill="white">3</text>
+    <path d="M571 37L542 104" stroke="#12635f" stroke-width="1.6"/><circle cx="571" cy="37" r="15"/><text x="571" y="43" stroke="none" fill="white">4</text>
+  </g>
+</svg>

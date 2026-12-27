@@ -1,0 +1,556 @@
+{
+  "slug": "vision",
+  "lesson_labs": true,
+  "exact_checks": true,
+  "diagrams": true,
+  "workshop": ["shapes", "Count the parts", "数清盘中的零件"],
+  "name": "Computer Vision & Image Processing Atlas",
+  "name_zh": "计算机视觉与图像处理图谱",
+  "card_name": "Computer Vision & Image Processing Atlas",
+  "card_name_zh": "计算机视觉与图像处理图谱",
+  "desc": "Follow a picture from the first pixel measurements through filtering, 3D geometry and visual learning to tests on unseen scenes.",
+  "desc_zh": "从像素测量出发，学习滤波、三维几何与视觉学习，在新场景上检验模型。",
+  "card_desc": "Pick apart a pixel grid, recover a blurred edge, measure depth with two cameras and inspect what a neural network learns. Change an input in every chapter and see the result beside the numbers.",
+  "card_desc_zh": "拆解像素网格，还原模糊边缘，用双目相机测深，再看神经网络学到了什么。每章都可以动手调节输入，对照图像与数值理解结果。",
+  "lede": "Why does a striped shirt change pattern in a small photograph? How far away is a toy in a stereo pair? Start with the numbers behind a picture and work up to cameras, motion and learned representations. Every chapter pairs a live experiment with worked problems.",
+  "lede_zh": "条纹衬衫在缩略图里为何变了花纹？双目照片中的玩具离镜头多远？从图像背后的数字出发，逐步学习相机成像、运动估计与表征学习。每章都有交互实验和例题。",
+  "foot": "from pixel measurements to geometric models and visual recognition.",
+  "foot_zh": "从像素测量到几何建模与视觉识别。",
+  "about_lede": "Computer Vision & Image Processing Atlas connects small computations you can do by hand to images you can change in the browser. Start with a question, predict which pixels will change, and use Compare to keep a set of measurements as you vary the input. The final courses examine how to test a visual system on new data.",
+  "about_lede_zh": "计算机视觉与图像处理图谱把可以手算的小例子和浏览器里能操作的图像结合起来。先提出问题，预测哪些像素会改变，再点“对比”保存读数，观察输入变化的影响。最后几门课讨论怎样用新数据检验视觉系统。",
+  "timeline_title": "A history of computational vision",
+  "timeline_title_zh": "计算机视觉发展史",
+  "timeline_desc": "From sampled signals and photographic sensors to geometry, image recognition and the evaluation of learned models.",
+  "timeline_desc_zh": "从采样理论与图像传感器到几何视觉、图像识别与学习模型的评估。",
+  "timeline_lede": "Trace the development of image processing and computer vision through instruments, algorithms, research papers and datasets. Each event leads to a course where you can try one of the underlying ideas.",
+  "timeline_lede_zh": "沿着仪器、算法、研究论文与数据集的发展历程回顾图像处理和计算机视觉。每个事件都通向一门可以动手验证相关原理的课程。",
+  "sources": "The chapters use original examples, synthetic images and small numerical models. The reading lists point to textbooks, research papers and documentation. Each experiment states the conventions and limits needed to interpret its results.",
+  "sources_zh": "课文使用原创例题、合成图像和小型数值模型。延伸阅读列出教材、研究论文与技术文档。各实验说明理解结果所需的约定和适用范围。",
+  "brand": "<g fill=\"none\" stroke=\"var(--a-space)\" stroke-width=\"1.7\"><path d=\"M3 6V2h7m16 0h7v4M3 10v4h7m16 0h7v-4\"/></g><path fill=\"var(--a-imaging)\" d=\"M12 3h5v5h-5zm6 6h5v5h-5z\"/><path fill=\"var(--a-structure)\" d=\"M18 3h5v5h-5zm-6 6h5v5h-5z\"/>",
+  "levels": {
+    "labels": [
+      "Pixels",
+      "Algorithms",
+      "Models",
+      "Applications"
+    ],
+    "labels_zh": [
+      "像素基础",
+      "图像算法",
+      "视觉建模",
+      "综合应用"
+    ],
+    "filter": "Study level",
+    "filter_zh": "学习阶段",
+    "any": "All levels",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    850,
+    875,
+    900,
+    925
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Derivation",
+      "推导"
+    ],
+    "end_proof": [
+      "End of derivation",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Look up the quantities, operations and assumptions behind computer vision.",
+      "查阅计算机视觉中的物理量、运算与模型假设。"
+    ],
+    "page_lede": [
+      "Find a definition or a principle, then follow its link to the image, the numerical example and the derivation.",
+      "找到定义或原理后，点击链接查看对应图像、数值例题和推导。"
+    ],
+    "about_definition": [
+      "Terms, coordinate systems, units and conventions used to describe images.",
+      "描述图像所需的术语、坐标系、单位与约定。"
+    ],
+    "about_theorem": [
+      "The equations and reasoning behind an operation, including when it can fail.",
+      "图像运算背后的方程与推理，以及方法失效的情形。"
+    ],
+    "about_example": [
+      "Small arrays, measurements and model outputs worked through one step at a time.",
+      "用小型数组、测量值和模型输出逐步演算。"
+    ],
+    "about_intuition": [
+      "A visual way to anticipate what changing an input will do.",
+      "用直观图像预测输入变化的影响。"
+    ],
+    "report": [
+      "Please report corrections on %s with the course, chapter and number of the example, principle or exercise.",
+      "如需勘误，请在%s上注明课程、章节以及例题、原理或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "imaging",
+      "palette": "analysis",
+      "label": "Image formation",
+      "label_zh": "图像的形成",
+      "blurb": "Read an array, measure a signal and combine colours.",
+      "blurb_zh": "读懂图像数组，测量信号，合成色彩。"
+    },
+    {
+      "key": "processing",
+      "palette": "algebra",
+      "label": "Filtering and restoration",
+      "label_zh": "滤波与复原",
+      "blurb": "Predict how a filter changes detail, noise and spatial frequencies.",
+      "blurb_zh": "预测滤波对细节、噪声与空间频率的影响。"
+    },
+    {
+      "key": "structure",
+      "palette": "geometry",
+      "label": "Shapes and features",
+      "label_zh": "形状与特征",
+      "blurb": "Separate objects from their background and find corresponding points.",
+      "blurb_zh": "分离前景与背景，寻找图像间的对应点。"
+    },
+    {
+      "key": "space",
+      "palette": "discrete",
+      "label": "Geometry and motion",
+      "label_zh": "几何与运动",
+      "blurb": "Infer shape, distance and motion across views.",
+      "blurb_zh": "从不同视图推断形状、距离和运动。"
+    },
+    {
+      "key": "learning",
+      "palette": "foundations",
+      "label": "Learning from images",
+      "label_zh": "从图像中学习",
+      "blurb": "Turn examples into decision rules and convolutional features.",
+      "blurb_zh": "从样本学习决策规则与卷积特征。"
+    },
+    {
+      "key": "recognition",
+      "palette": "probability",
+      "label": "Recognition and attention",
+      "label_zh": "识别与注意力",
+      "blurb": "Locate objects, label regions and compare learned representations.",
+      "blurb_zh": "定位物体，标注区域，比较学习到的表征。"
+    },
+    {
+      "key": "quality",
+      "palette": "applied",
+      "label": "Evaluation",
+      "label_zh": "评估",
+      "blurb": "Measure performance and test what survives a change of scene.",
+      "blurb_zh": "度量系统性能，检验场景改变后哪些结论依然成立。"
+    }
+  ],
+  "paths": {
+    "image": [
+      "Process a photograph",
+      [
+        "pixels",
+        "colour",
+        "filters",
+        "frequency"
+      ]
+    ],
+    "shape": [
+      "Count touching objects",
+      [
+        "pixels",
+        "colour",
+        "filters",
+        "shapes"
+      ]
+    ],
+    "depth": [
+      "Recover depth",
+      [
+        "pixels",
+        "filters",
+        "features",
+        "matches",
+        "cameras",
+        "stereo"
+      ]
+    ],
+    "motion": [
+      "Follow motion",
+      [
+        "pixels",
+        "filters",
+        "features",
+        "motion"
+      ]
+    ],
+    "detect": [
+      "Recognise and segment",
+      [
+        "pixels",
+        "colour",
+        "filters",
+        "shapes",
+        "learning",
+        "networks",
+        "detection",
+        "evaluation"
+      ]
+    ],
+    "tokens": [
+      "Understand visual attention",
+      [
+        "pixels",
+        "filters",
+        "learning",
+        "networks",
+        "attention",
+        "evaluation"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "image": "处理一张照片",
+    "shape": "分开相连的物体",
+    "depth": "恢复深度",
+    "motion": "跟踪运动",
+    "detect": "识别与分割",
+    "tokens": "读懂视觉注意力"
+  },
+  "lab_groups": {
+    "pixels": "Pixels and Sampling",
+    "colour": "Tone and Colour",
+    "filters": "Spatial Filters",
+    "frequency": "Fourier Methods",
+    "shapes": "Binary Shapes",
+    "features": "Image Features",
+    "matches": "Correspondence",
+    "cameras": "Camera Geometry",
+    "stereo": "Stereo Depth",
+    "motion": "Motion Estimation",
+    "learning": "Visual Learning",
+    "networks": "Convolutional Networks",
+    "detection": "Detection and Masks",
+    "attention": "Visual Attention",
+    "evaluation": "Model Evaluation"
+  },
+  "lab_groups_zh": {
+    "pixels": "像素与采样",
+    "colour": "影调与色彩",
+    "filters": "空间滤波",
+    "frequency": "傅里叶方法",
+    "shapes": "二值形状",
+    "features": "图像特征",
+    "matches": "图像对应",
+    "cameras": "相机几何",
+    "stereo": "双目深度",
+    "motion": "运动估计",
+    "learning": "视觉学习",
+    "networks": "卷积网络",
+    "detection": "检测与掩膜",
+    "attention": "视觉注意力",
+    "evaluation": "模型评估"
+  },
+  "widgets": [
+    "raster",
+    "quantise",
+    "aliasing",
+    "sensor",
+    "linear",
+    "histogram",
+    "stretch",
+    "equalise",
+    "balance",
+    "alpha",
+    "kernel",
+    "gaussian",
+    "median",
+    "bilateral",
+    "sharpen",
+    "spectrum",
+    "phase",
+    "ringing",
+    "restore",
+    "cosines",
+    "threshold",
+    "morphology",
+    "components",
+    "distance",
+    "watershed",
+    "gradient",
+    "canny",
+    "hough",
+    "corner",
+    "scale",
+    "patch",
+    "orientations",
+    "comparisons",
+    "ratio",
+    "consensus",
+    "pinhole",
+    "extrinsics",
+    "calibration",
+    "homography",
+    "resample",
+    "epipolar",
+    "disparity",
+    "costs",
+    "occlusion",
+    "uncertainty",
+    "difference",
+    "flow",
+    "lucas-kanade",
+    "pyramid",
+    "tracking",
+    "linear-score",
+    "softmax",
+    "descent",
+    "regularise",
+    "augment",
+    "conv-layer",
+    "pool",
+    "receptive",
+    "residual",
+    "upsample",
+    "boxes",
+    "suppression",
+    "instances",
+    "mask-loss",
+    "average-precision",
+    "tokens",
+    "attention-map",
+    "position",
+    "contrastive",
+    "alignment",
+    "splits",
+    "confusion",
+    "reliability",
+    "shift",
+    "bootstrap"
+  ],
+  "courses": [
+    {
+      "slug": "pixels",
+      "title": "Pixels and Sampling",
+      "full_title": "From Light to a Pixel Array",
+      "area": "imaging",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "colour",
+        "filters",
+        "cameras",
+        "learning"
+      ]
+    },
+    {
+      "slug": "colour",
+      "title": "Tone and Colour",
+      "full_title": "Mapping Intensities and Combining Colours",
+      "area": "imaging",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "pixels"
+      ],
+      "next": [
+        "shapes"
+      ]
+    },
+    {
+      "slug": "filters",
+      "title": "Spatial Filters",
+      "full_title": "Local Filters and Image Detail",
+      "area": "processing",
+      "level": 1,
+      "order": 30,
+      "prerequisites": [
+        "pixels"
+      ],
+      "next": [
+        "frequency",
+        "shapes",
+        "features",
+        "networks"
+      ]
+    },
+    {
+      "slug": "frequency",
+      "title": "Fourier Methods",
+      "full_title": "Frequency, Restoration and Compression",
+      "area": "processing",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "filters"
+      ],
+      "next": []
+    },
+    {
+      "slug": "shapes",
+      "title": "Binary Shapes",
+      "full_title": "Separating and Measuring Regions",
+      "area": "structure",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "colour",
+        "filters"
+      ],
+      "next": [
+        "detection"
+      ]
+    },
+    {
+      "slug": "features",
+      "title": "Image Features",
+      "full_title": "Edges, Corners and Scale",
+      "area": "structure",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "filters"
+      ],
+      "next": [
+        "matches",
+        "motion"
+      ]
+    },
+    {
+      "slug": "matches",
+      "title": "Correspondence",
+      "full_title": "Matching Features Across Images",
+      "area": "structure",
+      "level": 2,
+      "order": 70,
+      "prerequisites": [
+        "features"
+      ],
+      "next": [
+        "stereo"
+      ]
+    },
+    {
+      "slug": "cameras",
+      "title": "Camera Geometry",
+      "full_title": "Projection, Calibration and Image Warps",
+      "area": "space",
+      "level": 2,
+      "order": 80,
+      "prerequisites": [
+        "pixels"
+      ],
+      "next": [
+        "stereo"
+      ]
+    },
+    {
+      "slug": "stereo",
+      "title": "Stereo Depth",
+      "full_title": "Reconstructing Depth from Two Views",
+      "area": "space",
+      "level": 3,
+      "order": 90,
+      "prerequisites": [
+        "matches",
+        "cameras"
+      ],
+      "next": []
+    },
+    {
+      "slug": "motion",
+      "title": "Motion Estimation",
+      "full_title": "Motion Between Video Frames",
+      "area": "space",
+      "level": 3,
+      "order": 100,
+      "prerequisites": [
+        "features"
+      ],
+      "next": []
+    },
+    {
+      "slug": "learning",
+      "title": "Visual Learning",
+      "full_title": "Learning to Classify Small Images",
+      "area": "learning",
+      "level": 3,
+      "order": 110,
+      "prerequisites": [
+        "pixels"
+      ],
+      "next": [
+        "networks",
+        "evaluation"
+      ]
+    },
+    {
+      "slug": "networks",
+      "title": "Convolutional Networks",
+      "full_title": "From Local Filters to Deep Features",
+      "area": "learning",
+      "level": 3,
+      "order": 120,
+      "prerequisites": [
+        "filters",
+        "learning"
+      ],
+      "next": [
+        "detection",
+        "attention"
+      ]
+    },
+    {
+      "slug": "detection",
+      "title": "Detection and Masks",
+      "full_title": "Object Detection and Pixel Labelling",
+      "area": "recognition",
+      "level": 4,
+      "order": 130,
+      "prerequisites": [
+        "shapes",
+        "networks"
+      ],
+      "next": []
+    },
+    {
+      "slug": "attention",
+      "title": "Visual Attention",
+      "full_title": "Tokens, Attention and Representation Learning",
+      "area": "recognition",
+      "level": 4,
+      "order": 140,
+      "prerequisites": [
+        "networks"
+      ],
+      "next": []
+    },
+    {
+      "slug": "evaluation",
+      "title": "Model Evaluation",
+      "full_title": "Testing Vision Systems on New Scenes",
+      "area": "quality",
+      "level": 4,
+      "order": 150,
+      "prerequisites": [
+        "learning"
+      ],
+      "next": []
+    }
+  ]
+}

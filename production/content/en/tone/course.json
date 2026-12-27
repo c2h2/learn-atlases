@@ -1,0 +1,109 @@
+{
+  "slug": "tone",
+  "title": "Equalisation",
+  "full_title": "Frequency balance, filters and masking",
+  "area": "mix",
+  "level": 3,
+  "order": 110,
+  "prerequisites": [
+    "console"
+  ],
+  "next": [
+    "finish"
+  ],
+  "chapters": [
+    {
+      "slug": "highpass",
+      "title": "Separate rumble from the fundamental",
+      "summary": "Move a high-pass cutoff past a low note and compare the attenuation of two components.",
+      "requires": [
+        "console/gain"
+      ]
+    },
+    {
+      "slug": "bell",
+      "title": "Set the width of a corrective bell",
+      "summary": "Move the centre, depth and Q of a bell cut. Check the two half-gain frequencies in decibels.",
+      "requires": [
+        "tone/highpass"
+      ]
+    },
+    {
+      "slug": "shelf",
+      "title": "Reshape the top end with a shelf",
+      "summary": "Inspect two frequencies on a sloping shelf and judge how much of the change reaches the midrange.",
+      "requires": [
+        "tone/bell"
+      ]
+    },
+    {
+      "slug": "masking",
+      "title": "Make a part easier to follow",
+      "summary": "Compare the level of a target with a competing layer inside one band before changing the entire mix.",
+      "requires": [
+        "tone/bell",
+        "console/subgroup"
+      ]
+    },
+    {
+      "slug": "match",
+      "title": "Compare EQ at matched level",
+      "summary": "Recombine three independent frequency bands and trim the result before deciding which setting to keep.",
+      "requires": [
+        "tone/shelf",
+        "tone/masking"
+      ]
+    }
+  ],
+  "overview": [
+    "Begin with a problem you can name, such as a low vibration under a pitched sound. Mark the frequency you want to keep as carefully as the one you want to reduce. Compare the effect of moving a filter with making it steeper.",
+    "Follow a single band into a busier mix. Test whether reducing a competing layer helps more than boosting the foreground. Finally bring both versions to a common level and decide whether the improvement is worth its cost elsewhere."
+  ],
+  "outcomes": [
+    "Estimate attenuation at the rumble and at the wanted note.",
+    "Convert a band centre and width into two frequency boundaries.",
+    "Compare complementary cuts with changes in arrangement or timing.",
+    "Calculate a listening trim from a set of component levels."
+  ],
+  "history": [
+    {
+      "year": 1972,
+      "title": "Parametric equalisation at the AES",
+      "detail": "George Massenburg presents a paper on parametric equalisation at the 42nd AES convention."
+    },
+    {
+      "year": 1979,
+      "title": "SSL 4000 E channel strip",
+      "detail": "SSL introduces the SL 4000 E Series console with an equaliser in its channel strip."
+    },
+    {
+      "year": 2021,
+      "title": "Audio EQ Cookbook",
+      "detail": "A W3C Working Group Note documents biquad formulae for several common filter shapes."
+    }
+  ],
+  "references": [
+    {
+      "authors": "George Massenburg",
+      "title": "[Parametric Equalization](https://aes.org/publications/elibrary/elibrary-page/?id=16171)",
+      "note": "Locate the 1972 paper and its description of independent controls."
+    },
+    {
+      "authors": "W3C",
+      "title": "[Audio EQ Cookbook](https://www.w3.org/TR/audio-eq-cookbook/)",
+      "note": "Compare real biquad filters with the simplified curves used here."
+    },
+    {
+      "authors": "Ableton",
+      "title": "[Live audio effect reference](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/)",
+      "note": "Find selectable band types, quality factors and output gain on EQ Eight."
+    },
+    {
+      "authors": "iZotope",
+      "title": "[Psychoacoustics and perception in music production](https://izotope.com/community/blog/psychoacoustics-how-perception-influences-music-production/)",
+      "note": "Consider masking in the context of real sources and human hearing."
+    }
+  ],
+  "tagline": "Make a specific sound easier to hear and check that the change survives a fair comparison.",
+  "summary": "Set a low cut, tune a corrective bell and a shelf, test masking and compare before and after at matched level."
+}

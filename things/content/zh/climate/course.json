@@ -1,0 +1,62 @@
+{
+  "title": "家中的热量",
+  "full_title": "家中的热量",
+  "tagline": "电水壶为何会停，冰箱背面为何发热",
+  "chapters": [
+    {
+      "title": "电水壶为什么会跳闸断电？",
+      "summary": "追踪电能传给水的过程，看看蒸汽如何触发传统电水壶的开关。"
+    },
+    {
+      "title": "冰箱背面为何发热？",
+      "summary": "沿四个部件追踪制冷剂，核对输入功、吸热量与放热量。"
+    },
+    {
+      "title": "温控器为何要等一等？",
+      "summary": "调整两个开关温度之间的间隔，统计模拟房间内暖气的启动次数。"
+    }
+  ],
+  "summary": "加热与制冷都涉及能量传递、温度测量和停止时机的判断。",
+  "overview": [
+    "对比电水壶和冰箱的能量收支。水壶将电功转为热，冰箱利用功搬运热量，从冷藏室取走的热量能超过它消耗的电能。",
+    "温控器把传感器与判断规则连接起来。沿着模拟的一小时室温曲线，统计启动次数，再与暖气实际开启的总时间比较。"
+  ],
+  "outcomes": [
+    "区分电能输入和有效加热。",
+    "解释蒸汽怎样传递信号。",
+    "追踪制冷剂的循环。",
+    "计算制冷系数。",
+    "理解温控器的开关温差带。"
+  ],
+  "history": [
+    {
+      "title": "蒸气压缩制冷专利",
+      "detail": "雅各布·珀金斯取得以蒸气压缩和冷凝为基础的制冷系统专利。闭合循环使工质可以重复使用。"
+    },
+    {
+      "title": "用电信号传递室温变化",
+      "detail": "沃伦·约翰逊取得电动远传温度指示装置的美国专利。某个房间需要调温时，装置会发出信号，无需管理员逐一巡视。"
+    },
+    {
+      "title": "自动断电的电水壶",
+      "detail": "罗素霍布斯公司在英国推出 K1 电水壶。自动断电成了用物理变化触发开关的常见家用实例。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[电水壶的工作原理](https://www.explainthatstuff.com/how-electric-kettles-work.html)",
+      "authors": "Chris Woodford",
+      "note": "在剖面图中寻找蒸汽传到开关的路径。"
+    },
+    {
+      "title": "[冰箱与热泵](https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps)",
+      "authors": "OpenStax",
+      "note": "在明确的系统边界内追踪热量流动。"
+    },
+    {
+      "title": "[沃伦·约翰逊与温度控制](https://www.johnsoncontrols.com/about-us/history/our-founder)",
+      "authors": "Johnson Controls",
+      "note": "阅读厂商关于早期教室装置的记述。"
+    }
+  ]
+}

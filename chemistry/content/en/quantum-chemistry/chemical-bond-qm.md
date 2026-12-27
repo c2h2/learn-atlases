@@ -94,7 +94,7 @@ caption: LCAO potential curves of $\mathrm{H}_{2}^{+}$ in eV relative to $\mathr
 ::: example The LCAO energy at $R = 2\,a_{0}$ {#ex-lcao-energy}
 Evaluate $E_{+}$ and $E_{-}$ for $\mathrm{H}_{2}^{+}$ at $R = 2.0\,a_{0}$ with $\zeta = 1$, and give the binding energy at that geometry.
 ::: solution
-With $\rho = 2.0$: $S = \mathrm{e}^{-2}(1+2+\tfrac{4}{3}) = 0.586$, $I = 2\mathrm{e}^{-2} = 0.406$, $J = \tfrac{1}{2} - \mathrm{e}^{-4}(1+\tfrac{1}{2}) = 0.473$. Then $H_{AA} = -\tfrac{1}{2} + \tfrac{1}{2} - 0.473 = -0.473$ and $H_{AB} = -I - \tfrac{1}{2}S + \tfrac{1}{2}S = -0.406$ (the $S/R$ term cancels $\zeta^{2}S/2$ at $\zeta=1$, $R=2$). Hence
+With $\rho = 2.0$: $S = \mathrm{e}^{-2}(1+2+\tfrac{4}{3}) = 0.586$, $I = (1+2)\mathrm{e}^{-2} \approx 0.406$, $J = \tfrac{1}{2} - \mathrm{e}^{-4}(1+\tfrac{1}{2}) = 0.473$. Then $H_{AA} = -\tfrac{1}{2} + \tfrac{1}{2} - 0.473 = -0.473$ and $H_{AB} = -I - \tfrac{1}{2}S + \tfrac{1}{2}S = -0.406$ (the $S/R$ term cancels $\zeta^{2}S/2$ at $\zeta=1$, $R=2$). Hence
 $$
 E_{+} = \frac{-0.473 - 0.406}{1.586} = -0.554\ \text{hartree},
 \qquad
@@ -109,7 +109,7 @@ The energy lowering has a visible source: the bonding wavefunction piles electro
 ::: example Density at the midpoint {#ex-density}
 At the bonding minimum $R = 2.49\,a_{0}$ ($\zeta = 1$, $S = 0.460$), compare $\psi_{+}^{2}$ at the midpoint between the nuclei with the average of the two atomic densities there, and do the same for $\psi_{-}^{2}$.
 ::: solution
-At the midpoint $r_{A} = r_{B} = R/2$, so $A = B = \mathrm{e}^{-R/2} = \mathrm{e}^{-1.246} = 0.288$ and $A^{2} = 0.0827$. Then
+For this ratio, omit the common atomic normalisation factor $1/\sqrt{\pi}$. At the midpoint $r_{A} = r_{B} = R/2$, so $A = B = \mathrm{e}^{-R/2} = \mathrm{e}^{-1.246} = 0.288$ and $A^{2} = 0.0827$. Then
 $$
 \psi_{+}^{2}(\text{mid}) = \frac{(A+B)^{2}}{2+2S} = \frac{4A^{2}}{2+2S} = \frac{4\times0.0827}{2.920} = 0.113,
 $$

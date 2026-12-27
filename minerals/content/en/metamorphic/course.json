@@ -1,0 +1,118 @@
+{
+  "slug": "metamorphic",
+  "title": "Metamorphic rocks",
+  "full_title": "Minerals and Fabrics in Changing Rocks",
+  "area": "rocks",
+  "level": 3,
+  "order": 100,
+  "prerequisites": [
+    "silicates",
+    "microscope"
+  ],
+  "next": [],
+  "tagline": "Read alignments, reaction boundaries and surviving fabrics",
+  "summary": "Measure mineral alignment, locate the first appearance of an index mineral and read a pressure–temperature diagram. Compare inclusion trails with a changing matrix and model heating next to an intrusion.",
+  "overview": [
+    "A schist records both changes to its minerals and the deformation of its fabric. A garnet can preserve an early arrangement of inclusions even after the surrounding mica has acquired a different orientation. Separate those records before constructing a sequence of events.",
+    "Work across scales from a thin section to a mountain traverse. Every experiment asks which observation constrains a process and which part of the interpretation depends on an assumption about composition, equilibrium or heat transfer."
+  ],
+  "outcomes": [
+    "Quantify an axial alignment and explain the ambiguity of a weak average.",
+    "Bracket a mineral boundary using only comparable protoliths.",
+    "Trace a path among three aluminium silicate stability fields.",
+    "Distinguish preservation of an older fabric from relative rotation.",
+    "Estimate a thermal length scale for a contact aureole."
+  ],
+  "chapters": [
+    {
+      "slug": "foliation",
+      "title": "Measuring a planar fabric",
+      "summary": "Rotate and disperse a set of mica traces. Use doubled angles to measure the strength and direction of alignment.",
+      "requires": [
+        "silicates/garnets",
+        "microscope/diffraction"
+      ]
+    },
+    {
+      "slug": "zones",
+      "title": "Where garnet first appears",
+      "summary": "Sample a synthetic Barrovian traverse. Change the spacing and introduce a quartzite unit to test how tightly a boundary can be placed.",
+      "requires": [
+        "metamorphic/foliation"
+      ]
+    },
+    {
+      "slug": "alumina",
+      "title": "Three minerals, one composition",
+      "summary": "Move a point through schematic stability fields of andalusite, kyanite and sillimanite. Test which side of a boundary favours each structure.",
+      "requires": [
+        "metamorphic/zones"
+      ]
+    },
+    {
+      "slug": "trails",
+      "title": "Inside a growing garnet",
+      "summary": "Follow a curved train of inclusions across growth zones and compare the inside with the present foliation outside.",
+      "requires": [
+        "metamorphic/alumina"
+      ]
+    },
+    {
+      "slug": "aureole",
+      "title": "Heat beside an intrusion",
+      "summary": "Explore a conduction profile for a maintained hot contact. Compare the distance heated to 400 °C with elapsed time.",
+      "requires": [
+        "metamorphic/trails"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1893,
+      "title": "Mapping metamorphic zones",
+      "detail": "George Barrow publishes observations on the zonal distribution of metamorphic minerals in the Scottish Highlands."
+    },
+    {
+      "year": 1912,
+      "title": "Extending the survey",
+      "detail": "Barrow expands his coverage of the Highlands and the range of index mineral zones described."
+    },
+    {
+      "year": 1992,
+      "title": "A triple point from field evidence",
+      "detail": "David Pattison uses the Ballachulish contact aureole in Scotland to constrain the aluminium silicate triple point."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Classification of metamorphic rocks](https://opentextbc.ca/physicalgeology2ed/chapter/7-2-classification-of-metamorphic-rocks/)",
+      "authors": "Steven Earle, Physical Geology",
+      "note": "Compare slate, schist, gneiss and non-foliated examples."
+    },
+    {
+      "title": "[Geological data analysis, section 6](https://www.soest.hawaii.edu/pwessel/courses/gg313-97/GG313-Section-6.pdf)",
+      "authors": "University of Hawai‘i",
+      "note": "See how doubling angles removes a directional ambiguity."
+    },
+    {
+      "title": "[Ballater district](https://webapps.bgs.ac.uk/Memoirs/docs/B06148.html)",
+      "authors": "British Geological Survey",
+      "note": "Read the history and limitations of regional mineral zones."
+    },
+    {
+      "title": "[Stability of andalusite and sillimanite](https://www.ucalgary.ca/sites/default/files/teams/373/92AndSilJGeol.pdf)",
+      "authors": "D. R. M. Pattison, Journal of Geology",
+      "note": "Compare field constraints and uncertainty with an idealised diagram."
+    },
+    {
+      "title": "[Fabrics](https://psgt.earth.lsa.umich.edu/chapter/9/fabrics.html)",
+      "authors": "University of Michigan, Practical Structural Geology",
+      "note": "Inspect growth timing and internal and external foliations."
+    },
+    {
+      "title": "[Contact metamorphism](https://www2.tulane.edu/~sanelson/eens212/contactmeta.htm)",
+      "authors": "Stephen A. Nelson, Tulane University",
+      "note": "Relate aureoles and hornfels to geometry and heat transport."
+    }
+  ]
+}

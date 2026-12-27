@@ -1,0 +1,118 @@
+{
+  "slug": "precision",
+  "title": "Precision & stability",
+  "full_title": "Precision & stability",
+  "area": "learning",
+  "level": 3,
+  "order": 80,
+  "prerequisites": [
+    "optim"
+  ],
+  "next": [
+    "compute",
+    "project"
+  ],
+  "tagline": "Trace a small update through rounding, loss scaling and attention",
+  "chapters": [
+    {
+      "slug": "spacing",
+      "title": "Where does the update go?",
+      "summary": "Locate adjacent representable numbers and round an update at a power of two.",
+      "requires": [
+        "optim/clip"
+      ]
+    },
+    {
+      "slug": "lossscale",
+      "title": "Loss scaling and skipped steps",
+      "summary": "Balance underflow of small gradients against overflow of the largest gradient.",
+      "requires": [
+        "precision/spacing"
+      ]
+    },
+    {
+      "slug": "sum",
+      "title": "Accumulation precision",
+      "summary": "Sum tiny increments in different orders and inspect a rounded accumulator.",
+      "requires": [
+        "precision/lossscale"
+      ]
+    },
+    {
+      "slug": "online",
+      "title": "Online softmax in tiles",
+      "summary": "Combine local maxima and denominators without storing a full attention row.",
+      "requires": [
+        "precision/sum"
+      ]
+    },
+    {
+      "slug": "spike",
+      "title": "Investigate a loss spike",
+      "summary": "Compare a single difficult batch with a lasting change and trace the first failing signal.",
+      "requires": [
+        "precision/online"
+      ]
+    }
+  ],
+  "summary": "A finite number system can erase a small gradient, leave a weight unchanged or lose contributions inside a reduction.",
+  "overview": [
+    "Separate range from resolution. Move between adjacent representable values, scale a loss and watch what can still overflow. Then compare different orders of addition on exactly the same inputs.",
+    "Carry the maximum and a rescaled denominator from one attention tile to the next. Use that invariant to debug a trace, then plan a controlled replay for a suspicious loss spike. The labs explicitly name which effects of real hardware they omit."
+  ],
+  "outcomes": [
+    "Calculate local floating-point spacing.",
+    "Find a feasible scaling interval.",
+    "Compare reduction orders.",
+    "Merge softmax statistics across tiles.",
+    "Separate an isolated spike from persistent damage."
+  ],
+  "history": [
+    {
+      "year": 2017,
+      "title": "Mixed precision training",
+      "detail": "Micikevicius and collaborators described a combination of half-precision operations, higher-precision accumulation and loss scaling. Each part addresses a different numerical issue."
+    },
+    {
+      "year": 2019,
+      "title": "Examining bfloat16",
+      "detail": "Kalamkar and collaborators examined a 16-bit format with a larger exponent field and shorter fraction than binary16. Its trade-off is visible when an update is small relative to a weight."
+    },
+    {
+      "year": 2022,
+      "title": "Attention as an input-output problem",
+      "detail": "FlashAttention reorganised the order of exact attention computations to reduce traffic between levels of memory. Local softmax statistics make this reordering possible."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Mixed Precision Training](https://arxiv.org/abs/1710.03740)",
+      "authors": "Paulius Micikevicius et al.",
+      "note": "Identify which operations need more range and which need more precision.",
+      "year": 2017
+    },
+    {
+      "title": "[A Study of BFLOAT16 for Deep Learning Training](https://arxiv.org/abs/1905.12322)",
+      "authors": "Dhiraj Kalamkar et al.",
+      "note": "Compare the bit allocations.",
+      "year": 2019
+    },
+    {
+      "title": "[FlashAttention](https://arxiv.org/abs/2205.14135)",
+      "authors": "Tri Dao et al.",
+      "note": "Check the running maximum and the rescaling factor.",
+      "year": 2022
+    },
+    {
+      "title": "[FP8 Formats for Deep Learning](https://arxiv.org/abs/2209.05433)",
+      "authors": "Paulius Micikevicius et al.",
+      "note": "Follow the competing requirements for weights and gradients.",
+      "year": 2022
+    },
+    {
+      "title": "[Train with Mixed Precision](https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/index.html)",
+      "authors": "NVIDIA",
+      "note": "Check the binary16 range, rescaling order and finite-gradient tests."
+    }
+  ]
+}

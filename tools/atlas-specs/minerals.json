@@ -1,0 +1,2133 @@
+{
+  "slug": "minerals",
+  "diagrams": true,
+  "lesson_labs": true,
+  "exact_checks": true,
+  "workshop": ["museum", "Open the specimen desk", "打开标本工作台"],
+  "name": "Minerals, Rocks & Gemstones Atlas",
+  "name_zh": "矿物、岩石与宝石图谱",
+  "card_name": "Minerals, Rocks & Gemstones Atlas",
+  "card_name_zh": "矿物、岩石与宝石图谱",
+  "desc": "From a single grain to the history of a rock. Turn crystals, compare thin sections and trace light through a cut gem in a bilingual course on mineralogy, petrology and gemmology.",
+  "desc_zh": "从一粒矿物读到一块岩石的身世。转动晶体，对照薄片，追踪光在刻面宝石中的路径，学习矿物学、岩石学与宝石学。",
+  "card_desc": "Identify minerals, rotate crystal structures, read rock textures and follow light through gems. Test a museum label against evidence from the field and the laboratory.",
+  "card_desc_zh": "辨认矿物，转动晶体结构，解读岩石组构，追踪宝石中的光路。用野外与实验室证据核对博物馆标签。",
+  "lede": "A brass-yellow cube, a banded pebble and a blue faceted stone each arrive with a label. How much of the story can you check? Start with a scale bar and a hand specimen. Work up to crystal structures, thin sections, gem optics and the record a museum keeps. Every chapter has an experiment you can change.",
+  "lede_zh": "一颗黄铜色的立方晶体、一枚条带状卵石和一颗蓝色刻面宝石各带着一张标签。标签上的故事有多少可以核实？从比例尺和手标本入手，逐步研究晶体结构、岩石薄片、宝石光学和博物馆的藏品记录。每章都有可以动手调节的实验。",
+  "foot": "an illustrated course in mineralogy, petrology and gemmology. All experiments use virtual specimens or supplied records.",
+  "foot_zh": "以图解学习矿物学、岩石学与宝石学。实验均采用虚拟标本或给定记录。",
+  "about_lede": "An introduction to minerals, rocks and gem materials through the evidence they preserve. Work from a grain to a deposit, or follow a route through gem identification. Each illustration isolates a particular observation. The exercises ask what can be concluded, what remains uncertain and what additional record would help.",
+  "about_lede_zh": "从标本留下的证据认识矿物、岩石与宝石材料。可以从一粒矿物追溯到矿床，也可以选择宝石鉴定路径。每幅图着重呈现一项观察，练习则要求判断证据能支持什么结论、哪些仍有疑问，以及还需要什么记录。",
+  "timeline_desc": "Discoveries, collections, instruments and changing interpretations in the Earth and gem sciences.",
+  "timeline_desc_zh": "地学与宝石学中的发现、馆藏、仪器与认识变迁。",
+  "timeline_title": "A history of minerals, rocks and gems",
+  "timeline_title_zh": "矿物、岩石与宝石的研究史",
+  "timeline_lede": "Follow a thread from early collections and crystal measurements to modern imaging and gem reports. A date may mark a publication, a description or a museum acquisition. Each entry links to its course.",
+  "timeline_lede_zh": "从早期收藏和晶体测量，追溯到现代成像与宝石报告。年代可以对应著作发表、标本描述或博物馆入藏。每个条目均链接至相关课程。",
+  "sources": "Course readings link to geological surveys, museums, crystallographic organisations, open textbooks and gem laboratories. The drawings are original teaching models. Numerical trials, labels and fictional specimens are identified as such. Work only with the records provided here. The models cannot establish safe handling, gem authenticity, origin, valuation or suitability for use.",
+  "sources_zh": "课程读物链接至地质调查机构、博物馆、晶体学组织、开放教材和宝石实验室。图示为原创教学模型，试算数据、模拟标签和虚拟标本均有说明。请只用题中提供的记录学习。模型不能用于判定标本的处理安全性、宝石真伪、产地、价值或用途。",
+  "brand": "<path d=\"M1 6L8 1H16L21 6L12 15Z\" fill=\"var(--a-gems)\"/><path d=\"M21 6L26 2H33L37 6L29 15Z\" fill=\"var(--a-mineral)\"/><path d=\"M1 6H21L14 3L8 6L12 15L16 6M21 6H37L30 4L27 6L29 15L33 6\" fill=\"none\" stroke=\"var(--rule-2)\" stroke-width=\"1.15\"/>",
+  "levels": {
+    "labels": [
+      "Specimens",
+      "Structure",
+      "Interpretation",
+      "Case studies"
+    ],
+    "labels_zh": [
+      "标本观察",
+      "结构分析",
+      "证据解读",
+      "案例研究"
+    ],
+    "filter": "Study stage",
+    "filter_zh": "学习阶段",
+    "any": "All stages",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    850,
+    875,
+    900,
+    900
+  ],
+  "labels": {
+    "theorem": [
+      "Principle",
+      "原理"
+    ],
+    "theorems": [
+      "Principles",
+      "原理"
+    ],
+    "proof": [
+      "Reasoning",
+      "推理"
+    ],
+    "end_proof": [
+      "End of reasoning",
+      "推理完毕"
+    ],
+    "page": [
+      "Definitions and principles",
+      "定义与原理"
+    ],
+    "page_desc": [
+      "Find a diagnostic term, a calculation or a principle of interpretation.",
+      "查找鉴定术语、计算方法和判读原理。"
+    ],
+    "page_lede": [
+      "Compare the definitions and principles used across the collection. Follow each link for specimen examples, assumptions and an interactive model.",
+      "对照图谱中各处用到的定义与原理。点开链接可查看标本实例、假定条件与交互模型。"
+    ],
+    "about_definition": [
+      "A feature to recognise, a material to distinguish or a quantity to measure.",
+      "需要识别的特征、分辨的材料或测量的量。"
+    ],
+    "about_theorem": [
+      "A relationship or inference with an explanation of when it holds.",
+      "说明某种关系或推断及其适用条件。"
+    ],
+    "about_example": [
+      "Work through a specimen, a data table or an instrument reading step by step.",
+      "逐步分析一件标本、一份数据表或一项仪器读数。"
+    ],
+    "about_intuition": [
+      "A visual way to think about a structure or a process.",
+      "用直观图像理解结构或过程。"
+    ],
+    "report": [
+      "If you find an error, please report it on %s with the course, chapter and example or figure concerned.",
+      "如发现错误，请在 %s 上反馈，注明课程、章节和相关例题或图示。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "specimen",
+      "palette": "foundations",
+      "label": "Specimen skills",
+      "blurb": "Read a scale, record a surface and compare diagnostic properties.",
+      "label_zh": "标本观察",
+      "blurb_zh": "读取比例尺，记录表面，比较鉴定特征。"
+    },
+    {
+      "key": "crystal",
+      "palette": "algebra",
+      "label": "Crystal science",
+      "blurb": "Link the shapes of crystals to the atoms and ions inside.",
+      "label_zh": "晶体科学",
+      "blurb_zh": "把晶体外形与内部的原子和离子联系起来。"
+    },
+    {
+      "key": "mineral",
+      "palette": "geometry",
+      "label": "Mineral families",
+      "blurb": "Compare silicates, carbonates, salts, metals and ores.",
+      "label_zh": "矿物家族",
+      "blurb_zh": "比较硅酸盐、碳酸盐、其他盐类、金属与矿石矿物。"
+    },
+    {
+      "key": "lab",
+      "palette": "analysis",
+      "label": "Mineralogy in the lab",
+      "blurb": "Follow polarised light and match a powder diffraction pattern.",
+      "label_zh": "实验矿物学",
+      "blurb_zh": "追踪偏振光，核对粉末衍射图谱。"
+    },
+    {
+      "key": "rocks",
+      "palette": "probability",
+      "label": "Reading rocks",
+      "blurb": "Reconstruct events from crystals, grains, pores and fabrics.",
+      "label_zh": "岩石解读",
+      "blurb_zh": "从晶体、颗粒、孔隙和组构重建地质事件。"
+    },
+    {
+      "key": "gems",
+      "palette": "discrete",
+      "label": "Gemmology",
+      "blurb": "Trace rays, compare gem families and interpret evidence of growth and treatment.",
+      "label_zh": "宝石学",
+      "blurb_zh": "追踪光路，比较宝石家族，判读生长与处理的证据。"
+    },
+    {
+      "key": "records",
+      "palette": "applied",
+      "label": "Field and museum",
+      "blurb": "Connect an outcrop, a locality record and a collection label.",
+      "label_zh": "野外与博物馆",
+      "blurb_zh": "将露头、产地记录和藏品标签联系起来。"
+    }
+  ],
+  "widgets": [
+    "grain",
+    "streak",
+    "hardness",
+    "cleavage",
+    "density",
+    "habit",
+    "symmetry",
+    "cell",
+    "planes",
+    "twins",
+    "coordination",
+    "charge",
+    "solution",
+    "coupled",
+    "polymorph",
+    "tetra",
+    "chains",
+    "sheets",
+    "framework",
+    "garnets",
+    "carbonate",
+    "sulphate",
+    "halides",
+    "phosphate",
+    "copper",
+    "alloy",
+    "pyrite",
+    "sulphides",
+    "oxides",
+    "gossan",
+    "relief",
+    "extinction",
+    "retardation",
+    "pleochroism",
+    "diffraction",
+    "texture",
+    "modes",
+    "qap",
+    "vesicles",
+    "fractionation",
+    "sorting",
+    "roundness",
+    "qfl",
+    "limestone",
+    "cement",
+    "foliation",
+    "zones",
+    "alumina",
+    "trails",
+    "aureole",
+    "depth",
+    "pavilion",
+    "dispersion",
+    "carat",
+    "cabochon",
+    "diamond",
+    "corundum",
+    "beryl",
+    "jade",
+    "opal",
+    "simulants",
+    "growth",
+    "filling",
+    "layers",
+    "pearl",
+    "contacts",
+    "strike",
+    "width",
+    "confluence",
+    "locality",
+    "catalogue",
+    "storage",
+    "imaging",
+    "meteorites",
+    "curator"
+  ],
+  "lab_groups": {
+    "bench": "Specimen identification",
+    "forms": "Crystal forms",
+    "chemistry": "Crystal chemistry",
+    "silicates": "Silicates",
+    "salts": "Carbonates and salts",
+    "ores": "Metals and ores",
+    "microscope": "Thin sections and X-rays",
+    "igneous": "Igneous rocks",
+    "sediments": "Sedimentary rocks",
+    "metamorphic": "Metamorphic rocks",
+    "light": "Light and cutting",
+    "stones": "Gem families",
+    "reports": "Gem reports",
+    "field": "Outcrop evidence",
+    "museum": "Museum cases"
+  },
+  "lab_groups_zh": {
+    "bench": "手标本鉴定",
+    "forms": "晶体形态",
+    "chemistry": "晶体化学",
+    "silicates": "硅酸盐",
+    "salts": "碳酸盐与其他盐类",
+    "ores": "金属与矿石矿物",
+    "microscope": "薄片与X射线",
+    "igneous": "火成岩",
+    "sediments": "沉积岩",
+    "metamorphic": "变质岩",
+    "light": "光与琢型",
+    "stones": "宝石家族",
+    "reports": "宝石报告",
+    "field": "露头证据",
+    "museum": "博物馆案例"
+  },
+  "paths": {
+    "whole": [
+      "From hand specimen to museum",
+      [
+        "bench",
+        "forms",
+        "chemistry",
+        "silicates",
+        "salts",
+        "ores",
+        "microscope",
+        "igneous",
+        "sediments",
+        "metamorphic",
+        "light",
+        "stones",
+        "reports",
+        "field",
+        "museum"
+      ]
+    ],
+    "collector": [
+      "The mineral cabinet",
+      [
+        "bench",
+        "forms",
+        "chemistry",
+        "silicates",
+        "salts",
+        "ores"
+      ]
+    ],
+    "structure": [
+      "Crystal to microscope",
+      [
+        "bench",
+        "forms",
+        "chemistry",
+        "microscope"
+      ]
+    ],
+    "petrology": [
+      "Rocks under a lens",
+      [
+        "bench",
+        "forms",
+        "chemistry",
+        "silicates",
+        "microscope",
+        "igneous",
+        "sediments",
+        "metamorphic"
+      ]
+    ],
+    "jewels": [
+      "Inside a gemstone",
+      [
+        "bench",
+        "light",
+        "stones",
+        "reports"
+      ]
+    ],
+    "outcrop": [
+      "A field notebook",
+      [
+        "bench",
+        "sediments",
+        "field"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "whole": "从手标本到博物馆",
+    "collector": "矿物标本柜",
+    "structure": "从晶体到显微镜",
+    "petrology": "透镜下的岩石",
+    "jewels": "走进宝石内部",
+    "outcrop": "野外记录簿"
+  },
+  "courses": [
+    {
+      "slug": "bench",
+      "title": "Specimen identification",
+      "full_title": "Identifying Minerals in Hand Specimens",
+      "area": "specimen",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "forms",
+        "salts",
+        "ores",
+        "sediments",
+        "light"
+      ],
+      "tagline": "A label, five observations and a defensible name",
+      "summary": "Distinguish a grain from its host rock, read the colour of a powder, bound a hardness and relate the shapes of fragments to their internal structure. A final weighing record tests the proposed identification.",
+      "overview": [
+        "In a museum tray the same mineral may look different in two specimens, while two different minerals can look almost identical. Begin by recording exactly which part of a specimen each observation describes. The image scale and the surface in view matter as much as a name.",
+        "Use supplied drawings, photographs described in words and fictional laboratory records. All the physical tests in this course are virtual. A comparison can rule out a candidate, narrow a list or leave an interesting question open. Keep track of which of these happened."
+      ],
+      "outcomes": [
+        "Calibrate an image and report a projected grain dimension.",
+        "Separate body colour, lustre and the colour of a streak.",
+        "Use a pair of comparisons to delimit a Mohs hardness.",
+        "Count independent sets of parallel cleavage surfaces.",
+        "Derive relative density from two apparent mass readings and look for bias."
+      ],
+      "chapters": [
+        {
+          "slug": "grain",
+          "title": "What does a grain belong to?",
+          "summary": "Read a calibrated image of an interlocking rock and separate a mineral, a grain and a specimen.",
+          "requires": []
+        },
+        {
+          "slug": "streak",
+          "title": "Two faces of hematite",
+          "summary": "Compare a surface, a recorded powder streak and a reference name on four virtual cards.",
+          "requires": [
+            "bench/grain"
+          ]
+        },
+        {
+          "slug": "hardness",
+          "title": "Between two hardness standards",
+          "summary": "Filter ten reference minerals using two independent scratch comparisons and detect a conflicting record.",
+          "requires": [
+            "bench/streak"
+          ]
+        },
+        {
+          "slug": "cleavage",
+          "title": "Counting directions of breakage",
+          "summary": "Rotate an ideal fragment to distinguish parallel surfaces, right angles, inclined edges and sheets.",
+          "requires": [
+            "bench/hardness"
+          ]
+        },
+        {
+          "slug": "density",
+          "title": "Weigh a stone twice",
+          "summary": "Use paired balance records to infer displaced water and relative density, including an impossible reading.",
+          "requires": [
+            "bench/cleavage"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1586,
+          "title": "Galileo writes The Little Balance",
+          "detail": "Galileo describes a sensitive balance in a short manuscript on weighing in air and water."
+        },
+        {
+          "year": 1812,
+          "title": "A method of mineral comparison",
+          "detail": "Friedrich Mohs publishes a method of classifying mineral specimens in Graz. Hardness becomes one of his best-known characters."
+        },
+        {
+          "year": 1997,
+          "title": "A new hall at the Smithsonian",
+          "detail": "The National Museum of Natural History opens the Janet Annenberg Hooker Hall of Geology, Gems and Minerals, bringing specimens into a new exhibition setting."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Mineral properties](https://opentextbc.ca/geology/chapter/2-6-mineral-properties/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Compare streak, lustre, cleavage, fracture and density across several specimens."
+        },
+        {
+          "title": "[Hematite](https://commonminerals.esci.umn.edu/minerals-g-m/hematite)",
+          "authors": "University of Minnesota",
+          "note": "Study photographs of different forms of one iron oxide and their shared streak."
+        },
+        {
+          "title": "[Mohs hardness scale](https://www.nps.gov/articles/mohs-hardness-scale.htm)",
+          "authors": "US National Park Service",
+          "note": "Check the order of all ten reference minerals."
+        },
+        {
+          "title": "[Friedrich Mohs](https://www.sciencehistory.org/education/scientific-biographies/friedrich-mohs/)",
+          "authors": "Science History Institute",
+          "note": "Read how comparison by physical properties fitted into a larger classification project."
+        },
+        {
+          "title": "[Weighing instruments](https://catalogue.museogalileo.it/indepth/WeighingInstruments.html)",
+          "authors": "Museo Galileo",
+          "note": "Follow the history of the hydrostatic balance."
+        },
+        {
+          "title": "[Caring for and handling heritage objects](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/handling-heritage-objects.html)",
+          "authors": "Canadian Conservation Institute",
+          "note": "See why unknown collection materials require a hazard assessment."
+        }
+      ]
+    },
+    {
+      "slug": "forms",
+      "title": "Crystal forms",
+      "full_title": "Faces, Symmetry and Crystal Lattices",
+      "area": "crystal",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "bench"
+      ],
+      "next": [
+        "chemistry",
+        "microscope"
+      ],
+      "tagline": "What changes when a crystal turns?",
+      "summary": "Compare external faces with the symmetries of a pattern. Build a periodic lattice, draw a plane through a cubic cell and identify repeated orientation changes in a twinned grain.",
+      "overview": [
+        "A long quartz point and a stubby one may carry the same angles. A six-sided outline may hide a threefold axis. Learn which geometric features tell us about a structure and which depend on the view or on a crystal’s particular growth history.",
+        "The second half moves inside the crystal. Use fractional coordinates to account for shared lattice points and locate the trace of a plane. Finish with a specimen whose internal orientation changes repeatedly across narrow bands."
+      ],
+      "outcomes": [
+        "Separate the dimensions of a habit from the angles between corresponding faces.",
+        "Find the order of a rotation from the whole pattern.",
+        "Count lattice points in three cubic cell conventions.",
+        "Construct a plane from intercepts and interpret a zero index.",
+        "Recognise a repeated twin relation in a model section."
+      ],
+      "chapters": [
+        {
+          "slug": "habit",
+          "title": "Long prisms, short prisms",
+          "summary": "Rotate a prism, alter its proportions and compare a true face angle with an apparent width.",
+          "requires": [
+            "bench/density"
+          ]
+        },
+        {
+          "slug": "symmetry",
+          "title": "When does a pattern repeat?",
+          "summary": "Test rotations against a fixed pattern, including a six-sided outline with alternating marks.",
+          "requires": [
+            "forms/habit"
+          ]
+        },
+        {
+          "slug": "cell",
+          "title": "Who owns a lattice point?",
+          "summary": "Turn three cubic cells and separate the contributions of corner, face and interior points.",
+          "requires": [
+            "forms/symmetry"
+          ]
+        },
+        {
+          "slug": "planes",
+          "title": "Intercepts and Miller indices",
+          "summary": "Change three coefficients and watch a plane cut a unit cube, including the cases parallel to an axis.",
+          "requires": [
+            "forms/cell"
+          ]
+        },
+        {
+          "slug": "twins",
+          "title": "One grain, alternating orientations",
+          "summary": "Compare a mirrored trace in neighbouring domains and count boundaries as a twin repeats.",
+          "requires": [
+            "forms/planes"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1669,
+          "title": "Corresponding faces of quartz",
+          "detail": "Nicolas Steno describes a regularity in the angles of quartz crystals of different shapes."
+        },
+        {
+          "year": 1784,
+          "title": "Crystal faces from repeated blocks",
+          "detail": "René Just Haüy relates the geometry of crystal faces to the stacking of repeated elementary solids."
+        },
+        {
+          "year": 1839,
+          "title": "A notation for crystal planes",
+          "detail": "William Hallowes Miller uses the reciprocal index notation systematically in A Treatise on Crystallography."
+        },
+        {
+          "year": 1926,
+          "title": "Friedel’s lessons on crystallography",
+          "detail": "Georges Friedel presents a lattice-based treatment of twinning in Leçons de Cristallographie."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Constancy of interfacial angles](https://dictionary.iucr.org/Law_of_the_constancy_of_interfacial_angles)",
+          "authors": "International Union of Crystallography",
+          "note": "Read the statement and historical setting of Steno’s observation."
+        },
+        {
+          "title": "[Symbols for symmetry elements and operations](https://www.iucr.org/who-we-are/commissions/commission-on-crystallographic-nomenclature/published-reports/symsym)",
+          "authors": "International Union of Crystallography",
+          "note": "Look up the distinction between a rotation and its axis."
+        },
+        {
+          "title": "[Cubic lattices and close packing](https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_%28Lower%29/07%3A_Solids_and_Liquids/7.08%3A_Cubic_Lattices_and_Close_Packing)",
+          "authors": "Chemistry LibreTexts",
+          "note": "Compare diagrams of corner, body-centred and face-centred arrangements."
+        },
+        {
+          "title": "[Miller indices](https://dictionary.iucr.org/Miller_indices)",
+          "authors": "International Union of Crystallography",
+          "note": "Follow the construction from intercepts to reciprocal indices and lattice planes."
+        },
+        {
+          "title": "[Twinning](https://dictionary.iucr.org/Twinning)",
+          "authors": "International Union of Crystallography",
+          "note": "Learn how the orientation relation between individuals is described."
+        }
+      ]
+    },
+    {
+      "slug": "chemistry",
+      "title": "Crystal chemistry",
+      "full_title": "What Fits in a Crystal Structure?",
+      "area": "crystal",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "forms"
+      ],
+      "next": [
+        "silicates"
+      ],
+      "tagline": "Which atoms can trade places?",
+      "summary": "Build a coordination environment, balance an oxide and account for two solid solutions. Use diamond and graphite to see how the same element can build different structures.",
+      "overview": [
+        "A mineral formula is a compact description of a crystal. Decoding it involves three different questions. Which neighbours surround each site? How are positive and negative charges balanced? Which substitutions can happen while the structure is maintained?",
+        "Start with sphere geometry and idealised ionic charges. Follow iron and magnesium through the olivine series, then couple two exchanges in plagioclase. A comparison between two kinds of carbon shows why even a perfect chemical analysis leaves some questions unanswered."
+      ],
+      "outcomes": [
+        "Distinguish a geometrical fit from a prediction of a stable structure.",
+        "Test formal charge balance in a proposed formula.",
+        "Convert olivine composition between site fraction, end-member fraction and mass.",
+        "Recover two coupled substitutions from a feldspar formula.",
+        "Connect carbon coordination with structure and density."
+      ],
+      "chapters": [
+        {
+          "slug": "coordination",
+          "title": "The space between neighbours",
+          "summary": "Rotate three ideal coordination polyhedra and compare a central sphere with a fixed cavity.",
+          "requires": [
+            "forms/twins"
+          ]
+        },
+        {
+          "slug": "charge",
+          "title": "Balancing an oxide formula",
+          "summary": "Count magnesium, aluminium and oxygen charges and detect proportional copies of three ideal formulae.",
+          "requires": [
+            "chemistry/coordination"
+          ]
+        },
+        {
+          "slug": "solution",
+          "title": "The forsterite–fayalite join",
+          "summary": "Arrange twenty Mg and Fe sites and compare a molar end-member fraction with iron by mass.",
+          "requires": [
+            "chemistry/charge"
+          ]
+        },
+        {
+          "slug": "coupled",
+          "title": "Two substitutions in plagioclase",
+          "summary": "Exchange sodium for calcium and silicon for aluminium across ten feldspar formula units.",
+          "requires": [
+            "chemistry/solution"
+          ]
+        },
+        {
+          "slug": "polymorph",
+          "title": "Graphite and diamond",
+          "summary": "Turn two local carbon arrangements and compare the volumes occupied by equal masses.",
+          "requires": [
+            "chemistry/coupled"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1913,
+          "title": "The structure of diamond",
+          "detail": "William Henry Bragg and William Lawrence Bragg study the arrangements of atoms in diamond by X-ray diffraction."
+        },
+        {
+          "year": 1915,
+          "title": "Spinel in three dimensions",
+          "detail": "William Henry Bragg and Shōji Nishikawa independently investigate the structure of spinel."
+        },
+        {
+          "year": 1929,
+          "title": "Pauling’s rules",
+          "detail": "Linus Pauling publishes rules relating the geometry and bonding of predominantly ionic crystal structures."
+        }
+      ],
+      "references": [
+        {
+          "title": "[The growing field of mineral structures](https://www.iucr.org/what-we-do/publications/books/Fifty-Years-of-X-ray-Diffraction/mineral-structures)",
+          "authors": "International Union of Crystallography",
+          "note": "Trace the first mineral structure determinations and the development of crystal chemistry."
+        },
+        {
+          "title": "[An introduction to minerals and rocks under the microscope](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-0/?printable=1)",
+          "authors": "The Open University",
+          "note": "Compare bonding, ionic substitution and the structure of common minerals."
+        },
+        {
+          "title": "[Solid solutions in mineral systems](https://hacker.faculty.geol.ucsb.edu/geo102C/lectures/part6.html)",
+          "authors": "University of California, Santa Barbara",
+          "note": "Find the paired exchanges that describe olivine and plagioclase compositions."
+        },
+        {
+          "title": "[Standard atomic weights](https://ciaaw.org/atomic-weights.htm)",
+          "authors": "Commission on Isotopic Abundances and Atomic Weights",
+          "note": "Check the values used in approximate mineral formula masses."
+        },
+        {
+          "title": "[The chemistry of carbon](https://chemed.chem.purdue.edu/genchem/topicreview/bp/ch10/carbon.php)",
+          "authors": "Purdue University",
+          "note": "Compare the structures and densities of graphite and diamond."
+        }
+      ]
+    },
+    {
+      "slug": "silicates",
+      "title": "Silicates",
+      "full_title": "Silicate Structures and Common Rock Minerals",
+      "area": "mineral",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "chemistry"
+      ],
+      "next": [
+        "igneous",
+        "metamorphic"
+      ],
+      "tagline": "How four corners build much of a rock",
+      "summary": "Follow oxygen sharing from isolated tetrahedra to frameworks. Compare pyroxene with amphibole, read a stack of sheets, separate quartz from feldspars and plot a garnet composition.",
+      "overview": [
+        "An oxygen at the corner of a silicon tetrahedron can link two centres. The number of such links changes the oxygen count, the charge left for other ions and the directions in which the structure continues.",
+        "Move between two scales. First use a structural diagram to predict a ratio or a direction. Then look at a specimen record and decide whether the predicted distinction would actually be visible in that view. The course ends with a mineral group whose many colours overlap."
+      ],
+      "outcomes": [
+        "Derive the oxygen count associated with each tetrahedral centre.",
+        "Distinguish single-chain and double-chain minerals using calibrated cross-sections.",
+        "Interpret basal repeats in ideal clay and mica stacks.",
+        "Rank the evidence from cleavage, striations and grain colour.",
+        "Plot a garnet analysis using three end-member proportions."
+      ],
+      "chapters": [
+        {
+          "slug": "tetra",
+          "title": "A shared oxygen at the corner",
+          "summary": "Turn a silicon tetrahedron and count the contributions of bridging and terminal oxygens.",
+          "requires": [
+            "chemistry/polymorph"
+          ]
+        },
+        {
+          "slug": "chains",
+          "title": "Pyroxene or amphibole?",
+          "summary": "Compare two sets of cleavage traces and discover how a tilted view changes a measured angle.",
+          "requires": [
+            "silicates/tetra"
+          ]
+        },
+        {
+          "slug": "sheets",
+          "title": "Mica and swelling clay",
+          "summary": "Read structural layers and basal repeats in virtual kaolinite, mica and smectite stacks.",
+          "requires": [
+            "silicates/chains"
+          ]
+        },
+        {
+          "slug": "framework",
+          "title": "Pale grains in a granite",
+          "summary": "Use a calibrated surface sketch and staged observations to distinguish quartz and two feldspars.",
+          "requires": [
+            "silicates/sheets"
+          ]
+        },
+        {
+          "slug": "garnets",
+          "title": "Three corners of the garnet group",
+          "summary": "Plot pyrope, almandine and spessartine components and recover the divalent-site formula.",
+          "requires": [
+            "silicates/framework"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1924,
+          "title": "A garnet structure",
+          "detail": "Georg Menzer determines a crystal structure for garnet, an early milestone in silicate crystallography."
+        },
+        {
+          "year": 1930,
+          "title": "Patterns in silicate structures",
+          "detail": "By 1930 structural studies relate the silicon-to-oxygen ratio to the arrangement of tetrahedra in chains, sheets and frameworks."
+        },
+        {
+          "year": 1955,
+          "title": "Why clays swell differently",
+          "detail": "Margaret D. Foster compares the role of composition and exchangeable ions in clay swelling in a US Geological Survey report."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Silicate minerals](https://opentextbc.ca/physicalgeology2ed/chapter/2-4-silicate-minerals/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Trace how corner sharing changes silicate compositions and structures."
+        },
+        {
+          "title": "[Pyroxene](https://commonminerals.esci.umn.edu/minerals-o-s/pyroxene)",
+          "authors": "University of Minnesota",
+          "note": "Compare two sets of cleavage angles in pyroxene and amphibole."
+        },
+        {
+          "title": "[The relation between composition and swelling in clays](https://pubs.usgs.gov/publication/ofr5491)",
+          "authors": "Margaret D. Foster, US Geological Survey",
+          "note": "Consider how interlayer ions influence the hydration response."
+        },
+        {
+          "title": "[Plagioclase feldspar](https://commonminerals.esci.umn.edu/minerals-o-s/plagioclase-feldspar)",
+          "authors": "University of Minnesota",
+          "note": "See the value and limits of striations on a cleavage surface."
+        },
+        {
+          "title": "[Garnet](https://www.gia.edu/garnet)",
+          "authors": "Gemological Institute of America",
+          "note": "Compare garnet species, colours and chemical formulae."
+        }
+      ]
+    },
+    {
+      "slug": "salts",
+      "title": "Carbonates and salts",
+      "full_title": "Carbonates, Sulphates, Halides and Phosphates",
+      "area": "mineral",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "bench"
+      ],
+      "next": [],
+      "tagline": "Which part of the formula gives the clue?",
+      "summary": "Compare carbonate fragments, account for structural water, turn halide coordination groups and interpret the anion sites of apatite. A blue and green copper specimen brings several lines of evidence together.",
+      "overview": [
+        "A colourless rhombohedron, a white tabular crystal and a pale cube can belong to minerals built around different kinds of negative ion. Recognising the anion group narrows the question. The cations, water content and arrangement of sites then help distinguish members of a group.",
+        "Use model formulae and archived observations throughout. A number in a bulk analysis can represent several minerals at once. Work out what a ratio predicts in the simplest case, then look deliberately for a second explanation."
+      ],
+      "outcomes": [
+        "Relate calcite and dolomite proportions to two different analytical ratios.",
+        "Calculate water mass in calcium sulphates and compare a barium sulphate.",
+        "Reconcile halide coordination numbers with formula ratios.",
+        "Describe an apatite composition by its channel occupants.",
+        "Account for copper, carbon and water in an ideal replacement model."
+      ],
+      "chapters": [
+        {
+          "slug": "carbonate",
+          "title": "Calcite and dolomite in one sample",
+          "summary": "Combine two carbonate formulae and compare the proportion of dolomite with bulk magnesium ratios.",
+          "requires": [
+            "bench/density"
+          ]
+        },
+        {
+          "slug": "sulphate",
+          "title": "The water in gypsum",
+          "summary": "Compare four sulphate formulae and estimate the water mass in a virtual sample.",
+          "requires": [
+            "salts/carbonate"
+          ]
+        },
+        {
+          "slug": "halides",
+          "title": "Cubes, octahedra and halides",
+          "summary": "Turn the nearest-neighbour groups around both ionic species in halite and fluorite.",
+          "requires": [
+            "salts/sulphate"
+          ]
+        },
+        {
+          "slug": "phosphate",
+          "title": "Apatite and its channels",
+          "summary": "Fill ten channel positions with fluoride, chloride and hydroxyl and compare their contributions.",
+          "requires": [
+            "salts/halides"
+          ]
+        },
+        {
+          "slug": "copper",
+          "title": "When malachite follows azurite",
+          "summary": "Trace copper and carbon through a balanced conversion and compare groups of blue and green formula units.",
+          "requires": [
+            "salts/phosphate"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1792,
+          "title": "A name for dolomitic rock",
+          "detail": "Nicolas Théodore de Saussure uses the name dolomie in honour of Déodat de Dolomieu."
+        },
+        {
+          "year": 1914,
+          "title": "An early fluorite structure",
+          "detail": "William Lawrence Bragg determines the crystal structure of calcium fluoride in the early years of X-ray crystallography."
+        },
+        {
+          "year": 1930,
+          "title": "Two studies of fluorapatite",
+          "detail": "Náray-Szabó and Mehmel independently report determinations of the structure of fluorapatite."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Dolomite](https://commonminerals.esci.umn.edu/minerals-f/dolomite)",
+          "authors": "University of Minnesota",
+          "note": "Compare dolomite and calcite records, especially the overlap in cleavage habit."
+        },
+        {
+          "title": "[Gypsum](https://handbookofmineralogy.org/pdfs/gypsum.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Read a mineral data sheet for a hydrated calcium sulphate."
+        },
+        {
+          "title": "[Baryte](https://handbookofmineralogy.org/pdfs/baryte.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Compare the density of a barium-bearing sulphate with the calcium minerals."
+        },
+        {
+          "title": "[The fluorite structure](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Map%3A_Inorganic_Chemistry_%28Housecroft%29/06%3A_Structures_and_Energetics_of_Metallic_and_Ionic_solids/6.11%3A_Ionic_Lattices/6.11C%3A_Structure_-_Fluorite_%28CaF%29)",
+          "authors": "Chemistry LibreTexts",
+          "note": "Examine the different coordination of calcium and fluoride."
+        },
+        {
+          "title": "[Fluorapatite](https://handbookofmineralogy.org/pdfs/fluorapatite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Connect a phosphate formula with its structural and optical records."
+        },
+        {
+          "title": "[Azurite](https://handbookofmineralogy.org/pdfs/azurite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Check the copper carbonate formula and its associated minerals."
+        }
+      ]
+    },
+    {
+      "slug": "ores",
+      "title": "Metals and ores",
+      "full_title": "Native Elements, Sulphides and Oxides",
+      "area": "mineral",
+      "level": 2,
+      "order": 60,
+      "prerequisites": [
+        "bench"
+      ],
+      "next": [
+        "museum"
+      ],
+      "tagline": "Follow a metal from a bright grain to a weathered outcrop",
+      "summary": "Read gold and silver alloy analyses, separate three yellow minerals, estimate the metal inventory of mixed sulphides and interpret an iron-rich weathering profile.",
+      "overview": [
+        "A glint of brass, a heavy grey cube and a rusty cellular crust are clues at very different scales. The first question is which phase contains the element of interest. A second is how representative a particular grain is of all the material around it.",
+        "Use fictional laboratory records, phase maps and geological sections. All composition calculations are material balances. They leave extraction, commercial value and decisions about real sites outside the model. No actual mineral tests or field visits are needed."
+      ],
+      "outcomes": [
+        "Move between atom counts and mass fractions in a gold–silver alloy.",
+        "Separate gold, pyrite and chalcopyrite using recorded hardness and streak.",
+        "Account separately for mineral and metal masses in a mixed sample.",
+        "Use formal oxidation states to distinguish iron oxide formulae.",
+        "Trace weathering across an idealised sulphide-bearing section."
+      ],
+      "chapters": [
+        {
+          "slug": "alloy",
+          "title": "Gold and silver by atoms and by mass",
+          "summary": "Change the atomic composition of an ideal gold–silver alloy and compare two ways of reporting its gold content.",
+          "requires": [
+            "bench/density"
+          ]
+        },
+        {
+          "slug": "pyrite",
+          "title": "Three brass-yellow candidates",
+          "summary": "Filter three specimen records with virtual streak, hardness and deformation observations.",
+          "requires": [
+            "ores/alloy"
+          ]
+        },
+        {
+          "slug": "sulphides",
+          "title": "Galena, sphalerite and gangue",
+          "summary": "Allocate mineral masses in a mixed record and recover the contributions of lead, zinc and sulphur.",
+          "requires": [
+            "ores/pyrite"
+          ]
+        },
+        {
+          "slug": "oxides",
+          "title": "Magnetite and hematite",
+          "summary": "Keep twelve iron atoms fixed while varying the oxygen count and tracking formal iron valence.",
+          "requires": [
+            "ores/sulphides"
+          ]
+        },
+        {
+          "slug": "gossan",
+          "title": "Read an iron cap in section",
+          "summary": "Move a weathering boundary through a sulphide lens and inspect a depth record against an eroded surface.",
+          "requires": [
+            "ores/oxides"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1848,
+          "title": "The California gold discovery",
+          "detail": "News of gold at a mill near Coloma draws attention to placer deposits in California."
+        },
+        {
+          "year": 1914,
+          "title": "Paired sulphur in pyrite",
+          "detail": "Early X-ray studies reveal the close pairing of sulphur atoms in pyrite."
+        },
+        {
+          "year": 2012,
+          "title": "A synthesis of massive sulphide deposits",
+          "detail": "The US Geological Survey publishes an occurrence model for volcanogenic massive sulphides, including a chapter on near-surface changes."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Gold](https://www.handbookofmineralogy.org/pdfs/gold.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Check the reported properties of gold and natural alloys."
+        },
+        {
+          "title": "[Pyrite](https://commonminerals.esci.umn.edu/minerals-o-s/pyrite)",
+          "authors": "University of Minnesota",
+          "note": "Compare the appearance of pyrite, gold and chalcopyrite."
+        },
+        {
+          "title": "[Galena](https://www.handbookofmineralogy.org/pdfs/galena.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Read the lead sulphide formula and its typical associated minerals."
+        },
+        {
+          "title": "[Sphalerite](https://handbookofmineralogy.org/pdfs/sphalerite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "See why natural zinc sulphide commonly needs a composition correction."
+        },
+        {
+          "title": "[Magnetite](https://commonminerals.esci.umn.edu/minerals-g-m/magnetite)",
+          "authors": "University of Minnesota",
+          "note": "Compare magnetism and streak with those of hematite."
+        },
+        {
+          "title": "[Supergene ore and gangue characteristics](https://pubs.usgs.gov/sir/2010/5070/c/Chapter12SIR10-5070-C-3.pdf)",
+          "authors": "US Geological Survey",
+          "note": "Study mineral changes above and below oxidation fronts in massive sulphide deposits."
+        }
+      ]
+    },
+    {
+      "slug": "microscope",
+      "title": "Thin sections and X-rays",
+      "full_title": "Optical Mineralogy and Powder Diffraction",
+      "area": "lab",
+      "level": 3,
+      "order": 70,
+      "prerequisites": [
+        "forms"
+      ],
+      "next": [
+        "metamorphic",
+        "museum"
+      ],
+      "tagline": "What changes when the stage turns?",
+      "summary": "Read a bright boundary, measure extinction, calculate optical path difference and distinguish directional absorption from interference. Finish with two overlapping powder diffraction patterns.",
+      "overview": [
+        "A thin section carries information that a hand specimen seldom shows. A slight focus change can reveal which side of a boundary has the higher refractive index. Rotation can make a grain vanish between crossed polarisers or change its colour in plane-polarised light.",
+        "The models separate focus, vibration direction, thickness and wavelength so you can identify the cause of a change. The final experiment replaces the microscope field with a simulated X-ray record. All examples use virtual observations and supplied numerical data."
+      ],
+      "outcomes": [
+        "Infer the sign of index contrast from a Becke line record.",
+        "Measure extinction relative to a visible reference direction.",
+        "Connect thickness and effective birefringence to retardation.",
+        "Identify absorption changes under a single polariser.",
+        "Convert diffraction angles to plane spacings and compare several peaks."
+      ],
+      "chapters": [
+        {
+          "slug": "relief",
+          "title": "A moving line at the grain boundary",
+          "summary": "Change two refractive indices and a virtual focus offset to read a Becke line.",
+          "requires": [
+            "forms/twins"
+          ]
+        },
+        {
+          "slug": "extinction",
+          "title": "Extinction on a rotating stage",
+          "summary": "Follow a marked grain between crossed polarisers and recover an angular offset from four dark positions.",
+          "requires": [
+            "microscope/relief"
+          ]
+        },
+        {
+          "slug": "retardation",
+          "title": "From section thickness to optical delay",
+          "summary": "Trace monochromatic transmission across a visible wavelength range at a fixed 45° stage setting.",
+          "requires": [
+            "microscope/extinction"
+          ]
+        },
+        {
+          "slug": "pleochroism",
+          "title": "Directional colour in a thin section",
+          "summary": "Rotate a virtual absorbing grain under one polariser and compare red, green and blue transmission.",
+          "requires": [
+            "microscope/retardation"
+          ]
+        },
+        {
+          "slug": "diffraction",
+          "title": "Which peaks belong together?",
+          "summary": "Move an angle cursor across a synthetic powder pattern built from selected quartz and calcite spacings.",
+          "requires": [
+            "microscope/pleochroism"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1893,
+          "title": "The Becke line",
+          "detail": "Friedrich Becke describes a moving bright line near an interface when microscope focus changes."
+        },
+        {
+          "year": 1912,
+          "title": "Bragg presents a reflection condition",
+          "detail": "William Lawrence Bragg presents a relation between the wavelength, angle and spacing of crystal planes."
+        },
+        {
+          "year": 1916,
+          "title": "Powder diffraction",
+          "detail": "Peter Debye and Paul Scherrer pioneer a method of obtaining diffraction patterns from fine crystalline powders."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Guide to Thin Section Microscopy](https://cdn.serc.carleton.edu/files/NAGTWorkshops/mineralogy/thin_section_microscopy.pdf)",
+          "authors": "Michael Raith, Peter Raase and Jürgen Reinhardt",
+          "note": "Look up relief, the Becke line and the relation between birefringence and thickness."
+        },
+        {
+          "title": "[Pleochroism](https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-2.2.3)",
+          "authors": "The Open University",
+          "note": "Compare changes of colour as the vibration direction is rotated relative to a crystal."
+        },
+        {
+          "title": "[Principles of birefringence](https://www.microscopyu.com/techniques/polarized-light/principles-of-birefringence)",
+          "authors": "Nikon MicroscopyU",
+          "note": "Relate the two vibration directions to phase delay."
+        },
+        {
+          "title": "[Bragg’s law](https://dictionary.iucr.org/Bragg%27s_law)",
+          "authors": "International Union of Crystallography",
+          "note": "Review the reflection condition and its history."
+        },
+        {
+          "title": "[Quartz](https://www.handbookofmineralogy.org/wp-content/uploads/2022/07/quartz.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Find the powder spacings used for the quartz trace."
+        },
+        {
+          "title": "[Calcite](https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Find the calcite spacings and compare the nearby quartz peaks."
+        }
+      ]
+    },
+    {
+      "slug": "igneous",
+      "title": "Igneous rocks",
+      "full_title": "Reading the Crystallisation of a Melt",
+      "area": "rocks",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "silicates"
+      ],
+      "next": [],
+      "tagline": "Read the sequence left by a cooling melt",
+      "summary": "Model two generations of crystals, sample a grain mosaic and classify quartz-rich plutonic rocks. Compare a vesicle in section with its volume, then account for melt left after crystals separate.",
+      "overview": [
+        "Igneous rocks carry several kinds of evidence. Crystal sizes and shapes describe texture. The amount of each mineral defines a mode. Gas cavities and compositional changes record other processes. Treat each observation at its own scale before combining them.",
+        "Use two separate counting experiments to see why one field can mislead. A grid can miss a small mineral and a section can pass beside a large bubble. A final mass balance shows how a removed solid changes the composition of the remaining liquid."
+      ],
+      "outcomes": [
+        "Relate crystal size contrasts to nucleation and growth intervals.",
+        "Estimate mineral proportions on a fixed field and evaluate grid bias.",
+        "Normalise quartz and feldspar modes before reading a plutonic classification.",
+        "Compare two-dimensional pore area with three-dimensional vesicularity.",
+        "Solve a one-step fractional crystallisation balance for a melt component."
+      ],
+      "chapters": [
+        {
+          "slug": "texture",
+          "title": "Two generations of crystals",
+          "summary": "Compare the size of early crystals and a later population as their start times and growth speeds change.",
+          "requires": [
+            "silicates/garnets"
+          ]
+        },
+        {
+          "slug": "modes",
+          "title": "Count points on a rock section",
+          "summary": "Shift a point grid over a fixed mineral mosaic and compare the estimate with the exact area of each phase.",
+          "requires": [
+            "igneous/texture"
+          ]
+        },
+        {
+          "slug": "qap",
+          "title": "From a mineral count to a granite name",
+          "summary": "Normalise Q, A and P counts and read the quartz-rich band of a simplified plutonic rock diagram.",
+          "requires": [
+            "igneous/modes"
+          ]
+        },
+        {
+          "slug": "vesicles",
+          "title": "A section through a bubble",
+          "summary": "Move a cutting plane across a spherical vesicle and compare its changing area with the fixed pore volume.",
+          "requires": [
+            "igneous/qap"
+          ]
+        },
+        {
+          "slug": "fractionation",
+          "title": "The composition left behind",
+          "summary": "Remove a crystal fraction from a virtual melt and account for a component in the solid and residual liquid.",
+          "requires": [
+            "igneous/vesicles"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1847,
+          "title": "Area as a guide to volume",
+          "detail": "Auguste Delesse introduces the use of section areas to estimate the volume fractions of rock constituents."
+        },
+        {
+          "year": 1959,
+          "title": "Kīlauea Iki lava lake",
+          "detail": "An eruption forms a lava lake in Hawai‘i. Later drill cores record the development of crystals and residual liquids."
+        },
+        {
+          "year": 1976,
+          "title": "A classification for plutonic rocks",
+          "detail": "Albert Streckeisen publishes a synthesis of plutonic rock nomenclature and the mineral proportions used in classification."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Classification of igneous rock](https://opentextbc.ca/physicalgeology2ed/chapter/3-4-classification-of-igneous-rock/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Compare fine-grained, coarse-grained and porphyritic examples."
+        },
+        {
+          "title": "[Petrographic and modal data](https://www-odp.tamu.edu/publications/176_SR/chap_06/c6_4.htm)",
+          "authors": "Ocean Drilling Program, Leg 176",
+          "note": "See how a research report describes thin sections and point counts."
+        },
+        {
+          "title": "[Mineralogic classification of igneous rocks](https://www.science.smith.edu/geosciences/petrology/Notes/IUGS_Classes.pdf)",
+          "authors": "Smith College",
+          "note": "Compare the full classification with the restricted QAP diagram in this course."
+        },
+        {
+          "title": "[Granite](https://webapps.bgs.ac.uk/bgsrcs/rcs_details.cfm?code=GN)",
+          "authors": "British Geological Survey",
+          "note": "Read the granite definition and its two principal subdivisions."
+        },
+        {
+          "title": "[Crystallisation history of Kīlauea Iki lava lake](https://www.usgs.gov/publications/crystallization-history-kilauea-iki-lava-lake-seen-drill-core-recovered-1967-1979)",
+          "authors": "US Geological Survey",
+          "note": "Connect simplified balances with observations in cores from a cooling lava lake."
+        },
+        {
+          "title": "[Crystallisation of magma](https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Review how early minerals can become separated from the remaining melt."
+        }
+      ]
+    },
+    {
+      "slug": "sediments",
+      "title": "Sedimentary rocks",
+      "full_title": "From Loose Grains to Sedimentary Rocks",
+      "area": "rocks",
+      "level": 2,
+      "order": 90,
+      "prerequisites": [
+        "bench"
+      ],
+      "next": [
+        "field"
+      ],
+      "tagline": "A grain, a deposit and the space between",
+      "summary": "Measure sorting on a logarithmic scale and separate corner shape from elongation. See how counting rules move a sandstone on a plot, read limestone textures and reconstruct a pore budget.",
+      "overview": [
+        "A sandstone is a record of several events. The original material supplied minerals and rock fragments, transport selected and modified particles, and burial changed the space between them. Different questions require different measurements.",
+        "Compare two classification decisions. A point inside a granitic fragment could count towards a rock or a mineral category. In a limestone, a material between grains could be original lime mud or a later cement. Both distinctions matter before a name is assigned."
+      ],
+      "outcomes": [
+        "Compute spread on the phi scale and recognise a size mixture.",
+        "Describe corner rounding independently of overall grain proportions.",
+        "Document counting conventions on a quartz–feldspar–lithics plot.",
+        "Read grain support, lime mud and binding in carbonate rocks.",
+        "Balance solid, cement and pore volumes through burial."
+      ],
+      "chapters": [
+        {
+          "slug": "sorting",
+          "title": "A size distribution on the phi scale",
+          "summary": "Shift three grain-size classes and redistribute their masses. Separate the centre of a deposit from its spread.",
+          "requires": [
+            "bench/density"
+          ]
+        },
+        {
+          "slug": "roundness",
+          "title": "Corners and grain proportions",
+          "summary": "Change a grain outline from blocky to rounded. Compare local corner radius, aspect ratio and circularity.",
+          "requires": [
+            "sediments/sorting"
+          ]
+        },
+        {
+          "slug": "qfl",
+          "title": "Which grain gets the point?",
+          "summary": "Recount sandstone framework points under two rules. Follow the shift in quartz, feldspar and rock fragments.",
+          "requires": [
+            "sediments/roundness"
+          ]
+        },
+        {
+          "slug": "limestone",
+          "title": "How a limestone held together",
+          "summary": "Read five carbonate fabrics from grain contacts, original mud and binding, then inspect how later mineral fill changes the view.",
+          "requires": [
+            "sediments/qfl"
+          ]
+        },
+        {
+          "slug": "cement",
+          "title": "How pore volume disappears",
+          "summary": "Compact a virtual sediment and add cement. Track the changing bulk volume and recompute porosity at each stage.",
+          "requires": [
+            "sediments/limestone"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1922,
+          "title": "A sediment size scale",
+          "detail": "Chester Wentworth publishes a scale of sediment size terms in which adjacent principal limits follow powers of two."
+        },
+        {
+          "year": 1934,
+          "title": "Grain size as a logarithm",
+          "detail": "William Krumbein introduces the phi transformation, making ratios of grain diameter into differences along an axis."
+        },
+        {
+          "year": 1962,
+          "title": "Carbonate depositional texture",
+          "detail": "Robert Dunham publishes a classification based on depositional texture, including grain support and binding."
+        },
+        {
+          "year": 1984,
+          "title": "Revisiting sandstone counts",
+          "detail": "Ingersoll and colleagues evaluate how the point-counting method affects the grain-size dependence of sandstone composition."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Clastic sedimentary rocks](https://opentextbc.ca/physicalgeology2ed/chapter/6-1-clastic-sedimentary-rocks/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Connect sorting, size and rounding to clastic rock descriptions."
+        },
+        {
+          "title": "[Grain-size terminology and phi values](https://pubs.usgs.gov/bul/1161c/report.pdf)",
+          "authors": "US Geological Survey, Bulletin 1161-C",
+          "note": "Find the table comparing Wentworth classes and phi values."
+        },
+        {
+          "title": "[Roundness and sphericity](https://faculty.uml.edu/Nelson_Eby/89.552/Assignments/Roundness%20%26%20sphericity.pdf)",
+          "authors": "University of Massachusetts Lowell",
+          "note": "Compare separate measures of grain shape."
+        },
+        {
+          "title": "[A global dataset of sandstone detrital composition](https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.212)",
+          "authors": "Geoscience Data Journal",
+          "note": "Consult examples of categories in a Gazzi–Dickinson dataset."
+        },
+        {
+          "title": "[Classification of carbonate rocks by depositional texture](https://www.kgs.ku.edu/Publications/Bulletins/Sub13/06_app.html)",
+          "authors": "Kansas Geological Survey",
+          "note": "Read the Dunham classification in Appendix A."
+        },
+        {
+          "title": "[Diagenesis](https://ocw.mit.edu/courses/12-110-sedimentary-geology-spring-2007/3533ecd971cc08f0571d66d2a8edd477_ch7.pdf)",
+          "authors": "MIT OpenCourseWare, Sedimentary Geology",
+          "note": "Compare compaction and cementation with other changes after deposition."
+        }
+      ]
+    },
+    {
+      "slug": "metamorphic",
+      "title": "Metamorphic rocks",
+      "full_title": "Minerals and Fabrics in Changing Rocks",
+      "area": "rocks",
+      "level": 3,
+      "order": 100,
+      "prerequisites": [
+        "silicates",
+        "microscope"
+      ],
+      "next": [],
+      "tagline": "Read alignments, reaction boundaries and surviving fabrics",
+      "summary": "Measure mineral alignment, locate the first appearance of an index mineral and read a pressure–temperature diagram. Compare inclusion trails with a changing matrix and model heating next to an intrusion.",
+      "overview": [
+        "A schist records both changes to its minerals and the deformation of its fabric. A garnet can preserve an early arrangement of inclusions even after the surrounding mica has acquired a different orientation. Separate those records before constructing a sequence of events.",
+        "Work across scales from a thin section to a mountain traverse. Every experiment asks which observation constrains a process and which part of the interpretation depends on an assumption about composition, equilibrium or heat transfer."
+      ],
+      "outcomes": [
+        "Quantify an axial alignment and explain the ambiguity of a weak average.",
+        "Bracket a mineral boundary using only comparable protoliths.",
+        "Trace a path among three aluminium silicate stability fields.",
+        "Distinguish preservation of an older fabric from relative rotation.",
+        "Estimate a thermal length scale for a contact aureole."
+      ],
+      "chapters": [
+        {
+          "slug": "foliation",
+          "title": "Measuring a planar fabric",
+          "summary": "Rotate and disperse a set of mica traces. Use doubled angles to measure the strength and direction of alignment.",
+          "requires": [
+            "silicates/garnets",
+            "microscope/diffraction"
+          ]
+        },
+        {
+          "slug": "zones",
+          "title": "Where garnet first appears",
+          "summary": "Sample a synthetic Barrovian traverse. Change the spacing and introduce a quartzite unit to test how tightly a boundary can be placed.",
+          "requires": [
+            "metamorphic/foliation"
+          ]
+        },
+        {
+          "slug": "alumina",
+          "title": "Three minerals, one composition",
+          "summary": "Move a point through schematic stability fields of andalusite, kyanite and sillimanite. Test which side of a boundary favours each structure.",
+          "requires": [
+            "metamorphic/zones"
+          ]
+        },
+        {
+          "slug": "trails",
+          "title": "Inside a growing garnet",
+          "summary": "Follow a curved train of inclusions across growth zones and compare the inside with the present foliation outside.",
+          "requires": [
+            "metamorphic/alumina"
+          ]
+        },
+        {
+          "slug": "aureole",
+          "title": "Heat beside an intrusion",
+          "summary": "Explore a conduction profile for a maintained hot contact. Compare the distance heated to 400 °C with elapsed time.",
+          "requires": [
+            "metamorphic/trails"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1893,
+          "title": "Mapping metamorphic zones",
+          "detail": "George Barrow publishes observations on the zonal distribution of metamorphic minerals in the Scottish Highlands."
+        },
+        {
+          "year": 1912,
+          "title": "Extending the survey",
+          "detail": "Barrow expands his coverage of the Highlands and the range of index mineral zones described."
+        },
+        {
+          "year": 1992,
+          "title": "A triple point from field evidence",
+          "detail": "David Pattison uses the Ballachulish contact aureole in Scotland to constrain the aluminium silicate triple point."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Classification of metamorphic rocks](https://opentextbc.ca/physicalgeology2ed/chapter/7-2-classification-of-metamorphic-rocks/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Compare slate, schist, gneiss and non-foliated examples."
+        },
+        {
+          "title": "[Geological data analysis, section 6](https://www.soest.hawaii.edu/pwessel/courses/gg313-97/GG313-Section-6.pdf)",
+          "authors": "University of Hawai‘i",
+          "note": "See how doubling angles removes a directional ambiguity."
+        },
+        {
+          "title": "[Ballater district](https://webapps.bgs.ac.uk/Memoirs/docs/B06148.html)",
+          "authors": "British Geological Survey",
+          "note": "Read the history and limitations of regional mineral zones."
+        },
+        {
+          "title": "[Stability of andalusite and sillimanite](https://www.ucalgary.ca/sites/default/files/teams/373/92AndSilJGeol.pdf)",
+          "authors": "D. R. M. Pattison, Journal of Geology",
+          "note": "Compare field constraints and uncertainty with an idealised diagram."
+        },
+        {
+          "title": "[Fabrics](https://psgt.earth.lsa.umich.edu/chapter/9/fabrics.html)",
+          "authors": "University of Michigan, Practical Structural Geology",
+          "note": "Inspect growth timing and internal and external foliations."
+        },
+        {
+          "title": "[Contact metamorphism](https://www2.tulane.edu/~sanelson/eens212/contactmeta.htm)",
+          "authors": "Stephen A. Nelson, Tulane University",
+          "note": "Relate aureoles and hornfels to geometry and heat transport."
+        }
+      ]
+    },
+    {
+      "slug": "light",
+      "title": "Light and cutting",
+      "full_title": "The Paths of Light in Cut Gems",
+      "area": "gems",
+      "level": 2,
+      "order": 110,
+      "prerequisites": [
+        "bench"
+      ],
+      "next": [
+        "stones"
+      ],
+      "tagline": "Follow a ray through a gemstone",
+      "summary": "Reconstruct the apparent depth of an inclusion, follow light at a pavilion facet and separate colours through a wedge. Explore mass in a cut stone and the bands that move across a cabochon.",
+      "overview": [
+        "A visible point in a transparent stone may appear closer to the surface than it is. Some rays leave the stone, others reflect internally and different colours may take slightly different paths. Work through the geometry one surface at a time.",
+        "After the ray experiments, compare two ways a gem can be described. A geometric model connects millimetres to carats through volume and density. A moving band or star connects a domed shape to the orientation of fine inclusions."
+      ],
+      "outcomes": [
+        "Use refraction to locate a virtual image in a transparent material.",
+        "Distinguish leakage, grazing emergence and total internal reflection.",
+        "Predict colour separation and selective reflection at a wedge.",
+        "Convert an idealised volume into mass in carats.",
+        "Link cat's eyes and stars to inclusion orientations."
+      ],
+      "chapters": [
+        {
+          "slug": "depth",
+          "title": "Why an inclusion looks shallow",
+          "summary": "Extend a refracted ray backwards through a flat table and compare the virtual image with the actual inclusion.",
+          "requires": [
+            "bench/density"
+          ]
+        },
+        {
+          "slug": "pavilion",
+          "title": "A ray strikes the pavilion",
+          "summary": "Turn a facet under a vertical ray. Vary both refractive indices to find the onset of total internal reflection.",
+          "requires": [
+            "light/depth"
+          ]
+        },
+        {
+          "slug": "dispersion",
+          "title": "Two colours at an exit face",
+          "summary": "Send red and blue rays through the same wedge. Compare the exit angles and see when only one colour escapes.",
+          "requires": [
+            "light/pavilion"
+          ]
+        },
+        {
+          "slug": "carat",
+          "title": "Depth, diameter and carat mass",
+          "summary": "Build a solid of revolution with a flat table and pointed pavilion. Compare how proportions and density change mass.",
+          "requires": [
+            "light/dispersion"
+          ]
+        },
+        {
+          "slug": "cabochon",
+          "title": "Cat's eyes and stars",
+          "summary": "Rotate one or more sets of needle inclusions and move a light across a model dome. Track each perpendicular band.",
+          "requires": [
+            "light/carat"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1621,
+          "title": "The sine relation",
+          "detail": "Willebrord Snell obtains the relation between the angles of incidence and refraction that now bears his name."
+        },
+        {
+          "year": 1672,
+          "title": "Prism experiments in print",
+          "detail": "Isaac Newton publishes experiments on the different refraction of colours in sunlight."
+        },
+        {
+          "year": 1907,
+          "title": "The metric carat",
+          "detail": "An international conference adopts a metric carat of 200 milligrams. Individual countries adopt it over subsequent years."
+        },
+        {
+          "year": 1919,
+          "title": "Proportions in Diamond Design",
+          "detail": "Marcel Tolkowsky publishes a geometrical analysis of light in a round brilliant cut."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Rays, reflection, refraction and dispersion](https://boxsand.physics.oregonstate.edu/optics/ray-optics/lecture-1-rays-reflection-refraction-tir-dispersion)",
+          "authors": "Oregon State University, BoxSand",
+          "note": "Review the ray and normal conventions used in the first three labs."
+        },
+        {
+          "title": "[Virtual facet patterns and diamond design](https://www.gia.edu/gia-news-research/virtual-facet-patterns-and-diamond-design)",
+          "authors": "Gemological Institute of America",
+          "note": "Compare single-facet models with paths through a complete stone."
+        },
+        {
+          "title": "[Diamond anatomy, explained](https://4cs.gia.edu/en-us/blog/diamond-anatomy-explained/)",
+          "authors": "Gemological Institute of America",
+          "note": "Learn how crown, table, girdle and pavilion measurements are defined."
+        },
+        {
+          "title": "[Historical reading list, the Cullinan diamond](https://www.gia.edu/cullinan-diamond-reading-list)",
+          "authors": "Gemological Institute of America",
+          "note": "Check the history of the metric carat and the older units in reports."
+        },
+        {
+          "title": "[Optical effects of phenomenal cabochons](https://www.gia.edu/gia-news-research/optical-effects-phenomenal-cabochons)",
+          "authors": "Gemological Institute of America",
+          "note": "Compare photographs of cat's eyes and stars with the orientation model."
+        }
+      ]
+    },
+    {
+      "slug": "stones",
+      "title": "Gem families",
+      "full_title": "Diamond, Corundum, Beryl, Jade and Opal",
+      "area": "gems",
+      "level": 3,
+      "order": 120,
+      "prerequisites": [
+        "light"
+      ],
+      "next": [
+        "reports"
+      ],
+      "tagline": "Five sources of identity and appearance",
+      "summary": "Read defect markers in diamond and colour absorption in corundum. Compare views through beryl, the interlocking fabrics of jade and the shifting colour of silica spheres in opal.",
+      "overview": [
+        "A gem name can describe a mineral species, a coloured variety or an aggregate of many crystals. Similar colours can have very different physical causes. A coloured spot on an opal and the body colour of a ruby call for different explanations.",
+        "Use deliberately limited records. Three markers illustrate how diamond types are distinguished, while two broad absorption profiles show why light path matters. The final cases move from optical anisotropy to rock texture and the arrangement of structures smaller than a micrometre."
+      ],
+      "outcomes": [
+        "Read simplified nitrogen and boron signatures without inferring growth origin.",
+        "Use absorption and path length to explain changes in corundum colour.",
+        "Relate beryl varieties to a shared crystal structure and directional optical properties.",
+        "Compare two major jade materials as mineral aggregates.",
+        "Compute the colour shift of an ideal ordered opal domain."
+      ],
+      "chapters": [
+        {
+          "slug": "diamond",
+          "title": "Defects and diamond types",
+          "summary": "Read three infrared marker strengths and distinguish simple, mixed and uncertain defect records.",
+          "requires": [
+            "light/cabochon"
+          ]
+        },
+        {
+          "slug": "corundum",
+          "title": "Colour windows in ruby and sapphire",
+          "summary": "Combine two synthetic absorption profiles and compare transmitted red, green and blue samples along different paths.",
+          "requires": [
+            "stones/diamond"
+          ]
+        },
+        {
+          "slug": "beryl",
+          "title": "Looking along and across beryl",
+          "summary": "Change the angle to the optic axis of a negative uniaxial crystal and compare its two phase indices.",
+          "requires": [
+            "stones/corundum"
+          ]
+        },
+        {
+          "slug": "jade",
+          "title": "Two fabrics called jade",
+          "summary": "Compare granular and fibrous intergrowths and see why an apparent density alone may leave the material uncertain.",
+          "requires": [
+            "stones/beryl"
+          ]
+        },
+        {
+          "slug": "opal",
+          "title": "Colour from ordered spheres",
+          "summary": "Change the diameter of silica spheres and the viewing geometry to predict the reflected band in an ideal opal domain.",
+          "requires": [
+            "stones/jade"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1863,
+          "title": "Separating two jade materials",
+          "detail": "Alexis Damour reports jadeite as a mineral distinct from the material known as nephrite."
+        },
+        {
+          "year": 1934,
+          "title": "Two broad diamond types",
+          "detail": "Robertson, Fox and Martin distinguish two groups of diamonds using differences in their physical properties."
+        },
+        {
+          "year": 1964,
+          "title": "Ordered structures in gem opal",
+          "detail": "J. V. Sanders reports the structure responsible for colour in precious opal, linking the effect to arrays of small spheres."
+        }
+      ],
+      "references": [
+        {
+          "title": "[The type classification system of diamonds](https://www.gia.edu/doc/type-classification-system-of-diamonds-SU09.pdf)",
+          "authors": "C. M. Breeding and J. E. Shigley, Gems & Gemology",
+          "note": "Compare nitrogen and boron absorption features in real records."
+        },
+        {
+          "title": "[A quantitative description of the causes of color in corundum](https://www.gia.edu/gems-gemology/spring-2020-corundum-chromophores)",
+          "authors": "Gems & Gemology",
+          "note": "Explore the range of colour-producing defects beyond the two teaching curves."
+        },
+        {
+          "title": "[The Gübelin Gem Project, beryl](https://www.gia.edu/gia-gem-project-beryl)",
+          "authors": "Gemological Institute of America",
+          "note": "Compare records of different gem varieties within beryl."
+        },
+        {
+          "title": "[Aquamarine](https://csd.unl.edu/geology/gems/birthstones/aquamarine)",
+          "authors": "University of Nebraska–Lincoln",
+          "note": "Read the mineralogical and optical description of a blue beryl."
+        },
+        {
+          "title": "[The Jade Enigma](https://www.gia.edu/doc/The-Jade-Enigma.pdf)",
+          "authors": "Gems & Gemology",
+          "note": "Compare textures and optical properties across jade and other green materials."
+        },
+        {
+          "title": "[On the origin of digit patterns in gem opal](https://www.gia.edu/gems-gemology/FA13-opal-digit-patterns-rondeau)",
+          "authors": "Gems & Gemology",
+          "note": "Look for a distinction between small ordered domains and larger colour patterns."
+        }
+      ]
+    },
+    {
+      "slug": "reports",
+      "title": "Gem reports",
+      "full_title": "Imitations, Growth, Treatments and Pearls",
+      "area": "gems",
+      "level": 4,
+      "order": 130,
+      "prerequisites": [
+        "stones"
+      ],
+      "next": [
+        "museum"
+      ],
+      "tagline": "What can a gem report establish?",
+      "summary": "Compare a diamond simulant with diamond, map growth patterns, test the visibility of a filled fissure and read an assembled opal. Finish with the internal evidence of a pearl radiograph.",
+      "overview": [
+        "Identity, growth history, later treatment and assembly are different questions. A laboratory-grown diamond and a colourless imitation require different descriptions. A natural stone may also have been treated, or used as one layer of a composite.",
+        "Use simulated records and simplified optics to examine the limits of evidence. A blurred image can hide doubling, a small view can miss a growth junction and an almost invisible fracture can still be present. The last lesson distinguishes a projection from a cross-section."
+      ],
+      "outcomes": [
+        "Distinguish a simulant from a laboratory-grown example of the same species.",
+        "Relate visible growth geometry to field of view and sampling.",
+        "Explain why reduced fracture contrast may accompany a treatment.",
+        "Record the construction of a multi-layer stone.",
+        "Interpret a synthetic pearl radiograph without overclaiming origin."
+      ],
+      "chapters": [
+        {
+          "slug": "simulants",
+          "title": "When a facet edge looks double",
+          "summary": "Vary orientation and image blur in three synthetic records. Test whether two images of a facet junction can be resolved.",
+          "requires": [
+            "stones/opal"
+          ]
+        },
+        {
+          "slug": "growth",
+          "title": "Mapping growth sectors and layers",
+          "summary": "Move a traverse across three ideal growth maps. Count boundaries in a restricted view and compare with the whole map.",
+          "requires": [
+            "reports/simulants"
+          ]
+        },
+        {
+          "slug": "filling",
+          "title": "Why a fissure can fade",
+          "summary": "Compare the reflection from empty and filled sections of a fracture. Vary index contrast and the fraction of area filled.",
+          "requires": [
+            "reports/growth"
+          ]
+        },
+        {
+          "slug": "layers",
+          "title": "Read an assembled opal",
+          "summary": "Add a transparent cap and dark backing to an opal layer. Compare true thickness with apparent interface depths.",
+          "requires": [
+            "reports/filling"
+          ]
+        },
+        {
+          "slug": "pearl",
+          "title": "A pearl in projection",
+          "summary": "Trace a chord through a model pearl and compare a thin inner boundary in section with its projected attenuation profile.",
+          "requires": [
+            "reports/layers"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1997,
+          "title": "A new diamond simulant studied",
+          "detail": "A Gems & Gemology report documents synthetic moissanite and its distinguishing optical properties."
+        },
+        {
+          "year": 1999,
+          "title": "Emerald fracture fillers compared",
+          "detail": "Researchers compare the identification features of several filling substances found in emeralds."
+        },
+        {
+          "year": 2006,
+          "title": "Glass-filled rubies",
+          "detail": "A study describes the identification and durability of rubies with lead glass in fractures."
+        },
+        {
+          "year": 2024,
+          "title": "Projection and tomography",
+          "detail": "A gemmological review compares radiography and microtomography, with applications to pearl identification."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Synthetic moissanite, a new diamond substitute](https://www.gia.edu/gems-gemology/winter-1997-synthetic-moissanite-nassau)",
+          "authors": "Gems & Gemology",
+          "note": "Compare thermal and optical evidence for a diamond simulant."
+        },
+        {
+          "title": "[HPHT and CVD diamond growth processes](https://www.gia.edu/hpht-and-cvd-diamond-growth-processes)",
+          "authors": "Gemological Institute of America",
+          "note": "Compare images and growth features across diamond origins."
+        },
+        {
+          "title": "[On the identification of various emerald filling substances](https://www.gia.edu/gems-gemology/summer-1999-identification-emerald-filling-johnson)",
+          "authors": "Gems & Gemology",
+          "note": "Read how multiple observations help characterise fracture fillers."
+        },
+        {
+          "title": "[Identification and durability of lead glass-filled rubies](https://www.gia.edu/gems-gemology/spring-2006-identification-lead-glass-filled-rubies-mcclure)",
+          "authors": "Gems & Gemology",
+          "note": "Compare optical effects and the limits of a visual interpretation."
+        },
+        {
+          "title": "[Opal quality factors](https://www.gia.edu/opal-quality-factor)",
+          "authors": "Gemological Institute of America",
+          "note": "Find cross-sections and descriptions of assembled opal."
+        },
+        {
+          "title": "[Applications of X-ray radiography and X-ray computed microtomography in gemology](https://www.gia.edu/gems-gemology/winter-2024-x-ray-imaging)",
+          "authors": "Gems & Gemology",
+          "note": "Compare internal images of several pearl categories."
+        }
+      ]
+    },
+    {
+      "slug": "field",
+      "title": "Outcrop evidence",
+      "full_title": "Reading an Outcrop and Mapping a Locality",
+      "area": "records",
+      "level": 3,
+      "order": 140,
+      "prerequisites": [
+        "sediments"
+      ],
+      "next": [
+        "museum"
+      ],
+      "tagline": "Read the evidence around a specimen",
+      "summary": "Reconstruct contacts in a rock face and describe an inclined layer in plan and section. Compare sediments from two tributaries, then map the uncertainty of a specimen locality.",
+      "overview": [
+        "A hand specimen taken out of context cannot show which vein cut a fault or how thick a bed was. A map, a measured section and a field notebook preserve that information at different scales. This course works entirely with invented diagrams and records.",
+        "The first three experiments work through the geometry of one outcrop. Two more address where material came from and how precisely its locality can be described. Distinguish the place a specimen was documented from the place where its minerals formed."
+      ],
+      "outcomes": [
+        "Use cross-cutting and truncation to order geological events.",
+        "Express strike and dip with a stated azimuth convention.",
+        "Convert a horizontal traverse into true bed thickness.",
+        "Balance sediment components at a river junction.",
+        "Construct a locality radius from map extent and positional uncertainty."
+      ],
+      "chapters": [
+        {
+          "slug": "contacts",
+          "title": "Which feature cuts which?",
+          "summary": "Replay two outcrop histories and test how a dyke, fault and younger cover record their relative ages.",
+          "requires": [
+            "sediments/cement"
+          ]
+        },
+        {
+          "slug": "strike",
+          "title": "Strike and dip on a map",
+          "summary": "Turn a planar contact under a map grid and predict its elevation at a point on a circle around the reference station.",
+          "requires": [
+            "field/contacts"
+          ]
+        },
+        {
+          "slug": "width",
+          "title": "From traverse length to true thickness",
+          "summary": "Resolve a level traverse first across strike and then normal to bedding. Identify the limiting cases where no crossing occurs.",
+          "requires": [
+            "field/strike"
+          ]
+        },
+        {
+          "slug": "confluence",
+          "title": "Mixing at a river junction",
+          "summary": "Combine two sediment loads, then retain a fraction of the quartz upstream of the final station. Compare apparent and actual source shares.",
+          "requires": [
+            "field/width"
+          ]
+        },
+        {
+          "slug": "locality",
+          "title": "How large is a locality?",
+          "summary": "Convert a rectangular map footprint to ground dimensions and enclose plausible specimen positions in a circle.",
+          "requires": [
+            "field/confluence"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1669,
+          "title": "Superposition in a sequence",
+          "detail": "Nicolas Steno describes the order of formation of successive sedimentary layers."
+        },
+        {
+          "year": 1815,
+          "title": "A regional geological map",
+          "detail": "William Smith's geological map of England and Wales with part of Scotland is published."
+        },
+        {
+          "year": 2004,
+          "title": "The point-radius method",
+          "detail": "Wieczorek and colleagues describe how to give locality records a central position and an explicit uncertainty radius."
+        },
+        {
+          "year": 2020,
+          "title": "Guidance on georeferencing",
+          "detail": "Chapman and Wieczorek publish guidance for interpreting and documenting the location of collection records."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Relative dating methods](https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/)",
+          "authors": "Steven Earle, Physical Geology",
+          "note": "Compare examples of cross-cutting, superposition and missing time."
+        },
+        {
+          "title": "[Geologic maps](https://sites.tufts.edu/fellsgeology/files/2021/08/Chap1-GeologicMaps.pdf)",
+          "authors": "Tufts University",
+          "note": "Review strike, dip and the right-hand rule used here."
+        },
+        {
+          "title": "[Turners Falls, measured sections](https://www.amherst.edu/system/files/media/0623/Turners%20Falls%20I.pdf)",
+          "authors": "Amherst College",
+          "note": "Find the geometry of true thickness on horizontal ground."
+        },
+        {
+          "title": "[Fluvial sediments, source and transport](https://pubs.usgs.gov/publication/b1181A)",
+          "authors": "US Geological Survey",
+          "note": "Relate sediment supply and grain size to transport."
+        },
+        {
+          "title": "[Georeferencing best practices](https://docs.gbif.org/georeferencing-best-practices/1.0/en/)",
+          "authors": "A. Chapman and J. Wieczorek, GBIF",
+          "note": "Compare ways to preserve a locality description and its uncertainty."
+        }
+      ]
+    },
+    {
+      "slug": "museum",
+      "title": "Museum cases",
+      "full_title": "From a Locality Record to a Museum Label",
+      "area": "records",
+      "level": 4,
+      "order": 150,
+      "prerequisites": [
+        "field",
+        "ores",
+        "microscope",
+        "reports"
+      ],
+      "next": [],
+      "tagline": "Audit a label from accession to revision",
+      "summary": "Reconnect a specimen with its archive. Inspect a humidity log, a tomographic section and a meteorite enquiry before revising an iron sulphide label from diffraction evidence.",
+      "overview": [
+        "A museum catalogue can preserve several names for one object. It may record a collector’s wording, a curator’s determination and a later analysis of a particular grain. Each belongs with its own date, source and scope. Follow six invented specimen records and see what it takes to connect a measurement to one of them.",
+        "An apparent change can originate in the specimen, the way it was measured or a gap in the archive. Work exclusively with the records supplied here. No activity calls for handling, treating or testing a physical object."
+      ],
+      "outcomes": [
+        "Resolve a local catalogue identifier and detect a plausible wrong link.",
+        "Bound the effect of missing intervals in an environmental record.",
+        "Distinguish a small inclusion from a partial-volume image.",
+        "Quantify false referrals in a fictional meteorite survey.",
+        "Revise an identification while preserving previous evidence and uncertainty."
+      ],
+      "chapters": [
+        {
+          "slug": "catalogue",
+          "title": "Whose catalogue number?",
+          "summary": "Match an analytical slip to six records. Add fields one by one and see whether an inverted digit pair can survive the checks.",
+          "requires": [
+            "field/locality",
+            "ores/gossan",
+            "microscope/diffraction",
+            "reports/pearl"
+          ]
+        },
+        {
+          "slug": "storage",
+          "title": "A gap in the humidity log",
+          "summary": "Compare two days with the same mean relative humidity. Hide part of the record and bound the hours above a chosen reference.",
+          "requires": [
+            "museum/catalogue"
+          ]
+        },
+        {
+          "slug": "imaging",
+          "title": "A vein between voxels",
+          "summary": "Move a thin vein across a computed tomography grid. Compare its width with the peak contrast and the sum of the voxel signals.",
+          "requires": [
+            "museum/storage"
+          ]
+        },
+        {
+          "slug": "meteorites",
+          "title": "A meteorite enquiry",
+          "summary": "Track real and false referrals through an invented screen of ten thousand submitted records. Change the fraction of true meteorites.",
+          "requires": [
+            "museum/imaging"
+          ]
+        },
+        {
+          "slug": "curator",
+          "title": "A new label for an iron sulphide",
+          "summary": "Compare three specimen records with selected pyrite and marcasite diffraction spacings. Expand the window and revise a proposed label.",
+          "requires": [
+            "museum/meteorites"
+          ]
+        }
+      ],
+      "history": [
+        {
+          "year": 1976,
+          "title": "Mineral type specimens",
+          "detail": "Arthur Roe and John White compile a catalogue of mineral type specimens in the National Museum of Natural History."
+        },
+        {
+          "year": 1996,
+          "title": "Two iron sulphides",
+          "detail": "Dódony, Pósfai and Buseck report on the structural relationship between pyrite and marcasite."
+        },
+        {
+          "year": 2009,
+          "title": "A shared vocabulary",
+          "detail": "Biodiversity Information Standards adopts Darwin Core, a standard that includes terms for the records of natural history collections."
+        }
+      ],
+      "references": [
+        {
+          "title": "[Catalogue of mineral type specimens](https://www.si.edu/object/catalog-type-specimens-mineral-collection-national-museum-natural-history-arthur-roe-and-john-s%3Asiris_sil_75336)",
+          "authors": "A. Roe and J. White, Smithsonian Institution",
+          "note": "See which details link a defining specimen to the original mineral description."
+        },
+        {
+          "title": "[Darwin Core terms](https://dwc.tdwg.org/list/2021-07-15)",
+          "authors": "Biodiversity Information Standards",
+          "note": "Compare local collection codes and catalogue numbers in natural history records."
+        },
+        {
+          "title": "[Caring for natural history collections](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/natural-history.html)",
+          "authors": "Canadian Conservation Institute",
+          "note": "Read how collection data, moisture and mineral alteration affect specimen conservation."
+        },
+        {
+          "title": "[Artefacts and partial-volume effects](https://www.ctlab.geo.utexas.edu/about-ct/artifacts-and-partial-volume-effects/)",
+          "authors": "University of Texas at Austin",
+          "note": "Compare ideal voxel averages with real reconstructed CT data."
+        },
+        {
+          "title": "[A possible meteorite](https://www.usgs.gov/faqs/i-think-i-found-a-meteorite-how-can-i-tell-sure)",
+          "authors": "US Geological Survey",
+          "note": "Consider common terrestrial lookalikes and the limits of a visual screen."
+        },
+        {
+          "title": "[Pyrite](https://handbookofmineralogy.org/pdfs/pyrite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Check the cubic structure and selected powder spacings used in the final case."
+        },
+        {
+          "title": "[Marcasite](https://www.handbookofmineralogy.org/pdfs/marcasite.pdf)",
+          "authors": "Handbook of Mineralogy",
+          "note": "Compare this orthorhombic polymorph with pyrite."
+        }
+      ]
+    }
+  ]
+}

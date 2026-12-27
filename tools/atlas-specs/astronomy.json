@@ -1,0 +1,409 @@
+{
+  "slug": "astronomy",
+  "lesson_labs": true,
+  "name": "Astronomy & Astrophysics Atlas",
+  "name_zh": "天文学与天体物理学图谱",
+  "card_name": "Astronomy & Astrophysics Atlas",
+  "card_name_zh": "天文学与天体物理学图谱",
+  "desc": "Explore how astronomers turn sky positions, light and timing into measurements of planets, stars, galaxies and the expanding universe.",
+  "desc_zh": "从天体方位、光和时间的测量出发，探索行星、恒星、星系与膨胀的宇宙。",
+  "card_desc": "Track the Moon, split starlight into a spectrum, discover planets from tiny dips in brightness and measure the expansion of the universe. Each chapter has a hands-on experiment with worked examples and exercises.",
+  "card_desc_zh": "追踪月相，分解星光，从细微的亮度变化中寻找行星，测量宇宙膨胀。每章都配有交互实验、例题和习题。",
+  "lede": "How can a dip in starlight reveal a planet, or a pair of spectral lines tell us how far the universe has stretched? Start with the view from your latitude. Work through the measurements with an interactive experiment, worked examples and problems in every chapter.",
+  "lede_zh": "星光稍稍变暗，为什么能让我们发现行星？两条谱线又如何告诉我们宇宙膨胀了多少？从所在地的星空出发，借助每章的交互实验、例题和习题，一步步学会测量。",
+  "foot": "a field guide to observing the sky and interpreting light from planets, stars and galaxies.",
+  "foot_zh": "从观测星空到解读行星、恒星和星系发出的光。",
+  "about_lede": "Astronomy & Astrophysics Atlas follows the evidence from a telescope to a physical conclusion. You can try a measurement in the Lab, derive a relation in the lesson and test it on a new case in Practice. The diagrams use simplified models and illustrative data. Each lesson explains where its model stops working.",
+  "about_lede_zh": "天文学与天体物理学图谱介绍如何从望远镜采集的数据推断天体的物理性质。你可以在实验室里试做测量，在课文中推导关系式，再用习题检验理解。图中采用简化模型和示例数据，课文会说明模型的适用范围。",
+  "timeline_title": "A history of measuring the sky",
+  "timeline_title_zh": "天文测量简史",
+  "timeline_desc": "Observations, instruments and discoveries in astronomy and astrophysics.",
+  "timeline_desc_zh": "天文学与天体物理学中的观测、仪器和发现。",
+  "timeline_lede": "Follow the changing tools of astronomy, from positions measured by eye to gravitational waves and the microwave sky. Each event links to a course with a measurement you can try.",
+  "timeline_lede_zh": "从目测天体位置到探测引力波和宇宙微波背景，沿时间线回顾天文观测工具的演进。每个事件都链接到相应课程，你可以亲手试做测量。",
+  "sources": "The lessons and diagrams are original. Course reading lists point to textbooks, observatories and research papers. Numerical examples use rounded constants and hypothetical targets unless a specific observation is identified.",
+  "sources_zh": "课文和图解均为原创。课程书目列出教材、天文台资料和研究论文。除非指明某次观测，例题采用取整后的常量和假想的观测目标。",
+  "brand": "<ellipse cx=\"18\" cy=\"8\" rx=\"16\" ry=\"5.2\" fill=\"none\" stroke=\"var(--rule-2)\" stroke-width=\"1.5\" transform=\"rotate(-9 18 8)\"/><circle cx=\"14\" cy=\"8\" r=\"4.5\" fill=\"var(--a-stellar)\"/><circle cx=\"31\" cy=\"3\" r=\"2.8\" fill=\"var(--a-optics)\"/>",
+  "levels": {
+    "labels": [
+      "Observing",
+      "Measurement",
+      "Modelling",
+      "Synthesis"
+    ],
+    "labels_zh": [
+      "观测入门",
+      "定量测量",
+      "物理建模",
+      "综合应用"
+    ],
+    "filter": "Study level",
+    "filter_zh": "学习阶段",
+    "any": "All levels",
+    "any_zh": "全部阶段"
+  },
+  "min_words": [
+    550,
+    580,
+    600,
+    620
+  ],
+  "labels": {
+    "theorem": [
+      "Relation",
+      "关系式"
+    ],
+    "theorems": [
+      "Relations",
+      "关系式"
+    ],
+    "proof": [
+      "Derivation",
+      "推导"
+    ],
+    "end_proof": [
+      "End of derivation",
+      "推导完毕"
+    ],
+    "page": [
+      "Definitions and relations",
+      "定义与关系式"
+    ],
+    "page_desc": [
+      "Look up the quantities measured in astronomy and the relations between them.",
+      "查找天文观测中的物理量及其关系。"
+    ],
+    "page_lede": [
+      "Find a term or equation, then follow its link to the derivation, the assumptions and the experiment that tests it.",
+      "查找术语或公式，点击链接即可查看推导、假设及相应的交互实验。"
+    ],
+    "about_definition": [
+      "Quantities astronomers measure, the units they use and the conventions for signs and angles.",
+      "天文观测量及其单位、正负号和角度约定。"
+    ],
+    "about_theorem": [
+      "Equations that connect measurements to physical models, with their assumptions and derivations.",
+      "将观测量与物理模型联系起来的公式、适用条件和推导。"
+    ],
+    "about_example": [
+      "Worked measurements that show what the numbers mean and how accurately we know them.",
+      "通过具体计算理解测量值的含义和精度。"
+    ],
+    "about_intuition": [
+      "A way to picture the geometry or anticipate the size of an effect.",
+      "通过直观图景理解几何关系，预估效应的大小。"
+    ],
+    "report": [
+      "Please report corrections on %s with the course, chapter and number of the example, relation or exercise.",
+      "如需勘误，请在%s上注明课程、章节以及例题、关系式或习题的编号。"
+    ]
+  },
+  "areas": [
+    {
+      "key": "observing",
+      "palette": "foundations",
+      "label": "The local sky",
+      "label_zh": "身边的星空",
+      "blurb": "Predict what moves across your horizon and when.",
+      "blurb_zh": "预报天体何时升起、何时落下，理解它们在天空中的运动。"
+    },
+    {
+      "key": "optics",
+      "palette": "analysis",
+      "label": "Telescopes and detectors",
+      "label_zh": "望远镜与探测器",
+      "blurb": "Follow the light from an aperture to a count of electrons.",
+      "blurb_zh": "追踪光从入射孔径到被探测器记录为电子的过程。"
+    },
+    {
+      "key": "radiation",
+      "palette": "algebra",
+      "label": "Reading starlight",
+      "label_zh": "解读星光",
+      "blurb": "Use colour, wavelength and brightness to compare stars.",
+      "blurb_zh": "利用颜色、波长和亮度比较恒星。"
+    },
+    {
+      "key": "worlds",
+      "palette": "geometry",
+      "label": "Planetary systems",
+      "label_zh": "行星系统",
+      "blurb": "Read the orbit, size and mass of a planet from its effects on a star.",
+      "blurb_zh": "从行星对恒星的影响推断轨道、大小和质量。"
+    },
+    {
+      "key": "stellar",
+      "palette": "probability",
+      "label": "Stars and distances",
+      "label_zh": "恒星与距离",
+      "blurb": "Build a distance scale, weigh stars and follow their evolution.",
+      "blurb_zh": "建立距离标尺，测量恒星质量，追踪恒星演化。"
+    },
+    {
+      "key": "galactic",
+      "palette": "discrete",
+      "label": "Galaxies and matter",
+      "label_zh": "星系与物质",
+      "blurb": "Trace unseen matter through dust, orbital speeds and deflected light.",
+      "blurb_zh": "从尘埃消光、轨道速度和光线偏折追踪看不见的物质。"
+    },
+    {
+      "key": "cosmic",
+      "palette": "applied",
+      "label": "Cosmology",
+      "label_zh": "宇宙学",
+      "blurb": "Connect expansion today to the afterglow of the hot early universe.",
+      "blurb_zh": "把今天的宇宙膨胀与炽热早期宇宙留下的余辉联系起来。"
+    }
+  ],
+  "paths": {
+    "sky": [
+      "At the telescope",
+      [
+        "sky",
+        "telescopes",
+        "light"
+      ]
+    ],
+    "planets": [
+      "Find a planet",
+      [
+        "sky",
+        "telescopes",
+        "light",
+        "planets"
+      ]
+    ],
+    "stars": [
+      "Stellar lives",
+      [
+        "sky",
+        "telescopes",
+        "light",
+        "planets",
+        "distances",
+        "stars",
+        "remnants"
+      ]
+    ],
+    "mass": [
+      "Matter in galaxies",
+      [
+        "sky",
+        "telescopes",
+        "light",
+        "planets",
+        "distances",
+        "galaxies"
+      ]
+    ],
+    "cosmos": [
+      "Cosmic history",
+      [
+        "sky",
+        "telescopes",
+        "light",
+        "distances",
+        "expansion",
+        "cosmos"
+      ]
+    ]
+  },
+  "paths_zh": {
+    "sky": "望远镜下",
+    "planets": "寻找行星",
+    "stars": "恒星的一生",
+    "mass": "星系中的物质",
+    "cosmos": "宇宙演化史"
+  },
+  "lab_groups": {
+    "observing": "The local sky",
+    "optics": "Telescopes and detectors",
+    "radiation": "Reading starlight",
+    "worlds": "Planetary systems",
+    "stellar": "Stars and distances",
+    "galactic": "Galaxies and matter",
+    "cosmic": "Cosmology"
+  },
+  "lab_groups_zh": {
+    "observing": "身边的星空",
+    "optics": "望远镜与探测器",
+    "radiation": "解读星光",
+    "worlds": "行星系统",
+    "stellar": "恒星与距离",
+    "galactic": "星系与物质",
+    "cosmic": "宇宙学"
+  },
+  "widgets": [
+    "altitude",
+    "moon",
+    "daylight",
+    "plate-scale",
+    "diffraction",
+    "exposure",
+    "blackbody",
+    "doppler",
+    "magnitudes",
+    "kepler",
+    "transit",
+    "wobble",
+    "parallax",
+    "modulus",
+    "cepheids",
+    "hr",
+    "binaries",
+    "lifetimes",
+    "compactness",
+    "pulsars",
+    "chirp",
+    "dust",
+    "rotation",
+    "lensing",
+    "redshift",
+    "hubble",
+    "lookback",
+    "thermal",
+    "equality",
+    "acoustic"
+  ],
+  "courses": [
+    {
+      "slug": "sky",
+      "title": "The Night Sky",
+      "full_title": "The Sky from a Moving Earth",
+      "area": "observing",
+      "level": 1,
+      "order": 10,
+      "prerequisites": [],
+      "next": [
+        "telescopes"
+      ]
+    },
+    {
+      "slug": "telescopes",
+      "title": "Telescope Images",
+      "full_title": "Telescopes, Images and Noise",
+      "area": "optics",
+      "level": 1,
+      "order": 20,
+      "prerequisites": [
+        "sky"
+      ],
+      "next": [
+        "light"
+      ]
+    },
+    {
+      "slug": "light",
+      "title": "Starlight",
+      "full_title": "Temperature, Spectra and Brightness",
+      "area": "radiation",
+      "level": 2,
+      "order": 30,
+      "prerequisites": [
+        "telescopes"
+      ],
+      "next": [
+        "planets",
+        "distances"
+      ]
+    },
+    {
+      "slug": "planets",
+      "title": "Planet Hunting",
+      "full_title": "Orbits and the Search for Planets",
+      "area": "worlds",
+      "level": 2,
+      "order": 40,
+      "prerequisites": [
+        "light"
+      ],
+      "next": [
+        "stars",
+        "galaxies"
+      ]
+    },
+    {
+      "slug": "distances",
+      "title": "Cosmic Distances",
+      "full_title": "Building the Distance Ladder",
+      "area": "stellar",
+      "level": 2,
+      "order": 50,
+      "prerequisites": [
+        "light"
+      ],
+      "next": [
+        "stars",
+        "galaxies",
+        "expansion"
+      ]
+    },
+    {
+      "slug": "stars",
+      "title": "Stellar Evolution",
+      "full_title": "The Sizes, Masses and Lives of Stars",
+      "area": "stellar",
+      "level": 3,
+      "order": 60,
+      "prerequisites": [
+        "planets",
+        "distances"
+      ],
+      "next": [
+        "remnants"
+      ]
+    },
+    {
+      "slug": "remnants",
+      "title": "Stellar Remnants",
+      "full_title": "Compact Objects and Gravitational Waves",
+      "area": "stellar",
+      "level": 3,
+      "order": 70,
+      "prerequisites": [
+        "stars"
+      ],
+      "next": []
+    },
+    {
+      "slug": "galaxies",
+      "title": "Galaxies",
+      "full_title": "How to Weigh a Galaxy",
+      "area": "galactic",
+      "level": 3,
+      "order": 80,
+      "prerequisites": [
+        "distances",
+        "planets"
+      ],
+      "next": []
+    },
+    {
+      "slug": "expansion",
+      "title": "Cosmic Expansion",
+      "full_title": "Reading the Expansion of the Universe",
+      "area": "cosmic",
+      "level": 4,
+      "order": 90,
+      "prerequisites": [
+        "distances"
+      ],
+      "next": [
+        "cosmos"
+      ]
+    },
+    {
+      "slug": "cosmos",
+      "title": "The Early Universe",
+      "full_title": "Light from the Early Universe",
+      "area": "cosmic",
+      "level": 4,
+      "order": 100,
+      "prerequisites": [
+        "expansion"
+      ],
+      "next": []
+    }
+  ]
+}

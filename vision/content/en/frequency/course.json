@@ -1,0 +1,111 @@
+{
+  "slug": "frequency",
+  "title": "Fourier Methods",
+  "full_title": "Frequency, Restoration and Compression",
+  "area": "processing",
+  "level": 2,
+  "order": 40,
+  "prerequisites": [
+    "filters"
+  ],
+  "next": [],
+  "chapters": [
+    {
+      "slug": "spectrum",
+      "title": "Project a row onto waves",
+      "summary": "Measure sine and cosine coefficients of a sampled row and identify the peaks of its discrete Fourier transform.",
+      "requires": [
+        "filters/sharpen"
+      ]
+    },
+    {
+      "slug": "phase",
+      "title": "Shifts, phase and two dimensions",
+      "summary": "Translate a two-dimensional pattern and measure the phase change while its Fourier magnitudes stay fixed.",
+      "requires": [
+        "frequency/spectrum"
+      ]
+    },
+    {
+      "slug": "ringing",
+      "title": "A sharp cutoff leaves ripples",
+      "summary": "Reconstruct a square pulse with a limited set of harmonics and compare hard and tapered frequency cutoffs.",
+      "requires": [
+        "frequency/phase"
+      ]
+    },
+    {
+      "slug": "restore",
+      "title": "Can a blur be undone?",
+      "summary": "Reconstruct a noisy signal from an attenuated spectrum and examine how regularisation controls noise amplification.",
+      "requires": [
+        "frequency/ringing"
+      ]
+    },
+    {
+      "slug": "cosines",
+      "title": "Compressing an 8 × 8 pixel block",
+      "summary": "Quantise cosine coefficients of an 8 × 8 patch and reconstruct it from the coefficients that survive.",
+      "requires": [
+        "frequency/restore"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": 1965,
+      "people": [
+        "James Cooley",
+        "John Tukey"
+      ],
+      "title": "A fast Fourier algorithm",
+      "detail": "Cooley and Tukey published a factorisation that made discrete Fourier transforms economical to compute on digital machines."
+    },
+    {
+      "year": 1974,
+      "people": [
+        "Nasir Ahmed",
+        "T. Natarajan",
+        "K. R. Rao"
+      ],
+      "title": "The discrete cosine transform",
+      "detail": "Ahmed, Natarajan and Rao described the discrete cosine transform and studied its ability to concentrate signal energy."
+    },
+    {
+      "year": 1992,
+      "people": [],
+      "title": "A standard for still images",
+      "detail": "The JPEG coding specification was published as ITU-T T.81. Its widely used baseline process transforms and quantises image blocks."
+    }
+  ],
+  "references": [
+    {
+      "title": "[Fourier Analysis](https://visionbook.mit.edu/image_processing_fourier.html)",
+      "authors": "A. Torralba, P. Isola & W. T. Freeman, Foundations of Computer Vision",
+      "note": "Relate an image to a weighted sum of spatial waves."
+    },
+    {
+      "title": "[Restoration algorithms](https://scikit-image.org/docs/stable/api/skimage.restoration.html)",
+      "authors": "scikit-image",
+      "note": "Compare a spectral penalty with Wiener–Hunt deconvolution."
+    },
+    {
+      "title": "[Digital compression and coding of continuous-tone still images](https://www.itu.int/rec/T-REC-T.81/en)",
+      "authors": "ITU-T T.81",
+      "note": "Read the block transform and quantisation steps of the standard."
+    }
+  ],
+  "overview": [
+    "Begin with a single row of pixels. A pair of dot products measures how strongly it contains a chosen wave. Carry the same coordinates into two dimensions to predict what a shift will change in a spectrum.",
+    "Use that representation to tackle three practical questions. Why do ripples follow an abrupt cutoff? Why can inverting blur amplify noise? How can eight rows of eight pixels be described by only a few important numbers?"
+  ],
+  "outcomes": [
+    "Compute discrete Fourier coefficients under an explicit normalisation.",
+    "Predict spectral phase from image translation.",
+    "Relate abrupt frequency truncation to ringing around an edge.",
+    "Choose a regularisation strength by inspecting both error and noise gain.",
+    "Reconstruct a block from quantised cosine coefficients."
+  ],
+  "tagline": "Which waves make up an edge?",
+  "summary": "Resolve an image into spatial frequencies, follow their phases and decide what to preserve during restoration or compression."
+}

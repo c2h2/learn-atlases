@@ -1,0 +1,82 @@
+{
+  "title": "运动估计",
+  "full_title": "视频帧之间的运动",
+  "chapters": [
+    {
+      "title": "帧间发生了什么变化？",
+      "summary": "将移动方块的两帧图像相减，加入光照变化并观察变化掩膜。"
+    },
+    {
+      "title": "孔径问题",
+      "summary": "求亮度变化约束的局部运动分量，画出所有可能的速度。"
+    },
+    {
+      "title": "由图像块估计运动",
+      "summary": "用最小二乘法合并局部梯度方程，观察近乎平行的边缘为何使运动估计不可靠。"
+    },
+    {
+      "title": "追踪大位移",
+      "summary": "从粗到细传递位移估计，检查局部搜索窗口什么时候能恢复剩余位移。"
+    },
+    {
+      "title": "预测、测量与更新",
+      "summary": "将带噪位置测量与预测值及其不确定性结合，追踪模拟小车。"
+    }
+  ],
+  "history": [
+    {
+      "people": [
+        "Rudolf Kalman"
+      ],
+      "title": "递推估计",
+      "detail": "卡尔曼给出线性滤波与预测问题的递推解法，同时更新状态估计及其误差协方差。"
+    },
+    {
+      "people": [
+        "Berthold Horn",
+        "Brian Schunck"
+      ],
+      "title": "估计光流场",
+      "detail": "霍恩和申克把亮度恒常条件与运动场的平滑约束结合起来。"
+    },
+    {
+      "people": [
+        "Bruce Lucas",
+        "Takeo Kanade"
+      ],
+      "title": "迭代配准",
+      "detail": "卢卡斯和金出武雄提出利用空间灰度梯度迭代配准图像，并将其应用于双目视觉。"
+    }
+  ],
+  "references": [
+    {
+      "title": "[光流估计](https://visionbook.mit.edu/optical_flow.html)",
+      "note": "从微分约束到运动估计。"
+    },
+    {
+      "title": "[图像金字塔](https://visionbook.mit.edu/pyramids_new_notation.html)",
+      "note": "粗尺度表示与相应的坐标系。"
+    },
+    {
+      "title": "[迭代图像配准技术及其在立体视觉中的应用](https://publications.ri.cmu.edu/storage/publications/pub_files/pub3/lucas_bruce_d_1981_1/lucas_bruce_d_1981_1.pdf)",
+      "note": "原始的局部图像配准推导。"
+    },
+    {
+      "title": "[线性滤波与预测问题的新方法](https://people.duke.edu/~hpgavin/SystemID/References/Kalman-JBE-1960.pdf)",
+      "note": "原始表述中的状态估计与不确定性更新。"
+    }
+  ],
+  "overview": [
+    "视频中的两帧可能因为灯光变亮、方块移动或相机转动而不同。从差分图像开始，逐步弄清需要哪些假设才能把这些变化换算成速度。",
+    "单条边缘会留下一个无法测量的方向。若图像块中的梯度方向足够丰富，就有可能补上这部分信息。图像金字塔有助于处理大位移，状态估计则能综合多个时刻的不确定观测。"
+  ],
+  "outcomes": [
+    "区分帧间变化与物体运动估计。",
+    "推导局部亮度恒常方程。",
+    "识别图像块光流估计中的病态问题。",
+    "在金字塔层级之间换算位移。",
+    "利用一次测量更新位置及其不确定度。"
+  ],
+  "tagline": "变化的亮度、移动的图案与不确定的位置。",
+  "summary": "预测像素随时间的变化，从多个梯度估计位移，追踪一辆模型小车。"
+}
